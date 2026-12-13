@@ -1,0 +1,193 @@
+% Add this section to a LaTeX document using amsmath and amssymb.
+\section{Partitioned enumeration for the eight-deck}
+\label{sec:degree-prefix-census}
+
+The inputs are all finite strict orders on \(m\) interior events.
+A bounded order on at least two events is obtained by adding its two
+extrema. A complete positive test compares the five Wave 18 invariants
+and the directed decks through \(k\), with isomorphic and mutually dual
+orders excluded. The following procedure uses the known sizes \(m\le12\)
+for validation and partitions the \(m=13,\ k=8\) computation.
+
+\paragraph{Result.}
+The combined eight-deck and five profiles distinguish every
+thirteen-point interior up to directed isomorphism. The twelve-point
+seven-deck result rules out every smaller candidate.
+The \texttt{DeckGraphs} file \texttt{Collisions.lean} certifies a
+connected witness on sixteen events. Consequently
+\[
+                       N_8=N_8^{\mathrm{conn}}=16 .
+\]
+The lower bound is an external exhaustive computation.
+
+\paragraph{Coverage and partitioning.}
+Choose a linear extension sorted by strict past size \(d(x)\).
+Within those extensions minimize the sequence of strict past bit masks
+lexicographically. Adding a new maximal vertex permits precisely the
+ideals of the old prefix as its strict past. Past masks of equal size
+must be nondecreasing. Among earlier adjacent vertices with the same
+past and future in the prefix, the new past cannot include just the
+later one. Otherwise swapping these two labels reduces the first
+affected row. These tests, as in \texttt{Census.tex}, preserve at least
+one labelling of each type. For each survivor the master prefix table
+records its first nine rows exactly. There are \(266{,}093\) nine-row
+records. Their index uses 19 bits and the last four rows use 42 bits.
+Two additional bits record orientation and connectivity.
+
+The sorted sequence of all \(d(x)\) agrees for every prospective pair
+because the bounded joint degree profile agrees. In particular, the
+initial nine degrees form disjoint exhaustive jobs. The count in
+each of the corresponding twelve-point jobs determines how many
+further degrees to fix for scheduling. It only changes the subdivision.
+Children range through every possible next degree from the previous
+degree to the prefix length. Larger jobs subdivide further upon reaching
+the per-worker record capacity. If necessary even a job with every
+degree specified splits by successive bits of its invariant key.
+All such divisions preserve each prospective pair in a common part.
+
+\paragraph{One orientation per asymmetric pair.}
+Let \(l,u\) count the minimal and maximal vertices and put
+\[
+ s(P)=\sum_x\left(\binom{d(x)}2-\binom{f(x)}2\right),
+\]
+where \(f(x)\) is the strict future size. Keep \(l<u\), or \(l=u\)
+and \(s(P)\ge0\). Both decisions follow from the joint degree profile,
+and reversing an order exchanges \(l,u\) and negates \(s\).
+A putative pair in the discarded orientation therefore has two reversals
+in the retained orientation. For the independent class total, count each
+strictly preferred type twice. Count each tied type once, whether
+self-dual or not. Connectivity has the same multiplicity.
+When adjoining a maximal point over \(D\), the increment of \(s\) is
+\(\binom{|D|}{2}-\sum_{x\in D}f(x)\).
+
+\paragraph{Incremental key.}
+The key consists of a weighted sum of the joint degree multiplicities,
+a weighted sum of interior interval multiplicities, and a sum of pair
+terms of exponent \(k-2\). For \(x<y\) the polynomial base is linear in
+\(d(x),d(y),|(x,y)|\). For incomparable \(x,y\) it is linear in
+\(d(x)+d(y)\) and their common strict past size. Each marked additional
+vertex in the expansion costs at most one point of support. Thus the
+pair sum depends only on the directed decks through \(k\).
+All old pair terms persist upon appending a maximal vertex. Each chosen
+predecessor gains one future vertex. Only new intervals ending at the
+appended point enter the interval term.
+
+Interior joint degrees follow by deleting the two known degree pairs
+of the bounds and subtracting one from each coordinate of the rest.
+The intervals touching an extremum have sizes \(d(x),f(x)\) for each
+interior point \(x\), and size \(m\) for the pair of extrema. This
+recovers the interior interval histogram by subtraction. Expanding
+each bounded \(j\)-card according to its included extrema recovers
+its interior \(j\)-deck inductively. If \(C_P(t)\) and \(A_P(t)\) count
+chains and antichains by cardinality, the bounded polynomials are
+\((1+t)^2C_P(t)\) and \(A_P(t)+2t\). Thus equality of the bounded
+profiles implies equality of the four interior profiles used here.
+Consequently every admissible bounded pair has equal keys even when
+computed modulo \(2^{64}\).
+
+\paragraph{Resolving equal keys.}
+Degree-respecting bijection search in topological order checks exact
+isomorphism. The target past of each image must equal the image of its
+entire source past. For two distinct types in a common key apply a
+second pair moment using both past and future sizes. Next, for each
+marked center \(x\) and unordered pair of distinct arms both above
+or both below it, sum a power of degree \(k-3\) of a linear mark.
+The mark uses vertex degrees and common-past and common-future sizes
+of the arms, with equal coefficients for interchanging them.
+The exact-support argument this time starts with three marked vertices,
+so the resulting value also depends on decks through \(k\).
+
+For surviving ties count the four interior profiles directly and count
+every directed \(k\)-card by its exact isomorphism class. Class labels
+are assigned by testing the decoded triangular matrices against stored
+representatives, or by precomputing their complete topological
+labelling orbits. The first version uses a preliminary degree key
+to shorten the candidate list. The second interns every complete
+triangular matrix of each directed type before parallel generation.
+For eight vertices it indexes \(2{,}800{,}472\) naturally labelled
+matrices in \(16{,}999\) distinct classes. A weighted sum can reject
+a pair early. If the sums agree, the entire lists of exact class
+labels must agree after sorting. Here \(m\ge k\), so the \(k\)-deck
+also determines the three-point profile and all smaller decks by
+counting how many \(k\)-cards contain each smaller card. Finally test
+duality by reversing the second relation. The hash functions at all
+earlier stages can introduce extra comparisons while preserving every
+genuine pair.
+
+\paragraph{Replay and validation.}
+Use \texttt{Partition.ps1} with native Windows 64-bit Go.
+For example, run the commands below from the \texttt{DeckCensus}
+folder. The thirteen-point command uses the completed twelve-point
+counts to balance its jobs.
+\begin{verbatim}
+.\Partition.ps1 -Size 12 -Deck 7 -Run parent
+$parentCounts = (Get-ChildItem .build\parent\*.jsonl).FullName
+$opts = @{Workers=14; Depth=9; Rows=16000000; RamGiB=14}
+.\Partition.ps1 -Size 13 -Deck 8 -Run eight -ParentCounts $parentCounts @opts
+$eight = (Get-ChildItem .build\eight\*.jsonl).FullName
+python -B CheckPartition.py $eight --parent $parentCounts
+\end{verbatim}
+The runner uses Windows Idle priority, processor affinity and an
+absolute Job Object limit on process commit. \texttt{-Rows} bounds
+the per-worker record buffer. Completed jobs are recorded independently
+in an append-only JSONL checkpoint. Rerunning the same configuration
+loads completed jobs and recomputes an interrupted job. An incomplete
+last line is removed before resuming. The sum must agree with the
+published total and connected counts of Brinkmann and McKay.
+The separate Python audit constructs the possible degree sequences
+without enumerating posets. Every nondecreasing sequence with
+\(0\le d_i\le i\) is realized by the order whose \(i\)th past
+consists of the first \(d_i\) points. These sets are nested ideals.
+The audit checks that each expected shard occurs once. Its reproducible
+SHA-256 fingerprint sorts the shard identifiers and takes each identifier
+and its ten counts as eleven big-endian unsigned 64-bit integers.
+It independently reconstructs the shard totals for a specified family.
+Put \(c=m-7\). When the first \(c+1\) degrees are \(0,1,\ldots,c\),
+the first \(c+1\) points form a chain. Every later point lies above
+its first \(c\) members. Indeed, its past either contains a later
+point with those \(c\) predecessors already, or contains an initial
+segment of the chain of length at least \(c\). Consequently the
+orders are exactly the ordinal sums \(C_c\oplus Q\) for all seven-point
+orders \(Q\). Splitting a card by its number of chosen chain vertices
+recovers \(D_j(Q)\) inductively from the decks of the ordinal sum.
+In particular \(D_7(Q)\) identifies \(Q\). A Python enumeration
+of the \(96{,}428\) naturally labelled seven-point matrices produces
+all \(2{,}045\) types and predicts the class, orientation and connected
+totals separately in each affected shard.
+The new enumerator checked \(6\le m\le12\), including the known dual
+exceptions at \(m=7,11\). Its thirteen-point positive control at
+\(k=7\) independently passes both pair keys, the star key, the exact
+profiles, the complete directed deck, and both exclusion tests.
+The same thirteen-point projector recognizes the \(k=8\) connected
+witness on fourteen interior points from \texttt{DeckGraphs}. Take the
+fourteen one-point deletions on each side, add their exact eight-card
+multiplicities and divide each by six. All \(\binom{14}{8}=3003\)
+cards agree in the two histograms. The thirteen-point positive
+\(k=7\) pair also serves as a separating example at \(k=8\).
+
+\paragraph{Final counts.}
+All \(11{,}818\) scheduled parts from \(4{,}862\) nine-degree roots
+completed. The generator visited \(69{,}903{,}569{,}490\) labelled
+records and retained \(36{,}531{,}433{,}958\) after the orientation
+test. Restoring \(16{,}753{,}832{,}971\) reversals gives
+\(33{,}823{,}827{,}452\) distinct types, including
+\(32{,}664{,}984{,}238\) connected types. Both totals equal the
+published counts. There were \(2{,}318{,}321{,}968\) distinct-type
+pairs with the same preliminary key, of which \(37{,}693{,}551\)
+also agreed on the second pair moment. No pair agreed on the full
+eight-deck and the five profiles. This zero precedes the duality test.
+
+The first \(1{,}372\) completed parts used the on-demand card
+classifier. The remaining \(10{,}446\) used precomputed orbits.
+Both classifiers gave identical counts in all \(5{,}238\) parts
+of a separate twelve-point replay. The thirteen-point run used 14
+logical processors at Idle priority and a 14 GiB limit. Peak process
+commit was 9,237 MiB. The full dispatch took 53 minutes 10 seconds,
+or 55 minutes 56 seconds including the reused pilot.
+The two compressed checkpoints and \texttt{ThirteenRun.txt}
+preserve the input and output of the independent audit. From the
+same folder its direct replay is
+\begin{verbatim}
+$cal = 'TwelveCalibration.jsonl.gz'
+python -B CheckPartition.py ThirteenCounts.jsonl.gz --parent $cal
+\end{verbatim}

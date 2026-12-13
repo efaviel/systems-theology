@@ -1,0 +1,488 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.HTQ.019",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.019",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "7eca4c49ad8ea85e9f8bb2a352d2b3c072f66318a8c5ced17d3788d4d94df55a"
+    },
+    "text": "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.019 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.019",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "99d7f2e5c0edaeb8e3cc96528b389645830bf011bcc9d454b1ec0054c70429f8"
+    },
+    "text": "Josephus wrote Antiquities c. 93-94 CE about an execution in 62 CE. The surviving Greek manuscripts of Book 20 transmit the qualifier. Origen also uses the designation in Contra Celsum 1.47. Most scholars accept the notice as Josephan. A minority proposes that a reader's identification of Jesus entered the text from a marginal gloss.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.019 documentary assessment"
+   },
+   {
+    "id": "S0",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.JOSEPHUS.ANT.20.200",
+     "startToken": "S0",
+     "endToken": "S0",
+     "sourceHash": "deddc8b46fa5828ece7db7a2b119741be61201c687f39b0f52a82d25748c63d2"
+    },
+    "text": "Josephus, Antiquities 20.200 (Execution of James, Brother of Jesus)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.JOSEPHUS.ANT.20.200 registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.019",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "e385068067a23506f4823d58e5da7a55764bea7fb9c1a55053b67723d61770bd"
+    },
+    "text": "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ\nLinguistically Ruled Out\nJosephus gives Jesus the same Christian confessional acclaim in Antiquities 20.200 as in the interpolated praise of 18.63-64\nThe received text of 18.63 says 'he was the Christ'. In 20.200 τοῦ λεγομένου Χριστοῦ reports what Jesus was called. The title identifies James's brother without requiring the narrator's assent.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.019 verdict 1, R.PHIL.HTQ019.R1, SRC.HIS.JOSEPHUS.ANT.20.200"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.019",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "8bf3986bb2d83d4e2f7fdb989843170928a9fc9eb7e4fbeecba16df83e9663d0"
+    },
+    "text": "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ\nLinguistically Admissible\nAuthentic Josephan notice identifying James as brother of Jesus who was called Christ in 62 CE\nThe kinship phrase identifies James in a dated account of Ananus. The detached qualifier fits that task and has Greek manuscript support.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.019 verdict 2, PHIL.HTQ.019.local.2, SRC.HIS.JOSEPHUS.ANT.20.200"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.019",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "361a45b20776640fabef094424b1c4011a9a5d25dc8a15052e9b2abee0389daa"
+    },
+    "text": "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ\nLinguistically Constrained\nMinority hypothesis treating 'who was called Christ' as a marginal gloss later absorbed into the text\nAn identifying gloss could enter a common exemplar. No surviving Greek witness to this passage omits the phrase, so the proposal requires reconstructing an earlier wording.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.019 verdict 3, PHIL.HTQ.019.local.3, SRC.HIS.JOSEPHUS.ANT.20.200"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The received text of 18.63 says 'he was the Christ'. In 20.200 τοῦ λεγομένου Χριστοῦ reports what Jesus was called. The title identifies James's brother without requiring the narrator's assent.",
+    "citation": "PHIL.HTQ.019 verdict 1, R.PHIL.HTQ019.R1, SRC.HIS.JOSEPHUS.ANT.20.200",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ",
+      "senseId": "PHIL.HTQ.019.local.2"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The kinship phrase identifies James in a dated account of Ananus. The detached qualifier fits that task and has Greek manuscript support.",
+    "citation": "PHIL.HTQ.019 verdict 2, PHIL.HTQ.019.local.2, SRC.HIS.JOSEPHUS.ANT.20.200",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. An identifying gloss could enter a common exemplar. No surviving Greek witness to this passage omits the phrase, so the proposal requires reconstructing an earlier wording.",
+    "citation": "PHIL.HTQ.019 verdict 3, PHIL.HTQ.019.local.3, SRC.HIS.JOSEPHUS.ANT.20.200",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ",
+      "senseId": "PHIL.HTQ.019.local.3"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "An identifying gloss could enter a common exemplar. No surviving Greek witness to this passage omits the phrase, so the proposal requires reconstructing an earlier wording.",
+    "citation": "PHIL.HTQ.019 verdict 3, PHIL.HTQ.019.local.3, SRC.HIS.JOSEPHUS.ANT.20.200",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Josephus wrote Antiquities c. 93-94 CE about an execution in 62 CE. The surviving Greek manuscripts of Book 20 transmit the qualifier. Origen also uses the designation in Contra Celsum 1.47. Most scholars accept the notice as Josephan. A minority proposes that a reader's identification of Jesus entered the text from a marginal gloss."
+      ]
+     },
+     {
+      "site": "S0",
+      "status": "extant",
+      "contains": [
+       "Josephus, Antiquities 20.200 (Execution of James, Brother of Jesus)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Josephus gives Jesus the same Christian confessional acclaim in Antiquities 20.200 as in the interpolated praise of 18.63-64",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ\nLinguistically Ruled Out\nJosephus gives Jesus the same Christian confessional acclaim in Antiquities 20.200 as in the interpolated praise of 18.63-64\nThe received text of 18.63 says 'he was the Christ'. In 20.200 τοῦ λεγομένου Χριστοῦ reports what Jesus was called. The title identifies James's brother without requiring the narrator's assent."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Josephus gives Jesus the same Christian confessional acclaim in Antiquities 20.200 as in the interpolated praise of 18.63-64",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ\nLinguistically Ruled Out\nJosephus gives Jesus the same Christian confessional acclaim in Antiquities 20.200 as in the interpolated praise of 18.63-64\nThe received text of 18.63 says 'he was the Christ'. In 20.200 τοῦ λεγομένου Χριστοῦ reports what Jesus was called. The title identifies James's brother without requiring the narrator's assent."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Authentic Josephan notice identifying James as brother of Jesus who was called Christ in 62 CE",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ\nLinguistically Admissible\nAuthentic Josephan notice identifying James as brother of Jesus who was called Christ in 62 CE\nThe kinship phrase identifies James in a dated account of Ananus. The detached qualifier fits that task and has Greek manuscript support."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Authentic Josephan notice identifying James as brother of Jesus who was called Christ in 62 CE",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ\nLinguistically Admissible\nAuthentic Josephan notice identifying James as brother of Jesus who was called Christ in 62 CE\nThe kinship phrase identifies James in a dated account of Ananus. The detached qualifier fits that task and has Greek manuscript support."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. Minority hypothesis treating 'who was called Christ' as a marginal gloss later absorbed into the text",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ\nLinguistically Constrained\nMinority hypothesis treating 'who was called Christ' as a marginal gloss later absorbed into the text\nAn identifying gloss could enter a common exemplar. No surviving Greek witness to this passage omits the phrase, so the proposal requires reconstructing an earlier wording."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. Minority hypothesis treating 'who was called Christ' as a marginal gloss later absorbed into the text",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ\nLinguistically Constrained\nMinority hypothesis treating 'who was called Christ' as a marginal gloss later absorbed into the text\nAn identifying gloss could enter a common exemplar. No surviving Greek witness to this passage omits the phrase, so the proposal requires reconstructing an earlier wording."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.HTQ.019",
+    "hingeOrDomain": "Historical testimony to James and the identifying title of Jesus",
+    "title": "The execution of James under Ananus in Josephus, Antiquities 20.200",
+    "sourceIds": [
+     "SRC.HIS.JOSEPHUS.ANT.20.200"
+    ],
+    "language": "Greek",
+    "originalPhrase": "τὸν ἀδελφὸν Ἰησοῦ τοῦ λεγομένου Χριστοῦ, Ἰάκωβος ὄνομα αὐτῷ",
+    "transliteration": "ton adelphon Iēsou tou legomenou Christou, Iakōbos onoma autō",
+    "morphologicalAndSyntacticAnalysis": "Josephus introduces the accused as 'the brother of Jesus'. The genitive articular participle τοῦ λεγομένου agrees with Ἰησοῦ. Its passive sense, 'who was called Christ', reports the designation at a distance. The parenthesis Ἰάκωβος ὄνομα αὐτῷ, 'James was his name', supplies the brother's own name. The narrative concerns Ananus convening judges and handing James and others over for stoning between the death of Festus and the arrival of Albinus.",
+    "secondTempleAndManuscriptEvidence": "Josephus wrote Antiquities c. 93-94 CE about an execution in 62 CE. The surviving Greek manuscripts of Book 20 transmit the qualifier. Origen also uses the designation in Contra Celsum 1.47. Most scholars accept the notice as Josephan. A minority proposes that a reader's identification of Jesus entered the text from a marginal gloss.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.HTQ019.R1",
+      "readingLabel": "Josephus gives Jesus the same Christian confessional acclaim in Antiquities 20.200 as in the interpolated praise of 18.63-64",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The received text of 18.63 says 'he was the Christ'. In 20.200 τοῦ λεγομένου Χριστοῦ reports what Jesus was called. The title identifies James's brother without requiring the narrator's assent."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Authentic Josephan notice identifying James as brother of Jesus who was called Christ in 62 CE",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The kinship phrase identifies James in a dated account of Ananus. The detached qualifier fits that task and has Greek manuscript support."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Minority hypothesis treating 'who was called Christ' as a marginal gloss later absorbed into the text",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "An identifying gloss could enter a common exemplar. No surviving Greek witness to this passage omits the phrase, so the proposal requires reconstructing an earlier wording."
+     }
+    ],
+    "frictionResolutionSummary": "The transmitted text identifies James by kinship and reports what Jesus was called. The minority proposal concerns when the qualifier entered the text. Agreement among the copies bears on their common exemplar.",
+    "formalWitnessTheorem": "DDF.History.CanonFormationAndTextualTransmission.recover_archetypal_readings",
+    "witnessModuleName": "DDF.History.CanonFormationAndTextualTransmission",
+    "witnessTypeSignature": "∀ {Witness : Type u_1} {Tip : Type u_2} {Mark : Type u_3} [inst : Fintype Tip] [inst_1 : DecidableEq Tip] [inst_2 : Fintype Mark] {G : DDF.Foundations.CausalGraphsAndProvenance.RankedDAG Witness} {tip : Tip → Witness} (T : DDF.History.CanonFormationAndTextualTransmission.Stemma G), DDF.History.CanonFormationAndTextualTransmission.Resolved G tip → ∀ {E : Mark → DDF.History.CanonFormationAndTextualTransmission.ConjunctiveError G}, DDF.History.CanonFormationAndTextualTransmission.Marked T tip E → ∀ (group : Finset Tip), group.Nonempty → ExistsUnique fun w ↦ And (Eq (DDF.History.CanonFormationAndTextualTransmission.clade G tip w) (DDF.History.CanonFormationAndTextualTransmission.ancestralCluster (DDF.History.CanonFormationAndTextualTransmission.catalogue (DDF.History.CanonFormationAndTextualTransmission.collation tip E)) group)) (∀ (m : Mark), Iff (Eq ((E m).carries w) Bool.true) (∀ (i : Tip), SetLike.instMembership.mem group i → Eq (DDF.History.CanonFormationAndTextualTransmission.collation tip E m i) Bool.true))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.HIS.JOSEPHUS.ANT.20.200",
+     "kind": "Historical",
+     "title": "Josephus, Antiquities 20.200 (Execution of James, Brother of Jesus)",
+     "sourceDigest": "3ac158bb7153042e021d9271cad594facac3a53be87c6ff8621829e55f02f822",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.HTQ019.R1",
+     "sourceId": "SRC.HIS.JOSEPHUS.ANT.20.200",
+     "label": "Josephus gives Jesus the same Christian confessional acclaim in Antiquities 20.200 as in the interpolated praise of 18.63-64",
+     "originalBasis": "In Antiquities 20.200 the participial phrase τοῦ λεγομένου Χριστοῦ, 'who was called Christ', identifies Jesus so the reader can place his brother James. Josephus attributes a designation in the course of naming the defendant.",
+     "formalParameterTag": "philology.ruled_out.htq019.r1",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3c2042c897f629fcbe835f5dd8684e924bf5d019c1b6a8b49bb45609908ec5db"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Josephus gives Jesus the same Christian confessional acclaim in Antiquities 20.200 as in the interpolated praise of 18.63-64",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3c2042c897f629fcbe835f5dd8684e924bf5d019c1b6a8b49bb45609908ec5db"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Authentic Josephan notice identifying James as brother of Jesus who was called Christ in 62 CE",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3c2042c897f629fcbe835f5dd8684e924bf5d019c1b6a8b49bb45609908ec5db"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. Minority hypothesis treating 'who was called Christ' as a marginal gloss later absorbed into the text",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3c2042c897f629fcbe835f5dd8684e924bf5d019c1b6a8b49bb45609908ec5db"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3c2042c897f629fcbe835f5dd8684e924bf5d019c1b6a8b49bb45609908ec5db"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3c2042c897f629fcbe835f5dd8684e924bf5d019c1b6a8b49bb45609908ec5db"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3c2042c897f629fcbe835f5dd8684e924bf5d019c1b6a8b49bb45609908ec5db"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3c2042c897f629fcbe835f5dd8684e924bf5d019c1b6a8b49bb45609908ec5db"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3c2042c897f629fcbe835f5dd8684e924bf5d019c1b6a8b49bb45609908ec5db"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3c2042c897f629fcbe835f5dd8684e924bf5d019c1b6a8b49bb45609908ec5db"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3c2042c897f629fcbe835f5dd8684e924bf5d019c1b6a8b49bb45609908ec5db"
+  }
+ ]
+}

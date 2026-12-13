@@ -1,0 +1,197 @@
+% Standalone section, requiring amsmath and amssymb.
+\section{Twin-free cards and a finite search on quotient orders}
+\label{sec:twin-quotient-census}
+
+Collapse each class of vertices with equal strict past and equal strict
+future, and take one representative per class. Write \(H\) for the
+resulting order and \(w_i>0\) for its multiplicities. Between any two
+classes the order is uniform. The directed words on the coordinates
+of a set of representatives distinguish all different classes.
+Thus \(H\) is itself twin-free and \(P\) is determined by the orbit
+of \(w\) under \(\operatorname{Aut}(H)\).
+
+\paragraph{Recognizing the quotient.}
+If a finite \(r\)-vertex order is twin-free, its \(r\) ternary relation
+words are distinct. Starting with no coordinate, choose any coordinate
+that distinguishes two words still in the same cell. Each choice
+increases the number of cells, so at most \(r-1\) coordinates
+distinguish all words. Deleting any unused vertex leaves all remaining
+words distinct. Repetition gives twin-free induced orders of every
+smaller positive size. This is the one-deletion property of
+point-determining graphs in this setting. For the stronger graph
+theorem see D. P. Sumner, \emph{Point determination in graphs},
+Discrete Mathematics 5 (1973), 179--187,
+\url{https://doi.org/10.1016/0012-365X(73)90109-X}.
+
+A twin-free card meets each actual twin class at most once. Conversely
+every twin-free card of the quotient occurs by choosing one actual
+vertex from each participating class. If \(P\) has \(t<k\) classes,
+its directed \(k\)-deck contains the single twin-free \(t\)-type
+\(H\) and no twin-free \((t+1)\)-type. Any mate therefore has
+exactly \(t\) classes by the deletion property, and its quotient
+is isomorphic to \(H\). This holds for every ambient size at least
+\(k\).
+
+\paragraph{Finite multiplicity test through eight classes.}
+For a fixed quotient \(H\), the count of \(H\) itself is
+\(W=\prod_i w_i\). If \(O\) is an automorphism orbit on its
+vertices, consider a \((t+1)\)-card made by doubling any member
+of \(O\). Its number of copies is
+\[
+   \tfrac12 W\sum_{i\in O}(w_i-1).
+\]
+Such a card must use all \(t\) classes, since its own quotient is
+\(H\). The doubled class identifies the orbit. The deck through
+\(t+1\) therefore gives each orbit sum of weights. For rigid
+\(H\) it recovers all weights, for every ambient size.
+
+For every twin-free quotient on at most eight vertices the test
+\texttt{TestTwinQuotients} checks all remaining weight vectors
+of sums 14 and 15. It enumerates positive compositions in one
+lexicographically least representative per automorphism orbit.
+For every core the count agrees with a second computation by
+Burnside's formula. For each permutation the fixed assignments have
+one positive weight per cycle, with coefficient in the total sum
+equal to the cycle length. Summing these counts over all cores
+reproduced the eight ordinary poset counts
+\(1,2,5,16,63,318,2045,16999\).
+
+For distinct canonical weights on the same core, the first screen
+uses the orbit sums, \(W\), and an additive hash of the full joint
+degree profile. Its surviving pairs are separated by the integer
+comparison moment \texttt{wideMoment.moment}, a sum of seventh
+powers of affine one-auxiliary-vertex counts on each pair, and
+therefore a nine-deck invariant. Only unequal residues discard pairs.
+The following results prove reconstruction for 14,164,771 orders at
+size 14 and 27,879,390 at size 15 against competitors of any twin
+count.
+\[
+\begin{array}{r|rr|rr|rr}
+ t&\text{cores}&\text{rigid}&
+ \text{14-point orders}&\text{15-point orders}&
+ \text{14-point ties}&\text{15-point ties}\\ \hline
+ 1&1&1&1&1&0&0\\
+ 2&1&1&13&14&0&0\\
+ 3&2&2&156&182&0&0\\
+ 4&6&5&1,576&2,002&0&0\\
+ 5&24&19&15,410&21,574&0&0\\
+ 6&126&102&146,480&227,666&0&0\\
+ 7&866&730&1,370,878&2,396,974&16&44\\
+ 8&7,806&6,857&12,630,257&25,230,977&489&838
+\end{array}
+\]
+
+\paragraph{One twin-free nine-card type.}
+Let \(S_9(P)\) be the set of twin-free directed nine-card types,
+regardless of multiplicity. Since every such card is a transversal
+of the participating classes, \(S_9(P)=S_9(H)\). Suppose
+\(S_9(P)=\{F\}\). Every larger twin-free quotient with this
+property can be built from \(F\) by single-vertex extensions
+through twin-free orders having the same property. Indeed the deletion
+argument supplies an induced twin-free suborder of size one smaller.
+It contains a twin-free nine-card whenever it has at least nine points,
+and every such card has type \(F\).
+
+At ten points delete every vertex whose removal leaves a twin-free
+order. The deleted point is eligible unless it is the sole
+distinguishing coordinate of two relation words. These eligible
+deletions are exactly the twin-free nine-cards. Stream all ten-point
+orders using increasing past sizes, lexicographic row order on equal
+past sizes and the prefix-twin symmetry break described in
+\texttt{Partition.tex}. This covers every order at least once.
+Of 4,087,766 generated words, 2,422,442 were twin-free.
+Only four had equal degree-profile invariants across all eligible
+deletions. Exact isomorphism verified that all four pass and their
+four nine-point anchors are different. Thus every other twin-free
+nine-point core is recognized, against competitors of any size
+with the same nine-card support, without further enumeration.
+
+At stages 11 through 15, add a vertex with predecessor ideal \(D\)
+and successor filter \(U\), requiring \(D\) and \(U\) disjoint
+and every element of \(D\) below every element of \(U\). For
+each candidate twin-free order \(K\) take each one-vertex deletion
+and collapse its twins to a core \(L\). Discard the candidate if
+any \(L\) of size at least nine fails membership in the previously
+certified list for the required anchor. This checks the entire
+support because every nine-set omits some vertex of \(K\).
+Use exact isomorphism to identify matching cores.
+\[
+\begin{array}{c|rrr}
+ |K|&\text{one-point extensions}&\text{passing words}&
+ \text{distinct cores}\\ \hline
+ 11&999&13&3\\
+ 12&1,630&16&3\\
+ 13&2,386&15&3\\
+ 14&4,370&18&3\\
+ 15&6,420&17&3
+\end{array}
+\]
+In the following pairs, the first order is the exceptional
+nine-point anchor and the second its ten-point extension.
+\[
+\begin{array}{ll}
+4C_2+I&5C_2\\
+B_4+I&B_5\\
+C_5+C_4&C_5+C_5\\
+C_9&C_{10}
+\end{array}
+\]
+Here \(+\) denotes disjoint union, \(C_j\) is the \(j\)-chain,
+\(I\) is an isolate, and \(B_j\) has two \(j\)-point ranks with
+strict pasts on the upper rank of sizes \(1,\dots,j\) nested by
+inclusion. The program prints every exceptional relation matrix.
+
+\paragraph{Unique support products.}
+For any candidate quotient \(H\) and twin-free type \(F\),
+the count of \(F\) in its blow-up is
+\[
+    \sum_{T\subseteq H,\ H[T]\simeq F}\prod_{i\in T}w_i.
+\]
+In particular, each twin-free card with a unique support in \(H\)
+gives the product of weights on that support. If the incidence rows
+of these supports for card sizes through nine span
+\(\mathbb R^{|H|}\), taking logarithms determines the positive
+weights uniquely. Full rank over \(\mathbb F_2\) suffices. The
+algorithm certifies uniqueness of a support whenever its degree
+fingerprint occurs once among the same-size twin-free suborders.
+
+\paragraph{All weights for singleton support.}
+The natural generator produced 91,873 twin-free nine-point cores.
+For 29,324 of the nonexceptional, rigid cores the unique-support
+incidence test had full rank. Their blow-ups are determined by
+the nine-deck for \emph{every} choice of positive weights. For
+each remaining core enumerate the automorphism orbits of all
+positive compositions of 14 and 15. For the four exceptional
+anchors, pool the weights across all compatible larger cores
+obtained above. Count the twin-free nine-cards of each blow-up
+by summing the product of weights over each twin-free nine-set
+of the quotient. Combine this total with an additive fingerprint
+of the joint degree profile, and compare every pair of survivors
+using the same directed nine-deck pair moment as before.
+Burnside's formula checks every enumerated orbit count.
+\[
+\begin{array}{c|r|r|r|r}
+ n&\text{distinct orders}&\text{by full incidence rank}&
+ \text{first-screen ties}&\text{nine-moment ties}\\ \hline
+14&113,579,248&37,739,988&153,313&0\\
+15&264,675,196&88,059,972&315,017&0
+\end{array}
+\]
+Consequently the nine-deck and joint degree profile reconstruct
+every order of size 14 or 15 having at most one twin-free nine-card
+type, against competitors of unrestricted height and twin count.
+The disjoint totals, including empty support, are 127,744,019 and
+292,554,586. In particular a remaining collision must have at
+least ten actual twin classes and at least two nonisomorphic
+twin-free nine-cards on either side.
+
+\paragraph{Replay.}
+Use native Go 1.22 or later on Windows amd64, from the canonical
+\texttt{DeckCensus} working directory. \texttt{SelectorRun.ps1}
+sets the build cache and temporary directory inside the checkout.
+The two native checks use one idle-priority logical processor and
+a two-GiB job memory limit. The recorded full weight run completed
+in 199 seconds at a peak of 139 MiB. Its exact core indexing also
+permits replay of an interval with \texttt{-weightStart} and
+\texttt{-weightCount}. The unrestricted enumeration of all
+fourteen- and fifteen-point orders does not enter this proof.

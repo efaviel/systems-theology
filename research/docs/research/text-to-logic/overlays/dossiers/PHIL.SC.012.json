@@ -1,0 +1,817 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.012",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.012",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "ea7bf7281ebee148e74d577907d38d7d68fe870e27fb1b312493bc0db5033df4"
+    },
+    "text": "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον",
+    "status": "extant",
+    "editionRef": "PHIL.SC.012 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.012",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "a4824dc2858a642ac16284ab86806bef370b5486f57dcf47e330cfef933aad70"
+    },
+    "text": "Codex Sinaiticus (א), Alexandrinus (A), Vaticanus (B), and Ephraemi (C*) agree on χωρὶς τῶν ἔργων (‘apart from works’) in v. 18 over against the later Majority reading ἐκ τῶν ἔργων, and omit τοίνυν in v. 24. At v. 19 א and A read εἷς ἐστιν ὁ θεός while B reads εἷς ὁ θεός ἐστιν, both echoing the Greek Shema (Deut 6:4 LXX) to expose purely verbal monotheism. In Second-Temple Jewish exegesis, 1 Macc 2:52 and Jubilees 17:15-18:16 already linked Gen 15:6 directly to the testing of Abraham in Gen 22 as unified proof of covenantal faithfulness, showing that James draws on an established Jewish reception of Abraham rather than lexically negating Paul's polemic against boundary-marking ἔργα νόμου.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.012 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JAS 2:14",
+     "startToken": "59002014003",
+     "endToken": "59002014003",
+     "sourceHash": "a95ab737aafc848e3379dc3645443e99f2f0c45ff6784356ac5f3898f0340877"
+    },
+    "text": "ἀδελφός",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.JAS.2.14-26, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "GEN 15:1",
+     "startToken": "010150010011",
+     "endToken": "010150010011",
+     "sourceHash": "f056038a875b1767cfd52f60555cb7d62d1578171e7d3de16a1138a0694c3885"
+    },
+    "text": "אַחַר",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.GEN.15.1-6, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 3:21",
+     "startToken": "45003021002",
+     "endToken": "45003021002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.PAUL.ROM.3.21-26, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.012",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "d74152df2909c707bcaca035623a265181cf56a555304f43da223c7f8aa4caf3"
+    },
+    "text": "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Ruled Out\nJames 2:14 denies that genuine living faith saves or demands Mosaic ἔργα νόμου to purchase covenant entry\nAnaphoric ἡ πίστις refers specifically to a bare verbal claim lacking works (λέγῃ τις ἔχειν … ἔργα δὲ μὴ ἔχῃ), and James never writes ἔργα νόμου, defining ἔργα concretely through mercy to needy siblings, Abraham's fidelity, and Rahab's hospitality.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.012 verdict 1, R.PHIL.SC012.R1, SRC.NT.CR.JAS.2.14-26"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.012",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "8021dfd6aa1b006fa5c20a19ecd622446ea0a7bf3dde13bf37350c71d70153ee"
+    },
+    "text": "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Ruled Out\nJames 2:14-26 allows bare intellectual orthodoxy without embodied mercy to suffice for salvation\nThe μή-question in v. 14 expects a flat denial, v. 17 pronounces workless faith νεκρά … καθ᾽ ἑαυτήν, v. 19 likens bare creedal assent to shuddering demons, and v. 24 explicitly rejects ἐκ πίστεως μόνον.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.012 verdict 2, R.PHIL.SC012.R2, SRC.NT.CR.JAS.2.14-26"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.012",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "1bfffd9b2709f62766752fb5c778bb47eb1e05da7d6a8d4cf920dfcc52445af5"
+    },
+    "text": "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Admissible\nEvidential-vindication reading: embodied works demonstrate and vindicate living faith, complementing Paul\nDirectly supported by anaphoric ἡ πίστις (v. 14), the δεῖξον / δείξω evidential frame (v. 18), the attested demonstrative sense of δικαιόω (Matt 11:19), and Gen 22 fulfilling Gen 15:6's prior reckoning (v. 23).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.012 verdict 3, R.CR.JAS2.DEMONSTRATIVE_FAITH_COMPLEMENT, SRC.NT.CR.JAS.2.14-26"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.012",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "c4463a1816b9456caf1f13aa8352c4b1b8af6791ac29ada1491b0ceecad0048c"
+    },
+    "text": "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Admissible\nSynergistic reading: enacted mercy and faithful deeds genuinely cooperate with faith in final justification\nDirectly reflects the unvarnished phrasing ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον (v. 24) and the cooperation verb συνήργει (v. 22); harmonizing it with Rom 3:28 and 4:5 requires distinguishing initial standing from final eschatological vindication.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.012 verdict 4, R.CR.JAS2.SYNERGISTIC_FINAL_JUSTIFICATION, SRC.NT.CR.JAS.2.14-26"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.012",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "7e3515a3eb678b84a6d5bdb3ddf533376551494bc25828d0dbf9634a9bf767c7"
+    },
+    "text": "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Constrained\nRival speaker boundaries in James 2:18-19 (extending the interlocutor's speech through v. 18b or v. 19 rather than stopping after ἔργα ἔχω)\nBecause early Greek manuscripts lack quotation marks, closing the interlocutor's speech at v. 18a (NA28), v. 18b, or v. 19 remains an active exegetical debate; extending it through v. 18b-19 requires recasting ἀλλ᾽ ἐρεῖ τις as introducing an ally or complex diatribe voice rather than a straightforward objector.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.012 verdict 5, PHIL.SC.012.local.5, SRC.NT.CR.JAS.2.14-26, SRC.OT.TH.GEN.15.1-6, SRC.NT.PAUL.ROM.3.21-26, SRC.HIS.SINAITICUS.VATICANUS"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Anaphoric ἡ πίστις refers specifically to a bare verbal claim lacking works (λέγῃ τις ἔχειν … ἔργα δὲ μὴ ἔχῃ), and James never writes ἔργα νόμου, defining ἔργα concretely through mercy to needy siblings, Abraham's fidelity, and Rahab's hospitality.",
+    "citation": "PHIL.SC.012 verdict 1, R.PHIL.SC012.R1, SRC.NT.CR.JAS.2.14-26",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The μή-question in v. 14 expects a flat denial, v. 17 pronounces workless faith νεκρά … καθ᾽ ἑαυτήν, v. 19 likens bare creedal assent to shuddering demons, and v. 24 explicitly rejects ἐκ πίστεως μόνον.",
+    "citation": "PHIL.SC.012 verdict 2, R.PHIL.SC012.R2, SRC.NT.CR.JAS.2.14-26",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον",
+      "senseId": "R.CR.JAS2.DEMONSTRATIVE_FAITH_COMPLEMENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly supported by anaphoric ἡ πίστις (v. 14), the δεῖξον / δείξω evidential frame (v. 18), the attested demonstrative sense of δικαιόω (Matt 11:19), and Gen 22 fulfilling Gen 15:6's prior reckoning (v. 23).",
+    "citation": "PHIL.SC.012 verdict 3, R.CR.JAS2.DEMONSTRATIVE_FAITH_COMPLEMENT, SRC.NT.CR.JAS.2.14-26",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον",
+      "senseId": "R.CR.JAS2.SYNERGISTIC_FINAL_JUSTIFICATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly reflects the unvarnished phrasing ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον (v. 24) and the cooperation verb συνήργει (v. 22); harmonizing it with Rom 3:28 and 4:5 requires distinguishing initial standing from final eschatological vindication.",
+    "citation": "PHIL.SC.012 verdict 4, R.CR.JAS2.SYNERGISTIC_FINAL_JUSTIFICATION, SRC.NT.CR.JAS.2.14-26",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Because early Greek manuscripts lack quotation marks, closing the interlocutor's speech at v. 18a (NA28), v. 18b, or v. 19 remains an active exegetical debate; extending it through v. 18b-19 requires recasting ἀλλ᾽ ἐρεῖ τις as introducing an ally or complex diatribe voice rather than a straightforward objector.",
+    "citation": "PHIL.SC.012 verdict 5, PHIL.SC.012.local.5, SRC.NT.CR.JAS.2.14-26, SRC.OT.TH.GEN.15.1-6, SRC.NT.PAUL.ROM.3.21-26, SRC.HIS.SINAITICUS.VATICANUS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον",
+      "senseId": "PHIL.SC.012.local.5"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Because early Greek manuscripts lack quotation marks, closing the interlocutor's speech at v. 18a (NA28), v. 18b, or v. 19 remains an active exegetical debate; extending it through v. 18b-19 requires recasting ἀλλ᾽ ἐρεῖ τις as introducing an ally or complex diatribe voice rather than a straightforward objector.",
+    "citation": "PHIL.SC.012 verdict 5, PHIL.SC.012.local.5, SRC.NT.CR.JAS.2.14-26, SRC.OT.TH.GEN.15.1-6, SRC.NT.PAUL.ROM.3.21-26, SRC.HIS.SINAITICUS.VATICANUS",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (א), Alexandrinus (A), Vaticanus (B), and Ephraemi (C*) agree on χωρὶς τῶν ἔργων (‘apart from works’) in v. 18 over against the later Majority reading ἐκ τῶν ἔργων, and omit τοίνυν in v. 24. At v. 19 א and A read εἷς ἐστιν ὁ θεός while B reads εἷς ὁ θεός ἐστιν, both echoing the Greek Shema (Deut 6:4 LXX) to expose purely verbal monotheism. In Second-Temple Jewish exegesis, 1 Macc 2:52 and Jubilees 17:15-18:16 already linked Gen 15:6 directly to the testing of Abraham in Gen 22 as unified proof of covenantal faithfulness, showing that James draws on an established Jewish reception of Abraham rather than lexically negating Paul's polemic against boundary-marking ἔργα νόμου."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "ἀδελφός"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "אַחַר"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. James 2:14 denies that genuine living faith saves or demands Mosaic ἔργα νόμου to purchase covenant entry",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Ruled Out\nJames 2:14 denies that genuine living faith saves or demands Mosaic ἔργα νόμου to purchase covenant entry\nAnaphoric ἡ πίστις refers specifically to a bare verbal claim lacking works (λέγῃ τις ἔχειν … ἔργα δὲ μὴ ἔχῃ), and James never writes ἔργα νόμου, defining ἔργα concretely through mercy to needy siblings, Abraham's fidelity, and Rahab's hospitality."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of James 2:14 denies that genuine living faith saves or demands Mosaic ἔργα νόμου to purchase covenant entry",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Ruled Out\nJames 2:14 denies that genuine living faith saves or demands Mosaic ἔργα νόμου to purchase covenant entry\nAnaphoric ἡ πίστις refers specifically to a bare verbal claim lacking works (λέγῃ τις ἔχειν … ἔργα δὲ μὴ ἔχῃ), and James never writes ἔργα νόμου, defining ἔργα concretely through mercy to needy siblings, Abraham's fidelity, and Rahab's hospitality."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. James 2:14-26 allows bare intellectual orthodoxy without embodied mercy to suffice for salvation",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Ruled Out\nJames 2:14-26 allows bare intellectual orthodoxy without embodied mercy to suffice for salvation\nThe μή-question in v. 14 expects a flat denial, v. 17 pronounces workless faith νεκρά … καθ᾽ ἑαυτήν, v. 19 likens bare creedal assent to shuddering demons, and v. 24 explicitly rejects ἐκ πίστεως μόνον."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of James 2:14-26 allows bare intellectual orthodoxy without embodied mercy to suffice for salvation",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Ruled Out\nJames 2:14-26 allows bare intellectual orthodoxy without embodied mercy to suffice for salvation\nThe μή-question in v. 14 expects a flat denial, v. 17 pronounces workless faith νεκρά … καθ᾽ ἑαυτήν, v. 19 likens bare creedal assent to shuddering demons, and v. 24 explicitly rejects ἐκ πίστεως μόνον."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Evidential-vindication reading: embodied works demonstrate and vindicate living faith, complementing Paul",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Admissible\nEvidential-vindication reading: embodied works demonstrate and vindicate living faith, complementing Paul\nDirectly supported by anaphoric ἡ πίστις (v. 14), the δεῖξον / δείξω evidential frame (v. 18), the attested demonstrative sense of δικαιόω (Matt 11:19), and Gen 22 fulfilling Gen 15:6's prior reckoning (v. 23)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Evidential-vindication reading: embodied works demonstrate and vindicate living faith, complementing Paul",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Admissible\nEvidential-vindication reading: embodied works demonstrate and vindicate living faith, complementing Paul\nDirectly supported by anaphoric ἡ πίστις (v. 14), the δεῖξον / δείξω evidential frame (v. 18), the attested demonstrative sense of δικαιόω (Matt 11:19), and Gen 22 fulfilling Gen 15:6's prior reckoning (v. 23)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Synergistic reading: enacted mercy and faithful deeds genuinely cooperate with faith in final justification",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Admissible\nSynergistic reading: enacted mercy and faithful deeds genuinely cooperate with faith in final justification\nDirectly reflects the unvarnished phrasing ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον (v. 24) and the cooperation verb συνήργει (v. 22); harmonizing it with Rom 3:28 and 4:5 requires distinguishing initial standing from final eschatological vindication."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Synergistic reading: enacted mercy and faithful deeds genuinely cooperate with faith in final justification",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Admissible\nSynergistic reading: enacted mercy and faithful deeds genuinely cooperate with faith in final justification\nDirectly reflects the unvarnished phrasing ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον (v. 24) and the cooperation verb συνήργει (v. 22); harmonizing it with Rom 3:28 and 4:5 requires distinguishing initial standing from final eschatological vindication."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. Rival speaker boundaries in James 2:18-19 (extending the interlocutor's speech through v. 18b or v. 19 rather than stopping after ἔργα ἔχω)",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Constrained\nRival speaker boundaries in James 2:18-19 (extending the interlocutor's speech through v. 18b or v. 19 rather than stopping after ἔργα ἔχω)\nBecause early Greek manuscripts lack quotation marks, closing the interlocutor's speech at v. 18a (NA28), v. 18b, or v. 19 remains an active exegetical debate; extending it through v. 18b-19 requires recasting ἀλλ᾽ ἐρεῖ τις as introducing an ally or complex diatribe voice rather than a straightforward objector."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. Rival speaker boundaries in James 2:18-19 (extending the interlocutor's speech through v. 18b or v. 19 rather than stopping after ἔργα ἔχω)",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον\nLinguistically Constrained\nRival speaker boundaries in James 2:18-19 (extending the interlocutor's speech through v. 18b or v. 19 rather than stopping after ἔργα ἔχω)\nBecause early Greek manuscripts lack quotation marks, closing the interlocutor's speech at v. 18a (NA28), v. 18b, or v. 19 remains an active exegetical debate; extending it through v. 18b-19 requires recasting ἀλλ᾽ ἐρεῖ τις as introducing an ally or complex diatribe voice rather than a straightforward objector."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.012",
+    "hingeOrDomain": "Anaphoric faith, demonstrative vindication, and canonical synthesis with Paul",
+    "title": "James 2:14-26: anaphoric hē pistis and demonstrative dikaioutai versus Pauline erga nomou",
+    "sourceIds": [
+     "SRC.NT.CR.JAS.2.14-26",
+     "SRC.OT.TH.GEN.15.1-6",
+     "SRC.NT.PAUL.ROM.3.21-26",
+     "SRC.HIS.SINAITICUS.VATICANUS"
+    ],
+    "language": "Greek",
+    "originalPhrase": "μὴ δύναται ἡ πίστις σῶσαι αὐτόν; … ἐκ τῶν ἔργων μου τὴν πίστιν … ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον",
+    "transliteration": "mē dynatai hē pistis sōsai auton? … ek tōn ergōn mou tēn pistin … horate hoti ex ergōn dikaioutai anthrōpos kai ouk ek pisteōs monon",
+    "morphologicalAndSyntacticAnalysis": "Three Greek syntactic markers define James 2:14-26. First, in v. 14 ἐὰν πίστιν λέγῃ τις ἔχειν ἔργα δὲ μὴ ἔχῃ uses λέγῃ (‘if someone claims to have faith’) for an unverified verbal profession; the following question μὴ δύναται ἡ πίστις σῶσαι αὐτόν employs μή (expecting a negative answer) and the anaphoric definite article ἡ before πίστις (‘that [bare, workless] faith’), targeting the workless claim just described rather than saving trust as such. Second, v. 18 introduces a diatribe interlocutor (ἀλλ᾽ ἐρεῖ τις· σὺ πίστιν ἔχεις κἀγὼ ἔργα ἔχω. δεῖξόν μοι τὴν πίστιν σου χωρὶς τῶν ἔργων, κἀγώ σοι δείξω ἐκ τῶν ἔργων μου τὴν πίστιν) whose speaker boundaries are genuinely contested because ancient uncials omit quotation marks: scholars divide between (a) ending the objector's speech after ἔργα ἔχω (NA28 punctuation, treating σὺ / κἀγώ as 'one has faith, another has works', after which James issues the evidential challenge δεῖξόν μοι / δείξω), (b) extending the interlocutor's quotation through the end of v. 18 (or through v. 19, casting the speaker as a sympathetic ally or challenging interlocutor before James resumes at v. 19 or v. 20), and (c) treating σὺ ... κἀγώ as an ironic role-reversal. Across every boundary choice, vv. 18-23 frame the argument evidentially via δείκνυμι, the demons' bare propositional orthodoxy (πιστεύουσιν καὶ φρίσσουσιν, v. 19), and Abraham's offering of Isaac in Gen 22, which completed (ἐτελειώθη, v. 22) his faith and fulfilled (ἐπληρώθη, v. 23) Gen 15:6's earlier verdict. Third, in v. 24 James writes ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον, never using Paul's phrase ἔργα νόμου (Rom 3:28; Gal 2:16). James's ἔργα are concrete mercy to naked and hungry siblings (vv. 15-16), Abraham's obedience, and Rahab's welcome, while δικαιόω spans both forensic acquittal and demonstrative vindication (‘is shown to be righteous’, cf. Matt 11:19; Luke 7:35).",
+    "secondTempleAndManuscriptEvidence": "Codex Sinaiticus (א), Alexandrinus (A), Vaticanus (B), and Ephraemi (C*) agree on χωρὶς τῶν ἔργων (‘apart from works’) in v. 18 over against the later Majority reading ἐκ τῶν ἔργων, and omit τοίνυν in v. 24. At v. 19 א and A read εἷς ἐστιν ὁ θεός while B reads εἷς ὁ θεός ἐστιν, both echoing the Greek Shema (Deut 6:4 LXX) to expose purely verbal monotheism. In Second-Temple Jewish exegesis, 1 Macc 2:52 and Jubilees 17:15-18:16 already linked Gen 15:6 directly to the testing of Abraham in Gen 22 as unified proof of covenantal faithfulness, showing that James draws on an established Jewish reception of Abraham rather than lexically negating Paul's polemic against boundary-marking ἔργα νόμου.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.SC012.R1",
+      "readingLabel": "James 2:14 denies that genuine living faith saves or demands Mosaic ἔργα νόμου to purchase covenant entry",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Anaphoric ἡ πίστις refers specifically to a bare verbal claim lacking works (λέγῃ τις ἔχειν … ἔργα δὲ μὴ ἔχῃ), and James never writes ἔργα νόμου, defining ἔργα concretely through mercy to needy siblings, Abraham's fidelity, and Rahab's hospitality."
+     },
+     {
+      "readingId": "R.PHIL.SC012.R2",
+      "readingLabel": "James 2:14-26 allows bare intellectual orthodoxy without embodied mercy to suffice for salvation",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The μή-question in v. 14 expects a flat denial, v. 17 pronounces workless faith νεκρά … καθ᾽ ἑαυτήν, v. 19 likens bare creedal assent to shuddering demons, and v. 24 explicitly rejects ἐκ πίστεως μόνον."
+     },
+     {
+      "readingId": "R.CR.JAS2.DEMONSTRATIVE_FAITH_COMPLEMENT",
+      "readingLabel": "Evidential-vindication reading: embodied works demonstrate and vindicate living faith, complementing Paul",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly supported by anaphoric ἡ πίστις (v. 14), the δεῖξον / δείξω evidential frame (v. 18), the attested demonstrative sense of δικαιόω (Matt 11:19), and Gen 22 fulfilling Gen 15:6's prior reckoning (v. 23)."
+     },
+     {
+      "readingId": "R.CR.JAS2.SYNERGISTIC_FINAL_JUSTIFICATION",
+      "readingLabel": "Synergistic reading: enacted mercy and faithful deeds genuinely cooperate with faith in final justification",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly reflects the unvarnished phrasing ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον (v. 24) and the cooperation verb συνήργει (v. 22); harmonizing it with Rom 3:28 and 4:5 requires distinguishing initial standing from final eschatological vindication."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Rival speaker boundaries in James 2:18-19 (extending the interlocutor's speech through v. 18b or v. 19 rather than stopping after ἔργα ἔχω)",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Because early Greek manuscripts lack quotation marks, closing the interlocutor's speech at v. 18a (NA28), v. 18b, or v. 19 remains an active exegetical debate; extending it through v. 18b-19 requires recasting ἀλλ᾽ ἐρεῖ τις as introducing an ally or complex diatribe voice rather than a straightforward objector."
+     }
+    ],
+    "frictionResolutionSummary": "James 2:14-26 rules out dead verbal assent without contradicting gift-grounded standing, while leaving open whether works demonstrate existing righteousness or cooperate in final vindication. In the formal recipient model, receiving the composite gift in Christ updates forensic standing (righteousStanding = true) and strictly advances renewed active capacity (renewedPowers) together while keeping historical responsibility and restitution coordinates intact.",
+    "formalWitnessTheorem": "DDF.ChristologyAndGrace.standing_and_growth",
+    "witnessModuleName": "DDF.ChristologyAndGrace",
+    "witnessTypeSignature": "∀ (s : DDF.ChristologyAndGrace.Recipient), have r := DDF.ChristologyAndGrace.receiveInChrist s; And (Eq r.pardoned Bool.true) (And (Eq r.righteousStanding Bool.true) (And (Eq r.inBody Bool.true) (And (Eq r.adopted Bool.true) (And (Eq r.resurrectionPledged Bool.true) (And (instLTNat.lt s.renewedPowers r.renewedPowers) (And (Eq r.committedWrong s.committedWrong) (Eq r.restitutionDue s.restitutionDue)))))))",
+    "witnessAxiomProfile": "pure"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.CR.JAS.2.14-26",
+     "kind": "Scripture",
+     "title": "James 2:14-26: Faith Without Embodied Works Is Dead and Cannot Save",
+     "sourceDigest": "39ad7bc9ddb7aafc5b283c0f95709d8f727776ce922287e907e7349c409dbb22",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02) / Codex Ephraemi (04)",
+       "variantNote": "In v. 18, NA28 prints χωρὶς τῶν ἔργων ('apart from works', 01, 02, 03, 04*) over Majority ἐκ τῶν ἔργων; in v. 19, NA28 follows 01 and 02 (εἷς ἐστιν ὁ θεός) alongside 03 (εἷς ὁ θεός ἐστιν); v. 24 omits τοίνυν (01, 02, 03, 04).",
+       "stability": "High textual stability; major interpretive crux when compared with Paul's letters"
+      }
+     ],
+     "blocks": "grc/20-james.tlr|JAS 2:14-26",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.TH.GEN.15.1-6",
+     "kind": "Scripture",
+     "title": "Abram trusts the promise",
+     "sourceDigest": "d1be517081cb94d99b1f56fa6a177775e4f35b556c0b9d0850e77a2b7dd3c1ae",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Primary locus: Genesis 15:6. The Hebrew excerpts follow Genesis 15:6. The second Hebrew verb is active. Its subject is implicit and the recipient is marked by lō.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      },
+      {
+       "editionOrManuscript": "Septuagint (Old Greek), Genesis 15:6",
+       "variantNote": "The reckoning clause uses a passive verb with a recipient in the dative.",
+       "stability": "The Greek leaves the agent of the reckoning unexpressed."
+      }
+     ],
+     "blocks": "hbo/01-Gen.tlr|GEN 15:1-6",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.PAUL.ROM.3.21-26",
+     "kind": "Scripture",
+     "title": "God's righteousness and the genitive of faith",
+     "sourceDigest": "1be949260649537772385a28953fdb68bab40297736474b1e6db6e1719d4c640",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Quoted from 3:22, 3:24. The genitives in v. 22 leave the relation between Christ and faith open. The following substantival participle expressly identifies the believers.",
+       "stability": "NA28 main text"
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 3:21-26",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.SC012.R1",
+     "sourceId": "SRC.NT.CR.JAS.2.14-26",
+     "label": "James 2:14 denies that genuine living faith saves or demands Mosaic ἔργα νόμου to purchase covenant entry",
+     "originalBasis": "Anaphoric ἡ πίστις refers specifically to a bare verbal claim lacking works (λέγῃ τις ἔχειν … ἔργα δὲ μὴ ἔχῃ), and James never writes ἔργα νόμου, defining ἔργα concretely through mercy to needy siblings, Abraham's fidelity, and Rahab's hospitality.",
+     "formalParameterTag": "philology.ruled_out.sc012.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.SC012.R2",
+     "sourceId": "SRC.NT.CR.JAS.2.14-26",
+     "label": "James 2:14-26 allows bare verbal assent without embodied mercy to suffice for salvation",
+     "originalBasis": "The μή-question in v. 14 expects a flat denial, v. 17 pronounces workless faith νεκρά … καθ᾽ ἑαυτήν, v. 19 likens bare creedal assent to shuddering demons, and v. 24 explicitly rejects ἐκ πίστεως μόνον.",
+     "formalParameterTag": "philology.ruled_out.sc012.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.JAS2.DEMONSTRATIVE_FAITH_COMPLEMENT",
+     "sourceId": "SRC.NT.CR.JAS.2.14-26",
+     "label": "Evidential-vindication reading: works vindicate genuine living faith versus dead verbal assent, harmonizing with Paul",
+     "originalBasis": "Anaphoric ἡ πίστις ('that bare profession', v. 14) and demon-belief parallel (v. 19) define δικαιοῦται as showing faith to be genuine",
+     "formalParameterTag": "soteriology.faith.jas2_demonstrative_vindication_complement",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.JAS2.SYNERGISTIC_FINAL_JUSTIFICATION",
+     "sourceId": "SRC.NT.CR.JAS.2.14-26",
+     "label": "Synergistic reading: enacted mercy and faithful deeds genuinely cooperate with faith in final justification",
+     "originalBasis": "Explicit denial ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον (v. 24) joined to Abraham's faith perfected by works (v. 22)",
+     "formalParameterTag": "soteriology.faith.jas2_synergistic_final_justification",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "801f55af6e0193bb92d56c39b10deed13afd8a747b9f58e28dc20bd53562d8d1"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of James 2:14 denies that genuine living faith saves or demands Mosaic ἔργα νόμου to purchase covenant entry",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "801f55af6e0193bb92d56c39b10deed13afd8a747b9f58e28dc20bd53562d8d1"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of James 2:14-26 allows bare intellectual orthodoxy without embodied mercy to suffice for salvation",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "801f55af6e0193bb92d56c39b10deed13afd8a747b9f58e28dc20bd53562d8d1"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Evidential-vindication reading: embodied works demonstrate and vindicate living faith, complementing Paul",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "801f55af6e0193bb92d56c39b10deed13afd8a747b9f58e28dc20bd53562d8d1"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Synergistic reading: enacted mercy and faithful deeds genuinely cooperate with faith in final justification",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "801f55af6e0193bb92d56c39b10deed13afd8a747b9f58e28dc20bd53562d8d1"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. Rival speaker boundaries in James 2:18-19 (extending the interlocutor's speech through v. 18b or v. 19 rather than stopping after ἔργα ἔχω)",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "801f55af6e0193bb92d56c39b10deed13afd8a747b9f58e28dc20bd53562d8d1"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "801f55af6e0193bb92d56c39b10deed13afd8a747b9f58e28dc20bd53562d8d1"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "801f55af6e0193bb92d56c39b10deed13afd8a747b9f58e28dc20bd53562d8d1"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "801f55af6e0193bb92d56c39b10deed13afd8a747b9f58e28dc20bd53562d8d1"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "801f55af6e0193bb92d56c39b10deed13afd8a747b9f58e28dc20bd53562d8d1"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "801f55af6e0193bb92d56c39b10deed13afd8a747b9f58e28dc20bd53562d8d1"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "801f55af6e0193bb92d56c39b10deed13afd8a747b9f58e28dc20bd53562d8d1"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "801f55af6e0193bb92d56c39b10deed13afd8a747b9f58e28dc20bd53562d8d1"
+  }
+ ]
+}

@@ -1,0 +1,590 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.027",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.027",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "c19a7797f3158490ca478f9069e5eb6c59fc69eb8d71f0b74adff532164ec9a6"
+    },
+    "text": "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד",
+    "status": "extant",
+    "editionRef": "PHIL.SC.027 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.027",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "293ab07f607436804e704dd1938d0c42988b10c62fad150ea5876499a5647795"
+    },
+    "text": "Both Samuel passages exhibit landmark textual variants shared between Qumran scroll 4QSamᵃ (4Q51) and Old Greek (1-2 Reigns). At 1 Sam 2:22, both 4QSamᵃ and Codex Vaticanus omit the clause reporting sexual misconduct with women serving at the tent entrance (which stands in MT and Lucianic Greek), whereas all witnesses preserve both the forcible seizure of offerings (2:12-17) and the judicial-death clause of 2:25. Conversely, at 2 Sam 13:21, both 4QSamᵃ and Old Greek preserve an explicit explanatory clause absent from MT (likely lost in MT by homoioteleuton or scribal omission): ‘but he did not grieve the spirit of Amnon his son, because he loved him, since he was his firstborn’, directly diagnosing royal paternal favoritism as the root of David's failure to prosecute.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.027 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "1SA 2:12",
+     "startToken": "090020120011",
+     "endToken": "090020120011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE2.1SAM.2.12-17.22-25, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S0B1",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "1SA 2:22",
+     "startToken": "090020220011",
+     "endToken": "090020220011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE2.1SAM.2.12-17.22-25, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "2SA 13:1",
+     "startToken": "100130010011",
+     "endToken": "100130010011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE2.2SAM.13.1-22, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.LENINGRADENSIS",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "28b3e7d8ab13a4d389bba70810aaa5af48656ba904554cb1deb8353d02d2965b"
+    },
+    "text": "Leningrad Codex, the pointed opening of Genesis",
+    "status": "extant",
+    "editionRef": "SRC.HISX.LENINGRADENSIS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.027",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "0dd4cb9c81c3cda6e9fe88c81228bbec825b98e31cb782d41d98e13ad441a186"
+    },
+    "text": "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד\nLinguistically Admissible\nPersistent sanctuary wrongdoing brings a settled sentence on Eli's house\nSustained by the documented pattern of coercive offering extortion (vv. 12-17, in all witnesses) and MT 2:22's sexual exploitation preceding v. 25's settled sentence (כִּי־חָפֵץ יְהוָה לַהֲמִיתָם), while noting honestly the omission at 2:22 in 4QSamᵃ/B and the agency tension of causal כִּי.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.027 verdict 1, R.SE2.1SAM.2.12-17.22-25.CLERICAL_ABUSE_JUDICIAL_SENTENCE, SRC.SE2.1SAM.2.12-17.22-25"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.027",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "13b9deb7bd8eb704fd83fab120680a6d214c10200222abdcbe8c4ecf0db0a894"
+    },
+    "text": "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד\nLinguistically Admissible\nTamar names the assault an outrage in Israel while David fails to punish his son\nDirectly sustained by Tamar's explicit naming of Piel violation (עָנָה) as נְבָלָה (13:12), her public mourning (13:19-20), David's anger without action in MT 13:21, and the explicit favoritism explanation preserved in 4QSamᵃ and Old Greek 13:21.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.027 verdict 2, R.SE2.2SAM.13.1-22.VICTIM_WITNESS_AND_ROYAL_NEGLECT, SRC.SE2.2SAM.13.1-22"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.027",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "575a59b54c32387de407357d49627c5b91b6eced406582f423215f8212b7d8c6"
+    },
+    "text": "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד\nLinguistically Constrained\nReading 1 Samuel 2:25's causal כִּי clause as excusing Eli's lack of institutional restraint or erasing his sons' prior guilt\nHophni and Phinehas practice sustained coercion throughout 2:12-17 prior to 2:25, and 1 Sam 3:13 explicitly faults Eli for knowing his sons' abuse without restraining them (וְלֹא כִהָה בָם).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.027 verdict 3, PHIL.SC.027.local.3, SRC.SE2.1SAM.2.12-17.22-25, SRC.SE2.2SAM.13.1-22, SRC.HISX.LENINGRADENSIS"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד",
+      "senseId": "R.SE2.1SAM.2.12-17.22-25.CLERICAL_ABUSE_JUDICIAL_SENTENCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Sustained by the documented pattern of coercive offering extortion (vv. 12-17, in all witnesses) and MT 2:22's sexual exploitation preceding v. 25's settled sentence (כִּי־חָפֵץ יְהוָה לַהֲמִיתָם), while noting honestly the omission at 2:22 in 4QSamᵃ/B and the agency tension of causal כִּי.",
+    "citation": "PHIL.SC.027 verdict 1, R.SE2.1SAM.2.12-17.22-25.CLERICAL_ABUSE_JUDICIAL_SENTENCE, SRC.SE2.1SAM.2.12-17.22-25",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד",
+      "senseId": "R.SE2.2SAM.13.1-22.VICTIM_WITNESS_AND_ROYAL_NEGLECT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by Tamar's explicit naming of Piel violation (עָנָה) as נְבָלָה (13:12), her public mourning (13:19-20), David's anger without action in MT 13:21, and the explicit favoritism explanation preserved in 4QSamᵃ and Old Greek 13:21.",
+    "citation": "PHIL.SC.027 verdict 2, R.SE2.2SAM.13.1-22.VICTIM_WITNESS_AND_ROYAL_NEGLECT, SRC.SE2.2SAM.13.1-22",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Hophni and Phinehas practice sustained coercion throughout 2:12-17 prior to 2:25, and 1 Sam 3:13 explicitly faults Eli for knowing his sons' abuse without restraining them (וְלֹא כִהָה בָם).",
+    "citation": "PHIL.SC.027 verdict 3, PHIL.SC.027.local.3, SRC.SE2.1SAM.2.12-17.22-25, SRC.SE2.2SAM.13.1-22, SRC.HISX.LENINGRADENSIS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד",
+      "senseId": "PHIL.SC.027.local.3"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Hophni and Phinehas practice sustained coercion throughout 2:12-17 prior to 2:25, and 1 Sam 3:13 explicitly faults Eli for knowing his sons' abuse without restraining them (וְלֹא כִהָה בָם).",
+    "citation": "PHIL.SC.027 verdict 3, PHIL.SC.027.local.3, SRC.SE2.1SAM.2.12-17.22-25, SRC.SE2.2SAM.13.1-22, SRC.HISX.LENINGRADENSIS",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Both Samuel passages exhibit landmark textual variants shared between Qumran scroll 4QSamᵃ (4Q51) and Old Greek (1-2 Reigns). At 1 Sam 2:22, both 4QSamᵃ and Codex Vaticanus omit the clause reporting sexual misconduct with women serving at the tent entrance (which stands in MT and Lucianic Greek), whereas all witnesses preserve both the forcible seizure of offerings (2:12-17) and the judicial-death clause of 2:25. Conversely, at 2 Sam 13:21, both 4QSamᵃ and Old Greek preserve an explicit explanatory clause absent from MT (likely lost in MT by homoioteleuton or scribal omission): ‘but he did not grieve the spirit of Amnon his son, because he loved him, since he was his firstborn’, directly diagnosing royal paternal favoritism as the root of David's failure to prosecute."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S0B1",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Leningrad Codex, the pointed opening of Genesis"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Persistent sanctuary wrongdoing brings a settled sentence on Eli's house",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד\nLinguistically Admissible\nPersistent sanctuary wrongdoing brings a settled sentence on Eli's house\nSustained by the documented pattern of coercive offering extortion (vv. 12-17, in all witnesses) and MT 2:22's sexual exploitation preceding v. 25's settled sentence (כִּי־חָפֵץ יְהוָה לַהֲמִיתָם), while noting honestly the omission at 2:22 in 4QSamᵃ/B and the agency tension of causal כִּי."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Persistent sanctuary wrongdoing brings a settled sentence on Eli's house",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד\nLinguistically Admissible\nPersistent sanctuary wrongdoing brings a settled sentence on Eli's house\nSustained by the documented pattern of coercive offering extortion (vv. 12-17, in all witnesses) and MT 2:22's sexual exploitation preceding v. 25's settled sentence (כִּי־חָפֵץ יְהוָה לַהֲמִיתָם), while noting honestly the omission at 2:22 in 4QSamᵃ/B and the agency tension of causal כִּי."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Tamar names the assault an outrage in Israel while David fails to punish his son",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד\nLinguistically Admissible\nTamar names the assault an outrage in Israel while David fails to punish his son\nDirectly sustained by Tamar's explicit naming of Piel violation (עָנָה) as נְבָלָה (13:12), her public mourning (13:19-20), David's anger without action in MT 13:21, and the explicit favoritism explanation preserved in 4QSamᵃ and Old Greek 13:21."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Tamar names the assault an outrage in Israel while David fails to punish his son",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד\nLinguistically Admissible\nTamar names the assault an outrage in Israel while David fails to punish his son\nDirectly sustained by Tamar's explicit naming of Piel violation (עָנָה) as נְבָלָה (13:12), her public mourning (13:19-20), David's anger without action in MT 13:21, and the explicit favoritism explanation preserved in 4QSamᵃ and Old Greek 13:21."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. Reading 1 Samuel 2:25's causal כִּי clause as excusing Eli's lack of institutional restraint or erasing his sons' prior guilt",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד\nLinguistically Constrained\nReading 1 Samuel 2:25's causal כִּי clause as excusing Eli's lack of institutional restraint or erasing his sons' prior guilt\nHophni and Phinehas practice sustained coercion throughout 2:12-17 prior to 2:25, and 1 Sam 3:13 explicitly faults Eli for knowing his sons' abuse without restraining them (וְלֹא כִהָה בָם)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. Reading 1 Samuel 2:25's causal כִּי clause as excusing Eli's lack of institutional restraint or erasing his sons' prior guilt",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד\nLinguistically Constrained\nReading 1 Samuel 2:25's causal כִּי clause as excusing Eli's lack of institutional restraint or erasing his sons' prior guilt\nHophni and Phinehas practice sustained coercion throughout 2:12-17 prior to 2:25, and 1 Sam 3:13 explicitly faults Eli for knowing his sons' abuse without restraining them (וְלֹא כִהָה בָם)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.027",
+    "hingeOrDomain": "Sanctuary clerical abuse, public victim witness, paternal neglect, and Samuel textual witnesses",
+    "title": "1 Samuel 2:12-17, 22-25 and 2 Samuel 13:1-22: Shiloh sanctuary abuse, Tamar's protest (nəbālāh), and 4QSamᵃ / Old Greek variants",
+    "sourceIds": [
+     "SRC.SE2.1SAM.2.12-17.22-25",
+     "SRC.SE2.2SAM.13.1-22",
+     "SRC.HISX.LENINGRADENSIS"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה … וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם / אַל־תְּעַנֵּנִי כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֶׂה אֶת־הַנְּבָלָה הַזֹּאת … וַיִּחַר לוֹ מְאֹד",
+    "transliteration": "kī niʾăṣū hāʾănāšīm ʾēt minḥat YHWH … wəlōʾ yišməʿū ləqōl ʾăbīhem kī-ḥāpēṣ YHWH lahămītām / ʾal-təʿannēnī kī lōʾ-yēʿāśeh kēn bəyiśrāʾēl ʾal-taʿăśeh ʾet-hannəbālāh hazzōʾt … wayyiḥar lō məʾōd",
+    "morphologicalAndSyntacticAnalysis": "Two narratives in Samuel document unchecked predation by sons of officeholders alongside weak paternal oversight. In 1 Sam 2:12-17 Hophni and Phinehas are called בְּנֵי בְלִיָּעַל (‘sons of worthlessness’) who extort raw sacrificial meat by threat of force (v. 16), summarized by Piel perfect נִאֲצוּ (‘they treated YHWH's offering with contempt’, v. 17). MT 2:22 adds וְאֵת אֲשֶׁר־יִשְׁכְּבוּן אֶת־הַנָּשִׁים הַצֹּבְאוֹת פֶּתַח אֹהֶל מוֹעֵד (‘and how they lay with the women serving at the entrance of the tent of meeting’). In 2:25 their refusal to heed Eli's verbal rebuke is followed by the causal clause כִּי־חָפֵץ יְהוָה לַהֲמִיתָם (‘for YHWH willed/determined to put them to death’), which syntactically raises a genuine hardening-agency tension while standing directly after prolonged, defiant sanctuary abuse. In 2 Sam 13:1-22 Tamar uses Piel עָנָה (אַל־תְּעַנֵּנִי, ‘do not violate/force me’, v. 12; fulfilled in v. 14 וַיְעַנֶּהָ) and brands the act הַנְּבָלָה הַזֹּאת (‘this outrage’, not done in Israel), publicly refusing Absalom's silencing counsel by tearing her sleeved robe, putting ashes on her head, and crying out aloud (v. 19) before remaining שֹׁמֵמָה (‘desolate’, v. 20). MT 13:21 records only that King David heard everything and became very angry (וַיִּחַר לוֹ מְאֹד), taking zero judicial action.",
+    "secondTempleAndManuscriptEvidence": "Both Samuel passages exhibit landmark textual variants shared between Qumran scroll 4QSamᵃ (4Q51) and Old Greek (1-2 Reigns). At 1 Sam 2:22, both 4QSamᵃ and Codex Vaticanus omit the clause reporting sexual misconduct with women serving at the tent entrance (which stands in MT and Lucianic Greek), whereas all witnesses preserve both the forcible seizure of offerings (2:12-17) and the judicial-death clause of 2:25. Conversely, at 2 Sam 13:21, both 4QSamᵃ and Old Greek preserve an explicit explanatory clause absent from MT (likely lost in MT by homoioteleuton or scribal omission): ‘but he did not grieve the spirit of Amnon his son, because he loved him, since he was his firstborn’, directly diagnosing royal paternal favoritism as the root of David's failure to prosecute.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SE2.1SAM.2.12-17.22-25.CLERICAL_ABUSE_JUDICIAL_SENTENCE",
+      "readingLabel": "Persistent sanctuary wrongdoing brings a settled sentence on Eli's house",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Sustained by the documented pattern of coercive offering extortion (vv. 12-17, in all witnesses) and MT 2:22's sexual exploitation preceding v. 25's settled sentence (כִּי־חָפֵץ יְהוָה לַהֲמִיתָם), while noting honestly the omission at 2:22 in 4QSamᵃ/B and the agency tension of causal כִּי."
+     },
+     {
+      "readingId": "R.SE2.2SAM.13.1-22.VICTIM_WITNESS_AND_ROYAL_NEGLECT",
+      "readingLabel": "Tamar names the assault an outrage in Israel while David fails to punish his son",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by Tamar's explicit naming of Piel violation (עָנָה) as נְבָלָה (13:12), her public mourning (13:19-20), David's anger without action in MT 13:21, and the explicit favoritism explanation preserved in 4QSamᵃ and Old Greek 13:21."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Reading 1 Samuel 2:25's causal כִּי clause as excusing Eli's lack of institutional restraint or erasing his sons' prior guilt",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Hophni and Phinehas practice sustained coercion throughout 2:12-17 prior to 2:25, and 1 Sam 3:13 explicitly faults Eli for knowing his sons' abuse without restraining them (וְלֹא כִהָה בָם)."
+     }
+    ],
+    "frictionResolutionSummary": "1 Samuel 2 and 2 Samuel 13 document how internal family loyalty and unrestrained clerical or royal privilege shield perpetrators until catastrophe engulfs the entire house, with 4QSamᵃ and Old Greek sharpening the textual evidence on both episodes. In the formal entrusted-institution theorem, internal control over evidence, authority, or retaliation channels collapses independent accountability into self-policing.",
+    "formalWitnessTheorem": "DDF.Reality.InstitutionsPowerAndAccountability.EntrustedInstitution.control_collapses_accountability",
+    "witnessModuleName": "DDF.Reality.InstitutionsPowerAndAccountability",
+    "witnessTypeSignature": "∀ {A : Type u_1} {B : Type u_2} (g : DDF.Reality.InstitutionsPowerAndAccountability.EntrustedInstitution A B) (p : A) (b : B), Or (g.BudgetControl p b) (Or (g.EvidenceControl p b) (g.RetaliationChannel p b)) → And (g.SelfPolicing p b) (Not (g.IndependentAccountability p b))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.SE2.1SAM.2.12-17.22-25",
+     "kind": "Scripture",
+     "title": "The misconduct of Eli's sons at Shiloh",
+     "sourceDigest": "6db5d32d1ce579036711d4b72736b5286d618e54c104d806c9a01499c6d87a8b",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Hebrew excerpts follow 1 Samuel 2:12, 1 Samuel 2:17, 1 Samuel 2:22, 1 Samuel 2:25. MT describes Hophni and Phinehas taking sacrificial meat by force, lying with women serving at the tent entrance, and refusing to listen to Eli's rebuke.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      },
+      {
+       "editionOrManuscript": "Qumran (4QSam^a) and Septuagint (Old Greek, 1 Reigns 2:22, 2:25)",
+       "variantNote": "4QSam^a and Codex Vaticanus omit the clause about lying with women at the tent entrance in 2:22 (present in MT and Lucianic Greek), while MT and LXX both keep the causal clause in 2:25 ('for YHWH willed to put them to death').",
+       "stability": "Textual omission at 2:22 in 4QSam^a and Vaticanus; the sacrificial seizure and 2:25 stand in all witnesses."
+      }
+     ],
+     "blocks": "hbo/09-1Sa.tlr|1SA 2:12-17;hbo/09-1Sa.tlr|1SA 2:22-25",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE2.2SAM.13.1-22",
+     "kind": "Scripture",
+     "title": "Amnon's assault on Tamar and David's inaction",
+     "sourceDigest": "a7e04f5e44c3f7703e72969125d5faef00f7511d4314336a6eb7d36fdad8f143",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Hebrew excerpts follow 2 Samuel 13:12, 2 Samuel 13:14, 2 Samuel 13:21. Tamar protests aloud, tears her sleeved robe, puts ashes on her head, and cries out publicly, whereas David hears everything and becomes very angry without taking action.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      },
+      {
+       "editionOrManuscript": "Qumran (4QSam^a) and Septuagint (Old Greek, 2 Reigns 13:21)",
+       "variantNote": "Both 4QSam^a and Old Greek preserve an additional clause in 13:21 absent from MT: 'but he did not grieve the spirit of Amnon his son, because he loved him, since he was his firstborn'.",
+       "stability": "4QSam^a and LXX add an explicit explanation for David's inaction."
+      }
+     ],
+     "blocks": "hbo/10-2Sa.tlr|2SA 13:1-22",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HISX.LENINGRADENSIS",
+     "kind": "Historical",
+     "title": "Leningrad Codex, the pointed opening of Genesis",
+     "sourceDigest": "7ce6044b79582b841bf18e69f91d9bcb965b5afde711d517340efa7b8d794771",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SE2.1SAM.2.12-17.22-25.CLERICAL_ABUSE_JUDICIAL_SENTENCE",
+     "sourceId": "SRC.SE2.1SAM.2.12-17.22-25",
+     "label": "Persistent sanctuary wrongdoing brings a settled sentence on Eli's house",
+     "originalBasis": "Hophni and Phinehas take sacrificial meat by force, treat YHWH's offering with contempt (2:17), and in MT 2:22 lie with women serving at the tent entrance; reading kī-ḥāpēṣ YHWH lahămītām (2:25) as judicial finality links the sentence to their ongoing abuse.",
+     "formalParameterTag": "accountability.clericalAbuseBringsJudicialSentence",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SE2.2SAM.13.1-22.VICTIM_WITNESS_AND_ROYAL_NEGLECT",
+     "sourceId": "SRC.SE2.2SAM.13.1-22",
+     "label": "Tamar names the assault an outrage in Israel while David fails to punish his son",
+     "originalBasis": "Tamar calls the act nəbālāh (13:12) and mourns openly rather than staying silent, while David grows angry without acting (with 4QSam^a and LXX 13:21 adding that he would not grieve Amnon because he loved his firstborn), setting up Absalom's later killing of Amnon.",
+     "formalParameterTag": "justice.unprosecutedSexualViolenceDestroysHouse",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "68b186aa3563b8e203d32ce6576e2cb9152ebdf283238a46533ea2c762b5d64e"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Persistent sanctuary wrongdoing brings a settled sentence on Eli's house",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "68b186aa3563b8e203d32ce6576e2cb9152ebdf283238a46533ea2c762b5d64e"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Tamar names the assault an outrage in Israel while David fails to punish his son",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "68b186aa3563b8e203d32ce6576e2cb9152ebdf283238a46533ea2c762b5d64e"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. Reading 1 Samuel 2:25's causal כִּי clause as excusing Eli's lack of institutional restraint or erasing his sons' prior guilt",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "68b186aa3563b8e203d32ce6576e2cb9152ebdf283238a46533ea2c762b5d64e"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "68b186aa3563b8e203d32ce6576e2cb9152ebdf283238a46533ea2c762b5d64e"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "68b186aa3563b8e203d32ce6576e2cb9152ebdf283238a46533ea2c762b5d64e"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "68b186aa3563b8e203d32ce6576e2cb9152ebdf283238a46533ea2c762b5d64e"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "68b186aa3563b8e203d32ce6576e2cb9152ebdf283238a46533ea2c762b5d64e"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "68b186aa3563b8e203d32ce6576e2cb9152ebdf283238a46533ea2c762b5d64e"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "68b186aa3563b8e203d32ce6576e2cb9152ebdf283238a46533ea2c762b5d64e"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "68b186aa3563b8e203d32ce6576e2cb9152ebdf283238a46533ea2c762b5d64e"
+  }
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.012",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.012",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "7d0c4c09963ccae3a5ad3b378dd644ffc58528ee244c3d9d5332925e18596de0"
+    },
+    "text": "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ",
+    "status": "extant",
+    "editionRef": "PHIL.CG.012 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.012",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "4ffe2da2b505d1360728bad7de279d40d74ed8292392344dba35fb985b2de2e1"
+    },
+    "text": "P46, Sinaiticus (א), Alexandrinus (A), and Claromontanus (D, 06) solidly attest φέρων ('bearing/sustaining') in v. 3. In Codex Vaticanus (B, 03), the original first hand (B*) wrote φανερῶν ('manifesting'), a corrector changed it to the standard φέρων, and a later hand restored φανερῶν with the famous marginal rebuke ('Fool and knave, leave the old reading alone, do not alter it!'). Wisdom of Solomon 7:26 applies ἀπαύγασμα to personified Wisdom, and Philo uses χαρακτήρ and ὑπόστασις in Logos discussions (De Plantatione 18; De Aeternitate Mundi 88). Consequently, the same Greek period supplies genuine textual ground both for ontological Creator-sustainer identity (reinforced by Heb 1:10-12 applying Ps 102:25-27 to the Son) and for an appointed exalted heir reading anchored in ἔθηκεν (v. 2), δι᾽ οὗ (v. 2), and κεκληρονόμηκεν (v. 4).",
+    "status": "extant",
+    "editionRef": "PHIL.CG.012 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "HEB 1:1",
+     "startToken": "58001001001",
+     "endToken": "58001001001",
+     "sourceHash": "d8d13d85e8f914c3540d8d6574092c5dddf107b585fe5c08a4adb5db42e1203d"
+    },
+    "text": "πολυμερῶς",
+    "status": "extant",
+    "editionRef": "SRC.NT.HEB.1.1-4, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.012",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "126482917b5b942d34e3d10499f3ad3c982c471ca59624aad706546182253911"
+    },
+    "text": "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ\nLinguistically Admissible\nSon shares divine being as eternal radiance, exact imprint, and cosmic sustainer\nDirectly grounded in present participles ὤν and φέρων τὰ πάντα, exact-imprint noun χαρακτὴρ τῆς ὑποστάσεως, and the immediately following Psalm 102 Creator address in 1:10-12.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.012 verdict 1, R.ER.HEB1.ONTOLOGICAL_RADIANCE, SRC.NT.HEB.1.1-4"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.012",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "bfdfff21b1dd00313f0e007cffaeb1f6ccdcc9638da3499330cbda2d04459434"
+    },
+    "text": "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ\nLinguistically Admissible\nSon is appointed heir and instrumental Wisdom-agent enthroned above angels\nGenuinely sustained by aorist appointment ἔθηκεν κληρονόμον (v. 2), instrumental δι᾽ οὗ (v. 2), inherited name κεκληρονόμηκεν (v. 4), and Second Temple Wisdom parallels (Wis 7:26).",
+    "status": "extant",
+    "editionRef": "PHIL.CG.012 verdict 2, R.ER.HEB1.APPOINTED_EXALTED_HEIR, SRC.NT.HEB.1.1-4"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ",
+      "senseId": "R.ER.HEB1.ONTOLOGICAL_RADIANCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in present participles ὤν and φέρων τὰ πάντα, exact-imprint noun χαρακτὴρ τῆς ὑποστάσεως, and the immediately following Psalm 102 Creator address in 1:10-12.",
+    "citation": "PHIL.CG.012 verdict 1, R.ER.HEB1.ONTOLOGICAL_RADIANCE, SRC.NT.HEB.1.1-4",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ",
+      "senseId": "R.ER.HEB1.APPOINTED_EXALTED_HEIR"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Genuinely sustained by aorist appointment ἔθηκεν κληρονόμον (v. 2), instrumental δι᾽ οὗ (v. 2), inherited name κεκληρονόμηκεν (v. 4), and Second Temple Wisdom parallels (Wis 7:26).",
+    "citation": "PHIL.CG.012 verdict 2, R.ER.HEB1.APPOINTED_EXALTED_HEIR, SRC.NT.HEB.1.1-4",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "P46, Sinaiticus (א), Alexandrinus (A), and Claromontanus (D, 06) solidly attest φέρων ('bearing/sustaining') in v. 3. In Codex Vaticanus (B, 03), the original first hand (B*) wrote φανερῶν ('manifesting'), a corrector changed it to the standard φέρων, and a later hand restored φανερῶν with the famous marginal rebuke ('Fool and knave, leave the old reading alone, do not alter it!'). Wisdom of Solomon 7:26 applies ἀπαύγασμα to personified Wisdom, and Philo uses χαρακτήρ and ὑπόστασις in Logos discussions (De Plantatione 18; De Aeternitate Mundi 88). Consequently, the same Greek period supplies genuine textual ground both for ontological Creator-sustainer identity (reinforced by Heb 1:10-12 applying Ps 102:25-27 to the Son) and for an appointed exalted heir reading anchored in ἔθηκεν (v. 2), δι᾽ οὗ (v. 2), and κεκληρονόμηκεν (v. 4)."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "πολυμερῶς"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Son shares divine being as eternal radiance, exact imprint, and cosmic sustainer",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ\nLinguistically Admissible\nSon shares divine being as eternal radiance, exact imprint, and cosmic sustainer\nDirectly grounded in present participles ὤν and φέρων τὰ πάντα, exact-imprint noun χαρακτὴρ τῆς ὑποστάσεως, and the immediately following Psalm 102 Creator address in 1:10-12."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Son shares divine being as eternal radiance, exact imprint, and cosmic sustainer",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ\nLinguistically Admissible\nSon shares divine being as eternal radiance, exact imprint, and cosmic sustainer\nDirectly grounded in present participles ὤν and φέρων τὰ πάντα, exact-imprint noun χαρακτὴρ τῆς ὑποστάσεως, and the immediately following Psalm 102 Creator address in 1:10-12."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Son is appointed heir and instrumental Wisdom-agent enthroned above angels",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ\nLinguistically Admissible\nSon is appointed heir and instrumental Wisdom-agent enthroned above angels\nGenuinely sustained by aorist appointment ἔθηκεν κληρονόμον (v. 2), instrumental δι᾽ οὗ (v. 2), inherited name κεκληρονόμηκεν (v. 4), and Second Temple Wisdom parallels (Wis 7:26)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Son is appointed heir and instrumental Wisdom-agent enthroned above angels",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ\nLinguistically Admissible\nSon is appointed heir and instrumental Wisdom-agent enthroned above angels\nGenuinely sustained by aorist appointment ἔθηκεν κληρονόμον (v. 2), instrumental δι᾽ οὗ (v. 2), inherited name κεκληρονόμηκεν (v. 4), and Second Temple Wisdom parallels (Wis 7:26)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.012",
+    "hingeOrDomain": "Hinge 3, cosmic sustenance, radiance, and appointed heirship",
+    "title": "Radiance of glory and sustaining word in Hebrews 1:1-4",
+    "sourceIds": [
+     "SRC.NT.HEB.1.1-4"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ",
+    "transliteration": "hos ōn apaugasma tēs doxēs kai charaktēr tēs hypostaseōs autou, pherōn te ta panta tō rhēmati tēs dynameōs autou",
+    "morphologicalAndSyntacticAnalysis": "Hebrews 1:1-4 unfolds in a single periodic Greek sentence. Verse 2 pairs an aorist verb of appointment (ὃν ἔθηκεν κληρονόμον πάντων, 'whom he appointed heir of all things') with instrumental creation agency (δι᾽ οὗ καὶ ἐποίησεν τοὺς αἰῶνας, 'through whom also he made the ages'). Verse 3 predicates timeless present participles of the Son: ὢν ἀπαύγασμα τῆς δόξης ('being the radiance/effulgence of his glory'), χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ ('exact imprint of his reality/being'), and φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ ('bearing/sustaining all things by the word of his power'), culminating in enthronement at the right hand of the Majesty and inheriting a name superior to angels (v. 4).",
+    "secondTempleAndManuscriptEvidence": "P46, Sinaiticus (א), Alexandrinus (A), and Claromontanus (D, 06) solidly attest φέρων ('bearing/sustaining') in v. 3. In Codex Vaticanus (B, 03), the original first hand (B*) wrote φανερῶν ('manifesting'), a corrector changed it to the standard φέρων, and a later hand restored φανερῶν with the famous marginal rebuke ('Fool and knave, leave the old reading alone, do not alter it!'). Wisdom of Solomon 7:26 applies ἀπαύγασμα to personified Wisdom, and Philo uses χαρακτήρ and ὑπόστασις in Logos discussions (De Plantatione 18; De Aeternitate Mundi 88). Consequently, the same Greek period supplies genuine textual ground both for ontological Creator-sustainer identity (reinforced by Heb 1:10-12 applying Ps 102:25-27 to the Son) and for an appointed exalted heir reading anchored in ἔθηκεν (v. 2), δι᾽ οὗ (v. 2), and κεκληρονόμηκεν (v. 4).",
+    "readingVerdicts": [
+     {
+      "readingId": "R.ER.HEB1.ONTOLOGICAL_RADIANCE",
+      "readingLabel": "Son shares divine being as eternal radiance, exact imprint, and cosmic sustainer",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in present participles ὤν and φέρων τὰ πάντα, exact-imprint noun χαρακτὴρ τῆς ὑποστάσεως, and the immediately following Psalm 102 Creator address in 1:10-12."
+     },
+     {
+      "readingId": "R.ER.HEB1.APPOINTED_EXALTED_HEIR",
+      "readingLabel": "Son is appointed heir and instrumental Wisdom-agent enthroned above angels",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Genuinely sustained by aorist appointment ἔθηκεν κληρονόμον (v. 2), instrumental δι᾽ οὗ (v. 2), inherited name κεκληρονόμηκεν (v. 4), and Second Temple Wisdom parallels (Wis 7:26)."
+     }
+    ],
+    "frictionResolutionSummary": "Hebrews 1:1-4 places creator-level cosmic sustenance beside appointed heirship inside one sentence. Both the ontological radiance reading and the appointed-heir reading are admissible at Stage 1 and feed Hinge 3 symmetrically.",
+    "formalWitnessTheorem": "DDF.Hinges.CreatorVsCommissionedAgentHinge.exact_discriminating_evidence",
+    "witnessModuleName": "DDF.Hinges.CreatorVsCommissionedAgentHinge",
+    "witnessTypeSignature": "∀ {ι : Type u_1} (I : DDF.Hinges.CreatorVsCommissionedAgentHinge.Inquiry ι) (K : DDF.Hinges.CreatorVsCommissionedAgentHinge.CodeLengths) (D : DDF.Hinges.CreatorVsCommissionedAgentHinge.Dossier ι), DDF.Hinges.CreatorVsCommissionedAgentHinge.SharedEvidence I → Iff (Real.instLT.lt (One.toOfNat1.ofNat 1) (DDF.Hinges.CreatorVsCommissionedAgentHinge.creatorOdds I K D)) (Real.instLT.lt (instHPow.hPow (instOfNatAtLeastTwo.ofNat 2) K.extraBits) (DDF.Hinges.CreatorVsCommissionedAgentHinge.prerogativeBF I D))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.HEB.1.1-4",
+     "kind": "Scripture",
+     "title": "Hebrews 1:1-4: Final Speech in the Son, Radiance of Glory, and Sustaining Word",
+     "sourceDigest": "5f2a9a6d7594e7755e93074f5e09a56b8b76fb1ba24be1dbad8e4f71adece10d",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / SBLGNT / P46 (P.Mich. inv. 6238, fol. 21v, c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03, Vat. gr. 1209, p. 1512)",
+       "variantNote": "In v. 3, P46 (fol. 21v) reads φέρων alongside 01, 02, 04, and 06. The first hand of Codex Vaticanus (03* / B*, p. 1512) wrote φανερῶν, a corrector altered it to φέρων, and a later hand restored φανερῶν with the marginal rebuke ἀμαθέστατε καὶ κακέ, ἄφες τὸν παλαιόν, μὴ μεταποίει. For the purification clause, δι᾽ αὑτοῦ / δι᾽ ἑαυτοῦ appears in SBLGNT and later witnesses while P46, 01, 02, and 03 omit the reflexive phrase.",
+       "stability": "High stability for φέρων across P46 and major uncials, with celebrated Vaticanus B* variant φανερῶν and marginal rebuke"
+      }
+     ],
+     "blocks": "grc/19-hebrews.tlr|HEB 1:1-4",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.ER.HEB1.ONTOLOGICAL_RADIANCE",
+     "sourceId": "SRC.NT.HEB.1.1-4",
+     "label": "Full divine identity reading: the Son radiates God's glory, bears the exact imprint of God's being, and sustains all things",
+     "originalBasis": "ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ and φέρων τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ",
+     "formalParameterTag": "christology.sonship.ontological_divine_essence",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.HEB1.APPOINTED_EXALTED_HEIR",
+     "sourceId": "SRC.NT.HEB.1.1-4",
+     "label": "Royal-investiture reading highlighting appointed heirship and exalted status above angels",
+     "originalBasis": "ὃν ἔθηκεν κληρονόμον πάντων and κρείττων γενόμενος τῶν ἀγγέλων emphasizing enthronement commission",
+     "formalParameterTag": "christology.sonship.royal_investiture_commissioned_heir",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a57404cc3b93faedb6c6fde8048dedb80747c3d41e6902052865978e0f53b638"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Son shares divine being as eternal radiance, exact imprint, and cosmic sustainer",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a57404cc3b93faedb6c6fde8048dedb80747c3d41e6902052865978e0f53b638"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Son is appointed heir and instrumental Wisdom-agent enthroned above angels",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a57404cc3b93faedb6c6fde8048dedb80747c3d41e6902052865978e0f53b638"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a57404cc3b93faedb6c6fde8048dedb80747c3d41e6902052865978e0f53b638"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a57404cc3b93faedb6c6fde8048dedb80747c3d41e6902052865978e0f53b638"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a57404cc3b93faedb6c6fde8048dedb80747c3d41e6902052865978e0f53b638"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a57404cc3b93faedb6c6fde8048dedb80747c3d41e6902052865978e0f53b638"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a57404cc3b93faedb6c6fde8048dedb80747c3d41e6902052865978e0f53b638"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a57404cc3b93faedb6c6fde8048dedb80747c3d41e6902052865978e0f53b638"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a57404cc3b93faedb6c6fde8048dedb80747c3d41e6902052865978e0f53b638"
+  }
+ ]
+}

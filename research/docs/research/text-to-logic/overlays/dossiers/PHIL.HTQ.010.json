@@ -1,0 +1,970 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.HTQ.010",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.010",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "0fb206b26018e1c6b93200db097d9565b69003cd5f8e521712bcd647ca469588"
+    },
+    "text": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.010 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.010",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "2133031453dde4ccb09d4a9720f2605f26bca9b1f5839afb04d3ee23ec9cb277"
+    },
+    "text": "Acts 5:29 and 17:31 are firmly attested across Codices Sinaiticus (א, 01), Alexandrinus (A, 02), Vaticanus (B, 03), Laudianus (E, 08), Ψ, 1739, and NA28 (Codex Bezae D 05 shows minor Western phrasing variants at 17:31 without affecting πίστιν παρασχὼν or the raising clause). Acts 5:29 also resonates with a widely recognized Greco-Roman and Jewish conscience topos (compare Socrates in Plato Apology 29d, πείσομαι δὲ μᾶλλον τῷ θεῷ ἢ ὑμῖν, alongside Daniel 3:16-18 and 2 Maccabees 7). The Gallio Inscription survives on nine limestone fragments from the Temple of Apollo at Delphi (edited definitively by Andre Plassart, Fouilles de Delphes III 4, 286, 1970; J. H. Oliver, 1989 no. 31). Strict epigraphic accuracy records two boundaries: Plassart's revised join omits the older conjectural restoration 'of Achaia' after ἀνθύπατος (though Delphi stood in senatorial Achaia, securing Gallio's province), and the inscription addresses Delphic depopulation rather than mentioning Paul's Corinthian hearing. It anchors Gallio's proconsulship to 51-52 CE (with minor debate over 52-53 CE), serving as the primary external chronological anchor for Pauline history.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.010 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ACT 5:29",
+     "startToken": "44005029002",
+     "endToken": "44005029002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.JA.ACTS.5.29, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ACT 17:22",
+     "startToken": "44017022002",
+     "endToken": "44017022002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.ACTS.17.22-31, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.GALLIO.DELPHI",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "ab5aa14db81968637ad132abe1bd2abcfbbac5593c76653c7c693a4e61f9fb00"
+    },
+    "text": "Gallio Inscription at Delphi (SIG^3 801D / FD III 4, 286)",
+    "status": "extant",
+    "editionRef": "SRC.HISC.GALLIO.DELPHI registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.010",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "fa8d16dc80e213a9d03cf4719b1a11b3e02c8997443e8b347483098140b993ec"
+    },
+    "text": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Ruled Out\nActs 5:29 enjoins unconditional obedience to human authorities even when rulers forbid truthful testimony or command disobedience to God\nComparative πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις states the exact reverse: divine duty overrides human decrees whenever rulers contradict moral or truthful obligation.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.010 verdict 1, R.PHIL.HTQ010.R1, SRC.NT.JA.ACTS.5.29"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.010",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "65381e10605dcd223e5b1f37af664177c9b64cb9123ef553bd6e443153433d07"
+    },
+    "text": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Ruled Out\nThe Gallio Delphi Inscription explicitly names the apostle Paul and records his Corinthian judicial hearing\nFD III 4, 286 is Claudius's imperial letter regarding Delphic depopulation naming Lucius Junius Gallio as proconsul during Claudius's 26th acclamation in 52 CE; it anchors Pauline chronology externally without naming Paul.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.010 verdict 2, R.PHIL.HTQ010.R2, SRC.HISC.GALLIO.DELPHI"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.010",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "5268d10e3b7ab717ce64710d02156892c419b7499578f585e965a9230d9cf791"
+    },
+    "text": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nExplicit moral limit on human institutional authority whenever rulers forbid truthfulness or command violation of divine duty\nDirectly translates πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις in Acts 5:29.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.010 verdict 3, R.JA.ACTS5.BOUNDED_CIVIL_OBEDIENCE, SRC.NT.JA.ACTS.5.29"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.010",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "6c586a2a99974f0896c200ce4a74930bf9e059204897eb7169e63501a45a82f7"
+    },
+    "text": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nThe reported resurrection supplies a public evidential warrant open to scrutiny by all\nDirectly sustained by Hellenistic forensic idiom πίστιν παρασχὼν paired with universal recipient dative πᾶσιν.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.010 verdict 4, R.GA.ACTS17.31.PUBLIC_ASSURANCE, SRC.NT.ACTS.17.22-31"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.010",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "dc8f177f6f6e33a64cfb9435c5fa88e08f4a29102cafbbc562b12489295728bf"
+    },
+    "text": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nThe raising primarily functions as God's solemn pledge of the appointed future judgment\nEqually sustained by the preceding clauses naming a fixed judgment day and appointed judge, reading πίστις as divine assurance/pledge.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.010 verdict 5, R.GA.ACTS17.31.DIVINE_PLEDGE, SRC.NT.ACTS.17.22-31"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.010",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "b60ab02fc818b0e5398b63acf1b0973132f8ac30d38dda3aeaa21e47a7dc3f99"
+    },
+    "text": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nDelphi inscription fixes Gallio's Achaian proconsulship to 51-52 CE as the primary external Pauline anchor\nDirectly anchored by Claudius's preserved 26th imperatorial acclamation (κϛʹ, early to mid 52 CE) naming Gallio as proconsul governing Delphi's province.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.010 verdict 6, R.HISC.GALLIO.PAULINE_CHRONOLOGY_ANCHOR, SRC.HISC.GALLIO.DELPHI"
+   },
+   {
+    "id": "decision7",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.010",
+     "startToken": "decision7",
+     "endToken": "decision7",
+     "sourceHash": "615c2ef33b6f71992526efd96a8ecb1b2bdadf9ee406857d0f145bafaf8cee08"
+    },
+    "text": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nEpigraphic date fixes Gallio's office tenure without independently documenting Paul's Corinthian hearing\nAccurate epigraphic scope discipline honoring fragment lacunae, the 51-52 vs. 52-53 CE scholarly range, and the inscription's civic Delphic subject matter.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.010 verdict 7, R.HISC.GALLIO.CHRONOLOGICAL_RANGE_LIMIT, SRC.HISC.GALLIO.DELPHI"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Comparative πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις states the exact reverse: divine duty overrides human decrees whenever rulers contradict moral or truthful obligation.",
+    "citation": "PHIL.HTQ.010 verdict 1, R.PHIL.HTQ010.R1, SRC.NT.JA.ACTS.5.29",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. FD III 4, 286 is Claudius's imperial letter regarding Delphic depopulation naming Lucius Junius Gallio as proconsul during Claudius's 26th acclamation in 52 CE; it anchors Pauline chronology externally without naming Paul.",
+    "citation": "PHIL.HTQ.010 verdict 2, R.PHIL.HTQ010.R2, SRC.HISC.GALLIO.DELPHI",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]",
+      "senseId": "R.JA.ACTS5.BOUNDED_CIVIL_OBEDIENCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly translates πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις in Acts 5:29.",
+    "citation": "PHIL.HTQ.010 verdict 3, R.JA.ACTS5.BOUNDED_CIVIL_OBEDIENCE, SRC.NT.JA.ACTS.5.29",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]",
+      "senseId": "R.GA.ACTS17.31.PUBLIC_ASSURANCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by Hellenistic forensic idiom πίστιν παρασχὼν paired with universal recipient dative πᾶσιν.",
+    "citation": "PHIL.HTQ.010 verdict 4, R.GA.ACTS17.31.PUBLIC_ASSURANCE, SRC.NT.ACTS.17.22-31",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]",
+      "senseId": "R.GA.ACTS17.31.DIVINE_PLEDGE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Equally sustained by the preceding clauses naming a fixed judgment day and appointed judge, reading πίστις as divine assurance/pledge.",
+    "citation": "PHIL.HTQ.010 verdict 5, R.GA.ACTS17.31.DIVINE_PLEDGE, SRC.NT.ACTS.17.22-31",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]",
+      "senseId": "R.HISC.GALLIO.PAULINE_CHRONOLOGY_ANCHOR"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly anchored by Claudius's preserved 26th imperatorial acclamation (κϛʹ, early to mid 52 CE) naming Gallio as proconsul governing Delphi's province.",
+    "citation": "PHIL.HTQ.010 verdict 6, R.HISC.GALLIO.PAULINE_CHRONOLOGY_ANCHOR, SRC.HISC.GALLIO.DELPHI",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R7",
+    "action": {
+     "selectSense": {
+      "site": "decision7",
+      "lemmaName": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]",
+      "senseId": "R.HISC.GALLIO.CHRONOLOGICAL_RANGE_LIMIT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Accurate epigraphic scope discipline honoring fragment lacunae, the 51-52 vs. 52-53 CE scholarly range, and the inscription's civic Delphic subject matter.",
+    "citation": "PHIL.HTQ.010 verdict 7, R.HISC.GALLIO.CHRONOLOGICAL_RANGE_LIMIT, SRC.HISC.GALLIO.DELPHI",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Acts 5:29 and 17:31 are firmly attested across Codices Sinaiticus (א, 01), Alexandrinus (A, 02), Vaticanus (B, 03), Laudianus (E, 08), Ψ, 1739, and NA28 (Codex Bezae D 05 shows minor Western phrasing variants at 17:31 without affecting πίστιν παρασχὼν or the raising clause). Acts 5:29 also resonates with a widely recognized Greco-Roman and Jewish conscience topos (compare Socrates in Plato Apology 29d, πείσομαι δὲ μᾶλλον τῷ θεῷ ἢ ὑμῖν, alongside Daniel 3:16-18 and 2 Maccabees 7). The Gallio Inscription survives on nine limestone fragments from the Temple of Apollo at Delphi (edited definitively by Andre Plassart, Fouilles de Delphes III 4, 286, 1970; J. H. Oliver, 1989 no. 31). Strict epigraphic accuracy records two boundaries: Plassart's revised join omits the older conjectural restoration 'of Achaia' after ἀνθύπατος (though Delphi stood in senatorial Achaia, securing Gallio's province), and the inscription addresses Delphic depopulation rather than mentioning Paul's Corinthian hearing. It anchors Gallio's proconsulship to 51-52 CE (with minor debate over 52-53 CE), serving as the primary external chronological anchor for Pauline history."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Gallio Inscription at Delphi (SIG^3 801D / FD III 4, 286)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Acts 5:29 enjoins unconditional obedience to human authorities even when rulers forbid truthful testimony or command disobedience to God",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Ruled Out\nActs 5:29 enjoins unconditional obedience to human authorities even when rulers forbid truthful testimony or command disobedience to God\nComparative πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις states the exact reverse: divine duty overrides human decrees whenever rulers contradict moral or truthful obligation."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Acts 5:29 enjoins unconditional obedience to human authorities even when rulers forbid truthful testimony or command disobedience to God",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Ruled Out\nActs 5:29 enjoins unconditional obedience to human authorities even when rulers forbid truthful testimony or command disobedience to God\nComparative πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις states the exact reverse: divine duty overrides human decrees whenever rulers contradict moral or truthful obligation."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. The Gallio Delphi Inscription explicitly names the apostle Paul and records his Corinthian judicial hearing",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Ruled Out\nThe Gallio Delphi Inscription explicitly names the apostle Paul and records his Corinthian judicial hearing\nFD III 4, 286 is Claudius's imperial letter regarding Delphic depopulation naming Lucius Junius Gallio as proconsul during Claudius's 26th acclamation in 52 CE; it anchors Pauline chronology externally without naming Paul."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of The Gallio Delphi Inscription explicitly names the apostle Paul and records his Corinthian judicial hearing",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Ruled Out\nThe Gallio Delphi Inscription explicitly names the apostle Paul and records his Corinthian judicial hearing\nFD III 4, 286 is Claudius's imperial letter regarding Delphic depopulation naming Lucius Junius Gallio as proconsul during Claudius's 26th acclamation in 52 CE; it anchors Pauline chronology externally without naming Paul."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Explicit moral limit on human institutional authority whenever rulers forbid truthfulness or command violation of divine duty",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nExplicit moral limit on human institutional authority whenever rulers forbid truthfulness or command violation of divine duty\nDirectly translates πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις in Acts 5:29."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Explicit moral limit on human institutional authority whenever rulers forbid truthfulness or command violation of divine duty",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nExplicit moral limit on human institutional authority whenever rulers forbid truthfulness or command violation of divine duty\nDirectly translates πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις in Acts 5:29."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. The reported resurrection supplies a public evidential warrant open to scrutiny by all",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nThe reported resurrection supplies a public evidential warrant open to scrutiny by all\nDirectly sustained by Hellenistic forensic idiom πίστιν παρασχὼν paired with universal recipient dative πᾶσιν."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. The reported resurrection supplies a public evidential warrant open to scrutiny by all",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nThe reported resurrection supplies a public evidential warrant open to scrutiny by all\nDirectly sustained by Hellenistic forensic idiom πίστιν παρασχὼν paired with universal recipient dative πᾶσιν."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. The raising primarily functions as God's solemn pledge of the appointed future judgment",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nThe raising primarily functions as God's solemn pledge of the appointed future judgment\nEqually sustained by the preceding clauses naming a fixed judgment day and appointed judge, reading πίστις as divine assurance/pledge."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. The raising primarily functions as God's solemn pledge of the appointed future judgment",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nThe raising primarily functions as God's solemn pledge of the appointed future judgment\nEqually sustained by the preceding clauses naming a fixed judgment day and appointed judge, reading πίστις as divine assurance/pledge."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. Delphi inscription fixes Gallio's Achaian proconsulship to 51-52 CE as the primary external Pauline anchor",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nDelphi inscription fixes Gallio's Achaian proconsulship to 51-52 CE as the primary external Pauline anchor\nDirectly anchored by Claudius's preserved 26th imperatorial acclamation (κϛʹ, early to mid 52 CE) naming Gallio as proconsul governing Delphi's province."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. Delphi inscription fixes Gallio's Achaian proconsulship to 51-52 CE as the primary external Pauline anchor",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nDelphi inscription fixes Gallio's Achaian proconsulship to 51-52 CE as the primary external Pauline anchor\nDirectly anchored by Claudius's preserved 26th imperatorial acclamation (κϛʹ, early to mid 52 CE) naming Gallio as proconsul governing Delphi's province."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record7",
+    "label": "Recorded as Linguistically Admissible. Epigraphic date fixes Gallio's office tenure without independently documenting Paul's Corinthian hearing",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nEpigraphic date fixes Gallio's office tenure without independently documenting Paul's Corinthian hearing\nAccurate epigraphic scope discipline honoring fragment lacunae, the 51-52 vs. 52-53 CE scholarly range, and the inscription's civic Delphic subject matter."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply7",
+    "label": "Test reading. Epigraphic date fixes Gallio's office tenure without independently documenting Paul's Corinthian hearing",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]\nLinguistically Admissible\nEpigraphic date fixes Gallio's office tenure without independently documenting Paul's Corinthian hearing\nAccurate epigraphic scope discipline honoring fragment lacunae, the 51-52 vs. 52-53 CE scholarly range, and the inscription's civic Delphic subject matter."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R7"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.HTQ.010",
+    "hingeOrDomain": "Bounded civil obedience, public philosophical warrant, and Roman epigraphic chronology",
+    "title": "Limits of civic obedience (Acts 5:29), Areopagus warrant (Acts 17:22-31), and the Gallio Delphi Inscription (51-52 CE)",
+    "sourceIds": [
+     "SRC.NT.JA.ACTS.5.29",
+     "SRC.NT.ACTS.17.22-31",
+     "SRC.HISC.GALLIO.DELPHI"
+    ],
+    "language": "Greek",
+    "originalPhrase": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις / πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν / [Λ(ούκιος) Ἰού]νιος Γαλλίων ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος [FD III 4, 286]",
+    "transliteration": "peitharchein dei theōi mallon ē anthrōpois / pistin paraschōn pasin anastēsas auton ek nekrōn / [L(oukios) Iou]nios Galliōn ho ph[ilos] mou ka[i anthy]patos [FD III 4, 286]",
+    "morphologicalAndSyntacticAnalysis": "In Acts 5:29, Peter and the apostles answer the council's prohibition on public speech with impersonal necessity δεῖ governing present active infinitive πειθαρχεῖν (compound of πείθομαι and ἀρχή, 'obey rightful governing authority', the same civic verb used in Titus 3:1) plus comparative θεῷ μᾶλλον ἢ ἀνθρώποις ('God rather than human beings'). Applying the political authority verb directly to God establishes a strict jurisdictional ceiling: civic compliance terminates immediately whenever human rulers forbid truth-telling or command breach of divine obligation. In Acts 17:22-31, Paul engages Stoic and Epicurean listeners at the Areopagus through shared non-coercive reasoning, concluding in v. 31 with an aorist participial chain, πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν ('having furnished assurance/warrant to all by raising him from the dead'). In Classical and Hellenistic forensic prose (Aristotle Rhet. 1.2; Polybius; Josephus), πίστιν παρέχω idiomatically denotes supplying credible proof or public evidential assurance, while the surrounding judgment clause also allows taking πίστις as God's solemn pledge of the appointed day; dative πᾶσιν explicitly opens the warrant to public scrutiny. In the Delphi Inscription (FD III 4, 286), Claudius's letter preserves imperial acclamation numeral τ]ὸ κϛʹ (26th, January to August 52 CE) and titles Gallio ὁ φ[ίλος] μου κα[ὶ ἀνθύ]πατος ('my friend and proconsul'), directly matching Luke's rare senatorial title ἀνθύπατος in Acts 18:12.",
+    "secondTempleAndManuscriptEvidence": "Acts 5:29 and 17:31 are firmly attested across Codices Sinaiticus (א, 01), Alexandrinus (A, 02), Vaticanus (B, 03), Laudianus (E, 08), Ψ, 1739, and NA28 (Codex Bezae D 05 shows minor Western phrasing variants at 17:31 without affecting πίστιν παρασχὼν or the raising clause). Acts 5:29 also resonates with a widely recognized Greco-Roman and Jewish conscience topos (compare Socrates in Plato Apology 29d, πείσομαι δὲ μᾶλλον τῷ θεῷ ἢ ὑμῖν, alongside Daniel 3:16-18 and 2 Maccabees 7). The Gallio Inscription survives on nine limestone fragments from the Temple of Apollo at Delphi (edited definitively by Andre Plassart, Fouilles de Delphes III 4, 286, 1970; J. H. Oliver, 1989 no. 31). Strict epigraphic accuracy records two boundaries: Plassart's revised join omits the older conjectural restoration 'of Achaia' after ἀνθύπατος (though Delphi stood in senatorial Achaia, securing Gallio's province), and the inscription addresses Delphic depopulation rather than mentioning Paul's Corinthian hearing. It anchors Gallio's proconsulship to 51-52 CE (with minor debate over 52-53 CE), serving as the primary external chronological anchor for Pauline history.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.HTQ010.R1",
+      "readingLabel": "Acts 5:29 enjoins unconditional obedience to human authorities even when rulers forbid truthful testimony or command disobedience to God",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Comparative πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις states the exact reverse: divine duty overrides human decrees whenever rulers contradict moral or truthful obligation."
+     },
+     {
+      "readingId": "R.PHIL.HTQ010.R2",
+      "readingLabel": "The Gallio Delphi Inscription explicitly names the apostle Paul and records his Corinthian judicial hearing",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "FD III 4, 286 is Claudius's imperial letter regarding Delphic depopulation naming Lucius Junius Gallio as proconsul during Claudius's 26th acclamation in 52 CE; it anchors Pauline chronology externally without naming Paul."
+     },
+     {
+      "readingId": "R.JA.ACTS5.BOUNDED_CIVIL_OBEDIENCE",
+      "readingLabel": "Explicit moral limit on human institutional authority whenever rulers forbid truthfulness or command violation of divine duty",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly translates πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις in Acts 5:29."
+     },
+     {
+      "readingId": "R.GA.ACTS17.31.PUBLIC_ASSURANCE",
+      "readingLabel": "The reported resurrection supplies a public evidential warrant open to scrutiny by all",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by Hellenistic forensic idiom πίστιν παρασχὼν paired with universal recipient dative πᾶσιν."
+     },
+     {
+      "readingId": "R.GA.ACTS17.31.DIVINE_PLEDGE",
+      "readingLabel": "The raising primarily functions as God's solemn pledge of the appointed future judgment",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Equally sustained by the preceding clauses naming a fixed judgment day and appointed judge, reading πίστις as divine assurance/pledge."
+     },
+     {
+      "readingId": "R.HISC.GALLIO.PAULINE_CHRONOLOGY_ANCHOR",
+      "readingLabel": "Delphi inscription fixes Gallio's Achaian proconsulship to 51-52 CE as the primary external Pauline anchor",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly anchored by Claudius's preserved 26th imperatorial acclamation (κϛʹ, early to mid 52 CE) naming Gallio as proconsul governing Delphi's province."
+     },
+     {
+      "readingId": "R.HISC.GALLIO.CHRONOLOGICAL_RANGE_LIMIT",
+      "readingLabel": "Epigraphic date fixes Gallio's office tenure without independently documenting Paul's Corinthian hearing",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Accurate epigraphic scope discipline honoring fragment lacunae, the 51-52 vs. 52-53 CE scholarly range, and the inscription's civic Delphic subject matter."
+     }
+    ],
+    "frictionResolutionSummary": "Acts 5:29 rules out unconditional state absolutism, Acts 17:31 grounds persuasion in public warrant rather than coercion, and the Delphi Inscription fixes Gallio's 51-52 CE window while keeping epigraphic scope honest. The formal civic-pluralism theorem proves that a neutral harm-floor law simultaneously allows opposed declarations without penalty, sanctions actual harm overruns, and rejects every coerced ideological oath.",
+    "formalWitnessTheorem": "DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.neutral_harm_floor_pluralism",
+    "witnessModuleName": "DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism",
+    "witnessTypeSignature": "Exists fun fine ↦ And (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Civic.NeutralLaw DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.capacity fine) (And (Ne (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.allocation Bool.false Bool.false).fst (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.allocation Bool.false Bool.true).fst) (And (Eq (fine (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.allocation Bool.false)) ((instOfNatNat 0).ofNat 0)) (And (Eq (fine (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.allocation Bool.true)) ((instOfNatNat 0).ofNat 0)) (And (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Civic.Reachable DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.capacity (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.allocation Bool.false) (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.allocation Bool.true)) (And (∀ (v : DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.Worldview), Eq (fine (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.crowd v)) ((instOfNatNat 1).ofNat 1)) (∀ (c : Bool) (v : DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.Worldview) (t : Nat), instLTNat.lt ((instOfNatNat 0).ofNat 0) t → Not (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Civic.NeutralLaw DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.capacity (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Civic.oathFine fine c v t))))))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.JA.ACTS.5.29",
+     "kind": "Scripture",
+     "title": "Acts 5:29: Obeying God Rather Than Human Authorities",
+     "sourceDigest": "8aa5fc46289a83d3d6c92f57818a2da96abdf3759e087c9e1ba074021c89999c",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Sinaiticus (01) / Vaticanus (03) / Alexandrinus (02)",
+       "variantNote": "Uniformly transmitted across all major Alexandrian codices; NA28 prints first-aorist εἶπαν (01, 02, 03) over second-aorist εἶπον (05).",
+       "stability": "Very high stability"
+      },
+      {
+       "editionOrManuscript": "Bezae (05)",
+       "variantNote": "Bezae preserves the concise maxim πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις verbatim.",
+       "stability": "Very high stability"
+      }
+     ],
+     "blocks": "grc/05-acts.tlr|ACT 5:29",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.ACTS.17.22-31",
+     "kind": "Scripture",
+     "title": "Acts 17:22-31 (Resurrection as assurance in the Areopagus address)",
+     "sourceDigest": "db0a7d509e9cb9606eb79b5bde31e6cc728a02862f2e831d78522790967a6836",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Acts 17:31 states the raising after the appointment of the judge, as the ground of assurance given to all.",
+       "stability": "Both participles refer to divine action."
+      },
+      {
+       "editionOrManuscript": "Sinaiticus (א)",
+       "variantNote": "The codex has the provision of assurance followed by the raising from the dead.",
+       "stability": "The two actions are joined in the manuscript."
+      }
+     ],
+     "blocks": "grc/05-acts.tlr|ACT 17:22-31",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HISC.GALLIO.DELPHI",
+     "kind": "Historical",
+     "title": "Gallio Inscription at Delphi (SIG^3 801D / FD III 4, 286)",
+     "sourceDigest": "cf2275ce7110e757d53138c762a5f9f6413a7814439b8717ea612aa55bae103a",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.HTQ010.R1",
+     "sourceId": "SRC.NT.JA.ACTS.5.29",
+     "label": "Acts 5:29 enjoins unconditional obedience to human authorities even when rulers forbid truthful testimony or command disobedience to God",
+     "originalBasis": "Comparative πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις states the exact reverse: divine duty overrides human decrees whenever rulers contradict moral or truthful obligation.",
+     "formalParameterTag": "philology.ruled_out.htq010.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.HTQ010.R2",
+     "sourceId": "SRC.HISC.GALLIO.DELPHI",
+     "label": "The Gallio Delphi Inscription explicitly names the apostle Paul and records his Corinthian judicial hearing",
+     "originalBasis": "FD III 4, 286 is Claudius's imperial letter regarding Delphic depopulation naming Lucius Junius Gallio as proconsul during Claudius's 26th acclamation in 52 CE; it anchors Pauline chronology externally without naming Paul.",
+     "formalParameterTag": "philology.ruled_out.htq010.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.JA.ACTS5.BOUNDED_CIVIL_OBEDIENCE",
+     "sourceId": "SRC.NT.JA.ACTS.5.29",
+     "label": "Human rulers' commands are bounded by higher obedience to God when authorities forbid faithful witness",
+     "originalBasis": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις establishes a principled, non-violent hierarchy of allegiance",
+     "formalParameterTag": "ethics.civil_law.bounded_obedience_moral_override",
+     "isContested": false
+    },
+    {
+     "readingId": "R.GA.ACTS17.31.PUBLIC_ASSURANCE",
+     "sourceId": "SRC.NT.ACTS.17.22-31",
+     "label": "The reported resurrection supplies a warrant open to public consideration",
+     "originalBasis": "Πίστιν παρασχών takes all as recipients. The raising is offered to the Athenian audience as grounds for Paul's declaration that the appointed man will judge.",
+     "formalParameterTag": "testimony.resurrection.public_warrant",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.ACTS17.31.DIVINE_PLEDGE",
+     "sourceId": "SRC.NT.ACTS.17.22-31",
+     "label": "The raising primarily functions as God's pledge of future judgment",
+     "originalBasis": "The sentence first names a fixed day and an appointed judge. Πίστις can denote the assurance God gives of that future event, leaving the question of independent access to the raising outside the speech.",
+     "formalParameterTag": "judgment.assurance.divine_pledge",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISC.GALLIO.PAULINE_CHRONOLOGY_ANCHOR",
+     "sourceId": "SRC.HISC.GALLIO.DELPHI",
+     "label": "Delphi inscription fixes Gallio's Achaian proconsulship to 51-52 CE",
+     "originalBasis": "Claudius's 26th imperatorial acclamation (early-to-mid 52 CE) names Lucius Junius Gallio as proconsul over Delphi's province, providing the firmest external chronological anchor for Acts 18:12 and Paul's mission timeline.",
+     "formalParameterTag": "chronology.gallio.pauline_51_52_anchor",
+     "isContested": false
+    },
+    {
+     "readingId": "R.HISC.GALLIO.CHRONOLOGICAL_RANGE_LIMIT",
+     "sourceId": "SRC.HISC.GALLIO.DELPHI",
+     "label": "Epigraphic date anchors office tenure without independently attesting Paul's hearing",
+     "originalBasis": "Because the limestone fragments address Delphic depopulation and contain lacunae, the inscription establishes Gallio's office window (51-52 CE, with minor debate over 52-53 CE) rather than documenting proceedings in Corinth.",
+     "formalParameterTag": "chronology.gallio.scope_limit_office_only",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Acts 5:29 enjoins unconditional obedience to human authorities even when rulers forbid truthful testimony or command disobedience to God",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of The Gallio Delphi Inscription explicitly names the apostle Paul and records his Corinthian judicial hearing",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Explicit moral limit on human institutional authority whenever rulers forbid truthfulness or command violation of divine duty",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. The reported resurrection supplies a public evidential warrant open to scrutiny by all",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. The raising primarily functions as God's solemn pledge of the appointed future judgment",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. Delphi inscription fixes Gallio's Achaian proconsulship to 51-52 CE as the primary external Pauline anchor",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "Review7",
+   "description": "Test reading. Epigraphic date fixes Gallio's office tenure without independently documenting Paul's Corinthian hearing",
+   "selected": [
+    "R7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9c56deaa1c7b351f61df4dd91f32ee3a1e5ec835a002e4d00c5ad96d7f5aeb28"
+  }
+ ]
+}

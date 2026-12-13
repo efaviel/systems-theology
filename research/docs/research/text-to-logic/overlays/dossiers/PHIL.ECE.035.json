@@ -1,0 +1,1122 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.035",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.035",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "892ca55908cde70ddece1eaf1a753cef0e3d8b9fa4e39d1c49c107dd279795f0"
+    },
+    "text": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.035 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.035",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "9d53b48f75a8d0acc4ee40308996861b2bf474ff620a54c2195356ce88fe950f"
+    },
+    "text": "Irenaeus IV.20.7 relates human life to seeing God. IV.38.1-4 compares a recipient of perfection to an infant (νήπιος γὰρ ἦν). Theophilus II.25 moves from milk to solid food. Athanasius De incarnatione 54.3 predicates becoming human of the Word and being deified of the human plural. Gregory XVI distinguishes created and uncreated nature.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.035 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "2CO 3:17",
+     "startToken": "47003017002",
+     "endToken": "47003017002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.PAUL.2COR.3.17-18.4.4-18, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S0B1",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "2CO 4:4",
+     "startToken": "47004004001",
+     "endToken": "47004004001",
+     "sourceHash": "b54dde23852133bdbef5b10623b18c7ab384cc0017cdef663bf34a6ec9ad474a"
+    },
+    "text": "ἐν",
+    "status": "extant",
+    "editionRef": "SRC.NT.PAUL.2COR.3.17-18.4.4-18, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "COL 3:1",
+     "startToken": "51003001002",
+     "endToken": "51003001002",
+     "sourceHash": "9a4590724ecec27e1477fb954624fc9d27b7368066cc6b5393d8bf1c9731cbad"
+    },
+    "text": "οὖν",
+    "status": "extant",
+    "editionRef": "SRC.NT.PAUL.COL.3.1-17, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.IRENAEUS.VISION.GROWTH",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "fe9d2d35506880337b228eeb46fc24ff15565ea587b838ecd80acbec92e52842"
+    },
+    "text": "Irenaeus on seeing God and the growth of an infant",
+    "status": "extant",
+    "editionRef": "SRC.HISC.IRENAEUS.VISION.GROWTH registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.THEOPHILUS.AUTOL2.25",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "2fce763b0a406a5f5c42861e9196c277d28a91ff96c6a38ed1e5d4db9588c672"
+    },
+    "text": "Theophilus on Adam's capacity for knowledge",
+    "status": "extant",
+    "editionRef": "SRC.HISC.THEOPHILUS.AUTOL2.25 registered title"
+   },
+   {
+    "id": "S4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.ATHANASIUS.DEINC",
+     "startToken": "S4",
+     "endToken": "S4",
+     "sourceHash": "22b3a874ad3cf48db8749650ab8235276b460aa8a42a77820df0d08991d173ef"
+    },
+    "text": "Athanasius of Alexandria, On the Incarnation 54.3 (Divine Logos and Restoration)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.ATHANASIUS.DEINC registered title"
+   },
+   {
+    "id": "S5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.IRENAEUS.ADVHAER",
+     "startToken": "S5",
+     "endToken": "S5",
+     "sourceHash": "158a9028bf79215a799b3a164c43a6cac279842b50ca8bc5ebc24c0e24d8d4d3"
+    },
+    "text": "Irenaeus of Lyons, Against Heresies 3.11.8 and 3.18.1 (Fourfold Gospel and Recapitulation)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.IRENAEUS.ADVHAER registered title"
+   },
+   {
+    "id": "S6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.GREGORY.HOMOPIF.2.16",
+     "startToken": "S6",
+     "endToken": "S6",
+     "sourceHash": "e0744dea51c192419b8831389cdaa29ca102e2fb4b4e33fbc598a7a4040dbd11"
+    },
+    "text": "Gregory of Nyssa on a royal dwelling and created likeness",
+    "status": "extant",
+    "editionRef": "SRC.HISC.GREGORY.HOMOPIF.2.16 registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.035",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "4fc7d878d399377b4521185195d2fac13f05d4e57e915492fd91b5c3e57c4337"
+    },
+    "text": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Admissible\nBeholding the Lord's glory accompanies change\nThe middle participle can refer to looking in a mirror.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.035 verdict 1, R.PAUL.2COR.3.17-18.4.4-18.BEHOLDING, SRC.NT.PAUL.2COR.3.17-18.4.4-18"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.035",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "736d2267e3235ec4066d41c09810e4dfd4889a89049cb3df1dab95be94500fc3"
+    },
+    "text": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Admissible\nThe unveiled community can reflect glory\nThe mirror verb can also denote reflecting, with the Lord as the source.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.035 verdict 2, R.PAUL.2COR.3.17-18.4.4-18.REFLECTING, SRC.NT.PAUL.2COR.3.17-18.4.4-18"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.035",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "77229f9d1cfe04fdd25b8d7376dbdd9d6d9ab4085a6ebe62c4967184dcce1d14"
+    },
+    "text": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Admissible\nRenewal takes visible communal forms\nThe singular new person of v. 10 leads into plural instructions for living together.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.035 verdict 3, R.PAUL.COL.3.1-17.MUTUAL_FORMATION, SRC.NT.PAUL.COL.3.1-17"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.035",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "cac93f689f5b92a92a26ca3bfffccbf209ce84a8550460d646df42c8e3618462"
+    },
+    "text": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Admissible\nHumans receive deification in the incarnate Word\nThe purpose clause has a first plural passive verb with the human recipients as subject.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.035 verdict 4, R.HIS.ATHANASIUS.DEINC.PARTICIPATORY_DEIFICATION, SRC.HIS.ATHANASIUS.DEINC"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.035",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "50bf1fb134ccc1a97d093be07abd91d3ccbd43e3761e74fdad0496e034bc700a"
+    },
+    "text": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Constrained\nThe participles determine an exact rate of growth\nThe verbal aspect presents a process without giving elapsed times or a metric.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.035 verdict 5, PHIL.ECE.035.local.5, SRC.NT.PAUL.2COR.3.17-18.4.4-18, SRC.NT.PAUL.COL.3.1-17, SRC.HISC.IRENAEUS.VISION.GROWTH, SRC.HISC.THEOPHILUS.AUTOL2.25, SRC.HIS.ATHANASIUS.DEINC, SRC.HIS.IRENAEUS.ADVHAER, SRC.HISC.GREGORY.HOMOPIF.2.16"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.035",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "32e6740dc73fdb44ec6e8eaa5cb86f01b4009e75a578ac7c9801bdbefec6cf88"
+    },
+    "text": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Ruled Out\nThe texts describe an already finished static perfection that excludes ongoing renewal\nThe participle and the progression from glory to glory both present change within the life of those already addressed.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.035 verdict 6, R.PHIL.ECE035.R1, SRC.NT.PAUL.COL.3.1-17"
+   },
+   {
+    "id": "decision7",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.035",
+     "startToken": "decision7",
+     "endToken": "decision7",
+     "sourceHash": "55b43c4bcf742496ed2fd845f333ab3dd152724048cfc4dc27b5e5310bca95a7"
+    },
+    "text": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Ruled Out\nDeification makes the created recipient identical in essence with the uncreated giver\nThe giver and the recipients have different grammatical roles. Gregory explicitly locates their difference in created and uncreated being.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.035 verdict 7, R.PHIL.ECE035.R2, SRC.HIS.ATHANASIUS.DEINC"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν",
+      "senseId": "R.PAUL.2COR.3.17-18.4.4-18.BEHOLDING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The middle participle can refer to looking in a mirror.",
+    "citation": "PHIL.ECE.035 verdict 1, R.PAUL.2COR.3.17-18.4.4-18.BEHOLDING, SRC.NT.PAUL.2COR.3.17-18.4.4-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν",
+      "senseId": "R.PAUL.2COR.3.17-18.4.4-18.REFLECTING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The mirror verb can also denote reflecting, with the Lord as the source.",
+    "citation": "PHIL.ECE.035 verdict 2, R.PAUL.2COR.3.17-18.4.4-18.REFLECTING, SRC.NT.PAUL.2COR.3.17-18.4.4-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν",
+      "senseId": "R.PAUL.COL.3.1-17.MUTUAL_FORMATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The singular new person of v. 10 leads into plural instructions for living together.",
+    "citation": "PHIL.ECE.035 verdict 3, R.PAUL.COL.3.1-17.MUTUAL_FORMATION, SRC.NT.PAUL.COL.3.1-17",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν",
+      "senseId": "R.HIS.ATHANASIUS.DEINC.PARTICIPATORY_DEIFICATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The purpose clause has a first plural passive verb with the human recipients as subject.",
+    "citation": "PHIL.ECE.035 verdict 4, R.HIS.ATHANASIUS.DEINC.PARTICIPATORY_DEIFICATION, SRC.HIS.ATHANASIUS.DEINC",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. The verbal aspect presents a process without giving elapsed times or a metric.",
+    "citation": "PHIL.ECE.035 verdict 5, PHIL.ECE.035.local.5, SRC.NT.PAUL.2COR.3.17-18.4.4-18, SRC.NT.PAUL.COL.3.1-17, SRC.HISC.IRENAEUS.VISION.GROWTH, SRC.HISC.THEOPHILUS.AUTOL2.25, SRC.HIS.ATHANASIUS.DEINC, SRC.HIS.IRENAEUS.ADVHAER, SRC.HISC.GREGORY.HOMOPIF.2.16",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν",
+      "senseId": "PHIL.ECE.035.local.5"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The verbal aspect presents a process without giving elapsed times or a metric.",
+    "citation": "PHIL.ECE.035 verdict 5, PHIL.ECE.035.local.5, SRC.NT.PAUL.2COR.3.17-18.4.4-18, SRC.NT.PAUL.COL.3.1-17, SRC.HISC.IRENAEUS.VISION.GROWTH, SRC.HISC.THEOPHILUS.AUTOL2.25, SRC.HIS.ATHANASIUS.DEINC, SRC.HIS.IRENAEUS.ADVHAER, SRC.HISC.GREGORY.HOMOPIF.2.16",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V6",
+    "action": {
+     "selectWitness": {
+      "site": "decision6",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The participle and the progression from glory to glory both present change within the life of those already addressed.",
+    "citation": "PHIL.ECE.035 verdict 6, R.PHIL.ECE035.R1, SRC.NT.PAUL.COL.3.1-17",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V7",
+    "action": {
+     "selectWitness": {
+      "site": "decision7",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The giver and the recipients have different grammatical roles. Gregory explicitly locates their difference in created and uncreated being.",
+    "citation": "PHIL.ECE.035 verdict 7, R.PHIL.ECE035.R2, SRC.HIS.ATHANASIUS.DEINC",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Irenaeus IV.20.7 relates human life to seeing God. IV.38.1-4 compares a recipient of perfection to an infant (νήπιος γὰρ ἦν). Theophilus II.25 moves from milk to solid food. Athanasius De incarnatione 54.3 predicates becoming human of the Word and being deified of the human plural. Gregory XVI distinguishes created and uncreated nature."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S0B1",
+      "status": "extant",
+      "contains": [
+       "ἐν"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "οὖν"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Irenaeus on seeing God and the growth of an infant"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Theophilus on Adam's capacity for knowledge"
+      ]
+     },
+     {
+      "site": "S4",
+      "status": "extant",
+      "contains": [
+       "Athanasius of Alexandria, On the Incarnation 54.3 (Divine Logos and Restoration)"
+      ]
+     },
+     {
+      "site": "S5",
+      "status": "extant",
+      "contains": [
+       "Irenaeus of Lyons, Against Heresies 3.11.8 and 3.18.1 (Fourfold Gospel and Recapitulation)"
+      ]
+     },
+     {
+      "site": "S6",
+      "status": "extant",
+      "contains": [
+       "Gregory of Nyssa on a royal dwelling and created likeness"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Beholding the Lord's glory accompanies change",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Admissible\nBeholding the Lord's glory accompanies change\nThe middle participle can refer to looking in a mirror."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Beholding the Lord's glory accompanies change",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Admissible\nBeholding the Lord's glory accompanies change\nThe middle participle can refer to looking in a mirror."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. The unveiled community can reflect glory",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Admissible\nThe unveiled community can reflect glory\nThe mirror verb can also denote reflecting, with the Lord as the source."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. The unveiled community can reflect glory",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Admissible\nThe unveiled community can reflect glory\nThe mirror verb can also denote reflecting, with the Lord as the source."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Renewal takes visible communal forms",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Admissible\nRenewal takes visible communal forms\nThe singular new person of v. 10 leads into plural instructions for living together."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Renewal takes visible communal forms",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Admissible\nRenewal takes visible communal forms\nThe singular new person of v. 10 leads into plural instructions for living together."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Humans receive deification in the incarnate Word",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Admissible\nHumans receive deification in the incarnate Word\nThe purpose clause has a first plural passive verb with the human recipients as subject."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Humans receive deification in the incarnate Word",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Admissible\nHumans receive deification in the incarnate Word\nThe purpose clause has a first plural passive verb with the human recipients as subject."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. The participles determine an exact rate of growth",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Constrained\nThe participles determine an exact rate of growth\nThe verbal aspect presents a process without giving elapsed times or a metric."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. The participles determine an exact rate of growth",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Constrained\nThe participles determine an exact rate of growth\nThe verbal aspect presents a process without giving elapsed times or a metric."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Ruled Out. The texts describe an already finished static perfection that excludes ongoing renewal",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Ruled Out\nThe texts describe an already finished static perfection that excludes ongoing renewal\nThe participle and the progression from glory to glory both present change within the life of those already addressed."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Apply exclusion of The texts describe an already finished static perfection that excludes ongoing renewal",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Ruled Out\nThe texts describe an already finished static perfection that excludes ongoing renewal\nThe participle and the progression from glory to glory both present change within the life of those already addressed."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record7",
+    "label": "Recorded as Linguistically Ruled Out. Deification makes the created recipient identical in essence with the uncreated giver",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Ruled Out\nDeification makes the created recipient identical in essence with the uncreated giver\nThe giver and the recipients have different grammatical roles. Gregory explicitly locates their difference in created and uncreated being."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply7",
+    "label": "Apply exclusion of Deification makes the created recipient identical in essence with the uncreated giver",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν\nLinguistically Ruled Out\nDeification makes the created recipient identical in essence with the uncreated giver\nThe giver and the recipients have different grammatical roles. Gregory explicitly locates their difference in created and uncreated being."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V7"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.035",
+    "hingeOrDomain": "Participation and created likeness",
+    "title": "Being transformed and renewed after the Creator's image",
+    "sourceIds": [
+     "SRC.NT.PAUL.2COR.3.17-18.4.4-18",
+     "SRC.NT.PAUL.COL.3.1-17",
+     "SRC.HISC.IRENAEUS.VISION.GROWTH",
+     "SRC.HISC.THEOPHILUS.AUTOL2.25",
+     "SRC.HIS.ATHANASIUS.DEINC",
+     "SRC.HIS.IRENAEUS.ADVHAER",
+     "SRC.HISC.GREGORY.HOMOPIF.2.16"
+    ],
+    "language": "Greek",
+    "originalPhrase": "μεταμορφούμεθα … ἀπὸ δόξης εἰς δόξαν … τὸν ἀνακαινούμενον … κατ᾽ εἰκόνα τοῦ κτίσαντος αὐτόν",
+    "transliteration": "metamorphoumetha … apo doxēs eis doxan … ton anakainoumenon … kat’ eikona tou ktisantos auton",
+    "morphologicalAndSyntacticAnalysis": "The present passive μεταμορφούμεθα presents the community as undergoing transformation. The movement from glory to glory and the present passive participle ἀνακαινούμενον describe an unfolding change. Colossians distinguishes the renewed one from the creator named by the articular aorist participle. Either mirror sense of κατοπτριζόμενοι leaves the changing subject intact.",
+    "secondTempleAndManuscriptEvidence": "Irenaeus IV.20.7 relates human life to seeing God. IV.38.1-4 compares a recipient of perfection to an infant (νήπιος γὰρ ἦν). Theophilus II.25 moves from milk to solid food. Athanasius De incarnatione 54.3 predicates becoming human of the Word and being deified of the human plural. Gregory XVI distinguishes created and uncreated nature.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PAUL.2COR.3.17-18.4.4-18.BEHOLDING",
+      "readingLabel": "Beholding the Lord's glory accompanies change",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The middle participle can refer to looking in a mirror."
+     },
+     {
+      "readingId": "R.PAUL.2COR.3.17-18.4.4-18.REFLECTING",
+      "readingLabel": "The unveiled community can reflect glory",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The mirror verb can also denote reflecting, with the Lord as the source."
+     },
+     {
+      "readingId": "R.PAUL.COL.3.1-17.MUTUAL_FORMATION",
+      "readingLabel": "Renewal takes visible communal forms",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The singular new person of v. 10 leads into plural instructions for living together."
+     },
+     {
+      "readingId": "R.HIS.ATHANASIUS.DEINC.PARTICIPATORY_DEIFICATION",
+      "readingLabel": "Humans receive deification in the incarnate Word",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The purpose clause has a first plural passive verb with the human recipients as subject."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "The participles determine an exact rate of growth",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "The verbal aspect presents a process without giving elapsed times or a metric."
+     },
+     {
+      "readingId": "R.PHIL.ECE035.R1",
+      "readingLabel": "The texts describe an already finished static perfection that excludes ongoing renewal",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The participle and the progression from glory to glory both present change within the life of those already addressed."
+     },
+     {
+      "readingId": "R.PHIL.ECE035.R2",
+      "readingLabel": "Deification makes the created recipient identical in essence with the uncreated giver",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The giver and the recipients have different grammatical roles. Gregory explicitly locates their difference in created and uncreated being."
+     }
+    ],
+    "frictionResolutionSummary": "The shared grammar supports participation and growth. A precise trajectory and its rate require a further model.",
+    "formalWitnessTheorem": "DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.participatory_growth",
+    "witnessModuleName": "DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis",
+    "witnessTypeSignature": "∀ (G : DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.UncreatedGround), have path := DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.journey G fun x ↦ Bool.true; And (∀ (n : Nat), And (Real.instLT.lt (path n).participation (path (instHAdd.hAdd n ((instOfNatNat 1).ofNat 1))).participation) (And (Real.instLT.lt (path n).participation (One.toOfNat1.ofNat 1)) (And (Ne (path n).nature (DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.groundNature G)) (And (Eq (path n).standing G.gift) (And (Finset.instPartialOrder.lt (DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.contexts n) (DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.contexts (instHAdd.hAdd n ((instOfNatNat 1).ofNat 1)))) (IsGreatest { Mem := fun r ↦ Exists fun j ↦ And (Not (Finset.adjunctiveSet.mem (DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.contexts n) j)) (Eq r (DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.regret (path n) j)) } (instHPow.hPow G.dynamics.α_g n))))))) (And (StrictAnti fun n ↦ instHPow.hPow G.dynamics.α_g n) (And (Filter.Tendsto (fun n ↦ instHPow.hPow G.dynamics.α_g n) Filter.atTop (nhds (Zero.toOfNat0.ofNat 0))) (Real.instLT.lt (Zero.toOfNat0.ofNat 0) (path ((instOfNatNat 0).ofNat 0)).standing)))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.PAUL.2COR.3.17-18.4.4-18",
+     "kind": "Scripture",
+     "title": "Unveiled faces and treasure in earthen vessels",
+     "sourceDigest": "a597319017f960f5b8e61dbc5ff7a37df86a25ffb7f0d05dd4bae584cb4056bd",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Quoted from 3:18, 4:7. The middle participle in 3:18 takes glory as its object. The earthen-vessel image in 4:7 follows the light and face imagery of 4:6.",
+       "stability": "NA28 main text"
+      }
+     ],
+     "blocks": "grc/08-2corinthians.tlr|2CO 3:17-18;grc/08-2corinthians.tlr|2CO 4:4-18",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.PAUL.COL.3.1-17",
+     "kind": "Scripture",
+     "title": "Putting on compassion and teaching one another",
+     "sourceDigest": "b14951cc9a167d46fd860628ad469770091e4bb5dfceba5e046032858800c83d",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Quoted from 3:12, 3:16. Verse 12 places compassion at the head of the clothing list. The reflexive plural in v. 16 has reciprocal force with the paired participles.",
+       "stability": "NA28 main text"
+      }
+     ],
+     "blocks": "grc/12-colossians.tlr|COL 3:1-17",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HISC.IRENAEUS.VISION.GROWTH",
+     "kind": "Historical",
+     "title": "Irenaeus on seeing God and the growth of an infant",
+     "sourceDigest": "c3cafc1468baa2c4b24a756638162e9a6d8b6df6bdf66ff08ec5dfaabd3451f0",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISC.THEOPHILUS.AUTOL2.25",
+     "kind": "Historical",
+     "title": "Theophilus on Adam's capacity for knowledge",
+     "sourceDigest": "cad0e49c65ada152c6058d259f7c5b6f6869d2bde209b5a9df0fc40a74e43570",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.ATHANASIUS.DEINC",
+     "kind": "Historical",
+     "title": "Athanasius of Alexandria, On the Incarnation 54.3 (Divine Logos and Restoration)",
+     "sourceDigest": "4d495ac5983e1af007acc36ed745b440a2fa127cafc0480bfe2fdc9ef83ec77c",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.IRENAEUS.ADVHAER",
+     "kind": "Historical",
+     "title": "Irenaeus of Lyons, Against Heresies 3.11.8 and 3.18.1 (Fourfold Gospel and Recapitulation)",
+     "sourceDigest": "3a86cc62485ee90d67b8a1795e868b72561013c4677404480f7d4a3d25fd27e2",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISC.GREGORY.HOMOPIF.2.16",
+     "kind": "Historical",
+     "title": "Gregory of Nyssa on a royal dwelling and created likeness",
+     "sourceDigest": "a02111cdd6f7d562c9448616396d90be62fec5974d544ed6e71fb6ee214d6b56",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PAUL.2COR.3.17-18.4.4-18.BEHOLDING",
+     "sourceId": "SRC.NT.PAUL.2COR.3.17-18.4.4-18",
+     "label": "Beholding glory changes those who see",
+     "originalBasis": "On the mirror-viewing sense of κατοπτριζόμενοι the unveiled face is that of a beholder. The passive μεταμορφούμεθα attributes the resulting change to an agency the closing words associate with the Spirit.",
+     "formalParameterTag": "transformation.glory.beholding",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PAUL.2COR.3.17-18.4.4-18.REFLECTING",
+     "sourceId": "SRC.NT.PAUL.2COR.3.17-18.4.4-18",
+     "label": "Transformed faces reflect the Lord's glory",
+     "originalBasis": "On the reflective sense of the middle verb the face recalls the radiance of Moses in 3:7-13. The language of illumination in 4:6 extends that reading into ministry.",
+     "formalParameterTag": "transformation.glory.reflecting",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PAUL.COL.3.1-17.MUTUAL_FORMATION",
+     "sourceId": "SRC.NT.PAUL.COL.3.1-17",
+     "label": "The virtues of the new self shape how the whole community teaches",
+     "originalBasis": "The clothing command in v. 12 and mutual forgiveness in v. 13 frame the teaching and admonition of v. 16. The reciprocal object distributes responsibility through the gathering.",
+     "formalParameterTag": "formation.community.reciprocal_instruction",
+     "isContested": false
+    },
+    {
+     "readingId": "R.HIS.ATHANASIUS.DEINC.PARTICIPATORY_DEIFICATION",
+     "sourceId": "SRC.HIS.ATHANASIUS.DEINC",
+     "label": "The Son becomes human and humans receive deification",
+     "originalBasis": "In De incarnatione 54.3, ἐνηνθρώπησεν names the action of the Word, and the passive θεοποιηθῶμεν names its purpose for us.",
+     "formalParameterTag": "formation.participatory_deification",
+     "isContested": false
+    },
+    {
+     "readingId": "R.PHIL.ECE035.R1",
+     "sourceId": "SRC.NT.PAUL.COL.3.1-17",
+     "label": "The texts describe an already finished static perfection that excludes ongoing renewal",
+     "originalBasis": "The participle and the progression from glory to glory both present change within the life of those already addressed.",
+     "formalParameterTag": "philology.ruled_out.ece035.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE035.R2",
+     "sourceId": "SRC.HIS.ATHANASIUS.DEINC",
+     "label": "Deification makes the created recipient identical in essence with the uncreated giver",
+     "originalBasis": "The giver and the recipients have different grammatical roles. Gregory explicitly locates their difference in created and uncreated being.",
+     "formalParameterTag": "philology.ruled_out.ece035.r2",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T01_APOSTOLIC_EARLY_CHURCH",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.IRENAEUS.ADVHAER"
+     ]
+    },
+    {
+     "id": "T03_NICENE_CHALCEDONIAN",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.ATHANASIUS.DEINC"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Beholding the Lord's glory accompanies change",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. The unveiled community can reflect glory",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Renewal takes visible communal forms",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Humans receive deification in the incarnate Word",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. The participles determine an exact rate of growth",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "Review6",
+   "description": "Apply exclusion of The texts describe an already finished static perfection that excludes ongoing renewal",
+   "selected": [
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "Review7",
+   "description": "Apply exclusion of Deification makes the created recipient identical in essence with the uncreated giver",
+   "selected": [
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V6",
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V6",
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V6",
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V6",
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V6",
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V6",
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V6",
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "edde1bea9d3f6034a036fa6811906ebde5873c57c22f156f02c2371c47f28624"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\conn}{\mathrm{conn}}
+\title{Connected causal orders with almost full, identical directed decks}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+\noindent
+Write $N_k$ for the least size of two bounded strict orders having identical
+chain, interval, antichain, ordered degree and directed three-point profiles,
+and equal induced directed decks through order $k$, which are neither isomorphic
+nor order dual. Write $N_k^\conn$ when both interiors must also be connected.
+The profiles count occurrences with multiplicity. Connectivity is in the
+undirected interior comparability graph. The two global bounds count as events.
+These are exactly the conditions in the Wave 14 and Wave 18 definitions
+\texttt{CollisionSizes} and \texttt{ConnectedCollisionSizes}.
+
+\begin{theorem}
+For integers $t\ge4$, $L\ge1$, and $k<(t-1)L$,
+\[
+ N_k\le N_k^\conn\le (t+2)2^t-1+tL+\binom t2.
+\]
+The interiors witnessing this bound have height two. In particular
+\[
+ \lim_{k\to\infty}\frac{N_k}{k}
+ =\lim_{k\to\infty}\frac{N_k^\conn}{k}=1,\qquad
+ \limsup_{k\to\infty}
+ \frac{(N_k^\conn-k)\log_2 k}{k}\le 1 .
+\]
+\end{theorem}
+
+For general undirected graphs, the phenomenon of equal decks up to
+an arbitrarily large fixed fraction is classical. See N\'ydl's result
+as stated in Theorem 2 of
+\href{https://arxiv.org/pdf/2103.13359}{\emph{Reconstruction from smaller cards}}.
+One cannot simply choose a direction on two such graphs and infer directed
+deck equality or equality of all five order invariants. We give the details
+for this class of orders, with an explicit family for every $k$. We make
+no priority claim for the underlying group action.
+
+\section{Construction with an oriented Boolean lattice}
+Let $I=\{0,\ldots,t-1\}$ with its ordinary order. For each sign
+$\epsilon\in\{+1,-1\}$ form a simple graph $H_\epsilon$ as follows.
+
+\begin{enumerate}
+\item For each nonempty proper subset $S\subset I$, make two vertices
+$(S,+1)$ and $(S,-1)$. For $I$ itself make only $(I,\epsilon)$. Call these
+vertices the branch vertices. For $i\in S$, set
+$r_S(i)=|\{j\in S:j<i\}|$.
+\item For each present $(S,s)$ with $|S|\ge 2$, join it to each
+$(S\setminus\{i\},s(-1)^{r_S(i)})$ by a private path of length two.
+\item For each $i$, join the two singleton signs on $\{i\}$ by a private
+path of length four. Call $(\{i\},+1)$ port $i$. Attach to it a pendant
+path of length $L+i$. Label the new vertices along this path
+$(i,1),\ldots,(i,L+i)$ in order from the port.
+\end{enumerate}
+
+All paths in these instructions have distinct new internal vertices.
+Color branch vertices lower and alternate along paths. Make all possible
+comparisons from lower to upper \emph{except} the edges of $H_\epsilon$.
+Adjoin a new least and a new greatest event with every required comparison.
+Call this bounded strict order $P_\epsilon$. No directed path of length two
+lies entirely in the interior, so the relation is transitive.
+
+There are $2^{t+1}-3$ branch vertices. The number of paths of length two is
+$2\sum_{j=2}^{t-1}j\binom tj+t=t2^t-3t$. The singleton pair paths add $3t$
+vertices and the tails add $tL+\binom t2$. This proves the displayed size.
+
+\section{Connectedness and recovery of the sign}
+For a branch vertex at level $r=|S|$ with $2\le r\le t-2$, there are $r$
+downward and $t-r$ upward paths. At level $t-1$ there are $t-1$ downward
+paths and zero or one upward path. The top vertex has degree $t$.
+A singleton has $t-1$ upward paths and one path to its mate, with a tail
+in addition for a positive singleton. Hence the maximum degree is $t+1$.
+Each color class has more than $2(t+1)$ points, by counting the branch
+vertices on one side and the ordinary subdivision vertices on the other.
+Two points of one color therefore have a common neighbor in the bipartite
+complement, and every point has a neighbor. This proves connectedness and
+also recovers the two colors as the minimal and maximal interior points.
+
+An order isomorphism or a duality of the bounded orders restricts to
+the interiors and would give an undirected isomorphism of the missing
+graphs, since the two colors are preserved or interchanged together.
+We show that even this undirected isomorphism is impossible.
+
+Precisely the branch vertices have degree at least three. Follow each
+path from a branch vertex through vertices of degree two until the next
+branch vertex or a leaf. Leaf lengths label every positive singleton
+uniquely, and the length-four branch paths pair them with the corresponding
+negative singletons. Keeping only the length-two branch links, the distance
+from the set of singletons to $(S,s)$ is $|S|-1$. A vertex of rank at
+least two is uniquely determined by its downward neighbors. Their supports
+have union $S$, and the sign of any one neighbor together with the deleted
+index recovers $s$. Thus all labels in successive ranks are forced,
+including the sign of the unique full-set vertex. The two signs differ.
+
+\section{The entire directed deck}
+For a permutation $\pi$ of $I$, let $\chi_\pi(S)$ be the sign of the
+permutation that sorts the list of images of $S$ taken in increasing
+source order. For $i\in S$,
+\[
+ \chi_\pi(S)=\chi_\pi(S\setminus\{i\})
+       (-1)^{r_S(i)+r_{\pi S}(\pi i)}.
+\]
+Indeed the inversions involving $i$ count the members before it in the
+source and after it in the target, plus those after it in the source and
+before it in the target. This equals the displayed rank sum modulo two.
+Thus $(S,s)\mapsto(\pi S,s\chi_\pi(S))$ preserves all ordinary links.
+The singleton signs stay fixed and the ports permute by $\pi$.
+Map intermediate vertices along their corresponding paths. Any
+transposition exchanges the two cores because $\chi_\pi(I)=-1$.
+
+Now take any subset of $j\le k$ events, including any choice of the two
+bounds. Among the $L$ levels shared by all tails choose the first level $g$
+at which at least two labels are absent. It exists because otherwise the
+subset contains at least $(t-1)L$ tail vertices. Let $a,b$ be the two least
+absent labels there. Use the transposition $(a\ b)$ throughout the core and
+on all tail vertices at depths strictly less than $g$. Leave the vertices
+at and after $g$ fixed, as well as the global bounds.
+
+This permutation of the ambient points preserves colors. The only possible
+mismatch of missing edges involves $(a,g)$ or $(b,g)$, both absent. This
+includes $g=1$, where the edge at the cut is incident to a port.
+Consequently the full directed matrices on the selected points match.
+The number of selected vertices in every shared level is unchanged, and
+the selected labels at $g$ are unchanged. Reversing the rule picks the
+same transposition at the same level. We have a bijection of the cards
+with their multiplicities. It proves exactly \texttt{SameDeck}, since
+each pair can be ordered by transporting the increasing source order.
+
+\section{All five invariants, including the long antichains}
+The core sign-action is a color-preserving isomorphism before attaching
+tails. Each port acquires one new incident edge, and the multiset of
+colored pendant paths is the same. Hence the two missing graphs have
+equal degree multisets on each color and equal color sizes. Their
+bipartite complements do too. Write $a,b$ for the color sizes, $m=a+b$,
+and $e$ for the number of interior comparisons.
+
+\begin{itemize}
+\item The degree profile of the bounded order follows by adding one past
+and one future to each interior point and the two bounds with degree pairs
+$(m+1,0)$ and $(0,m+1)$.
+\item The chain polynomial by cardinality is
+$(1+z)^2(1+mz+ez^2)$. Every interior comparison has empty interval.
+The intervals from the bottom to an interior point and from it to the top
+have the interior past and future sizes, respectively. The interval
+between the bounds has size $m$. This accounts for every ordered tip pair.
+\item A mixed antichain in the interior is a complete bipartite subgraph
+of $H_\epsilon$. It has no four-cycle. In the ordinary core a four-cycle
+would require two private subdivision vertices joining the same pair of
+branch vertices. A length-four singleton link could only be part of a
+longer cycle, and no tail edge belongs to a cycle. Hence mixed antichains
+of size $h\ge3$ have a unique center and their number is
+$\sum_{x\in H_\epsilon}\binom{\deg_{H_\epsilon}x}{h-1}$.
+For $h=2$ the mixed contribution is $|E(H_\epsilon)|$.
+Add the same-color counts $\binom ah+\binom bh$ for $h\ge2$.
+The counts at zero and one are $1$ and $m+2$.
+\item Three-point counts follow from the directed deck whenever $k\ge3$.
+For $k<3$ the same construction also has identical three-point profiles.
+In the interior, forks are counted by sums of $\binom d2$ on each side
+of the complement. The total number of comparisons across triples is
+$e(m-2)$, which now gives the one-comparison and zero-comparison counts.
+Triples meeting a bound depend only on $m$ and $e$.
+\end{itemize}
+This proves the finite assertion, independently of the large-$k$ argument.
+
+\section{The limiting constant}
+Set $L=\lfloor k/(t-1)\rfloor+1$. For fixed $t\ge4$ the upper ratio
+has limit superior at most $t/(t-1)$. The Wave 18 lower bound $k+3$
+and arbitrarily large $t$ give the two limits. More explicitly, with
+$u=\log_2 k$ choose $t=\lfloor u-3\log_2 u\rfloor$ for all sufficiently
+large $k$. Then $t/u\to1$ and
+\[
+ N_k^\conn-k
+ \le \frac{k}{t-1}+(t+2)2^t+t+\binom t2-1
+ \le \frac{k}{t-1}+O(k/u^2+u^2).
+\]
+This proves the quantitative assertion. It does not fix the additive
+error or determine each finite minimum.
+
+\section{Reproduction and proof boundaries}
+\texttt{CheckArms.py} constructs both signs, recovers the sign from
+undirected adjacency, checks the missing graph conditions and verifies
+every cut and transposition in seven finite tests. The two sparse labels
+are removed before checking all adjacency sets. This checks every possible
+card using that cut simultaneously. The proof above applies to all parameters.
+The Lean theorem \texttt{DeckPaths.Fold.signed\_family\_mem} checks the
+complete directed deck, all five invariants, connected interiors and
+nonisomorphism up to duality for the same concrete bounded orders.
+Its hypotheses are \(t\ge4\), \(L\ge2\) and \(k<(t-1)L\).
+\texttt{DeckPaths.Fold.causal\_deck\_minimum\_ratios} checks both limits
+without hypotheses. \texttt{DeckPaths.Fold.causal\_deck\_minimum\_log\_rates}
+checks the integer form of the one-sided logarithmic bound for both
+minima. Strict replay of the final theorems reports only
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+The finite matrices in \texttt{SmallDecks.py} are distinct, smaller examples.
+\end{document}

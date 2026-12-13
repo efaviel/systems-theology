@@ -1,0 +1,379 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks}
+\newtheorem{theorem}{Theorem}
+\newcommand{\K}{\mathcal K}
+\newcommand{\T}{\mathsf T}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\D}{\mathcal D}
+\newcommand{\F}{\mathcal F}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\allowdisplaybreaks
+\emergencystretch=4em
+\title{Kemeny ascent on threshold codes\\
+\large Single flips for the 01 prefix and one extra swap for general codes}
+\author{DDF research notes}
+\date{7 December 2026, extended 12 December 2026}
+\begin{document}
+\maketitle
+
+\begin{theorem}\label{th:result}
+Let $n\ge4$ and let $c$ be a binary threshold code of length $n$,
+starting with $01$ and ending in $1$. Unless
+$c=0\,1^{r-1}0^{n-1-r}1$ for some $2\le r\le n-2$,
+there exists a position $2\le i\le n-2$, numbered from zero, at which
+flipping the bit strictly increases the random-walk Kemeny constant.
+In particular the new code is connected and still begins in $01$.
+\end{theorem}
+
+The Lean kernel verifies Theorem~\ref{th:result}, including all finite
+comparisons. The final declaration is \texttt{all\_orders\_strict\_ascent}
+in \texttt{KSearch/Kemeny.lean}. Its axiom audit lists \texttt{propext},
+\texttt{Classical.choice} and \texttt{Quot.sound}. The companion
+\texttt{KProof/LargeHead.tex} develops the long-initial-run argument.
+The theorem concerns the extra local question, separate from the global
+maximization theorem proved in Wave 16. The restriction on the initial bits
+matters, as the order-five example in Section~\ref{sec:swap} illustrates.
+
+\section{Setup and the case split}
+
+A one at position $p$ joins that vertex to all $p$ preceding vertices.
+Let $p_1<\cdots<p_R=n-1$ be the one positions. Set
+\[
+  \T(v)=v(v+1)/2,\qquad S=\sum_i p_i,\qquad D=S-\T(R).
+\]
+Here $S$ is the number of edges and $D$ is the sum, over all zeros other
+than position zero, of their numbers of later ones. This last description
+counts each pair of an extra zero and a later one exactly once.
+
+The complete code admits deletion at $n-2$. For example the resulting
+code is the pineapple with $r=n-2$, and substitution in the formula below
+gives a strictly positive gain. Otherwise let $a\ge1$ be the length of the
+first one-run, $x=a+1$ the first positive zero, and $q=R-a$ the number of
+later ones. If $q=1$ we have precisely an excluded pineapple. Assume $q\ge2$.
+The following tests cover the possibilities in order.
+\begin{enumerate}
+\item Insert at $x$ if $S\ge R(R+2)$ or if $R\ge8$ and $S\ge R(R+1)$.
+\item For $R\le9$ enumerate the remaining codes by their offsets.
+\item For $R\ge10$ and $4D^2\le R^3$, delete at $a$ when $a\ge2$.
+When $a=1$ delete the first one after the gap.
+\item In the remaining region $4D^2>R^3$ and $D<\T(R)$, compare insertion
+at $x$ with a later deletion. If $R\le3q$, use the median rank. If $R>3q$,
+use the rank in the companion proof. Both arguments allow equality at $3q$.
+\end{enumerate}
+
+\section{Two ways to telescope the graph formula}
+
+For a suffix starting with the one $p_i$ put $r=R-i+1$ and
+$E_i=\sum_{\ell=i}^R p_\ell-rp_i-\T(r-1)$. The Wave 16 identity gives
+\begin{equation}\label{eq:score}
+ S(\K-n+3/2)=\frac{R(R-1)}4+
+ \sum_{i=1}^{R-1}\frac{2E_i(S-E_i)/(r(r-1))-S}{p_i+r}.
+\end{equation}
+See \texttt{whole\_code\_telescoping\_identity} and
+\texttt{graphK\_thresholdGraph\_eq\_kemenyCode}. In particular, a
+comparison at the same order can use the two right sides after dividing
+each by its own $S$. No approximation of a random-walk matrix is involved.
+
+Writing $z=S-R(R+1)$, define
+\begin{align*}
+ \F(R,q,S)={}&\frac{R(R^2-3R-4q-6)}{4(R+2)}
+ +\frac{(R+q+2)z^2}{q(R+1)(R+2)}\\
+ &+\frac{[R(R+1)(R+2)+2q(2R(R+1)-q-1)]z}{2q(R+1)(R+2)}.
+\end{align*}
+Let $C$ be the constant part in $S$ of the sum in (\ref{eq:score})
+over the ones after the first gap. Each term is nonpositive. Cancellation
+of the common slope gives $S(S+x)\Delta_+=x(\F-C)$, where $\Delta_+$
+is the gain on insertion at $x$. For $R\ge8$ and $z\ge0$ the constant
+term of $\F$ is positive since $q\le R-1$. All other terms are
+nonnegative. For all $R\ge q+1$ the quadratic is increasing at $z\ge0$
+and its value at $z=R$ is
+\[
+ \frac{R[R^2q+2R^2+4q(R-q)+6R-5q]}{4q(R+1)}>0.
+\]
+This is the first test in \texttt{KSearch/FirstGap.lean}.
+
+For the second test write $p_i=i+d_i$ where $0=d_1\le\cdots\le d_R$.
+The strict failure of the preceding thresholds puts a finite budget
+$B=R(R+\delta)-1-\T(R)$ on $\sum_i d_i$, with $\delta=1$ if $R\ge8$
+and $\delta=2$ otherwise. With remaining budget $b$ at index $i$ the
+next offset ranges from the preceding offset through
+$\lfloor b/(R+1-i)\rfloor$. Every code occurs exactly once by this
+recursion. In \texttt{KSearch/BoundedSearch.py}, integer common denominators
+in (\ref{eq:score}) suffice for both the code and its neighbors. For a
+failed insertion the script tests positivity of a weighted sum of
+cross-multiplied gains at legal later one-run endpoints. Every used weight
+is positive, so some such deletion improves. The first two positions
+are untouched. The complete and pineapple counts are recorded separately.
+
+\begin{center}
+\begin{tabular}{r r r r r r}
+\toprule
+$R$ & Codes & Complete & Pineapple & Insert & Delete \\
+\midrule
+2&4&0&4&0&0\\
+3&25&1&8&8&8\\
+4&123&1&13&64&45\\
+5&609&1&19&400&189\\
+6&3029&1&26&2293&709\\
+7&15121&1&34&12481&2605\\
+8&25854&1&35&16320&9498\\
+9&126301&1&44&91599&34657\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Deleting at small excess}
+
+For a suffix with $q$ ones starting at or after position $p$, let
+$E$ be its mass above the consecutive list starting at $p$. Every
+subsequent excess is at most $E$, since skipping a zero reduces it by
+the number of remaining ones. Also each $p_i+r\ge p+q$. Thus the suffix
+constant satisfies
+\[
+ 0\le-C\le\frac{2E^2}{p+q}\sum_{r=2}^q\frac1{r(r-1)}
+       =\frac{2E^2}{p+q}(1-1/q).
+\]
+For deletion at $a$ use insertion in the reverse direction. The reverse
+code has $R-1$ ones, the same suffix after the original first gap and
+mass $\T(R-1)+2q+e$ with $e=D-q\ge0$. In this suffix $p+q=R+2$.
+The negative of the upper bound for the reverse insertion test is
+{\small
+\begin{align*}
+ -\F(R-1,q,\T(R-1)+2q+e)-\frac{2e^2}{R+2}(1-1/q)
+ ={}&\frac{R^3-4D^2}{2R}+\frac{C_0}{2R(R+1)}\\
+ &+\frac{eC_1}{2qR(R+1)}
+ +\frac{e^2(3qR+2q+R^2-R-2)}{qR(R+1)(R+2)},\\
+ C_0={}&4q^2R-3qR^2-5qR-4q+R^3-R^2-2R,\\
+ C_1={}&8q^2R+2q^2-2qR^2-6qR-6q+R^3-R .
+\end{align*}}
+The two quadratics in $q$ are positive by completing squares at $R\ge9$.
+Their residual numerators have strictly positive coefficients in $R-9$,
+as checked in \texttt{Core/Head.lean}. Thus the reverse insertion is
+strictly worse, proving ascent by deletion.
+
+For $a=1$ we strengthen the deletion to retain the prefix. Write $m=q$,
+$b\ge1$ for the length of the first gap, $j=b+2$ for the next one,
+$E=D-bm\ge0$, and $S=\T(m+1)+bm+E$. Set
+\[
+ A(m,S)=\frac{(m+1)(m-2)}4+\frac{2(S-\T(m+1))}{m(m+2)},\qquad
+ B=\frac{2E(S-E)/(m(m-1))-S}{j+m}.
+\]
+Cancelling slopes in (\ref{eq:score}) and bounding the remaining constant
+as above gives a lower bound for $S(S-j)\Delta_-$ on deleting at $j$,
+\[
+ V=S A(m-1,S-j)-(S-j)(A(m,S)+B)
+     -\frac{2jE^2}{j+m}\left(1-\frac1{m-1}\right).
+\]
+Subtract $j((m+1)^3-4D^2)/(2(m+1))$ from $V$. Clear positive
+denominators and put $m=2+u,b=1+v$. The resulting polynomial in
+$u,v,E$ has only nonnegative coefficients and a positive constant term.
+This algebra and the actual graph comparison are verified in
+\texttt{Core/Preserve.lean}, theorem \texttt{preserve\_short}.
+
+\section{A comparison that forgets the rest of the code}
+
+Choose the $(h+1)$st one after the gap, with $0\le h\le q-2$.
+Let $K=q-h$, $Q=R+1$, and let $G$ count positive zeros before its
+position $j$. Put $H=Q+G$, so $j=H-K$. Let $r_g$ be the number of
+remaining ones at the $g$th such zero, indexed from zero. Then
+\[
+ q=r_0\ge\cdots\ge r_{G-1}\ge K,\qquad u_g=\sum_{i<g}r_i,\quad
+ U=u_G,\quad y_g=Q+g .
+\]
+The sum of one positions before that zero is
+$P_g=\T(R-r_g)+u_g-gr_g$. The corresponding sum before $j$ is
+$P_*=\T(R-K)+U-GK$. These identities follow by removing the contribution
+of each earlier zero to the one positions still to come. Define
+\begin{align*}
+ \Z(S,P,r,y)&=\frac{2(PS-(P-\T(r))^2)}{ry(y+1)},\\
+ C_g(S)&=\Z(S-j,P_g,r_g-1,y_g-1)-\Z(S,P_g,r_g,y_g)\\
+ &\hspace{2em}+\frac{2j(S-P_g+2\T(r_g))}{r_gy_g(y_g+1)},\\
+ X(S)&=\frac32+\frac{R+q+2+D(R-q+2)/q}{Q(Q+1)},\\
+ Y(S)&=\frac{Q/2+\Z(S-j,P_*,K-1,H-1)+\sum_g C_g(S)}{j}.
+\end{align*}
+The exact identity in \texttt{KLocal/Pair.lean} is
+\[
+ Y-X=\frac{S+x}{x}\Delta_+ +\frac{S-j}{j}\Delta_- .
+\]
+Both weights are positive. Cancellation removes the entire suffix
+beyond $j$ except for its contribution to $S$. This permits a proof on
+ranks and masses that applies to arbitrarily many runs. In particular,
+$Y-X$ is affine in $S$ at fixed earlier zeros.
+
+\section{The median rank when many ones follow the first gap}
+
+Take $h=\lfloor(q-1)/2\rfloor$. The minimum mass after packing the later
+ones is $S_0=\T(R)+U$. Put $A_0=(R-q+2)/(R+2)$. The two reusable
+estimates are
+\begin{align}
+ Y(S_0)&\ge\frac32-\frac{K}{H(H-1)}+\frac{4U}{5qQ},\label{eq:packed}\\
+ qQ\frac{d(Y-X)}{dS}&\ge
+ \frac{2G}{H}+
+ \frac{qQ(R-K)(R-K+1)}{(K-1)H(H-1)j}-A_0=:\beta.\label{eq:slope}
+\end{align}
+For (\ref{eq:slope}) the slope of each correction is at least
+$2j/(qy_g(y_g+1))$. Sum by telescoping and use $P_*\ge\T(R-K)$.
+For (\ref{eq:packed}), \texttt{KContinuum/MedianAscent.lean} proves
+\texttt{packed\_four\_fifths} by summing local inequalities. The prefix mass lies between $\T(R-r_g)$ and $\T(R-r_g)+g(q-r_g)$.
+The cleared local difference at the packed lower mass is affine in
+the prefix mass. Check both endpoints for each of $2K-q=1,2$ by
+nonnegative polynomial expansion, then telescope using
+\texttt{KContinuum/PackedBound.lean}. This proof also applies for $R<21$.
+
+For $R\ge21$ the stronger uniform slope estimate
+$qQ(Y-X)'\ge4/5-A_0$ is verified in \texttt{KSearch/RawSlope.lean}.
+Consequently positivity follows if
+\[
+  5q(K+R+q+2)<D(5q-R-2).
+\]
+Here we used $H\ge Q+1$. For $R\ge66$ the inequality follows from
+$D>R^{3/2}/2>81R/20$, $2K\le q+2$, and $R/3\le q\le R-1$.
+The complete comparison in this range, including the graph conclusion,
+is the kernel theorem \texttt{large\_median\_single\_bit\_ascent}.
+
+\subsection*{Exact finite median check}
+
+For $10\le R\le65$, let $d_0=\lfloor\sqrt{R^3/4}\rfloor+1$
+and $d_{\max}=\T(R)-1$. All possible triples $(R,q,G)$ obey
+\[
+ \lceil R/3\rceil\le q<R,\qquad G\ge1,\qquad
+ \ell=q+(G-1)K\le U\le u=\min(qG,d_{\max}).
+\]
+For each triple \texttt{Core/FiniteMedian.py} first checks $\beta>0$
+using rational arithmetic. By (\ref{eq:packed}) and (\ref{eq:slope}),
+$qQ(Y-X)$ is at least
+\[
+ -\frac{qKQ}{H(H-1)}-\frac{q(R+q+2)}{R+2}
+ +(4/5-A_0)U+\beta\max(d_0-U,0).
+\]
+The minimum on $[\ell,u]$ occurs at an endpoint or the kink.
+This settles 94,236 of 97,004 triples.
+
+The remaining 2,768 triples use a dynamic program. All possible values
+of $d_*=\max(d_0,U)$ lie in $[\max(d_0,\ell),\max(d_0,u)]$. For any
+integer subinterval $[a',b']$, replace $D$ by $a'$ and allow all strings
+with $U\le b'$. This bounds the original value from below for every
+case with $d_*$ in the interval, by positive slope. Evaluation below the
+packed mass is legitimate because the affine formula remains defined.
+
+Multiply $j(Y-X)$ by $2^{23}$ and round each signed summand down,
+including the negative summands. At step $g$ store the smallest
+accumulated correction at every pair consisting of last rank and partial
+sum. To append rank $r$, take the minimum over previous ranks at least
+$r$ with that sum. All of them give exactly the same $P_g$ and next cost.
+Start with $r_0=q$ and discard only states whose smallest possible
+final sum exceeds $b'$. Add the terminal term, which depends only on $U$,
+and the constant. A positive minimum proves the interval. Otherwise
+bisect into disjoint integer intervals and check both. The script fails
+if a singleton remains unresolved. It accepted after 2,826 interval
+evaluations, with least accepted lower bound $94662/2^{23}$ for
+$j(Y-X)$ among these intervals. The arithmetic uses integers throughout
+this step.
+
+\section{Long initial runs and proof status}
+
+For $R\ge3q$, the median is no longer a safe universal choice.
+\texttt{KProof/LargeHead.tex} proves positivity for a rank nearer
+the beginning of the later ones. The proof first eliminates $D\ge qR$
+using the first eligible deletion paired with insertion. For $R\ge900$
+and $D<qR$ it takes $t=2D/R$ and uses
+$h=\max(0,\lfloor7q^2/(Rt)-1/2\rfloor)$ with three endpoint estimates. For $9\le R<900$, \texttt{KProof/LargeHead.py} checks
+133,650 integer pairs, with 13 requiring direct prefix comparisons.
+The graph order is unrestricted. Lean also verifies both local polynomial
+inequalities in the modules \texttt{LongVerified} and \texttt{LongSlope},
+and the full large range in \texttt{KProof/LongAscent.lean}.
+These arguments complete the last case of Theorem~\ref{th:result}.
+
+The kernel proof assembles three ranges. The module
+\texttt{KSearch.Checked} settles the long initial runs, and
+\texttt{KLocal.MedianVerified} settles every finite median rank.
+For at most four ones, the proof is \texttt{Predictions.SmallFour}.
+For five to nine ones, \texttt{KDelta.SmallHead} handles small excess.
+In the upper part of this range \texttt{Core.SmallCodes} transfers an
+inequality for the actual gap segment to the two legal graph moves.
+\texttt{KContinuum.SmallRows} proves strict positivity on 318 discrete
+intervals using concavity and 636 exact endpoint checks. Together these
+cover 5,205 scalar parameter choices. The finite enumerations above
+provide independent ways of testing the proof.
+
+Every proper pineapple below the global optimum has a strictly better
+adjacent pineapple, by \texttt{KContinuum.PineappleStep}. Combining this
+with Theorem~\ref{th:result} shows that a terminal code in the prefix class
+attains the global optimum among all connected threshold codes of its order.
+Every maximal greatest-gain walk terminates at an optimum, including
+all ways of breaking ties. The universal endpoint theorem is
+\texttt{every\_maximal\_greedy\_path\_is\_global} in \texttt{KSearch.Kemeny}.
+
+From the \texttt{ThreeProblems} directory, the formal replay is
+\begin{verbatim}
+.\ReplayLean.ps1 -Modules KSearch.Kemeny
+\end{verbatim}
+The three independent standard-library computations can be run with
+\begin{verbatim}
+python -I -B KSearch\BoundedSearch.py --through 9
+python -I -B Core\FiniteMedian.py
+python -I -B KProof\LargeHead.py --finite
+\end{verbatim}
+No random sampling or floating-point test is used for coverage.
+
+\section{One extra candidate for all canonical codes}\label{sec:swap}
+
+\begin{theorem}
+Let $n\ge4$. Start at any length-$n$ code with initial zero and final one.
+Allow every interior single flip. If the first one is in position
+$2\le p\le n-2$, also allow the swap of bits $p-1$ and $p$.
+Every maximal walk of strictly improving moves terminates at a global
+maximum among all connected threshold codes of that order. At any
+suboptimal code without an improving single flip, the extra candidate
+exists and strictly improves the score.
+\end{theorem}
+
+\begin{proof}
+Write the code as $0^p1t$, with $p\ge1$. For $p=1$ the preceding
+prefix result already supplies the conclusion. For $p=n-1$ the graph
+is a star. Flipping bit 1 gains $(4n-15)/(6n)>0$ by the exact star
+comparison in \texttt{KemenyTheorem38AndAllRunsElimination}.
+
+In the remaining case $t$ contains the final one. Write $V$ for
+twice the edge count, and let $\Delta_{10}$ and $\Delta_{11}$ be
+the changes in $\K$ when the boundary bits $01$ at $p-1,p$ become
+$10$ and $11$ respectively. The weighted comparison in the same module,
+\texttt{leading\_zero\_zero\_Q\_cancelling\_combo\_pos}, gives
+\[
+  \frac{p-1}{V+2(p-1)}\Delta_{10}
+       +\frac{1}{V-2}\Delta_{11}>0.
+\]
+Both weights are positive since $p\ge2$ and $V\ge 2(n-1)$. The second
+edit flips just one bit. If no such flip improves the score, the first
+edit must improve it. Only the first one determines this extra swap.
+Strict increase precludes repeated words, and there are only $2^{n-2}$
+canonical connected codes. Hence every maximal walk stops and every
+terminal code is globally optimal.
+\end{proof}
+
+There is a short route into the prefix class. While $p>1$, choose a
+positive boundary edit from the comparison, using the star move if
+necessary. A boundary edit reduces $p$ by exactly one, and the star move
+sets it to one. Thus at most $p-1$ steps suffice to reach the prefix
+class under this particular rule. This bound concerns the initial phase.
+
+The order-five code $00101$ has $\K=85/24$. Its three interior flips
+give $01101$, $00001$ and $00111$, with scores $7/2$, $7/2$ and
+$49/15$. Each is smaller. The swap to $01001$ gains $1/8$, giving
+$11/3$. Thus an extra candidate is necessary for a universal ascent
+rule based on strictly improving moves.
+
+The production Lean module \texttt{KemenyAscent/KSearch/SharpMoves.lean}
+proves the terminal criterion, termination, reachability, the unique
+swap escape and the order-five comparison. The prefix-entry bound above
+is a direct consequence of the displayed construction. To inspect exact
+gains or enumerate all canonical codes through order 18, run
+\begin{verbatim}
+python -I -B KSearch\SharpMoves.py --word 00101
+python -I -B KSearch\SharpMoves.py --through 18
+\end{verbatim}
+\end{document}

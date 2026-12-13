@@ -1,0 +1,731 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.020",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.020",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "1281abe4e37c934a1da02ec48755c42fecccd62961c5e8e011ae3a90d1d78d5a"
+    },
+    "text": "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ",
+    "status": "extant",
+    "editionRef": "PHIL.SC.020 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.020",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "a424bcb50602fa2331f01858fabdcd914a1212af1fcea655232d10c23763a1d9"
+    },
+    "text": "At Gen 16:13, LXX renders אַתָּה אֵל רֳאִי participially as σὺ ὁ θεὸς ὁ ἐπιδών με (‘you are the God who looked upon me’), corroborating the personal attentive sense of Hagar's title. For Ps 146, the Great Psalms Scroll 11QPsᵃ (11Q5, col. II) preserves Ps 146:9-10 closely aligned with MT (with an added poetic line praising YHWH's majesty through his works), and LXX Ps 145:7-9 transmits the same liberation catalog later echoed in Luke 4:18 and 7:22. For Nahum 1 (Codices Sinaiticus, Vaticanus, and Alexandrinus), LXX v. 3 matches MT closely (μακρόθυμος … καὶ ἀθῳῶν οὐκ ἀθῳώσει), while v. 7 reads τοῖς ὑπομένουσιν αὐτόν (‘to those who wait for him’) where MT reads לְמָעוֹז (‘for a stronghold’), reflecting a consonantal variant while preserving ‘the Lord is good in a day of affliction’ and knowing those who revere him; MT v. 3 has only an orthographic Ketiv/Qere (gdwl / gdl) with identical meaning.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.020 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "GEN 16:1",
+     "startToken": "010160010011",
+     "endToken": "010160010011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE1.GEN.16.1-14, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "PSA 146:3",
+     "startToken": "191460030011",
+     "endToken": "191460030011",
+     "sourceHash": "820c0ae0dc07445014af108616ff637916b3bff79710824505befc70da2e20fc"
+    },
+    "text": "אַל",
+    "status": "extant",
+    "editionRef": "SRC.SE3.PS.146.3-9, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "NAM 1:3",
+     "startToken": "340010030011",
+     "endToken": "340010030011",
+     "sourceHash": "e144a8a3440e04594bbade8a9dba50e2650caa9406b5a83b9414544cf36a051a"
+    },
+    "text": "יהוה",
+    "status": "extant",
+    "editionRef": "SRC.CC.NAH.1.3-7, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B1",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "NAM 1:7",
+     "startToken": "340010070011",
+     "endToken": "340010070011",
+     "sourceHash": "d77ac2ce13bcf1c40578e55d226711c863ffffa825405785954f2f728557fbc3"
+    },
+    "text": "טוֹב",
+    "status": "extant",
+    "editionRef": "SRC.CC.NAH.1.3-7, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.LENINGRADENSIS",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "28b3e7d8ab13a4d389bba70810aaa5af48656ba904554cb1deb8353d02d2965b"
+    },
+    "text": "Leningrad Codex, the pointed opening of Genesis",
+    "status": "extant",
+    "editionRef": "SRC.HISX.LENINGRADENSIS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.020",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "58a0c2f5d0e075ee46c570d2149007cd5a66ac3996ac9a736fcef38d823cea35"
+    },
+    "text": "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ\nLinguistically Admissible\nYHWH hears Hagar's affliction, promises offspring, and receives the name El-Roi\nDirectly sustained by כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ (16:11), the offspring promise (16:10), and Hagar's naming אַתָּה אֵל רֳאִי (16:13; LXX ὁ ἐπιδών με), while leaving the return command וְהִתְעַנִּי in v. 9 as a genuine narrative tension.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.020 verdict 1, R.SE1.GEN.16.1-14.DIVINE_SOLIDARITY_EL_ROI, SRC.SE1.GEN.16.1-14"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.020",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "d1ad6d9b176b4f6e642c58f56c9ce4c68b18f50c4a56ee61bb84445ca6c8c89e"
+    },
+    "text": "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ\nLinguistically Admissible\nThe Maker of heaven and earth is praised specifically for upholding the oppressed, hungry, prisoners, and vulnerable\nFollows directly from the unbroken participial chain moving from Creator of heaven and earth (v. 6) to עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים and guarding גֵּרִים, orphan, and widow (vv. 7-9), stably attested in MT, 11QPsᵃ, and LXX.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.020 verdict 2, R.SE3.PS.146.CREATOR_SOLIDARITY_WITH_MARGINALIZED, SRC.SE3.PS.146.3-9"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.020",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "bb799e1918930e951b721e78ea0a6712e4acdb5776ab5a6c8387c08793ec6cff"
+    },
+    "text": "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ\nLinguistically Admissible\nThe hymn joins YHWH's slowness to anger with refusal to acquit the guilty and shelter in distress\nDirectly sustained by the pairing of אֶרֶךְ אַפַּיִם and emphatic וְנַקֵּה לֹא יְנַקֶּה in v. 3 with טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ in v. 7.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.020 verdict 3, R.CC.NAH1.PATIENCE_NONIMPUNITY_REFUGE, SRC.CC.NAH.1.3-7"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.020",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "192c81b513afbfbdf3afaf6ad506fc6223aa807208f62a143bf8e3850ba27769"
+    },
+    "text": "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ\nLinguistically Constrained\nReading Nahum 1:2-3's omission of Exodus 34:6's mercy clauses as contradicting divine compassion in the Twelve\nNahum selects patience, power, and non-impunity in an oracle against violent Nineveh (contrasting sharply with Jonah 4:2), yet v. 7 explicitly confesses טוֹב יְהוָה and shelter for refugees; resolving the canonical contrast between Nahum and Jonah goes beyond v. 3's wording alone.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.020 verdict 4, PHIL.SC.020.local.4, SRC.SE1.GEN.16.1-14, SRC.SE3.PS.146.3-9, SRC.CC.NAH.1.3-7, SRC.HISX.LENINGRADENSIS"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ",
+      "senseId": "R.SE1.GEN.16.1-14.DIVINE_SOLIDARITY_EL_ROI"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ (16:11), the offspring promise (16:10), and Hagar's naming אַתָּה אֵל רֳאִי (16:13; LXX ὁ ἐπιδών με), while leaving the return command וְהִתְעַנִּי in v. 9 as a genuine narrative tension.",
+    "citation": "PHIL.SC.020 verdict 1, R.SE1.GEN.16.1-14.DIVINE_SOLIDARITY_EL_ROI, SRC.SE1.GEN.16.1-14",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ",
+      "senseId": "R.SE3.PS.146.CREATOR_SOLIDARITY_WITH_MARGINALIZED"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Follows directly from the unbroken participial chain moving from Creator of heaven and earth (v. 6) to עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים and guarding גֵּרִים, orphan, and widow (vv. 7-9), stably attested in MT, 11QPsᵃ, and LXX.",
+    "citation": "PHIL.SC.020 verdict 2, R.SE3.PS.146.CREATOR_SOLIDARITY_WITH_MARGINALIZED, SRC.SE3.PS.146.3-9",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ",
+      "senseId": "R.CC.NAH1.PATIENCE_NONIMPUNITY_REFUGE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by the pairing of אֶרֶךְ אַפַּיִם and emphatic וְנַקֵּה לֹא יְנַקֶּה in v. 3 with טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ in v. 7.",
+    "citation": "PHIL.SC.020 verdict 3, R.CC.NAH1.PATIENCE_NONIMPUNITY_REFUGE, SRC.CC.NAH.1.3-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Nahum selects patience, power, and non-impunity in an oracle against violent Nineveh (contrasting sharply with Jonah 4:2), yet v. 7 explicitly confesses טוֹב יְהוָה and shelter for refugees; resolving the canonical contrast between Nahum and Jonah goes beyond v. 3's wording alone.",
+    "citation": "PHIL.SC.020 verdict 4, PHIL.SC.020.local.4, SRC.SE1.GEN.16.1-14, SRC.SE3.PS.146.3-9, SRC.CC.NAH.1.3-7, SRC.HISX.LENINGRADENSIS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ",
+      "senseId": "PHIL.SC.020.local.4"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Nahum selects patience, power, and non-impunity in an oracle against violent Nineveh (contrasting sharply with Jonah 4:2), yet v. 7 explicitly confesses טוֹב יְהוָה and shelter for refugees; resolving the canonical contrast between Nahum and Jonah goes beyond v. 3's wording alone.",
+    "citation": "PHIL.SC.020 verdict 4, PHIL.SC.020.local.4, SRC.SE1.GEN.16.1-14, SRC.SE3.PS.146.3-9, SRC.CC.NAH.1.3-7, SRC.HISX.LENINGRADENSIS",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At Gen 16:13, LXX renders אַתָּה אֵל רֳאִי participially as σὺ ὁ θεὸς ὁ ἐπιδών με (‘you are the God who looked upon me’), corroborating the personal attentive sense of Hagar's title. For Ps 146, the Great Psalms Scroll 11QPsᵃ (11Q5, col. II) preserves Ps 146:9-10 closely aligned with MT (with an added poetic line praising YHWH's majesty through his works), and LXX Ps 145:7-9 transmits the same liberation catalog later echoed in Luke 4:18 and 7:22. For Nahum 1 (Codices Sinaiticus, Vaticanus, and Alexandrinus), LXX v. 3 matches MT closely (μακρόθυμος … καὶ ἀθῳῶν οὐκ ἀθῳώσει), while v. 7 reads τοῖς ὑπομένουσιν αὐτόν (‘to those who wait for him’) where MT reads לְמָעוֹז (‘for a stronghold’), reflecting a consonantal variant while preserving ‘the Lord is good in a day of affliction’ and knowing those who revere him; MT v. 3 has only an orthographic Ketiv/Qere (gdwl / gdl) with identical meaning."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "אַל"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "יהוה"
+      ]
+     },
+     {
+      "site": "S2B1",
+      "status": "extant",
+      "contains": [
+       "טוֹב"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Leningrad Codex, the pointed opening of Genesis"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. YHWH hears Hagar's affliction, promises offspring, and receives the name El-Roi",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ\nLinguistically Admissible\nYHWH hears Hagar's affliction, promises offspring, and receives the name El-Roi\nDirectly sustained by כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ (16:11), the offspring promise (16:10), and Hagar's naming אַתָּה אֵל רֳאִי (16:13; LXX ὁ ἐπιδών με), while leaving the return command וְהִתְעַנִּי in v. 9 as a genuine narrative tension."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. YHWH hears Hagar's affliction, promises offspring, and receives the name El-Roi",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ\nLinguistically Admissible\nYHWH hears Hagar's affliction, promises offspring, and receives the name El-Roi\nDirectly sustained by כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ (16:11), the offspring promise (16:10), and Hagar's naming אַתָּה אֵל רֳאִי (16:13; LXX ὁ ἐπιδών με), while leaving the return command וְהִתְעַנִּי in v. 9 as a genuine narrative tension."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. The Maker of heaven and earth is praised specifically for upholding the oppressed, hungry, prisoners, and vulnerable",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ\nLinguistically Admissible\nThe Maker of heaven and earth is praised specifically for upholding the oppressed, hungry, prisoners, and vulnerable\nFollows directly from the unbroken participial chain moving from Creator of heaven and earth (v. 6) to עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים and guarding גֵּרִים, orphan, and widow (vv. 7-9), stably attested in MT, 11QPsᵃ, and LXX."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. The Maker of heaven and earth is praised specifically for upholding the oppressed, hungry, prisoners, and vulnerable",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ\nLinguistically Admissible\nThe Maker of heaven and earth is praised specifically for upholding the oppressed, hungry, prisoners, and vulnerable\nFollows directly from the unbroken participial chain moving from Creator of heaven and earth (v. 6) to עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים and guarding גֵּרִים, orphan, and widow (vv. 7-9), stably attested in MT, 11QPsᵃ, and LXX."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. The hymn joins YHWH's slowness to anger with refusal to acquit the guilty and shelter in distress",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ\nLinguistically Admissible\nThe hymn joins YHWH's slowness to anger with refusal to acquit the guilty and shelter in distress\nDirectly sustained by the pairing of אֶרֶךְ אַפַּיִם and emphatic וְנַקֵּה לֹא יְנַקֶּה in v. 3 with טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ in v. 7."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. The hymn joins YHWH's slowness to anger with refusal to acquit the guilty and shelter in distress",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ\nLinguistically Admissible\nThe hymn joins YHWH's slowness to anger with refusal to acquit the guilty and shelter in distress\nDirectly sustained by the pairing of אֶרֶךְ אַפַּיִם and emphatic וְנַקֵּה לֹא יְנַקֶּה in v. 3 with טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ in v. 7."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. Reading Nahum 1:2-3's omission of Exodus 34:6's mercy clauses as contradicting divine compassion in the Twelve",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ\nLinguistically Constrained\nReading Nahum 1:2-3's omission of Exodus 34:6's mercy clauses as contradicting divine compassion in the Twelve\nNahum selects patience, power, and non-impunity in an oracle against violent Nineveh (contrasting sharply with Jonah 4:2), yet v. 7 explicitly confesses טוֹב יְהוָה and shelter for refugees; resolving the canonical contrast between Nahum and Jonah goes beyond v. 3's wording alone."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. Reading Nahum 1:2-3's omission of Exodus 34:6's mercy clauses as contradicting divine compassion in the Twelve",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ\nLinguistically Constrained\nReading Nahum 1:2-3's omission of Exodus 34:6's mercy clauses as contradicting divine compassion in the Twelve\nNahum selects patience, power, and non-impunity in an oracle against violent Nineveh (contrasting sharply with Jonah 4:2), yet v. 7 explicitly confesses טוֹב יְהוָה and shelter for refugees; resolving the canonical contrast between Nahum and Jonah goes beyond v. 3's wording alone."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.020",
+    "hingeOrDomain": "Personal divine attentiveness, creator solidarity with the marginalized, and refuge without impunity",
+    "title": "Genesis 16:1-14, Psalm 146:3-9, and Nahum 1:3, 7: El-Roi, Maker upholding the oppressed, and stronghold in distress",
+    "sourceIds": [
+     "SRC.SE1.GEN.16.1-14",
+     "SRC.SE3.PS.146.3-9",
+     "SRC.CC.NAH.1.3-7",
+     "SRC.HISX.LENINGRADENSIS"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ … אַתָּה אֵל רֳאִי / עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים … יְהוָה שֹׁמֵר אֶת־גֵּרִים / יְהוָה אֶרֶךְ אַפַּיִם … וְנַקֵּה לֹא יְנַקֶּה … טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ",
+    "transliteration": "kī-šāmaʿ YHWH ʾel-ʿonyēk … ʾattāh ʾēl rŏʾī / ʿōśeh mišpāṭ lāʿăšûqîm … YHWH šōmēr ʾet-gērîm / YHWH ʾerek ʾappayim … wənaqqēh lōʾ yənaqqeh … ṭôb YHWH ləmāʿôz bəyôm ṣārâ wəyōdēaʿ ḥōsê bô",
+    "morphologicalAndSyntacticAnalysis": "Three Hebrew texts join divine transcendence directly to attentive moral agency toward the afflicted. In Gen 16:6-13 the root עָנָה recurs across three stems: Sarai's Piel harshness (וַתְּעַנֶּהָ, v. 6), the messenger's contested Hithpael imperative (וְהִתְעַנִּי תַּחַת יָדֶיהָ, v. 9), and the noun עָנְיֵךְ (‘your affliction’, v. 11) governed by causal כִּי־שָׁמַע יְהוָה, naming the child Ishmael. In v. 13 Hagar performs the sole human naming of God in Genesis: אַתָּה אֵל רֳאִי (MT vocalizes noun rŏʾī, ‘God of seeing’, alongside participle rōʾī in 16:13b). In Ps 146:3-9 the warning אַל־תִּבְטְחוּ בִנְדִיבִים against mortal patrons (בְּבֶן־אָדָם whose breath returns to earth) pivots directly in vv. 6-9 from Creator of heaven and earth to chained active participles: עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים (‘executing justice for the oppressed’), feeding the hungry, freeing prisoners, opening blind eyes, and guarding resident aliens, orphans, and widows (גֵּרִים, יָתוֹם, אַלְמָנָה). In Nah 1:3, 7 inside a partial alphabetic acrostic (vv. 2-8), v. 3 echoes Exod 34:6-7 with אֶרֶךְ אַפַּיִם (‘slow to anger’) and emphatic Piel infinitive absolute plus negated imperfect וְנַקֵּה לֹא יְנַקֶּה (‘by no means clearing [the guilty]’) alongside גְּדָל־כֹּחַ, while the ṭêt line (v. 7) pairs טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה with Qal active participle וְיֹדֵעַ חֹסֵי בוֹ (‘and he knows those taking refuge in him’).",
+    "secondTempleAndManuscriptEvidence": "At Gen 16:13, LXX renders אַתָּה אֵל רֳאִי participially as σὺ ὁ θεὸς ὁ ἐπιδών με (‘you are the God who looked upon me’), corroborating the personal attentive sense of Hagar's title. For Ps 146, the Great Psalms Scroll 11QPsᵃ (11Q5, col. II) preserves Ps 146:9-10 closely aligned with MT (with an added poetic line praising YHWH's majesty through his works), and LXX Ps 145:7-9 transmits the same liberation catalog later echoed in Luke 4:18 and 7:22. For Nahum 1 (Codices Sinaiticus, Vaticanus, and Alexandrinus), LXX v. 3 matches MT closely (μακρόθυμος … καὶ ἀθῳῶν οὐκ ἀθῳώσει), while v. 7 reads τοῖς ὑπομένουσιν αὐτόν (‘to those who wait for him’) where MT reads לְמָעוֹז (‘for a stronghold’), reflecting a consonantal variant while preserving ‘the Lord is good in a day of affliction’ and knowing those who revere him; MT v. 3 has only an orthographic Ketiv/Qere (gdwl / gdl) with identical meaning.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SE1.GEN.16.1-14.DIVINE_SOLIDARITY_EL_ROI",
+      "readingLabel": "YHWH hears Hagar's affliction, promises offspring, and receives the name El-Roi",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ (16:11), the offspring promise (16:10), and Hagar's naming אַתָּה אֵל רֳאִי (16:13; LXX ὁ ἐπιδών με), while leaving the return command וְהִתְעַנִּי in v. 9 as a genuine narrative tension."
+     },
+     {
+      "readingId": "R.SE3.PS.146.CREATOR_SOLIDARITY_WITH_MARGINALIZED",
+      "readingLabel": "The Maker of heaven and earth is praised specifically for upholding the oppressed, hungry, prisoners, and vulnerable",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Follows directly from the unbroken participial chain moving from Creator of heaven and earth (v. 6) to עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים and guarding גֵּרִים, orphan, and widow (vv. 7-9), stably attested in MT, 11QPsᵃ, and LXX."
+     },
+     {
+      "readingId": "R.CC.NAH1.PATIENCE_NONIMPUNITY_REFUGE",
+      "readingLabel": "The hymn joins YHWH's slowness to anger with refusal to acquit the guilty and shelter in distress",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by the pairing of אֶרֶךְ אַפַּיִם and emphatic וְנַקֵּה לֹא יְנַקֶּה in v. 3 with טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ in v. 7."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Reading Nahum 1:2-3's omission of Exodus 34:6's mercy clauses as contradicting divine compassion in the Twelve",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Nahum selects patience, power, and non-impunity in an oracle against violent Nineveh (contrasting sharply with Jonah 4:2), yet v. 7 explicitly confesses טוֹב יְהוָה and shelter for refugees; resolving the canonical contrast between Nahum and Jonah goes beyond v. 3's wording alone."
+     }
+    ],
+    "frictionResolutionSummary": "Genesis 16, Psalm 146, and Nahum 1 unite personal divine attentiveness to vulnerable outsiders with patience and refusal to grant impunity to violent oppressors. In the formal classical attributes model, whenever moral verdicts express a pure, stable divine nature and the divine will acts faithfully to that nature, omnibenevolence follows without arbitrary decree.",
+    "formalWitnessTheorem": "DDF.Theology.ClassicalAttributesCoherence.benevolence_of_faithful_will",
+    "witnessModuleName": "DDF.Theology.ClassicalAttributesCoherence",
+    "witnessTypeSignature": "∀ {W : Type u_1} {Move : Type u_2} {Act : Type u_3} {Entity : Type u_4} (M : DDF.Theology.ClassicalAttributesCoherence.SourceModel W Move Act Entity), DDF.Theology.ClassicalAttributesCoherence.NatureAccount M → M.morals.FaithfulWill → M.morals.Omnibenevolent",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.SE1.GEN.16.1-14",
+     "kind": "Scripture",
+     "title": "Hagar's flight, return directive, and naming of El-Roi",
+     "sourceDigest": "71a30532f560535ae5729bfdae8897c198685fae9fa8259365c7db27965acb38",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS / WLC 4.20)",
+       "variantNote": "Genesis 16:9, Genesis 16:11, Genesis 16:13. MT vocalizes rŏʾī (seeing/vision) in 16:13a and rōʾī (one who sees me) in 16:13b.",
+       "stability": "Stable in the Leningrad Masoretic tradition."
+      },
+      {
+       "editionOrManuscript": "Septuagint (Old Greek), Genesis 16:13",
+       "variantNote": "LXX translates σὺ ὁ θεὸς ὁ ἐπιδών με ('you are the God who looked upon me'), vocalizing the first form participially.",
+       "stability": "Minor vocalization difference in a well-attested text."
+      }
+     ],
+     "blocks": "hbo/01-Gen.tlr|GEN 16:1-14",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE3.PS.146.3-9",
+     "kind": "Scripture",
+     "title": "Psalm 146:3-9 (Do not trust mortal princes; the Creator who upholds the oppressed)",
+     "sourceDigest": "76512213277846ae4c4a125a297f03d7690b9cabb2a55354a40c90c1695fdcca",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Psalm 146:3, 7, 9. Contrasts mortal rulers whose breath returns to the earth (146:3-4) with the Maker of heaven and earth who keeps faith forever, executes justice for the oppressed, feeds the hungry, frees prisoners, opens blind eyes, lifts the bowed down, and guards strangers, orphans, and widows (146:6-9).",
+       "stability": "The Hebrew wording is stable across verses 3-9."
+      },
+      {
+       "editionOrManuscript": "11QPs^a (11Q5) and LXX, Psalm 145:3, 7, 9",
+       "variantNote": "11QPs^a (col. II) preserves Psalm 146:9-10 with an additional poetic line on YHWH's majesty through his works; LXX retains the same catalog of acts echoed in Luke 4:18 and 7:22.",
+       "stability": "Qumran, MT, and LXX agree closely on the list of YHWH's acts in 146:7-9."
+      }
+     ],
+     "blocks": "hbo/19-Psa.tlr|PSA 146:3-9",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.CC.NAH.1.3-7",
+     "kind": "Scripture",
+     "title": "Nahum 1:3, 7 (YHWH is slow to anger, will not clear the guilty, and is a stronghold in a day of distress)",
+     "sourceDigest": "fc31b2e241ecd3d43a3a89e6b6189d545dd9d561912a77a12effe936b93e1d55",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Nahum 1:3, 7. Quoted from vv. 3a and 7 inside a partial alphabetic acrostic hymn (vv. 2-8; v. 7 begins with ṭêt). Verse 3 carries an orthographic Ketiv/Qere (gdwl / gdl) with the same sense ('great in power').",
+       "stability": "Consonantal and vocalized text are stable."
+      },
+      {
+       "editionOrManuscript": "LXX (Nahum 1:3, 7, Codices Sinaiticus, Vaticanus, and Alexandrinus)",
+       "variantNote": "Renders v. 3 as makrothymos ... kai athōiōn ouk athōiōsei ('slow to anger ... and acquitting he will not acquit'). In v. 7 LXX reads tois hypomenousin auton ('to those who wait for him') for MT ləmāʿôz, reflecting a different consonantal reading while retaining 'the Lord is good in a day of affliction'.",
+       "stability": "Early Greek witness confirming v. 3 and recording one consonantal variant in v. 7."
+      }
+     ],
+     "blocks": "hbo/34-Nam.tlr|NAM 1:3;hbo/34-Nam.tlr|NAM 1:7",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HISX.LENINGRADENSIS",
+     "kind": "Historical",
+     "title": "Leningrad Codex, the pointed opening of Genesis",
+     "sourceDigest": "7ce6044b79582b841bf18e69f91d9bcb965b5afde711d517340efa7b8d794771",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SE1.GEN.16.1-14.DIVINE_SOLIDARITY_EL_ROI",
+     "sourceId": "SRC.SE1.GEN.16.1-14",
+     "label": "YHWH hears Hagar's affliction, promises offspring, and receives the name El-Roi",
+     "originalBasis": "The messenger tells Hagar that YHWH has heard her affliction (kī-šāmaʿ YHWH ʾel-ʿonyēk), promises to multiply her offspring greatly (16:10), and receives from her the name ʾĒl Rŏʾī ('God of seeing'), the only scene in Genesis where a human character names God.",
+     "formalParameterTag": "justice.godSeesAbusedHagar",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SE3.PS.146.CREATOR_SOLIDARITY_WITH_MARGINALIZED",
+     "sourceId": "SRC.SE3.PS.146.3-9",
+     "label": "The Maker of heaven and earth is praised specifically for upholding the oppressed, hungry, prisoners, and vulnerable",
+     "originalBasis": "Psalm 146:6-9 moves directly from Maker of heaven and earth to concrete participles: executing justice for the oppressed (ʿōśeh mišpāṭ lāʿăšûqîm), giving bread to the hungry, freeing prisoners, opening blind eyes, and guarding resident aliens, orphans, and widows (gērîm, yātôm, ʾalmānâ).",
+     "formalParameterTag": "justice.ps146.creator_liberation_catalog",
+     "isContested": false
+    },
+    {
+     "readingId": "R.CC.NAH1.PATIENCE_NONIMPUNITY_REFUGE",
+     "sourceId": "SRC.CC.NAH.1.3-7",
+     "label": "The hymn joins YHWH's slowness to anger with refusal to acquit the guilty and shelter in distress",
+     "originalBasis": "Verse 3 combines ʾerek ʾappayim ('slow to anger') with the emphatic Piel construction wənaqqēh lōʾ yənaqqeh ('by no means clearing [the guilty]'), while v. 7 adds ṭôb YHWH ləmāʿôz bəyôm ṣārâ wəyōdēaʿ ḥōsê bô ('good is YHWH, a stronghold in a day of distress, and he knows those who take refuge in him'). Taken together, patience does not cancel judgment on violent wrongdoers, and judgment accompanies care for the distressed.",
+     "formalParameterTag": "theodicy.nah1.patience_nonimpunity_and_refuge_synthesis",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fddce3b9e03b6e08b4038467344b40b94ba76150d3d6b9fd953f5903c660c890"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. YHWH hears Hagar's affliction, promises offspring, and receives the name El-Roi",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fddce3b9e03b6e08b4038467344b40b94ba76150d3d6b9fd953f5903c660c890"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. The Maker of heaven and earth is praised specifically for upholding the oppressed, hungry, prisoners, and vulnerable",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fddce3b9e03b6e08b4038467344b40b94ba76150d3d6b9fd953f5903c660c890"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. The hymn joins YHWH's slowness to anger with refusal to acquit the guilty and shelter in distress",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fddce3b9e03b6e08b4038467344b40b94ba76150d3d6b9fd953f5903c660c890"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. Reading Nahum 1:2-3's omission of Exodus 34:6's mercy clauses as contradicting divine compassion in the Twelve",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fddce3b9e03b6e08b4038467344b40b94ba76150d3d6b9fd953f5903c660c890"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fddce3b9e03b6e08b4038467344b40b94ba76150d3d6b9fd953f5903c660c890"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fddce3b9e03b6e08b4038467344b40b94ba76150d3d6b9fd953f5903c660c890"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fddce3b9e03b6e08b4038467344b40b94ba76150d3d6b9fd953f5903c660c890"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fddce3b9e03b6e08b4038467344b40b94ba76150d3d6b9fd953f5903c660c890"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fddce3b9e03b6e08b4038467344b40b94ba76150d3d6b9fd953f5903c660c890"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fddce3b9e03b6e08b4038467344b40b94ba76150d3d6b9fd953f5903c660c890"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fddce3b9e03b6e08b4038467344b40b94ba76150d3d6b9fd953f5903c660c890"
+  }
+ ]
+}

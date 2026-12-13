@@ -1,0 +1,158 @@
+% Include inside a LaTeX document using amsmath and amssymb.
+\section{A parity construction for odd deck sizes}
+\label{sec:parity-counterexample}
+
+For every integer $m\geq0$ we construct a connected pair with
+\[
+   k=2m+9,\qquad n=3m+18=\lfloor 3k/2\rfloor+5.
+\]
+The use of parity saves one event at every odd deck size compared
+with the preceding construction.
+
+\paragraph{The bipartite graph of missing comparisons.}
+The indices $i$ run around the triangle $\mathbb Z/3\mathbb Z$.
+Let $\delta\in\{0,1\}$ be the chosen parity. The graph $H_\delta$
+has the following core of six lower and seven upper vertices.
+\begin{enumerate}
+\item The lower vertices are three pairs
+$R_i=\{r_{i,0},r_{i,1}\}$.
+\item For each bit vector $u=(u_0,u_1,u_2)$ of parity $\delta$,
+there is one upper vertex $P_u$, with neighbors
+$r_{0,u_0},r_{1,u_1},r_{2,u_2}$.
+\item For each $i$ there is one upper vertex $T_i$, with neighbors
+$r_{i,0}$ and $r_{i+1,1}$. These three pairs of neighbors form a
+perfect matching on the six lower vertices.
+\end{enumerate}
+Attach $m+i$ new vertices $v_{i,1},\ldots,v_{i,m+i}$ at $R_i$,
+using $i=0,1,2$ in the ordinary integer order for the lengths.
+If the list is nonempty its first vertex is upper and adjacent to both
+members of $R_i$. At greater depths alternate colors and join consecutive
+vertices of this list. No other edges belong to $H_\delta$.
+
+Let $L,U$ be the color classes. Order $x\in L$ below $y\in U$ exactly
+when $xy$ is absent from $H_\delta$. Adjoin the global bounds.
+The resulting strict order is transitive, since no two-step chain lies
+in its interior. The total size is
+$6+7+3m+3+2=3m+18$.
+
+\paragraph{Connectedness and separation.}
+The degrees in $H_\delta$ are at most four on $L$ and at most three
+on $U$. Since $|L|\geq7$ and $|U|\geq9$, two points of either color
+have a common neighbor in the bipartite complement. Every point has a
+neighbor there, so the interior is connected. Its minimal and maximal
+points recover the two colors. There are more upper than lower points,
+since the core has one more upper point and each attached list starts
+upper. This excludes duality.
+
+An order isomorphism would preserve the colors and hence recover
+$H_\delta$. Its lower vertices of degree at least three are precisely
+the six core rows. Its upper vertices with three core neighbors are
+precisely the $P_u$. Two distinct rows are in the same $R_i$ exactly
+when no $P_u$ is adjacent to both. Indeed any prescribed bits at two
+different coordinates have a unique completion to the required parity.
+The $T_i$ are now the upper vertices adjacent to core rows from exactly
+two different pairs. The attached lists, identifiable after deleting
+the $P_u$ and $T_i$, have distinct lengths, so each pair $R_i$ is fixed
+setwise. Incidence to the unique $T_i$ joining $R_i$ to $R_{i+1}$
+then fixes $r_{i,0}$ and $r_{i,1}$ separately.
+The two sets of parity triples are different, excluding isomorphism.
+
+\paragraph{Matching the cards.}
+Work on the missing graph with its colors. An induced isomorphism
+preserving colors is also an isomorphism of the corresponding induced
+orders. Always fix both global bounds. Each of the following rules is
+reversed by the same rule starting at the opposite parity.
+
+First, any transposition $\rho$ of the three indices reverses their
+cyclic order. Reflect the entire core by
+\[
+  r_{i,b}\longmapsto r_{\rho(i),1-b},\qquad
+  P_u\longmapsto P_{u'}\quad (u'_{\rho(i)}=1-u_i),\qquad
+  T_i\longmapsto T_{\rho(i+1)}.
+\]
+The change of all three bits switches parity. This preserves every
+core incidence, since $\rho(i+1)=\rho(i)-1$.
+
+Write $x=v_{1,m+1}$, $y=v_{2,m+1}$ and $z=v_{2,m+2}$.
+Take the first applicable test.
+\begin{enumerate}
+\item If $x$ is absent, reflect by swapping $0,1$ and exchange those
+lists through depth $m$. If $x$ is present but $y$ absent, use $0,2$
+through depth $m$ instead. If $x,y$ are present but $z$ is absent,
+use $1,2$ through depth $m+1$.
+\item If some depth $1\leq d\leq m$ contains at most one selected
+vertex, take the greatest such $d$. Reflect by the lexicographically
+first pair of missing indices there, exchanging their lists only
+at depths less than $d$.
+\end{enumerate}
+In each case an edge that could fail to be preserved across the cut
+has an absent endpoint. At depth one this applies to both edges from
+the first vertex to its row pair. The tests are unchanged by the map.
+The first two swaps leave all three extra vertices fixed. The third
+exchanges the two present vertices $x,y$ and fixes $z$. A cut at a
+common depth preserves all depth occupancies and does not move that
+depth itself. Hence these rules are inverted by the same choices.
+
+If neither test applies, at least $2m+3$ list vertices are present.
+At most six core vertices remain. Leave the lists fixed from now on.
+For any subset of the three indices, a bit flip at those indices
+means exchanging their two rows and complementing the corresponding
+bits in each $P_u$. We only use odd numbers of flips, so every
+selected $P_u$ goes to a valid vertex of the opposite parity.
+The two members of a row pair have identical incidence to all lists.
+The following cases exhaust the remaining cards, in the order given.
+
+\begin{enumerate}
+\item If no $P_u$ is selected, keep the entire card fixed.
+\item If a row pair is absent, flip the least such index, leaving the
+$T_i$ fixed. All changed incidences with the $T_i$ have an absent
+row endpoint.
+\item Suppose exactly one row from each pair is selected. If the two
+neighbors of some $T_i$ are both selected, this $i$ is unique.
+For $h=i+2$ flip index $h$ and interchange $T_{h-1},T_h$.
+The other endpoints of these two matching edges are absent, so
+this swap preserves their incidences with the chosen rows.
+The same fully selected matching edge remains and the rule is involutive.
+
+If no matching edge has both endpoints selected, all three chosen
+bits equal the same $b$. In fact any nonconstant cyclic binary word
+contains a transition $0,1$. Flip all three bits and send
+$T_i$ to $T_{i+2b-1}$. For $b=0$, the selected row at $T_i$
+was $r_{i,0}$ and its image meets $T_{i-1}$. For $b=1$ it was
+$r_{i+1,1}$ and its image meets $T_{i+1}$. The new bit $1-b$
+inverts the shift.
+\item There are at least four rows and at least one $P_u$.
+Thus at most one $T_i$ is present. Flip the least row index
+incident to no selected $T_i$, leaving all $T_i$ fixed.
+\end{enumerate}
+The row counts in each pair and the number of selected parity
+vertices are preserved throughout these cases. The final case
+fixes the chosen matching vertices. Thus all inverse choices agree
+and this is a bijection of cards preserving every directed comparison.
+
+\paragraph{All five invariants.}
+The directed decks give the three-point counts and the chain
+histogram, since the bounded orders have height four.
+Every row has precisely two parity neighbors, each $P_u$ has three
+neighbors, and all remaining graph degrees are unchanged. The color
+class sizes therefore give the same directed degree multiset in the
+orders. All internal comparable pairs have empty open interval,
+and the interval sizes with one global endpoint follow from the
+corresponding degrees. The interval between both bounds contains
+all interior vertices.
+
+A mixed interior antichain is a complete bipartite subgraph of
+$H_\delta$. It has at most three lower and four upper points by
+the degree bounds. All its possible sizes are visible in the
+directed decks. Larger antichains lie in a single color class and
+are counted by the same binomial coefficients. Bounds can only
+occur in singleton antichains. This proves the remaining invariant.
+
+\paragraph{Smallest member.}
+The script \texttt{verify\_parity.py} checks all
+$155\,382$ cards through size nine at $m=0$, using the inverse
+of the displayed bijection. It also verifies the five profiles.
+The ten-point degree shape
+$\{(0,2)^2,(0,3),(0,4),(0,5),(2,0)^2,(4,0)^3\}$
+occurs once for even parity and never for odd parity.
+

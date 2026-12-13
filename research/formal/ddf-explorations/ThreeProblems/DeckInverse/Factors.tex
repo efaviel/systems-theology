@@ -1,0 +1,349 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\title{Series-parallel reconstruction and the ordinary causal bottleneck}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+Write \(D_k(P)\) for the multiset of isomorphism types of the orders
+induced by the \(k\)-subsets of an \(m\)-point poset \(P\). For
+\(1\le k\le m\), counting extensions of subsets recovers all smaller
+directed decks. Connectivity here is in the comparability graph. An
+ordinal factor is a connected component of the incomparability graph.
+The ordinal factors occur in a unique linear order. Indeed, any vertex
+comparable to all vertices of an incomparability-connected set is on
+the same side of every vertex of that set.
+
+\begin{theorem}\label{factor}
+Let \(k\ge4\) and \(k\le m\le8k/7\).
+The ordinary directed \(k\)-deck determines the multiset of connected
+components, apart from the internal type of a possible unique component
+of size greater than \(k\). It determines the ordered list of ordinal
+factors with the same exception. In each case the size and, for ordinal
+factors, the position of the exceptional factor are known, as is its
+entire \(k\)-deck.
+\end{theorem}
+
+\begin{corollary}\label{sp}
+Every \(m\)-point series-parallel poset in that range is determined up
+to isomorphism among all \(m\)-point posets. Consequently any causal
+collision at level \(k\ge4\) in which one interior is series-parallel
+has at least \(\lfloor8k/7\rfloor+3\) total points, including its two
+bounds.
+\end{corollary}
+
+\section{Small sets and their exterior profiles}
+
+Fix an \(h\)-point order \(A\), and a predicate on an induced copy
+\(W\cong A\) together with one specified exterior point. The predicate
+must depend only on the induced directed order on \(W\cup\{x\}\) with
+\(x\) distinguished. For each copy put \(b(W)\) equal to the number
+of exterior points satisfying the predicate. Then
+\[
+        L_A(z)=\sum_{W\cong A} z^{b(W)}
+\]
+has degree at most \(D=m-h\) and sum of coefficients at most
+\(\binom mh\). Its \(j\)-th binomial moment counts a copy and \(j\)
+distinct exterior points each satisfying the predicate. Their union
+is one \((h+j)\)-card. Thus for two candidate orders with equal
+\(k\)-decks the polynomial difference has a zero of multiplicity at least
+\(r=k-h+1\) at one, and norm at most \(2\binom mh\).
+
+\begin{lemma}\label{hist}
+For \(1\le h\le d=m-k\) and \(7d\le k\), the \(k\)-deck recovers
+the entire histogram \(L_A\), for every such predicate.
+\end{lemma}
+\begin{proof}
+The integer-polynomial lemma in \path{DeckPaths/NearFull.tex} says that
+a nonzero integer polynomial of degree at most \(D\), with a zero
+of multiplicity \(r\le D\) at one, has squared coefficient norm
+\(\ell_1^2\ge(D+r)!(D-r)!/(D!)^2\). Since \(D-r=d-1\) is fixed,
+this lower bound increases with \(D\). This follows by taking the
+ratio of consecutive bounds, namely
+\((2D-d+2)(2D-d+3)/(D+1)^2\). Meanwhile \(\binom mh\) increases
+up to \(h=d\), since \(d\le m/2\). At the worst case \(h=d\) the
+lower bound divided by \(\binom{k+d}d^2\) equals
+\[
+        R(k,d)=\frac{(2k-d+1)!(d-1)!(d!)^2}{((k+d)!)^2}.
+\]
+Increasing \(k\) by one multiplies this by
+\((2k-d+2)(2k-d+3)/(k+d+1)^2>1\) for \(k\ge7d\).
+It remains to show \(R(7d,d)>4\) for every \(d\ge1\).
+
+At \(d=1\) the ratio is \(429/8\). The ratio from \(d\) to \(d+1\)
+exceeds one if
+\[
+ d(d+1)^2\prod_{j=2}^{14}(13d+j)\ >
+          \prod_{j=1}^{8}(8d+j)^2.
+\]
+After substituting \(d=x+1\), all seventeen coefficients of the
+left side minus the right side are positive. This is a finite integer
+expansion, reproduced in \path{DeckInverse/CheckFactors.py}.
+The constant and leading coefficients are respectively
+\(230337499392000000\) and \(21400129881597\).
+This proves the assertion by induction. The recovered polynomial
+difference must vanish.
+\end{proof}
+
+Several predicates directly identify their zero-defect copies.
+If the predicate says that \(x\) is not strictly above every point
+of \(W\), a zero-defect copy is an entire ordinal prefix. Reversing
+the inequality detects a suffix. For connected \(A\), asking whether
+\(x\) is comparable to any member of \(W\) detects a whole connected
+component at defect zero. Asking whether \(x\) has more than one of
+the three possible comparisons with \(W\) detects an autonomous
+subset, also called a module. Thus all autonomous-subset type counts
+through \(d\) are recovered, including autonomous subsets with the
+same type at multiple positions.
+
+A module \(R\) of the undirected comparability graph can also supply
+an order module. Adjoin every exterior point strictly between two points
+of \(R\). Any remaining vertex complete to \(R\) lies uniformly on
+one side of it, hence on that same side of the enlarged set by
+transitivity. A vertex anticomplete to \(R\) stays incomparable to
+the enlarged set, since any comparison with an added point would
+extend to a comparison with a point of \(R\). When \(R\) is
+nonempty and proper and the incomparability graph is connected, some
+exterior vertex must be anticomplete to \(R\). The resulting order
+module is then proper. The directed closure step is kernel-checked as
+\texttt{module\_absorption} in \path{DeckInverse/Modules.lean}.
+
+\begin{lemma}\label{context}
+Suppose \(7(m-k)\le k\) and \(U\) is a proper autonomous set of more
+than \(k\) points. The ordinary \(k\)-deck determines the existence of
+its substitution context, including the entire order on \(P-U\) and the
+uniform relation of each of its vertices to \(U\). Any mate contains
+a corresponding autonomous set \(V\) with \(D_k(U)=D_k(V)\).
+\end{lemma}
+\begin{proof}
+Put \(h=m-|U|\le d-1\). Take the outside order \(A=P-U\) and mark
+a single representative \(u\in U\). Fix the resulting \((h+1)\)-point
+type, with \(u\) distinguished and the other vertices unordered.
+For any occurrence \((W,y)\), let \(b\) count the exterior points
+whose ternary relations to the points of \(W\) differ somewhere from
+those of \(y\). At \(b=0\) the entire complement of \(W\) is a
+module with the indicated attachment. Conversely each such attachment
+gives one occurrence per choice of its representative.
+
+The signed histogram of \(b\) has degree \(D=m-h-1\) and multiplicity
+at least \(r=k-h\) at one. Its norm is at most
+\(2(h+1)\binom m{h+1}\le 2d\binom md\), since each marked card
+has \(h+1\) choices of its distinguished point. The same monotonicity
+as in Lemma~\ref{hist} reduces the test to the case \(h+1=d,\ k=7d\)
+with the stronger requirement \(R(7d,d)>4d^2\). At \(1\le d\le14\)
+this follows directly from the factorials. Thereafter
+\(R(7(d+1),d+1)/(d+1)^2>R(7d,d)/d^2\), since
+\[
+ d^3\prod_{j=2}^{14}(13d+j)>\prod_{j=1}^{8}(8d+j)^2.
+\]
+After \(d=x+14\), all seventeen coefficients of the difference are
+positive. The constant and leading coefficients are respectively
+\(3216664735796346381184555008000\) and \(21400129881597\).
+Both finite checks are reproduced in \path{DeckInverse/CheckFactors.py}.
+This proves equality of the zero-defect counts and supplies a
+corresponding context in any mate.
+
+For the cancellation, fix the identification of the exterior order
+and its attachment type. A \(j\)-card using an exterior subset
+\(S\ne\varnothing\) is specified, up to directed isomorphism, by
+\(S\) and the induced \((j-|S|)\)-card of the module. All cross
+comparisons are prescribed by the context. Subtract those known
+contributions in increasing order of \(j\). The remaining terms are
+the full \(j\)-deck of the module. This holds through \(j=k\).
+\end{proof}
+
+\section{Recovering both decompositions}
+
+Use ordinary connectivity for the parallel decomposition and connectivity
+of the incomparability graph for the ordinal decomposition.
+For either graph an indecomposable card in the corresponding sense lies
+entirely in one component. There is at most one component of size
+at least \(k\), since \(m<2k\). The number of connected \(k\)-cards
+in that graph is zero, exactly one, or at least two according as the
+largest component has size less than, equal to, or greater than \(k\).
+For the last case first obtain a connected induced graph on \(k+1\)
+vertices by successively deleting leaves of a spanning tree. Deleting
+either of two leaves of a spanning tree there gives two distinct
+connected \(k\)-subsets.
+
+For the parallel decomposition, when every component has size at most
+\(k\), recover their multiplicities by descending size. For each
+connected directed type subtract its known occurrences inside larger
+components from its total number of copies. If one component has size
+greater than \(k\), the others together have size at most \(d-1\).
+Lemma~\ref{hist} supplies the exact multiplicity of every small
+component, and their removal determines the residual size.
+
+For the ordinal decomposition, if there is a factor of size at least
+\(k\), the total outside it is at most \(d\). Recognize by
+Lemma~\ref{hist} the largest ordinal prefix of size at most \(d\), and
+the corresponding suffix, permitting the empty prefix and suffix.
+These are exactly the factors before and after the large one. An ordinal
+prefix cannot cut its interior because that factor is indecomposable.
+An ordinal prefix of specified size is unique, since all ordinal cuts
+are nested. When the factor has size exactly \(k\), its one
+incomparability-connected \(k\)-card identifies its type.
+
+It remains to put the factors in order when all of them have size
+strictly below \(k\). Descend over \(s=k-1,\ldots,2\). For each
+incomparability-connected type \(T\) of size \(s\) and copy \(W\), let
+\(\ell(W)\) be the number of points strictly below every member.
+The deck gives \(\sum_W\binom{\ell(W)}j\) for \(0\le j\le k-s\).
+Subtract all contributions from larger factors, whose types and
+offsets are already known. Here the offset of a factor counts all
+points in the preceding factors. The remaining terms come from entire
+factors of type \(T\) and give precisely the binomial moments of
+their offsets. The zeroth moment gives their number \(u\). We have
+\[
+  u\le\lfloor m/s\rfloor\le k-s,\qquad
+  s(k-s+1)=2(k-1)+(s-2)(k-1-s)>m.
+\]
+The first \(u\) moments determine the offset multiset by converting
+to power sums and applying Newton's identities. This argument locates
+the factors without a degree table or a previously specified list of
+offsets. Place those copies and continue. The remaining positions
+are singleton factors. This completes identification of the factors.
+
+Finally, in a parallel sum the deck generating series is the product
+in the commutative algebra freely generated by connected order types.
+Represent each card by the monomial of its components and grade each
+generator by cardinality. In an ordinal sum the analogous series is
+a product in the free associative algebra on ordinally indecomposable
+types. Each series has constant term one. A known component can thus be
+cancelled in the parallel case and a known prefix or suffix in the
+ordinal case. Successive comparison of degrees \(0,\ldots,k\)
+recovers the \(k\)-deck of the large remainder. This proves
+Theorem~\ref{factor}.
+
+\section{Iteration and ordinary minima}
+
+A series-parallel order is built from singletons by disjoint union
+and ordinal sum. Equivalently it contains no induced four-point \(N\),
+the order with three comparisons \(a<b,\ c<b,\ c<d\).
+The comparability graph of \(N\) is the four-vertex induced path,
+whose only transitive orientations give isomorphic orders. The
+graph decomposition statement is the cograph characterization of
+Corneil, Lerchs and Stewart Burlingham in
+\href{https://doi.org/10.1016/0166-218X(81)90013-5}{\emph{Complement reducible graphs}}.
+
+For a nontrivial series-parallel input choose whichever of its parallel
+or ordinal decompositions is nontrivial. Theorem~\ref{factor} either
+determines all factors or leaves a single smaller factor \(U\) of size
+greater than \(k\) with its \(k\)-deck. That factor is itself
+series-parallel, and \(k<|U|\le8k/7\). Induction on the total number of
+vertices recovers \(U\). This proves Corollary~\ref{sp}. The ordinary
+\(k\)-deck of a bounded order determines the interior decks by the
+two-bound triangular formula of \path{DeckPaths/NearFull.tex}.
+
+The same induction proves a larger reconstruction class. Recursively
+split \(P\) by disjoint union or ordinal sum wherever possible. If
+every terminal block has size at most \(k\), the entire order is
+reconstructible in this range. Terminal blocks may themselves contain
+induced copies of \(N\).
+
+More generally, every pair of genuine mates in this range reduces to a
+single pair \(U,V\) of more than \(k\) points having equal \(k\)-decks,
+connected comparability and incomparability graphs, and no proper
+autonomous subset larger than \(k\). To see this, apply
+Lemma~\ref{context} whenever either member has such a proper subset.
+The residual mates are nonisomorphic and strictly smaller, so this
+process stops. A terminal member with a nontrivial parallel or ordinal
+decomposition would now be reconstructed by Theorem~\ref{factor}.
+Successive substitution contexts compose, so both original orders
+are obtained by inserting \(U,V\) into a common one-hole context.
+The entire residual is an autonomous subset of its original order.
+
+\paragraph{Two overlapping induced \(N\)'s.}
+A larger hereditary class can be handled in the same \(8/7\) window.
+Suppose every five-point subset of the input contains at most one
+four-point subset inducing \(N\). Its comparability graph is then
+\(P_4\)-sparse. For \(k\ge5\) the five-deck imposes this same
+property on every mate. For \(k=4\) the size restriction gives \(m=4\).
+The structure theorem of Jamison and Olariu says that a nontrivial
+\(P_4\)-sparse graph is disconnected, has disconnected complement,
+or is a spider.
+\href{https://www.sciencedirect.com/science/article/pii/0166218X9290036A}{\emph{A tree representation for \(P_4\)-sparse graphs}}.
+
+For a spider, the body is a clique \(b_1,\ldots,b_t\) and its legs
+are a stable set \(s_1,\ldots,s_t\), with \(t\ge2\). The head \(R\)
+is complete to the body and anticomplete to the legs. A thin spider
+joins \(s_i\) just to \(b_i\) in the body, and a thick spider joins
+it to all body vertices except \(b_i\).
+In a comparability graph the body is a chain, indexed increasingly.
+A thin spider with \(t\ge3\) is impossible. Either direction of the
+edge \(s_2,b_2\) would force a comparison with \(b_1\) or \(b_3\).
+In a thick spider with \(t\ge3\), the legs missing \(b_1\) and \(b_t\)
+are both comparable to \(b_2\). Incomparability with their respective
+missing vertices forces \(s_1<b_2<s_t\), contradicting stability
+of the legs. So \(t=2\), when the two undirected spider patterns agree
+after renaming the legs.
+
+Write the body as \(a<b\), the leg at \(a\) as \(x\), and the leg at
+\(b\) as \(y\). The three comparisons are necessarily
+\(a<x,\ a<b,\ y<b\). Each head vertex \(v\) must satisfy \(a<v<b\).
+The alternative \(v<a\) forces \(v<x\), and \(b<v\) forces \(y<v\).
+Thus every directed spider in this class has the same four-point
+substitution context for its head. Theorem~\ref{factor} tells whether
+a mate also has its two graphs connected, so both posets in this case
+use that same context. Its cancellation recovers the head deck. The
+head inherits \(P_4\)-sparseness. Induct on the size, using
+Theorem~\ref{factor} for parallel or ordinal decompositions and the
+four-point context for spiders. Remaining orders of size at most
+\(k\) are given in full.
+
+It follows that the lower bound of Corollary~\ref{sp} holds even
+when one interior is \(P_4\)-sparse. Every two genuinely different
+\(k\)-deck mates in this window, for \(k\ge5\), must each contain
+two induced \(N\)'s meeting in exactly three vertices. The 63
+unlabeled orders on five points include eleven such types, as checked
+in \path{DeckInverse/CheckFactors.py}.
+
+Let \(H_k\) be the smallest size of two nonisomorphic \(k\)-deck mates,
+allowing duality. If \(H_k\le8k/7\), then every pair attaining \(H_k\)
+has both comparability and incomparability graphs connected on both
+sides. Indeed, any nontrivial decomposition would produce a smaller
+nonisomorphic pair by cancelling the recovered factors.
+The result holds for all \(k\ge58688\). In the unfolded nine-port
+construction of \path{DeckParity/VerdictGates.txt}, take
+\(L=\lfloor k/8\rfloor+1\). Its interior size is
+\(1039+9L\le9k/8+1048\le8k/7\) when \(k\ge56\cdot1048=58688\).
+The original nine-port construction of \path{Core/Arms.tex},
+which also has a full Lean development, gives the independent bound
+\(9k/8+5674\le8k/7\) for \(k\ge317744\).
+
+For the causal minima \(N_k,N_k^{\mathrm{conn}}\), the same bound
+on the interior size applies. Both coincide in this range by
+\path{DeckAll/Signed.tex}. Suppose an interior of a minimizing pair has a proper autonomous
+set \(U\) of more than \(k\) points. Lemma~\ref{context} gives the same
+substitution context in both interiors and residual mates \(U,V\).
+Isomorphic residuals would give isomorphic full orders. Write
+\(R_k=N_k-2\) for the ordinary nondual minimum, as proved in
+\path{DeckPaths/NearFull.tex}. Since the residual pair has smaller
+size than \(R_k\), it is dual. The bounds \(H_k\le R_k\le H_k+1\)
+force \(|U|=|V|=H_k=R_k-1\). The one exterior point is uniformly
+below, uniformly above, or incomparable to all of \(U\). In the third
+case adjoining it preserves duality. Thus it is a shared least or
+greatest interior point. Conversely when \(R_k=H_k+1\), adjoining one
+such point to any ordinary minimizing pair gives a connected nondual
+minimum after adding the outer bounds. The ordinary minimizing orders
+are ordinally indecomposable, so neither has a least or greatest point.
+In fact an ordinary minimizing order in this range has no proper
+autonomous set of size greater than \(k\), by the same context
+cancellation. Theorem~\ref{factor} also shows that any ordinally
+decomposable causal minimum must be of the shared-endpoint form.
+In particular both interiors of every causal minimizing pair in this
+range contain an induced \(N\), including the shared-endpoint case.
+
+The larger overlap conclusion in \path{DeckInverse/Overlap.tex} gives
+a common \(k\)-card growing one induced \(N\) at a time.
+The factorial inequalities for the ordinary and marked anchor windows
+are kernel-checked as \texttt{seven\_window} and
+\texttt{marked\_seven\_window} in \path{DeckInverse/Window.lean}.
+
+\end{document}
+

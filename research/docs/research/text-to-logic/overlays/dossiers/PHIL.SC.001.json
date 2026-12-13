@@ -1,0 +1,912 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.001",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.001",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "982063269ef9b66fe963032cc09f4444147fe762f5ecdb1ef66292a0817eb902"
+    },
+    "text": "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב",
+    "status": "extant",
+    "editionRef": "PHIL.SC.001 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.001",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "e0e212e48a53a247867adbec20510b3d784c717af4874e0478b0d275241d54a2"
+    },
+    "text": "The Leningrad Codex (B19a) and Samaritan Pentateuch agree on אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ in Gen 3:17. LXX Genesis 3:17 reads ἐπικατάρατος ἡ γῆ ἐν τοῖς ἔργοις σου (‘cursed is the earth in your labors’), again targeting the ground. MT/SP בעבורך contains a written waw. A bare dalet/resh exchange cannot yield בעבדך, and Greek alone cannot establish that retroversion of the curse. At 3:16 LXX renders תְּשׁוּקָתֵךְ as ἡ ἀποστροφή σου (‘your turning/return’, paralleled in the Peshitta and Old Latin conversio) and יִמְשָׁל־בָּךְ as future indicative αὐτός σου κυριεύσει (‘he will rule over you’). Targum Onqelos likewise uses imperfect יִשְׁלַט בִּיךְ in 3:16 and בְּדִילָךְ in 3:17. Second-Temple reception in Sirach 25:24 and Wisdom 2:23-24 connects the Eden transgression to mortality while locating incorruption in divine creation and fidelity.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.001 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "GEN 3:1",
+     "startToken": "010030010011",
+     "endToken": "010030010011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.GEN.3.1-19, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "GEN 2:9",
+     "startToken": "010020090011",
+     "endToken": "010020090011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.GEN.2.9-17, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "GEN 2:15",
+     "startToken": "010020150011",
+     "endToken": "010020150011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.GEN.2.15-25, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S4B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "GEN 2:7",
+     "startToken": "010020070011",
+     "endToken": "010020070011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.GEN.2.7, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.LENINGRADENSIS",
+     "startToken": "S5",
+     "endToken": "S5",
+     "sourceHash": "28b3e7d8ab13a4d389bba70810aaa5af48656ba904554cb1deb8353d02d2965b"
+    },
+    "text": "Leningrad Codex, the pointed opening of Genesis",
+    "status": "extant",
+    "editionRef": "SRC.HISX.LENINGRADENSIS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.001",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "aff06e310ee07edff34547d5dec7432ceffbd5e6641d70f45dd5b6e7f63c4594"
+    },
+    "text": "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Ruled Out\nGenesis 3:16 issues a moral imperative commanding husbands to dominate wives\nיִמְשָׁל־בָּךְ is a declarative Qal yiqtol announcing post-transgression relational aftermath alongside pain, thorns, and toil. Neither an imperative nor a prescriptive jussive appears, so reading an announced distortion as a normative duty reverses the oracle's mood and genre.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.001 verdict 1, R.PHIL.SC001.R1, SRC.OT.GEN.3.1-19"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.001",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "f790f5975e3a799b2fb9fc9670b6ff424705549b1fa190b1e6bf401cf45c1caf"
+    },
+    "text": "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Ruled Out\nGenesis 3:17-19 pronounces a direct divine curse (ʾārûr) upon the woman or the man as persons\nThe passive participle of ארר predicates a curse only of the serpent (v. 14) and the ground (v. 17). בַּעֲבוּרֶךָ names the occasion for the ground's curse without applying ʾārûr to the human beings themselves.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.001 verdict 2, R.PHIL.SC001.R2, SRC.OT.GEN.3.1-19"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.001",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "7762fd4c751610a83b49e57a7b4040b72982b75d8ac9ff8ebeaad5ad137ad4bc"
+    },
+    "text": "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Admissible\nDisobedience disrupts human work and culminates in return to mortal dust\nDirectly sustained by the repeated noun עָפָר in v. 19 recalling Gen 2:7, the Pual passive לֻקָּחְתָּ, and the narrative sequel barring access to the tree of life in 3:22-24.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.001 verdict 3, R.OT.GEN.3.1-19.RETURN_TO_DUST, SRC.OT.GEN.3.1-19"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.001",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "a3e24f0a861002336e1563fcdace3608cdc597ce183129e09e7bb9d6279034df"
+    },
+    "text": "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Admissible\nOriginal created partnership precedes the asymmetric rule announced in 3:16\nGen 2:18-24 establishes the woman as עֵזֶר כְּנֶגְדּוֹ and בָּשָׂר אֶחָד before the breach; placing יִמְשָׁל־בָּךְ inside the judgment speech distinguishes fractured domination from creational mutuality.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.001 verdict 4, R.OTTH.GEN.2.15-25.MUTUALITY, SRC.OT.TH.GEN.2.15-25"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.001",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "a672043573c79f2a38ed55f96f16a675ea71fce918df49055034124116fd5fa0"
+    },
+    "text": "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Constrained\nGenesis 3:19 alone proves humans possessed intrinsic immortality prior to the tree of life\nCausal כִּי־עָפָר אַתָּה grounds return to dust in creaturely formation from dust, and 3:22 links living forever to eating from the tree of life. Inferring intrinsic pre-fall immortality adds a premise beyond the Hebrew syntax.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.001 verdict 5, PHIL.SC.001.local.5, SRC.OT.GEN.3.1-19, SRC.OT.GEN.2.9-17, SRC.OT.GEN.3.1-24, SRC.OT.TH.GEN.2.15-25, SRC.OT.GEN.2.7, SRC.HISX.LENINGRADENSIS"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. יִמְשָׁל־בָּךְ is a declarative Qal yiqtol announcing post-transgression relational aftermath alongside pain, thorns, and toil. Neither an imperative nor a prescriptive jussive appears, so reading an announced distortion as a normative duty reverses the oracle's mood and genre.",
+    "citation": "PHIL.SC.001 verdict 1, R.PHIL.SC001.R1, SRC.OT.GEN.3.1-19",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The passive participle of ארר predicates a curse only of the serpent (v. 14) and the ground (v. 17). בַּעֲבוּרֶךָ names the occasion for the ground's curse without applying ʾārûr to the human beings themselves.",
+    "citation": "PHIL.SC.001 verdict 2, R.PHIL.SC001.R2, SRC.OT.GEN.3.1-19",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב",
+      "senseId": "R.OT.GEN.3.1-19.RETURN_TO_DUST"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by the repeated noun עָפָר in v. 19 recalling Gen 2:7, the Pual passive לֻקָּחְתָּ, and the narrative sequel barring access to the tree of life in 3:22-24.",
+    "citation": "PHIL.SC.001 verdict 3, R.OT.GEN.3.1-19.RETURN_TO_DUST, SRC.OT.GEN.3.1-19",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב",
+      "senseId": "R.OTTH.GEN.2.15-25.MUTUALITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Gen 2:18-24 establishes the woman as עֵזֶר כְּנֶגְדּוֹ and בָּשָׂר אֶחָד before the breach; placing יִמְשָׁל־בָּךְ inside the judgment speech distinguishes fractured domination from creational mutuality.",
+    "citation": "PHIL.SC.001 verdict 4, R.OTTH.GEN.2.15-25.MUTUALITY, SRC.OT.TH.GEN.2.15-25",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Causal כִּי־עָפָר אַתָּה grounds return to dust in creaturely formation from dust, and 3:22 links living forever to eating from the tree of life. Inferring intrinsic pre-fall immortality adds a premise beyond the Hebrew syntax.",
+    "citation": "PHIL.SC.001 verdict 5, PHIL.SC.001.local.5, SRC.OT.GEN.3.1-19, SRC.OT.GEN.2.9-17, SRC.OT.GEN.3.1-24, SRC.OT.TH.GEN.2.15-25, SRC.OT.GEN.2.7, SRC.HISX.LENINGRADENSIS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב",
+      "senseId": "PHIL.SC.001.local.5"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Causal כִּי־עָפָר אַתָּה grounds return to dust in creaturely formation from dust, and 3:22 links living forever to eating from the tree of life. Inferring intrinsic pre-fall immortality adds a premise beyond the Hebrew syntax.",
+    "citation": "PHIL.SC.001 verdict 5, PHIL.SC.001.local.5, SRC.OT.GEN.3.1-19, SRC.OT.GEN.2.9-17, SRC.OT.GEN.3.1-24, SRC.OT.TH.GEN.2.15-25, SRC.OT.GEN.2.7, SRC.HISX.LENINGRADENSIS",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "The Leningrad Codex (B19a) and Samaritan Pentateuch agree on אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ in Gen 3:17. LXX Genesis 3:17 reads ἐπικατάρατος ἡ γῆ ἐν τοῖς ἔργοις σου (‘cursed is the earth in your labors’), again targeting the ground. MT/SP בעבורך contains a written waw. A bare dalet/resh exchange cannot yield בעבדך, and Greek alone cannot establish that retroversion of the curse. At 3:16 LXX renders תְּשׁוּקָתֵךְ as ἡ ἀποστροφή σου (‘your turning/return’, paralleled in the Peshitta and Old Latin conversio) and יִמְשָׁל־בָּךְ as future indicative αὐτός σου κυριεύσει (‘he will rule over you’). Targum Onqelos likewise uses imperfect יִשְׁלַט בִּיךְ in 3:16 and בְּדִילָךְ in 3:17. Second-Temple reception in Sirach 25:24 and Wisdom 2:23-24 connects the Eden transgression to mortality while locating incorruption in divine creation and fidelity."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S4B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S5",
+      "status": "extant",
+      "contains": [
+       "Leningrad Codex, the pointed opening of Genesis"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Genesis 3:16 issues a moral imperative commanding husbands to dominate wives",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Ruled Out\nGenesis 3:16 issues a moral imperative commanding husbands to dominate wives\nיִמְשָׁל־בָּךְ is a declarative Qal yiqtol announcing post-transgression relational aftermath alongside pain, thorns, and toil. Neither an imperative nor a prescriptive jussive appears, so reading an announced distortion as a normative duty reverses the oracle's mood and genre."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Genesis 3:16 issues a moral imperative commanding husbands to dominate wives",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Ruled Out\nGenesis 3:16 issues a moral imperative commanding husbands to dominate wives\nיִמְשָׁל־בָּךְ is a declarative Qal yiqtol announcing post-transgression relational aftermath alongside pain, thorns, and toil. Neither an imperative nor a prescriptive jussive appears, so reading an announced distortion as a normative duty reverses the oracle's mood and genre."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. Genesis 3:17-19 pronounces a direct divine curse (ʾārûr) upon the woman or the man as persons",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Ruled Out\nGenesis 3:17-19 pronounces a direct divine curse (ʾārûr) upon the woman or the man as persons\nThe passive participle of ארר predicates a curse only of the serpent (v. 14) and the ground (v. 17). בַּעֲבוּרֶךָ names the occasion for the ground's curse without applying ʾārûr to the human beings themselves."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of Genesis 3:17-19 pronounces a direct divine curse (ʾārûr) upon the woman or the man as persons",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Ruled Out\nGenesis 3:17-19 pronounces a direct divine curse (ʾārûr) upon the woman or the man as persons\nThe passive participle of ארר predicates a curse only of the serpent (v. 14) and the ground (v. 17). בַּעֲבוּרֶךָ names the occasion for the ground's curse without applying ʾārûr to the human beings themselves."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Disobedience disrupts human work and culminates in return to mortal dust",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Admissible\nDisobedience disrupts human work and culminates in return to mortal dust\nDirectly sustained by the repeated noun עָפָר in v. 19 recalling Gen 2:7, the Pual passive לֻקָּחְתָּ, and the narrative sequel barring access to the tree of life in 3:22-24."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Disobedience disrupts human work and culminates in return to mortal dust",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Admissible\nDisobedience disrupts human work and culminates in return to mortal dust\nDirectly sustained by the repeated noun עָפָר in v. 19 recalling Gen 2:7, the Pual passive לֻקָּחְתָּ, and the narrative sequel barring access to the tree of life in 3:22-24."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Original created partnership precedes the asymmetric rule announced in 3:16",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Admissible\nOriginal created partnership precedes the asymmetric rule announced in 3:16\nGen 2:18-24 establishes the woman as עֵזֶר כְּנֶגְדּוֹ and בָּשָׂר אֶחָד before the breach; placing יִמְשָׁל־בָּךְ inside the judgment speech distinguishes fractured domination from creational mutuality."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Original created partnership precedes the asymmetric rule announced in 3:16",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Admissible\nOriginal created partnership precedes the asymmetric rule announced in 3:16\nGen 2:18-24 establishes the woman as עֵזֶר כְּנֶגְדּוֹ and בָּשָׂר אֶחָד before the breach; placing יִמְשָׁל־בָּךְ inside the judgment speech distinguishes fractured domination from creational mutuality."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. Genesis 3:19 alone proves humans possessed intrinsic immortality prior to the tree of life",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Constrained\nGenesis 3:19 alone proves humans possessed intrinsic immortality prior to the tree of life\nCausal כִּי־עָפָר אַתָּה grounds return to dust in creaturely formation from dust, and 3:22 links living forever to eating from the tree of life. Inferring intrinsic pre-fall immortality adds a premise beyond the Hebrew syntax."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. Genesis 3:19 alone proves humans possessed intrinsic immortality prior to the tree of life",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב\nLinguistically Constrained\nGenesis 3:19 alone proves humans possessed intrinsic immortality prior to the tree of life\nCausal כִּי־עָפָר אַתָּה grounds return to dust in creaturely formation from dust, and 3:22 links living forever to eating from the tree of life. Inferring intrinsic pre-fall immortality adds a premise beyond the Hebrew syntax."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.001",
+    "hingeOrDomain": "Primal rupture, relational distortion, and mortal dust",
+    "title": "Genesis 3:1-19: curse on the ground, return to dust, and descriptive rule in 3:16",
+    "sourceIds": [
+     "SRC.OT.GEN.3.1-19",
+     "SRC.OT.GEN.2.9-17",
+     "SRC.OT.GEN.3.1-24",
+     "SRC.OT.TH.GEN.2.15-25",
+     "SRC.OT.GEN.2.7",
+     "SRC.HISX.LENINGRADENSIS"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ … אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ … כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב",
+    "transliteration": "wəʾel-ʾîšēk təšûqātēk wəhûʾ yimšol-bāk … ʾărûrāh hāʾădāmāh baʿăbûrekā … kî-ʿāpār ʾattāh wəʾel-ʿāpār tāšûb",
+    "morphologicalAndSyntacticAnalysis": "In Gen 3:14 and 3:17 the Qal passive participle of ארר (ʾārûr masc. sg. in v. 14; ʾărûrāh fem. sg. in v. 17) is predicated strictly of the serpent (הַנָּחָשׁ) and the ground (הָאֲדָמָה), never of the woman or the man as persons. The prepositional phrase בַּעֲבוּרֶךָ (‘because of you’) states the occasion of the ground's curse rather than transferring ʾārûr onto the human pair. In v. 16 the rare feminine noun תְּשׁוּקָה (təšûqāh) occurs only three times in Biblical Hebrew: here, in Gen 4:7 (sin's desire toward Cain, paired with וְאַתָּה תִּמְשָׁל־בּוֹ), and in Song 7:11 (the lover's longing). The following verb יִמְשָׁל־בָּךְ (yimšol-bāk, Qal yiqtol 3ms of מָשַׁל with maqqef) stands inside a series of declarative judicial forecasts (multiplication of pain, thorns, toil, return to dust) with no imperative or prescriptive jussive commanding male domination. In v. 19 causal כִּי links return to dust (תָּשׁוּב, Qal yiqtol 2ms) directly back to Gen 2:7 (formation from עָפָר). The echo מִמֶּנָּה לֻקָּחְתָּ (Pual perfect 2ms) is in Gen 3:19, while 3:22-24 explains actual mortality through blocked access to the tree of life.",
+    "secondTempleAndManuscriptEvidence": "The Leningrad Codex (B19a) and Samaritan Pentateuch agree on אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ in Gen 3:17. LXX Genesis 3:17 reads ἐπικατάρατος ἡ γῆ ἐν τοῖς ἔργοις σου (‘cursed is the earth in your labors’), again targeting the ground. MT/SP בעבורך contains a written waw. A bare dalet/resh exchange cannot yield בעבדך, and Greek alone cannot establish that retroversion of the curse. At 3:16 LXX renders תְּשׁוּקָתֵךְ as ἡ ἀποστροφή σου (‘your turning/return’, paralleled in the Peshitta and Old Latin conversio) and יִמְשָׁל־בָּךְ as future indicative αὐτός σου κυριεύσει (‘he will rule over you’). Targum Onqelos likewise uses imperfect יִשְׁלַט בִּיךְ in 3:16 and בְּדִילָךְ in 3:17. Second-Temple reception in Sirach 25:24 and Wisdom 2:23-24 connects the Eden transgression to mortality while locating incorruption in divine creation and fidelity.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.SC001.R1",
+      "readingLabel": "Genesis 3:16 issues a moral imperative commanding husbands to dominate wives",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "יִמְשָׁל־בָּךְ is a declarative Qal yiqtol announcing post-transgression relational aftermath alongside pain, thorns, and toil. Neither an imperative nor a prescriptive jussive appears, so reading an announced distortion as a normative duty reverses the oracle's mood and genre."
+     },
+     {
+      "readingId": "R.PHIL.SC001.R2",
+      "readingLabel": "Genesis 3:17-19 pronounces a direct divine curse (ʾārûr) upon the woman or the man as persons",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The passive participle of ארר predicates a curse only of the serpent (v. 14) and the ground (v. 17). בַּעֲבוּרֶךָ names the occasion for the ground's curse without applying ʾārûr to the human beings themselves."
+     },
+     {
+      "readingId": "R.OT.GEN.3.1-19.RETURN_TO_DUST",
+      "readingLabel": "Disobedience disrupts human work and culminates in return to mortal dust",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by the repeated noun עָפָר in v. 19 recalling Gen 2:7, the Pual passive לֻקָּחְתָּ, and the narrative sequel barring access to the tree of life in 3:22-24."
+     },
+     {
+      "readingId": "R.OTTH.GEN.2.15-25.MUTUALITY",
+      "readingLabel": "Original created partnership precedes the asymmetric rule announced in 3:16",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Gen 2:18-24 establishes the woman as עֵזֶר כְּנֶגְדּוֹ and בָּשָׂר אֶחָד before the breach; placing יִמְשָׁל־בָּךְ inside the judgment speech distinguishes fractured domination from creational mutuality."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Genesis 3:19 alone proves humans possessed intrinsic immortality prior to the tree of life",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Causal כִּי־עָפָר אַתָּה grounds return to dust in creaturely formation from dust, and 3:22 links living forever to eating from the tree of life. Inferring intrinsic pre-fall immortality adds a premise beyond the Hebrew syntax."
+     }
+    ],
+    "frictionResolutionSummary": "Genesis 3 portrays a single breach of trust cascading across hiding from God, mutual blame and domination, and alienated toil on the ground without cursing human personhood. In the formal rupture model, assuming positive relay gains across the four axes and a subcritical loop gain below one, a fresh local perturbation on any single axis strictly increases the balanced burden on every axis.",
+    "formalWitnessTheorem": "DDF.CorruptionAndFormation.SinAsRelationalAndEpistemicRupture.localized_rupture_strictly_increases_every_axis",
+    "witnessModuleName": "DDF.CorruptionAndFormation.SinAsRelationalAndEpistemicRupture",
+    "witnessTypeSignature": "∀ {gain seed before after : DDF.CorruptionAndFormation.SinAsRelationalAndEpistemicRupture.Ecology}, (∀ (i : DDF.CorruptionAndFormation.SinAsRelationalAndEpistemicRupture.Axis), Real.instLT.lt (Zero.toOfNat0.ofNat 0) (gain i)) → ∀ (stable : Real.instLT.lt (DDF.CorruptionAndFormation.SinAsRelationalAndEpistemicRupture.loopGain gain) (One.toOfNat1.ofNat 1)) (origin : DDF.CorruptionAndFormation.SinAsRelationalAndEpistemicRupture.Axis) {amount : Real}, Real.instLT.lt (Zero.toOfNat0.ofNat 0) amount → DDF.CorruptionAndFormation.SinAsRelationalAndEpistemicRupture.Balanced gain seed before → DDF.CorruptionAndFormation.SinAsRelationalAndEpistemicRupture.Balanced gain (instHAdd.hAdd seed (DDF.CorruptionAndFormation.SinAsRelationalAndEpistemicRupture.pulse origin amount)) after → ∀ (i : DDF.CorruptionAndFormation.SinAsRelationalAndEpistemicRupture.Axis), And (Eq (instHSub.hSub (after i) (before i)) (DDF.CorruptionAndFormation.SinAsRelationalAndEpistemicRupture.response gain (DDF.CorruptionAndFormation.SinAsRelationalAndEpistemicRupture.pulse origin amount) ⋯ i)) (Real.instLT.lt (before i) (after i))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.GEN.3.1-19",
+     "kind": "Scripture",
+     "title": "Genesis 3:1-19 (Judgment and return to dust)",
+     "sourceDigest": "54b730319274a9dbc5fd67188e47e269a046d0687ee675a6a3eb039b3b08dcfa",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Genesis 3:19. The repeated noun links the man's identity to his destination. The preceding clause recalls his being taken from the ground.",
+       "stability": "The repetition supports the link with Genesis 2:7 within the Hebrew narrative."
+      }
+     ],
+     "blocks": "hbo/01-Gen.tlr|GEN 3:1-19",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.GEN.2.9-17",
+     "kind": "Scripture",
+     "title": "Genesis 2:9-17 (The two trees, work, permission and prohibition)",
+     "sourceDigest": "051375e6cb2d9b20a53348e827f2cad1df6040929fb2de0ae9193a5ac190f3ff",
+     "witnesses": [
+      {
+       "editionOrManuscript": "MT (BHS) / SP",
+       "variantNote": "The narrator introduces the tree of knowledge in v. 9 before the prohibition of v. 17. Compare SP אכל תאכל and מות תמות.",
+       "stability": "The permission precedes the exception in both."
+      },
+      {
+       "editionOrManuscript": "Qumran-Digital, Gen 2:14-17, 4Q2 frg. 1 ii, lines 1-4",
+       "variantNote": "In v. 15 לע֯בד֯[ה] [ו]לשמ֯ר֯ה and v. 16 אכ֯ל [תא]כ֯ל, brackets supply lost letters. Line 4 preserves מו֯ת ת֯מו֯ת.",
+       "stability": "Circles mark uncertain ink. No complete independent command may be inferred from the restorations."
+      },
+      {
+       "editionOrManuscript": "4Q8 frg. 2 line 1 (Qumran-Digital, Gen 2:17, also catalogued separately as 4Q8a)",
+       "variantNote": "The trace מות תמ֯[ות supports the doubling only in part. The end of the finite verb is supplied.",
+       "stability": "No independent evidence here for the entire temporal clause."
+      },
+      {
+       "editionOrManuscript": "Old Greek (Wevers, Göttingen Genesis)",
+       "variantNote": "Compare βρώσει φάγῃ and plural θανάτῳ ἀποθανεῖσθε.",
+       "stability": "Original Vaticanus (B) is lost from Gen 1:1 through 46:27. Its later supplement cannot attest the early Greek here."
+      }
+     ],
+     "blocks": "hbo/01-Gen.tlr|GEN 2:9-17",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.GEN.3.1-24",
+     "kind": "Scripture",
+     "title": "Genesis 3:1-24 (Question, concealment, clothing and guarded access)",
+     "sourceDigest": "6f46c2c1ae999c719d4894c8aa6f16913b1cb7b1d63fc04022430fa792114c20",
+     "witnesses": [
+      {
+       "editionOrManuscript": "MT / SP",
+       "variantNote": "MT and SP both read אף כי without the initial ה of 4Q10. Both humans hide in vv. 7-10. God clothes them in v. 21.",
+       "stability": "The work of 2:15 divides in vv. 23-24. The human works (עָבַד) the ground and the cherubim and the turning sword guard (שָׁמַר) the way."
+      },
+      {
+       "editionOrManuscript": "Qumran-Digital, 4Q10 frg. 5 lines 1-3",
+       "variantNote": "Line 2 reads האף֯[ כי אמר אלהים לא]. Initial ה survives, final ף is uncertain and the words in brackets are supplied.",
+       "stability": "Independent evidence for the letter, with the interpretation of the question still open."
+      },
+      {
+       "editionOrManuscript": "1Q1 frg. 2 lines 1-5, Gen 3:11-14",
+       "variantNote": "Line 2 retains אשר נתתה ע֯מדי. Both occurrences of ואכל in vv. 12-13 fall in restorations.",
+       "stability": "The fragment witnesses part of the replies."
+      },
+      {
+       "editionOrManuscript": "4Q2 frg. 4 and frg. 1 ii",
+       "variantNote": "Eibert Tigchelaar proposes a material join identifying text of 3:22-24 (doi:10.5281/zenodo.5590071).",
+       "stability": "Distinguish the proposed placement from a complete extant ending."
+      },
+      {
+       "editionOrManuscript": "Old Greek (Göttingen Genesis)",
+       "variantNote": "At 3:7 διηνοίχθησαν οἱ ὀφθαλμοὶ τῶν δύο καὶ ἔγνωσαν ὅτι γυμνοὶ ἦσαν. Compare Luke 24:31.",
+       "stability": "The original leaves of B are missing here."
+      }
+     ],
+     "blocks": "hbo/01-Gen.tlr|GEN 3:1-24",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.TH.GEN.2.15-25",
+     "kind": "Scripture",
+     "title": "Garden work, companionship and one flesh",
+     "sourceDigest": "82fe828602e6349cb018cfb9e08f34138317112ba1900222e98e3bdb9e3d5c99",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Primary locus: Genesis 2:18. The Hebrew excerpts follow Genesis 2:15, Genesis 2:18, Genesis 2:24. The Hebrew conclusion has a plural verb and the singular complement one flesh.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      },
+      {
+       "editionOrManuscript": "Septuagint (Old Greek), Genesis 2:24",
+       "variantNote": "The Greek supplies an explicit numeral for the two who become one flesh.",
+       "stability": "The numerical subject is explicit in this version."
+      }
+     ],
+     "blocks": "hbo/01-Gen.tlr|GEN 2:15-25",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.GEN.2.7",
+     "kind": "Scripture",
+     "title": "Genesis 2:7 (The earthling becomes a living being)",
+     "sourceDigest": "cec35821646738d45ccb678159ce4b1921d6255760ed9139cdfd867724817d40",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Genesis 2:7. The final wayhî clause follows the acts of forming from dust and breathing life. Its predicate is the two-word expression nepeš ḥayyâ.",
+       "stability": "The Masoretic and Samaritan texts give the resulting state as a living being."
+      },
+      {
+       "editionOrManuscript": "4Q2 / 4Q7, fragment 3",
+       "variantNote": "4Q2 does not preserve Genesis 2:7. Of this verse, 4Q7 fragment 3 preserves part of the opening verb. It lacks the concluding לְנֶפֶשׁ חַיָּה.",
+       "stability": "Neither fragment attests the predicate naming the living being."
+      }
+     ],
+     "blocks": "hbo/01-Gen.tlr|GEN 2:7",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HISX.LENINGRADENSIS",
+     "kind": "Historical",
+     "title": "Leningrad Codex, the pointed opening of Genesis",
+     "sourceDigest": "7ce6044b79582b841bf18e69f91d9bcb965b5afde711d517340efa7b8d794771",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.SC001.R1",
+     "sourceId": "SRC.OT.GEN.3.1-19",
+     "label": "Genesis 3:16 issues a moral imperative commanding husbands to dominate wives",
+     "originalBasis": "יִמְשָׁל־בָּךְ is a declarative Qal yiqtol announcing post-transgression relational aftermath alongside pain, thorns, and toil. Neither an imperative nor a prescriptive jussive appears, so reading an announced distortion as a normative duty reverses the oracle's mood and genre.",
+     "formalParameterTag": "philology.ruled_out.sc001.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.SC001.R2",
+     "sourceId": "SRC.OT.GEN.3.1-19",
+     "label": "Genesis 3:17-19 pronounces a direct divine curse (ʾārûr) upon the woman or the man as persons",
+     "originalBasis": "The passive participle of ארר predicates a curse only of the serpent (v. 14) and the ground (v. 17). בַּעֲבוּרֶךָ names the occasion for the ground's curse without applying ʾārûr to the human beings themselves.",
+     "formalParameterTag": "philology.ruled_out.sc001.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OT.GEN.3.1-19.RETURN_TO_DUST",
+     "sourceId": "SRC.OT.GEN.3.1-19",
+     "label": "Disobedience changes work and culminates in a return to dust",
+     "originalBasis": "Eating what was forbidden leads into the speeches about toil and the ground. The paired occurrences of עָפָר in Genesis 3:19 make material origin also the destination of the one who tills it.",
+     "formalParameterTag": "mortality.judgment.return_to_dust",
+     "isContested": false
+    },
+    {
+     "readingId": "R.OTTH.GEN.2.15-25.MUTUALITY",
+     "sourceId": "SRC.OT.TH.GEN.2.15-25",
+     "label": "A corresponding partner and shared kinship",
+     "originalBasis": "Genesis 2:18-24 answers solitude with ʿēzer kənegdō, a helper corresponding to the human. The man's recognition of shared bone and flesh and the plural wəhāyū support reciprocal obligations within the household.",
+     "formalParameterTag": "household.correspondingPartners",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55124d4b7c02e43ffde349699e4f15877869a81eaf74b8aabd004b02bc8afca5"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Genesis 3:16 issues a moral imperative commanding husbands to dominate wives",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55124d4b7c02e43ffde349699e4f15877869a81eaf74b8aabd004b02bc8afca5"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of Genesis 3:17-19 pronounces a direct divine curse (ʾārûr) upon the woman or the man as persons",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55124d4b7c02e43ffde349699e4f15877869a81eaf74b8aabd004b02bc8afca5"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Disobedience disrupts human work and culminates in return to mortal dust",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55124d4b7c02e43ffde349699e4f15877869a81eaf74b8aabd004b02bc8afca5"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Original created partnership precedes the asymmetric rule announced in 3:16",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55124d4b7c02e43ffde349699e4f15877869a81eaf74b8aabd004b02bc8afca5"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. Genesis 3:19 alone proves humans possessed intrinsic immortality prior to the tree of life",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55124d4b7c02e43ffde349699e4f15877869a81eaf74b8aabd004b02bc8afca5"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55124d4b7c02e43ffde349699e4f15877869a81eaf74b8aabd004b02bc8afca5"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55124d4b7c02e43ffde349699e4f15877869a81eaf74b8aabd004b02bc8afca5"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55124d4b7c02e43ffde349699e4f15877869a81eaf74b8aabd004b02bc8afca5"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55124d4b7c02e43ffde349699e4f15877869a81eaf74b8aabd004b02bc8afca5"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55124d4b7c02e43ffde349699e4f15877869a81eaf74b8aabd004b02bc8afca5"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55124d4b7c02e43ffde349699e4f15877869a81eaf74b8aabd004b02bc8afca5"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55124d4b7c02e43ffde349699e4f15877869a81eaf74b8aabd004b02bc8afca5"
+  }
+ ]
+}

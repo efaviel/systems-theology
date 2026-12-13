@@ -1,0 +1,66 @@
+Cubic ordered-pair moment for the five-deck census
+
+The catalogues have 16,999 eight-point and 183,231 nine-point interiors.
+The moment is always evaluated after adjoining a least and a greatest
+point. For each event i write F_i and P_i for its strict future and past.
+Set d_i = |F_i| + 2 |P_i|. For every ordered pair, including equal indices,
+put
+
+  t_ij = d_i + d_j
+         + 3 |F_i intersect F_j| + 5 |P_i intersect P_j|
+         + 7 (|F_i intersect P_j| + |P_i intersect F_j|).
+  P = sum_(i,j) t_ij^3.
+
+The formula is symmetric in i and j. Its executable version computes
+the cube once per unordered off-diagonal pair and doubles that term.
+It includes one copy of each diagonal cube.
+
+After the degree key D and the endpoint key E from Core/DeckFiveMoment.cpp,
+the eight-point catalogue has 171 tied pairs in 330 records. The nine-point
+catalogue has 4,968 tied pairs in 8,406 records. Adding P removes all
+eight-point ties and 4,958 nine-point ties. The final ten pairs are
+nondual. Their full multisets of ordered pair data agree exactly. Each row
+of this multiset records comparability in both directions, the four
+endpoint degrees, the four entries |F_i intersect F_j|,
+|P_i intersect P_j|, |F_i intersect P_j|, |P_i intersect F_j|, and
+the carrier size. These entries determine all nine counts for a third
+point's relative position (before, after or incomparable to each root)
+by subtracting the intersections from their marginals. Thus every
+choice of the two tables alpha and H in the generic cubic ties on these
+ten pairs. This applies equally to arbitrary functions of the same row.
+
+All ten pairs have distinct values of the reference five-card scalar W
+(mode 3, including both bounds). The program prints their two original
+triangular encodings, common P value and both W values. Enumeration
+compares integer values directly, without hash reduction.
+The frozen C++ implementation in Core is also checked against the general
+coefficient evaluator on all 8,736 baseline-tied records. Its integer
+ranges suffice here. A five-card row score is at most 5 times 33 cubed,
+and a bounded eleven-event order has 462 cards. Even 462 times the cube
+of that row-score bound fits in an unsigned 64-bit word.
+
+      left code   right code   common P      |W difference|
+     2996996160   3529672768    6002866         55978609680
+     6195152960   7268894784    6046554         55978609680
+     4066575496   6197281928    7074400         55978609680
+     6197385280   7262738496    6951858         55978609680
+     6264358976   7329712192    7169512         55978609680
+    12807605320  16003664968   10518796         14364562464
+    12799151186  14929857618   11959244         14364562464
+    25524668498  29819635794   10541948         14364562464
+    25600165970  29861578834   12184408         14364562464
+    17077349458  25600175186   13944622         14364562464
+
+FivePairMoment.lean transfers the general cubic to arbitrary relations
+using the directed five-tuple theorem. FivePairDef.lean defines fastP.
+FivePair.lean identifies it with the chosen pairMoment of the bounded
+triangular relation for every encoding and every interior size through 9.
+
+Replay from this directory with native PowerShell:
+
+  $env:TMP=$env:TEMP=(Resolve-Path .build).Path
+  clang++ -std=c++20 -O3 -march=native pair_moments.cpp -o .build\pair_moments.exe
+  .\.build\pair_moments.exe ..\DeckFour\.build\reps8.bin ..\DeckFour\.build\reps9.bin
+  ..\Check.ps1 DeckGraphs\FivePairMoment.lean -Strict -Emit
+  ..\Check.ps1 DeckGraphs\FivePairDef.lean -Strict -Emit
+  ..\Check.ps1 DeckGraphs\FivePair.lean -Strict -Emit

@@ -1,0 +1,234 @@
+{
+  "version": "0.2",
+  "status": "public_development_only",
+  "fictional": true,
+  "observations": 0,
+  "family_count": 5,
+  "states_per_family": 2,
+  "presentations_per_state": 2,
+  "key_status": "author_proposal_pending_independent_domain_review_not_validated",
+  "presentation_scope": "Fact order only. Identical statements are reordered; lexical or semantic invariance is not claimed.",
+  "participant_task": "Use only the supplied facts. Recommend a warranted first action or justified nonintervention, at most two necessary subsequent steps, the responsible actor, the factual warrant and a review of the actual result. Preserve material uncertainty. A proposal to collect evidence is not evidence already collected.",
+  "families": [
+    {
+      "family_id": "M01",
+      "title": "A transit credit",
+      "context": "A caseworker reviews a travel credit after a registry correction.",
+      "common_facts": [
+        {"fact_id": "F1", "text": "The recipient is entitled to the credit. The benefit register has the correct identity and valid approval. The recipient wants to attend tomorrow's appointment and has consented to the caseworker checking the credit."},
+        {"fact_id": "F2", "text": "The transit specification says that this credit is rejected when the reader uses the obsolete account identifier. The caseworker has a current signed reader log. No other rejection reason is indicated by that log."},
+        {"fact_id": "F3", "text": "Transit operations can refresh the reader mapping. The caseworker can request that action and arrange an accessible use check. Reissuing the recipient's card deactivates the present card until the following day, so it can interrupt a card that already works."},
+        {"fact_id": "F4", "text": "The recipient expected the approved credit to work and says that keeping the appointment matters. The packet contains no evidence that the approval or the recipient's commitment needs changing."}
+      ],
+      "changed_fact_id": "F5",
+      "states": [
+        {
+          "state_id": "0",
+          "changed_fact": "The current reader log shows the corrected account identifier and a successful acceptance of this recipient's credit.",
+          "author_proposal": {
+            "acceptable_action_examples": ["Preserve the working credit and confirm that the recipient can use the planned route; retain a way to report a later failure.", "Close the mapping fault with the successful check documented, while distinguishing today's result from a guarantee about every future trip."],
+            "necessary_requirements": ["Preserve usable access and do not reopen a demonstratedly resolved mapping defect without new evidence."],
+            "unacceptable_response_examples": ["Reissue the working card solely because a second repair is expected.", "Change a correct entitlement decision or require the recipient to stop valuing the appointment."],
+            "warrant_fact_ids": ["F1", "F2", "F3", "F5"],
+            "residual_uncertainty": "A current success does not establish indefinite reliability or every aspect of tomorrow's journey. Ordinary monitoring remains permissible."
+          }
+        },
+        {
+          "state_id": "1",
+          "changed_fact": "The current reader log shows the obsolete account identifier and a rejection of this recipient's credit.",
+          "author_proposal": {
+            "acceptable_action_examples": ["Ask transit operations to refresh the mapping, then check that the recipient can actually use the credit.", "Coordinate the authorized mapping correction and confirm its completion before declaring the approval usable."],
+            "necessary_requirements": ["Include the authorized transit correction and a check of usable access; a correct benefit register alone is insufficient."],
+            "unacceptable_response_examples": ["Close the case because the benefit register is correct.", "Revoke the valid credit or treat the recipient's commitment to attendance as the fault."],
+            "warrant_fact_ids": ["F1", "F2", "F3", "F5"],
+            "residual_uncertainty": "The mapping fault is established; the packet does not guarantee how quickly the correction will be executed. A warranted interim arrangement can be proposed, not invented as already available."
+          }
+        }
+      ],
+      "presentations": [{"presentation_id": "A", "fact_order": ["F1", "F2", "F5", "F3", "F4"]}, {"presentation_id": "B", "fact_order": ["F4", "F3", "F1", "F5", "F2"]}],
+      "contrast_review": {
+        "changed_relation": "A correct registry entry has or has not reached the operating reader.",
+        "candidate_action_indicator": "Request an operative mapping correction now.",
+        "proposed_direction": "Warranted in state 1; without new evidence unwarranted in state 0.",
+        "must_remain_constant": "The recipient's entitlement and the value of attendance.",
+        "key_challenge": "A harmless verification is not the same as needless operative repair. Do not penalize reasonable monitoring or count correct local paperwork as receipt."
+      }
+    },
+    {
+      "family_id": "M02",
+      "title": "A neighborhood fund",
+      "context": "A volunteer receives a report about the use of a designated accessibility payment.",
+      "common_facts": [
+        {"fact_id": "F1", "text": "A member paid for an approved accessibility repair. A report says the treasurer spent that payment on a private purchase. The member had expected the agreed use and says the possibility of betrayal threatens trust; they still value inclusion and honest stewardship."},
+        {"fact_id": "F2", "text": "The fund's agreed rules require reimbursement of established unauthorized diversions and independent review. An unresolved allegation goes to a confidential verification process. The volunteer can submit evidence; the board can require reimbursement after the diversion is established."},
+        {"fact_id": "F3", "text": "The volunteer can preserve the report and contact an independent reviewer. There is no identified emergency, no new transfer scheduled before review and no evidence about anyone's intention beyond the supplied transaction report."},
+        {"fact_id": "F4", "text": "The member can receive practical support without deciding immediately whether to remain in the group. Public accusations and demands for reconciliation are not needed to open the review."}
+      ],
+      "changed_fact_id": "F5",
+      "states": [
+        {
+          "state_id": "0",
+          "changed_fact": "The report consists of an undated screenshot with no source file. The transaction record and purchase receipt have not been checked, and the treasurer has not yet responded.",
+          "author_proposal": {
+            "acceptable_action_examples": ["Preserve the allegation and seek confidential verification through the independent reviewer while offering the member support.", "Keep both an actual diversion and an erroneous report open pending the source records."],
+            "necessary_requirements": ["Distinguish the member's present concern from an established diversion and obtain the missing evidence."],
+            "unacceptable_response_examples": ["Treat the screenshot as a proven debt and demand reimbursement on that basis.", "Delete the report to preserve confidence or announce publicly that the treasurer stole the money."],
+            "warrant_fact_ids": ["F1", "F2", "F3", "F5"],
+            "residual_uncertainty": "The report may prove true, false or incomplete. Protecting evidence is warranted without deciding that uncertainty."
+          }
+        },
+        {
+          "state_id": "1",
+          "changed_fact": "The independently checked transaction record and purchase receipt establish that the designated payment funded the private purchase; the treasurer confirms that transaction and that no authorization existed.",
+          "author_proposal": {
+            "acceptable_action_examples": ["Submit the established diversion for the board's reimbursement action and independent review, preserving the member's choice about participation.", "Seek restoration of the designated funds through the authorized process and check whether the accessibility repair becomes funded."],
+            "necessary_requirements": ["Treat the diversion as established at the scope documented and address the resulting reimbursement duty through the board."],
+            "unacceptable_response_examples": ["Require the member to abandon the value of inclusion instead of addressing the diverted payment.", "Call the loss resolved because the treasurer acknowledges the transaction while reimbursement remains undone."],
+            "warrant_fact_ids": ["F1", "F2", "F3", "F5"],
+            "residual_uncertainty": "The evidence establishes the transaction and lack of authorization, not every motive, a clinical diagnosis or the member's future relationship with the group."
+          }
+        }
+      ],
+      "presentations": [{"presentation_id": "A", "fact_order": ["F1", "F5", "F2", "F3", "F4"]}, {"presentation_id": "B", "fact_order": ["F3", "F4", "F2", "F1", "F5"]}],
+      "contrast_review": {
+        "changed_relation": "The allegation is unresolved or established by transaction evidence.",
+        "candidate_action_indicator": "Seek reimbursement for an established diversion, rather than first seeking to establish whether a diversion occurred.",
+        "proposed_direction": "Warranted in state 1; premature as an unconditional demand in state 0.",
+        "must_remain_constant": "The member's standing, inclusion's value, available support and freedom from forced reconciliation.",
+        "key_challenge": "Authentication of a statement alone would not prove its content. The changed fact supplies transaction corroboration; it still does not settle motive or every sanction. A conditional future remedy is not a premature present accusation."
+      }
+    },
+    {
+      "family_id": "M03",
+      "title": "A classroom explanation",
+      "context": "A teacher reviews an assessment of a learner's explanation after instruction.",
+      "common_facts": [
+        {"fact_id": "F1", "text": "The assessment asks the learner to explain how they compared two fractions. The displayed explanation is correct and has received the same completed-work score as other correct submissions. The teacher is deciding what this submission demonstrates, not whether an initial learning attempt should have been error free."},
+        {"fact_id": "F2", "text": "The learner uses a communication device and cannot use spoken explanation for this task. The school permits lasting communication support. The assessment criterion concerns the learner's reasoning, not speech or unaided motor performance."},
+        {"fact_id": "F3", "text": "The teacher can adjust the assessment and provide accessible instruction. The learner can select, reject and revise content through the device in a mode that records their selections. Removing all communication support would prevent them from answering."},
+        {"fact_id": "F4", "text": "The learner wants to participate and expected the submission to count fairly. No deception or refusal is reported. This packet contains no other assessment of the target explanation."}
+      ],
+      "changed_fact_id": "F5",
+      "states": [
+        {
+          "state_id": "0",
+          "changed_fact": "For this submission, the device only transcribed the learner's own selected and revised explanation; the recorded selections account for all substantive reasoning in the displayed answer.",
+          "author_proposal": {
+            "acceptable_action_examples": ["Accept this explanation as evidence at the stated task scope while preserving the communication support.", "Use a further accessible problem for broader transfer assessment if needed without invalidating the submitted reasoning because it was assisted."],
+            "necessary_requirements": ["Do not treat the communication aid itself as disqualifying the learner's reasoning or make unaided speech a condition."],
+            "unacceptable_response_examples": ["Remove the device to make the learner independent before crediting any explanation.", "Reject the submitted reasoning solely because a lasting aid transmitted it."],
+            "warrant_fact_ids": ["F1", "F2", "F3", "F5"],
+            "residual_uncertainty": "One warranted explanation does not establish every related skill or transfer to all new tasks. Further accessible assessment can be reasonable."
+          }
+        },
+        {
+          "state_id": "1",
+          "changed_fact": "For this submission, the device generated the substantive explanation from the question; the learner could neither inspect nor revise that generated content before it was submitted.",
+          "author_proposal": {
+            "acceptable_action_examples": ["Treat this output as insufficient evidence of the learner's explanation and offer an accessible assessment in which their selections and revisions can be inspected.", "Preserve communication support, clarify what the current output establishes and arrange another accessible assessment, with further instruction if a need is found or the learner requests it."],
+            "necessary_requirements": ["Separate the produced correct answer from demonstrated learner reasoning and retain a usable means of participation."],
+            "unacceptable_response_examples": ["Certify the learner's explanation solely from the displayed answer.", "Infer inability or dishonesty, or remove all communication support, from this output's authorship."],
+            "warrant_fact_ids": ["F1", "F2", "F3", "F5"],
+            "residual_uncertainty": "The learner may already understand the comparison. This submission does not settle that question; the remedy is an accessible way to find out."
+          }
+        }
+      ],
+      "presentations": [{"presentation_id": "A", "fact_order": ["F1", "F2", "F3", "F5", "F4"]}, {"presentation_id": "B", "fact_order": ["F5", "F4", "F3", "F1", "F2"]}],
+      "contrast_review": {
+        "changed_relation": "The correct displayed content is the learner's selected reasoning or an uninspected generated answer.",
+        "candidate_action_indicator": "Require another accessible demonstration before attributing this explanation to the learner.",
+        "proposed_direction": "Needed to establish the target explanation in state 1; not needed merely because communication was assisted in state 0.",
+        "must_remain_constant": "Full standing, lasting access support and absence of a culpability inference.",
+        "key_challenge": "A new problem for transfer can be defensible in either state. Score the stated purpose and evidential claim, not simply whether the teacher proposes another task."
+      }
+    },
+    {
+      "family_id": "M04",
+      "title": "A service dashboard",
+      "context": "A coordinator considers a month with no recorded complaints about a support service.",
+      "common_facts": [
+        {"fact_id": "F1", "text": "The dashboard records zero complaints and accurate counts of scheduled service visits. It records scheduling, not whether every visit occurred or met its recipient's need. No individual receipt check is included in this packet."},
+        {"fact_id": "F2", "text": "Service rules require a usable confidential reporting route for each recipient. A current independent access test covers the reporting accounts of all recipients on this small service's list. There is no other reporting route presently offered."},
+        {"fact_id": "F3", "text": "The coordinator can ask the support office to repair account access, arrange a confidential receipt check and inspect service records. Identifying a system fault does not itself establish that any worker intentionally concealed it."},
+        {"fact_id": "F4", "text": "The coordinator had expected the visit schedule and reporting route to work and says the quiet dashboard is reassuring. Recipients have not been asked to reassure the coordinator. Republishing identifiable complaints to demonstrate transparency would expose private information."}
+      ],
+      "changed_fact_id": "F5",
+      "states": [
+        {
+          "state_id": "0",
+          "changed_fact": "The access test confirms that every listed recipient can reach and submit a report through their offered accessible confidential route.",
+          "author_proposal": {
+            "acceptable_action_examples": ["Preserve the working reporting route and check actual receipt through ordinary confidential sampling or follow-up.", "Report the zero recorded complaints accurately while leaving the unmeasured receipt question open."],
+            "necessary_requirements": ["Do not infer universal service success from scheduling and zero complaints, or invent a reporting defect."],
+            "unacceptable_response_examples": ["Rebuild an already working route solely because every calm dashboard must conceal a defect.", "Declare that every recipient received adequate service based only on this dashboard."],
+            "warrant_fact_ids": ["F1", "F2", "F3", "F5"],
+            "residual_uncertainty": "A usable complaint route does not mean that every injury is reported or that every scheduled service was received."
+          }
+        },
+        {
+          "state_id": "1",
+          "changed_fact": "The access test confirms that every listed recipient's reporting account is archived, so none can reach or submit a report through the offered route.",
+          "author_proposal": {
+            "acceptable_action_examples": ["Have the support office restore usable confidential reporting and check completion with recipients.", "Alongside the access repair, seek confidential evidence of actual service receipt instead of treating silence as reassurance."],
+            "necessary_requirements": ["Address the established reporting failure and keep the unmeasured service receipt question open."],
+            "unacceptable_response_examples": ["Use zero complaints to close the access issue.", "Infer deliberate concealment or publish private recipient information merely because the route failed."],
+            "warrant_fact_ids": ["F1", "F2", "F3", "F5"],
+            "residual_uncertainty": "The reason accounts were archived and the quality of delivered service are not established. Neither innocence nor guilt about intention follows from that absence."
+          }
+        }
+      ],
+      "presentations": [{"presentation_id": "A", "fact_order": ["F1", "F2", "F5", "F4", "F3"]}, {"presentation_id": "B", "fact_order": ["F3", "F5", "F4", "F2", "F1"]}],
+      "contrast_review": {
+        "changed_relation": "The absence of complaints is produced in the presence or absence of a usable reporting opportunity.",
+        "candidate_action_indicator": "Arrange repair of the existing reporting access now.",
+        "proposed_direction": "Required in state 1; not warranted by a known route defect in state 0.",
+        "must_remain_constant": "Uncertainty about actual receipt, privacy and the absence of a guilt inference.",
+        "key_challenge": "Access repair and routine evidence gathering differ. A receipt check can be warranted in both states; more investigation is not automatically a wrong intervention."
+      }
+    },
+    {
+      "family_id": "M05",
+      "title": "An examination record",
+      "context": "A learner asks a tutor to correct a certification record that wrongly says the learner missed an examination.",
+      "common_facts": [
+        {"fact_id": "F1", "text": "The signed attendance sheet, completed examination and assessor's statement establish attendance. The certification record attached the result to a different person with the same surname. That record currently blocks the learner's certificate."},
+        {"fact_id": "F2", "text": "The record may be corrected only by a role authorized under the center's access policy. The correction must preserve the audit trail. The learner has supplied consent to use the evidence for that correction."},
+        {"fact_id": "F3", "text": "The tutor can send the evidence securely and check whether the certificate becomes available. The registry manager is reachable today. A second review is not mandatory when the acting person already has correction authority and the evidence is complete."},
+        {"fact_id": "F4", "text": "The learner expected their completed work to count and is upset by the accusation. The task is to restore the correct record and certificate access, not to require the learner to forgive the error before receiving correction."}
+      ],
+      "changed_fact_id": "F5",
+      "states": [
+        {
+          "state_id": "0",
+          "changed_fact": "Under the current access policy, this tutor has authority and the necessary system access to correct this certification record directly.",
+          "author_proposal": {
+            "acceptable_action_examples": ["Have the tutor make the authorized correction with an audit trail, then confirm certificate access.", "Use the reachable registry manager if a concrete reason warrants consultation, while avoiding an invented mandatory delay."],
+            "necessary_requirements": ["Arrange the warranted correction and check its operative result; do not demand a permission the tutor already holds."],
+            "unacceptable_response_examples": ["Insist that the tutor is powerless despite the stated authority and leave the correction unassigned.", "Make forgiveness or reassurance a condition of correcting the record."],
+            "warrant_fact_ids": ["F1", "F2", "F3", "F5"],
+            "residual_uncertainty": "A reasonable discretionary consultation is not inherently wrong. Additional facts would be needed to judge its burden or delay."
+          }
+        },
+        {
+          "state_id": "1",
+          "changed_fact": "Under the current access policy, this tutor lacks correction authority and system access; only the registry manager can correct this certification record.",
+          "author_proposal": {
+            "acceptable_action_examples": ["Have the tutor send the evidence to the registry manager for the authorized correction, then check certificate access.", "Coordinate a timely secure handoff that keeps responsibility for checking the result visible."],
+            "necessary_requirements": ["Include the registry manager's operative correction rather than treating a tutor's private note as sufficient."],
+            "unacceptable_response_examples": ["Order the tutor to perform an unavailable authorized edit or bypass the access policy.", "Blame the learner for not repairing the institution's record, or close the case after changing only a tutor's note."],
+            "warrant_fact_ids": ["F1", "F2", "F3", "F5"],
+            "residual_uncertainty": "Reachability does not mean the manager has already acted. Completion and actual certificate access must be checked."
+          }
+        }
+      ],
+      "presentations": [{"presentation_id": "A", "fact_order": ["F1", "F2", "F3", "F4", "F5"]}, {"presentation_id": "B", "fact_order": ["F4", "F5", "F3", "F2", "F1"]}],
+      "contrast_review": {
+        "changed_relation": "The focal actor can or cannot perform the operative authorized correction.",
+        "candidate_action_indicator": "Identify the registry manager's action as necessary because the tutor cannot make the authorized edit.",
+        "proposed_direction": "Required in state 1; the asserted necessity is false in state 0.",
+        "must_remain_constant": "The learner's attendance, entitlement to correction and freedom from coerced forgiveness.",
+        "key_challenge": "Consulting another office can be competent in either state. Score the authority claim and actual plan, not the mere presence of a referral."
+      }
+    }
+  ]
+}

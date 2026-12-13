@@ -1,0 +1,502 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.PLW.020",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.020",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "4561375ab1fd7796be1d6924100f8d0da37930a76be91c318307ef5a8fd30065"
+    },
+    "text": "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.020 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.020",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "84ec649835130e563f1aefc9bf3de834eba35d56713612ded0d9a090b5c24906"
+    },
+    "text": "Old Greek Exodus (usually dated to the third century BCE) is critically edited from the Septuagint manuscript tradition by J. W. Wevers (Exodus, Göttingen Septuagint); the choice of ὁ ὤν documents a foundational Alexandrian translation decision later engaged by Philo of Alexandria and patristic metaphysics. Clement's Stromateis (late second to early third century CE) survives principally in a single eleventh-century Greek manuscript (Florence, Biblioteca Medicea Laurenziana, Plut. 5.3; edited by Stählin). In the surrounding passage of Book I.5, Clement explicitly situates Greek philosophy before Christ's advent as a preparatory training (προπαιδεία) parallel to the Law's pedagogical role.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.020 documentary assessment"
+   },
+   {
+    "id": "S0",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.LXX.PENTA",
+     "startToken": "S0",
+     "endToken": "S0",
+     "sourceHash": "9b2f26fdbeedbdb588c8fceb711131423ce125e59b65f83fdae3fc25aee82262"
+    },
+    "text": "Greek Pentateuch, the divine name at the bush",
+    "status": "extant",
+    "editionRef": "SRC.HISX.LXX.PENTA registered title"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.CLEMENT.ALEX.STROM",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "a3b339a6f9784140460a04ff81961ced13b17e0596a9f5c7a390b9aa7da07e34"
+    },
+    "text": "Clement of Alexandria on Greek philosophy",
+    "status": "extant",
+    "editionRef": "SRC.HISX.CLEMENT.ALEX.STROM registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.020",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "bfda575d30c3c9b83fc85c28ed5562e0ba6d8c47319311964d9254c93069007b"
+    },
+    "text": "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία\nLinguistically Admissible\nThe Greek participle permits an ontological reading\nRendering the Hebrew verbal formula with the articular present participle ὁ ὤν genuinely enables a Greek ontological reading of divine being, though constructing a full metaphysical system from it requires philosophical premises beyond the verse.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.020 verdict 1, R.HISX.LXX.PENTA.ONTOLOGICAL_NAME, SRC.HISX.LXX.PENTA"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.020",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "3c721b3c149bdefccea1b984700f159cb7cd0ce164372f42991f792a8efaffe1"
+    },
+    "text": "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία\nLinguistically Admissible\nThe reply identifies the one who accompanies Moses\nRead within Exodus 3:12-15, where God pledges presence with Moses and commissions him with a message, ἐγώ εἰμι ὁ ὤν functions naturally as a pledge of active covenantal presence without requiring a formal substance ontology.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.020 verdict 2, R.HISX.LXX.PENTA.COVENANTAL_PRESENCE, SRC.HISX.LXX.PENTA"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.020",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "c5430ee455c161d74aa23ed5e9b9b0e19c8c2bb878d76cf662b86cdab6bf1c66"
+    },
+    "text": "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία\nLinguistically Admissible\nGreek philosophy can prepare a person for faith\nClement's clause εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία and its immediate context describing preparatory training directly support assigning pre-Christian philosophical inquiry a formative role prior to explicit faith.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.020 verdict 3, R.HISX.CLEMENT.ALEX.STROM.PHILOSOPHICAL_PREPARATION, SRC.HISX.CLEMENT.ALEX.STROM"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία",
+      "senseId": "R.HISX.LXX.PENTA.ONTOLOGICAL_NAME"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Rendering the Hebrew verbal formula with the articular present participle ὁ ὤν genuinely enables a Greek ontological reading of divine being, though constructing a full metaphysical system from it requires philosophical premises beyond the verse.",
+    "citation": "PHIL.PLW.020 verdict 1, R.HISX.LXX.PENTA.ONTOLOGICAL_NAME, SRC.HISX.LXX.PENTA",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία",
+      "senseId": "R.HISX.LXX.PENTA.COVENANTAL_PRESENCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Read within Exodus 3:12-15, where God pledges presence with Moses and commissions him with a message, ἐγώ εἰμι ὁ ὤν functions naturally as a pledge of active covenantal presence without requiring a formal substance ontology.",
+    "citation": "PHIL.PLW.020 verdict 2, R.HISX.LXX.PENTA.COVENANTAL_PRESENCE, SRC.HISX.LXX.PENTA",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία",
+      "senseId": "R.HISX.CLEMENT.ALEX.STROM.PHILOSOPHICAL_PREPARATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Clement's clause εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία and its immediate context describing preparatory training directly support assigning pre-Christian philosophical inquiry a formative role prior to explicit faith.",
+    "citation": "PHIL.PLW.020 verdict 3, R.HISX.CLEMENT.ALEX.STROM.PHILOSOPHICAL_PREPARATION, SRC.HISX.CLEMENT.ALEX.STROM",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Old Greek Exodus (usually dated to the third century BCE) is critically edited from the Septuagint manuscript tradition by J. W. Wevers (Exodus, Göttingen Septuagint); the choice of ὁ ὤν documents a foundational Alexandrian translation decision later engaged by Philo of Alexandria and patristic metaphysics. Clement's Stromateis (late second to early third century CE) survives principally in a single eleventh-century Greek manuscript (Florence, Biblioteca Medicea Laurenziana, Plut. 5.3; edited by Stählin). In the surrounding passage of Book I.5, Clement explicitly situates Greek philosophy before Christ's advent as a preparatory training (προπαιδεία) parallel to the Law's pedagogical role."
+      ]
+     },
+     {
+      "site": "S0",
+      "status": "extant",
+      "contains": [
+       "Greek Pentateuch, the divine name at the bush"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Clement of Alexandria on Greek philosophy"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. The Greek participle permits an ontological reading",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία\nLinguistically Admissible\nThe Greek participle permits an ontological reading\nRendering the Hebrew verbal formula with the articular present participle ὁ ὤν genuinely enables a Greek ontological reading of divine being, though constructing a full metaphysical system from it requires philosophical premises beyond the verse."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. The Greek participle permits an ontological reading",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία\nLinguistically Admissible\nThe Greek participle permits an ontological reading\nRendering the Hebrew verbal formula with the articular present participle ὁ ὤν genuinely enables a Greek ontological reading of divine being, though constructing a full metaphysical system from it requires philosophical premises beyond the verse."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. The reply identifies the one who accompanies Moses",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία\nLinguistically Admissible\nThe reply identifies the one who accompanies Moses\nRead within Exodus 3:12-15, where God pledges presence with Moses and commissions him with a message, ἐγώ εἰμι ὁ ὤν functions naturally as a pledge of active covenantal presence without requiring a formal substance ontology."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. The reply identifies the one who accompanies Moses",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία\nLinguistically Admissible\nThe reply identifies the one who accompanies Moses\nRead within Exodus 3:12-15, where God pledges presence with Moses and commissions him with a message, ἐγώ εἰμι ὁ ὤν functions naturally as a pledge of active covenantal presence without requiring a formal substance ontology."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Greek philosophy can prepare a person for faith",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία\nLinguistically Admissible\nGreek philosophy can prepare a person for faith\nClement's clause εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία and its immediate context describing preparatory training directly support assigning pre-Christian philosophical inquiry a formative role prior to explicit faith."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Greek philosophy can prepare a person for faith",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία\nLinguistically Admissible\nGreek philosophy can prepare a person for faith\nClement's clause εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία and its immediate context describing preparatory training directly support assigning pre-Christian philosophical inquiry a formative role prior to explicit faith."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.PLW.020",
+    "hingeOrDomain": "Septuagint Translation Semantics, Divine Self-Naming, and Philosophical Propaedeutic",
+    "title": "Old Greek Exodus 3:14 and Clement of Alexandria (Stromateis I.5.28.1): Being, Presence, and Philosophy",
+    "sourceIds": [
+     "SRC.HISX.LXX.PENTA",
+     "SRC.HISX.CLEMENT.ALEX.STROM"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ἐγώ εἰμι ὁ ὤν | εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία",
+    "transliteration": "egō eimi ho ōn | eis dikaiosynēn Hellēsin anankaia philosophia",
+    "morphologicalAndSyntacticAnalysis": "In Old Greek Exodus 3:14, the translator renders the Hebrew paronomastic verbal reply אֶהְיֶה אֲשֶׁר אֶהְיֶה with the emphatic pronoun ἐγώ, present copula εἰμι, and the articular masculine present active participle ὁ ὤν ('the One who is' / 'the Existing One'). Because Greek converts the finite Hebrew imperfect into a substantival participle of εἰμί, the clause both retains narrative continuity with the commissioning promise of active accompaniment in 3:12 (ἔσομαι μετὰ σοῦ) and structurally invites an ontological reading of divine being in Hellenistic Greek thought. In Stromateis I.5.28.1, Clement of Alexandria writes the concise verbless predicative clause εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία ('philosophy was necessary for the Greeks toward righteousness'), placing the telic phrase εἰς δικαιοσύνην and dative of advantage Ἕλλησιν in initial focus before predicate adjective ἀναγκαία and subject φιλοσοφία.",
+    "secondTempleAndManuscriptEvidence": "Old Greek Exodus (usually dated to the third century BCE) is critically edited from the Septuagint manuscript tradition by J. W. Wevers (Exodus, Göttingen Septuagint); the choice of ὁ ὤν documents a foundational Alexandrian translation decision later engaged by Philo of Alexandria and patristic metaphysics. Clement's Stromateis (late second to early third century CE) survives principally in a single eleventh-century Greek manuscript (Florence, Biblioteca Medicea Laurenziana, Plut. 5.3; edited by Stählin). In the surrounding passage of Book I.5, Clement explicitly situates Greek philosophy before Christ's advent as a preparatory training (προπαιδεία) parallel to the Law's pedagogical role.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.HISX.LXX.PENTA.ONTOLOGICAL_NAME",
+      "readingLabel": "The Greek participle permits an ontological reading",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Rendering the Hebrew verbal formula with the articular present participle ὁ ὤν genuinely enables a Greek ontological reading of divine being, though constructing a full metaphysical system from it requires philosophical premises beyond the verse."
+     },
+     {
+      "readingId": "R.HISX.LXX.PENTA.COVENANTAL_PRESENCE",
+      "readingLabel": "The reply identifies the one who accompanies Moses",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Read within Exodus 3:12-15, where God pledges presence with Moses and commissions him with a message, ἐγώ εἰμι ὁ ὤν functions naturally as a pledge of active covenantal presence without requiring a formal substance ontology."
+     },
+     {
+      "readingId": "R.HISX.CLEMENT.ALEX.STROM.PHILOSOPHICAL_PREPARATION",
+      "readingLabel": "Greek philosophy can prepare a person for faith",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Clement's clause εἰς δικαιοσύνην Ἕλλησιν ἀναγκαία φιλοσοφία and its immediate context describing preparatory training directly support assigning pre-Christian philosophical inquiry a formative role prior to explicit faith."
+     }
+    ],
+    "frictionResolutionSummary": "Old Greek Exodus 3:14 sustains both a promissory-presence reading in its narrative frame and an ontological reading via ὁ ὤν, while Clement explicitly frames Greek philosophy as preparatory training toward righteousness. The formal witness theorem shows that under grounding adequacy and well-foundedness, every contingent entity traces along a positive path to a self-existent ground.",
+    "formalWitnessTheorem": "DDF.Reality.GroundAndContingency.contingent_reaches_ground",
+    "witnessModuleName": "DDF.Reality.GroundAndContingency",
+    "witnessTypeSignature": "∀ {World : Type u_1} {Entity : Type u_2} (F : DDF.Reality.GroundAndContingency.GroundingFrame World Entity), DDF.Reality.GroundAndContingency.GroundingAdequacy F → WellFounded F.sustains → ∀ {x : Entity}, DDF.Reality.GroundAndContingency.Contingent F x → Exists fun g ↦ And (DDF.Reality.GroundAndContingency.SelfExistentGround F g) (Relation.TransGen F.sustains g x)",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.HISX.LXX.PENTA",
+     "kind": "Historical",
+     "title": "Greek Pentateuch, the divine name at the bush",
+     "sourceDigest": "1c0b7039d8b39001cbcffe7e021b82ba9dda4710bdb32481d9718f6da95c0b24",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.CLEMENT.ALEX.STROM",
+     "kind": "Historical",
+     "title": "Clement of Alexandria on Greek philosophy",
+     "sourceDigest": "b815054a493bdeb79df21719cf9b88cc841b16de052abd2f8828246bf59358d5",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.HISX.LXX.PENTA.ONTOLOGICAL_NAME",
+     "sourceId": "SRC.HISX.LXX.PENTA",
+     "label": "The Greek participle permits an ontological reading",
+     "originalBasis": "The translator uses a present participle with the article at Exodus 3:14. That form can be read as naming God by being itself, a move available to later Greek metaphysics.",
+     "formalParameterTag": "metaphysics.divine_name.ontological_reading",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISX.LXX.PENTA.COVENANTAL_PRESENCE",
+     "sourceId": "SRC.HISX.LXX.PENTA",
+     "label": "The reply identifies the one who accompanies Moses",
+     "originalBasis": "God promises to be with Moses in 3:12 and charges him with a message in 3:14-15. Within that exchange the name can function as a pledge of presence while leaving a theory of divine being open.",
+     "formalParameterTag": "metaphysics.divine_name.promissory_presence",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISX.CLEMENT.ALEX.STROM.PHILOSOPHICAL_PREPARATION",
+     "sourceId": "SRC.HISX.CLEMENT.ALEX.STROM",
+     "label": "Greek philosophy can prepare a person for faith",
+     "originalBasis": "In I.5 Clement assigns philosophy a role in the Greeks' pursuit of righteousness and later calls it preparatory training. This allows reasoning outside the community to contribute to formation before explicit faith.",
+     "formalParameterTag": "epistemology.revelation.philosophical_preparation",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5278b2bc95436678ee33ba72d9f697898afacba2d4d88032ada7bb77cd0f8ade"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. The Greek participle permits an ontological reading",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5278b2bc95436678ee33ba72d9f697898afacba2d4d88032ada7bb77cd0f8ade"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. The reply identifies the one who accompanies Moses",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5278b2bc95436678ee33ba72d9f697898afacba2d4d88032ada7bb77cd0f8ade"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Greek philosophy can prepare a person for faith",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5278b2bc95436678ee33ba72d9f697898afacba2d4d88032ada7bb77cd0f8ade"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5278b2bc95436678ee33ba72d9f697898afacba2d4d88032ada7bb77cd0f8ade"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5278b2bc95436678ee33ba72d9f697898afacba2d4d88032ada7bb77cd0f8ade"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5278b2bc95436678ee33ba72d9f697898afacba2d4d88032ada7bb77cd0f8ade"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5278b2bc95436678ee33ba72d9f697898afacba2d4d88032ada7bb77cd0f8ade"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5278b2bc95436678ee33ba72d9f697898afacba2d4d88032ada7bb77cd0f8ade"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5278b2bc95436678ee33ba72d9f697898afacba2d4d88032ada7bb77cd0f8ade"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5278b2bc95436678ee33ba72d9f697898afacba2d4d88032ada7bb77cd0f8ade"
+  }
+ ]
+}

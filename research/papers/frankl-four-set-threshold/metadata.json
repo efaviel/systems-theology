@@ -1,0 +1,49 @@
+{
+  "status": "AI-assisted working paper. Not peer reviewed.",
+  "slug": "frankl-four-set-threshold",
+  "number": 7,
+  "title": "The Frankl-complete threshold for four-sets",
+  "shortTitle": "The four-set threshold",
+  "subtitle": "The leading constant, ordered stability and a packing by pairs",
+  "author": "Elijah Faviel",
+  "affiliation": "Systems Theology Research Division",
+  "date": "2026-12-13",
+  "discipline": "Extremal Set Theory and Combinatorics",
+  "msc2020": [
+    "05D05",
+    "05B05",
+    "68V15"
+  ],
+  "keywords": [
+    "union-closed families",
+    "Frankl-completeness",
+    "stability",
+    "pair packing",
+    "formal proof"
+  ],
+  "abstract": "How many distinct four-sets on n points guarantee that in every finite union-closed extension some point of the original family occurs in at least half the members? We prove that the threshold is n²/4 + O(n), answering the four-set case of a limit question of Liu. The factor 1/4 comes from a packing. We order the points of a non-forcing family and discard O(n) sets. Each remaining set receives two pairs of its own points, both ending at its last point, with no pair used twice. A family within O(n) of the threshold therefore uses all but O(n) pairs. The same order controls every induced prefix and bounds the point degrees from both sides with linear total error. We give finite certificates and a formalization of the counting argument in Lean 4.",
+  "keyResults": [
+    "The ratio FC(4,n)/n² tends to 1/4 with absolute error O(1/n).",
+    "After O(n) deletions, every remaining set receives two pairs meeting at its last point, with no pair assigned twice.",
+    "In a near-extremal family, the number of sets ending at position j differs from j/2 by O(n) in total absolute error over all positions.",
+    "Point degrees lie between n − 1 − j/2 and 2(n − 1) − 3j/2 up to O(n) total error. The ordered-block construction approaches both bounds within a constant."
+  ],
+  "leanModules": [
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.OpenCombinatoricsCausalDecksAndKemeny",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCAsym.Quadratic",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCProjection.PairDegree",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCAsym.EveryCore",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCDesign.RootedDegree",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCDesign.RootedStars",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.DeckGraphs.LongPathScore",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCDesign.ResidualCases",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCPositive.AmbientCaps",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCProjection.ExceptionalCounts",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCProjection.LocalCharge",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCProjection.QuarterBound",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCProjection.Quarter"
+  ],
+  "verifiedDeclarationsCount": 25,
+  "pages": 11,
+  "standaloneProof": true
+}

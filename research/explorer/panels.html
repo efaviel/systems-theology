@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Symmetric panels · DDF research library</title>
+  <meta name="description" content="Test whether one device can meet calibration and disagreement rates for a panel of binary readers. Inspect the exact arithmetic and the limiting distribution.">
+  <link rel="stylesheet" href="./panels.css">
+  <script src="./panels.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <svg class="seal" viewBox="0 0 44 44" stroke="currentColor" fill="none" stroke-width="1.4" aria-hidden="true">
+        <circle cx="22" cy="22" r="19"/><path d="m22 4 15 18-15 18L7 22Z M22 4v36 M7 22h30"/>
+        <circle cx="22" cy="22" r="4.5" fill="currentColor"/>
+      </svg>
+      <a class="brand" href="/explorer/library.html"><span class="eyebrow">Divine Design Framework</span>Research library</a>
+      <nav aria-label="Research">
+        <a href="/explorer/library.html#study:panels">Study record</a>
+        <a href="/docs/research/physics/symmetric-panels.md">Read the proof ↗</a>
+        <button type="button" id="theme" aria-label="Toggle light or dark theme" title="Toggle light or dark theme">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="4"/><path d="M10 1v2m0 14v2M1 10h2m14 0h2M3.6 3.6 5 5m10 10 1.4 1.4M3.6 16.4 5 15M15 5l1.4-1.4"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <div class="eyebrow">Physics · Symmetric panels</div>
+      <h1>Can one device serve every reader?</h1>
+      <p>Each reader reports a bit. Give them the same calibration error and every pair the same disagreement rates in the ordinary and phase experiments.</p>
+    </div>
+    <noscript>Enable JavaScript and open this page on the local research server to run the calculator.</noscript>
+    <div class="workspace">
+      <form id="controls" novalidate autocomplete="off">
+        <label class="eyebrow" for="example">Try a study</label>
+        <select id="example">
+          <option value="five">The fifth reader</option>
+          <option value="three">Three minority sizes</option>
+          <option value="interior">Interior rescue</option>
+          <option value="infinite">Every finite size</option>
+          <option value="near">One trillionth over the limit</option>
+          <option value="arm">A single arm fails</option>
+          <option value="custom" disabled>Custom rates</option>
+        </select>
+        <p class="small" id="lesson"></p>
+        <div class="count">
+          <label for="n">Readers <i>n</i></label>
+          <div><button id="less" type="button" aria-label="Remove one reader">−</button><input id="n" name="n" inputmode="numeric" maxlength="40" required><button id="more" type="button" aria-label="Add one reader">+</button></div>
+        </div>
+        <div class="switch" role="group" aria-label="Rate inputs">
+          <button type="button" id="fixed" aria-pressed="true">Fixed rates</button>
+          <button type="button" id="interval" aria-pressed="false">Rate intervals</button>
+        </div>
+        <div class="fields">
+          <span class="column" hidden>Lower</span><span class="column" hidden>Upper</span>
+          <label for="a">Calibration error <i>a</i></label>
+          <input id="a" name="a" maxlength="64" spellcheck="false" required>
+          <input id="A" name="A" aria-label="Upper calibration error" maxlength="64" spellcheck="false" required disabled>
+          <label for="d">Ordinary disagreement <i>d</i></label>
+          <input id="d" name="d" maxlength="64" spellcheck="false" required>
+          <input id="D" name="D" aria-label="Upper ordinary disagreement" maxlength="64" spellcheck="false" required disabled>
+          <label for="r">Phase disagreement <i>r</i></label>
+          <input id="r" name="r" maxlength="64" spellcheck="false" required>
+          <input id="R" name="R" aria-label="Upper phase disagreement" maxlength="64" spellcheck="false" required disabled>
+        </div>
+        <p class="small">Use fractions or decimals from 0 to 1. Both endpoints of an interval are included.</p>
+        <button type="submit" id="calculate">Check panel <span aria-hidden="true">→</span></button>
+        <p id="error" role="alert"></p>
+        <details>
+          <summary>What do the rates measure?</summary>
+          <p><i>a</i> is each reader’s chance of disagreeing with the reference bit saved during a calibration trial.</p>
+          <p><i>d</i> is the chance that a pair disagrees in an ordinary trial. <i>r</i> measures disagreement after a phase operation without a reference readout.</p>
+          <p>The three trials keep the preparation and device fixed. <a href="/docs/research/physics/joint-records.md#what-is-measured">Compare protocols ↗</a></p>
+        </details>
+      </form>
+      <div class="output">
+        <p id="status" role="status">Checking the panel…</p>
+        <article id="result" hidden aria-labelledby="verdict">
+          <div class="tools">
+            <span id="scope" class="eyebrow"></span>
+            <button id="copy" type="button">Copy link</button>
+            <button id="download" type="button">Download JSON</button>
+          </div>
+          <input id="manual" readonly hidden aria-label="Copy this panel link">
+          <h2 id="verdict" tabindex="-1"></h2>
+          <p id="summary"></p>
+          <div id="actions"></div>
+          <section id="rangeResult" hidden>
+            <h3>Rate comparisons</h3>
+            <table>
+              <thead><tr><th>Selection</th><th>Error</th><th>Ordinary</th><th>Phase</th></tr></thead>
+              <tbody id="comparisons"></tbody>
+            </table>
+            <p id="rangeNote" class="small"></p>
+          </section>
+          <section id="bias">
+            <h3>Calibration bias</h3>
+            <div id="gauges"></div>
+            <p class="small">Bars show rounded magnitudes on a 0 to 1 scale. The decision uses the exact fractions under the square roots.</p>
+          </section>
+          <section id="distribution">
+            <h3>How the two experiments reach the ceiling</h3>
+            <p class="small" id="regime"></p>
+            <table>
+              <thead><tr><th>Minority size</th><th class="ordinary">Ordinary mass</th><th class="phase">Phase mass</th></tr></thead>
+              <tbody id="support"></tbody>
+            </table>
+            <p class="small">Minority size counts readers on the less common side of a split. Zero means unanimous. Each column totals one.</p>
+          </section>
+          <details>
+            <summary>What does the calculation establish?</summary>
+            <p>A feasible result means a common device can realize the symmetric rates in the signed-cell model. A fixed panel must fit both pair rates and reach the requested bias |1 − 2a|. At fixed rates, removing readers preserves feasibility.</p>
+            <p>For intervals, the calculation tests whether some triple works and whether every symmetric triple works. The best certificate tests the most favorable rates in the box. A successful example alone cannot certify the entire box.</p>
+            <p>The JSON download contains the exact inputs and solver output for replay with the <a href="/docs/research/physics/symmetric-panels.md">panel study</a>.</p>
+          </details>
+        </article>
+        <p class="sr" id="announcement" aria-live="polite"></p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,875 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.PLW.005",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.005",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "e43d1c3ff076703fbe786d2d837fe4938d42fc053d3cc2fb44d8862b2fa6e613"
+    },
+    "text": "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.005 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.005",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "2129bcedd483d87c97133f33a4b920c8da56e6c78ea74910f6baf5661bee72c6"
+    },
+    "text": "Lev 19:17 LXX also commands reproof of a neighbor. In 1QS 5:24-6:1, reproof precedes bringing the matter to the Many. That community rule supplies a procedural parallel without specifying a general safety exception. The bound Bezae profile samples Luke 6:4. Evidence for εἰς σέ comes from D at Matt 18:15 itself. Matt 18:6-10 warns against causing little ones who believe to stumble and against despising them. Sherman and Strang's restorative-justice research concerns the conditions of contemporary practice.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.005 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MAT 18:15",
+     "startToken": "40018015002",
+     "endToken": "40018015002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.MATT.18.15-17, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MAT 18:6",
+     "startToken": "40018006002",
+     "endToken": "40018006002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.MATT.18.6-10, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.BEZAE",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "9311a7e231024f0d5c75b876fc97abf919801fd994e2913949fc06463561155d"
+    },
+    "text": "Codex Bezae, the Sabbath worker",
+    "status": "extant",
+    "editionRef": "SRC.HISX.BEZAE registered title"
+   },
+   {
+    "id": "S4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.EMP.RESTORATIVE.SHERMAN",
+     "startToken": "S4",
+     "endToken": "S4",
+     "sourceHash": "baf3651b8401d0da4fbe3afc4e4cf7d12a8ac7fd5e1e87421babf25ab0c5f424"
+    },
+    "text": "Restorative Justice Conferencing RCT Meta-Analysis and Safety Scope",
+    "status": "extant",
+    "editionRef": "SRC.EMP.RESTORATIVE.SHERMAN registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.005",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "ba8831ad8bd3b3c18dcea4d40e685430a80d4ae486b0e5c187a6eae04c9c302a"
+    },
+    "text": "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Constrained\nPrivate confrontation must precede any external report of the offense\nBoth forms direct the addressee to reprove the other privately. Making that step a prerequisite for external reporting, including in a case of coercion or violence, extends the rule beyond its stated sequence.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.005 verdict 1, R.GA.MATT18.15.UNIVERSAL_CONFRONTATION_MISREADING, SRC.NT.MATT.18.15-17"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.005",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "bfd50fd052b50c204b0d80980f7edd088310060ffe1887273417f17a928907f6"
+    },
+    "text": "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Constrained\nThe private step applies only where a separate determination of safety permits it\nIn the longer text εἰς σέ identifies the person wronged. Neither that phrase nor ἀδελφός supplies an assessment of safety, power or the kind of offense.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.005 verdict 2, R.GA.MATT18.15.PRIVATE_DISPUTE_SCOPE_NOT_ABUSE_MEDIATION, SRC.NT.MATT.18.15-17"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.005",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "89b3c5148903a38ab1c9e7f547b44044dd5279761a61160561bd3c70f911636c"
+    },
+    "text": "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Admissible\nOn the shorter reading a fellow disciple can initiate reproof without being the injured party\nOmitting εἰς σέ leaves the addressee's relation to the wrong open. The singular private instruction remains in place. A decision to bypass contact requires separate grounds.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.005 verdict 3, R.GA.MATT18.15.COMMUNAL_CORRECTION, SRC.NT.MATT.18.15-17"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.005",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "204a45bd829fe9e40aa80155a095a821579bf29dee30cafe3569c72e486b48b7"
+    },
+    "text": "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Admissible\nThe discourse warns against causing believing little ones to stumble or treating them with contempt\nMatt 18:6-10 grounds concern for these little ones in the warning and prohibition. A particular reporting deadline or contact procedure requires an additional premise.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.005 verdict 4, R.GA.MATT18.6.CHILD_AND_VULNERABLE_PROTECTION, SRC.NT.MATT.18.6-10"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.005",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "c7992d5d6836366f61a0aed1ed5910922ac7dc68aac91bd54ff35fbd20ffc5f2"
+    },
+    "text": "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Constrained\nA hazard screen provides independent grounds to avoid a meeting\nThe empirical evidence and the identified hazard supply the grounds for this application. The Greek imperative itself provides no test for coercion or exposure.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.005 verdict 5, R.EMP.RESTORATIVE.ABUSE_MEDIATION_CONTRAINDICATION, SRC.EMP.RESTORATIVE.SHERMAN"
+   }
+  ],
+  "tags": [
+   {
+    "id": "Q1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Both forms direct the addressee to reprove the other privately. Making that step a prerequisite for external reporting, including in a case of coercion or violence, extends the rule beyond its stated sequence.",
+    "citation": "PHIL.PLW.005 verdict 1, R.GA.MATT18.15.UNIVERSAL_CONFRONTATION_MISREADING, SRC.NT.MATT.18.15-17",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου",
+      "senseId": "R.GA.MATT18.15.UNIVERSAL_CONFRONTATION_MISREADING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Both forms direct the addressee to reprove the other privately. Making that step a prerequisite for external reporting, including in a case of coercion or violence, extends the rule beyond its stated sequence.",
+    "citation": "PHIL.PLW.005 verdict 1, R.GA.MATT18.15.UNIVERSAL_CONFRONTATION_MISREADING, SRC.NT.MATT.18.15-17",
+    "requires": [
+     "Q1"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. In the longer text εἰς σέ identifies the person wronged. Neither that phrase nor ἀδελφός supplies an assessment of safety, power or the kind of offense.",
+    "citation": "PHIL.PLW.005 verdict 2, R.GA.MATT18.15.PRIVATE_DISPUTE_SCOPE_NOT_ABUSE_MEDIATION, SRC.NT.MATT.18.15-17",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου",
+      "senseId": "R.GA.MATT18.15.PRIVATE_DISPUTE_SCOPE_NOT_ABUSE_MEDIATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "In the longer text εἰς σέ identifies the person wronged. Neither that phrase nor ἀδελφός supplies an assessment of safety, power or the kind of offense.",
+    "citation": "PHIL.PLW.005 verdict 2, R.GA.MATT18.15.PRIVATE_DISPUTE_SCOPE_NOT_ABUSE_MEDIATION, SRC.NT.MATT.18.15-17",
+    "requires": [
+     "Q2"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου",
+      "senseId": "R.GA.MATT18.15.COMMUNAL_CORRECTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Omitting εἰς σέ leaves the addressee's relation to the wrong open. The singular private instruction remains in place. A decision to bypass contact requires separate grounds.",
+    "citation": "PHIL.PLW.005 verdict 3, R.GA.MATT18.15.COMMUNAL_CORRECTION, SRC.NT.MATT.18.15-17",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου",
+      "senseId": "R.GA.MATT18.6.CHILD_AND_VULNERABLE_PROTECTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Matt 18:6-10 grounds concern for these little ones in the warning and prohibition. A particular reporting deadline or contact procedure requires an additional premise.",
+    "citation": "PHIL.PLW.005 verdict 4, R.GA.MATT18.6.CHILD_AND_VULNERABLE_PROTECTION, SRC.NT.MATT.18.6-10",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. The empirical evidence and the identified hazard supply the grounds for this application. The Greek imperative itself provides no test for coercion or exposure.",
+    "citation": "PHIL.PLW.005 verdict 5, R.EMP.RESTORATIVE.ABUSE_MEDIATION_CONTRAINDICATION, SRC.EMP.RESTORATIVE.SHERMAN",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου",
+      "senseId": "R.EMP.RESTORATIVE.ABUSE_MEDIATION_CONTRAINDICATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The empirical evidence and the identified hazard supply the grounds for this application. The Greek imperative itself provides no test for coercion or exposure.",
+    "citation": "PHIL.PLW.005 verdict 5, R.EMP.RESTORATIVE.ABUSE_MEDIATION_CONTRAINDICATION, SRC.EMP.RESTORATIVE.SHERMAN",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Lev 19:17 LXX also commands reproof of a neighbor. In 1QS 5:24-6:1, reproof precedes bringing the matter to the Many. That community rule supplies a procedural parallel without specifying a general safety exception. The bound Bezae profile samples Luke 6:4. Evidence for εἰς σέ comes from D at Matt 18:15 itself. Matt 18:6-10 warns against causing little ones who believe to stumble and against despising them. Sherman and Strang's restorative-justice research concerns the conditions of contemporary practice."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Codex Bezae, the Sabbath worker"
+      ]
+     },
+     {
+      "site": "S4",
+      "status": "extant",
+      "contains": [
+       "Restorative Justice Conferencing RCT Meta-Analysis and Safety Scope"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Constrained. Private confrontation must precede any external report of the offense",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Constrained\nPrivate confrontation must precede any external report of the offense\nBoth forms direct the addressee to reprove the other privately. Making that step a prerequisite for external reporting, including in a case of coercion or violence, extends the rule beyond its stated sequence."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test subject to the recorded constraint. Private confrontation must precede any external report of the offense",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Constrained\nPrivate confrontation must precede any external report of the offense\nBoth forms direct the addressee to reprove the other privately. Making that step a prerequisite for external reporting, including in a case of coercion or violence, extends the rule beyond its stated sequence."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Constrained. The private step applies only where a separate determination of safety permits it",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Constrained\nThe private step applies only where a separate determination of safety permits it\nIn the longer text εἰς σέ identifies the person wronged. Neither that phrase nor ἀδελφός supplies an assessment of safety, power or the kind of offense."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test subject to the recorded constraint. The private step applies only where a separate determination of safety permits it",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Constrained\nThe private step applies only where a separate determination of safety permits it\nIn the longer text εἰς σέ identifies the person wronged. Neither that phrase nor ἀδελφός supplies an assessment of safety, power or the kind of offense."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. On the shorter reading a fellow disciple can initiate reproof without being the injured party",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Admissible\nOn the shorter reading a fellow disciple can initiate reproof without being the injured party\nOmitting εἰς σέ leaves the addressee's relation to the wrong open. The singular private instruction remains in place. A decision to bypass contact requires separate grounds."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. On the shorter reading a fellow disciple can initiate reproof without being the injured party",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Admissible\nOn the shorter reading a fellow disciple can initiate reproof without being the injured party\nOmitting εἰς σέ leaves the addressee's relation to the wrong open. The singular private instruction remains in place. A decision to bypass contact requires separate grounds."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. The discourse warns against causing believing little ones to stumble or treating them with contempt",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Admissible\nThe discourse warns against causing believing little ones to stumble or treating them with contempt\nMatt 18:6-10 grounds concern for these little ones in the warning and prohibition. A particular reporting deadline or contact procedure requires an additional premise."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. The discourse warns against causing believing little ones to stumble or treating them with contempt",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Admissible\nThe discourse warns against causing believing little ones to stumble or treating them with contempt\nMatt 18:6-10 grounds concern for these little ones in the warning and prohibition. A particular reporting deadline or contact procedure requires an additional premise."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. A hazard screen provides independent grounds to avoid a meeting",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Constrained\nA hazard screen provides independent grounds to avoid a meeting\nThe empirical evidence and the identified hazard supply the grounds for this application. The Greek imperative itself provides no test for coercion or exposure."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. A hazard screen provides independent grounds to avoid a meeting",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου\nLinguistically Constrained\nA hazard screen provides independent grounds to avoid a meeting\nThe empirical evidence and the identified hazard supply the grounds for this application. The Greek imperative itself provides no test for coercion or exposure."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.PLW.005",
+    "hingeOrDomain": "Fraternal reproof and safeguarding",
+    "title": "Private reproof and the two readings of Matthew 18:15-17",
+    "sourceIds": [
+     "SRC.NT.MATT.18.15-17",
+     "SRC.NT.MATT.18.6-10",
+     "SRC.HIS.SINAITICUS.VATICANUS",
+     "SRC.HISX.BEZAE",
+     "SRC.EMP.RESTORATIVE.SHERMAN"
+    ],
+    "language": "Greek",
+    "originalPhrase": "Ἐὰν δὲ ἁμαρτήσῃ [εἰς σὲ] ὁ ἀδελφός σου, ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου· ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου",
+    "transliteration": "Ean de hamartese [eis se] ho adelphos sou, hypage elengxon auton metaxy sou kai autou monou; ean sou akouse, ekerdesas ton adelphon sou",
+    "morphologicalAndSyntacticAnalysis": "The conditional ἐὰν … ἁμαρτήσῃ introduces wrongdoing by ‘your brother’. Both forms of Matt 18:15 retain the singular imperatives ὕπαγε and ἔλεγξον and the private setting μεταξὺ σοῦ καὶ αὐτοῦ μόνου. If the other listens, the brother is gained. Failure to listen leads to witnesses and then the assembly. NA28 brackets εἰς σέ. D and W include ‘against you’, identifying the addressee as the injured party. א and B omit it, allowing another disciple to initiate reproof. The sequence in both forms leaves external reporting, the parties' relative power and the safety of a meeting unspecified.",
+    "secondTempleAndManuscriptEvidence": "Lev 19:17 LXX also commands reproof of a neighbor. In 1QS 5:24-6:1, reproof precedes bringing the matter to the Many. That community rule supplies a procedural parallel without specifying a general safety exception. The bound Bezae profile samples Luke 6:4. Evidence for εἰς σέ comes from D at Matt 18:15 itself. Matt 18:6-10 warns against causing little ones who believe to stumble and against despising them. Sherman and Strang's restorative-justice research concerns the conditions of contemporary practice.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.GA.MATT18.15.UNIVERSAL_CONFRONTATION_MISREADING",
+      "readingLabel": "Private confrontation must precede any external report of the offense",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Both forms direct the addressee to reprove the other privately. Making that step a prerequisite for external reporting, including in a case of coercion or violence, extends the rule beyond its stated sequence."
+     },
+     {
+      "readingId": "R.GA.MATT18.15.PRIVATE_DISPUTE_SCOPE_NOT_ABUSE_MEDIATION",
+      "readingLabel": "The private step applies only where a separate determination of safety permits it",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "In the longer text εἰς σέ identifies the person wronged. Neither that phrase nor ἀδελφός supplies an assessment of safety, power or the kind of offense."
+     },
+     {
+      "readingId": "R.GA.MATT18.15.COMMUNAL_CORRECTION",
+      "readingLabel": "On the shorter reading a fellow disciple can initiate reproof without being the injured party",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Omitting εἰς σέ leaves the addressee's relation to the wrong open. The singular private instruction remains in place. A decision to bypass contact requires separate grounds."
+     },
+     {
+      "readingId": "R.GA.MATT18.6.CHILD_AND_VULNERABLE_PROTECTION",
+      "readingLabel": "The discourse warns against causing believing little ones to stumble or treating them with contempt",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Matt 18:6-10 grounds concern for these little ones in the warning and prohibition. A particular reporting deadline or contact procedure requires an additional premise."
+     },
+     {
+      "readingId": "R.EMP.RESTORATIVE.ABUSE_MEDIATION_CONTRAINDICATION",
+      "readingLabel": "A hazard screen provides independent grounds to avoid a meeting",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "The empirical evidence and the identified hazard supply the grounds for this application. The Greek imperative itself provides no test for coercion or exposure."
+     }
+    ],
+    "frictionResolutionSummary": "The textual variant affects who may initiate reproof. The formal comparison assumes an ongoing hazard at the specified venue. Under that hypothesis compulsory attendance increases exposure relative to protected distance and a meeting route intersects the dangerous routes.",
+    "formalWitnessTheorem": "DDF.LawAndEthics.RestorativeVsRetributiveJurisprudence.mandatory_meeting_violates_safety",
+    "witnessModuleName": "DDF.LawAndEthics.RestorativeVsRetributiveJurisprudence",
+    "witnessTypeSignature": "∀ (b : DDF.CorruptionAndFormation.RedemptionHealingAndConsummation.Contact) (r : DDF.LawAndEthics.RestorativeVsRetributiveJurisprudence.RiskScreen) (venue : Nat) (cause : DDF.LawAndEthics.RestorativeVsRetributiveJurisprudence.Hazard), SetLike.instMembership.mem (r cause) venue → And (instLTNat.lt (DDF.LawAndEthics.RestorativeVsRetributiveJurisprudence.exposure DDF.LawAndEthics.RestorativeVsRetributiveJurisprudence.Attendance.protectedDistance b r venue).card (DDF.LawAndEthics.RestorativeVsRetributiveJurisprudence.exposure DDF.LawAndEthics.RestorativeVsRetributiveJurisprudence.Attendance.meeting b r venue).card) (Not (Disjoint (DDF.LawAndEthics.RestorativeVsRetributiveJurisprudence.Attendance.meeting.routes b r venue) (DDF.LawAndEthics.RestorativeVsRetributiveJurisprudence.dangerousRoutes r)))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.MATT.18.15-17",
+     "kind": "Scripture",
+     "title": "Matthew 18:15-17 (Reproof, witnesses and the assembly)",
+     "sourceDigest": "b22022c22a2bbe534e85ece2acb9ca720ab6489968e765a1b9fe24caee2aa3aa",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Matthew 18:15 brackets εἰς σέ, meaning against you. Both forms of the opening lead into escalation to witnesses and the assembly.",
+       "stability": "The initial description of the offense is textually uncertain."
+      },
+      {
+       "editionOrManuscript": "Sinaiticus (א)",
+       "variantNote": "The opening condition omits the words against you, as does Vaticanus (B).",
+       "stability": "Attests the shorter description of the offense."
+      },
+      {
+       "editionOrManuscript": "Bezae (D)",
+       "variantNote": "The opening condition includes the second-person phrase after the verb for sinning.",
+       "stability": "Attests the expressly personal wording."
+      }
+     ],
+     "blocks": "grc/01-matthew.tlr|MAT 18:15-17",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.MATT.18.6-10",
+     "kind": "Scripture",
+     "title": "Matthew 18:6-10 (The little ones and the danger of causing a fall)",
+     "sourceDigest": "d2de6a3a78c114960564c92a4bfc9c27f15b8aa2259910a2ce89dad957a0347d",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Matthew 18:6 qualifies the little ones by their faith. Matthew 18:10 repeats the designation in the warning against contempt.",
+       "stability": "Both occurrences belong to the warning."
+      },
+      {
+       "editionOrManuscript": "Vaticanus (B)",
+       "variantNote": "The codex preserves the believing qualifier in Matthew 18:6 and the command against despising one of these in Matthew 18:10.",
+       "stability": "The descriptions of the protected group are attested."
+      }
+     ],
+     "blocks": "grc/01-matthew.tlr|MAT 18:6-10",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.BEZAE",
+     "kind": "Historical",
+     "title": "Codex Bezae, the Sabbath worker",
+     "sourceDigest": "297847731a8616581d312a3e980701f0d7f2c6022bfda51de17c90c6619b70b1",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.EMP.RESTORATIVE.SHERMAN",
+     "kind": "Empirical",
+     "title": "Restorative Justice Conferencing RCT Meta-Analysis and Safety Scope",
+     "sourceDigest": "c9f08a51a64cc9b955cefd5d2c2ecc76b9fb14626c563727915e6b055a487c6c",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.GA.MATT18.15.UNIVERSAL_CONFRONTATION_MISREADING",
+     "sourceId": "SRC.NT.MATT.18.15-17",
+     "label": "Misreading that requires private confrontation before any report",
+     "originalBasis": "Omission of εἰς σέ permits an offense with a wider reach. Extending ἔλεγξον to a compulsory meeting in every abuse case adds an obligation the passage never assigns to an endangered person.",
+     "formalParameterTag": "safeguarding.reproof.compulsory_confrontation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MATT18.15.PRIVATE_DISPUTE_SCOPE_NOT_ABUSE_MEDIATION",
+     "sourceId": "SRC.NT.MATT.18.15-17",
+     "label": "Ordinary fraternal reproof has a limited scope",
+     "originalBasis": "The aim is to gain a brother who will listen. The disputed εἰς σέ specifies a personal wrong in some witnesses. The scene gives no instruction to make a person facing abuse meet the offender before seeking protection or reporting harm.",
+     "formalParameterTag": "safeguarding.reproof.private_dispute",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MATT18.15.COMMUNAL_CORRECTION",
+     "sourceId": "SRC.NT.MATT.18.15-17",
+     "label": "Fellow disciples may address wrongdoing that affects the community",
+     "originalBasis": "The shorter opening leaves the injured party unspecified. The appeal to witnesses and the assembly can support broader community responsibility while allowing others to act when a private approach would expose someone to danger.",
+     "formalParameterTag": "safeguarding.reproof.communal_responsibility",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MATT18.6.CHILD_AND_VULNERABLE_PROTECTION",
+     "sourceId": "SRC.NT.MATT.18.6-10",
+     "label": "The child and the little ones ground an obligation of protection",
+     "originalBasis": "Jesus places a child among the disciples before warning against causing even one little one to fall. The threat and the prohibition on contempt give vulnerable members a claim on the community's protection.",
+     "formalParameterTag": "safeguarding.protection.vulnerable_members",
+     "isContested": true
+    },
+    {
+     "readingId": "R.EMP.RESTORATIVE.ABUSE_MEDIATION_CONTRAINDICATION",
+     "sourceId": "SRC.EMP.RESTORATIVE.SHERMAN",
+     "label": "Abusive or coerced mediation falls outside validated restorative scope",
+     "originalBasis": "Validated RCT eligibility excludes unscreened coercive power imbalances, contraindicating forced reconciliation in abuse cases",
+     "formalParameterTag": "justice.coercive_abuse_mediation_permitted=false",
+     "isContested": false
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1d7d24da1de036d0a384ba386ad6e90cfaf7682a7b262a304b6873f33421a4af"
+  },
+  {
+   "id": "Review1",
+   "description": "Test subject to the recorded constraint. Private confrontation must precede any external report of the offense",
+   "selected": [
+    "Q1",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1d7d24da1de036d0a384ba386ad6e90cfaf7682a7b262a304b6873f33421a4af"
+  },
+  {
+   "id": "Review2",
+   "description": "Test subject to the recorded constraint. The private step applies only where a separate determination of safety permits it",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1d7d24da1de036d0a384ba386ad6e90cfaf7682a7b262a304b6873f33421a4af"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. On the shorter reading a fellow disciple can initiate reproof without being the injured party",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1d7d24da1de036d0a384ba386ad6e90cfaf7682a7b262a304b6873f33421a4af"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. The discourse warns against causing believing little ones to stumble or treating them with contempt",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1d7d24da1de036d0a384ba386ad6e90cfaf7682a7b262a304b6873f33421a4af"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. A hazard screen provides independent grounds to avoid a meeting",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1d7d24da1de036d0a384ba386ad6e90cfaf7682a7b262a304b6873f33421a4af"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1d7d24da1de036d0a384ba386ad6e90cfaf7682a7b262a304b6873f33421a4af"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1d7d24da1de036d0a384ba386ad6e90cfaf7682a7b262a304b6873f33421a4af"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1d7d24da1de036d0a384ba386ad6e90cfaf7682a7b262a304b6873f33421a4af"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1d7d24da1de036d0a384ba386ad6e90cfaf7682a7b262a304b6873f33421a4af"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1d7d24da1de036d0a384ba386ad6e90cfaf7682a7b262a304b6873f33421a4af"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "Q1",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1d7d24da1de036d0a384ba386ad6e90cfaf7682a7b262a304b6873f33421a4af"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1d7d24da1de036d0a384ba386ad6e90cfaf7682a7b262a304b6873f33421a4af"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,booktabs}
+\title{The ordinary directed nine-deck determines joint degrees through order fifteen}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+
+Let $P$ be a finite strict poset. For $x\in P$ write $d^-(x)$ and
+$d^+(x)$ for the numbers of points strictly below and above $x$.
+The ordinary directed nine-deck is the multiset of isomorphism types of
+the induced suborders on nine-element subsets. If $9\le m\le15$, this
+deck determines the multiplicity of every pair $(d^-(x),d^+(x))$
+in an $m$-element poset.
+
+\section*{Counting the mixed moments}
+
+Fix nonnegative $a,b$ with $a+b\le8$, and let $s=1+a+b$. Mark a
+point $x$, an unordered $a$-element subset of its strict past, and an
+unordered $b$-element subset of its strict future. The three marked sets
+are disjoint. The number of marks,
+\[
+ M_{ab}(P)=\sum_{x\in P}{d^-(x)\choose a}{d^+(x)\choose b},
+\]
+can also be counted in every nine-card. Each mark in $P$ occurs in exactly
+$\binom{m-s}{9-s}$ cards, a positive integer independent of the mark.
+Consequently equal ordinary nine-decks give equal mixed moments. This
+uses only the isomorphism type of each unmarked card, since its mark
+count is intrinsic.
+
+Subtract the two degree tables and extend by zero to the 120 cells
+$D=\{(i,j)\in\mathbb N^2:i+j\le14\}$. Write $c_{ij}$ for the resulting
+integers. Each of their positive and negative masses is at most $15$,
+and $\sum_{ij}|c_{ij}|\le30$. The following calculation proves that the
+45 mixed moments through degree eight already separate such tables.
+
+\section*{Eight projections over seven residues}
+
+For each $(h,k)$ in
+$\{(0,1)\}\cup\{(1,t):0\le t<7\}$, set $r(i,j)=(hi+kj)\bmod7$
+using representatives $0,\ldots,6$. Let
+$v_l=\sum_{r(i,j)=l}c_{ij}$. Then
+\[
+ 7\mid v_l,\qquad
+ 49\mid\sum_l l\,v_l,\qquad
+ 49\mid\sum_l \binom l2 v_l.
+\]
+Here is a finite calculation of the divisibilities using only the
+original moment equations. Take $f(i,j)$ to be
+$\mathbf1_{r(i,j)=l}$ modulo 7, or $r(i,j)$ or $\binom{r(i,j)}2$
+modulo 49. Use the coefficients
+\[
+ q_{ab}=\sum_{u=0}^a\sum_{v=0}^b
+    (-1)^{a+b-u-v}\binom au\binom bv f(u,v).
+\]
+For each of the 72 choices of $f$, at all 120 cells, the checker
+verifies $f(i,j)\equiv\sum_{a+b\le8}q_{ab}\binom ia\binom jb$
+in the indicated modulus. Pairing with $c$ proves the three assertions.
+
+There is also a degree-independent explanation of these particular
+congruences. On periodic functions of one variable of period seven,
+write $E$ for the forward shift and $T=E-1$. The identity
+$(1+T)^7=1$ gives $T^7=-7T H(T)$ for an integer polynomial $H$.
+Thus $T^9=-7T^3 H(T)$. Its action on any integral periodic function
+is divisible by 7, and its action on either $l$ or $\binom l2$ is
+divisible by 49, since these are polynomials of degree at most two
+modulo 7. Each forward difference in $i$ or $j$ on $f$ acts as
+$E^h-1$ or $E^k-1$, both divisible by $T$. Consequently all
+mixed forward differences of total order at least nine vanish in
+the appropriate modulus. The binomial expansion therefore truncates.
+
+Now $w_l=v_l/7$ has total sum zero and integral $\ell^1$ norm at most
+$\lfloor30/7\rfloor=4$. Its positive and negative parts are
+multisets of the same cardinality at most two in $\mathbb F_7$.
+Their sums and sums of $\binom l2$ agree modulo seven. Two such
+multisets of the same size agree. For two entries, the sums and sums
+of squares determine their product and hence the monic quadratic with
+the entries as roots. Therefore every $v_l$ is zero.
+
+\section*{Six rounds of exact integer elimination}
+
+Form the integer matrix $A$ with columns indexed by $D$, and with the
+45 moment rows followed by the 56 indicator rows of the projections
+just proved. Then $Ac=0$. If $q$ is any integer linear combination of
+its rows and $j$ a remaining cell, the inequality
+\[
+ |q_j|>29\max_{k\ne j}|q_k|
+\]
+on the remaining cells forces $c_j=0$. Indeed, a nonzero integer
+$c_j$ has absolute value at least one, and the other coefficients
+have combined absolute value at most 29. Pairing $q$ with $c$ would
+contradict the displayed inequality.
+
+Identify $(i,j)$ with the triple $(i,j,14-i-j)$. In turn, eliminate
+the six permutations of each of the following triples.
+\[
+ (0,1,13),\quad (0,2,12),\quad (0,3,11),\quad
+ (1,2,11),\quad (3,4,7),\quad (1,3,10).
+\]
+The file \texttt{MomentWitness.json} contains all 36 integer row
+combinations, in their elimination order. Each line can be verified
+by computing 120 dot products. The submatrix on the remaining 84
+cells has column rank 84 modulo 31. This is checked by Gaussian
+elimination over $\mathbb F_{31}$. Thus 31 divides each remaining
+$c_{ij}$. Since $|c_{ij}|\le30$, every entry vanishes.
+
+Run \texttt{python -B -S VerifyMoments.py} in this directory to replay
+all congruences, integer inequalities and the final modular rank using
+only the Python standard library. The discovery step used linear
+programming to select coefficients. Verification uses only the
+displayed integer tests, so the conclusion is independent of any
+numerical solver.
+\end{document}

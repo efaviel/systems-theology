@@ -1,0 +1,47 @@
+{
+  "slug": "causal-set-higher-decks",
+  "number": 2,
+  "title": "Five-card reconstruction and time reversal in finite orders",
+  "shortTitle": "Five-card reconstruction",
+  "subtitle": "Sharp ranges, collision minima and induced order invariants",
+  "author": "Elijah Faviel",
+  "affiliation": "Systems Theology Research Division",
+  "date": "2026-12-13",
+  "discipline": "Poset Combinatorics and Discrete Spacetime Geometry",
+  "msc2020": [
+    "06A07",
+    "05C60"
+  ],
+  "keywords": [
+    "Finite posets",
+    "Induced decks",
+    "Causal sets",
+    "Order dimension",
+    "Reconstruction",
+    "Time reversal"
+  ],
+  "abstract": "The directed five-deck of a finite order records the isomorphism type of each induced five-point suborder with its multiplicity. We show that these data determine every order on five through nine points. For orders with a least and a greatest point the range extends through eleven. At every larger size there are examples that remain distinct even up to reversal. A census gives 183,231 different five-decks on nine points. At ten points we construct two orders that agree on all 252 five-point cards and separate them by counting comparisons on six-point cards. We also determine the reconstruction ranges for smaller cards, where allowing reversal can change the answer. For bounded orders we require in addition equal chain counts, antichain counts, interval abundances, joint degrees and three-point counts. The least size of an inequivalent pair with these data and equal directed decks, divided by the card size, tends to one, even with connected interiors. At every sufficiently large size we give height-four examples whose indistinguishable cards contain a fraction of the points tending to one. Finally, among orders of height at most three with two minimal and two maximal points in disjoint sets, five-point cards always detect failure of self-duality. A fourteen-point example shows that four can fail.",
+  "keyResults": [
+    "For directed cards of sizes 1 through 5, the last universally reconstructible order sizes are 1, 2, 4, 6 and 9 up to isomorphism, or 1, 3, 5, 7 and 9 up to duality. Requiring a least and a greatest point adds two to every cutoff.",
+    "At ten points every five-card multiplicity can agree while the counts of six-point cards with an even number of comparisons differ by sixteen. For bounded orders with all five global invariants and cards through k, the unrestricted and connected collision minima are 8 for k through 3, then 10 and 12 for k equal to 4 and 5.",
+    "Both minima divided by k tend to one. A written refinement gives bounded height-four examples with connected interiors for every sufficiently large n, even when the cards omit only (1+o(1)) n/log₂ n points.",
+    "For height at most three with two minimal and two maximal points in disjoint sets, three integers from a directed five-deck decide self-duality. A fourteen-point example shows that four-point cards can fail."
+  ],
+  "leanModules": [
+    "DDF.FrontierDiscovery.CausalSetGlobalMinimalityAndFourEventInvariants",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalSetUniversalHigherDeck",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.ConnectedFiveInvariantCausalDecks",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.FiveCardReversal",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDimensionHomologyAndGroundingGL",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CombinatorialGovernanceAndEpistemicLimits",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.OpenCombinatoricsCausalDecksAndKemeny",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.DeckFour.Exact",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.DeckGraphs.Collisions",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.DeckPaths.FoldAsymptotic",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.DeckLocal.IdealRigidity"
+  ],
+  "verifiedDeclarationsCount": 45,
+  "pages": 24,
+  "status": "AI-assisted working paper. Not peer reviewed.",
+  "standaloneProof": false
+}

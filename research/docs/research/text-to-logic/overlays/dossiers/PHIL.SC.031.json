@@ -1,0 +1,494 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.031",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.031",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "3f30b19b371771f089c84391fa478832d6a3690279441dc333b912dd6cf7a4c6"
+    },
+    "text": "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω. … οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ. … θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν. … διὰ τὴν συνείδησιν.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.031 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.031",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "b1e49d1c7fe3afb8a8d56b6c118fb53cbd9fe5fac0c5b758cd1521c2f91033b6"
+    },
+    "text": "Papyrus P46 (c. 200 CE), Codices Sinaiticus (01), Alexandrinus (02), Vaticanus (03), and Claromontanus (06) all firmly attest Romans 13:1-7. At v. 1 early uncials 01, 02, 03, and 06* read ὑπὸ θεοῦ (‘by God’) over against later Byzantine ἀπὸ θεοῦ, and at v. 3 P46, 01, 02, 03, and 06* preserve singular datives τῷ ἀγαθῷ ἔργῳ … τῷ κακῷ against later pluralization. In late second-century patristic reception, Irenaeus (Adversus Haereses 5.24.1) quotes Rom 13:1-6 directly and interprets governing authorities as a God-appointed check on mutual human injury rather than a moral license for tyranny, while Second-Temple wisdom (Wis 6:1-6) similarly treats royal power as delegated by God and strictly answerable to divine judgment.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.031 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 13:1",
+     "startToken": "45013001001",
+     "endToken": "45013001001",
+     "sourceHash": "68fb25280161f8ce0812f9aacf9dcbfc9153db04e1123a385e97e0099ab4eeb3"
+    },
+    "text": "πᾶς",
+    "status": "extant",
+    "editionRef": "SRC.CC.ROM.13.1-7, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.P46",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "d762255f585b5b37d0899665501335fa6101bb03c9f200e7a2e52f8d38017a3a"
+    },
+    "text": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.P46 registered title"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.ALEXANDRINUS",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "4eaf6031dc1bd2c3c10aa90ef71cf92d7389a55f1296811d911cf04e5e71f0b2"
+    },
+    "text": "Codex Alexandrinus, the longer ending of Mark",
+    "status": "extant",
+    "editionRef": "SRC.HISX.ALEXANDRINUS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.031",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "8bdbd19f8313c1743f68a0e6a7f55b6330d80a7fcf18497df4e46f5502c36f0a"
+    },
+    "text": "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω. … οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ. … θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν. … διὰ τὴν συνείδησιν.\nLinguistically Admissible\nCalling the ruler God's servant for the good and invoking conscience places a moral limit on obedience\nDirectly sustained by functional predicate θεοῦ διάκονός … εἰς τὸ ἀγαθόν (v. 4), the good/evil work criterion (v. 3), the conscience clause διὰ τὴν συνείδησιν (v. 5), and subordinate civic vocabulary (ὑποτάσσω, ἀπόδοτε τὰς ὀφειλάς) rather than worship verbs, stably attested in P46, 01, 02, 03, and Irenaeus.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.031 verdict 1, R.CC.ROM13.FUNCTIONAL_SERVANT_SCOPE_LIMIT, SRC.CC.ROM.13.1-7"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.031",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "724aeead5ca30aaa362715d4b2d68b115be6e33106f780afb3246c2c9b79f194"
+    },
+    "text": "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω. … οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ. … θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν. … διὰ τὴν συνείδησιν.\nLinguistically Constrained\nReading Romans 13:1-7 alone as commanding unconditional compliance with evil or idolatrous decrees\nVerses 1-2 issue universal submission wording without inserting an explicit exception clause in vv. 1-7, yet deriving unlimited compliance overrides v. 3's good-work distinction, v. 4's teleological limit εἰς τὸ ἀγαθόν, and v. 5's appeal to conscience.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.031 verdict 2, PHIL.SC.031.local.2, SRC.CC.ROM.13.1-7, SRC.HIS.P46, SRC.HIS.SINAITICUS.VATICANUS, SRC.HISX.ALEXANDRINUS"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω. … οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ. … θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν. … διὰ τὴν συνείδησιν.",
+      "senseId": "R.CC.ROM13.FUNCTIONAL_SERVANT_SCOPE_LIMIT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by functional predicate θεοῦ διάκονός … εἰς τὸ ἀγαθόν (v. 4), the good/evil work criterion (v. 3), the conscience clause διὰ τὴν συνείδησιν (v. 5), and subordinate civic vocabulary (ὑποτάσσω, ἀπόδοτε τὰς ὀφειλάς) rather than worship verbs, stably attested in P46, 01, 02, 03, and Irenaeus.",
+    "citation": "PHIL.SC.031 verdict 1, R.CC.ROM13.FUNCTIONAL_SERVANT_SCOPE_LIMIT, SRC.CC.ROM.13.1-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Verses 1-2 issue universal submission wording without inserting an explicit exception clause in vv. 1-7, yet deriving unlimited compliance overrides v. 3's good-work distinction, v. 4's teleological limit εἰς τὸ ἀγαθόν, and v. 5's appeal to conscience.",
+    "citation": "PHIL.SC.031 verdict 2, PHIL.SC.031.local.2, SRC.CC.ROM.13.1-7, SRC.HIS.P46, SRC.HIS.SINAITICUS.VATICANUS, SRC.HISX.ALEXANDRINUS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω. … οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ. … θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν. … διὰ τὴν συνείδησιν.",
+      "senseId": "PHIL.SC.031.local.2"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Verses 1-2 issue universal submission wording without inserting an explicit exception clause in vv. 1-7, yet deriving unlimited compliance overrides v. 3's good-work distinction, v. 4's teleological limit εἰς τὸ ἀγαθόν, and v. 5's appeal to conscience.",
+    "citation": "PHIL.SC.031 verdict 2, PHIL.SC.031.local.2, SRC.CC.ROM.13.1-7, SRC.HIS.P46, SRC.HIS.SINAITICUS.VATICANUS, SRC.HISX.ALEXANDRINUS",
+    "requires": [
+     "Q2"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω. … οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ. … θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν. … διὰ τὴν συνείδησιν."
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Papyrus P46 (c. 200 CE), Codices Sinaiticus (01), Alexandrinus (02), Vaticanus (03), and Claromontanus (06) all firmly attest Romans 13:1-7. At v. 1 early uncials 01, 02, 03, and 06* read ὑπὸ θεοῦ (‘by God’) over against later Byzantine ἀπὸ θεοῦ, and at v. 3 P46, 01, 02, 03, and 06* preserve singular datives τῷ ἀγαθῷ ἔργῳ … τῷ κακῷ against later pluralization. In late second-century patristic reception, Irenaeus (Adversus Haereses 5.24.1) quotes Rom 13:1-6 directly and interprets governing authorities as a God-appointed check on mutual human injury rather than a moral license for tyranny, while Second-Temple wisdom (Wis 6:1-6) similarly treats royal power as delegated by God and strictly answerable to divine judgment."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "πᾶς"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Codex Alexandrinus, the longer ending of Mark"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Calling the ruler God's servant for the good and invoking conscience places a moral limit on obedience",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω. … οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ. … θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν. … διὰ τὴν συνείδησιν.\nLinguistically Admissible\nCalling the ruler God's servant for the good and invoking conscience places a moral limit on obedience\nDirectly sustained by functional predicate θεοῦ διάκονός … εἰς τὸ ἀγαθόν (v. 4), the good/evil work criterion (v. 3), the conscience clause διὰ τὴν συνείδησιν (v. 5), and subordinate civic vocabulary (ὑποτάσσω, ἀπόδοτε τὰς ὀφειλάς) rather than worship verbs, stably attested in P46, 01, 02, 03, and Irenaeus."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Calling the ruler God's servant for the good and invoking conscience places a moral limit on obedience",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω. … οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ. … θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν. … διὰ τὴν συνείδησιν.\nLinguistically Admissible\nCalling the ruler God's servant for the good and invoking conscience places a moral limit on obedience\nDirectly sustained by functional predicate θεοῦ διάκονός … εἰς τὸ ἀγαθόν (v. 4), the good/evil work criterion (v. 3), the conscience clause διὰ τὴν συνείδησιν (v. 5), and subordinate civic vocabulary (ὑποτάσσω, ἀπόδοτε τὰς ὀφειλάς) rather than worship verbs, stably attested in P46, 01, 02, 03, and Irenaeus."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω. … οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ. … θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν. … διὰ τὴν συνείδησιν."
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Constrained. Reading Romans 13:1-7 alone as commanding unconditional compliance with evil or idolatrous decrees",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω. … οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ. … θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν. … διὰ τὴν συνείδησιν.\nLinguistically Constrained\nReading Romans 13:1-7 alone as commanding unconditional compliance with evil or idolatrous decrees\nVerses 1-2 issue universal submission wording without inserting an explicit exception clause in vv. 1-7, yet deriving unlimited compliance overrides v. 3's good-work distinction, v. 4's teleological limit εἰς τὸ ἀγαθόν, and v. 5's appeal to conscience."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test subject to the recorded constraint. Reading Romans 13:1-7 alone as commanding unconditional compliance with evil or idolatrous decrees",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω. … οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ. … θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν. … διὰ τὴν συνείδησιν.\nLinguistically Constrained\nReading Romans 13:1-7 alone as commanding unconditional compliance with evil or idolatrous decrees\nVerses 1-2 issue universal submission wording without inserting an explicit exception clause in vv. 1-7, yet deriving unlimited compliance overrides v. 3's good-work distinction, v. 4's teleological limit εἰς τὸ ἀγαθόν, and v. 5's appeal to conscience."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω. … οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ. … θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν. … διὰ τὴν συνείδησιν."
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.031",
+    "hingeOrDomain": "Subordinate civic authority, functional mandate for the good, and conscience limits",
+    "title": "Romans 13:1-7: hypotassō, theou diakonos eis to agathon, and dia tēn syneidēsin",
+    "sourceIds": [
+     "SRC.CC.ROM.13.1-7",
+     "SRC.HIS.P46",
+     "SRC.HIS.SINAITICUS.VATICANUS",
+     "SRC.HISX.ALEXANDRINUS"
+    ],
+    "language": "Greek",
+    "originalPhrase": "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω. … οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ. … θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν. … διὰ τὴν συνείδησιν.",
+    "transliteration": "Pasa psychē exousiais hyperechousais hypotassesthō. … hoi gar archontes ouk eisin phobos tōi agathōi ergōi alla tōi kakōi. … theou gar diakonos estin soi eis to agathon. … dia tēn syneidēsin.",
+    "morphologicalAndSyntacticAnalysis": "In Rom 13:1-7 Paul constructs civic obligation using deliberately bounded subordination and teleological vocabulary. Verse 1 opens with 3rd-singular present middle/passive imperative ὑποτασσέσθω (‘let every person place oneself under / be subject to’) governing dative ἐξουσίαις ὑπερεχούσαις (‘governing authorities’), avoiding absolute worship or unconditional obedience verbs (such as προσκυνέω) and immediately subordinating all human authority under God (οὐ γὰρ ἔστιν ἐξουσία εἰ μὴ ὑπὸ θεοῦ, with perfect passive participle τεταγμέναι εἰσίν). Verses 3-4 define the ruler's office functionally rather than carte blanche: magistrates are not a terror τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ (‘to the good work, but to the evil’), because each ruler is θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν (‘God's servant to you for the good’, paralleled by λειτουργοὶ θεοῦ in v. 6). Verse 5 pairs prudential fear of punishment (διὰ τὴν ὀργήν) with moral judgment (ἀλλὰ καὶ διὰ τὴν συνείδησιν, ‘but also because of conscience’), and v. 7 distributes calibrated civic dues (φόρον, τέλος, φόβον, τιμήν) via aorist imperative ἀπόδοτε (‘pay back what is owed’). At the same time, vv. 1-7 include no explicit revolt clause, leaving tension with unjust regimes to be weighed alongside Acts 5:29 and Rev 13.",
+    "secondTempleAndManuscriptEvidence": "Papyrus P46 (c. 200 CE), Codices Sinaiticus (01), Alexandrinus (02), Vaticanus (03), and Claromontanus (06) all firmly attest Romans 13:1-7. At v. 1 early uncials 01, 02, 03, and 06* read ὑπὸ θεοῦ (‘by God’) over against later Byzantine ἀπὸ θεοῦ, and at v. 3 P46, 01, 02, 03, and 06* preserve singular datives τῷ ἀγαθῷ ἔργῳ … τῷ κακῷ against later pluralization. In late second-century patristic reception, Irenaeus (Adversus Haereses 5.24.1) quotes Rom 13:1-6 directly and interprets governing authorities as a God-appointed check on mutual human injury rather than a moral license for tyranny, while Second-Temple wisdom (Wis 6:1-6) similarly treats royal power as delegated by God and strictly answerable to divine judgment.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.CC.ROM13.FUNCTIONAL_SERVANT_SCOPE_LIMIT",
+      "readingLabel": "Calling the ruler God's servant for the good and invoking conscience places a moral limit on obedience",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by functional predicate θεοῦ διάκονός … εἰς τὸ ἀγαθόν (v. 4), the good/evil work criterion (v. 3), the conscience clause διὰ τὴν συνείδησιν (v. 5), and subordinate civic vocabulary (ὑποτάσσω, ἀπόδοτε τὰς ὀφειλάς) rather than worship verbs, stably attested in P46, 01, 02, 03, and Irenaeus."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Reading Romans 13:1-7 alone as commanding unconditional compliance with evil or idolatrous decrees",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Verses 1-2 issue universal submission wording without inserting an explicit exception clause in vv. 1-7, yet deriving unlimited compliance overrides v. 3's good-work distinction, v. 4's teleological limit εἰς τὸ ἀγαθόν, and v. 5's appeal to conscience."
+     }
+    ],
+    "frictionResolutionSummary": "Romans 13:1-7 affirms ordered civic submission and tax payment under God-subordinated office while tying the magistrate's mandate explicitly to public good (εἰς τὸ ἀγαθόν) and moral conscience (διὰ τὴν συνείδησιν). In the formal civic-judgments theorem, lawful office authorization, popular demand, and substantive justice are mutually independent: an installed authority can still violate substantive justice unless held to an external moral standard.",
+    "formalWitnessTheorem": "DDF.Reality.InstitutionsPowerAndAccountability.civic_judgments_jointly_independent",
+    "witnessModuleName": "DDF.Reality.InstitutionsPowerAndAccountability",
+    "witnessTypeSignature": "∀ (valid majority just : Bool), Exists fun d ↦ And (Iff (DDF.Reality.InstitutionsPowerAndAccountability.LegalValidity DDF.Reality.InstitutionsPowerAndAccountability.equalClaims d) (Eq valid Bool.true)) (And (Iff (DDF.Reality.InstitutionsPowerAndAccountability.MajorityApproval DDF.Reality.InstitutionsPowerAndAccountability.equalClaims d) (Eq majority Bool.true)) (And (Iff (DDF.Reality.InstitutionsPowerAndAccountability.SubstantiveJustice DDF.Reality.InstitutionsPowerAndAccountability.equalClaims d) (Eq just Bool.true)) (And (Eq (instHAdd.hAdd (d.received Bool.true) (d.received Bool.false)) (instOfNatAtLeastTwo.ofNat 2)) (And (instLTNat.lt ((instOfNatNat 0).ofNat 0) (Finset.instMin.min DDF.Reality.InstitutionsPowerAndAccountability.equalClaims.electorate d.supporters).card) (instLTNat.lt (Finset.instMin.min DDF.Reality.InstitutionsPowerAndAccountability.equalClaims.electorate d.supporters).card DDF.Reality.InstitutionsPowerAndAccountability.equalClaims.electorate.card)))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.CC.ROM.13.1-7",
+     "kind": "Scripture",
+     "title": "Romans 13:1-7 (Paul instructs believers in Rome to be subject to governing authorities as God's servant for the good and to pay taxes)",
+     "sourceDigest": "5d48a3379b3bb246cc44dcd8eb63067559ea108f0c49fcfd269dba9b099dcf44",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / SBLGNT / P46 (c. 200 CE) / Codices Sinaiticus (01), Vaticanus (03), and Alexandrinus (02)",
+       "variantNote": "Romans 13:1-7. Quoted from vv. 1, 3, 4, and 7. Early uncials 01, 02, 03, and 06* read hypo theou ('by God') in v. 1 against later apo theou, and P46, 01, 02, 03, and 06* read the singular datives tōi agathōi ergōi ... tōi kakōi in v. 3.",
+       "stability": "Strongly attested across papyrus P46 and the major early uncials."
+      },
+      {
+       "editionOrManuscript": "Codex Claromontanus (06) and Irenaeus (Adversus Haereses 5.24.1)",
+       "variantNote": "Romans 13:1-7. Irenaeus quotes Romans 13:1-6 in the late second century and reads civil rulers as a God-appointed check on mutual human harm rather than a license for tyranny.",
+       "stability": "Early patristic witness confirming the text of vv. 1-6."
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 13:1-7",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.P46",
+     "kind": "Historical",
+     "title": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+     "sourceDigest": "06155c33ea9f051cbbf0f4efd1acc976a2dee486d6fbfb4429d981d82a04544b",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.ALEXANDRINUS",
+     "kind": "Historical",
+     "title": "Codex Alexandrinus, the longer ending of Mark",
+     "sourceDigest": "9e227244beaca7d2fd8bd2fa5b6087e8111d7ce37bf958254b6c84f2fdc87060",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.CC.ROM13.FUNCTIONAL_SERVANT_SCOPE_LIMIT",
+     "sourceId": "SRC.CC.ROM.13.1-7",
+     "label": "Calling the ruler God's servant for the good and invoking conscience places a moral limit on obedience",
+     "originalBasis": "Paul defines the magistrate as theou gar diakonos estin soi eis to agathon ('for he is God's servant to you for the good', v. 4), explains that rulers check evil rather than good (v. 3), and adds dia tēn syneidēsin ('because of conscience', v. 5). Together with the use of hypotassō rather than worship language, and read alongside Acts 5:29 and Revelation 13, these purpose clauses indicate that civil authority is subordinate to God and does not oblige doing evil.",
+     "formalParameterTag": "politics.rom13.functional_servant_limited_mandate",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T01_APOSTOLIC_EARLY_CHURCH",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.P46"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "395f39cba4edb7afbe943ed21d50342ecb861e5eeeef89ceea648778733a6ddb"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Calling the ruler God's servant for the good and invoking conscience places a moral limit on obedience",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "395f39cba4edb7afbe943ed21d50342ecb861e5eeeef89ceea648778733a6ddb"
+  },
+  {
+   "id": "Review2",
+   "description": "Test subject to the recorded constraint. Reading Romans 13:1-7 alone as commanding unconditional compliance with evil or idolatrous decrees",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "395f39cba4edb7afbe943ed21d50342ecb861e5eeeef89ceea648778733a6ddb"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "395f39cba4edb7afbe943ed21d50342ecb861e5eeeef89ceea648778733a6ddb"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "395f39cba4edb7afbe943ed21d50342ecb861e5eeeef89ceea648778733a6ddb"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "395f39cba4edb7afbe943ed21d50342ecb861e5eeeef89ceea648778733a6ddb"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "395f39cba4edb7afbe943ed21d50342ecb861e5eeeef89ceea648778733a6ddb"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "395f39cba4edb7afbe943ed21d50342ecb861e5eeeef89ceea648778733a6ddb"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "395f39cba4edb7afbe943ed21d50342ecb861e5eeeef89ceea648778733a6ddb"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "395f39cba4edb7afbe943ed21d50342ecb861e5eeeef89ceea648778733a6ddb"
+  }
+ ]
+}

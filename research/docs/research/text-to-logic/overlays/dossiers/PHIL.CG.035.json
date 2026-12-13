@@ -1,0 +1,853 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.035",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.035",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "86579bb397f989abf1ec61c562c770ee36a3d846d5c6903cb7c85778732e443c"
+    },
+    "text": "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים",
+    "status": "extant",
+    "editionRef": "PHIL.CG.035 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.035",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "2410819b2701d06b37e25aa239a70c06ee1186ffaf6dedcda15f51ab7649cf2b"
+    },
+    "text": "The Great Isaiah Scroll (1QIsa^a), conventionally dated to the late second century BCE, preserves these passages in Hebrew. In Greek Isaiah 45:23 the speaker swears by himself and declares that every knee will bend and every tongue acknowledge God. Philippians 2:10-11 echoes the paired knee and tongue clauses at the name of Jesus, to the glory of God the Father.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.035 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ISA 40:25",
+     "startToken": "230400250011",
+     "endToken": "230400250011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.ISA.40.25-28, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ISA 43:10",
+     "startToken": "230430100011",
+     "endToken": "230430100011",
+     "sourceHash": "3867a9c44b4b9472bea1754926b71db12f65fff60197ebee950e22f27ad3254e"
+    },
+    "text": "אַתֶּם",
+    "status": "extant",
+    "editionRef": "SRC.SE4.ISA.43.10-13, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ISA 44:6",
+     "startToken": "230440060011",
+     "endToken": "230440060011",
+     "sourceHash": "e6c2fe0e727532aa2971441d4bcf3217ea7982922c505c96b796b0fcd72d16aa"
+    },
+    "text": "כֹּה",
+    "status": "extant",
+    "editionRef": "SRC.OT.ISA.44.6, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ISA 45:5",
+     "startToken": "230450050011",
+     "endToken": "230450050011",
+     "sourceHash": "eddf7041114f696525ea69799e5eb1539a0ea29361e0f251b37e06cf1c4b1ffc"
+    },
+    "text": "אֲנִי",
+    "status": "extant",
+    "editionRef": "SRC.OT.ISA.45.5-7, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S4B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ISA 45:18",
+     "startToken": "230450180011",
+     "endToken": "230450180011",
+     "sourceHash": "142e1d483ccd567b40b6a23bb50059e228847f64266c575303cb728c0fb582e0"
+    },
+    "text": "כִּי",
+    "status": "extant",
+    "editionRef": "SRC.SE4.ISA.45.18-23, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.035",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "3260c3685431132d46ca8cf76cdab9120656b0ac6a4a379dfe08e787fbb9334b"
+    },
+    "text": "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Ruled Out\nIsaiah 43-45 demands tribal allegiance while conceding other uncreated gods beside YHWH\nThe denial in 44:6 extends to any god beside YHWH. The same speaker addresses all the ends of the earth in 45:22 and swears by himself in v. 23.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.035 verdict 1, R.PHIL.CG035.R1, SRC.OT.ISA.44.6"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.035",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "37c30270d22d3b71419fef172de1c6c6c114c5fd426c5cc6bec2047f6c66c98d"
+    },
+    "text": "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Admissible\nThe incomparable Holy One is Creator of the ends of the earth\nThe question of an equal in 40:25 leads to the maker of the host of heaven in v. 26 and the explicit Creator title in v. 28.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.035 verdict 2, R.OT.ISA.40.25-28.INCOMPARABLE_CREATOR, SRC.OT.ISA.40.25-28"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.035",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "e8432f4538d4c741554520d259dacd36a1a2db204fe1d62346d2d42d99f91268"
+    },
+    "text": "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Admissible\nThe first and the last declares himself the sole God\nThe repeated אֲנִי in 44:6 identifies one speaker, who concludes וּמִבַּלְעָדַי אֵין אֱלֹהִים, 'apart from me there is no God'.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.035 verdict 3, R.OT.ISA.44.6.SOLE_GOD, SRC.OT.ISA.44.6"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.035",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "6cebf0c432eb83c246c3e92cba1e89787933e67366e129c4fedb4f22ebf8b9db"
+    },
+    "text": "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Admissible\nNo god was formed before YHWH and none will arise after him\nלְפָנַי and וְאַחֲרַי set the temporal scope of the two negated verbs in 43:10. Verses 11-13 extend the claim to saving and delivering.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.035 verdict 4, R.SE4.ISA.43.10-13.NO_GOD_FORMED_BEFORE_OR_AFTER, SRC.SE4.ISA.43.10-13"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.035",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "111b08c955be2fd2aae4029a92c9f547a29f569f25ef3a6b43bd159a22e951da"
+    },
+    "text": "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Admissible\nThe sole Creator summons all peoples and swears that every knee will bow\nThe maker of heaven and earth in 45:18 summons the ends of the earth in v. 22. His oath in v. 23 quantifies over every knee and tongue.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.035 verdict 5, R.SE4.ISA.45.18-23.CREATOR_MONO_AND_UNIVERSAL_OATH, SRC.SE4.ISA.45.18-23"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The denial in 44:6 extends to any god beside YHWH. The same speaker addresses all the ends of the earth in 45:22 and swears by himself in v. 23.",
+    "citation": "PHIL.CG.035 verdict 1, R.PHIL.CG035.R1, SRC.OT.ISA.44.6",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים",
+      "senseId": "R.OT.ISA.40.25-28.INCOMPARABLE_CREATOR"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The question of an equal in 40:25 leads to the maker of the host of heaven in v. 26 and the explicit Creator title in v. 28.",
+    "citation": "PHIL.CG.035 verdict 2, R.OT.ISA.40.25-28.INCOMPARABLE_CREATOR, SRC.OT.ISA.40.25-28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים",
+      "senseId": "R.OT.ISA.44.6.SOLE_GOD"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The repeated אֲנִי in 44:6 identifies one speaker, who concludes וּמִבַּלְעָדַי אֵין אֱלֹהִים, 'apart from me there is no God'.",
+    "citation": "PHIL.CG.035 verdict 3, R.OT.ISA.44.6.SOLE_GOD, SRC.OT.ISA.44.6",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים",
+      "senseId": "R.SE4.ISA.43.10-13.NO_GOD_FORMED_BEFORE_OR_AFTER"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "לְפָנַי and וְאַחֲרַי set the temporal scope of the two negated verbs in 43:10. Verses 11-13 extend the claim to saving and delivering.",
+    "citation": "PHIL.CG.035 verdict 4, R.SE4.ISA.43.10-13.NO_GOD_FORMED_BEFORE_OR_AFTER, SRC.SE4.ISA.43.10-13",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים",
+      "senseId": "R.SE4.ISA.45.18-23.CREATOR_MONO_AND_UNIVERSAL_OATH"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The maker of heaven and earth in 45:18 summons the ends of the earth in v. 22. His oath in v. 23 quantifies over every knee and tongue.",
+    "citation": "PHIL.CG.035 verdict 5, R.SE4.ISA.45.18-23.CREATOR_MONO_AND_UNIVERSAL_OATH, SRC.SE4.ISA.45.18-23",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "The Great Isaiah Scroll (1QIsa^a), conventionally dated to the late second century BCE, preserves these passages in Hebrew. In Greek Isaiah 45:23 the speaker swears by himself and declares that every knee will bend and every tongue acknowledge God. Philippians 2:10-11 echoes the paired knee and tongue clauses at the name of Jesus, to the glory of God the Father."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "אַתֶּם"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "כֹּה"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "אֲנִי"
+      ]
+     },
+     {
+      "site": "S4B0",
+      "status": "extant",
+      "contains": [
+       "כִּי"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Isaiah 43-45 demands tribal allegiance while conceding other uncreated gods beside YHWH",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Ruled Out\nIsaiah 43-45 demands tribal allegiance while conceding other uncreated gods beside YHWH\nThe denial in 44:6 extends to any god beside YHWH. The same speaker addresses all the ends of the earth in 45:22 and swears by himself in v. 23."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Isaiah 43-45 demands tribal allegiance while conceding other uncreated gods beside YHWH",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Ruled Out\nIsaiah 43-45 demands tribal allegiance while conceding other uncreated gods beside YHWH\nThe denial in 44:6 extends to any god beside YHWH. The same speaker addresses all the ends of the earth in 45:22 and swears by himself in v. 23."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. The incomparable Holy One is Creator of the ends of the earth",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Admissible\nThe incomparable Holy One is Creator of the ends of the earth\nThe question of an equal in 40:25 leads to the maker of the host of heaven in v. 26 and the explicit Creator title in v. 28."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. The incomparable Holy One is Creator of the ends of the earth",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Admissible\nThe incomparable Holy One is Creator of the ends of the earth\nThe question of an equal in 40:25 leads to the maker of the host of heaven in v. 26 and the explicit Creator title in v. 28."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. The first and the last declares himself the sole God",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Admissible\nThe first and the last declares himself the sole God\nThe repeated אֲנִי in 44:6 identifies one speaker, who concludes וּמִבַּלְעָדַי אֵין אֱלֹהִים, 'apart from me there is no God'."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. The first and the last declares himself the sole God",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Admissible\nThe first and the last declares himself the sole God\nThe repeated אֲנִי in 44:6 identifies one speaker, who concludes וּמִבַּלְעָדַי אֵין אֱלֹהִים, 'apart from me there is no God'."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. No god was formed before YHWH and none will arise after him",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Admissible\nNo god was formed before YHWH and none will arise after him\nלְפָנַי and וְאַחֲרַי set the temporal scope of the two negated verbs in 43:10. Verses 11-13 extend the claim to saving and delivering."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. No god was formed before YHWH and none will arise after him",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Admissible\nNo god was formed before YHWH and none will arise after him\nלְפָנַי and וְאַחֲרַי set the temporal scope of the two negated verbs in 43:10. Verses 11-13 extend the claim to saving and delivering."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. The sole Creator summons all peoples and swears that every knee will bow",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Admissible\nThe sole Creator summons all peoples and swears that every knee will bow\nThe maker of heaven and earth in 45:18 summons the ends of the earth in v. 22. His oath in v. 23 quantifies over every knee and tongue."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. The sole Creator summons all peoples and swears that every knee will bow",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים\nLinguistically Admissible\nThe sole Creator summons all peoples and swears that every knee will bow\nThe maker of heaven and earth in 45:18 summons the ends of the earth in v. 22. His oath in v. 23 quantifies over every knee and tongue."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.035",
+    "hingeOrDomain": "Creator monotheism and the universal oath in Philippians 2",
+    "title": "YHWH as sole Creator in Isaiah 40:25-28, 43:10-13, 44:6, and 45:5-7, 18-23",
+    "sourceIds": [
+     "SRC.OT.ISA.40.25-28",
+     "SRC.SE4.ISA.43.10-13",
+     "SRC.OT.ISA.44.6",
+     "SRC.OT.ISA.45.5-7",
+     "SRC.SE4.ISA.45.18-23"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה ... אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן ... אֵין עוֹד אֱלֹהִים",
+    "transliteration": "ləpānay lōʾ-nôṣar ʾēl wəʾaḥăray lōʾ yihyeh ... ʾănî riʾšôn waʾănî ʾaḥărôn ... ʾên ʿôd ʾĕlōhîm",
+    "morphologicalAndSyntacticAnalysis": "Isaiah 40:25-28 asks whom the Holy One resembles, then points to the stars he calls by name. בּוֹרֵא is the masculine singular Qal participle of ברא, naming him as Creator of the ends of the earth (40:28) and of the heavens (45:18). Isaiah 43:10 pairs Niphal perfect נוֹצַר, 'was formed', with Qal imperfect יִהְיֶה, 'will be'. The before and after phrases exclude divine predecessors and successors. In 44:6 the speaker calls himself first and last and denies any god beside him. In 45:5-7 he claims both light and darkness, well-being and calamity. The negative existential אֵין עוֹד אֱלֹהִים in 45:21 extends the claim to every other claimant.",
+    "secondTempleAndManuscriptEvidence": "The Great Isaiah Scroll (1QIsa^a), conventionally dated to the late second century BCE, preserves these passages in Hebrew. In Greek Isaiah 45:23 the speaker swears by himself and declares that every knee will bend and every tongue acknowledge God. Philippians 2:10-11 echoes the paired knee and tongue clauses at the name of Jesus, to the glory of God the Father.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.CG035.R1",
+      "readingLabel": "Isaiah 43-45 demands tribal allegiance while conceding other uncreated gods beside YHWH",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The denial in 44:6 extends to any god beside YHWH. The same speaker addresses all the ends of the earth in 45:22 and swears by himself in v. 23."
+     },
+     {
+      "readingId": "R.OT.ISA.40.25-28.INCOMPARABLE_CREATOR",
+      "readingLabel": "The incomparable Holy One is Creator of the ends of the earth",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The question of an equal in 40:25 leads to the maker of the host of heaven in v. 26 and the explicit Creator title in v. 28."
+     },
+     {
+      "readingId": "R.OT.ISA.44.6.SOLE_GOD",
+      "readingLabel": "The first and the last declares himself the sole God",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The repeated אֲנִי in 44:6 identifies one speaker, who concludes וּמִבַּלְעָדַי אֵין אֱלֹהִים, 'apart from me there is no God'."
+     },
+     {
+      "readingId": "R.SE4.ISA.43.10-13.NO_GOD_FORMED_BEFORE_OR_AFTER",
+      "readingLabel": "No god was formed before YHWH and none will arise after him",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "לְפָנַי and וְאַחֲרַי set the temporal scope of the two negated verbs in 43:10. Verses 11-13 extend the claim to saving and delivering."
+     },
+     {
+      "readingId": "R.SE4.ISA.45.18-23.CREATOR_MONO_AND_UNIVERSAL_OATH",
+      "readingLabel": "The sole Creator summons all peoples and swears that every knee will bow",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The maker of heaven and earth in 45:18 summons the ends of the earth in v. 22. His oath in v. 23 quantifies over every knee and tongue."
+     }
+    ],
+    "frictionResolutionSummary": "Isaiah gives the Creator's claim universal scope. Philippians takes up that scope when it speaks of homage to Jesus. How Jesus relates to Isaiah's speaker is the further Christological question.",
+    "formalWitnessTheorem": "DDF.Hinges.CreatorVsCommissionedAgentHinge.identity_commitments",
+    "witnessModuleName": "DDF.Hinges.CreatorVsCommissionedAgentHinge",
+    "witnessTypeSignature": "And (SetLike.instMembership.mem (DDF.Rivals.IslamicClassicalKalamAndTawhid.commitments DDF.Hinges.CreatorVsCommissionedAgentHinge.H_agent) DDF.Rivals.IslamicClassicalKalamAndTawhid.Commitment.personalCreator) (And (SetLike.instMembership.mem (DDF.Rivals.IslamicClassicalKalamAndTawhid.commitments DDF.Hinges.CreatorVsCommissionedAgentHinge.H_creator) DDF.Rivals.IslamicClassicalKalamAndTawhid.Commitment.personalCreator) (And (Not (SetLike.instMembership.mem (DDF.Rivals.IslamicClassicalKalamAndTawhid.commitments DDF.Hinges.CreatorVsCommissionedAgentHinge.H_agent) DDF.Rivals.IslamicClassicalKalamAndTawhid.Commitment.incarnateIdentity)) (SetLike.instMembership.mem (DDF.Rivals.IslamicClassicalKalamAndTawhid.commitments DDF.Hinges.CreatorVsCommissionedAgentHinge.H_creator) DDF.Rivals.IslamicClassicalKalamAndTawhid.Commitment.incarnateIdentity)))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.ISA.40.25-28",
+     "kind": "Scripture",
+     "title": "Isaiah 40:25-28 (The Creator's unsearchable understanding)",
+     "sourceDigest": "eb250215037a6163fc31ccf7f7d9ee5283b07046995b1709a573f60dd0d715b9",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Isaiah 40:28. The closing clause follows the description of the Creator of the ends of the earth, who neither tires nor grows faint.",
+       "stability": "The negative existential qualifies the possibility of searching out his understanding."
+      }
+     ],
+     "blocks": "hbo/23-Isa.tlr|ISA 40:25-28",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE4.ISA.43.10-13",
+     "kind": "Scripture",
+     "title": "Isaiah 43:10-13 (Israel bears witness to YHWH as the only God and savior)",
+     "sourceDigest": "eb089473bf9f7e96f58b6db634cec5e62303c0ee28c4719bb38a430d2739fa3f",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Isaiah 43:10-11. Before me and after me frame the denial. Verse 11 names YHWH and excludes any other savior.",
+       "stability": "The excerpt gives the pointed Masoretic reading."
+      },
+      {
+       "editionOrManuscript": "1QIsa^a, col. XXXVI, and LXX Isaiah 43:10",
+       "variantNote": "The scroll reads לפני לוא נוצר אל ואחרי לוא היה. Its final היה differs from MT יהיה. Greek has οὐκ ἐγένετο ἄλλος θεός followed by καὶ μετ᾽ ἐμὲ οὐκ ἔσται.",
+       "stability": "All three witnesses preserve the two negations."
+      }
+     ],
+     "blocks": "hbo/23-Isa.tlr|ISA 43:10-13",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.ISA.44.6",
+     "kind": "Scripture",
+     "title": "Isaiah 44:6 (The first and the last)",
+     "sourceDigest": "056e374a9e8ccd008ed4aac46575eb15c622bd4b98b149a11861252074763c4c",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Isaiah 44:6. The pronoun I occurs before each ordinal. A further clause denies the existence of a god besides the speaker.",
+       "stability": "The pair of predicates and the following denial belong to a single divine speech."
+      }
+     ],
+     "blocks": "hbo/23-Isa.tlr|ISA 44:6",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.ISA.45.5-7",
+     "kind": "Scripture",
+     "title": "Isaiah 45:5-7 (Peace and adversity in the Cyrus oracle)",
+     "sourceDigest": "72fe7fe81471ea47e74680338ad8c9f0bd8ac20c3dcb64e68c67b4c6acc543da",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Isaiah 45:7. Light and darkness form the first pair. Peace and rāʿ form the second. The speaker gathers both pairs under his own action.",
+       "stability": "The opposition to peace is explicit. The semantic reach of rāʿ in this setting is disputed."
+      }
+     ],
+     "blocks": "hbo/23-Isa.tlr|ISA 45:5-7",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE4.ISA.45.18-23",
+     "kind": "Scripture",
+     "title": "Isaiah 45:18-23 (The Creator calls the ends of the earth and swears by himself)",
+     "sourceDigest": "493b8baaaf4672fbdfe79b15b71c6ae9a6e2c6108d99bffc6e4061b3fd1dcbab",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Isaiah 45:18, 23. The maker of the heavens forms the earth for habitation. The same speaker swears by himself and names every knee and tongue.",
+       "stability": "The Hebrew distinguishes the speaker's oath from the oath of those addressed."
+      },
+      {
+       "editionOrManuscript": "1QIsa^a, cols. XXXVIII-XXXIX, and LXX Isaiah 45:18-23",
+       "variantNote": "The scroll preserves the creation oracle and oath. LXX 45:23 has ἐμοὶ κάμψει πᾶν γόνυ and ὀμεῖται πᾶσα γλῶσσα τὸν θεόν.",
+       "stability": "The Hebrew and Greek retain the universal scope of both clauses."
+      }
+     ],
+     "blocks": "hbo/23-Isa.tlr|ISA 45:18-23",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.CG035.R1",
+     "sourceId": "SRC.OT.ISA.44.6",
+     "label": "Isaiah 43-45 demands tribal allegiance while conceding other uncreated gods beside YHWH",
+     "originalBasis": "Isaiah 43:10 reads לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה. Isaiah 44:6 denies any god besides the speaker, and אֵין עוֹד אֱלֹהִים in 45:21 expressly denies another. The Great Isaiah Scroll (1QIsa^a) attests these denials.",
+     "formalParameterTag": "philology.ruled_out.cg035.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OT.ISA.40.25-28.INCOMPARABLE_CREATOR",
+     "sourceId": "SRC.OT.ISA.40.25-28",
+     "label": "The Creator's understanding exceeds Israel's search",
+     "originalBasis": "Israel fears that its way is hidden in Isaiah 40:27. The response names the Creator who calls out the stars, does not weary and has understanding beyond חֵקֶר, human searching.",
+     "formalParameterTag": "divine_identity.creator.unsearchable_understanding",
+     "isContested": false
+    },
+    {
+     "readingId": "R.OT.ISA.44.6.SOLE_GOD",
+     "sourceId": "SRC.OT.ISA.44.6",
+     "label": "The first and last denies any rival divine king",
+     "originalBasis": "The speaker calls himself Israel's king and redeemer, repeats I before first and last, and closes by excluding any other god. Exclusive divine kingship is explicit in the combination.",
+     "formalParameterTag": "divine_identity.sovereignty.no_rival",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE4.ISA.43.10-13.NO_GOD_FORMED_BEFORE_OR_AFTER",
+     "sourceId": "SRC.SE4.ISA.43.10-13",
+     "label": "YHWH denies that any god was formed before him or will follow him",
+     "originalBasis": "In v. 10 ləpānay governs the denial that a god was formed and wəʾaḥăray introduces the second negation. The repeated first-person pronoun in v. 11 identifies YHWH as the sole savior.",
+     "formalParameterTag": "theology.isa43.divine_uniqueness",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE4.ISA.45.18-23.CREATOR_MONO_AND_UNIVERSAL_OATH",
+     "sourceId": "SRC.SE4.ISA.45.18-23",
+     "label": "The sole Creator pledges universal acknowledgment",
+     "originalBasis": "YHWH identifies himself as the maker of the inhabited earth in v. 18. The denial of another god in v. 21 grounds the invitation to all the ends of the earth in v. 22 and the oath about every knee and tongue in v. 23.",
+     "formalParameterTag": "theology.isa45.creator_universal_oath",
+     "isContested": false
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "86579173185f26c5c9ba45e1843c3a59a1e5c4597c9058bcbcea4a9438f3c627"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Isaiah 43-45 demands tribal allegiance while conceding other uncreated gods beside YHWH",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "86579173185f26c5c9ba45e1843c3a59a1e5c4597c9058bcbcea4a9438f3c627"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. The incomparable Holy One is Creator of the ends of the earth",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "86579173185f26c5c9ba45e1843c3a59a1e5c4597c9058bcbcea4a9438f3c627"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. The first and the last declares himself the sole God",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "86579173185f26c5c9ba45e1843c3a59a1e5c4597c9058bcbcea4a9438f3c627"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. No god was formed before YHWH and none will arise after him",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "86579173185f26c5c9ba45e1843c3a59a1e5c4597c9058bcbcea4a9438f3c627"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. The sole Creator summons all peoples and swears that every knee will bow",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "86579173185f26c5c9ba45e1843c3a59a1e5c4597c9058bcbcea4a9438f3c627"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "86579173185f26c5c9ba45e1843c3a59a1e5c4597c9058bcbcea4a9438f3c627"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "86579173185f26c5c9ba45e1843c3a59a1e5c4597c9058bcbcea4a9438f3c627"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "86579173185f26c5c9ba45e1843c3a59a1e5c4597c9058bcbcea4a9438f3c627"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "86579173185f26c5c9ba45e1843c3a59a1e5c4597c9058bcbcea4a9438f3c627"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "86579173185f26c5c9ba45e1843c3a59a1e5c4597c9058bcbcea4a9438f3c627"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "86579173185f26c5c9ba45e1843c3a59a1e5c4597c9058bcbcea4a9438f3c627"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "86579173185f26c5c9ba45e1843c3a59a1e5c4597c9058bcbcea4a9438f3c627"
+  }
+ ]
+}

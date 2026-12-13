@@ -1,0 +1,16 @@
+import DDF.Extensions.GameTheoryOfTrustAndBetrayal
+import DDF.Extensions.EpistemicEchoChambersAndPropaganda
+import DDF.Extensions.AIAlignmentAndGoodhartTaxonomy
+import DDF.Extensions.AttachmentAndTraumaDynamics
+import DDF.Extensions.ProportionalJusticeAndRestorativeGame
+import DDF.Extensions.IntergenerationalObligationsAndEcology
+import DDF.Extensions.AlgorithmicRecourseAndDueProcess
+import DDF.Extensions.HistoricalTestimonyAndChainOfWitness
+import DDF.Extensions.HermeneuticsAndGenreTyping
+import DDF.Extensions.PluralismAndCivicCoexistence
+import DDF.Extensions.EvolutionaryReliabilityAndEAAN
+import DDF.Extensions.FineTuningAndMeasureProblems
+import DDF.Extensions.CaregiverEconomicsAndTimePoverty
+import DDF.Extensions.PedagogyAndAuthenticMastery
+import DDF.Extensions.AestheticsTruthAndManipulation
+import DDF.Extensions.EschatologicalConvergenceModels

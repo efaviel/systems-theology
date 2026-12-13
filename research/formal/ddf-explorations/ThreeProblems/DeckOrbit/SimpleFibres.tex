@@ -1,0 +1,268 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Alt}{\operatorname{Alt}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Out}{\operatorname{Out}}
+\newcommand{\orb}{\operatorname{orb}}
+\title{The cost of alternating ports with quasiprimitive kernel actions}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+For $t$ natural ports put $C_t=\binom{t}{\lfloor t/2\rfloor}$.
+The binary structure may have arbitrary unary and directed binary
+relations. The argument uses ordered pair orbits, so it applies in
+particular to a finite poset with a marked port set.
+
+\begin{theorem}\label{main}
+Let $t\ge18$. Let a group $H$ act faithfully on a finite set $V$ with
+a distinguished orbit $P$ of $t$ points, on which its image is $A_t$.
+Put $K=\ker(H\to A_t)$. Suppose that on each nonsingleton $K$-orbit
+the induced permutation group $Q$ is quasiprimitive, and that
+$\Out(Q)$ has no subgroup isomorphic to $A_h$ for
+$\lceil t/2\rceil+1\le h\le t$. Here quasiprimitive means that every
+nontrivial normal subgroup is transitive on the orbit.
+If $|V\setminus P|<C_t$, every permutation of $P$ extends to a
+permutation of $V$ preserving every $H$-orbit on ordered pairs.
+Consequently a binary structure inducing precisely $A_t$ and
+satisfying the stated kernel condition has at least $C_t$ auxiliary vertices.
+\end{theorem}
+
+This includes all actions whose nonsingleton kernel orbits have prime
+size. It includes simple induced groups of arbitrary permutation
+degree, and any fixed finite collection of quasiprimitive groups for
+sufficiently large $t$. These consequences are proved below.
+
+\begin{lemma}\label{support}
+For $t\ge10$, any $A_t$-orbit of length $<C_t$ extends to an
+$S_t$-orbit of the same size with one of the following descriptions.
+\begin{itemize}
+\item Each point has an equivariant support $S\subset P$ of size
+$<\lfloor t/2\rfloor$. Every permutation of $P$ fixing $S$
+pointwise fixes the point.
+\item $t$ is even and the orbit consists of the unordered
+bisections of $P$ into two equal parts. Its length is $C_t/2$.
+\end{itemize}
+On any collection of such orbits, the extended $S_t$-action and the
+original $A_t$-action have the same orbits on ordered pairs.
+\end{lemma}
+\begin{proof}
+The two stabilizer descriptions are Theorem 5.2A of Dixon and Mortimer.
+For small support the stabilizer equals
+$A_t\cap (J\times\Sym(P\setminus S))$, where $J$ is its action on $S$.
+Indeed an even element of the product has the prescribed restriction
+of some stabilizer element on $S$ and their quotient is even on the
+complement. Extending by cosets of the full product in $S_t$ gives
+well-defined transported supports. The midpoint stabilizer has the full
+index of the bisection action and extends on that action. For two
+small supports there are two unused labels. For one support and one
+bisection two unused labels lie in the same half. For two bisections
+two labels lie in a common one of their four cells. In every case
+a common transposition fixes the ordered pair. It corrects any odd
+map to an even one on that pair.
+\end{proof}
+
+\begin{lemma}\label{central}
+Let $h\ge10$, and let $E\to A_h$ be a central extension with
+prime-order kernel acting nontrivially on a finite set $X$. Suppose
+$E$ acts faithfully on the disjoint union of $X$ and the $h$
+natural points. If $|X|<2C_h$, the extension splits.
+\end{lemma}
+\begin{proof}
+By perfectness and the universal central extension of $A_h$, a
+nonsplit central extension with prime-order kernel is $2.A_h$.
+For detail, its commutator group projects onto $A_h$. Multiplying
+that group by the central kernel gives $E$, so the commutator
+group is perfect. The universal covering map onto it is surjective
+by perfectness. In the nonsplit case the commutator group contains
+the prime kernel, and the Schur multiplier has order two. Thus
+the nontrivial central element $z$ has order two. Choose an orbit
+in $X$ whose stabilizer $U$ misses $z$. Both lifts of a double
+transposition square to $z$, as follows by multiplying lifts of
+disjoint transpositions in the Schur presentation. Therefore $\pi(U)$
+contains no double transposition. The small-index alternatives of
+Lemma~\ref{support} both contain a double transposition. We obtain
+$[E:U]=2[A_h:\pi(U)]\ge2C_h$, a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Let $I$ be the set of $K$-orbits, called fibres. For $i\in I$ write
+$F_i$ for its vertex set and $K_i$ for the kernel of the induced
+action of $K$ on $F_i$. Among nonsingleton fibres group two indices
+in the same class precisely when their $K_i$ agree. Write
+$\mathcal B$ for this set of classes and $X_B=\bigcup_{i\in B}F_i$.
+Conjugation by $H$ preserves the equivalence relation, so $A_t$ acts
+on $I$ and on $\mathcal B$, preserving class incidence.
+
+If $i,j$ represent distinct classes, the image of $K$ on
+$F_i\times F_j$ is transitive. Indeed at least one of $K_i,K_j$
+has nontrivial image on the other fibre. This image is normal in
+that fibre's induced group, hence transitive by quasiprimitivity.
+First send the other coordinate to its target. Its entire orbit's
+pointwise kernel can then send the remaining endpoint to its target.
+A singleton fibre needs no correction.
+
+Every $A_t$-orbit in $I\sqcup\mathcal B$ has size at most
+$|V\setminus P|$, except the orbit of the $t$ natural port singletons.
+Apply Lemma~\ref{support} to these disjoint sets simultaneously,
+choosing the natural extension on the port singletons. Its
+$S_t$-action preserves the class incidence relation since that
+relation is $A_t$-invariant. Neither a nonsingleton fibre index nor
+a class can lie in a bisection orbit, since such an orbit would use
+at least $2(C_t/2)=C_t$ auxiliary vertices. Give each of these objects the small
+support from the lemma. For $i\in B$ one has
+\[
+                           S_B\subseteq S_i.
+\]
+Indeed $\Alt(P\setminus S_i)$ fixes $i$, hence $B$, and consequently
+preserves $S_B$ setwise. Its one nonsingleton label orbit has length
+$>t/2$, larger than $|S_B|$. Thus all of $S_B$ lies in $S_i$.
+
+Fix $B$. Write $s=|S_B|$, $T=P\setminus S_B$ and $h=t-s\ge10$.
+The number of conjugate classes of $B$ is at least $\binom ts$,
+since taking support is equivariant and $A_t$ is transitive on
+$s$-subsets. The sets $X_B$ of those classes are disjoint and
+equinumerous. Pascal's recursion gives $C_t\le2^s C_h$, and
+$\binom ts\ge2^s$ since $t\ge2s$ allows one choice from each of $s$
+disjoint pairs. It follows that
+\[
+ |X_B|\le\frac{|V\setminus P|}{\binom ts}< C_h.
+\]
+The proof uses the size of the class orbit here. Bounding every
+$X_B$ by $|V|$ would lose the central-binomial threshold.
+
+View $\Alt(T)$ as the subgroup of $A_t$ fixing all of $S_B$. Its
+inverse image in $H$ preserves $X_B$. Take the simultaneous image
+$E_B$ of this inverse image on $X_B$ and on the natural set $T$.
+The kernel of $E_B\to\Alt(T)$ is the group
+$Q=K/K_i$ for any $i\in B$, since the kernels on all constituent
+fibres coincide. If $Z(Q)\ne1$, quasiprimitivity makes the center
+transitive. A faithful transitive abelian action is regular, and its
+centralizer in the symmetric group is that same regular group. Thus
+$Q=Z(Q)$ and quasiprimitivity of an abelian regular action forces $Q$
+to have prime order. For such a cyclic group its automorphism
+group is abelian. The conjugation action of $\Alt(T)$ on $Q$ is
+therefore trivial. Lemma~\ref{central} now gives a section. If $Q$
+is centerless, the conjugation map $\Alt(T)\to\Out(Q)$ is trivial
+because the source is simple and the hypothesis excludes an injection.
+Thus $E_B=Q\,C_{E_B}(Q)$ and
+$Q\cap C_{E_B}(Q)=Z(Q)=1$. Its centralizer gives a section.
+
+Choose such a section. By Lemma~\ref{support}, its $\Alt(T)$-action
+on $X_B$ extends to a $\Sym(T)$-action, preserving its ordered pair
+orbits, since $|X_B|<C_h$. This local extension respects the
+projection $f:X_B\to B$ to the global fibre indices. For $i=f(x)$,
+the prescribed global $\Sym(T)$-action on $i$ has support
+$S_i\setminus S_B$ in $T$. Its size is
+\[
+           |S_i|-s<t/2-s\le h/2 .
+\]
+If $x$ has a small local support, two labels outside both supports
+can be transposed. If $x$ is a local bisection, two labels outside
+the index support lie in one half and can be transposed. Either way
+some odd element of $\Sym(T)$ fixes $x$ and $i$ simultaneously.
+Consequently every odd map on this particular point-index pair has
+the same image as an even map on it. The fibre projection is
+equivariant for the section's even maps by construction, proving
+its equivariance for the full local extension.
+
+Let $\rho$ be an odd permutation of $P$. On singleton fibres use the
+global index action. For each class $B$, choose a transposition
+$\tau_B$ within $T=P\setminus S_B$. It fixes $B$. The even element
+$\gamma_B=\rho\tau_B$ takes $B$ to $\rho B$. Choose any lift of
+$\gamma_B$ in $H$. On $X_B$, first use the local $\Sym(T)$-action of
+$\tau_B$, then apply that chosen lift. These maps from $X_B$ to
+$X_{\rho B}$ and the maps on singleton fibres form a permutation $F$
+with $f(Fx)=\rho f(x)$. In particular its port map is $\rho$.
+
+For a pair of points of the same $X_B$, the local action of $\tau_B$
+has the same image as some member of the section's $\Alt(T)$ by
+Lemma~\ref{support}. Lift that member to $H$ and follow it by the
+chosen lift of $\gamma_B$. Thus $F$ carries the pair to its
+$H$-orbit. For every other pair the two index images under $\rho$
+are attained simultaneously by an even element by
+Lemma~\ref{support}. Lift it to $H$ and correct its endpoint images
+by $K$ in each nonsingleton target fibre. Two required corrections
+occur only in distinct classes and were proved independent. Hence
+$F$ preserves every ordered pair orbit, as required.
+\end{proof}
+
+\begin{corollary}\label{locals}
+The conclusion of Theorem~\ref{main} holds when each nontrivial
+kernel orbit has prime cardinality, with arbitrary induced group.
+It also holds if all nontrivial induced groups are finite simple.
+For any fixed upper bound $d$ on the size of the kernel orbits, it
+holds for all sufficiently large $t$ provided the induced actions
+are quasiprimitive.
+\end{corollary}
+\begin{proof}
+The outer automorphism group of a finite simple group is solvable by
+the Schreier theorem, a consequence of the classification of finite
+simple groups. Every faithful transitive action of a simple group
+is quasiprimitive. For bounded orbit sizes there are only finitely
+many groups $Q\le S_d$ and thus an upper bound on $|\Out(Q)|$.
+Eventually $|A_h|$ exceeds it for every $h$ in the theorem.
+
+For a transitive group $Q$ of prime degree $p$, primitivity is
+immediate. Let $N$ be minimal normal in $Q$. It is transitive and
+is a direct product of isomorphic simple groups. If these groups
+are abelian, $N=C_p$ is regular and $Q$ embeds in
+$C_p\rtimes\Aut(C_p)$, the normalizer of $N$. The case $Q=C_p$
+is covered. In all other cases $N$ is the unique Sylow $p$-subgroup,
+so it is characteristic. The map $Q/N\to\Aut(N)$ is injective.
+Consequently every automorphism fixing $N$ pointwise is the identity
+on $Q/N$, and has the form $x\mapsto c(x)x$ with $c(x)\in N$.
+Two such automorphisms commute, since both fix every $c(x)$ and $N$
+is abelian. The rest of $\Aut(Q)$ maps into the abelian group
+$\Aut(N)$. In particular $\Out(Q)$ is solvable.
+
+If the simple factors of $N$ are nonabelian, $N$ itself is transitive
+of prime degree and hence primitive. Each direct factor, normal in
+$N$, is transitive. Two such factors would commute, while the
+centralizer of any transitive action is semiregular of order dividing
+$p$. Thus $N$ is simple. Also $C_Q(N)=1$, since a nontrivial centralizer
+would be a regular $C_p$, whose own centralizer is $C_p$ and cannot
+contain $N$. Hence $N$ is the unique minimal normal subgroup of $Q$
+and is characteristic. Restriction embeds $\Aut(Q)$ in $\Aut(N)$
+because an automorphism fixing $N$ pointwise sends every $q$ to a permutation
+with the same conjugation action on $N$, necessarily $q$ since the
+centralizer is trivial. Its image contains $\operatorname{Inn}(N)$
+from conjugations by $N$. Thus $\Out(Q)$ is a quotient of a subgroup
+of $\Out(N)$, which is solvable. This proves the claim.
+\end{proof}
+
+\begin{corollary}
+For these port kernels, any construction with $t$ disjoint tails of
+at least $L$ new vertices per port and the certificate $k<(t-1)L$
+satisfies
+\[
+ \liminf_{k\to\infty}\frac{(n-k)\log_2 k}{k}\ge1 .
+\]
+\end{corollary}
+\begin{proof}
+For unbounded $t$ the core has at least $C_t$ vertices by the theorem.
+Thus $n-k>C_t+k/(t-1)$. Along any sequence with bounded normalized
+excess, $n/k\to1$. Since $2^t/(t+1)\le C_t\le n$, this implies
+$t\le\log_2 k+O(\log\log k)$. A bounded $t$ has linear excess.
+\end{proof}
+
+The conclusion concerns the stated tail certificate. The theorem
+leaves open actions whose nontrivial kernel orbit groups have
+intransitive normal subgroups or a suitable alternating subgroup in
+their outer automorphism groups.
+
+\begin{thebibliography}{9}
+\bibitem{DM} J. D. Dixon and B. Mortimer, \emph{Permutation Groups},
+Theorem 5.2A and Section 4.7.
+\href{https://doi.org/10.1007/978-1-4612-0731-3}{Springer}.
+\bibitem{Schur} M. Fayers and L. Morotti, \emph{Representations of
+symmetric and alternating groups and their double covers that remain
+irreducible modulo every prime}, Section 4.1.
+\href{https://doi.org/10.1007/s00209-024-03646-x}{Paper}.
+\end{thebibliography}
+\end{document}

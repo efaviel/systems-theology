@@ -1,0 +1,226 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.88in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newcommand{\Aut}{\operatorname{Aut}}
+\title{Recovering the multiplicities of twin classes from directed cards}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+Let a finite poset \(P\) have \(t\) classes of points with the same
+strict past and strict future. Two different points of one class are
+incomparable. Between different classes the order is uniform. A
+transversal of the classes induces the same twin-free quotient \(H\).
+Let \(G=\Aut(H)\), write \(s_i\ge1\) for its class sizes and
+\(x_i=s_i-1\). The following claims use ordinary directed induced
+decks. For a deck of cards of exactly size \(k\), assume \(k\le|P|\).
+For the through-\(k\) convention, smaller orders supply their full card.
+
+\begin{theorem}\label{main}
+The \(k\)-deck of \(P\) determines \(P\) up to directed isomorphism
+among all posets of its size whenever \(k\ge t+1\) and \(k-t\)
+satisfies any one of these bounds:
+\begin{enumerate}
+\item \(k-t\ge |G|\).
+\item With \(q\) distinct class sizes having frequencies
+\(f_1\le\cdots\le f_q\),
+\[
+ k-t\ \ge\ \max\left\{\min(t,2q),\
+                       \sum_{j=1}^{q}f_j(q-j)\right\}.
+\]
+\item Every class size is distinct and \(k-t\ge\max(t,2t-2)\).
+\end{enumerate}
+In particular for \(t\ge3\), \(k\ge t(t+1)/2\) always suffices.
+For rigid \(H\), \(k\ge t+1\) suffices.
+\end{theorem}
+
+\begin{lemma}
+For \(k\ge t+1\), the deck determines the number of twin classes
+and their unweighted quotient. For \(d=k-t\), it also determines
+the value at \(x\) of every rational \(G\)-invariant polynomial of
+total degree at most \(d\).
+\end{lemma}
+
+\begin{proof}
+In any twin-free poset of size \(a>1\), the ternary relation words
+of its \(a\) vertices in the \(a\) vertex coordinates are distinct.
+The diagonal uses the same symbol as incomparability. Repeatedly
+choose a coordinate distinguishing two words still in the same cell.
+At most \(a-1\) chosen coordinates then separate all words. Delete an
+unchosen vertex. The remaining words are distinct on the retained
+coordinates, so the resulting poset is twin-free. This argument is
+related to the point-determination result of
+\href{https://doi.org/10.1016/0012-365X(73)90109-X}{Sumner}.
+
+A twin-free card in a blow-up takes at most one vertex from each
+class. All twin-free \(t\)-cards of \(P\) are copies of \(H\), and
+there is no twin-free \((t+1)\)-card. Every deck mate contains \(H\)
+and so has at least \(t\) classes. A mate with more classes would
+contain its twin-free transversal, hence a twin-free \((t+1)\)-card
+by repeated deletion. Thus its quotient is \(H\).
+All smaller deck counts follow from the \(k\)-deck by double counting.
+
+Fix a naming of \(V(H)\). Sum over induced embeddings of this
+named \(H\). Normalize by their number, \( |G|\prod_i s_i\).
+For a multi-index \(a\) with \(\sum_i a_i\le d\), count ordered
+additional vertices that are distinct from one another and the
+embedding and whose relations towards it match the relation word of
+anchor position \(i\), with \(a_i\) labelled demands of that kind.
+The distinct quotient words identify each demanded class. This is an
+induced-card statistic on \(t+\sum_i a_i\) points, obtained by summing
+all compatible marked types. Its normalized value is
+\[
+  \frac{1}{|G|}\sum_{g\in G}\prod_i (x_{g i})_{a_i},
+  \qquad(z)_a=z(z-1)\cdots(z-a+1).
+\]
+At a fixed quotient automorphism there are \(\prod_i s_i\) choices
+of the representatives. Products of falling factorials span the
+polynomials of each total degree. Averaging over \(G\) hence recovers
+every invariant of the stated degree.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{main}]
+To compare two possible vectors \(x,y\), choose a rational linear
+form \(L\) taking distinct values on all distinct points of their
+two finite \(G\)-orbits. The coefficients of
+\(\prod_{g\in G}(T-L(gz))\) are invariants of degrees at most
+\(|G|\). Equal coefficients imply equal roots. In particular
+\(L(y)=L(gx)\) for some \(g\), which gives \(y=gx\).
+This proves the first bound.
+
+For the second, the power sums through degree \(t\) recover the
+multiset of coordinates by Newton's identities. Alternatively,
+let \(v_1,\ldots,v_q\) be the coordinate values of \(x\). The
+nonnegative sum
+\(\sum_i\prod_{j=1}^q(z_i-v_j)^2\) vanishes at \(x\).
+Equality at \(y\) restricts every coordinate of \(y\) to these values.
+Power sums through degree \(q-1\) then recover their frequencies by
+Vandermonde interpolation. Thus degree \(\min(t,2q)\) suffices to
+ensure the common multiset.
+
+Order the \(v_j\) by increasing frequency \(f_j\), breaking ties
+arbitrarily. At every position \(i\) of \(x\) with value \(v_j\)
+impose the polynomial factor
+\[
+     \ell_j(z_i)=\prod_{l>j}\frac{z_i-v_l}{v_j-v_l}.
+\]
+Multiply the factors across all positions. On vectors with the common
+multiset the product is one exactly on \(x\) and is zero elsewhere.
+Indeed, to survive, all positions of the first class must be \(v_1\);
+its prescribed frequency then exhausts that value. Induction
+exhausts each subsequent class in turn. Group averaging detects
+membership of the orbit, with total degree
+\(\sum_j f_j(q-j)\).
+Each of the \(t\) coordinate positions can be paired with one
+representative position of every later class in the ordered list,
+giving distinct unordered pairs. This bounds the degree by
+\(\binom t2\). Also \(\min(t,2q)\le t\le\binom t2\) for \(t\ge3\).
+
+Finally assume the \(t\) values are all distinct. After the power
+sums give this set of labels, let \(L_a\) be its Lagrange
+indicator for label \(a\), of degree \(t-1\). For every pair \(a,b\)
+the \(G\)-invariant
+\[
+           \sum_{i<_{H}j}L_a(z_i)L_b(z_j)
+\]
+gives the strict comparison between the unique positions carrying
+those two labels. The full named colored quotient, and hence the
+blow-up, follows. A change of the original naming of \(H\) induces
+an isomorphism of the answer.
+\end{proof}
+
+\begin{corollary}
+For \(k\ge4\), every ordinary directed \(k\)-deck collision, and
+hence every five-invariant causal collision whose interiors have the
+same \(k\)-deck, has on each side more than
+\((\sqrt{8k+1}-1)/2\) twin classes. The one- and two-class cases have
+trivial directed quotient automorphism group. A side with distinct
+class sizes must in addition satisfy \(3t-2>k\) for \(t\ge2\).
+\end{corollary}
+
+The bound excludes a class of orders at every \(k\). In particular
+it gives a structural screen for attempts to create new collisions
+by duplicating points in one small directed order. Its inequality
+involves the number of classes on each of the two individual sides.
+It does not give a lower bound of that size on the excess \(N_k-k\).
+\section*{A stronger bound for binary relations}
+
+\begin{theorem}\label{colored}
+For \(t\ge2\), a uniform sufficient condition is
+\[
+ k\ \ge\ t+\max\{2t-2,\lfloor 3t^2/8\rfloor\}.
+\]
+In particular every sequence of directed \(k\)-deck collisions satisfies
+\(\liminf t/\sqrt{k}\ge\sqrt{8/3}\) on both sides as \(k\to\infty\).
+\end{theorem}
+
+\begin{proof}
+It suffices to distinguish two candidate colorings of the named
+quotient \(H\), where a vertex color is its class size. The power sums
+give a common histogram through degree \(t\). Fix its \(q\) colors.
+For a prescribed colored pattern on \(a\) named vertices its induced
+embedding count is a \(G\)-invariant polynomial in the coordinates
+of degree at most \(a(q-1)\), on this histogram. Sum, over compatible
+uncolored injections into \(H\), the product of Lagrange indicators
+for the demanded colors.
+
+Call a color unique if it occurs once. The directed comparisons
+between every two unique colors follow from patterns on two vertices.
+Write \(s=t-q\) and let \(r\) be the number of positions whose colors
+are repeated. If \(s=0\), the two-point tests already suffice. Otherwise
+\(r\le2s\), since a repeated color of frequency \(f\ge2\) satisfies
+\(f\le2(f-1)\).
+
+For a fixed repeated color of frequency \(f\), record for each vertex
+of that color its ternary relations to all unique colors. If the
+histograms of these words differ in the two candidates, choose a word
+with larger multiplicity in the first. For each different word of the
+second candidate choose a coordinate distinguishing it from that word.
+At most \(f\) unique colors are needed. The count of repeated-color
+vertices matching the chosen word on these coordinates differs. This
+is a colored-pattern test on at most \(1+f\le3s\) vertices. If the
+two candidates disagree on a relation among the chosen unique colors
+they already failed the two-point test.
+
+It remains to treat the case in which all such histograms agree. For
+each repeated color choose at most \(f-1\) unique-color coordinates
+separating all its distinct words by successively splitting a cell.
+The two candidates have the same set of words. Across all repeated
+colors the union \(S\) of the chosen coordinates has size at most
+\(s=\sum(f-1)\). Consider the colored suborder of the first candidate
+on all \(r\) repeated-color vertices and the uniquely identified
+vertices of \(S\). A colored embedding into the second candidate
+must fill all repeated-color positions and maps the markers by name.
+It preserves the full ternary words because the chosen coordinates
+distinguish their common possible values within each color. Extend
+the embedding by the named correspondence on all remaining unique
+colors. This preserves comparisons between two repeated-color vertices
+by the embedded suborder, between two unique-color vertices by the
+two-point tests, and all mixed comparisons by the words. This proves
+that a disagreement must be visible using at most
+\(\max(2,r+|S|)\le\max(2,3s)\) colored vertices.
+
+The degree cost for these tests, apart from histogram and two-point
+tests, is bounded by \(3sq\). The factor construction of Theorem
+\ref{main} offers the alternative cost
+\[
+ W=\sum_j f_j(q-j)\le \binom q2+\binom s2
+   =\tfrac12(t^2-t)-qs .
+\]
+To see this, remove one occurrence from each color. The remaining
+counts \(e_j=f_j-1\) are nondecreasing. For every remaining occurrence
+in color \(j\), pair it with a fixed remaining occurrence in each
+later color, all of which have a remaining occurrence whenever
+\(e_j>0\). These are distinct unordered pairs among \(s\) occurrences.
+Thus \(\sum e_j(q-j)\le\binom s2\). For any \(z\ge0\),
+\(\min(t^2/2-z,3z)\le3t^2/8\). Apply this with \(z=qs\).
+The histogram and two-point degrees are bounded by \(2t-2\).
+All degrees are integral, which permits the stated floor. Finally
+a collision has unbounded \(t\) along \(k\to\infty\), by Theorem
+\ref{main}, so the finite bound yields the lower limit.
+\end{proof}
+\end{document}

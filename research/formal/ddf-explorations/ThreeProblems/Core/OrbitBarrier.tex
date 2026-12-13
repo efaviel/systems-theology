@@ -1,0 +1,119 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\title{The vertex cost of encoding the sign of a port permutation}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+The signed-face causal-deck construction has \(t\) interchangeable
+attachment points before its tails are attached. Even permutations of
+these points act coherently on each sign core, and an odd permutation
+exchanges signs. Can a much smaller core serve this purpose? The
+following bound concerns this design choice. It also applies to
+colored posets and to any family of directed binary relations.
+
+\begin{theorem}
+Let \(t\ge10\), \(A=A_t\) and \(B=S_t\). Give \(A\) an action by
+automorphisms on a finite set \(V\) equipped with unary and binary
+relations. If each \(A\)-orbit in \(V\) has size strictly smaller than
+\(\binom{t}{\lfloor t/2\rfloor}\), the action extends to an action of
+\(B\) preserving all the relations. On any specified natural orbit
+of \(t\) ports, the extension induces each permutation in its usual
+action. In fact the two groups have identical orbits on ordered
+pairs of vertices under this extension.
+\end{theorem}
+
+\begin{proof}
+Write \(m=\lfloor t/2\rfloor\). On an orbit choose a representative
+with stabilizer \(H\). Apply the small-index theorem of Dixon and
+Mortimer, Theorem 5.2A, at \(r=m\). Their low-degree exceptions end
+at \(t=9\). In the first case there is an \(H\)-invariant subset
+\(S\) of size less than \(m\), with \(\operatorname{Alt}(S^c)\le H\).
+Write \(K\) for the group induced on \(S\). Then
+\[
+        H=A\cap H',\qquad H'=K\times\operatorname{Sym}(S^c).
+\]
+Indeed, an even element of \(H'\) has the same restriction to \(S\)
+as some element of \(H\), and their quotient belongs to
+\(\operatorname{Alt}(S^c)\). As \(H'\) contains an odd element,
+\(A/H\to B/H'\) is an \(A\)-equivariant bijection. Transport the
+\(B\)-action along this bijection. At every point of this orbit,
+every permutation fixing its transported support \(S\) pointwise
+fixes the point in the extended action. On a specified natural port
+orbit choose its point's singleton support. This gives the usual port
+action under the prescribed identification.
+
+In the remaining case \(t=2m\), \(H\) preserves an unordered pair of
+complementary \(m\)-sets and its index in \(A\) is
+\(\tfrac12\binom{t}{m}\). The full stabilizer in \(A\) of this unordered
+bisection has exactly that index, since the full symmetric stabilizer
+contains odd transpositions. It equals \(H\). The orbit therefore
+extends to \(B\) on the same bisections.
+
+Take an ordered pair of points. If both have small supports, at least
+two labels lie outside their union. If one is a bisection, at least
+\(t-m+1\) labels lie outside the other point's small support, so two
+of them are in the same half. For two bisections, two labels belong
+to the same one of their four common cells. In each case transposing
+the two labels fixes the ordered pair under the extended action.
+Thus for every odd \(\pi\), there is an even \(\pi\tau\) having the
+same image on that pair. Every \(A\)-invariant binary relation is
+\(B\)-invariant. Repeated points give the unary case.
+\end{proof}
+
+\begin{corollary}
+A binary sign core with an actual \(A_t\)-action on \(t\) natural
+ports and with no odd port permutation induced by an automorphism
+contains an orbit of at least
+\(C_t=\binom{t}{\lfloor t/2\rfloor}\) vertices. Its size is at least
+\(2^t/(t+1)\).
+\end{corollary}
+
+For an application to decks, suppose the construction adds \(t\)
+disjoint tails of at least \(L\) new vertices per port. Suppose its
+deck agreement at size \(k\) is certified by the sufficient condition
+\(k<(t-1)L\). Its total order \(n\) satisfies
+\[
+ n\ge C_t+tL,\qquad
+ n-k>C_t+\frac{k}{t-1}.
+\]
+Consequently every sequence of such certificates with \(k\to\infty\)
+satisfies
+\[
+ \liminf \frac{(n-k)\log_2 k}{k}\ \ge\ 1 .
+\]
+Indeed a subsequence with bounded normalized excess has \(n/k\to1\).
+From \(2^t/(t+1)\le n\) it follows that
+\(t\le\log_2 k+O(\log\log k)\) there. Bounded choices \(t<10\)
+cannot yield any finite normalized excess because
+\(n-k>k/(t-1)\). The existing signed-face family realizes coefficient
+one, by the explicit counts and separating cards in
+\texttt{DeckPaths/SignedWindow.tex}.
+
+The condition \(k<(t-1)L\) is sufficient. Individual pairs can have
+additional agreement beyond that window. A quotient action admitting
+no homomorphic section \(A_t\to\operatorname{Aut}(V)\) lies outside
+the orbit theorem. The minimum over arbitrary collisions remains
+open. These distinctions matter for seeking other constructions.
+Liebeck studied the distinct abstract full automorphism group problem.
+Jaffke, de Oliveira Oliveira and Tiwary distinguish it from an action
+induced on a subset and prove restrictions for specific embedding
+classes.
+
+\begin{thebibliography}{9}
+\bibitem{DM} J. D. Dixon and B. Mortimer,
+\emph{Permutation Groups}, Springer (1996), Theorem 5.2A.
+\href{https://doi.org/10.1007/978-1-4612-0731-3}{Publisher record}.
+\bibitem{Liebeck} M. W. Liebeck, \emph{Proceedings of the London Mathematical
+Society}, 47 (1983), 337--362.
+\href{https://doi.org/10.1112/plms/s3-47.2.337}{Publisher record}.
+\bibitem{JOT} L. Jaffke, M. de Oliveira Oliveira and H. R. Tiwary,
+\emph{Compressing Permutation Groups into Grammars and Polytopes:
+A Graph Embedding Approach}, MFCS (2020).
+\href{https://doi.org/10.4230/LIPIcs.MFCS.2020.50}{Publisher record}.
+\end{thebibliography}
+\end{document}

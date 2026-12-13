@@ -1,0 +1,248 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Alt}{\operatorname{Alt}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Stab}{\operatorname{Stab}}
+\title{The full alternating-port bound for odd abelian kernels}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+Write $C_t=\binom{t}{\lfloor t/2\rfloor}$. All character values below lie
+in the additive group $\mathbb Q/\mathbb Z$. A torsor for a finite
+abelian group is a set on which the group acts freely and transitively.
+
+\begin{theorem}
+Let a finite group $H$ act faithfully on a set $V$ with a distinguished
+natural orbit $P$ of size $t\ge18$. Suppose its image on $P$ is $A_t$
+and its kernel $K$ on the ports is abelian of odd order.
+If $|V\setminus P|<C_t$, every odd permutation of $P$ extends to a
+permutation of $V$ preserving every $H$-orbit on ordered pairs.
+Consequently a binary parity gadget satisfying the kernel hypothesis
+has at least $C_t$ auxiliary vertices.
+\end{theorem}
+
+\begin{proof}
+\emph{Fibre groups and their characters.}
+Let $I$ index the $K$-orbits in $V$. Each fibre $F_i$ is a torsor for
+$D_i=K/K_i$, with $K_i$ its pointwise kernel. Write $q_i:K\to D_i$
+for the quotient. The conjugation action on $K$ and the actions on
+the indexed groups $D_i$ factor through $A_t$. The fibre indices
+also form an $A_t$-set. The small-index orbit lemma
+(\texttt{SimpleFibres.tex}, Lemma 2, from Dixon and Mortimer 5.2A)
+gives an $S_t$-action on the indices preserving all $A_t$-orbits on
+ordered pairs. On natural port singletons choose the natural action.
+
+For a nonsingleton fibre index $i$, its orbit has size at most
+$|V\setminus P|/3<C_t/2$. It therefore has an equivariant support
+$S_i\subset P$ of size $s_i<\lfloor t/2\rfloor$. Its stabilizer
+contains $\Alt(T_i)$ for $T_i=P\setminus S_i$, and preserves $S_i$.
+In the extended action every permutation fixing $S_i$ pointwise
+fixes $i$. Write $h_i=t-s_i\ge10$. There are at least
+$\binom t{s_i}$ conjugate indices. From $C_t\le2^{s_i}C_{h_i}$
+and $\binom t{s_i}\ge2^{s_i}$, we obtain
+\[
+                       |D_i|=|F_i|<C_{h_i}.
+\]
+The conjugation action of $\Alt(T_i)$ on $D_i$ is trivial. Indeed a
+nontrivial action of this simple group on a finite abelian odd-order
+group acts faithfully on $D_{i,p}/pD_{i,p}$ for some Sylow
+$p$-subgroup $D_{i,p}$. The kernel of reduction on automorphisms of an
+abelian $p$-group is a $p$-group, by the filtration by powers of $p$.
+Wagner's lower bound in odd characteristic gives dimension at least
+$h_i-2$ for a nontrivial linear representation of $A_{h_i}$ in this
+range. This would give $|D_i|\ge3^{h_i-2}>C_{h_i}$.
+
+Identify $D_i^\vee$ with its image $L_i$ in $K^\vee$ by pullback
+along $q_i$. Let $\Lambda$ be the union of the $L_i$ with their
+trivial character removed. There are at most
+$\sum_{i:\,|F_i|>1}(|F_i|-1)\le |V\setminus P|$ such characters.
+Give them the $S_t$-action of the same orbit lemma. Each
+$\chi\in L_i$ is fixed by $\Alt(T_i)$. Its stabilizer cannot be a
+midpoint bisection group, since $\Alt(T_i)$ has no homomorphism onto
+$C_2$ and is transitive on more than half of $P$. Hence $\chi$ has
+a small support $S_\chi$. For any $i$ with $\chi\in L_i$,
+\[
+                             S_\chi\subseteq S_i .
+\]
+In fact $\Alt(T_i)$ preserves $S_\chi$ setwise and $|T_i|>|S_\chi|$.
+
+Extend the action on the groups $D_i$ themselves by sending
+$u\in D_i$ to $a u$ for any even $a$ agreeing with the given
+$\rho\in S_t$ on $S_i$. This is independent of the choice since
+$\Alt(T_i)$ acts trivially, and it is an action because the supports
+transport. Use the unique group maps on singleton fibres. For
+$\chi\in L_i$ the same $a$ agrees with $\rho$ on $S_\chi$, and hence
+\[
+                  (\rho\chi)(\rho u)=\chi(u).
+\]
+The notation on the right evaluates the corresponding character of
+$D_i$. The extended action preserves the fibre-character incidences.
+
+\medskip\noindent
+\emph{A symmetric action on cyclic quotients up to a uniform shift.}
+For each nontrivial $\chi$, write $C_\chi=\chi(K)$, a cyclic
+odd-order group. For each $i$ with $\chi\in L_i$ take the torsor
+\[
+                     Y_{i,\chi}=F_i/\ker\chi
+\]
+of $\ker\chi$-orbits. This is a $C_\chi$-torsor. Write
+$U_\chi=\bigsqcup_{i:\,\chi\in L_i}Y_{i,\chi}$, retaining the tags
+$(i,\chi)$. Actual $H$-maps carry these torsors to their indexed
+images and preserve translation values in $\mathbb Q/\mathbb Z$.
+
+Fix $\chi$. Put $S=S_\chi$, $T=P\setminus S$,
+$J=\Stab_{A_t}(\chi)$, $J'=\Stab_{S_t}(\chi)$. By the small-support
+extension, $J'=J_S\times\Sym(T)$, where $J_S$ is the group induced
+by $J$ on $S$, and $J=J'\cap A_t$. Take the image $E$ of the
+inverse image of $J$ in $H$ under simultaneous restriction to
+$U_\chi$ and projection to $J$. We have a central extension
+$C_\chi\to E\to J$, since $K$ acts by uniform shifts across all
+constituent fibres and $J$ fixes $\chi$.
+
+Above $\Alt(T)$ this extension has a unique section $s$. Indeed
+$\Alt(T)$ is perfect and its universal central extension has kernel
+of order two. The odd cyclic central kernel receives no nontrivial
+map from that kernel, giving a section. Two sections differ by a
+homomorphism $\Alt(T)\to C_\chi$, which vanishes. In particular
+conjugation by a lift $e\in E$ of $j\in J$ takes $s(a)$ to
+$s(j_T a j_T^{-1})$, with $j_T$ the restriction to $T$.
+
+For $i$ with $\chi\in L_i$, the subgroup $\Alt(T_i)\subseteq\Alt(T)$
+under $s$ acts trivially on $Y_{i,\chi}$. It fixes $i$ and acts
+by translations on this cyclic torsor. Perfectness makes the
+translation action trivial. Given $b\in\Sym(T)$ and $y\in Y_{i,\chi}$ define
+\[
+ v_b(y)=s(a)y,\quad a\in\Alt(T)\text{ agreeing with }b
+                \text{ on }R_i=S_i\setminus S_\chi .
+\]
+Such $a$ exists since $|R_i|=s_i-|S_\chi|<|T|/2$. Two choices
+differ by an element fixing $R_i$ in $\Alt(T)$, precisely
+$\Alt(T_i)$. The maps $v_b$ form an action by transport of $R_i$,
+carry the indices by $b$, and preserve translation values.
+The uniqueness of $s$ gives
+\[
+                       e v_b e^{-1}=v_{j_T b j_T^{-1}}.
+\]
+Indeed $j_Taj_T^{-1}$ agrees with the required permutation on the
+transported support $R_{ji}$.
+
+Inside $\Sym(U_\chi)\times J'$ adjoin $(v_b,b)$ for $b\in\Sym(T)$
+to $E$, letting $b$ fix $S$ pointwise in the second factor.
+The resulting $E'$ surjects onto $J'$ and its kernel is still
+exactly the uniform shifts $C_\chi$. To see this, the conjugation
+formula writes every member as $(v_b,b)e$. If it projects to the
+identity, then the image of $e$ is $b^{-1}\in J\cap\Sym(T)=\Alt(T)$.
+On this even subgroup $v$ agrees with $s$, so the product is a
+uniform shift. In particular the part of $E'$ lying over $J$ is $E$.
+
+Transport this construction along each orbit in $\Lambda$. More
+explicitly, choose a representative $\chi_0$, even permutations
+$a_\chi$ taking $\chi_0$ to $\chi$, and actual $H$-lifts
+$f_\chi:U_{\chi_0}\to U_\chi$. For a given $\rho\in S_t$ use on
+$U_\chi$ any map
+\[
+                f_{\rho\chi}\,e\,f_\chi^{-1},
+ \qquad e\in E'_{\chi_0}\text{ lying over }
+                     a_{\rho\chi}^{-1}\rho a_\chi .
+\]
+The maps for a given $\rho$ differ only by independently uniform
+shifts on its target character classes. Composition has the same
+form by cancellation of the transports. For even $\rho$ every
+actual $H$-lift is among the choices, since its local conjugate
+belongs to $E_{\chi_0}$. For a transposition $\tau$ outside
+$S_i\cup S_j$ and a character shared by $L_i,L_j$, each such map
+of $U_\chi$ induces the \emph{same shift} on $Y_{i,\chi}$ and
+$Y_{j,\chi}$. Indeed the local map transported from
+$v_{a_\chi^{-1}\tau a_\chi}$ fixes both fibres pointwise, and all
+other choices differ by a uniform shift.
+
+\medskip\noindent
+\emph{Aligning the character choices on each original fibre.}
+In the finite abelian group
+\[
+ U=\prod_{i,\chi\in L_i\setminus\{0\}} C_\chi
+\]
+let $U_0$ be the subgroup of shifts uniform in $i$ for each $\chi$.
+Define $\Phi:\prod_i D_i\to U$ by $\Phi(d)_{i,\chi}=\chi(d_i)$.
+Reindexing by $S_t$ preserves $U_0$ and $\operatorname{im}\Phi$ by
+the evaluation identity above. Let $W=U/(U_0+\operatorname{im}\Phi)$.
+
+Choose one origin $o_i$ in each $F_i$ and use its images as origins
+in all $Y_{i,\chi}$. For a label permutation $g$ choose class maps
+as above and collect their origin shifts in $U$, indexed by the
+target incidences. Modulo $U_0$ these shifts are independent of all
+the choices, and composition adds them with reindexing. Their images
+in $W$ therefore form a cocycle $c_{gh}=c_g+g c_h$. For an even $g$
+choose an actual $H$-lift. Its shifts arise from its displacement of
+the original origins by the vector of character evaluations
+$\Phi(d)$. Thus $c_g=0$ for even $g$. The common value $z=c_\rho$
+for odd $\rho$ is fixed by $A_t$ and negated by every odd permutation,
+by the cocycle identity.
+
+Put $m=\lfloor t/2\rfloor$ and take disjoint transpositions
+$\tau_1,\ldots,\tau_m$. Every individual coordinate $(i,\chi)$
+has support contained in $S_i$, of size $<m$. Some $\tau_j$ fixes
+this coordinate, including each of its possible values since the
+action on translation values is trivial. The commuting product
+$\prod_{\ell=1}^m(1-\tau_\ell)$ kills every coordinate vector and
+hence $U$ and $W$. On $z$ it acts as $2^m$. The order of $W$ is odd,
+so $z=0$.
+
+It follows that for odd $\rho$ the chosen class lifts may be adjusted
+by the allowed uniform shifts so that their displacement vector
+equals $\Phi(d)$ for some $d\in\prod_iD_i$. Define
+\[
+         F(o_i+u)=o_{\rho i}+d_{\rho i}+\rho u .
+\]
+This is a permutation of $V$. On each $Y_{i,\chi}$ it induces exactly
+the adjusted class lift since it sends its origin correctly and
+respects the evaluated translation values.
+
+\medskip\noindent
+\emph{Checking a pair of original vertices.}
+Suppose first that $x\in F_i$ and $y\in F_j$ with both fibres
+nonsingleton. Take a transposition $\tau$ outside $S_i\cup S_j$
+and an actual $H$-lift $h$ of the even map $\rho\tau$. The map
+$h^{-1}F$ carries $x$ and $y$ within their own respective fibres.
+For a character $\chi$ common to $L_i,L_j$, its induced class map
+is a lift of $\tau$. By the common-shift property above, the
+displacements $u_i=h^{-1}F(x)-x$ and $u_j=h^{-1}F(y)-y$ satisfy
+$\chi(u_i)=\chi(u_j)$.
+
+These equalities for all shared characters mean precisely that
+$(u_i,u_j)$ lies in the image of $K\to D_i\oplus D_j$. Indeed the
+annihilator of that image consists of the characters
+$(\lambda_i,-\lambda_j)$ with $\lambda_iq_i=\lambda_jq_j$ on $K$.
+Finite abelian characters separate points of the quotient. Thus some
+$k\in K$ takes $(x,y)$ to $h^{-1}F(x,y)$, and $hk$ gives the required
+actual pair image. This also handles $i=j$. For a pair with a
+singleton fibre the global index action has the same ordered pair
+orbits as $A_t$. Choose an actual lift covering that index pair and
+correct the other endpoint by $K$ if it lies in a nonsingleton fibre.
+Hence $F$ preserves all $H$ pair orbits and induces $\rho$ on $P$.
+\end{proof}
+
+With $t$ disjoint tails of at least $L$ new vertices and the
+certificate $k<(t-1)L$, this bound gives
+$\liminf (n-k)\log_2 k/k\ge1$ by the calculation in
+\texttt{SimpleFibres.tex}. The shorter argument in
+\texttt{OddPairs.tex} gives coefficient $1/2$ directly from the
+ordered pair torsors and requires no representation degree estimate.
+
+\begin{thebibliography}{9}
+\bibitem{DM} J. D. Dixon and B. Mortimer, \emph{Permutation Groups},
+Theorem 5.2A. \href{https://doi.org/10.1007/978-1-4612-0731-3}{Springer}.
+\bibitem{Wagner} A. Wagner, \emph{The faithful linear representations
+of least degree of $S_n$ and $A_n$ over a field of odd characteristic}.
+\href{https://doi.org/10.1007/BF01241824}{Mathematische Zeitschrift
+154 (1977), 103--114}.
+\bibitem{Schur} M. Fayers and L. Morotti, \emph{Representations of
+symmetric and alternating groups and their double covers that remain
+irreducible modulo every prime}, Section 4.1.
+\href{https://doi.org/10.1007/s00209-024-03646-x}{Paper}.
+\end{thebibliography}
+\end{document}

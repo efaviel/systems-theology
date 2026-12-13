@@ -1,0 +1,649 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.033",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.033",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "5a6c9c65ba2382b01d1523ac92eb7e0411e83fefecf24f2d0aa7dade2813184b"
+    },
+    "text": "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת",
+    "status": "extant",
+    "editionRef": "PHIL.SC.033 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.033",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "3da3e2e3457c4aeeba011d32f8e434c922ebbe2b0e5a7e09c52bfaf4633692ec"
+    },
+    "text": "MT and SP agree on the two doublings. Old Greek βρώσει φάγῃ and plural θανάτῳ ἀποθανεῖσθε retain emphasis with a number shift. The original leaves of Vaticanus through Gen 46:27 are lost. Qumran Digital 4Q2 frg. 1 ii lines 1-4 has damaged infinitives and a partly supplied eating formula. The death formula retains uncertain traces. 4Q8 frg. 2 line 1 (also catalogued 4Q8a) supports only part of that formula. Theophilus, Autolycus II.25 and Irenaeus, AH IV.38 develop infancy and growth. Gregory Nazianzen, Orations 38.12 and 45.8 reads contemplative timing. John of Damascus, Orthodox Faith II.11 connects trial and knowledge. These are diachronic reception witnesses.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.033 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "GEN 2:9",
+     "startToken": "010020090011",
+     "endToken": "010020090011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.GEN.2.9-17, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "1KI 3:5",
+     "startToken": "110030050011",
+     "endToken": "110030050011",
+     "sourceHash": "6987cc72adc12baa6294277bf9973f804729f89685a9ded5cd3b9f470ea213b6"
+    },
+    "text": "בְּ",
+    "status": "extant",
+    "editionRef": "SRC.SE2.1KGS.3.5-14, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.THEOPHILUS.AUTOL2.26",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "17ab0bc3ecaecdfbbbc45e802144a6a5be185f336bd9d54a1d5a4743b1f791d5"
+    },
+    "text": "Theophilus of Antioch on the divine question",
+    "status": "extant",
+    "editionRef": "SRC.HIS.THEOPHILUS.AUTOL2.26 registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.IRENAEUS.ADVHAER.CH4",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "29fe471f038c74044b4d14e625d45b0a450b1db840404b5fa30979386353c99e"
+    },
+    "text": "Irenaeus on Eve, the tree of life and recapitulation",
+    "status": "extant",
+    "editionRef": "SRC.HIS.IRENAEUS.ADVHAER.CH4 registered title"
+   },
+   {
+    "id": "S4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.GREGORYNAZ.OR38.45",
+     "startToken": "S4",
+     "endToken": "S4",
+     "sourceHash": "ee703942231b84cf5d6924af8c9c999f61b3a5aa13f286a64e89002ae0f94d0d"
+    },
+    "text": "Gregory of Nazianzus on the timing of contemplation",
+    "status": "extant",
+    "editionRef": "SRC.HIS.GREGORYNAZ.OR38.45 registered title"
+   },
+   {
+    "id": "S5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.JOHNDAMASCUS.FIDE.2.11",
+     "startToken": "S5",
+     "endToken": "S5",
+     "sourceHash": "b6923d754189ff68377761a556129a86b7c4531520a20318337922de45bf5d7e"
+    },
+    "text": "John of Damascus on paradise, obedience and self-knowledge",
+    "status": "extant",
+    "editionRef": "SRC.HIS.JOHNDAMASCUS.FIDE.2.11 registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.033",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "144739cf8e0548df5ac44b68d1fe5ed8dbd2a638c11363c127a23d2e6b238251"
+    },
+    "text": "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת\nLinguistically Admissible\nA generous permission with a particular exception\nThe second מן phrase fronts the excluded object before the prohibition.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.033 verdict 1, PHIL.SC.033.local.1, SRC.OT.GEN.2.9-17, SRC.SE2.1KGS.3.5-14, SRC.HIS.THEOPHILUS.AUTOL2.26, SRC.HIS.IRENAEUS.ADVHAER.CH4, SRC.HIS.GREGORYNAZ.OR38.45, SRC.HIS.JOHNDAMASCUS.FIDE.2.11"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.033",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "435563c95d3b4e5dedb885063d6be02db2dc74d7028b40b972d84510f00e24ad"
+    },
+    "text": "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת\nLinguistically Admissible\nPractical discrimination\nThe paired terms can denote competence in judgment as in Solomon's request.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.033 verdict 2, PHIL.SC.033.local.2, SRC.OT.GEN.2.9-17, SRC.SE2.1KGS.3.5-14, SRC.HIS.THEOPHILUS.AUTOL2.26, SRC.HIS.IRENAEUS.ADVHAER.CH4, SRC.HIS.GREGORYNAZ.OR38.45, SRC.HIS.JOHNDAMASCUS.FIDE.2.11"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.033",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "a423c7846b24b0335219239ef27c33c3bededdf06e38da1c08aaa7d9ae1d6359"
+    },
+    "text": "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת\nLinguistically Constrained\nPermission to eat this particular fruit after maturation\nThe timing inference needs an additional account of development. No future grant is expressed.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.033 verdict 3, PHIL.SC.033.local.3, SRC.OT.GEN.2.9-17, SRC.SE2.1KGS.3.5-14, SRC.HIS.THEOPHILUS.AUTOL2.26, SRC.HIS.IRENAEUS.ADVHAER.CH4, SRC.HIS.GREGORYNAZ.OR38.45, SRC.HIS.JOHNDAMASCUS.FIDE.2.11"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת",
+      "senseId": "PHIL.SC.033.local.1"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The second מן phrase fronts the excluded object before the prohibition.",
+    "citation": "PHIL.SC.033 verdict 1, PHIL.SC.033.local.1, SRC.OT.GEN.2.9-17, SRC.SE2.1KGS.3.5-14, SRC.HIS.THEOPHILUS.AUTOL2.26, SRC.HIS.IRENAEUS.ADVHAER.CH4, SRC.HIS.GREGORYNAZ.OR38.45, SRC.HIS.JOHNDAMASCUS.FIDE.2.11",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת",
+      "senseId": "PHIL.SC.033.local.2"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The paired terms can denote competence in judgment as in Solomon's request.",
+    "citation": "PHIL.SC.033 verdict 2, PHIL.SC.033.local.2, SRC.OT.GEN.2.9-17, SRC.SE2.1KGS.3.5-14, SRC.HIS.THEOPHILUS.AUTOL2.26, SRC.HIS.IRENAEUS.ADVHAER.CH4, SRC.HIS.GREGORYNAZ.OR38.45, SRC.HIS.JOHNDAMASCUS.FIDE.2.11",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. The timing inference needs an additional account of development. No future grant is expressed.",
+    "citation": "PHIL.SC.033 verdict 3, PHIL.SC.033.local.3, SRC.OT.GEN.2.9-17, SRC.SE2.1KGS.3.5-14, SRC.HIS.THEOPHILUS.AUTOL2.26, SRC.HIS.IRENAEUS.ADVHAER.CH4, SRC.HIS.GREGORYNAZ.OR38.45, SRC.HIS.JOHNDAMASCUS.FIDE.2.11",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת",
+      "senseId": "PHIL.SC.033.local.3"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The timing inference needs an additional account of development. No future grant is expressed.",
+    "citation": "PHIL.SC.033 verdict 3, PHIL.SC.033.local.3, SRC.OT.GEN.2.9-17, SRC.SE2.1KGS.3.5-14, SRC.HIS.THEOPHILUS.AUTOL2.26, SRC.HIS.IRENAEUS.ADVHAER.CH4, SRC.HIS.GREGORYNAZ.OR38.45, SRC.HIS.JOHNDAMASCUS.FIDE.2.11",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "MT and SP agree on the two doublings. Old Greek βρώσει φάγῃ and plural θανάτῳ ἀποθανεῖσθε retain emphasis with a number shift. The original leaves of Vaticanus through Gen 46:27 are lost. Qumran Digital 4Q2 frg. 1 ii lines 1-4 has damaged infinitives and a partly supplied eating formula. The death formula retains uncertain traces. 4Q8 frg. 2 line 1 (also catalogued 4Q8a) supports only part of that formula. Theophilus, Autolycus II.25 and Irenaeus, AH IV.38 develop infancy and growth. Gregory Nazianzen, Orations 38.12 and 45.8 reads contemplative timing. John of Damascus, Orthodox Faith II.11 connects trial and knowledge. These are diachronic reception witnesses."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "בְּ"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Theophilus of Antioch on the divine question"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Irenaeus on Eve, the tree of life and recapitulation"
+      ]
+     },
+     {
+      "site": "S4",
+      "status": "extant",
+      "contains": [
+       "Gregory of Nazianzus on the timing of contemplation"
+      ]
+     },
+     {
+      "site": "S5",
+      "status": "extant",
+      "contains": [
+       "John of Damascus on paradise, obedience and self-knowledge"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. A generous permission with a particular exception",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת\nLinguistically Admissible\nA generous permission with a particular exception\nThe second מן phrase fronts the excluded object before the prohibition."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. A generous permission with a particular exception",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת\nLinguistically Admissible\nA generous permission with a particular exception\nThe second מן phrase fronts the excluded object before the prohibition."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Practical discrimination",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת\nLinguistically Admissible\nPractical discrimination\nThe paired terms can denote competence in judgment as in Solomon's request."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Practical discrimination",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת\nLinguistically Admissible\nPractical discrimination\nThe paired terms can denote competence in judgment as in Solomon's request."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. Permission to eat this particular fruit after maturation",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת\nLinguistically Constrained\nPermission to eat this particular fruit after maturation\nThe timing inference needs an additional account of development. No future grant is expressed."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. Permission to eat this particular fruit after maturation",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת\nLinguistically Constrained\nPermission to eat this particular fruit after maturation\nThe timing inference needs an additional account of development. No future grant is expressed."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.033",
+    "hingeOrDomain": "Human agency and discernment",
+    "title": "The garden commission, permission and boundary in Genesis 2:9,15-17",
+    "sourceIds": [
+     "SRC.OT.GEN.2.9-17",
+     "SRC.SE2.1KGS.3.5-14",
+     "SRC.HIS.THEOPHILUS.AUTOL2.26",
+     "SRC.HIS.IRENAEUS.ADVHAER.CH4",
+     "SRC.HIS.GREGORYNAZ.OR38.45",
+     "SRC.HIS.JOHNDAMASCUS.FIDE.2.11"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "לְעָבְדָהּ וּלְשָׁמְרָהּ … אָכֹל תֹּאכֵל … טוֹב וָרָע … לֹא תֹאכַל … מוֹת תָּמוּת",
+    "transliteration": "ləʿobdāh ûləšomrāh … ʾākōl tōʾkēl … ṭôb wārāʿ … lōʾ tōʾkal … môt tāmût",
+    "morphologicalAndSyntacticAnalysis": "The narrator names both trees in 2:9. The coordinated Qal infinitives construct in 2:15 each have ל and a 3fs suffix. Retain both objects while leaving the antecedent open. An infinitive absolute before a cognate imperfect strengthens both permission in 2:16 and warning in 2:17. The doubling alone cannot decide the speech act. The second-person command, fronted מן exception and negative imperfect constrain the first. ביום with the suffixed eating infinitive locates the consequence. The TextLogic default reads permission over the restricted domain and a conditional warning, with zero skipped words in the span. Deut 1:39 and Isa 7:15-16 associate discrimination with development. In 2 Sam 14:17 it is royal judgment. The listening heart in 1 Kgs 3:7-12 is explicitly for judging a people. These comparisons delimit several senses of knowing good and evil.",
+    "secondTempleAndManuscriptEvidence": "MT and SP agree on the two doublings. Old Greek βρώσει φάγῃ and plural θανάτῳ ἀποθανεῖσθε retain emphasis with a number shift. The original leaves of Vaticanus through Gen 46:27 are lost. Qumran Digital 4Q2 frg. 1 ii lines 1-4 has damaged infinitives and a partly supplied eating formula. The death formula retains uncertain traces. 4Q8 frg. 2 line 1 (also catalogued 4Q8a) supports only part of that formula. Theophilus, Autolycus II.25 and Irenaeus, AH IV.38 develop infancy and growth. Gregory Nazianzen, Orations 38.12 and 45.8 reads contemplative timing. John of Damascus, Orthodox Faith II.11 connects trial and knowledge. These are diachronic reception witnesses.",
+    "readingVerdicts": [
+     {
+      "readingId": null,
+      "readingLabel": "A generous permission with a particular exception",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The second מן phrase fronts the excluded object before the prohibition."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Practical discrimination",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The paired terms can denote competence in judgment as in Solomon's request."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Permission to eat this particular fruit after maturation",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "The timing inference needs an additional account of development. No future grant is expressed."
+     }
+    ],
+    "frictionResolutionSummary": "As distinguished in DDF v3 chapter 10, Genesis never explicitly promises later permission to eat from this tree. The good of discrimination and the authorization of this act are separate questions.",
+    "formalWitnessTheorem": "DDF.Kernel.TextLogicBridge.garden_raw",
+    "witnessModuleName": "DDF.Kernel.TextLogic.Consequences",
+    "witnessTypeSignature": "And (DDF.Kernel.TextLogicBridge.TextHolds DDF.Kernel.TextLogicBridge.garden_boundary List.nil) (And (DDF.Kernel.TextLogicBridge.TextHolds DDF.Kernel.TextLogicBridge.garden_tasks List.nil) (And (DDF.Kernel.TextLogicBridge.TextHolds DDF.Kernel.TextLogicBridge.recognition List.nil) (DDF.Kernel.TextLogicBridge.TextHolds DDF.Kernel.TextLogicBridge.adam_christ List.nil)))",
+    "witnessAxiomProfile": "propext/Quot"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.GEN.2.9-17",
+     "kind": "Scripture",
+     "title": "Genesis 2:9-17 (The two trees, work, permission and prohibition)",
+     "sourceDigest": "051375e6cb2d9b20a53348e827f2cad1df6040929fb2de0ae9193a5ac190f3ff",
+     "witnesses": [
+      {
+       "editionOrManuscript": "MT (BHS) / SP",
+       "variantNote": "The narrator introduces the tree of knowledge in v. 9 before the prohibition of v. 17. Compare SP אכל תאכל and מות תמות.",
+       "stability": "The permission precedes the exception in both."
+      },
+      {
+       "editionOrManuscript": "Qumran-Digital, Gen 2:14-17, 4Q2 frg. 1 ii, lines 1-4",
+       "variantNote": "In v. 15 לע֯בד֯[ה] [ו]לשמ֯ר֯ה and v. 16 אכ֯ל [תא]כ֯ל, brackets supply lost letters. Line 4 preserves מו֯ת ת֯מו֯ת.",
+       "stability": "Circles mark uncertain ink. No complete independent command may be inferred from the restorations."
+      },
+      {
+       "editionOrManuscript": "4Q8 frg. 2 line 1 (Qumran-Digital, Gen 2:17, also catalogued separately as 4Q8a)",
+       "variantNote": "The trace מות תמ֯[ות supports the doubling only in part. The end of the finite verb is supplied.",
+       "stability": "No independent evidence here for the entire temporal clause."
+      },
+      {
+       "editionOrManuscript": "Old Greek (Wevers, Göttingen Genesis)",
+       "variantNote": "Compare βρώσει φάγῃ and plural θανάτῳ ἀποθανεῖσθε.",
+       "stability": "Original Vaticanus (B) is lost from Gen 1:1 through 46:27. Its later supplement cannot attest the early Greek here."
+      }
+     ],
+     "blocks": "hbo/01-Gen.tlr|GEN 2:9-17",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE2.1KGS.3.5-14",
+     "kind": "Scripture",
+     "title": "Solomon asks for a listening heart at Gibeon",
+     "sourceDigest": "d9d72f0d7229161057b61b51574a4f4ee46dd0d41285fc0f9ec1bc3e8ebad651",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Hebrew excerpts follow 1 Kings 3:9, 1 Kings 3:11, 1 Kings 3:12. In his dream at Gibeon Solomon asks for discernment to judge the people, and 3:14 conditions long life on walking in YHWH's ways and keeping his statutes.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      },
+      {
+       "editionOrManuscript": "Septuagint (Old Greek, 3 Reigns 3:9-14)",
+       "variantNote": "Old Greek renders lēb šōmēaʿ literally as kardian akouein ('a heart to hear') and retains the conditional clause in 3:14.",
+       "stability": "MT, Old Greek, and 2 Chronicles 1:7-12 agree closely on the core request."
+      }
+     ],
+     "blocks": "hbo/11-1Ki.tlr|1KI 3:5-14",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.THEOPHILUS.AUTOL2.26",
+     "kind": "Historical",
+     "title": "Theophilus of Antioch on the divine question",
+     "sourceDigest": "554e5968795304635326d978cb1d8f7cd5231124c9232034d5a13defc6c49f5b",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.IRENAEUS.ADVHAER.CH4",
+     "kind": "Historical",
+     "title": "Irenaeus on Eve, the tree of life and recapitulation",
+     "sourceDigest": "794a2c16838b70380363fb44765a9572c049f7ba29b2ab1bd2789dedbebae51f",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.GREGORYNAZ.OR38.45",
+     "kind": "Historical",
+     "title": "Gregory of Nazianzus on the timing of contemplation",
+     "sourceDigest": "567e87daca645229366a50f7966fcc4a4c91e626efbc12a3adb27687e8880999",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.JOHNDAMASCUS.FIDE.2.11",
+     "kind": "Historical",
+     "title": "John of Damascus on paradise, obedience and self-knowledge",
+     "sourceDigest": "f63796512aba3652e0e2b6d39136e00a51d136684c1544c26f8a3a836312a941",
+     "witnesses": []
+    }
+   ],
+   "readings": [],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a6366679d0441074fe4edc950d51d34b9600acb2160b801b7eaee91cb675f1f2"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. A generous permission with a particular exception",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a6366679d0441074fe4edc950d51d34b9600acb2160b801b7eaee91cb675f1f2"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Practical discrimination",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a6366679d0441074fe4edc950d51d34b9600acb2160b801b7eaee91cb675f1f2"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. Permission to eat this particular fruit after maturation",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a6366679d0441074fe4edc950d51d34b9600acb2160b801b7eaee91cb675f1f2"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a6366679d0441074fe4edc950d51d34b9600acb2160b801b7eaee91cb675f1f2"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a6366679d0441074fe4edc950d51d34b9600acb2160b801b7eaee91cb675f1f2"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a6366679d0441074fe4edc950d51d34b9600acb2160b801b7eaee91cb675f1f2"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a6366679d0441074fe4edc950d51d34b9600acb2160b801b7eaee91cb675f1f2"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a6366679d0441074fe4edc950d51d34b9600acb2160b801b7eaee91cb675f1f2"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a6366679d0441074fe4edc950d51d34b9600acb2160b801b7eaee91cb675f1f2"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a6366679d0441074fe4edc950d51d34b9600acb2160b801b7eaee91cb675f1f2"
+  }
+ ]
+}

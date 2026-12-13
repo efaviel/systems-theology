@@ -1,0 +1,2061 @@
+{
+  "schema": 1,
+  "catalog": {
+    "catalogId": "chapter4.eden_to_emmaus.v1",
+    "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+    "tags": [
+      {
+        "id": "W1",
+        "action": {
+          "selectWitness": {
+            "site": "he",
+            "witnessId": "4Q10"
+          }
+        },
+        "interventionKind": "witnessDifference",
+        "justification": "Read the visible additional interrogative he before אף.",
+        "citation": "Qumran Digital, 4Q10, frg. 5 line 2, 2025-03-11. https://forum.qumran-digital.org/transcriptions/4Q10/2025-03-11/index.html",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "W2",
+        "action": {
+          "selectWitness": {
+            "site": "pe",
+            "witnessId": "4Q10"
+          }
+        },
+        "interventionKind": "witnessDifference",
+        "justification": "Accept the uncertain final pe in האף֯ for this grammatical argument. Retain the circle.",
+        "citation": "Qumran Digital, 4Q10, frg. 5 line 2, 2025-03-11. https://forum.qumran-digital.org/transcriptions/4Q10/2025-03-11/index.html",
+        "requires": [
+          "W1"
+        ],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "W3",
+        "action": {
+          "admitReconstruction": {
+            "site": "supply",
+            "completionId": "4Q10.5.2.brackets"
+          }
+        },
+        "interventionKind": "editorialReconstruction",
+        "justification": "Allow the bracketed continuation as an editorial supply only. It is unnecessary for the initial interrogative.",
+        "citation": "Qumran Digital, 4Q10, frg. 5 line 2, 2025-03-11. https://forum.qumran-digital.org/transcriptions/4Q10/2025-03-11/index.html",
+        "requires": [
+          "W1",
+          "W2"
+        ],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "S1",
+        "action": {
+          "selectReading": {
+            "site": "utterance",
+            "choiceKey": "question",
+            "option": "question"
+          }
+        },
+        "interventionKind": "discourseInterpretation",
+        "justification": "Project the interrogative marked in the fragment onto the corresponding MT reading choice.",
+        "citation": "Qumran Digital, 4Q10, frg. 5 line 2, 2025-03-11. https://forum.qumran-digital.org/transcriptions/4Q10/2025-03-11/index.html",
+        "requires": [
+          "W1",
+          "W2"
+        ],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "S2",
+        "action": {
+          "selectReading": {
+            "site": "utterance",
+            "choiceKey": "question",
+            "option": "question"
+          }
+        },
+        "interventionKind": "discourseInterpretation",
+        "justification": "The reply corrects the initial formulation. The dialogue independently supports a question without a prefixed he.",
+        "citation": "MACULA Hebrew 47db250b, Gen 3:1, MT. Compare the reply in Gen 3:2-3. https://github.com/Clear-Bible/macula-hebrew",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "S0",
+        "action": {
+          "selectReading": {
+            "site": "utterance",
+            "choiceKey": "question",
+            "option": "assertion"
+          }
+        },
+        "interventionKind": "discourseInterpretation",
+        "justification": "Test the unmarked utterance as an assertion that elicits correction.",
+        "citation": "MACULA Hebrew 47db250b, Gen 3:1, MT. Compare the reply in Gen 3:2-3. https://github.com/Clear-Bible/macula-hebrew",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "N1",
+        "action": {
+          "selectReading": {
+            "site": "negation",
+            "choiceKey": "scope",
+            "option": "universal_negation"
+          }
+        },
+        "interventionKind": "genuineAmbiguity",
+        "justification": "Read the prohibition distributively, no tree permitted.",
+        "citation": "MACULA Hebrew 47db250b, Gen 3:1, MT. Compare the reply in Gen 3:2-3. https://github.com/Clear-Bible/macula-hebrew",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "N2",
+        "action": {
+          "selectReading": {
+            "site": "negation",
+            "choiceKey": "scope",
+            "option": "negated_universal"
+          }
+        },
+        "interventionKind": "genuineAmbiguity",
+        "justification": "Test denial of universal permission, not every tree permitted.",
+        "citation": "MACULA Hebrew 47db250b, Gen 3:1, MT. Compare the reply in Gen 3:2-3. https://github.com/Clear-Bible/macula-hebrew",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "F1",
+        "action": {
+          "interpretFigure": {
+            "site": "eyes",
+            "mode": "literal"
+          }
+        },
+        "interventionKind": "discourseInterpretation",
+        "justification": "Keep the concrete opening and explicit recognition in ordinary predication.",
+        "citation": "Gen 3:7, 3:10-11. MACULA Hebrew 47db250b.",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "F2",
+        "action": {
+          "interpretFigure": {
+            "site": "eyes",
+            "mode": "layered"
+          }
+        },
+        "interventionKind": "discourseInterpretation",
+        "justification": "Keep the opening image apart while retaining the separate recognition of nakedness.",
+        "citation": "Gen 3:7, 3:10-11. MACULA Hebrew 47db250b.",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "V1",
+        "action": {
+          "connect": {
+            "source": "vocation",
+            "target": "work",
+            "kind": "lexicalParallel"
+          }
+        },
+        "interventionKind": "intertextualHypothesis",
+        "justification": "Trace עבד from garden service to tilling the ground.",
+        "citation": "Gen 2:15 and 3:23 MT.",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "V2",
+        "action": {
+          "connect": {
+            "source": "vocation",
+            "target": "guard",
+            "kind": "lexicalParallel"
+          }
+        },
+        "interventionKind": "intertextualHypothesis",
+        "justification": "Trace שמר from tending the garden to guarding the way.",
+        "citation": "Gen 2:15 and 3:24 MT.",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "L4",
+        "action": {
+          "selectWitness": {
+            "site": "answer1",
+            "witnessId": "SBLGNT"
+          }
+        },
+        "interventionKind": "witnessDifference",
+        "justification": "Use the shorter Greek answer. Do not enlist either lacunose papyrus or import the longer continuation from Deuteronomy.",
+        "citation": "NET textual note, Luke 4:4. https://classic.net.bible.org/passage.php?passage=Luk+4%3A4",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "D8",
+        "action": {
+          "connect": {
+            "source": "answer1",
+            "target": "bread",
+            "kind": "quotation"
+          }
+        },
+        "interventionKind": "intertextualHypothesis",
+        "justification": "Identify the quoted source by its wording and citation frame. The Hebrew endpoint identifies the passage without assuming identical wording.",
+        "citation": "Luke 4:4 and Deut 8:3 (SBLGNT and MT).",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "D13",
+        "action": {
+          "connect": {
+            "source": "answer2",
+            "target": "serve",
+            "kind": "quotation"
+          }
+        },
+        "interventionKind": "intertextualHypothesis",
+        "justification": "Identify the quoted source by its wording and citation frame. The Hebrew endpoint identifies the passage without assuming identical wording.",
+        "citation": "Luke 4:8 and Deut 6:13 (SBLGNT and MT).",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "D16",
+        "action": {
+          "connect": {
+            "source": "answer3",
+            "target": "test",
+            "kind": "quotation"
+          }
+        },
+        "interventionKind": "intertextualHypothesis",
+        "justification": "Identify the quoted source by its wording and citation frame. The Hebrew endpoint identifies the passage without assuming identical wording.",
+        "citation": "Luke 4:12 and Deut 6:16 (SBLGNT and MT).",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "P11",
+        "action": {
+          "connect": {
+            "source": "quote1",
+            "target": "angels",
+            "kind": "quotation"
+          }
+        },
+        "interventionKind": "intertextualHypothesis",
+        "justification": "Identify the quoted source by its wording and citation frame. The Hebrew endpoint identifies the passage without assuming identical wording.",
+        "citation": "Luke 4:10 and Ps 91:11 (SBLGNT and MT).",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "P12",
+        "action": {
+          "connect": {
+            "source": "quote2",
+            "target": "hands",
+            "kind": "quotation"
+          }
+        },
+        "interventionKind": "intertextualHypothesis",
+        "justification": "Identify the quoted source by its wording and citation frame. The Hebrew endpoint identifies the passage without assuming identical wording.",
+        "citation": "Luke 4:11 and Ps 91:12 (SBLGNT and MT).",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "T",
+        "action": {
+          "connect": {
+            "source": "opening",
+            "target": "tempted",
+            "kind": "typology"
+          }
+        },
+        "interventionKind": "intertextualHypothesis",
+        "justification": "Compare the trials in Eden and the wilderness as recapitulation, beyond source identification.",
+        "citation": "Irenaeus, Against Heresies V.21.1-3, recapitulation in temptation. https://www.newadvent.org/fathers/0103521.htm",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "E",
+        "action": {
+          "connect": {
+            "source": "lxx",
+            "target": "surface",
+            "kind": "lexicalParallel"
+          }
+        },
+        "interventionKind": "intertextualHypothesis",
+        "justification": "Register the exact shared Greek sequence as a comparison without inferring authorial intention.",
+        "citation": "LXX Gen 3:7, NFC. https://www.septuagint.bible/-/genesis-3 Compare Luke 24:31 SBLGNT.",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "A",
+        "action": {
+          "connect": {
+            "source": "lxx",
+            "target": "surface",
+            "kind": "allusion"
+          }
+        },
+        "interventionKind": "intertextualHypothesis",
+        "justification": "Test the literary echo in the context of eating and recognition against other eyes-opening narratives.",
+        "citation": "Dane C. Ortlund, JETS 53.4 (2010), 717-728. https://etsjets.org/wp-content/uploads/2011/01/files_JETS-PDFs_53_53-4_JETS_53-4_717-728_Ortlund.pdf",
+        "requires": [
+          "E"
+        ],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "B",
+        "action": {
+          "connect": {
+            "source": "lxx",
+            "target": "surface",
+            "kind": "typology"
+          }
+        },
+        "interventionKind": "intertextualHypothesis",
+        "justification": "Read recognition at Emmaus as a restorative reversal of Eden. This theological step goes beyond lexical identity.",
+        "citation": "Dane C. Ortlund, JETS 53.4 (2010), 717-728. https://etsjets.org/wp-content/uploads/2011/01/files_JETS-PDFs_53_53-4_JETS_53-4_717-728_Ortlund.pdf Compare Luke 24:30-32 with Gen 3:6-7.",
+        "requires": [
+          "A"
+        ],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "RC",
+        "action": {
+          "selectSense": {
+            "site": "relative",
+            "lemmaName": "ἐπί",
+            "senseId": "causal"
+          }
+        },
+        "interventionKind": "lexicalInterpretation",
+        "justification": "Test because all sinned.",
+        "citation": "NET notes on Rom 5:12. https://classic.net.bible.org/passage.php?mode=print&passage=Rom+5%3A12%2C15%2C19",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "RK",
+        "action": {
+          "selectSense": {
+            "site": "relative",
+            "lemmaName": "ἐπί",
+            "senseId": "consecutive"
+          }
+        },
+        "interventionKind": "lexicalInterpretation",
+        "justification": "Test the result reading, with the result that all sinned.",
+        "citation": "J. A. Fitzmyer, The Consecutive Meaning of ἐφ’ ᾧ in Romans 5:12. https://www.cambridge.org/core/journals/new-testament-studies/article/abs/consecutive-meaning-of-e-in-romans-512/ADC4270FE5F666EE1B093D2C7E2F0385",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "RR",
+        "action": {
+          "selectSense": {
+            "site": "relative",
+            "lemmaName": "ἐπί",
+            "senseId": "relative"
+          }
+        },
+        "interventionKind": "lexicalInterpretation",
+        "justification": "Test an antecedent-dependent relative construction, leaving the antecedent open.",
+        "citation": "NET notes on Rom 5:12. https://classic.net.bible.org/passage.php?mode=print&passage=Rom+5%3A12%2C15%2C19",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "C18",
+        "action": {
+          "selectWitness": {
+            "site": "firsthand",
+            "witnessId": "Sinaiticus"
+          }
+        },
+        "interventionKind": "witnessDifference",
+        "justification": "Test the cancelled noun as first-hand evidence only. The correction and the base text remain separate.",
+        "citation": "History of the Pauline Corpus in Texts, Transmissions and Trajectories (Brill, 2020), Textual Analysis of the Pauline Corpus, Romans 5:18. https://doi.org/10.1163/9789004429376",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      }
+    ],
+    "witnesses": [
+      {
+        "id": "vocation",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 2:15",
+          "startToken": "010020150092",
+          "endToken": "010020150103",
+          "sourceHash": "d7a182741eea22ffb88c18b6808f3b55b1c9bb229c764344af5ec3a5f11169dc"
+        },
+        "text": "עָבַד הוּא וְ לְ שָׁמַר",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 2:15, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "permission",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 2:16",
+          "startToken": "010020160071",
+          "endToken": "010020160111",
+          "sourceHash": "dab627e80ed41cec1a642376d0281e81cafa8e2a8690ffc65a116e8359b807f4"
+        },
+        "text": "מִן כֹּל עֵץ הַ גַּן אָכַל אָכַל",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 2:16, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "boundary",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 2:17",
+          "startToken": "010020170011",
+          "endToken": "010020170131",
+          "sourceHash": "c80ad8a76c015ebb652246dd1d2db5f326f0357ce04c7fb47e7245deec2ca30f"
+        },
+        "text": "וְ מִן עֵץ הַ דַּעַת טוֹב וְ רַע לֹא אָכַל מִן הוּא כִּי בְּ יוֹם אָכַל הוּא מִן הוּא מוּת מוּת",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 2:17, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "utterance",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 3:1",
+          "startToken": "010030010161",
+          "endToken": "010030010161",
+          "sourceHash": "b86c99ad473e026cd33847162d307be5fe2f34b4384ee5809f0f7404273acc54"
+        },
+        "text": "אָמַר",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 3:1, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "opening",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 3:1",
+          "startToken": "010030010141",
+          "endToken": "010030010161",
+          "sourceHash": "18582814f2199aa558252f653bbb22a83b09a0f8cb5cdc466bb7609d1ad9029d"
+        },
+        "text": "אַף כִּי אָמַר",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 3:1, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "negation",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 3:1",
+          "startToken": "010030010191",
+          "endToken": "010030010211",
+          "sourceHash": "30e0d296443f299dcf7e5dc0f3e10fa89e11844b6aed7756c028fdb714a2b1c7"
+        },
+        "text": "אָכַל מִן כֹּל עֵץ",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 3:1, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "negative",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 3:1",
+          "startToken": "010030010181",
+          "endToken": "010030010181",
+          "sourceHash": "b38010887a440db0ca6b2b6d7fa7514d90d03486e1a15459ca7c50378585abe0"
+        },
+        "text": "לֹא",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 3:1, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "eyes",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 3:7",
+          "startToken": "010030070012",
+          "endToken": "010030070021",
+          "sourceHash": "0487cd04be140c34d30d2614bc3902a1781ef8d2c662b4bda8edb0c1aea375b4"
+        },
+        "text": "פָּקַח עַיִן",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 3:7, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "recognition",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 3:7",
+          "startToken": "010030070042",
+          "endToken": "010030070061",
+          "sourceHash": "2f2cfcea51e6ce4c1e23ddf58fd532d22a140b1872e0dd91f559ca2c5bbac31d"
+        },
+        "text": "יָדַע כִּי עֵירֹם",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 3:7, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "work",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 3:23",
+          "startToken": "010030230062",
+          "endToken": "010030230062",
+          "sourceHash": "1aba999050bc8980636e437b5ba18bfa77bb0845e08d1333806a113ac9cd24e2"
+        },
+        "text": "עָבַד",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 3:23, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "guard",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 3:24",
+          "startToken": "010030240142",
+          "endToken": "010030240142",
+          "sourceHash": "cb9f537b5245a7720f90dc332166222705aaaba305411b34766afbe9bb349e53"
+        },
+        "text": "שָׁמַר",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 3:24, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "hagar",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 21:19",
+          "startToken": "010210190012",
+          "endToken": "010210190041",
+          "sourceHash": "144d896afa3a45a8374df894c41edfad3ceee7e6ac5448f12e0e259ee1da3b30"
+        },
+        "text": "פָּקַח אֱלֹהִים אֵת עַיִן",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 21:19, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "elisha",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "2KI 6:17",
+          "startToken": "120060170102",
+          "endToken": "120060170131",
+          "sourceHash": "1d2f6006443b33bc9b92e8454685daba06b9ba007f5709f6e2fed694b4af916b"
+        },
+        "text": "פָּקַח יהוה אֵת עַיִן",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, 2KI 6:17, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "bread",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "DEU 8:3",
+          "startToken": "050080030151",
+          "endToken": "050080030202",
+          "sourceHash": "9c02b6343d955df6d16fcabf6c699f26922bc29baeb9d173229238a7cbd1beb8"
+        },
+        "text": "לֹא עַל הַ לֶחֶם לְ בַּד הוּא חָיָה הַ אָדָם",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, DEU 8:3, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "serve",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "DEU 6:13",
+          "startToken": "050060130041",
+          "endToken": "050060130061",
+          "sourceHash": "1d21a2d17dcc85128409b9c241cbd62bba7247b19bc57537fe34d497728827c6"
+        },
+        "text": "יָרֵא וְ אֵת הוּא עָבַד",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, DEU 6:13, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "test",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "DEU 6:16",
+          "startToken": "050060160011",
+          "endToken": "050060160052",
+          "sourceHash": "e1c0135119af142a30ffb7d49e0694f035efb5b67deabba51088c8e3c8388c3d"
+        },
+        "text": "לֹא נָסָה אֵת יהוה אֱלֹהִים הוּא",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, DEU 6:16, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "angels",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "PSA 91:11",
+          "startToken": "190910110021",
+          "endToken": "190910110053",
+          "sourceHash": "f8dd12809b42bc2eab98bee694a055db71a0e0adc22c0103122102c68a7a3b0b"
+        },
+        "text": "מַלְאָךְ הוּא צָוָה לְ הוּא לְ שָׁמַר הוּא",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, PSA 91:11, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "hands",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "PSA 91:12",
+          "startToken": "190910120011",
+          "endToken": "190910120072",
+          "sourceHash": "d2306ae60ab5235d2f862ba8089bf6a8e124620bc040ec22a3e5cde7751c0af9"
+        },
+        "text": "עַל כַּף נָשָׂא נ הוּא פֶּן נָגַף בְּ הַ אֶבֶן רֶגֶל הוּא",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, PSA 91:12, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "tempted",
+        "anchor": {
+          "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "witnessId": "SBLGNT",
+          "passageId": "LUK 4:2",
+          "startToken": "42004002003",
+          "endToken": "42004002006",
+          "sourceHash": "a888e473d3a2be4a7d86c14e3bb3f6aa2051ac55351b2786ebc9cf8f7d4dc151"
+        },
+        "text": "πειράζω ὑπό ὁ διάβολος",
+        "status": "extant",
+        "editionRef": "MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, LUK 4:2, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-greek"
+      },
+      {
+        "id": "answer1",
+        "anchor": {
+          "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "witnessId": "SBLGNT",
+          "passageId": "LUK 4:4",
+          "startToken": "42004004009",
+          "endToken": "42004004015",
+          "sourceHash": "68ea16dcb5e3d302ed4392bd493635ac18e22fd0fc2d08d8c5c98447f7d94530"
+        },
+        "text": "οὐ ἐπί ἄρτος μόνος ζάω ὁ ἄνθρωπος",
+        "status": "extant",
+        "editionRef": "MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, LUK 4:4, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-greek"
+      },
+      {
+        "id": "answer2",
+        "anchor": {
+          "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "witnessId": "SBLGNT",
+          "passageId": "LUK 4:8",
+          "startToken": "42004008008",
+          "endToken": "42004008016",
+          "sourceHash": "046df1d182097555d201431a4d5c3192d88b962c4ad74daac7e46c2bededb09c"
+        },
+        "text": "κύριος ὁ θεός σύ προσκυνέω καί αὐτός μόνος λατρεύω",
+        "status": "extant",
+        "editionRef": "MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, LUK 4:8, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-greek"
+      },
+      {
+        "id": "quote1",
+        "anchor": {
+          "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "witnessId": "SBLGNT",
+          "passageId": "LUK 4:10",
+          "startToken": "42004010001",
+          "endToken": "42004010012",
+          "sourceHash": "b67ac6945d40e4fcea6eee5376c14e1a96f76eec043ddd04c649500c2e56b4a8"
+        },
+        "text": "γράφω γάρ ὅτι ὁ ἄγγελος αὐτός ἐντέλλομαι περί σύ ὁ διαφυλάσσω σύ",
+        "status": "extant",
+        "editionRef": "MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, LUK 4:10, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-greek"
+      },
+      {
+        "id": "quote2",
+        "anchor": {
+          "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "witnessId": "SBLGNT",
+          "passageId": "LUK 4:11",
+          "startToken": "42004011001",
+          "endToken": "42004011013",
+          "sourceHash": "115c5dc11ecda1311ebcb6a599c7be1e4a763d5fdabfcdecfbf07cf7044e4f75"
+        },
+        "text": "καί ὅτι ἐπί χείρ αἴρω σύ μήποτε προσκόπτω πρός λίθος ὁ πούς σύ",
+        "status": "extant",
+        "editionRef": "MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, LUK 4:11, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-greek"
+      },
+      {
+        "id": "answer3",
+        "anchor": {
+          "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "witnessId": "SBLGNT",
+          "passageId": "LUK 4:12",
+          "startToken": "42004012009",
+          "endToken": "42004012014",
+          "sourceHash": "1a3e13e556c3fd5f4fa609ec8a4f2848cb044cce9d7dd590ccd8cbb3be158739"
+        },
+        "text": "οὐ ἐκπειράζω κύριος ὁ θεός σύ",
+        "status": "extant",
+        "editionRef": "MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, LUK 4:12, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-greek"
+      },
+      {
+        "id": "emmaus",
+        "anchor": {
+          "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "witnessId": "SBLGNT",
+          "passageId": "LUK 24:31",
+          "startToken": "42024031003",
+          "endToken": "42024031007",
+          "sourceHash": "fc7b634f5bac53695c70e791f34cf13ce6e04a5d21445235d27483b4252226fd"
+        },
+        "text": "διανοίγω ὁ ὀφθαλμός καί ἐπιγινώσκω",
+        "status": "extant",
+        "editionRef": "MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, LUK 24:31, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-greek"
+      },
+      {
+        "id": "relative",
+        "anchor": {
+          "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "witnessId": "SBLGNT",
+          "passageId": "ROM 5:12",
+          "startToken": "45005012027",
+          "endToken": "45005012028",
+          "sourceHash": "6897a83c676b2f316d47a47961d2fbbe64a604829fe63d6860d082c4d2f7a192"
+        },
+        "text": "ἐπί ὅς",
+        "status": "extant",
+        "editionRef": "MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, ROM 5:12, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-greek"
+      },
+      {
+        "id": "adam",
+        "anchor": {
+          "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "witnessId": "SBLGNT",
+          "passageId": "ROM 5:14",
+          "startToken": "45005014019",
+          "endToken": "45005014024",
+          "sourceHash": "d72b105ee26819140a856ae4b785c49aaba9b03dcaa1fb3c4d239121ab695702"
+        },
+        "text": "Ἀδάμ ὅς εἰμί τύπος ὁ μέλλω",
+        "status": "extant",
+        "editionRef": "MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, ROM 5:14, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-greek"
+      },
+      {
+        "id": "christ",
+        "anchor": {
+          "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "witnessId": "SBLGNT",
+          "passageId": "ROM 5:15",
+          "startToken": "45005015005",
+          "endToken": "45005015035",
+          "sourceHash": "5f1aa8ee8f29df18d2097907785f21169041f47d6974f5ed63d8609ea881f96c"
+        },
+        "text": "παράπτωμα οὕτω(ς) καί ὁ χάρισμα εἰ γάρ ὁ ὁ εἷς παράπτωμα ὁ πολύς ἀποθνῄσκω πολύς μᾶλλον ὁ χάρις ὁ θεός καί ὁ δωρεά ἐν χάρις ὁ ὁ εἷς ἄνθρωπος Ἰησοῦς Χριστός",
+        "status": "extant",
+        "editionRef": "MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, ROM 5:15, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-greek"
+      },
+      {
+        "id": "trespass",
+        "anchor": {
+          "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "witnessId": "SBLGNT",
+          "passageId": "ROM 5:18",
+          "startToken": "45005018004",
+          "endToken": "45005018006",
+          "sourceHash": "f0d52df517ed75a28f97841b6226ae2734c8a91180621cd7a641f6b8c9eff87f"
+        },
+        "text": "διά εἷς παράπτωμα",
+        "status": "extant",
+        "editionRef": "MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, ROM 5:18, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-greek"
+      },
+      {
+        "id": "obedience",
+        "anchor": {
+          "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "witnessId": "SBLGNT",
+          "passageId": "ROM 5:19",
+          "startToken": "45005019005",
+          "endToken": "45005019017",
+          "sourceHash": "d045d9a56969a28f115ff2fca9537b94efcbb925ddeb0d8dc044beaa94d02752"
+        },
+        "text": "παρακοή ὁ εἷς ἄνθρωπος ἁμαρτωλός καθίστημι ὁ πολύς οὕτω(ς) καί διά ὁ ὑπακοή",
+        "status": "extant",
+        "editionRef": "MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, ROM 5:19, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-greek"
+      },
+      {
+        "id": "he",
+        "anchor": {
+          "editionId": "Qumran Digital 2025-03-11",
+          "witnessId": "4Q10",
+          "passageId": "GEN 3:1",
+          "startToken": "5.2.he",
+          "endToken": "5.2.he",
+          "sourceHash": "5e03e16a405c9c0f5e2a25a8c6dc7f865d98cd15f4afc656f852c4eadb9415dc"
+        },
+        "text": "ה",
+        "status": "extant",
+        "editionRef": "Qumran Digital, 4Q10, frg. 5 line 2, 2025-03-11. https://forum.qumran-digital.org/transcriptions/4Q10/2025-03-11/index.html"
+      },
+      {
+        "id": "pe",
+        "anchor": {
+          "editionId": "Qumran Digital 2025-03-11",
+          "witnessId": "4Q10",
+          "passageId": "GEN 3:1",
+          "startToken": "5.2.pe",
+          "endToken": "5.2.pe",
+          "sourceHash": "31fed2c03bf8b143cc140b27ebe9a2c2a4724efe29658380ab2d30cb6c32e2d2"
+        },
+        "text": "ף֯",
+        "status": "uncertain",
+        "editionRef": "Qumran Digital, 4Q10, frg. 5 line 2, 2025-03-11. https://forum.qumran-digital.org/transcriptions/4Q10/2025-03-11/index.html"
+      },
+      {
+        "id": "supply",
+        "anchor": {
+          "editionId": "Qumran Digital 2025-03-11",
+          "witnessId": "4Q10",
+          "passageId": "GEN 3:1",
+          "startToken": "5.2.completion",
+          "endToken": "5.2.completion",
+          "sourceHash": "9e87fdda0d18c311a6912a14588d86db69b3659763b773acfd09ed1fe5fe30a4"
+        },
+        "text": "[כי אמר אלהים לא]",
+        "status": "reconstructed",
+        "editionRef": "Qumran Digital, 4Q10, frg. 5 line 2, 2025-03-11. https://forum.qumran-digital.org/transcriptions/4Q10/2025-03-11/index.html"
+      },
+      {
+        "id": "P4end",
+        "anchor": {
+          "editionId": "coverage-index",
+          "witnessId": "P4",
+          "passageId": "LUK 4:2",
+          "startToken": "extent",
+          "endToken": "extent",
+          "sourceHash": "4ef9449179ed9e293264a6e7719bdf78db62901e5a9aedac61e127353057166e"
+        },
+        "text": "Luke 4:2 (partial coverage)",
+        "status": "extant",
+        "editionRef": "Inventory of Gospel papyri, Luke. https://rockrohr.net/wp-content/uploads/2014/03/Gospels-Dating-Charts-from-Fabricating-Jesus-book.pdf"
+      },
+      {
+        "id": "P4gap",
+        "anchor": {
+          "editionId": "coverage-index",
+          "witnessId": "P4",
+          "passageId": "LUK 4:4",
+          "startToken": "gap",
+          "endToken": "gap",
+          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "text": "",
+        "status": "lacuna",
+        "editionRef": "Inventory of Gospel papyri, Luke. https://rockrohr.net/wp-content/uploads/2014/03/Gospels-Dating-Charts-from-Fabricating-Jesus-book.pdf"
+      },
+      {
+        "id": "P75end",
+        "anchor": {
+          "editionId": "coverage-index",
+          "witnessId": "P75",
+          "passageId": "LUK 4:2",
+          "startToken": "extent",
+          "endToken": "extent",
+          "sourceHash": "4ef9449179ed9e293264a6e7719bdf78db62901e5a9aedac61e127353057166e"
+        },
+        "text": "Luke 4:2 (partial coverage)",
+        "status": "extant",
+        "editionRef": "Inventory of Gospel papyri, Luke. https://rockrohr.net/wp-content/uploads/2014/03/Gospels-Dating-Charts-from-Fabricating-Jesus-book.pdf"
+      },
+      {
+        "id": "P75gap",
+        "anchor": {
+          "editionId": "coverage-index",
+          "witnessId": "P75",
+          "passageId": "LUK 4:4",
+          "startToken": "gap",
+          "endToken": "gap",
+          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "text": "",
+        "status": "lacuna",
+        "editionRef": "Inventory of Gospel papyri, Luke. https://rockrohr.net/wp-content/uploads/2014/03/Gospels-Dating-Charts-from-Fabricating-Jesus-book.pdf"
+      },
+      {
+        "id": "lxx",
+        "anchor": {
+          "editionId": "LXX Greek NFC",
+          "witnessId": "LXX",
+          "passageId": "GEN 3:7",
+          "startToken": "2",
+          "endToken": "4",
+          "sourceHash": "adebdef1939f926a48fa3581b675ccc16cbbd1b8d8f488fdc1b8e2863c364560"
+        },
+        "text": "διηνοίχθησαν οἱ ὀφθαλμοὶ",
+        "status": "extant",
+        "editionRef": "LXX Gen 3:7, NFC. https://www.septuagint.bible/-/genesis-3"
+      },
+      {
+        "id": "surface",
+        "anchor": {
+          "editionId": "SBLGNT surface",
+          "witnessId": "SBLGNT",
+          "passageId": "LUK 24:31",
+          "startToken": "42024031003",
+          "endToken": "42024031005",
+          "sourceHash": "adebdef1939f926a48fa3581b675ccc16cbbd1b8d8f488fdc1b8e2863c364560"
+        },
+        "text": "διηνοίχθησαν οἱ ὀφθαλμοὶ",
+        "status": "extant",
+        "editionRef": "SBLGNT Luke 24:31 via MACULA 8423afe4, CC BY 4.0."
+      },
+      {
+        "id": "early",
+        "anchor": {
+          "editionId": "coverage-index",
+          "witnessId": "P46",
+          "passageId": "ROM 5:12",
+          "startToken": "gap",
+          "endToken": "gap",
+          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "text": "",
+        "status": "lacuna",
+        "editionRef": "R. F. Hull, The Story of the New Testament Text, on the first surviving page of P46. https://www.sbl-site.org/wp-content/uploads/2024/11/Hull_NEWTEST.pdf#page=128"
+      },
+      {
+        "id": "first",
+        "anchor": {
+          "editionId": "coverage-index",
+          "witnessId": "P46",
+          "passageId": "ROM 5:17",
+          "startToken": "8r",
+          "endToken": "8r",
+          "sourceHash": "2534ddede1cbe0667d3ba76a4b330de112e383c8d86264fa43e228b4c2109012"
+        },
+        "text": "First extant page begins within Rom 5:17.",
+        "status": "extant",
+        "editionRef": "R. F. Hull, The Story of the New Testament Text, on the first surviving page of P46. https://www.sbl-site.org/wp-content/uploads/2024/11/Hull_NEWTEST.pdf#page=128"
+      },
+      {
+        "id": "firsthand",
+        "anchor": {
+          "editionId": "01 first hand (normalized)",
+          "witnessId": "Sinaiticus",
+          "passageId": "ROM 5:18",
+          "startToken": "after-ἑνός",
+          "endToken": "after-ἑνός",
+          "sourceHash": "0d409cf4b2b1d4fe881fde6b339d025fae2f29d32326d84adba5622a60f6b49b"
+        },
+        "text": "ἀνθρώπου",
+        "status": "extant",
+        "editionRef": "History of the Pauline Corpus in Texts, Transmissions and Trajectories (Brill, 2020), Textual Analysis of the Pauline Corpus, Romans 5:18. https://doi.org/10.1163/9789004429376"
+      },
+      {
+        "id": "correction",
+        "anchor": {
+          "editionId": "01 correction index",
+          "witnessId": "Sinaiticus",
+          "passageId": "ROM 5:18",
+          "startToken": "above-ἀνθρώπου",
+          "endToken": "above-ἀνθρώπου",
+          "sourceHash": "f806a7824548686ba66c926f562e26a7dfb67fe6131104ccb61ee645a3c0592a"
+        },
+        "text": "Cancellation by supralinear dots.",
+        "status": "extant",
+        "editionRef": "History of the Pauline Corpus in Texts, Transmissions and Trajectories (Brill, 2020), Textual Analysis of the Pauline Corpus, Romans 5:18. https://doi.org/10.1163/9789004429376"
+      }
+    ],
+    "claims": [
+      {
+        "id": "garden_boundary",
+        "label": "The garden command includes paired eating forms, a negation and a death warning.",
+        "evidence": [
+          {
+            "site": "permission",
+            "status": "extant",
+            "contains": [
+              "מִן כֹּל עֵץ הַ גַּן אָכַל אָכַל"
+            ]
+          },
+          {
+            "site": "boundary",
+            "status": "extant",
+            "contains": [
+              "וְ מִן עֵץ הַ דַּעַת טוֹב וְ רַע לֹא אָכַל מִן הוּא כִּי בְּ יוֹם אָכַל הוּא מִן הוּא מוּת מוּת"
+            ]
+          }
+        ],
+        "routes": [
+          []
+        ],
+        "controls": []
+      },
+      {
+        "id": "garden_tasks",
+        "label": "Both work and guard occur in the assigned task.",
+        "evidence": [
+          {
+            "site": "vocation",
+            "status": "extant",
+            "contains": [
+              "עָבַד הוּא וְ לְ שָׁמַר"
+            ]
+          }
+        ],
+        "routes": [
+          []
+        ],
+        "controls": []
+      },
+      {
+        "id": "divided_vocation",
+        "label": "Read the two dispersed verbs as a division of the earlier vocation.",
+        "evidence": [
+          {
+            "site": "vocation",
+            "status": "extant",
+            "contains": [
+              "עָבַד הוּא וְ לְ שָׁמַר"
+            ]
+          },
+          {
+            "site": "work",
+            "status": "extant",
+            "contains": [
+              "עָבַד"
+            ]
+          },
+          {
+            "site": "guard",
+            "status": "extant",
+            "contains": [
+              "שָׁמַר"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "V1",
+            "V2"
+          ]
+        ],
+        "controls": [
+          "garden_tasks"
+        ]
+      },
+      {
+        "id": "fragment_he",
+        "label": "The transcription preserves the initial he.",
+        "evidence": [
+          {
+            "site": "he",
+            "status": "extant",
+            "contains": [
+              "ה"
+            ]
+          }
+        ],
+        "routes": [
+          []
+        ],
+        "controls": []
+      },
+      {
+        "id": "fragment_pe",
+        "label": "Accept the marked pe provisionally.",
+        "evidence": [
+          {
+            "site": "pe",
+            "status": "uncertain",
+            "contains": [
+              "ף֯"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "W2"
+          ]
+        ],
+        "controls": []
+      },
+      {
+        "id": "fragment_supply",
+        "label": "Use the bracketed continuation as a reconstruction.",
+        "evidence": [
+          {
+            "site": "supply",
+            "status": "reconstructed",
+            "contains": [
+              "[כי אמר אלהים לא]"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "W3"
+          ]
+        ],
+        "controls": []
+      },
+      {
+        "id": "serpent_question",
+        "label": "Commit to an interrogative reading of the opening speech.",
+        "evidence": [
+          {
+            "site": "opening",
+            "status": "extant",
+            "contains": [
+              "אַף כִּי אָמַר"
+            ]
+          },
+          {
+            "site": "utterance",
+            "status": "extant",
+            "contains": [
+              "אָמַר"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "S1"
+          ],
+          [
+            "S2"
+          ]
+        ],
+        "controls": [
+          "adam_christ"
+        ]
+      },
+      {
+        "id": "universal_negation",
+        "label": "Read every tree under prohibition.",
+        "evidence": [
+          {
+            "site": "negative",
+            "status": "extant",
+            "contains": [
+              "לֹא"
+            ]
+          },
+          {
+            "site": "negation",
+            "status": "extant",
+            "contains": [
+              "אָכַל מִן כֹּל עֵץ"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "N1"
+          ]
+        ],
+        "controls": []
+      },
+      {
+        "id": "negated_universal",
+        "label": "Deny the unrestricted universal.",
+        "evidence": [
+          {
+            "site": "negative",
+            "status": "extant",
+            "contains": [
+              "לֹא"
+            ]
+          },
+          {
+            "site": "negation",
+            "status": "extant",
+            "contains": [
+              "אָכַל מִן כֹּל עֵץ"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "N2"
+          ]
+        ],
+        "controls": []
+      },
+      {
+        "id": "recognition",
+        "label": "Opening and recognition are both expressed.",
+        "evidence": [
+          {
+            "site": "eyes",
+            "status": "extant",
+            "contains": [
+              "פָּקַח עַיִן"
+            ]
+          },
+          {
+            "site": "recognition",
+            "status": "extant",
+            "contains": [
+              "יָדַע כִּי עֵירֹם"
+            ]
+          }
+        ],
+        "routes": [
+          []
+        ],
+        "controls": []
+      },
+      {
+        "id": "eyes_concrete",
+        "label": "Use a literal opening.",
+        "evidence": [
+          {
+            "site": "eyes",
+            "status": "extant",
+            "contains": [
+              "פָּקַח עַיִן"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "F1"
+          ]
+        ],
+        "controls": [
+          "recognition"
+        ]
+      },
+      {
+        "id": "eyes_opened",
+        "label": "Read the opening as layered epistemic awareness.",
+        "evidence": [
+          {
+            "site": "eyes",
+            "status": "extant",
+            "contains": [
+              "פָּקַח עַיִן"
+            ]
+          },
+          {
+            "site": "recognition",
+            "status": "extant",
+            "contains": [
+              "יָדַע כִּי עֵירֹם"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "F2"
+          ]
+        ],
+        "controls": [
+          "recognition"
+        ]
+      },
+      {
+        "id": "papyrus_limit",
+        "label": "Both inventories reach Luke 4:2 in this section. Neither supplies text at 4:4.",
+        "evidence": [
+          {
+            "site": "P4end",
+            "status": "extant",
+            "contains": [
+              "Luke 4:2 (partial coverage)"
+            ]
+          },
+          {
+            "site": "P4gap",
+            "status": "lacuna",
+            "contains": []
+          },
+          {
+            "site": "P75end",
+            "status": "extant",
+            "contains": [
+              "Luke 4:2 (partial coverage)"
+            ]
+          },
+          {
+            "site": "P75gap",
+            "status": "lacuna",
+            "contains": []
+          }
+        ],
+        "routes": [
+          []
+        ],
+        "controls": []
+      },
+      {
+        "id": "short_answer",
+        "label": "Prefer the shorter text in the base edition.",
+        "evidence": [
+          {
+            "site": "answer1",
+            "status": "extant",
+            "contains": [
+              "οὐ ἐπί ἄρτος μόνος ζάω ὁ ἄνθρωπος"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "L4"
+          ]
+        ],
+        "controls": [
+          "papyrus_limit"
+        ]
+      },
+      {
+        "id": "citation_D8",
+        "label": "Direct citation link, Luke 4:4 and Deut 8:3.",
+        "evidence": [
+          {
+            "site": "answer1",
+            "status": "extant",
+            "contains": [
+              "οὐ ἐπί ἄρτος μόνος ζάω ὁ ἄνθρωπος"
+            ]
+          },
+          {
+            "site": "bread",
+            "status": "extant",
+            "contains": [
+              "לֹא עַל הַ לֶחֶם לְ בַּד הוּא חָיָה הַ אָדָם"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "D8"
+          ]
+        ],
+        "controls": []
+      },
+      {
+        "id": "citation_D13",
+        "label": "Direct citation link, Luke 4:8 and Deut 6:13.",
+        "evidence": [
+          {
+            "site": "answer2",
+            "status": "extant",
+            "contains": [
+              "κύριος ὁ θεός σύ προσκυνέω καί αὐτός μόνος λατρεύω"
+            ]
+          },
+          {
+            "site": "serve",
+            "status": "extant",
+            "contains": [
+              "יָרֵא וְ אֵת הוּא עָבַד"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "D13"
+          ]
+        ],
+        "controls": []
+      },
+      {
+        "id": "citation_D16",
+        "label": "Direct citation link, Luke 4:12 and Deut 6:16.",
+        "evidence": [
+          {
+            "site": "answer3",
+            "status": "extant",
+            "contains": [
+              "οὐ ἐκπειράζω κύριος ὁ θεός σύ"
+            ]
+          },
+          {
+            "site": "test",
+            "status": "extant",
+            "contains": [
+              "לֹא נָסָה אֵת יהוה אֱלֹהִים הוּא"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "D16"
+          ]
+        ],
+        "controls": []
+      },
+      {
+        "id": "citation_P11",
+        "label": "Direct citation link, Luke 4:10 and Ps 91:11.",
+        "evidence": [
+          {
+            "site": "quote1",
+            "status": "extant",
+            "contains": [
+              "γράφω γάρ ὅτι ὁ ἄγγελος αὐτός ἐντέλλομαι περί σύ ὁ διαφυλάσσω σύ"
+            ]
+          },
+          {
+            "site": "angels",
+            "status": "extant",
+            "contains": [
+              "מַלְאָךְ הוּא צָוָה לְ הוּא לְ שָׁמַר הוּא"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "P11"
+          ]
+        ],
+        "controls": []
+      },
+      {
+        "id": "citation_P12",
+        "label": "Direct citation link, Luke 4:11 and Ps 91:12.",
+        "evidence": [
+          {
+            "site": "quote2",
+            "status": "extant",
+            "contains": [
+              "καί ὅτι ἐπί χείρ αἴρω σύ μήποτε προσκόπτω πρός λίθος ὁ πούς σύ"
+            ]
+          },
+          {
+            "site": "hands",
+            "status": "extant",
+            "contains": [
+              "עַל כַּף נָשָׂא נ הוּא פֶּן נָגַף בְּ הַ אֶבֶן רֶגֶל הוּא"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "P12"
+          ]
+        ],
+        "controls": []
+      },
+      {
+        "id": "wilderness_typology",
+        "label": "Read the wilderness testing as recapitulating Eden.",
+        "evidence": [
+          {
+            "site": "opening",
+            "status": "extant",
+            "contains": [
+              "אַף כִּי אָמַר"
+            ]
+          },
+          {
+            "site": "tempted",
+            "status": "extant",
+            "contains": [
+              "πειράζω ὑπό ὁ διάβολος"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "T"
+          ]
+        ],
+        "controls": [
+          "adam_christ"
+        ]
+      },
+      {
+        "id": "hagar_control",
+        "label": "An opening of eyes also occurs for Hagar.",
+        "evidence": [
+          {
+            "site": "hagar",
+            "status": "extant",
+            "contains": [
+              "פָּקַח אֱלֹהִים אֵת עַיִן"
+            ]
+          }
+        ],
+        "routes": [
+          []
+        ],
+        "controls": []
+      },
+      {
+        "id": "elisha_control",
+        "label": "An opening of eyes also occurs with Elisha and his servant.",
+        "evidence": [
+          {
+            "site": "elisha",
+            "status": "extant",
+            "contains": [
+              "פָּקַח יהוה אֵת עַיִן"
+            ]
+          }
+        ],
+        "routes": [
+          []
+        ],
+        "controls": []
+      },
+      {
+        "id": "two_openings",
+        "label": "Opening of eyes appears at both narrative sites.",
+        "evidence": [
+          {
+            "site": "eyes",
+            "status": "extant",
+            "contains": [
+              "פָּקַח עַיִן"
+            ]
+          },
+          {
+            "site": "emmaus",
+            "status": "extant",
+            "contains": [
+              "διανοίγω ὁ ὀφθαλμός καί ἐπιγινώσκω"
+            ]
+          }
+        ],
+        "routes": [
+          []
+        ],
+        "controls": []
+      },
+      {
+        "id": "shared_phrase",
+        "label": "Both Greek extracts contain διηνοίχθησαν οἱ ὀφθαλμοὶ.",
+        "evidence": [
+          {
+            "site": "lxx",
+            "status": "extant",
+            "contains": [
+              "διηνοίχθησαν οἱ ὀφθαλμοὶ"
+            ]
+          },
+          {
+            "site": "surface",
+            "status": "extant",
+            "contains": [
+              "διηνοίχθησαν οἱ ὀφθαλμοὶ"
+            ]
+          }
+        ],
+        "routes": [
+          []
+        ],
+        "controls": []
+      },
+      {
+        "id": "lexical_link",
+        "label": "Adopt the exact wording as a lexical parallel.",
+        "evidence": [
+          {
+            "site": "lxx",
+            "status": "extant",
+            "contains": [
+              "διηνοίχθησαν οἱ ὀφθαλμοὶ"
+            ]
+          },
+          {
+            "site": "surface",
+            "status": "extant",
+            "contains": [
+              "διηνοίχθησαν οἱ ὀφθαλμοὶ"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "E"
+          ]
+        ],
+        "controls": [
+          "shared_phrase"
+        ]
+      },
+      {
+        "id": "emmaus_echo",
+        "label": "Adopt an intentional literary allusion.",
+        "evidence": [
+          {
+            "site": "lxx",
+            "status": "extant",
+            "contains": [
+              "διηνοίχθησαν οἱ ὀφθαλμοὶ"
+            ]
+          },
+          {
+            "site": "surface",
+            "status": "extant",
+            "contains": [
+              "διηνοίχθησαν οἱ ὀφθαλμοὶ"
+            ]
+          },
+          {
+            "site": "emmaus",
+            "status": "extant",
+            "contains": [
+              "διανοίγω ὁ ὀφθαλμός καί ἐπιγινώσκω"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "A"
+          ]
+        ],
+        "controls": [
+          "hagar_control",
+          "elisha_control",
+          "shared_phrase",
+          "adam_christ"
+        ]
+      },
+      {
+        "id": "restoration",
+        "label": "Interpret the echo as restorative reversal.",
+        "evidence": [
+          {
+            "site": "lxx",
+            "status": "extant",
+            "contains": [
+              "διηνοίχθησαν οἱ ὀφθαλμοὶ"
+            ]
+          },
+          {
+            "site": "surface",
+            "status": "extant",
+            "contains": [
+              "διηνοίχθησαν οἱ ὀφθαλμοὶ"
+            ]
+          },
+          {
+            "site": "recognition",
+            "status": "extant",
+            "contains": [
+              "יָדַע כִּי עֵירֹם"
+            ]
+          },
+          {
+            "site": "emmaus",
+            "status": "extant",
+            "contains": [
+              "διανοίγω ὁ ὀφθαλμός καί ἐπιγινώσκω"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "B"
+          ]
+        ],
+        "controls": [
+          "hagar_control",
+          "elisha_control",
+          "shared_phrase",
+          "adam_christ"
+        ]
+      },
+      {
+        "id": "eph_causal",
+        "label": "Read ἐφ’ ᾧ as causal.",
+        "evidence": [
+          {
+            "site": "relative",
+            "status": "extant",
+            "contains": [
+              "ἐπί ὅς"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "RC"
+          ]
+        ],
+        "controls": [
+          "adam_christ"
+        ]
+      },
+      {
+        "id": "eph_consecutive",
+        "label": "Read ἐφ’ ᾧ as consecutive.",
+        "evidence": [
+          {
+            "site": "relative",
+            "status": "extant",
+            "contains": [
+              "ἐπί ὅς"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "RK"
+          ]
+        ],
+        "controls": [
+          "adam_christ"
+        ]
+      },
+      {
+        "id": "eph_relative",
+        "label": "Read ἐφ’ ᾧ as relative.",
+        "evidence": [
+          {
+            "site": "relative",
+            "status": "extant",
+            "contains": [
+              "ἐπί ὅς"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "RR"
+          ]
+        ],
+        "controls": [
+          "adam_christ"
+        ]
+      },
+      {
+        "id": "adam_christ",
+        "label": "Paul explicitly juxtaposes Adam as type, trespass and gift in Christ, disobedience and obedience.",
+        "evidence": [
+          {
+            "site": "adam",
+            "status": "extant",
+            "contains": [
+              "Ἀδάμ ὅς εἰμί τύπος ὁ μέλλω"
+            ]
+          },
+          {
+            "site": "christ",
+            "status": "extant",
+            "contains": [
+              "παράπτωμα οὕτω(ς) καί ὁ χάρισμα εἰ γάρ ὁ ὁ εἷς παράπτωμα ὁ πολύς ἀποθνῄσκω πολύς μᾶλλον ὁ χάρις ὁ θεός καί ὁ δωρεά ἐν χάρις ὁ ὁ εἷς ἄνθρωπος Ἰησοῦς Χριστός"
+            ]
+          },
+          {
+            "site": "obedience",
+            "status": "extant",
+            "contains": [
+              "παρακοή ὁ εἷς ἄνθρωπος ἁμαρτωλός καθίστημι ὁ πολύς οὕτω(ς) καί διά ὁ ὑπακοή"
+            ]
+          }
+        ],
+        "routes": [
+          []
+        ],
+        "controls": []
+      },
+      {
+        "id": "pauline_extent",
+        "label": "P46 cannot decide ἐφ’ ᾧ. Its surviving text starts within 5:17.",
+        "evidence": [
+          {
+            "site": "early",
+            "status": "lacuna",
+            "contains": []
+          },
+          {
+            "site": "first",
+            "status": "extant",
+            "contains": [
+              "First extant page begins within Rom 5:17."
+            ]
+          }
+        ],
+        "routes": [
+          []
+        ],
+        "controls": []
+      },
+      {
+        "id": "sinaiticus_correction",
+        "label": "The recorded first-hand noun and its cancellation are distinct.",
+        "evidence": [
+          {
+            "site": "firsthand",
+            "status": "extant",
+            "contains": [
+              "ἀνθρώπου"
+            ]
+          },
+          {
+            "site": "correction",
+            "status": "extant",
+            "contains": [
+              "Cancellation by supralinear dots."
+            ]
+          }
+        ],
+        "routes": [
+          []
+        ],
+        "controls": []
+      },
+      {
+        "id": "first_hand",
+        "label": "Consult the cancelled noun in the first-hand layer.",
+        "evidence": [
+          {
+            "site": "firsthand",
+            "status": "extant",
+            "contains": [
+              "ἀνθρώπου"
+            ]
+          },
+          {
+            "site": "correction",
+            "status": "extant",
+            "contains": [
+              "Cancellation by supralinear dots."
+            ]
+          },
+          {
+            "site": "trespass",
+            "status": "extant",
+            "contains": [
+              "διά εἷς παράπτωμα"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "C18"
+          ]
+        ],
+        "controls": [
+          "adam_christ"
+        ]
+      }
+    ],
+    "licenses": [
+      {
+        "site": "utterance",
+        "choiceKey": "question",
+        "options": [
+          "question",
+          "assertion"
+        ]
+      },
+      {
+        "site": "negation",
+        "choiceKey": "scope",
+        "options": [
+          "universal_negation",
+          "negated_universal"
+        ]
+      }
+    ]
+  },
+  "profiles": [
+    {
+      "id": "Raw",
+      "description": "No interpretive switches. Observations only.",
+      "selected": [],
+      "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+      "catalogHash": "75929bed5693ccd717261a2deb8ce9d943732a9a76cd6c81318bf13c1246e102"
+    },
+    {
+      "id": "MTContextual",
+      "description": "Dialogue and concrete recognition, with distributive scope.",
+      "selected": [
+        "S2",
+        "N1",
+        "F1"
+      ],
+      "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+      "catalogHash": "75929bed5693ccd717261a2deb8ce9d943732a9a76cd6c81318bf13c1246e102"
+    },
+    {
+      "id": "QumranConservative",
+      "description": "Accept marked pe provisionally without the bracketed supply. Leave negation scope open.",
+      "selected": [
+        "W1",
+        "W2",
+        "S1"
+      ],
+      "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+      "catalogHash": "75929bed5693ccd717261a2deb8ce9d943732a9a76cd6c81318bf13c1246e102"
+    },
+    {
+      "id": "QumranReconstructed",
+      "description": "Add only the marked editorial continuation.",
+      "selected": [
+        "W1",
+        "W2",
+        "S1",
+        "W3"
+      ],
+      "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+      "catalogHash": "75929bed5693ccd717261a2deb8ce9d943732a9a76cd6c81318bf13c1246e102"
+    },
+    {
+      "id": "Intertextual",
+      "description": "MT, alternative scope, explicit citations and literary echo, stopping before restorative typology.",
+      "selected": [
+        "S2",
+        "N2",
+        "V1",
+        "V2",
+        "D8",
+        "D13",
+        "D16",
+        "P11",
+        "P12",
+        "E",
+        "A",
+        "RK"
+      ],
+      "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+      "catalogHash": "75929bed5693ccd717261a2deb8ce9d943732a9a76cd6c81318bf13c1246e102"
+    },
+    {
+      "id": "DDFCurated",
+      "description": "Both question routes, layered recognition, two typological judgments and the shorter Luke reading.",
+      "selected": [
+        "W1",
+        "W2",
+        "S1",
+        "S2",
+        "N1",
+        "F2",
+        "V1",
+        "V2",
+        "D8",
+        "D13",
+        "D16",
+        "P11",
+        "P12",
+        "L4",
+        "T",
+        "E",
+        "A",
+        "B",
+        "RC"
+      ],
+      "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+      "catalogHash": "75929bed5693ccd717261a2deb8ce9d943732a9a76cd6c81318bf13c1246e102"
+    },
+    {
+      "id": "TheophilusIrenaeus",
+      "description": "Reception experiment informed by Theophilus II.25-26 and Irenaeus III.23, IV.38 and V.21. Tests formation and recapitulation without assigning manuscript choices to either author.",
+      "selected": [
+        "S2",
+        "N1",
+        "F2",
+        "V1",
+        "V2",
+        "D8",
+        "D13",
+        "D16",
+        "P11",
+        "P12",
+        "T"
+      ],
+      "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+      "catalogHash": "75929bed5693ccd717261a2deb8ce9d943732a9a76cd6c81318bf13c1246e102"
+    },
+    {
+      "id": "AthanasiusRestoration",
+      "description": "Modern extension of the portrait analogy in On the Incarnation 6-7 and 13-14 to an Eden and Emmaus comparison. No attribution of a Lucan allusion argument to Athanasius.",
+      "selected": [
+        "S2",
+        "F2",
+        "E",
+        "A",
+        "B"
+      ],
+      "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+      "catalogHash": "75929bed5693ccd717261a2deb8ce9d943732a9a76cd6c81318bf13c1246e102"
+    },
+    {
+      "id": "HistoricalCritical",
+      "description": "Minimal comparative reconstruction. Test the MT discourse route, explicit citations, lexical parallel and shorter Luke text while leaving intention and typology undecided.",
+      "selected": [
+        "S2",
+        "D8",
+        "D13",
+        "D16",
+        "P11",
+        "P12",
+        "L4",
+        "E"
+      ],
+      "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+      "catalogHash": "75929bed5693ccd717261a2deb8ce9d943732a9a76cd6c81318bf13c1246e102"
+    }
+  ]
+}

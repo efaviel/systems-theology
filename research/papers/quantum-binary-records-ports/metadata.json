@@ -1,0 +1,46 @@
+{
+  "slug": "quantum-binary-records-ports",
+  "number": 3,
+  "title": "Paired binary quantum records",
+  "shortTitle": "Paired binary quantum records",
+  "subtitle": "Minimum real and complex Kraus row counts from four rates",
+  "author": "Elijah Faviel",
+  "affiliation": "Systems Theology Research Division",
+  "date": "2026-12-13",
+  "discipline": "Quantum Information Theory",
+  "msc2020": [
+    "81P15",
+    "81P45"
+  ],
+  "keywords": [
+    "quantum instruments",
+    "binary records",
+    "qubit measurements",
+    "rank-one POVMs",
+    "real amplitudes",
+    "projective simulability"
+  ],
+  "abstract": "We determine the minimum number of nonzero scalar Kraus rows needed to reproduce two binary records on a fixed plus qubit with a computational reference and deterministic readout. Two inequalities characterize the feasible calibration errors a,b and disagreement rates d,r before and after a relative sign change, even in arbitrary finite dimension. Four complex rows are necessary exactly when (d+r)/2 lies strictly between 1/2 and a+b-2ab. The real minimum is four when both inequalities are strict and equals the complex minimum otherwise. If a classical random choice of measurement is free, three real rows per choice always suffice. We give an exact test for when mixtures of projective qubit measurements reproduce all four rates.",
+  "keyResults": [
+    "The four rates are feasible exactly when d and r are probabilities, (1−a−b)² ≤ (1−d)(1−r) and (b−a)² ≤ dr. A fixed plus qubit, computational reference and one real scalar row per output pair suffice.",
+    "For m=(d+r)/2 and m_ind=a+b−2ab, the complex minimum is two if m is 0 or 1 or if m=m_ind=1/2. It is four strictly between 1/2 and m_ind and three otherwise. The real minimum is four if both feasibility inequalities are strict and equals the complex minimum otherwise.",
+    "With free classical randomization, three real rows per setting suffice. For t=min(m,1−m), two suffice exactly when the absolute signed sum of the larger sector is at most 1−2t plus the square root of the smaller sector product. This criterion is proved in the manuscript.",
+    "The dephased disagreement equals m. At fixed errors the attainable contrasts satisfy (d−r)² ≤ 16a(1−a)b(1−b), and at equality m=m_ind.",
+    "For a separate copied-register model, perfect readout needs access to some distinguishing register. Unit return under the specified reversible control needs access to all of them."
+  ],
+  "leanModules": [
+    "DDF.UnifiedReality.QuantumAndRelativity.QuantumRecordAgreement",
+    "DDF.UnifiedReality.QuantumAndRelativity.QuantumRecordNoise",
+    "DDF.UnifiedReality.QuantumAndRelativity.QuantumRecordRegion",
+    "DDF.UnifiedReality.QuantumAndRelativity.OneHistoryQuantumContinuity",
+    "DDF.UnifiedReality.QuantumAndRelativity.CausalAccess",
+    "DDF.UnifiedReality.QuantumAndRelativity.QuantumPersonalRecords",
+    "DDF.UnifiedReality.QuantumAndRelativity.QuantumHistorySelection",
+    "DDF.UnifiedReality.QuantumAndRelativity.ThreePlusOneRelativityAndHorizons",
+    "DDF.UnifiedReality.QuantumAndRelativity.PhaseContrast"
+  ],
+  "verifiedDeclarationsCount": 51,
+  "pages": 17,
+  "status": "AI-assisted working paper. Not peer reviewed.",
+  "standaloneProof": false
+}

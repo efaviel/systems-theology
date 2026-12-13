@@ -1,0 +1,230 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{corollary}{Corollary}
+\title{A smaller threshold for equality of the two causal-deck minima}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+\begin{corollary}
+For every integer \(k\ge 2{,}213\), every pair attaining \(N_k\)
+has both interiors connected. In particular \(N_k=N_k^{\mathrm{conn}}\).
+\end{corollary}
+
+Both minima count the global bounds. The definitions and the earlier
+proof for \(k\ge35{,}490\) are in \texttt{SecondTrial.tex}. That argument
+is independent of the new construction. For this corollary we use
+the eight-port construction from the \texttt{DeckParity} directory.
+The two proofs there are \texttt{VerdictGates.txt} and
+\texttt{VerdictGrid.txt}. We check the specialization below.
+
+\section{Proof of the corollary}
+Put \(m=N_k-2\), \(d=m-k\) and \(q=\lfloor k/7\rfloor\). Wave 18 gives
+\(d\ge1\). The folded construction gives total size \(243+8L\) for
+\(L\ge1\) and \(k<7L+14\). Take \(L=q-1\). Thus
+\[
+                         m\le8q+233<2k .
+\]
+For \(q\ge598\) we have \(m\ge504\) and
+\[
+             m-6d=6k-5m\ge2q-5\cdot233\ge31.
+\]
+Consequently \(D=\max\{84,6\lceil d/6\rceil\}\) satisfies \(6D\le m\).
+The small-component theorem and cancellation lemma of
+\texttt{SecondTrial.tex} prove the assertion in this range, starting at
+\(k=4{,}186\).
+
+\paragraph{A refinement of the component bound.}
+Suppose one of the two interiors is disconnected.
+If both have all components of size at most \(k\), the connected
+induced copy counts recover their components in descending size,
+contradicting nonisomorphism. A component of size greater than \(k\)
+contains at least two different connected \(k\)-subsets. To see this,
+prune a spanning tree to \(k+1\) vertices and delete either of two
+different leaves of the resulting tree. An order on \(m<2k\) points
+with all components of size at most \(k\) has at most one connected
+\(k\)-subset. Therefore both interiors have a component larger than
+\(k\). On the disconnected side there is a component \(H\) of size
+\[
+                    1\le h\le d-1.
+\]
+It suffices to prove equal multiplicities of this type on both sides.
+This would contradict the cancellation lemma.
+
+\paragraph{A finite interpolation test.}
+Set \(M=m-h\), so \(M\ge k+1\).
+As in the proof of the small-component theorem, let \(\delta_b\)
+be the difference in the two counts of copies of \(H\) with \(b\)
+outside neighbours. The directed decks give the binomial moments
+through \(k-h\), hence
+\[
+ \delta_b=(-1)^b\binom Mb R(b),\quad \deg R\le d-1,\qquad
+ |R(b)|\le B(h,M,b):=
+ \frac{\binom{h+M}h}{\binom{h+M-1}{h+b-1}}.
+\]
+The bound follows from the deterministic exploration of a connected
+copy starting at a chosen root. Both statements hold for arbitrary
+\(1\le h\le k\), without the large-size assumptions used later in
+that theorem.
+
+For \(b\ge1\), \(B(h,M,b)\) is nondecreasing in \(h\) with \(M\)
+fixed and nonincreasing in \(M\) with \(h\) fixed. The respective
+ratios after adding one are
+\[
+ \frac{(h+M+1)(h+b)}{(h+M)(h+1)}
+ \quad\hbox{and}\quad
+ \frac{(h+M+1)(M+1-b)}{(h+M)(M+1)} .
+\]
+Use a block \(K\le k\le K'\) with \(d\le D\) throughout and put
+\(h_*=D-1,\ M_*=K+1,\ m_*=D+K\).
+Take \(D\) distinct integer nodes \(b_i\) in \([1,M_*]\).
+By Lagrange interpolation and the monotonicity just proved,
+\[
+ |\delta_0|=|R(0)|
+ \le\sum_{i=1}^{D}
+ \frac{\binom{m_*}{h_*}\prod_j b_j}
+ {b_i\binom{m_*-1}{h_*+b_i-1}\prod_{j\ne i}|b_i-b_j|}.
+ \tag{1}
+\]
+Since \(\delta_0\) is integral, an upper bound strictly below one
+is enough.
+
+\begin{center}
+\small
+\begin{tabular}{rrr@{\qquad}rrr}
+\toprule
+\(K\)&\(K'\)&\(D\)&\(K\)&\(K'\)&\(D\)\\
+\midrule
+2213&2218&548&2310&2379&572\\
+2219&2225&550&2380&2505&590\\
+2226&2232&551&2506&2722&621\\
+2233&2246&553&2723&3100&675\\
+2247&2267&556&3101&3758&769\\
+2268&2309&562&3759&4185&830\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The certificate \texttt{CutoffNodes.dat} records \(K,K',D,b_1\),
+then one hexadecimal digit per successive positive node gap.
+Run \texttt{python -B CheckCutoff.py} beside it. The checker
+verifies consecutive coverage and \(8\lfloor k/7\rfloor+233-k\le D\)
+at every integer \(k\) in each block, together with the node counts,
+distinctness and ranges. It multiplies each summand in (1) by
+\(2^{60}\), divides integers with upward rounding, and adds the
+resulting integers. The largest bound over the twelve blocks is
+\[
+         \frac{1117646126410197782}{1152921504606846976}
+                <\frac{97}{100}<1 .
+\]
+The nodes were found numerically by adjusting an initial grid of
+orthogonal polynomial roots and moving individual nodes to reduce the
+sum. The verification depends only on the supplied integers.
+Equation (1) proves \(\delta_0=0\) in the entire finite range.
+This completes the proof. \hfill\(\square\)
+
+\section{Independent audit of the eight-port input}
+
+We spell out the properties that affect the cutoff, including the
+additional fourteen points in the strict inequality \(k<7L+14\).
+For eight labels \(0,\ldots,7\), the signed nonempty proper faces
+\((S,b)\) have bit \(b\in\{0,1\}\). A deletion of \(i\in S\) adds
+the number of smaller elements of \(S\) to the bit, modulo two.
+Identify \((S,b)\) with
+\((S^c,b+e+\sum_{i\in S}i)\) for instance bit \(e\).
+This identification preserves links because the two complementary
+counts add to \(i\), and is an involution since \(0+\cdots+7=28\)
+is even. Drop the eight negative singleton classes. The ranks
+\(\min\{|S|,8-|S|\}=1,2,3,4\) have \(8,56,112,70\) vertices.
+The eight positive singletons are ports. Each rank-two vertex has one
+surviving downward port. A rank-three vertex reaches all three of its
+labels by two downward steps, since the two deletion orders give
+opposite signs at each remaining singleton.
+
+A permutation of the labels adds its inversion parity on the support
+to each bit. Removing one letter changes this parity by the sum of
+its old and new positions, so the permutation preserves links.
+The change of parity on complementary supports differs from the full
+permutation parity by the change in the sum of the support labels.
+Thus a transposition exchanges the two instance bits after folding.
+Conversely, with all ports fixed, distance from the ports fixes rank.
+The port sets two steps below each rank-three vertex give its support.
+Intersecting the six adjacent triple supports determines each rank-two
+support, and its downward port determines the bit. Now a child
+determines its parent's bit once the support is known. At rank four
+the child supports consist of all triples from each block of a
+partition into two four-sets. Co-occurrence in a triple recovers the
+partition. Reading one bit from each block recovers \(e\) by the
+complement rule. It follows that an isomorphism between opposite
+instances must induce an odd permutation of the ports.
+
+Attach \(L-1\) new vertices in a path from each port, so there are
+\(L\) shared levels counting the ports. Add three hubs and use the eight
+distinct three-bit words to specify each tip's hub neighbours. Branch
+vertices have degree at least seven and all other vertices have degree
+at most four. For \(L\ge2\), the branches touching the exterior are
+the ports. Hubs are at distance \(L\) from the branch set. For \(L=1\)
+the unique zero-word port is the only branch of degree seven all of whose
+neighbours have degree seven. Every rank-two vertex has a rank-three
+neighbour of degree eight. A hub transposition acts by two transpositions
+on the words. Hence every allowed hub permutation acts evenly on the
+ports, precluding an isomorphism between opposite instances.
+
+The two colours have at least 120 points each and maximum missing
+degree at most ten. The bipartite complement is connected, with both
+parts intrinsically recognized after orientation. Isomorphism or
+duality would imply an isomorphism of missing graphs. Coloured degree
+multisets agree by the signed action before attaching hubs and the
+common terminal code on equal-degree tips. The core has no four-cycle.
+A cube square would acquire opposite bits along its two deletion
+routes, and reaching a complement requires at least eight flips.
+A four-cycle crossing between the core and the hubs is impossible.
+For \(L=1\) it would require a rank-two vertex adjacent to two ports.
+For \(L\ge2\) the two arm segments and the routes at both ends total
+more than four edges. Thus every complete bipartite subgraph with at
+least two vertices on each side lies in the common terminal incidence
+graph. These observations give the same antichain counts, with mixed
+stars read off from degrees. Degrees and the comparison count determine
+chains and intervals after both global bounds are added. Three-point
+counts follow from the deck.
+
+\paragraph{Checking the strict threshold.}
+For each card, choose the first failed test below, taking the first
+eligible pair of labels in lexicographic order. Apply the signed
+transposition on precisely the indicated ranks and paths.
+\begin{enumerate}
+\item Require all three hubs. Otherwise two words have the same
+projection, permitting the exchange on the whole core and all paths.
+\item Require at least seven vertices at each shared level.
+At the first failure exchange two absent labels on the core and
+all path vertices strictly before that level. When the failing level
+is zero the moved ports are themselves absent.
+\item Require at least seven rank-two vertices. Two labels unused as
+downward endpoints permit an exchange on ranks two through four
+fixing every port. The only changed incidences at the cut would
+involve those unused endpoints.
+\item Require at least three rank-three vertices. Otherwise their
+supports omit two labels. The signed exchange fixes the chosen
+rank-three vertices and can be applied just at rank four.
+\item Require a rank-four vertex. Without one use the identity.
+\end{enumerate}
+The tests concern disjoint sets of points and total
+\(3+7L+7+3+1=7L+14\). Each map preserves the failed test and its
+chosen pair, including the set of downward endpoints in the third
+case. Its inverse is the same rule on the opposite instance.
+This proves a bijection of cards preserving the directed matrices.
+The total bounded order is \(246+8(L-1)+3+2=243+8L\).
+
+The independent program \texttt{AuditFolded.py} builds the signed
+cover before taking its quotient. For \(L=1,2,3,8\) it checks sizes,
+degrees, intrinsic ranks, the sign obstruction, all six hub
+permutations, confinement of four-cycles, and the five matching rules
+on entire restricted graphs for each applicable pair of labels.
+These finite tests supplement the general argument. The new cutoff
+is a sufficient bound with an integer certificate. The exact smallest
+cutoff and individual minima remain undetermined by this proof.
+
+\end{document}
+

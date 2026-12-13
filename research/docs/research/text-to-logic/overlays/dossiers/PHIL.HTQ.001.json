@@ -1,0 +1,1091 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.HTQ.001",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.001",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "dc46a7385fba3d2b33044c5194e531357fde53754ababa0d4ee9714e41f52bb1"
+    },
+    "text": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.001 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.001",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "3eb75a09f6321febf582bd62d8d04ed921449922b6c51c84668155b9e82f1909"
+    },
+    "text": "Strict scroll attribution and version collation are mandatory: the Qumran Hebrew witness to Deuteronomy 32:8 is 4QDeut^j (4Q37, ca. 50 CE Herodian script, DJD XIV pp. 75-91), NOT 4QDeut^q (4Q44, late 1st c. BCE to early 1st c. CE, DJD XIV pp. 137-142), which preserves only Deuteronomy 32:37-43. At 32:8, 4Q37's בני אלוהים agrees independently with the first-century BCE Old Greek papyrus Rahlfs 848 (P.Fouad 266b, reading υἱῶν θεοῦ, adopted by Wevers in the Gottingen Septuagint), whereas later LXX codices (B, A) harmonize to ἀγγέλων θεοῦ ('angels of God') and MT/Samaritan Pentateuch read 'sons of Israel' (linking the 70 nations of Genesis 10 to the 70 descendants of Jacob in Genesis 46:27, echoed in Targum Pseudo-Jonathan). At 32:43, three textual forms must be collated separately: (1) 4Q44 frag. 5 ii preserves the opening colon on line 6 (הרנינו שמים עמו) and the heavenly-worship colon on line 7 (והשתחוו לו כל אלהים) inside a six-colon Hebrew text; (2) Old Greek LXX Deut 32:43 (Gottingen critical text) expands to eight cola and distinguishes υἱοὶ θεοῦ in the worship clause (καὶ προσκυνησάτωσαν αὐτῷ πάντες υἱοὶ θεοῦ) from ἄγγελοι θεοῦ in the adjacent exhortation (καὶ ἐνισχυσάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ); and (3) Hebrews 1:6 separately quotes καὶ προσκυνησάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ (aligning with the ἄγγελοι θεοῦ wording attested in Odes 2:43 and a branch of Greek manuscripts). Together these witnesses prove a pre-Christian Hebrew Vorlage behind the heavenly-worship colon while documenting pluriform Second-Temple Hebrew and Greek transmission.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.001 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "DEU 32:4",
+     "startToken": "050320040011",
+     "endToken": "050320040011",
+     "sourceHash": "6d3868b84ca3655fe32a264e4959a9900c7651c8681f5c89bb85dd5dab89b44c"
+    },
+    "text": "הַ",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.DEUT.32.4-39, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S0B1",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "DEU 32:39",
+     "startToken": "050320390011",
+     "endToken": "050320390011",
+     "sourceHash": "10a79cce1e66ad335381d10a1c94f5060760e3a765c6a868dc31a72f20709f0d"
+    },
+    "text": "רָאָה",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.DEUT.32.4-39, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S0B2",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "DEU 32:21",
+     "startToken": "050320210011",
+     "endToken": "050320210011",
+     "sourceHash": "f97442b5ddad39078eaba246b5f877df2c587d6d7a2505351861cf9a187e2371"
+    },
+    "text": "הֵם",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.DEUT.32.4-39, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.4QDEUTJ.32.8",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "33debe4c95ebb6fb8c4d843ab1de4c89cfbb57f8f05d75c8ea75b3ed4c071a48"
+    },
+    "text": "Qumran Scroll 4QDeut-j (4Q37), Deuteronomy 32:8 ('Sons of God')",
+    "status": "extant",
+    "editionRef": "SRC.HISC.4QDEUTJ.32.8 registered title"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.4QDEUTQ.32.43",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "af418963e454e93901d66abc61f8b19abcfb630e5f8200e79caa5157e900fa90"
+    },
+    "text": "Qumran Scroll 4QDeut-q (4Q44), Deuteronomy 32:43 (Expanded Song of Moses)",
+    "status": "extant",
+    "editionRef": "SRC.HISC.4QDEUTQ.32.43 registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.001",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "0cc0f4e4c596ba1f076f1faf9c6aa4868054e09c9d50009ef74a3910104759e7"
+    },
+    "text": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Ruled Out\n4QDeut^q (4Q44) is the Qumran manuscript that attests 'sons of God' in Deuteronomy 32:8\n4QDeut^q (4Q44) preserves only Deuteronomy 32:37-43 and does not contain verse 8; Deuteronomy 32:8's בני אלוהים is attested by 4QDeut^j (4Q37) alongside Old Greek papyrus Rahlfs 848.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.001 verdict 1, R.PHIL.HTQ001.R1, SRC.HISC.4QDEUTJ.32.8"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.001",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "8f7c908a49e7e2ac4437b0ae894e9933b3adc16664997c389769c4a4546fd3c7"
+    },
+    "text": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Ruled Out\nThe heavenly-worship colon of LXX Deuteronomy 32:43 cited in Hebrews 1:6 was a Christian Greek invention with no Hebrew basis\nPre-Christian Qumran Hebrew manuscript 4QDeut^q (4Q44, frag. 5 ii line 7, following line 6's opening colon) explicitly preserves והשתחוו לו כל אלהים ('and bow down to him, all divine beings'), providing a pre-Christian Hebrew Vorlage behind LXX Deut 32:43 (υἱοὶ θεοῦ in the worship colon beside ἄγγελοι θεοῦ in the adjacent exhortation) and the separately collated citation in Hebrews 1:6 (ἄγγελοι θεοῦ).",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.001 verdict 2, R.PHIL.HTQ001.R2, SRC.HISC.4QDEUTQ.32.43"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.001",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "4a716478c131dfe02f1903aeb13835a4e2d3efcbe8655d6b9dc6e87023076b0f"
+    },
+    "text": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\n4QDeut^j and Old Greek Rahlfs 848 support 'sons of God' as the earlier Deuteronomy 32:8 text\nIndependent Hebrew (4Q37) and first-century BCE Greek (P.Fouad 266b υἱῶν θεοῦ) agreement explains MT 'sons of Israel' and later LXX 'angels of God' as twin scribal guardrails against polytheistic misreading.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.001 verdict 3, R.HISC.4QDEUTJ.SONS_OF_GOD_PRIORITY, SRC.HISC.4QDEUTJ.32.8"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.001",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "2416c3f5dd4568028295f98f5d01dd0fbb12c983a1b77926f6b8e89cb120a31e"
+    },
+    "text": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\nTheological import of 'sons of God' remains contested between subordinate heavenly council and archaic polytheism\nBoth readings remain textually open: synonymous Elyon/YHWH parallelism with a subordinate council coheres with Deuteronomy 32:39 and Psalm 82, while historical-critical reconstructions of an earlier West Semitic stratum remain a live scholarly debate.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.001 verdict 4, R.HISC.4QDEUTJ.DIVINE_COUNCIL_VS_MONO, SRC.HISC.4QDEUTJ.32.8"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.001",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "5bda9de8a490a48efd3b617fc2bde359647a0cd9570b0ca40c155173b574b350"
+    },
+    "text": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\n4QDeut^q supplies a pre-Christian Hebrew Vorlage for LXX Deuteronomy 32:43 echoed in Hebrews 1:6\nDirectly attested in 4Q44 frag. 5 ii lines 6-7 (והשתחוו לו כל אלהים on line 7) predating the composition of Hebrews, while collating LXX Deut 32:43 (υἱοὶ θεοῦ vs. adjacent ἄγγελοι θεοῦ) and Heb 1:6 (ἄγγελοι θεοῦ) separately.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.001 verdict 5, R.HISC.4QDEUTQ.HEBREW_VORLAGE_FOR_HEB1, SRC.HISC.4QDEUTQ.32.43"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.001",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "96ecb5520fdc77aec546095f5a7e14195e531a75c6cebbbf3d95db0df510c4a9"
+    },
+    "text": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\n4QDeut^q covers only Deuteronomy 32:37-43 and preserves six cola rather than the eight-colon LXX\nDirectly verified by the physical extent of 4Q44 and its intermediate six-colon structure between four-colon MT and eight-colon LXX.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.001 verdict 6, R.HISC.4QDEUTQ.SCOPE_AND_EXPANSION_LIMIT, SRC.HISC.4QDEUTQ.32.43"
+   },
+   {
+    "id": "decision7",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.001",
+     "startToken": "decision7",
+     "endToken": "decision7",
+     "sourceHash": "75984136dea1f9f766d9a6b6d20843627eafc01655ed10678945a035ee6b6d81"
+    },
+    "text": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\nThe Song frames divine governance around the Rock's blameless work and justice (mishpat)\nDirectly grounded in Deuteronomy 32:4 (הַצּוּר תָּמִים פָּעֳלוֹ כִּי כָל־דְּרָכָיו מִשְׁפָּט).",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.001 verdict 7, R.OTTH.DEUT.32.4-39.JUSTICE, SRC.OT.TH.DEUT.32.4-39"
+   },
+   {
+    "id": "decision8",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.001",
+     "startToken": "decision8",
+     "endToken": "decision8",
+     "sourceHash": "c175a7e3a642a497f1ec92eb7fd3a1e45238722f09a26b333f5635617b9343de"
+    },
+    "text": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\nDeuteronomy 32:39 assigns sole sovereign power to wound, heal, kill, and make alive to YHWH alone\nDirectly sustained by the emphatic first-person declaration אֲנִי אָמִית וַאֲחַיֶּה מָחַצְתִּי וַאֲנִי אֶרְפָּא alongside 'there is no god beside me'.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.001 verdict 8, R.OTTH.DEUT.32.4-39.SOVEREIGNTY, SRC.OT.TH.DEUT.32.4-39"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. 4QDeut^q (4Q44) preserves only Deuteronomy 32:37-43 and does not contain verse 8; Deuteronomy 32:8's בני אלוהים is attested by 4QDeut^j (4Q37) alongside Old Greek papyrus Rahlfs 848.",
+    "citation": "PHIL.HTQ.001 verdict 1, R.PHIL.HTQ001.R1, SRC.HISC.4QDEUTJ.32.8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Pre-Christian Qumran Hebrew manuscript 4QDeut^q (4Q44, frag. 5 ii line 7, following line 6's opening colon) explicitly preserves והשתחוו לו כל אלהים ('and bow down to him, all divine beings'), providing a pre-Christian Hebrew Vorlage behind LXX Deut 32:43 (υἱοὶ θεοῦ in the worship colon beside ἄγγελοι θεοῦ in the adjacent exhortation) and the separately collated citation in Hebrews 1:6 (ἄγγελοι θεοῦ).",
+    "citation": "PHIL.HTQ.001 verdict 2, R.PHIL.HTQ001.R2, SRC.HISC.4QDEUTQ.32.43",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]",
+      "senseId": "R.HISC.4QDEUTJ.SONS_OF_GOD_PRIORITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Independent Hebrew (4Q37) and first-century BCE Greek (P.Fouad 266b υἱῶν θεοῦ) agreement explains MT 'sons of Israel' and later LXX 'angels of God' as twin scribal guardrails against polytheistic misreading.",
+    "citation": "PHIL.HTQ.001 verdict 3, R.HISC.4QDEUTJ.SONS_OF_GOD_PRIORITY, SRC.HISC.4QDEUTJ.32.8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]",
+      "senseId": "R.HISC.4QDEUTJ.DIVINE_COUNCIL_VS_MONO"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Both readings remain textually open: synonymous Elyon/YHWH parallelism with a subordinate council coheres with Deuteronomy 32:39 and Psalm 82, while historical-critical reconstructions of an earlier West Semitic stratum remain a live scholarly debate.",
+    "citation": "PHIL.HTQ.001 verdict 4, R.HISC.4QDEUTJ.DIVINE_COUNCIL_VS_MONO, SRC.HISC.4QDEUTJ.32.8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]",
+      "senseId": "R.HISC.4QDEUTQ.HEBREW_VORLAGE_FOR_HEB1"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly attested in 4Q44 frag. 5 ii lines 6-7 (והשתחוו לו כל אלהים on line 7) predating the composition of Hebrews, while collating LXX Deut 32:43 (υἱοὶ θεοῦ vs. adjacent ἄγγελοι θεοῦ) and Heb 1:6 (ἄγγελοι θεοῦ) separately.",
+    "citation": "PHIL.HTQ.001 verdict 5, R.HISC.4QDEUTQ.HEBREW_VORLAGE_FOR_HEB1, SRC.HISC.4QDEUTQ.32.43",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]",
+      "senseId": "R.HISC.4QDEUTQ.SCOPE_AND_EXPANSION_LIMIT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly verified by the physical extent of 4Q44 and its intermediate six-colon structure between four-colon MT and eight-colon LXX.",
+    "citation": "PHIL.HTQ.001 verdict 6, R.HISC.4QDEUTQ.SCOPE_AND_EXPANSION_LIMIT, SRC.HISC.4QDEUTQ.32.43",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R7",
+    "action": {
+     "selectSense": {
+      "site": "decision7",
+      "lemmaName": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]",
+      "senseId": "R.OTTH.DEUT.32.4-39.JUSTICE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in Deuteronomy 32:4 (הַצּוּר תָּמִים פָּעֳלוֹ כִּי כָל־דְּרָכָיו מִשְׁפָּט).",
+    "citation": "PHIL.HTQ.001 verdict 7, R.OTTH.DEUT.32.4-39.JUSTICE, SRC.OT.TH.DEUT.32.4-39",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R8",
+    "action": {
+     "selectSense": {
+      "site": "decision8",
+      "lemmaName": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]",
+      "senseId": "R.OTTH.DEUT.32.4-39.SOVEREIGNTY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by the emphatic first-person declaration אֲנִי אָמִית וַאֲחַיֶּה מָחַצְתִּי וַאֲנִי אֶרְפָּא alongside 'there is no god beside me'.",
+    "citation": "PHIL.HTQ.001 verdict 8, R.OTTH.DEUT.32.4-39.SOVEREIGNTY, SRC.OT.TH.DEUT.32.4-39",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Strict scroll attribution and version collation are mandatory: the Qumran Hebrew witness to Deuteronomy 32:8 is 4QDeut^j (4Q37, ca. 50 CE Herodian script, DJD XIV pp. 75-91), NOT 4QDeut^q (4Q44, late 1st c. BCE to early 1st c. CE, DJD XIV pp. 137-142), which preserves only Deuteronomy 32:37-43. At 32:8, 4Q37's בני אלוהים agrees independently with the first-century BCE Old Greek papyrus Rahlfs 848 (P.Fouad 266b, reading υἱῶν θεοῦ, adopted by Wevers in the Gottingen Septuagint), whereas later LXX codices (B, A) harmonize to ἀγγέλων θεοῦ ('angels of God') and MT/Samaritan Pentateuch read 'sons of Israel' (linking the 70 nations of Genesis 10 to the 70 descendants of Jacob in Genesis 46:27, echoed in Targum Pseudo-Jonathan). At 32:43, three textual forms must be collated separately: (1) 4Q44 frag. 5 ii preserves the opening colon on line 6 (הרנינו שמים עמו) and the heavenly-worship colon on line 7 (והשתחוו לו כל אלהים) inside a six-colon Hebrew text; (2) Old Greek LXX Deut 32:43 (Gottingen critical text) expands to eight cola and distinguishes υἱοὶ θεοῦ in the worship clause (καὶ προσκυνησάτωσαν αὐτῷ πάντες υἱοὶ θεοῦ) from ἄγγελοι θεοῦ in the adjacent exhortation (καὶ ἐνισχυσάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ); and (3) Hebrews 1:6 separately quotes καὶ προσκυνησάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ (aligning with the ἄγγελοι θεοῦ wording attested in Odes 2:43 and a branch of Greek manuscripts). Together these witnesses prove a pre-Christian Hebrew Vorlage behind the heavenly-worship colon while documenting pluriform Second-Temple Hebrew and Greek transmission."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "הַ"
+      ]
+     },
+     {
+      "site": "S0B1",
+      "status": "extant",
+      "contains": [
+       "רָאָה"
+      ]
+     },
+     {
+      "site": "S0B2",
+      "status": "extant",
+      "contains": [
+       "הֵם"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Qumran Scroll 4QDeut-j (4Q37), Deuteronomy 32:8 ('Sons of God')"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Qumran Scroll 4QDeut-q (4Q44), Deuteronomy 32:43 (Expanded Song of Moses)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. 4QDeut^q (4Q44) is the Qumran manuscript that attests 'sons of God' in Deuteronomy 32:8",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Ruled Out\n4QDeut^q (4Q44) is the Qumran manuscript that attests 'sons of God' in Deuteronomy 32:8\n4QDeut^q (4Q44) preserves only Deuteronomy 32:37-43 and does not contain verse 8; Deuteronomy 32:8's בני אלוהים is attested by 4QDeut^j (4Q37) alongside Old Greek papyrus Rahlfs 848."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of 4QDeut^q (4Q44) is the Qumran manuscript that attests 'sons of God' in Deuteronomy 32:8",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Ruled Out\n4QDeut^q (4Q44) is the Qumran manuscript that attests 'sons of God' in Deuteronomy 32:8\n4QDeut^q (4Q44) preserves only Deuteronomy 32:37-43 and does not contain verse 8; Deuteronomy 32:8's בני אלוהים is attested by 4QDeut^j (4Q37) alongside Old Greek papyrus Rahlfs 848."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. The heavenly-worship colon of LXX Deuteronomy 32:43 cited in Hebrews 1:6 was a Christian Greek invention with no Hebrew basis",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Ruled Out\nThe heavenly-worship colon of LXX Deuteronomy 32:43 cited in Hebrews 1:6 was a Christian Greek invention with no Hebrew basis\nPre-Christian Qumran Hebrew manuscript 4QDeut^q (4Q44, frag. 5 ii line 7, following line 6's opening colon) explicitly preserves והשתחוו לו כל אלהים ('and bow down to him, all divine beings'), providing a pre-Christian Hebrew Vorlage behind LXX Deut 32:43 (υἱοὶ θεοῦ in the worship colon beside ἄγγελοι θεοῦ in the adjacent exhortation) and the separately collated citation in Hebrews 1:6 (ἄγγελοι θεοῦ)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of The heavenly-worship colon of LXX Deuteronomy 32:43 cited in Hebrews 1:6 was a Christian Greek invention with no Hebrew basis",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Ruled Out\nThe heavenly-worship colon of LXX Deuteronomy 32:43 cited in Hebrews 1:6 was a Christian Greek invention with no Hebrew basis\nPre-Christian Qumran Hebrew manuscript 4QDeut^q (4Q44, frag. 5 ii line 7, following line 6's opening colon) explicitly preserves והשתחוו לו כל אלהים ('and bow down to him, all divine beings'), providing a pre-Christian Hebrew Vorlage behind LXX Deut 32:43 (υἱοὶ θεοῦ in the worship colon beside ἄγγελοι θεοῦ in the adjacent exhortation) and the separately collated citation in Hebrews 1:6 (ἄγγελοι θεοῦ)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. 4QDeut^j and Old Greek Rahlfs 848 support 'sons of God' as the earlier Deuteronomy 32:8 text",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\n4QDeut^j and Old Greek Rahlfs 848 support 'sons of God' as the earlier Deuteronomy 32:8 text\nIndependent Hebrew (4Q37) and first-century BCE Greek (P.Fouad 266b υἱῶν θεοῦ) agreement explains MT 'sons of Israel' and later LXX 'angels of God' as twin scribal guardrails against polytheistic misreading."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. 4QDeut^j and Old Greek Rahlfs 848 support 'sons of God' as the earlier Deuteronomy 32:8 text",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\n4QDeut^j and Old Greek Rahlfs 848 support 'sons of God' as the earlier Deuteronomy 32:8 text\nIndependent Hebrew (4Q37) and first-century BCE Greek (P.Fouad 266b υἱῶν θεοῦ) agreement explains MT 'sons of Israel' and later LXX 'angels of God' as twin scribal guardrails against polytheistic misreading."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Theological import of 'sons of God' remains contested between subordinate heavenly council and archaic polytheism",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\nTheological import of 'sons of God' remains contested between subordinate heavenly council and archaic polytheism\nBoth readings remain textually open: synonymous Elyon/YHWH parallelism with a subordinate council coheres with Deuteronomy 32:39 and Psalm 82, while historical-critical reconstructions of an earlier West Semitic stratum remain a live scholarly debate."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Theological import of 'sons of God' remains contested between subordinate heavenly council and archaic polytheism",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\nTheological import of 'sons of God' remains contested between subordinate heavenly council and archaic polytheism\nBoth readings remain textually open: synonymous Elyon/YHWH parallelism with a subordinate council coheres with Deuteronomy 32:39 and Psalm 82, while historical-critical reconstructions of an earlier West Semitic stratum remain a live scholarly debate."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. 4QDeut^q supplies a pre-Christian Hebrew Vorlage for LXX Deuteronomy 32:43 echoed in Hebrews 1:6",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\n4QDeut^q supplies a pre-Christian Hebrew Vorlage for LXX Deuteronomy 32:43 echoed in Hebrews 1:6\nDirectly attested in 4Q44 frag. 5 ii lines 6-7 (והשתחוו לו כל אלהים on line 7) predating the composition of Hebrews, while collating LXX Deut 32:43 (υἱοὶ θεοῦ vs. adjacent ἄγγελοι θεοῦ) and Heb 1:6 (ἄγγελοι θεοῦ) separately."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. 4QDeut^q supplies a pre-Christian Hebrew Vorlage for LXX Deuteronomy 32:43 echoed in Hebrews 1:6",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\n4QDeut^q supplies a pre-Christian Hebrew Vorlage for LXX Deuteronomy 32:43 echoed in Hebrews 1:6\nDirectly attested in 4Q44 frag. 5 ii lines 6-7 (והשתחוו לו כל אלהים on line 7) predating the composition of Hebrews, while collating LXX Deut 32:43 (υἱοὶ θεοῦ vs. adjacent ἄγγελοι θεοῦ) and Heb 1:6 (ἄγγελοι θεοῦ) separately."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. 4QDeut^q covers only Deuteronomy 32:37-43 and preserves six cola rather than the eight-colon LXX",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\n4QDeut^q covers only Deuteronomy 32:37-43 and preserves six cola rather than the eight-colon LXX\nDirectly verified by the physical extent of 4Q44 and its intermediate six-colon structure between four-colon MT and eight-colon LXX."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. 4QDeut^q covers only Deuteronomy 32:37-43 and preserves six cola rather than the eight-colon LXX",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\n4QDeut^q covers only Deuteronomy 32:37-43 and preserves six cola rather than the eight-colon LXX\nDirectly verified by the physical extent of 4Q44 and its intermediate six-colon structure between four-colon MT and eight-colon LXX."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record7",
+    "label": "Recorded as Linguistically Admissible. The Song frames divine governance around the Rock's blameless work and justice (mishpat)",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\nThe Song frames divine governance around the Rock's blameless work and justice (mishpat)\nDirectly grounded in Deuteronomy 32:4 (הַצּוּר תָּמִים פָּעֳלוֹ כִּי כָל־דְּרָכָיו מִשְׁפָּט)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply7",
+    "label": "Test reading. The Song frames divine governance around the Rock's blameless work and justice (mishpat)",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\nThe Song frames divine governance around the Rock's blameless work and justice (mishpat)\nDirectly grounded in Deuteronomy 32:4 (הַצּוּר תָּמִים פָּעֳלוֹ כִּי כָל־דְּרָכָיו מִשְׁפָּט)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R7"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record8",
+    "label": "Recorded as Linguistically Admissible. Deuteronomy 32:39 assigns sole sovereign power to wound, heal, kill, and make alive to YHWH alone",
+    "evidence": [
+     {
+      "site": "decision8",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\nDeuteronomy 32:39 assigns sole sovereign power to wound, heal, kill, and make alive to YHWH alone\nDirectly sustained by the emphatic first-person declaration אֲנִי אָמִית וַאֲחַיֶּה מָחַצְתִּי וַאֲנִי אֶרְפָּא alongside 'there is no god beside me'."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply8",
+    "label": "Test reading. Deuteronomy 32:39 assigns sole sovereign power to wound, heal, kill, and make alive to YHWH alone",
+    "evidence": [
+     {
+      "site": "decision8",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]\nLinguistically Admissible\nDeuteronomy 32:39 assigns sole sovereign power to wound, heal, kill, and make alive to YHWH alone\nDirectly sustained by the emphatic first-person declaration אֲנִי אָמִית וַאֲחַיֶּה מָחַצְתִּי וַאֲנִי אֶרְפָּא alongside 'there is no god beside me'."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R8"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.HTQ.001",
+    "hingeOrDomain": "Qumran textual criticism of the Song of Moses and divine-council vs. monotheism",
+    "title": "Deuteronomy 32:8-9 and 32:43 across 4QDeut^j (bny elohim), 4QDeut^q, MT, and Old Greek",
+    "sourceIds": [
+     "SRC.OT.TH.DEUT.32.4-39",
+     "SRC.HISC.4QDEUTJ.32.8",
+     "SRC.HISC.4QDEUTQ.32.43"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "בְּהַנְחֵל עֶלְיוֹן גּוֹיִם ... יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי אֱלוֹהִים [4Q37] / בְּנֵי יִשְׂרָאֵל [MT] ... הַרְנִינוּ שָׁמַיִם עִמּוֹ וְהִשְׁתַּחֲווּ לוֹ כָּל־אֱלֹהִים [4Q44]",
+    "transliteration": "bəhanḥēl ʿelyôn gôyim ... yaṣṣēb gəbūlōt ʿammîm ləmispar bənê ʾĕlōhîm [4Q37] / bənê yiśrāʾēl [MT] ... harnînû šāmayim ʿimmô wəhištaḥăwû lô kol-ʾĕlōhîm [4Q44]",
+    "morphologicalAndSyntacticAnalysis": "In Deuteronomy 32:8, the Hiphil infinitive construct בְּהַנְחֵל ('when Elyon gave the nations their inheritance') governs Hiphil imperfect יַצֵּב ('he fixed the boundaries of peoples') modified by prepositional construct לְמִסְפַּר ('according to the number of'). Here Qumran scroll 4QDeut^j (4Q37, Col. XII frag. 34 line 14) preserves plene בני אלוהים ('sons of God'), whereas the Masoretic Text reads בְּנֵי יִשְׂרָאֵל ('sons of Israel'). Verse 9 immediately declares כִּי חֵלֶק יְהוָה עַמּוֹ ('for YHWH's portion is his people'): syntactically, עֶלְיוֹן ('Most High') and יְהוָה can stand in synonymous poetic parallelism for the single supreme God (compare Gen 14:22; Num 24:16; Ps 7:18; 47:3; 83:19), framed inside a song that opens with the Rock's blameless justice (הַצּוּר תָּמִים פָּעֳלוֹ, 32:4) and climaxes in explicit monotheistic exclusivity (אֲנִי אֲנִי הוּא וְאֵין אֱלֹהִים עִמָּדִי, 'there is no god beside me', 32:39). Alternatively, historical-critical scholars debate whether 32:8-9 reflects an older West Semitic tiered pantheon stratum subsequently integrated into Yahwistic monotheism. At 32:43, Qumran scroll 4QDeut^q (4Q44, frag. 5 ii lines 6-7) pairs Hiphil imperative הרנינו שמים עמו ('rejoice, O heavens, with him', line 6) with Hishtaphel imperative והשתחוו לו כל אלהים ('and bow down to him, all gods / divine beings', line 7), producing a six-colon conclusion intermediate between four-colon MT and eight-colon LXX.",
+    "secondTempleAndManuscriptEvidence": "Strict scroll attribution and version collation are mandatory: the Qumran Hebrew witness to Deuteronomy 32:8 is 4QDeut^j (4Q37, ca. 50 CE Herodian script, DJD XIV pp. 75-91), NOT 4QDeut^q (4Q44, late 1st c. BCE to early 1st c. CE, DJD XIV pp. 137-142), which preserves only Deuteronomy 32:37-43. At 32:8, 4Q37's בני אלוהים agrees independently with the first-century BCE Old Greek papyrus Rahlfs 848 (P.Fouad 266b, reading υἱῶν θεοῦ, adopted by Wevers in the Gottingen Septuagint), whereas later LXX codices (B, A) harmonize to ἀγγέλων θεοῦ ('angels of God') and MT/Samaritan Pentateuch read 'sons of Israel' (linking the 70 nations of Genesis 10 to the 70 descendants of Jacob in Genesis 46:27, echoed in Targum Pseudo-Jonathan). At 32:43, three textual forms must be collated separately: (1) 4Q44 frag. 5 ii preserves the opening colon on line 6 (הרנינו שמים עמו) and the heavenly-worship colon on line 7 (והשתחוו לו כל אלהים) inside a six-colon Hebrew text; (2) Old Greek LXX Deut 32:43 (Gottingen critical text) expands to eight cola and distinguishes υἱοὶ θεοῦ in the worship clause (καὶ προσκυνησάτωσαν αὐτῷ πάντες υἱοὶ θεοῦ) from ἄγγελοι θεοῦ in the adjacent exhortation (καὶ ἐνισχυσάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ); and (3) Hebrews 1:6 separately quotes καὶ προσκυνησάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ (aligning with the ἄγγελοι θεοῦ wording attested in Odes 2:43 and a branch of Greek manuscripts). Together these witnesses prove a pre-Christian Hebrew Vorlage behind the heavenly-worship colon while documenting pluriform Second-Temple Hebrew and Greek transmission.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.HTQ001.R1",
+      "readingLabel": "4QDeut^q (4Q44) is the Qumran manuscript that attests 'sons of God' in Deuteronomy 32:8",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "4QDeut^q (4Q44) preserves only Deuteronomy 32:37-43 and does not contain verse 8; Deuteronomy 32:8's בני אלוהים is attested by 4QDeut^j (4Q37) alongside Old Greek papyrus Rahlfs 848."
+     },
+     {
+      "readingId": "R.PHIL.HTQ001.R2",
+      "readingLabel": "The heavenly-worship colon of LXX Deuteronomy 32:43 cited in Hebrews 1:6 was a Christian Greek invention with no Hebrew basis",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Pre-Christian Qumran Hebrew manuscript 4QDeut^q (4Q44, frag. 5 ii line 7, following line 6's opening colon) explicitly preserves והשתחוו לו כל אלהים ('and bow down to him, all divine beings'), providing a pre-Christian Hebrew Vorlage behind LXX Deut 32:43 (υἱοὶ θεοῦ in the worship colon beside ἄγγελοι θεοῦ in the adjacent exhortation) and the separately collated citation in Hebrews 1:6 (ἄγγελοι θεοῦ)."
+     },
+     {
+      "readingId": "R.HISC.4QDEUTJ.SONS_OF_GOD_PRIORITY",
+      "readingLabel": "4QDeut^j and Old Greek Rahlfs 848 support 'sons of God' as the earlier Deuteronomy 32:8 text",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Independent Hebrew (4Q37) and first-century BCE Greek (P.Fouad 266b υἱῶν θεοῦ) agreement explains MT 'sons of Israel' and later LXX 'angels of God' as twin scribal guardrails against polytheistic misreading."
+     },
+     {
+      "readingId": "R.HISC.4QDEUTJ.DIVINE_COUNCIL_VS_MONO",
+      "readingLabel": "Theological import of 'sons of God' remains contested between subordinate heavenly council and archaic polytheism",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Both readings remain textually open: synonymous Elyon/YHWH parallelism with a subordinate council coheres with Deuteronomy 32:39 and Psalm 82, while historical-critical reconstructions of an earlier West Semitic stratum remain a live scholarly debate."
+     },
+     {
+      "readingId": "R.HISC.4QDEUTQ.HEBREW_VORLAGE_FOR_HEB1",
+      "readingLabel": "4QDeut^q supplies a pre-Christian Hebrew Vorlage for LXX Deuteronomy 32:43 echoed in Hebrews 1:6",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly attested in 4Q44 frag. 5 ii lines 6-7 (והשתחוו לו כל אלהים on line 7) predating the composition of Hebrews, while collating LXX Deut 32:43 (υἱοὶ θεοῦ vs. adjacent ἄγγελοι θεοῦ) and Heb 1:6 (ἄγγελοι θεοῦ) separately."
+     },
+     {
+      "readingId": "R.HISC.4QDEUTQ.SCOPE_AND_EXPANSION_LIMIT",
+      "readingLabel": "4QDeut^q covers only Deuteronomy 32:37-43 and preserves six cola rather than the eight-colon LXX",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly verified by the physical extent of 4Q44 and its intermediate six-colon structure between four-colon MT and eight-colon LXX."
+     },
+     {
+      "readingId": "R.OTTH.DEUT.32.4-39.JUSTICE",
+      "readingLabel": "The Song frames divine governance around the Rock's blameless work and justice (mishpat)",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in Deuteronomy 32:4 (הַצּוּר תָּמִים פָּעֳלוֹ כִּי כָל־דְּרָכָיו מִשְׁפָּט)."
+     },
+     {
+      "readingId": "R.OTTH.DEUT.32.4-39.SOVEREIGNTY",
+      "readingLabel": "Deuteronomy 32:39 assigns sole sovereign power to wound, heal, kill, and make alive to YHWH alone",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by the emphatic first-person declaration אֲנִי אָמִית וַאֲחַיֶּה מָחַצְתִּי וַאֲנִי אֶרְפָּא alongside 'there is no god beside me'."
+     }
+    ],
+    "frictionResolutionSummary": "Exact Qumran collation rules out conflating 4QDeut^q with 4QDeut^j and disproves the charge that Hebrews 1:6 rested on a post-Christian Greek fabrication, while keeping the historical debate between subordinate heavenly council and archaic polytheism honestly open. Under the formal stemmatic transmission theorem, intersecting indicative variant profiles across branching witnesses uniquely recovers the latest common ancestor's reading profile including ancestral absences.",
+    "formalWitnessTheorem": "DDF.History.CanonFormationAndTextualTransmission.recover_archetypal_readings",
+    "witnessModuleName": "DDF.History.CanonFormationAndTextualTransmission",
+    "witnessTypeSignature": "∀ {Witness : Type u_1} {Tip : Type u_2} {Mark : Type u_3} [inst : Fintype Tip] [inst_1 : DecidableEq Tip] [inst_2 : Fintype Mark] {G : DDF.Foundations.CausalGraphsAndProvenance.RankedDAG Witness} {tip : Tip → Witness} (T : DDF.History.CanonFormationAndTextualTransmission.Stemma G), DDF.History.CanonFormationAndTextualTransmission.Resolved G tip → ∀ {E : Mark → DDF.History.CanonFormationAndTextualTransmission.ConjunctiveError G}, DDF.History.CanonFormationAndTextualTransmission.Marked T tip E → ∀ (group : Finset Tip), group.Nonempty → ExistsUnique fun w ↦ And (Eq (DDF.History.CanonFormationAndTextualTransmission.clade G tip w) (DDF.History.CanonFormationAndTextualTransmission.ancestralCluster (DDF.History.CanonFormationAndTextualTransmission.catalogue (DDF.History.CanonFormationAndTextualTransmission.collation tip E)) group)) (∀ (m : Mark), Iff (Eq ((E m).carries w) Bool.true) (∀ (i : Tip), SetLike.instMembership.mem group i → Eq (DDF.History.CanonFormationAndTextualTransmission.collation tip E m i) Bool.true))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.TH.DEUT.32.4-39",
+     "kind": "Scripture",
+     "title": "The Rock's justice and the power to wound and heal",
+     "sourceDigest": "9ee456d93ab0e301f4b15a1122f6c743d3cdfb62076861bff6b21e24d5a2fdc0",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Primary locus: Deuteronomy 32:21. The Hebrew excerpts follow Deuteronomy 32:4, Deuteronomy 32:21, Deuteronomy 32:39. The opening tribute to the Rock, the accusation of rival worship and the first-person speech belong to the same song.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      }
+     ],
+     "blocks": "hbo/05-Deu.tlr|DEU 32:4;hbo/05-Deu.tlr|DEU 32:39;hbo/05-Deu.tlr|DEU 32:21",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HISC.4QDEUTJ.32.8",
+     "kind": "Historical",
+     "title": "Qumran Scroll 4QDeut-j (4Q37), Deuteronomy 32:8 ('Sons of God')",
+     "sourceDigest": "7eee8ad84e813ebec8b8e189e5ed923c0f99627c7cec9acdae95f0ca62eb6e01",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISC.4QDEUTQ.32.43",
+     "kind": "Historical",
+     "title": "Qumran Scroll 4QDeut-q (4Q44), Deuteronomy 32:43 (Expanded Song of Moses)",
+     "sourceDigest": "b520cf9a07324d2cbd655f8d1255e95cf15d41dc2119bf6ca80b38789b49a5fc",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.HTQ001.R1",
+     "sourceId": "SRC.HISC.4QDEUTJ.32.8",
+     "label": "4QDeut^q (4Q44) is the Qumran manuscript that attests 'sons of God' in Deuteronomy 32:8",
+     "originalBasis": "4QDeut^q (4Q44) preserves only Deuteronomy 32:37-43 and does not contain verse 8; Deuteronomy 32:8's בני אלוהים is attested by 4QDeut^j (4Q37) alongside Old Greek papyrus Rahlfs 848.",
+     "formalParameterTag": "philology.ruled_out.htq001.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.HTQ001.R2",
+     "sourceId": "SRC.HISC.4QDEUTQ.32.43",
+     "label": "The heavenly-worship colon of LXX Deuteronomy 32:43 cited in Hebrews 1:6 was a Christian Greek invention with no Hebrew basis",
+     "originalBasis": "Pre-Christian Qumran Hebrew manuscript 4QDeut^q (4Q44, frag. 5 ii line 7) explicitly preserves והשתחוו לו כל אלהים ('and bow down to him, all divine beings'), providing a pre-Christian Hebrew Vorlage behind LXX 32:43 and Hebrews 1:6.",
+     "formalParameterTag": "philology.ruled_out.htq001.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISC.4QDEUTJ.SONS_OF_GOD_PRIORITY",
+     "sourceId": "SRC.HISC.4QDEUTJ.32.8",
+     "label": "4QDeut-j and Old Greek Rahlfs 848 support 'sons of God' as the earlier Deut 32:8 text",
+     "originalBasis": "The independent convergence of 4Q37 ('bny ʾlwhym') and 1st-century BCE Greek papyrus Rahlfs 848 ('υἱῶν θεοῦ') strongly favors textual priority over the later Masoretic reading 'sons of Israel'.",
+     "formalParameterTag": "textual.qumran.4qdeutj_sons_of_god_priority",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISC.4QDEUTJ.DIVINE_COUNCIL_VS_MONO",
+     "sourceId": "SRC.HISC.4QDEUTJ.32.8",
+     "label": "Theological import of 'sons of God' is contested between angelic council and archaic polytheism",
+     "originalBasis": "Historians divide over whether Elyon apportioning nations to the 'sons of God' reflects subordinate heavenly council imagery under YHWH (as rendered by later LXX 'angels of God') or an older pre-monotheistic West Semitic stratum.",
+     "formalParameterTag": "textual.qumran.4qdeutj_divine_council_debate",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISC.4QDEUTQ.HEBREW_VORLAGE_FOR_HEB1",
+     "sourceId": "SRC.HISC.4QDEUTQ.32.43",
+     "label": "4QDeut-q supplies a pre-Christian Hebrew basis for LXX Deut 32:43 echoed in Hebrews 1:6",
+     "originalBasis": "The second colon ('and bow down to him, all gods') proves that the Greek worship command cited in Hebrews 1:6 stems from an authentic ancient Hebrew textual stream rather than a Christian scribal invention.",
+     "formalParameterTag": "textual.qumran.4qdeutq_hebrew_vorlage_heb1",
+     "isContested": false
+    },
+    {
+     "readingId": "R.HISC.4QDEUTQ.SCOPE_AND_EXPANSION_LIMIT",
+     "sourceId": "SRC.HISC.4QDEUTQ.32.43",
+     "label": "4QDeut-q covers only Deut 32:37-43 and has six cola rather than the eight-colon LXX",
+     "originalBasis": "4Q44 cannot be cited for Deut 32:8 (which belongs to 4Q37) and preserves an intermediate six-colon structure, illustrating pluriform textual transmission across MT, Qumran, and LXX.",
+     "formalParameterTag": "textual.qumran.4qdeutq_pluriform_scope_limit",
+     "isContested": false
+    },
+    {
+     "readingId": "R.OTTH.DEUT.32.4-39.JUSTICE",
+     "sourceId": "SRC.OT.TH.DEUT.32.4-39",
+     "label": "The Rock's work is assessed as just",
+     "originalBasis": "Deuteronomy 32:4 predicates completeness of God's work and describes all his ways as mišpāṭ. That evaluation supplies the song's own frame for the accusation of rival worship in 32:21 and the later speech about judgment.",
+     "formalParameterTag": "judgment.rockActsJustly",
+     "isContested": false
+    },
+    {
+     "readingId": "R.OTTH.DEUT.32.4-39.SOVEREIGNTY",
+     "sourceId": "SRC.OT.TH.DEUT.32.4-39",
+     "label": "Wounding and healing belong to the same divine speaker",
+     "originalBasis": "Deuteronomy 32:39 pairs killing and giving life with wounding and healing. After the polemic against a non-god in 32:21, the first-person verbs assert sole power over Israel's fate. The poem leaves the causal history of particular injuries open.",
+     "formalParameterTag": "sovereignty.lifeDeathAndHealing",
+     "isContested": false
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of 4QDeut^q (4Q44) is the Qumran manuscript that attests 'sons of God' in Deuteronomy 32:8",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of The heavenly-worship colon of LXX Deuteronomy 32:43 cited in Hebrews 1:6 was a Christian Greek invention with no Hebrew basis",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. 4QDeut^j and Old Greek Rahlfs 848 support 'sons of God' as the earlier Deuteronomy 32:8 text",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Theological import of 'sons of God' remains contested between subordinate heavenly council and archaic polytheism",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. 4QDeut^q supplies a pre-Christian Hebrew Vorlage for LXX Deuteronomy 32:43 echoed in Hebrews 1:6",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. 4QDeut^q covers only Deuteronomy 32:37-43 and preserves six cola rather than the eight-colon LXX",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "Review7",
+   "description": "Test reading. The Song frames divine governance around the Rock's blameless work and justice (mishpat)",
+   "selected": [
+    "R7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "Review8",
+   "description": "Test reading. Deuteronomy 32:39 assigns sole sovereign power to wound, heal, kill, and make alive to YHWH alone",
+   "selected": [
+    "R8"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fff135da50665f5422284d0162d33cde0e7cff85e4452869c041bafb773accda"
+  }
+ ]
+}

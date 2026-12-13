@@ -1,0 +1,389 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.016",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.016",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "95e6e514404278813da7250c6b18efb145795e1583311646b49900db56ca1655"
+    },
+    "text": "ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς ... βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος",
+    "status": "extant",
+    "editionRef": "PHIL.CG.016 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.016",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "4ddb2a4bd1958aeca75373b80a71aadbd2100da09312e9d0b3746c8a3b63cf1e"
+    },
+    "text": "Every extant Greek manuscript of Matthew 28:19 (Sinaiticus, Vaticanus, Alexandrinus, Bezae, Washingtonianus) and the early Didache (7.1, 3, c. 100 CE) preserve the singular triadic formula εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος. Eusebius sometimes cites a shorter paraphrase ('in my name') in pre-Nicene works while quoting the full triadic text elsewhere (e.g., Contra Marcellum 1.1; Theophania 4.8); no Greek copy omits the triadic clause. Philologically, v. 19's singular shared divine Name paired with v. 20's divine-presence promise sustains high divine-identity Christology, while v. 18's passive ἐδόθη μοι and Daniel 7:14 background genuinely sustain a conferred messianic-rule reading.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.016 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MAT 28:18",
+     "startToken": "40028018001",
+     "endToken": "40028018001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.MATT.28.18-20, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.016",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "68e95eeece787bfb745f6339bb2a3c021238796ea32ea4d01c3f04567baaded4"
+    },
+    "text": "ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς ... βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος\nLinguistically Admissible\nSingular baptismal Name coordinates Father, Son, and Spirit in shared divine identity and presence\nDirectly grounded in singular τὸ ὄνομα governing three coordinated articular genitives plus the divine covenant-presence formula ἐγὼ μεθ᾽ ὑμῶν εἰμι in v. 20.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.016 verdict 1, R.GA.MATT28.19.SHARED_DIVINE_NAME, SRC.NT.MATT.28.18-20"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.016",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "782e93d39d93f523df8ff45fb8d8e5ac19ba136e2a7fceaf48cc823581d42e92"
+    },
+    "text": "ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς ... βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος\nLinguistically Admissible\nDivine passive 'all authority has been given to me' depicts Danielic conferred messianic agency\nDirectly grounded in aorist passive ἐδόθη μοι echoing Daniel 7:14's conferral of dominion upon the Son of Man.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.016 verdict 2, R.GA.MATT28.18.CONFERRED_MESSIANIC_RULE, SRC.NT.MATT.28.18-20"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς ... βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος",
+      "senseId": "R.GA.MATT28.19.SHARED_DIVINE_NAME"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in singular τὸ ὄνομα governing three coordinated articular genitives plus the divine covenant-presence formula ἐγὼ μεθ᾽ ὑμῶν εἰμι in v. 20.",
+    "citation": "PHIL.CG.016 verdict 1, R.GA.MATT28.19.SHARED_DIVINE_NAME, SRC.NT.MATT.28.18-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς ... βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος",
+      "senseId": "R.GA.MATT28.18.CONFERRED_MESSIANIC_RULE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in aorist passive ἐδόθη μοι echoing Daniel 7:14's conferral of dominion upon the Son of Man.",
+    "citation": "PHIL.CG.016 verdict 2, R.GA.MATT28.18.CONFERRED_MESSIANIC_RULE, SRC.NT.MATT.28.18-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς ... βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Every extant Greek manuscript of Matthew 28:19 (Sinaiticus, Vaticanus, Alexandrinus, Bezae, Washingtonianus) and the early Didache (7.1, 3, c. 100 CE) preserve the singular triadic formula εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος. Eusebius sometimes cites a shorter paraphrase ('in my name') in pre-Nicene works while quoting the full triadic text elsewhere (e.g., Contra Marcellum 1.1; Theophania 4.8); no Greek copy omits the triadic clause. Philologically, v. 19's singular shared divine Name paired with v. 20's divine-presence promise sustains high divine-identity Christology, while v. 18's passive ἐδόθη μοι and Daniel 7:14 background genuinely sustain a conferred messianic-rule reading."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Singular baptismal Name coordinates Father, Son, and Spirit in shared divine identity and presence",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς ... βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος\nLinguistically Admissible\nSingular baptismal Name coordinates Father, Son, and Spirit in shared divine identity and presence\nDirectly grounded in singular τὸ ὄνομα governing three coordinated articular genitives plus the divine covenant-presence formula ἐγὼ μεθ᾽ ὑμῶν εἰμι in v. 20."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Singular baptismal Name coordinates Father, Son, and Spirit in shared divine identity and presence",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς ... βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος\nLinguistically Admissible\nSingular baptismal Name coordinates Father, Son, and Spirit in shared divine identity and presence\nDirectly grounded in singular τὸ ὄνομα governing three coordinated articular genitives plus the divine covenant-presence formula ἐγὼ μεθ᾽ ὑμῶν εἰμι in v. 20."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς ... βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Divine passive 'all authority has been given to me' depicts Danielic conferred messianic agency",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς ... βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος\nLinguistically Admissible\nDivine passive 'all authority has been given to me' depicts Danielic conferred messianic agency\nDirectly grounded in aorist passive ἐδόθη μοι echoing Daniel 7:14's conferral of dominion upon the Son of Man."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Divine passive 'all authority has been given to me' depicts Danielic conferred messianic agency",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς ... βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος\nLinguistically Admissible\nDivine passive 'all authority has been given to me' depicts Danielic conferred messianic agency\nDirectly grounded in aorist passive ἐδόθη μοι echoing Daniel 7:14's conferral of dominion upon the Son of Man."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς ... βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.016",
+    "hingeOrDomain": "Hinge 3, singular triadic baptismal name and conferred universal authority",
+    "title": "Given authority (edothe moi) and the singular Name (eis to onoma) in Matthew 28:18-20",
+    "sourceIds": [
+     "SRC.NT.MATT.28.18-20"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς ... βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος",
+    "transliteration": "edothē moi pasa exousia en ouranō kai epi gēs ... baptizontes autous eis to onoma tou patros kai tou huiou kai tou hagiou pneumatos",
+    "morphologicalAndSyntacticAnalysis": "Matthew 28:18-20 combines two grammatically striking features within three verses. In v. 18, the divine-passive aorist ἐδόθη μοι πᾶσα ἐξουσία ('all authority in heaven and on earth has been given to me') echoes Daniel 7:14 LXX (ἐδόθη αὐτῷ ἐξουσία), foregrounding conferred messianic rule from the Father. Immediately in v. 19, the baptismal commission uses the singular definite noun εἰς τὸ ὄνομα ('into the single Name') governing three distinct articular genitives coordinated on a single plane: τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος, followed by v. 20's covenant-presence promise ἐγὼ μεθ᾽ ὑμῶν εἰμι ('I am with you', recalling Exod 3:12 and Isa 41:10).",
+    "secondTempleAndManuscriptEvidence": "Every extant Greek manuscript of Matthew 28:19 (Sinaiticus, Vaticanus, Alexandrinus, Bezae, Washingtonianus) and the early Didache (7.1, 3, c. 100 CE) preserve the singular triadic formula εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος. Eusebius sometimes cites a shorter paraphrase ('in my name') in pre-Nicene works while quoting the full triadic text elsewhere (e.g., Contra Marcellum 1.1; Theophania 4.8); no Greek copy omits the triadic clause. Philologically, v. 19's singular shared divine Name paired with v. 20's divine-presence promise sustains high divine-identity Christology, while v. 18's passive ἐδόθη μοι and Daniel 7:14 background genuinely sustain a conferred messianic-rule reading.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.GA.MATT28.19.SHARED_DIVINE_NAME",
+      "readingLabel": "Singular baptismal Name coordinates Father, Son, and Spirit in shared divine identity and presence",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in singular τὸ ὄνομα governing three coordinated articular genitives plus the divine covenant-presence formula ἐγὼ μεθ᾽ ὑμῶν εἰμι in v. 20."
+     },
+     {
+      "readingId": "R.GA.MATT28.18.CONFERRED_MESSIANIC_RULE",
+      "readingLabel": "Divine passive 'all authority has been given to me' depicts Danielic conferred messianic agency",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in aorist passive ἐδόθη μοι echoing Daniel 7:14's conferral of dominion upon the Son of Man."
+     }
+    ],
+    "frictionResolutionSummary": "Matthew 28:18-20 juxtaposes conferred Danielic authority with a singular shared triadic Name and unending covenant presence. Both readings stand open at Stage 1 without linguistic pruning.",
+    "formalWitnessTheorem": "DDF.Hinges.CreatorVsCommissionedAgentHinge.exact_discriminating_evidence",
+    "witnessModuleName": "DDF.Hinges.CreatorVsCommissionedAgentHinge",
+    "witnessTypeSignature": "∀ {ι : Type u_1} (I : DDF.Hinges.CreatorVsCommissionedAgentHinge.Inquiry ι) (K : DDF.Hinges.CreatorVsCommissionedAgentHinge.CodeLengths) (D : DDF.Hinges.CreatorVsCommissionedAgentHinge.Dossier ι), DDF.Hinges.CreatorVsCommissionedAgentHinge.SharedEvidence I → Iff (Real.instLT.lt (One.toOfNat1.ofNat 1) (DDF.Hinges.CreatorVsCommissionedAgentHinge.creatorOdds I K D)) (Real.instLT.lt (instHPow.hPow (instOfNatAtLeastTwo.ofNat 2) K.extraBits) (DDF.Hinges.CreatorVsCommissionedAgentHinge.prerogativeBF I D))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.MATT.28.18-20",
+     "kind": "Scripture",
+     "title": "Matthew 28:18-20 (Authority and the commission to disciple)",
+     "sourceDigest": "629617bc2a63db923e55ffe84e751f8ca646c814d2353653eed024a02255f1f0",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Matthew 28:19 gives the singular name followed by Father, Son and Holy Spirit in the baptismal commission.",
+       "stability": "The threefold wording is printed in full."
+      },
+      {
+       "editionOrManuscript": "Sinaiticus (א)",
+       "variantNote": "Matthew 28:19 includes all three designations following the singular name.",
+       "stability": "The threefold formula has direct Greek manuscript support."
+      }
+     ],
+     "blocks": "grc/01-matthew.tlr|MAT 28:18-20",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.GA.MATT28.19.SHARED_DIVINE_NAME",
+     "sourceId": "SRC.NT.MATT.28.18-20",
+     "label": "The Son belongs within the one baptismal name",
+     "originalBasis": "A single ὄνομα governs Father, Son and Holy Spirit. The Son's promise of continuing presence in Matthew 28:20 gives the naming formula significance beyond the eleven's immediate mission.",
+     "formalParameterTag": "christology.identity.creator_self_revelation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MATT28.18.CONFERRED_MESSIANIC_RULE",
+     "sourceId": "SRC.NT.MATT.28.18-20",
+     "label": "The risen Messiah receives authority to commission the nations",
+     "originalBasis": "The passive ἐδόθη makes the risen speaker the recipient of universal authority. On this reading baptism names the relationships governing discipleship, while the grant explains the Son's jurisdiction.",
+     "formalParameterTag": "christology.identity.commissioned_agent",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8308bf8b65ed6c6f615255367d2515fe63c5e46599fb94eab93b485eb2e61ea3"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Singular baptismal Name coordinates Father, Son, and Spirit in shared divine identity and presence",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8308bf8b65ed6c6f615255367d2515fe63c5e46599fb94eab93b485eb2e61ea3"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Divine passive 'all authority has been given to me' depicts Danielic conferred messianic agency",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8308bf8b65ed6c6f615255367d2515fe63c5e46599fb94eab93b485eb2e61ea3"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8308bf8b65ed6c6f615255367d2515fe63c5e46599fb94eab93b485eb2e61ea3"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8308bf8b65ed6c6f615255367d2515fe63c5e46599fb94eab93b485eb2e61ea3"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8308bf8b65ed6c6f615255367d2515fe63c5e46599fb94eab93b485eb2e61ea3"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8308bf8b65ed6c6f615255367d2515fe63c5e46599fb94eab93b485eb2e61ea3"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8308bf8b65ed6c6f615255367d2515fe63c5e46599fb94eab93b485eb2e61ea3"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8308bf8b65ed6c6f615255367d2515fe63c5e46599fb94eab93b485eb2e61ea3"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8308bf8b65ed6c6f615255367d2515fe63c5e46599fb94eab93b485eb2e61ea3"
+  }
+ ]
+}

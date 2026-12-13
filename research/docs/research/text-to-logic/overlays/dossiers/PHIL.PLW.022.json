@@ -1,0 +1,404 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.PLW.022",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.022",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "ac94f94f23133840bf766f112ed5135d94437114c7dc8fd9c1bc1b21676fe5d3"
+    },
+    "text": "ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος | ἄπειρον οὖν τὸ θεῖον καὶ ἀκατάληπτον",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.022 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.022",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "88ef8df66d2614c9ee3dbc70d2908543fc8d526e073ae0f14f3d985c75bdc59c"
+    },
+    "text": "Basil's nine Greek Homilies on the Hexaemeron (delivered before his death in 379 CE) are critically edited by S. Giet (Sources chrétiennes 26 bis) and were also rendered early into Latin by Eustathius. John of Damascus's Expositio fidei (first half of the eighth century CE) is critically edited in Greek as a continuous sequence of sections by B. Kotter (Die Schriften des Johannes von Damaskos II), while the medieval Latin reception popularized the four-book division placing this chapter at I.4. Both textual traditions securely transmit Basil's initial-boundary distinction and John's existence-versus-essence epistemic asymmetry.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.022 documentary assessment"
+   },
+   {
+    "id": "S0",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.BASIL.HEX",
+     "startToken": "S0",
+     "endToken": "S0",
+     "sourceHash": "b2db0d89647496b9167b529f0bc406fb02b0cb5752005e79472cf97636f9ee23"
+    },
+    "text": "Basil of Caesarea on the beginning of time",
+    "status": "extant",
+    "editionRef": "SRC.HISX.BASIL.HEX registered title"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.JOHNDAMASCUS.FIDE",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "bda915e2a1f07bd0654041ebc8ec05e5b34faf50fc67af28ec06989181a6cb9c"
+    },
+    "text": "John of Damascus on knowing God",
+    "status": "extant",
+    "editionRef": "SRC.HISX.JOHNDAMASCUS.FIDE registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.022",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "758cafbffda302919e693c19bcf58313cc8b5f33a3451be3909e9a97ef38265f"
+    },
+    "text": "ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος | ἄπειρον οὖν τὸ θεῖον καὶ ἀκατάληπτον\nLinguistically Admissible\nCreation gives time its beginning\nBasil's clause ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος and his road-beginning analogy directly conceptualize a first non-extended boundary of time without requiring a pre-creation temporal interval.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.022 verdict 1, R.HISX.BASIL.HEX.BEGINNING_OF_TIME, SRC.HISX.BASIL.HEX"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.022",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "b086bf98d05d1e54a616f69f50675a4dcdadbeb4dcf9c5e29500d284d9ee1e68"
+    },
+    "text": "ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος | ἄπειρον οὖν τὸ θεῖον καὶ ἀκατάληπτον\nLinguistically Admissible\nExistence and essence bear different epistemic burdens\nExpositio fidei I.4 explicitly treats God's existence as evident while declaring τὸ θεῖον ἄπειρον καὶ ἀκατάληπτον, directly distinguishing arguments for existence from creaturely comprehension of divine essence.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.022 verdict 2, R.HISX.JOHNDAMASCUS.FIDE.EPISTEMIC_LIMIT, SRC.HISX.JOHNDAMASCUS.FIDE"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος | ἄπειρον οὖν τὸ θεῖον καὶ ἀκατάληπτον",
+      "senseId": "R.HISX.BASIL.HEX.BEGINNING_OF_TIME"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Basil's clause ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος and his road-beginning analogy directly conceptualize a first non-extended boundary of time without requiring a pre-creation temporal interval.",
+    "citation": "PHIL.PLW.022 verdict 1, R.HISX.BASIL.HEX.BEGINNING_OF_TIME, SRC.HISX.BASIL.HEX",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος | ἄπειρον οὖν τὸ θεῖον καὶ ἀκατάληπτον",
+      "senseId": "R.HISX.JOHNDAMASCUS.FIDE.EPISTEMIC_LIMIT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Expositio fidei I.4 explicitly treats God's existence as evident while declaring τὸ θεῖον ἄπειρον καὶ ἀκατάληπτον, directly distinguishing arguments for existence from creaturely comprehension of divine essence.",
+    "citation": "PHIL.PLW.022 verdict 2, R.HISX.JOHNDAMASCUS.FIDE.EPISTEMIC_LIMIT, SRC.HISX.JOHNDAMASCUS.FIDE",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος | ἄπειρον οὖν τὸ θεῖον καὶ ἀκατάληπτον"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Basil's nine Greek Homilies on the Hexaemeron (delivered before his death in 379 CE) are critically edited by S. Giet (Sources chrétiennes 26 bis) and were also rendered early into Latin by Eustathius. John of Damascus's Expositio fidei (first half of the eighth century CE) is critically edited in Greek as a continuous sequence of sections by B. Kotter (Die Schriften des Johannes von Damaskos II), while the medieval Latin reception popularized the four-book division placing this chapter at I.4. Both textual traditions securely transmit Basil's initial-boundary distinction and John's existence-versus-essence epistemic asymmetry."
+      ]
+     },
+     {
+      "site": "S0",
+      "status": "extant",
+      "contains": [
+       "Basil of Caesarea on the beginning of time"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "John of Damascus on knowing God"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Creation gives time its beginning",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος | ἄπειρον οὖν τὸ θεῖον καὶ ἀκατάληπτον\nLinguistically Admissible\nCreation gives time its beginning\nBasil's clause ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος and his road-beginning analogy directly conceptualize a first non-extended boundary of time without requiring a pre-creation temporal interval."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Creation gives time its beginning",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος | ἄπειρον οὖν τὸ θεῖον καὶ ἀκατάληπτον\nLinguistically Admissible\nCreation gives time its beginning\nBasil's clause ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος and his road-beginning analogy directly conceptualize a first non-extended boundary of time without requiring a pre-creation temporal interval."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος | ἄπειρον οὖν τὸ θεῖον καὶ ἀκατάληπτον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Existence and essence bear different epistemic burdens",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος | ἄπειρον οὖν τὸ θεῖον καὶ ἀκατάληπτον\nLinguistically Admissible\nExistence and essence bear different epistemic burdens\nExpositio fidei I.4 explicitly treats God's existence as evident while declaring τὸ θεῖον ἄπειρον καὶ ἀκατάληπτον, directly distinguishing arguments for existence from creaturely comprehension of divine essence."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Existence and essence bear different epistemic burdens",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος | ἄπειρον οὖν τὸ θεῖον καὶ ἀκατάληπτον\nLinguistically Admissible\nExistence and essence bear different epistemic burdens\nExpositio fidei I.4 explicitly treats God's existence as evident while declaring τὸ θεῖον ἄπειρον καὶ ἀκατάληπτον, directly distinguishing arguments for existence from creaturely comprehension of divine essence."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος | ἄπειρον οὖν τὸ θεῖον καὶ ἀκατάληπτον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.PLW.022",
+    "hingeOrDomain": "Patristic Creation Ontology, Temporal Boundary Semantics, and Essence-Existence Epistemic Asymmetry",
+    "title": "Basil of Caesarea (Hexaemeron I.6) and John of Damascus (Expositio Fidei I.4): Boundary of Time and Epistemic Limit",
+    "sourceIds": [
+     "SRC.HISX.BASIL.HEX",
+     "SRC.HISX.JOHNDAMASCUS.FIDE"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος | ἄπειρον οὖν τὸ θεῖον καὶ ἀκατάληπτον",
+    "transliteration": "hē tou chronou archē oupō chronos | apeiron oun to theion kai akatalēpton",
+    "morphologicalAndSyntacticAnalysis": "In Homilies on the Hexaemeron I.6, Basil pairs the definite subject ἡ τοῦ χρόνου ἀρχή ('the beginning of time') with the temporal negative adverb οὔπω ('not yet') and anarthrous predicate χρόνος ('time'). Comparing the beginning of time to the dimensionless start of a road or a house, Basil's Greek syntax treats ἀρχή as a non-extended initial boundary rather than an earlier temporal duration preceding creation. In Expositio fidei 4 (traditional book I.4), John of Damascus links two alpha-privative neuter predicate adjectives via inferential οὖν: ἄπειρον ('unbounded/infinite') and ἀκατάληπτον ('ungraspable/incomprehensible'), predicated of the substantival neuter τὸ θεῖον ('the divine'). In the opening of section 4, this grammatical pairing explicitly separates knowing ὅτι ἔστι ('that God is') from comprehending τί ἐστι ('what the divine essence is').",
+    "secondTempleAndManuscriptEvidence": "Basil's nine Greek Homilies on the Hexaemeron (delivered before his death in 379 CE) are critically edited by S. Giet (Sources chrétiennes 26 bis) and were also rendered early into Latin by Eustathius. John of Damascus's Expositio fidei (first half of the eighth century CE) is critically edited in Greek as a continuous sequence of sections by B. Kotter (Die Schriften des Johannes von Damaskos II), while the medieval Latin reception popularized the four-book division placing this chapter at I.4. Both textual traditions securely transmit Basil's initial-boundary distinction and John's existence-versus-essence epistemic asymmetry.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.HISX.BASIL.HEX.BEGINNING_OF_TIME",
+      "readingLabel": "Creation gives time its beginning",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Basil's clause ἡ τοῦ χρόνου ἀρχὴ οὔπω χρόνος and his road-beginning analogy directly conceptualize a first non-extended boundary of time without requiring a pre-creation temporal interval."
+     },
+     {
+      "readingId": "R.HISX.JOHNDAMASCUS.FIDE.EPISTEMIC_LIMIT",
+      "readingLabel": "Existence and essence bear different epistemic burdens",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Expositio fidei I.4 explicitly treats God's existence as evident while declaring τὸ θεῖον ἄπειρον καὶ ἀκατάληπτον, directly distinguishing arguments for existence from creaturely comprehension of divine essence."
+     }
+    ],
+    "frictionResolutionSummary": "Basil's non-extended temporal boundary and John of Damascus's distinction between knowing that a ground exists and comprehending its essence show how patristic Greek guards against both pre-temporal regression and exhaustive conceptual capture. The formal witness theorem proves that a well-founded sustaining relation reaches a self-existent ground without requiring a temporal prelude or exhausting the ground's inner nature.",
+    "formalWitnessTheorem": "DDF.Reality.GroundAndContingency.contingent_reaches_ground",
+    "witnessModuleName": "DDF.Reality.GroundAndContingency",
+    "witnessTypeSignature": "∀ {World : Type u_1} {Entity : Type u_2} (F : DDF.Reality.GroundAndContingency.GroundingFrame World Entity), DDF.Reality.GroundAndContingency.GroundingAdequacy F → WellFounded F.sustains → ∀ {x : Entity}, DDF.Reality.GroundAndContingency.Contingent F x → Exists fun g ↦ And (DDF.Reality.GroundAndContingency.SelfExistentGround F g) (Relation.TransGen F.sustains g x)",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.HISX.BASIL.HEX",
+     "kind": "Historical",
+     "title": "Basil of Caesarea on the beginning of time",
+     "sourceDigest": "86b2451484267771669ad7bd9af8253524818f60a1be074aad27087a11accd27",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.JOHNDAMASCUS.FIDE",
+     "kind": "Historical",
+     "title": "John of Damascus on knowing God",
+     "sourceDigest": "0dd60f948dc3fcd28b1d805290311f8767b597b4bf55fd047a772f0dae8225a7",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.HISX.BASIL.HEX.BEGINNING_OF_TIME",
+     "sourceId": "SRC.HISX.BASIL.HEX",
+     "label": "Creation gives time its beginning",
+     "originalBasis": "Basil reasons that the beginning of a road has no length as a road. Applying his analogy to Genesis makes a first temporal boundary intelligible without requiring an earlier interval for the act of creation.",
+     "formalParameterTag": "metaphysics.creation.temporal_boundary",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISX.JOHNDAMASCUS.FIDE.EPISTEMIC_LIMIT",
+     "sourceId": "SRC.HISX.JOHNDAMASCUS.FIDE",
+     "label": "Existence and essence bear different epistemic burdens",
+     "originalBasis": "John opens I.4 by treating God's existence as evident and the divine nature as incomprehensible. An argument for existence can therefore leave the question of a creature's comprehension of that essence open.",
+     "formalParameterTag": "epistemology.divine_attributes.essence_limit",
+     "isContested": false
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "85d847e5f57589c1d8aa6f55c73913370e91d9b247f03e32b6f9541d8ca1a6d0"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Creation gives time its beginning",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "85d847e5f57589c1d8aa6f55c73913370e91d9b247f03e32b6f9541d8ca1a6d0"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Existence and essence bear different epistemic burdens",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "85d847e5f57589c1d8aa6f55c73913370e91d9b247f03e32b6f9541d8ca1a6d0"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "85d847e5f57589c1d8aa6f55c73913370e91d9b247f03e32b6f9541d8ca1a6d0"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "85d847e5f57589c1d8aa6f55c73913370e91d9b247f03e32b6f9541d8ca1a6d0"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "85d847e5f57589c1d8aa6f55c73913370e91d9b247f03e32b6f9541d8ca1a6d0"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "85d847e5f57589c1d8aa6f55c73913370e91d9b247f03e32b6f9541d8ca1a6d0"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "85d847e5f57589c1d8aa6f55c73913370e91d9b247f03e32b6f9541d8ca1a6d0"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "85d847e5f57589c1d8aa6f55c73913370e91d9b247f03e32b6f9541d8ca1a6d0"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "85d847e5f57589c1d8aa6f55c73913370e91d9b247f03e32b6f9541d8ca1a6d0"
+  }
+ ]
+}

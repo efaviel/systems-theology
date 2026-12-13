@@ -1,0 +1,705 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.021",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.021",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "d41802f759e768bee39a85a5e2952aaa3962eac35ee06f3301e54c4fe3213b5c"
+    },
+    "text": "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים",
+    "status": "extant",
+    "editionRef": "PHIL.SC.021 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.021",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "83271f86b791978d4281a77c4b2cb53ffae86994ad7e326b3d6508b9aa7c3779"
+    },
+    "text": "The Leningrad Codex preserves all three texts without mitigation. At Ps 88:19 (LXX Ps 87:19), Old Greek renders מַחְשָׁךְ as ἀπὸ ταλαιπωρίας (‘because of misery’), smoothing the stark compressed Hebrew ending on darkness. At Job 9:22, Old Greek notably softens MT's theological jolt by translating תָּם וְרָשָׁע (‘blameless and wicked’) as μέγαν καὶ δυνάστην (‘the great and powerful’), while retaining v. 24's claim that earth is delivered into the hands of the impious. At Neh 9:6, LXX (2 Esdras 19:6) inserts ‘And Ezra said’ where MT attributes the prayer to the Levites of 9:5, and at 9:17 MT marks a minor Ketiv/Qere (wrb wḥsd / wərab-ḥesed) echoing Exod 34:6; both Hebrew and Greek preserve the unvarnished closing lament over Persian taxation and servitude in vv. 36-37.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.021 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "PSA 88:2",
+     "startToken": "190880020011",
+     "endToken": "190880020011",
+     "sourceHash": "e144a8a3440e04594bbade8a9dba50e2650caa9406b5a83b9414544cf36a051a"
+    },
+    "text": "יהוה",
+    "status": "extant",
+    "editionRef": "SRC.OT.PS.88.1-18, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "JOB 9:22",
+     "startToken": "180090220011",
+     "endToken": "180090220011",
+     "sourceHash": "c899030999378169e6818ee424f575924852ee85c9e546aaf363e52080d885a0"
+    },
+    "text": "אֶחָד",
+    "status": "extant",
+    "editionRef": "SRC.SE3.JOB.9.22-24, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "NEH 9:6",
+     "startToken": "160090060011",
+     "endToken": "160090060011",
+     "sourceHash": "82aa682ae9933afb8ab38d2eed673cd85ce2a87c1ca2027809842a767b97631d"
+    },
+    "text": "אַתָּה",
+    "status": "extant",
+    "editionRef": "SRC.SE2.NEH.9.6-37, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.LENINGRADENSIS",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "28b3e7d8ab13a4d389bba70810aaa5af48656ba904554cb1deb8353d02d2965b"
+    },
+    "text": "Leningrad Codex, the pointed opening of Genesis",
+    "status": "extant",
+    "editionRef": "SRC.HISX.LENINGRADENSIS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.021",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "d4dba70bccb9e16c61492fd773893c3fe9ce389f6744d5695663034d8db1b0cc"
+    },
+    "text": "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים\nLinguistically Admissible\nLament can end without a reported change in the sufferer's condition\nDirectly sustained by MT Ps 88:2-19, which addresses the God of salvation at the start yet terminates abruptly on מְיֻדָּעַי מַחְשָׁךְ with no intervening oracle of relief.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.021 verdict 1, R.OT.PS.88.1-18.UNRESOLVED_LAMENT, SRC.OT.PS.88.1-18"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.021",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "da13dd633fd5621a8da01fe1ea0dafb73223678ae9eec93ba8dbd2f793be333f"
+    },
+    "text": "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים\nLinguistically Admissible\nJob observes directly that disaster consumes blameless and wicked alike\nDirectly follows MT Job 9:22's explicit pairing of תָּם and רָשָׁע under הוּא מְכַלֶּה and v. 24's report of wicked rule, preserved in MT even where LXX softens v. 22.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.021 verdict 2, R.SE3.JOB.9.EMPIRICAL_INDICTMENT_INDISCRIMINATE_SUFFERING, SRC.SE3.JOB.9.22-24"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.021",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "8af1586977ea346999f4d595fedb807cc8418a356b7a614d7b110cd252d50f7e"
+    },
+    "text": "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים\nLinguistically Admissible\nThe closing lament states plainly that return has not ended servitude to foreign kings\nDirectly sustained by הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים (v. 36) and imperial rule over bodies and produce (v. 37), attested consistently in MT and Old Greek.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.021 verdict 3, R.SE2.NEH.9.6-37.UNRESOLVED_IMPERIAL_SUBJUGATION, SRC.SE2.NEH.9.6-37"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.021",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "02adcacae0cfc27bf051c0eb31bf39489ecec56e6ef984ce299bdb0c84baf93e"
+    },
+    "text": "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים\nLinguistically Constrained\nTaking Job 9:24's charge of divine judicial blindfolding as the book's unchallenged verdict\nJob 9:22-24 authentically voices agonized empirical protest inside a disputation speech, yet YHWH explicitly challenges Job's charge of injustice in Job 40:8, and Neh 9:33 pairs present distress with confessing YHWH as צַדִּיק.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.021 verdict 4, PHIL.SC.021.local.4, SRC.OT.PS.88.1-18, SRC.SE3.JOB.9.22-24, SRC.SE2.NEH.9.6-37, SRC.HISX.LENINGRADENSIS"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים",
+      "senseId": "R.OT.PS.88.1-18.UNRESOLVED_LAMENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by MT Ps 88:2-19, which addresses the God of salvation at the start yet terminates abruptly on מְיֻדָּעַי מַחְשָׁךְ with no intervening oracle of relief.",
+    "citation": "PHIL.SC.021 verdict 1, R.OT.PS.88.1-18.UNRESOLVED_LAMENT, SRC.OT.PS.88.1-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים",
+      "senseId": "R.SE3.JOB.9.EMPIRICAL_INDICTMENT_INDISCRIMINATE_SUFFERING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly follows MT Job 9:22's explicit pairing of תָּם and רָשָׁע under הוּא מְכַלֶּה and v. 24's report of wicked rule, preserved in MT even where LXX softens v. 22.",
+    "citation": "PHIL.SC.021 verdict 2, R.SE3.JOB.9.EMPIRICAL_INDICTMENT_INDISCRIMINATE_SUFFERING, SRC.SE3.JOB.9.22-24",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים",
+      "senseId": "R.SE2.NEH.9.6-37.UNRESOLVED_IMPERIAL_SUBJUGATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים (v. 36) and imperial rule over bodies and produce (v. 37), attested consistently in MT and Old Greek.",
+    "citation": "PHIL.SC.021 verdict 3, R.SE2.NEH.9.6-37.UNRESOLVED_IMPERIAL_SUBJUGATION, SRC.SE2.NEH.9.6-37",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Job 9:22-24 authentically voices agonized empirical protest inside a disputation speech, yet YHWH explicitly challenges Job's charge of injustice in Job 40:8, and Neh 9:33 pairs present distress with confessing YHWH as צַדִּיק.",
+    "citation": "PHIL.SC.021 verdict 4, PHIL.SC.021.local.4, SRC.OT.PS.88.1-18, SRC.SE3.JOB.9.22-24, SRC.SE2.NEH.9.6-37, SRC.HISX.LENINGRADENSIS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים",
+      "senseId": "PHIL.SC.021.local.4"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Job 9:22-24 authentically voices agonized empirical protest inside a disputation speech, yet YHWH explicitly challenges Job's charge of injustice in Job 40:8, and Neh 9:33 pairs present distress with confessing YHWH as צַדִּיק.",
+    "citation": "PHIL.SC.021 verdict 4, PHIL.SC.021.local.4, SRC.OT.PS.88.1-18, SRC.SE3.JOB.9.22-24, SRC.SE2.NEH.9.6-37, SRC.HISX.LENINGRADENSIS",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "The Leningrad Codex preserves all three texts without mitigation. At Ps 88:19 (LXX Ps 87:19), Old Greek renders מַחְשָׁךְ as ἀπὸ ταλαιπωρίας (‘because of misery’), smoothing the stark compressed Hebrew ending on darkness. At Job 9:22, Old Greek notably softens MT's theological jolt by translating תָּם וְרָשָׁע (‘blameless and wicked’) as μέγαν καὶ δυνάστην (‘the great and powerful’), while retaining v. 24's claim that earth is delivered into the hands of the impious. At Neh 9:6, LXX (2 Esdras 19:6) inserts ‘And Ezra said’ where MT attributes the prayer to the Levites of 9:5, and at 9:17 MT marks a minor Ketiv/Qere (wrb wḥsd / wərab-ḥesed) echoing Exod 34:6; both Hebrew and Greek preserve the unvarnished closing lament over Persian taxation and servitude in vv. 36-37."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "יהוה"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "אֶחָד"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "אַתָּה"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Leningrad Codex, the pointed opening of Genesis"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Lament can end without a reported change in the sufferer's condition",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים\nLinguistically Admissible\nLament can end without a reported change in the sufferer's condition\nDirectly sustained by MT Ps 88:2-19, which addresses the God of salvation at the start yet terminates abruptly on מְיֻדָּעַי מַחְשָׁךְ with no intervening oracle of relief."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Lament can end without a reported change in the sufferer's condition",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים\nLinguistically Admissible\nLament can end without a reported change in the sufferer's condition\nDirectly sustained by MT Ps 88:2-19, which addresses the God of salvation at the start yet terminates abruptly on מְיֻדָּעַי מַחְשָׁךְ with no intervening oracle of relief."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Job observes directly that disaster consumes blameless and wicked alike",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים\nLinguistically Admissible\nJob observes directly that disaster consumes blameless and wicked alike\nDirectly follows MT Job 9:22's explicit pairing of תָּם and רָשָׁע under הוּא מְכַלֶּה and v. 24's report of wicked rule, preserved in MT even where LXX softens v. 22."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Job observes directly that disaster consumes blameless and wicked alike",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים\nLinguistically Admissible\nJob observes directly that disaster consumes blameless and wicked alike\nDirectly follows MT Job 9:22's explicit pairing of תָּם and רָשָׁע under הוּא מְכַלֶּה and v. 24's report of wicked rule, preserved in MT even where LXX softens v. 22."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. The closing lament states plainly that return has not ended servitude to foreign kings",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים\nLinguistically Admissible\nThe closing lament states plainly that return has not ended servitude to foreign kings\nDirectly sustained by הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים (v. 36) and imperial rule over bodies and produce (v. 37), attested consistently in MT and Old Greek."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. The closing lament states plainly that return has not ended servitude to foreign kings",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים\nLinguistically Admissible\nThe closing lament states plainly that return has not ended servitude to foreign kings\nDirectly sustained by הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים (v. 36) and imperial rule over bodies and produce (v. 37), attested consistently in MT and Old Greek."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. Taking Job 9:24's charge of divine judicial blindfolding as the book's unchallenged verdict",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים\nLinguistically Constrained\nTaking Job 9:24's charge of divine judicial blindfolding as the book's unchallenged verdict\nJob 9:22-24 authentically voices agonized empirical protest inside a disputation speech, yet YHWH explicitly challenges Job's charge of injustice in Job 40:8, and Neh 9:33 pairs present distress with confessing YHWH as צַדִּיק."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. Taking Job 9:24's charge of divine judicial blindfolding as the book's unchallenged verdict",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים\nLinguistically Constrained\nTaking Job 9:24's charge of divine judicial blindfolding as the book's unchallenged verdict\nJob 9:22-24 authentically voices agonized empirical protest inside a disputation speech, yet YHWH explicitly challenges Job's charge of injustice in Job 40:8, and Neh 9:33 pairs present distress with confessing YHWH as צַדִּיק."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.021",
+    "hingeOrDomain": "Unresolved lament, empirical indictment of indiscriminate suffering, and post-exilic servitude",
+    "title": "Psalm 88:1-18, Job 9:22-24, and Nehemiah 9:6-37: closing darkness (maḥšāk), tām wərāšāʿ, and hayyōm ʿăbādīm",
+    "sourceIds": [
+     "SRC.OT.PS.88.1-18",
+     "SRC.SE3.JOB.9.22-24",
+     "SRC.SE2.NEH.9.6-37",
+     "SRC.HISX.LENINGRADENSIS"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "מְיֻדָּעַי מַחְשָׁךְ / תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה / הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים",
+    "transliteration": "məyuddāʿay maḥšāk / tām wərāšāʿ hûʾ məkalleh … ʾereṣ nittənâ bəyad-rāšāʿ pənê-šōpəṭeyhā yəkasseh / hinnēh ʾănaḥnū hayyōm ʿăbādīm",
+    "morphologicalAndSyntacticAnalysis": "Three canonical Hebrew texts preserve candid, unresolved distress without forcing premature closure. In Ps 88 (English 88:1-18 = MT 88:2-19), the sufferer addresses יְהוָה אֱלֹהֵי יְשׁוּעָתִי (‘YHWH, God of my salvation’) yet closes with no shift to praise on the terse nominal juxtaposition מְיֻדָּעַי מַחְשָׁךְ (Pual participle masc. pl. with 1cs suffix, ‘my acquaintances’, beside masc. sg. ‘darkness / dark place’), open to ‘darkness is my only companion’ or ‘my companions are [in] darkness’. In Job 9:22-24, answering Bildad's retribution speech (Job 8), Job states אַחַת הִיא (‘it is all one’) and places תָּם (‘blameless’, the exact adjective YHWH used of Job in 1:8 and 2:3) beside רָשָׁע (‘wicked’) before independent pronoun הוּא and Piel participle מְכַלֶּה (‘destroys’), adding in v. 24 that earth is handed into the wicked's hand while God veils the faces of its judges (פְּנֵי־שֹׁפְטֶיהָ יְכַסֶּה). In Neh 9:6-37, after praising אֱלוֹהַּ סְלִיחוֹת (‘God of pardons’, v. 17) and confessing וְאַתָּה צַדִּיק (‘you are righteous’, v. 33), the assembly ends in raw present servitude: הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים (‘behold, today we are slaves’, v. 36) and foreign kings rule over their bodies and livestock at pleasure (v. 37).",
+    "secondTempleAndManuscriptEvidence": "The Leningrad Codex preserves all three texts without mitigation. At Ps 88:19 (LXX Ps 87:19), Old Greek renders מַחְשָׁךְ as ἀπὸ ταλαιπωρίας (‘because of misery’), smoothing the stark compressed Hebrew ending on darkness. At Job 9:22, Old Greek notably softens MT's theological jolt by translating תָּם וְרָשָׁע (‘blameless and wicked’) as μέγαν καὶ δυνάστην (‘the great and powerful’), while retaining v. 24's claim that earth is delivered into the hands of the impious. At Neh 9:6, LXX (2 Esdras 19:6) inserts ‘And Ezra said’ where MT attributes the prayer to the Levites of 9:5, and at 9:17 MT marks a minor Ketiv/Qere (wrb wḥsd / wərab-ḥesed) echoing Exod 34:6; both Hebrew and Greek preserve the unvarnished closing lament over Persian taxation and servitude in vv. 36-37.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.OT.PS.88.1-18.UNRESOLVED_LAMENT",
+      "readingLabel": "Lament can end without a reported change in the sufferer's condition",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by MT Ps 88:2-19, which addresses the God of salvation at the start yet terminates abruptly on מְיֻדָּעַי מַחְשָׁךְ with no intervening oracle of relief."
+     },
+     {
+      "readingId": "R.SE3.JOB.9.EMPIRICAL_INDICTMENT_INDISCRIMINATE_SUFFERING",
+      "readingLabel": "Job observes directly that disaster consumes blameless and wicked alike",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly follows MT Job 9:22's explicit pairing of תָּם and רָשָׁע under הוּא מְכַלֶּה and v. 24's report of wicked rule, preserved in MT even where LXX softens v. 22."
+     },
+     {
+      "readingId": "R.SE2.NEH.9.6-37.UNRESOLVED_IMPERIAL_SUBJUGATION",
+      "readingLabel": "The closing lament states plainly that return has not ended servitude to foreign kings",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים (v. 36) and imperial rule over bodies and produce (v. 37), attested consistently in MT and Old Greek."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Taking Job 9:24's charge of divine judicial blindfolding as the book's unchallenged verdict",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Job 9:22-24 authentically voices agonized empirical protest inside a disputation speech, yet YHWH explicitly challenges Job's charge of injustice in Job 40:8, and Neh 9:33 pairs present distress with confessing YHWH as צַדִּיק."
+     }
+    ],
+    "frictionResolutionSummary": "Psalm 88, Job 9, and Nehemiah 9 canonize honest, unvarnished reporting of ongoing darkness, indiscriminate ruin, and imperial servitude without requiring speakers to pretend relief has arrived. In the formal suffering-evidence witness, an observed, uncompensated rise in distress remains consistent with a redemptive forecast while registering a genuine negative evidential cost on interior priors.",
+    "formalWitnessTheorem": "DDF.Reality.GoodPrivationAndSuffering.honestEvidentialCost",
+    "witnessModuleName": "DDF.Reality.GoodPrivationAndSuffering",
+    "witnessTypeSignature": "∀ {S : Type u_1} {p : DDF.Reality.GoodPrivationAndSuffering.ObservationProtocol S} {design rival : DDF.Reality.GoodPrivationAndSuffering.SufferingForecast p} {trace : DDF.Reality.GoodPrivationAndSuffering.DistressTrace S}, trace.Covered p → Real.instLE.le p.threshold (instHSub.hSub (trace.burden p.acute p.key).toReal (trace.burden p.baseline p.key).toReal) → NNReal.instPartialOrder.lt (trace.burden p.baseline p.key) (trace.burden p.review p.key) → Real.instLT.lt (Zero.toOfNat0.ofNat 0) design.incidence.val → Real.instLT.lt design.redressGivenHorror.val (One.toOfNat1.ofNat 1) → Subtype.instLE.le design.incidence rival.incidence → Subtype.instLT.lt rival.redressGivenHorror design.redressGivenHorror → ∀ (prior : unitInterval.Elem), Real.instLT.lt (Zero.toOfNat0.ofNat 0) prior.val → ∀ (hq : Real.instLT.lt prior.val (One.toOfNat1.ofNat 1)), have e := DDF.Reality.GoodPrivationAndSuffering.SufferingOutcome.uncompensatedHorror; And (Eq (DDF.Reality.GoodPrivationAndSuffering.classifyAtReview p trace) (Option.some e)) (And (Real.instLT.lt (Zero.toOfNat0.ofNat 0) (design.mass e)) (Exists fun f ↦ Exists fun u ↦ And (Eq (DDF.Reality.GoodPrivationAndSuffering.bayesFactor design rival e) (DDF.Foundations.ProbabilityAndBayesianInference.EvidenceFactor.positive f)) (And (Eq (DDF.Reality.GoodPrivationAndSuffering.posteriorOdds prior design rival e) (DDF.Foundations.ProbabilityAndBayesianInference.EvidenceFactor.positive u)) (And (Real.instLT.lt f.val (One.toOfNat1.ofNat 1)) (And (Real.instLT.lt (DDF.Foundations.ProbabilityAndBayesianInference.LLR f) (Zero.toOfNat0.ofNat 0)) (Real.instLT.lt u.val (DDF.Reality.GoodPrivationAndSuffering.finitePriorOdds prior hq)))))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.PS.88.1-18",
+     "kind": "Scripture",
+     "title": "Psalm 88:1-18 (A prayer ending in darkness)",
+     "sourceDigest": "55f12d8d16923cb59461def8f0610094388b1151123b930830fd80fdbeb0843f",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Psalm 88:19. English Psalm 88:1-18 corresponds to MT Psalm 88:2-19. The final words follow the statement that friend and companion have been put far away.",
+       "stability": "Darkness closes the MT poem. The precise syntax of the two nouns remains compressed."
+      }
+     ],
+     "blocks": "hbo/19-Psa.tlr|PSA 88:2-19",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE3.JOB.9.22-24",
+     "kind": "Scripture",
+     "title": "Job 9:22-24 (Job's charge that blameless and wicked perish alike)",
+     "sourceDigest": "7109597c4663d2b6a26a70e37cefded59d4b9079fb278b6a8f0f245b999980ff",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Job 9:22, 24. Job replies to Bildad's speech (Job 8) with the clause ʾaḥat hîʾ (it is all one), stating that God destroys blameless and wicked alike and that the earth is given into the hand of the wicked.",
+       "stability": "The Hebrew wording is explicit; readers weigh these lines against YHWH's challenge in Job 40:8 and the closing verdict in Job 42:7."
+      },
+      {
+       "editionOrManuscript": "LXX, Job 9:22, 24",
+       "variantNote": "Translates tām wərāšāʿ in 9:22 as megan kai dynasten (the great and powerful) while retaining the statement in 9:24 that earth is handed over to the impious.",
+       "stability": "The Greek substitutes social-status adjectives for blameless and wicked in 9:22."
+      }
+     ],
+     "blocks": "hbo/18-Job.tlr|JOB 9:22-24",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE2.NEH.9.6-37",
+     "kind": "Scripture",
+     "title": "The Levites' confession of Israel's history and present servitude",
+     "sourceDigest": "84a7eb9ab829b913793f028be14fdf34595b8471eac38c95c34eb0d4e377e0dd",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Hebrew excerpts follow Nehemiah 9:6, Nehemiah 9:17, Nehemiah 9:33, Nehemiah 9:36. 9:17 echoes Exodus 34:6 with Ketiv wrb wḥsd / Qere wərab-ḥesed; the prayer reviews creation through exile and ends in 9:36-37 by calling the returned community slaves in the land given to their ancestors.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      },
+      {
+       "editionOrManuscript": "Septuagint (Old Greek, 2 Esdras 19:6-37)",
+       "variantNote": "Old Greek adds 'And Ezra said' at the start of 9:6 where MT leaves the Levites of 9:5 as speakers; the sequence from creation to present servitude matches MT.",
+       "stability": "Speaker attribution differs at 9:6; the body of the prayer matches closely."
+      }
+     ],
+     "blocks": "hbo/16-Neh.tlr|NEH 9:6-37",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HISX.LENINGRADENSIS",
+     "kind": "Historical",
+     "title": "Leningrad Codex, the pointed opening of Genesis",
+     "sourceDigest": "7ce6044b79582b841bf18e69f91d9bcb965b5afde711d517340efa7b8d794771",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.OT.PS.88.1-18.UNRESOLVED_LAMENT",
+     "sourceId": "SRC.OT.PS.88.1-18",
+     "label": "Lament can end without a reported change in the sufferer's condition",
+     "originalBasis": "The opening address invokes the God of salvation. At the end the sufferer still speaks of separation from companions, and the final word is מַחְשָׁךְ. The form preserves the prayer of a person whose isolation continues.",
+     "formalParameterTag": "hiddenness.lament.unresolved_distress",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE3.JOB.9.EMPIRICAL_INDICTMENT_INDISCRIMINATE_SUFFERING",
+     "sourceId": "SRC.SE3.JOB.9.22-24",
+     "label": "Job observes directly that disaster consumes blameless and wicked alike",
+     "originalBasis": "In Job 9:22 Job uses tām (blameless), the exact word YHWH used of him in 1:8, beside rāšāʿ (wicked) under the participle məkalleh (destroys), and adds in 9:24 that the earth is given into the hand of the wicked. MT preserves this direct contradiction of Bildad's defense in Job 8.",
+     "formalParameterTag": "theodicy.job9.indiscriminate_suffering_protest",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SE2.NEH.9.6-37.UNRESOLVED_IMPERIAL_SUBJUGATION",
+     "sourceId": "SRC.SE2.NEH.9.6-37",
+     "label": "The closing lament states plainly that return has not ended servitude to foreign kings",
+     "originalBasis": "Closing with 'today we are slaves (ʿăbādīm)' and 'kings rule over our bodies and livestock at their pleasure' (9:36-37), Nehemiah 9 presents Persian taxation and rule as heavy distress in sharp contrast with Cyrus's favorable decree in Ezra 1.",
+     "formalParameterTag": "politics.returnDoesNotEndImperialSubjugation",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2d54d35870fbfc2a17ba47a0982dd0e2b413ac5f61dc8ecc44af7c6f2984f2ec"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Lament can end without a reported change in the sufferer's condition",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2d54d35870fbfc2a17ba47a0982dd0e2b413ac5f61dc8ecc44af7c6f2984f2ec"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Job observes directly that disaster consumes blameless and wicked alike",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2d54d35870fbfc2a17ba47a0982dd0e2b413ac5f61dc8ecc44af7c6f2984f2ec"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. The closing lament states plainly that return has not ended servitude to foreign kings",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2d54d35870fbfc2a17ba47a0982dd0e2b413ac5f61dc8ecc44af7c6f2984f2ec"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. Taking Job 9:24's charge of divine judicial blindfolding as the book's unchallenged verdict",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2d54d35870fbfc2a17ba47a0982dd0e2b413ac5f61dc8ecc44af7c6f2984f2ec"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2d54d35870fbfc2a17ba47a0982dd0e2b413ac5f61dc8ecc44af7c6f2984f2ec"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2d54d35870fbfc2a17ba47a0982dd0e2b413ac5f61dc8ecc44af7c6f2984f2ec"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2d54d35870fbfc2a17ba47a0982dd0e2b413ac5f61dc8ecc44af7c6f2984f2ec"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2d54d35870fbfc2a17ba47a0982dd0e2b413ac5f61dc8ecc44af7c6f2984f2ec"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2d54d35870fbfc2a17ba47a0982dd0e2b413ac5f61dc8ecc44af7c6f2984f2ec"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2d54d35870fbfc2a17ba47a0982dd0e2b413ac5f61dc8ecc44af7c6f2984f2ec"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2d54d35870fbfc2a17ba47a0982dd0e2b413ac5f61dc8ecc44af7c6f2984f2ec"
+  }
+ ]
+}

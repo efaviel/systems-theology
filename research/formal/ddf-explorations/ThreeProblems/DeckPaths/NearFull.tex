@@ -1,0 +1,292 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newcommand{\conn}{\mathrm{conn}}
+\title{Ordinary poset reconstruction at the minimum causal collision size}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+The directed \(k\)-deck of a strict poset is the multiset of the orders
+induced on its \(k\)-element subsets, up to order isomorphism.
+For \(k\le m\), the \(k\)-deck determines the smaller decks on the
+same \(m\)-element carrier by double counting extensions.
+Let \(H_k\) be the minimum size of two nonisomorphic posets with equal
+\(k\)-decks, allowing dual pairs. Write \(R_k\) for the minimum when
+the two orders must also be nondual, and \(R_k^\conn\) when both must
+additionally have connected comparability graphs. These three minima
+range over sizes at least \(k\).
+The causal minima \(N_k,N_k^\conn\) count a global minimum and maximum
+as well as the interior. They require equal chain and antichain counts
+at every size, interval counts by open interval cardinality, the
+multiset of ordered predecessor and successor counts, and the complete
+three-point profile.
+
+\begin{theorem}\label{thm:main}
+For every \(k\ge265\),
+\[
+   N_k=R_k+2,\qquad N_k^\conn=R_k^\conn+2,\qquad
+   H_k+2\le N_k\le N_k^\conn\le H_k+3.
+\]
+Consequently \(N_k-k\to\infty\) if and only if for every fixed
+\(d\ge1\) all sufficiently large posets are reconstructible up to
+isomorphism from their \((m-d)\)-deck, where \(m\) is their cardinality.
+The same equivalence holds for \(N_k^\conn\).
+\end{theorem}
+
+The five invariants are already encoded in the ordinary directed deck
+in the size range used below, for posets of arbitrary height.
+
+\section{An integer polynomial estimate}
+
+For an integer polynomial \(P\), put
+\(\|P\|_1=\sum_i|[x^i]P|\). The following estimate retains the
+binomial factors when the multiplicity is a positive fraction of the
+degree. The positive-root bound of Schmidt and Schur also gives the
+corresponding square-root estimate. See Theorem 10 of
+Groenland, Johnston, Scott and Tan,
+\href{https://arxiv.org/abs/2103.13359}{\emph{Reconstruction from smaller cards}}.
+We include the discrete estimate and its proof for the finite cutoff.
+
+\begin{lemma}\label{lem:int}
+Let \(P\ne0\) be an integer polynomial of degree at most \(D\) having
+a zero of multiplicity at least \(r\) at \(1\). Then \(r\le D\) and
+\[
+  \|P\|_1^2 \ \ge\
+  \frac{\binom{D+r}{r}}{\binom Dr}
+  \ \ge\ \exp\!\left(\frac{r^2}{D+1/2}\right).
+\]
+\end{lemma}
+\begin{proof}
+Remove the largest monomial factor, so the constant coefficient has
+absolute value at least one. Pad the coefficient vector to the
+indices \(0,\ldots,D\) with zeros. It is orthogonal to the polynomials
+in the index of degrees below \(r\), since its binomial moments vanish.
+In this discrete inner product an orthogonal basis is
+\[
+ p_j(x)=\Delta^j\!\left[\binom{x}{j}\binom{x-D-1}{j}\right],
+ \qquad 0\le j\le D,\qquad \Delta f(x)=f(x+1)-f(x).
+\]
+The bracket vanishes at \(0,\ldots,j-1\) and at \(D+1,\ldots,D+j\).
+Finite summation by parts \(j\) times therefore gives orthogonality to
+degrees below \(j\). The leading coefficient of \(p_j\) relative to
+\(\binom{x}{j}\) is \(\binom{2j}{j}\). Summation by parts against that
+binomial and Vandermonde's convolution give
+\[
+ p_j(0)=(-1)^j\binom Dj,\qquad
+ \|p_j\|_2^2=\binom{2j}{j}\sum_{x=j}^{D}
+           \binom{x}{j}\binom{D+j-x}{j}
+         =\binom{2j}{j}\binom{D+j+1}{2j+1}.
+\]
+Let \(e_0\) be the unit vector at index zero. Its squared projection
+onto the orthogonal complement of polynomials of degree below \(r\) is
+\[
+ \sum_{j=r}^{D}\frac{p_j(0)^2}{\|p_j\|_2^2}
+   =\frac{D!^2}{(D-r)!(D+r)!}.
+\]
+Indeed each summand is the difference of the displayed factorial
+ratio at \(j\) and \(j+1\), using zero after \(j=D\).
+The inner product of the coefficient vector with this projection is
+its constant coefficient. Cauchy--Schwarz and \(\|P\|_2\le\|P\|_1\)
+prove the first bound. For the second, take logarithms in the product
+\(\prod_{i=1}^r(D+i)/(D+1-i)\) and use
+\(\log((1+u)/(1-u))\ge2u\) with \(u=(2i-1)/(2D+1)\).
+\end{proof}
+
+Call \((D,r,A)\) sufficient if \(r>D\) or
+\(\binom{D+r}{r}>A^2\binom Dr\).
+The test becomes weaker when either \(D\) or \(A\) increases.
+
+\section{Five invariants read from one deck}
+
+Let \(P,Q\) have the same size \(m\ge k\ge3\) and equal \(k\)-decks.
+Write \(d=m-k\). A homogeneous subset here means a chain when treating
+chain counts and an antichain when treating antichain counts.
+
+\paragraph{Chains and antichains.}
+The polynomial \(C_P(X)\) counts homogeneous subsets by size, with
+constant term one. If there is no homogeneous \(k\)-set, all coefficients
+above degree \(k\) vanish on both sides. Otherwise let \(S\) be a
+largest homogeneous set of \(P\). For every homogeneous subset \(B\)
+outside \(S\), let \(a(B)\) count the points of \(S\) compatible with
+every member of \(B\). Pairwise compatibility suffices in both cases, so
+\[
+ C_P(X)=\sum_B X^{|B|}(1+X)^{a(B)},\qquad
+ \| C_P(Y-1)\|_1\le\sum_B2^{|B|}\le3^{m-|S|}.
+\]
+The difference \(C_P(Y-1)-C_Q(Y-1)\) has a zero of multiplicity at
+least \(k+1\) at \(1\). Let \(t,h\) be the smaller and larger maximum
+homogeneous set sizes of the two orders. The difference has degree at
+most \(h\) and norm at most \(2\cdot3^{m-t}\).
+
+There is a useful bound on \(h\) before the polynomial test. In the
+order with maximum \(t\), partition the ground set into \(t\) antichains
+for counting chains, or \(t\) chains for counting antichains. These
+are Mirsky's and Dilworth's theorems, respectively. A homogeneous
+\(k\)-set uses \(k\) distinct parts. A part of size \(s\) contributes
+at most \(s\le2^{s-1}\) choices. The other order contains all \(k\)-subsets
+of a homogeneous \(h\)-set. Equality at size \(k\) implies
+\[
+             \binom hk\le\binom tk 2^{m-t}.
+             \tag{1}
+\]
+Thus it suffices to test \((h,k+1,2\cdot3^{m-t})\) for the largest
+\(h\le m\) allowed by (1), for each \(k\le t\le m\).
+
+\paragraph{Open intervals.}
+Form \(I_P(Z)=\sum_{x<y}Z^{|(x,y)|}\).
+Its \(u\)-th binomial moment at \(1\) counts a pair and \(u\) distinct
+points between them. This is read from cards of size \(u+2\): count
+the choices of the marked pair in each card. Thus \(I_P-I_Q\) has
+multiplicity at least \(k-1\) at \(1\), degree at most \(m-2\) and norm
+at most \(m(m-1)\). The sufficient test is
+\[
+                  (m-2,k-1,m(m-1)).
+                  \tag{2}
+\]
+
+\paragraph{Ordered degrees.}
+Use \(a(x)\) for the number of predecessors and \(b(x)\) for the
+number of successors. The polynomial
+\[
+ F(X,Y)=\sum_{x\in P}X^{a(x)}Y^{b(x)}
+             -\sum_{x\in Q}X^{a(x)}Y^{b(x)}
+\]
+has total degree at most \(m-1\) and norm at most \(2m\).
+Its Taylor coefficients at \((1,1)\) of total degree less than \(k\)
+vanish. The coefficient at \((i,j)\) counts a marked point with \(i\)
+chosen predecessors and \(j\) chosen successors across
+\((1+i+j)\)-cards.
+
+For a primitive integer direction \((a,b)\) up to simultaneous negation
+put \(w=\max(0,a,b)-\min(0,a,b)\). The Laurent polynomial \(F(Z^a,Z^b)\)
+has exponent span at most \((m-1)w\). After a monomial shift it still
+has norm at most \(2m\) and multiplicity at least \(k\) at \(1\).
+If this specialization vanishes identically, \(F\) is divisible by the
+irreducible binomial obtained by clearing the monomials in
+\(X^bY^{-a}-1\). Indeed, primitivity extends \((b,-a)\) to an integer
+basis, so evaluation in the Laurent polynomial ring has this principal
+kernel. The cleared binomial has no monomial factor and has total
+degree \(w\). Distinct directions give relatively prime factors.
+
+There are \(3\varphi(w)\) directions of width \(w\), using \(\varphi(1)=1\).
+For \(w=1\) use \((1,0),(0,1),(1,1)\). For \(w>1\) the three lists
+are \((w,j),(j,w),(j,j-w)\) with \(1\le j<w\) coprime to \(w\).
+Let \(T\) be the least integer with
+\(3\sum_{w=1}^T w\varphi(w)>m-1\).
+If the specialization vanishes on all these directions, their product
+has degree exceeding that of \(F\), forcing \(F=0\). It therefore
+suffices to test
+\[
+                         ((m-1)T,k,2m).
+                         \tag{3}
+\]
+The three-point counts are already given by the smaller decks.
+
+\begin{lemma}\label{lem:automatic}
+If \(k\ge265\) and \(k\le m\le 5\lfloor k/4\rfloor+66\), the
+ordinary \(k\)-deck determines all five invariants.
+\end{lemma}
+\begin{proof}
+For \(265\le k\le791\) the script \texttt{check\_near\_full.py}
+verifies (1)--(3) with binomial coefficients and integers only. It
+checks \(m=5\lfloor k/4\rfloor+66\) in each case. Increasing \(m\)
+increases the norm and degree bounds, and in (1) also enlarges the
+range of possible \(t,h\). Hence these checks cover all smaller sizes.
+
+For \(k\ge792\), \(m\le5k/4+66\le4k/3\). In the exponential bound of
+Lemma~\ref{lem:int} it suffices that \(2(D+1/2)\log A<r^2\).
+For the homogeneous polynomials, \(D\le m\) and
+\[
+ D+1/2\le1.34k,\qquad
+ \log A\le\log 2+(k/3)\log 3<0.368k.
+\]
+Here \(\log 2<0.7\) and \(\log 3<1.1\), for example by the positive
+Taylor series for the exponential. The product \(2(1.34)(0.368)<1\).
+For the other tests use
+\(\log(2m)\le\log(8k/3)\le0.3\sqrt{k}\).
+The last inequality holds at \(k=729\), since \(1944<e^8\), and the
+right side increases faster thereafter. For (2) this bounds
+\(2(D+1/2)\log A\) by \(1.6k^{3/2}<(k-1)^2\).
+For (3), \(\varphi(w)\ge1\) gives
+\(T\le\lceil\sqrt{2m/3}\rceil\le\sqrt{k}+1\).
+Then \(2(D+1/2)\log A\le0.8k^2(1+1/\sqrt{k})<k^2\).
+\end{proof}
+
+\section{Minima, duality and one or more deletions}
+
+For any order \(P\) let \(B(P)=1\oplus P\oplus1\), with \(\oplus\)
+denoting ordinal sum. Write \(L,U\) for adjoining a least or greatest
+point to a card. For the deck multiset \(D_j\), with negative terms zero,
+\[
+ D_j(B(P))=D_j(P)+(L+U)D_{j-1}(P)+LU D_{j-2}(P).
+ \tag{4}
+\]
+Partition cards according to the bounds they contain. This gives both
+directions of deck equality by induction on \(j\), also when adjoining
+just one bound. Isomorphisms and reversals of bounded orders restrict
+to interiors.
+
+Equal five profiles on the interiors give equal five profiles after
+bounding. The chain polynomial is multiplied by \((1+X)^2\).
+The antichain polynomial gains \(2X\). Each interior degree pair gains
+\((1,1)\), with two fixed pairs from the bounds. The intervals meeting
+just one bound have sizes given by the two marginal degree multisets,
+and the outer interval has size \(m\). Three-point counts follow from (4).
+
+The unfolded five-port construction allows every \(k<4L\), \(L\ge2\),
+at total size \(5L+63\). Its two proofs are
+\path{DeckParity/VerdictGates.txt} and \path{DeckParity/VerdictGrid.txt}.
+Take \(L=\lfloor k/4\rfloor+1\).
+It gives \(R_k\le R_k^\conn\le 5\lfloor k/4\rfloor+66\) after
+removing the two bounds. Thus Lemma~\ref{lem:automatic} applies
+to each ordinary nondual minimum. Bounding supplies the upper direction
+in \(N_k=R_k+2\) and its connected counterpart. Removing the bounds
+from any causal witness gives the reverse directions by (4).
+
+For every \(k\) we also have \(H_k\le R_k\le R_k^\conn\le H_k+1\).
+To see the last inequality, take a pair \(P,Q\) at \(H_k\).
+They cannot both have a greatest point. Removing a common greatest
+point gives a smaller pair by (4) with just \(U\), and an isomorphism
+of the remainders would extend. The remainders have size at least \(k\)
+because \(H_k\ge k+1\). Now adjoin a least point to both original
+orders. Both become connected and retain equal decks. Removing these
+least points would restrict any isomorphism to \(P,Q\). At least one
+augmented order has no greatest point, so a reversal between them is
+also impossible. This proves the sandwich in Theorem~\ref{thm:main}.
+
+In particular \(N_k=H_k+3\) precisely when every ordinary minimizing
+pair is dual. In that case each ordinary minimizing pair yields a
+connected causal minimum by adjoining a least interior point and then
+the bounds. Conversely, suppose a minimum nondual interior pair has a
+least point on either side. Both then have one by the recovered degree
+multiset. Removing it gives a smaller pair of nonisomorphic mates.
+Their size must be \(H_k\), and they must be dual by minimality of
+\(R_k\). The same characterization holds with greatest in place of least.
+
+Finally \(H_k-k\to\infty\) implies the fixed-\(d\) statement by taking
+\(k=m-d\). Conversely, if the divergence fails, take an unbounded
+sequence of indices with \(H_k\le k+D\) for a fixed \(D\ge1\).
+The ordinary mates of size \(m=H_k\) then have equal \((m-D)\)-decks
+by double counting, contradicting eventual reconstruction for \(D\).
+The additive sandwich completes the equivalence.
+
+\paragraph{Relation to the one-deletion problem.}
+This equivalence concerns eventual reconstruction, allowing a separate
+order threshold for each fixed \(d\). The usual one-deletion conjecture
+asks for every \(m\ge4\), including the finite initial sizes.
+For the exact lower endpoint and its dual exception at each \(k\), see
+\texttt{DeckAll/Ordinary.tex}. The general one-deletion problem and
+its exhaustive check through 13 points are discussed in Section 5 of
+McKay, \href{https://ajc.maths.uq.edu.au/pdf/83/ajc_v83_p448.pdf}
+{\emph{Reconstruction of small graphs and digraphs}}.
+The eventual equality of the connected and unrestricted causal minima
+already has the stronger direct range \(k\ge2213\) in
+\texttt{DeckAll/Cutoff.tex}. The theorem here compares both minima
+with ordinary directed deck ambiguity and gives a criterion for all
+five invariants that is independent of connectedness.
+\end{document}

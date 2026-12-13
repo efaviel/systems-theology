@@ -1,0 +1,783 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.FS.001",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.001",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "1b199c01a878c21a957434f2ccd5accb05745f4d57672519090f390e58876efa"
+    },
+    "text": "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον",
+    "status": "extant",
+    "editionRef": "PHIL.FS.001 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.001",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "a3e8a6483f2475e4c2fa6a24bf5f3ba412503de55887783c62e73fc9d3ec290e"
+    },
+    "text": "Old Greek Dan 12:2 has life, reproach, and then dispersion and lasting shame. Theodotion distributes the awakened into two groups and joins reproach and lasting shame in the second. Both Greek forms place αἰώνιον with life and with shame. In City of God 21.23 Augustine argues from Matthew's repetition to equal duration. Verona XXVIII (26) witnesses books 11-16 of that work. Its surviving text does not extend to the argument in book 21.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.001 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "DAN 12:2",
+     "startToken": "270120020011",
+     "endToken": "270120020011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.DAN.12.2-3, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MAT 25:41",
+     "startToken": "40025041001",
+     "endToken": "40025041001",
+     "sourceHash": "b9fba93e3a2691e1c95eed62215a0d76dfdb778bbc432fd64de843ea7390beb5"
+    },
+    "text": "τότε",
+    "status": "extant",
+    "editionRef": "SRC.NT.MATT.25.41-46, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.AUGUSTINE.DECD.21",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "4a47a145e83b7dd83c151b7f19936a856befae3ed74af8121e88beada90426b9"
+    },
+    "text": "Augustine of Hippo, City of God 21.23 (Defense of Endless Conscious Punishment)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.AUGUSTINE.DECD.21 registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.001",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "c65a74cf0ea3da72a22789ce7f2553c125ca0f1f9d71cb00d2e462770c41b915"
+    },
+    "text": "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Ruled Out\nThe adjective by itself gives endless activity to both groups\nNeither adjective supplies a verb of experiencing. The modified nouns supply the kind of thing that endures.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.001 verdict 1, R.PHIL.FS001.R1, SRC.OT.DAN.12.2-3"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.001",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "bb824006d65cdfe02df8395165a502a0e77659e340ddbe860fec3b15f23806f0"
+    },
+    "text": "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Ruled Out\nThe second occurrence means forever and the first means temporarily solely by position\nIdentical inflection and parallel εἰς phrases give no signal for switching lexical senses between the two clauses.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.001 verdict 2, R.PHIL.FS001.R2, SRC.NT.MATT.25.41-46"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.001",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "ea0ea06d909f71c409157e1491a1dfd206517090a702aab8e44bc3c7dc69566f"
+    },
+    "text": "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Admissible\nThe coming age reverses the earthly fortunes of the awakened\nThe two outcomes follow awakening from the dust. The age supplies a common horizon. A subsequent end to disgrace would need further evidence.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.001 verdict 3, R.OT.DAN.12.2-3.AGE_LONG_REVERSAL, SRC.OT.DAN.12.2-3"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.001",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "dc07dedc33d389d14492f68a92ff521d9e3bede33cd1622f42560364edee5f83"
+    },
+    "text": "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Admissible\nThe penalty endures as a permanent loss of life\nLife may endure as lived and a sentence as executed. This gives lasting force to both outcomes with one sense of the adjective.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.001 verdict 4, R.GA.MATT25.46.CONDITIONAL_CESSATION, SRC.NT.MATT.25.41-46"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.001",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "3bea0d43d4c7a30cf132cec85d6552d38258c4667c453e6f4775b0284811c2c8"
+    },
+    "text": "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Admissible\nLife and experienced punishment both continue\nThe common modifier and the personal destinations support this construal if the condemned subsist to undergo the penalty.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.001 verdict 5, R.HIS.AUGUSTINE.SYMMETRIC_ENDLESS_PENALTY, SRC.HIS.AUGUSTINE.DECD.21"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Neither adjective supplies a verb of experiencing. The modified nouns supply the kind of thing that endures.",
+    "citation": "PHIL.FS.001 verdict 1, R.PHIL.FS001.R1, SRC.OT.DAN.12.2-3",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Identical inflection and parallel εἰς phrases give no signal for switching lexical senses between the two clauses.",
+    "citation": "PHIL.FS.001 verdict 2, R.PHIL.FS001.R2, SRC.NT.MATT.25.41-46",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον",
+      "senseId": "R.OT.DAN.12.2-3.AGE_LONG_REVERSAL"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The two outcomes follow awakening from the dust. The age supplies a common horizon. A subsequent end to disgrace would need further evidence.",
+    "citation": "PHIL.FS.001 verdict 3, R.OT.DAN.12.2-3.AGE_LONG_REVERSAL, SRC.OT.DAN.12.2-3",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον",
+      "senseId": "R.GA.MATT25.46.CONDITIONAL_CESSATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Life may endure as lived and a sentence as executed. This gives lasting force to both outcomes with one sense of the adjective.",
+    "citation": "PHIL.FS.001 verdict 4, R.GA.MATT25.46.CONDITIONAL_CESSATION, SRC.NT.MATT.25.41-46",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον",
+      "senseId": "R.HIS.AUGUSTINE.SYMMETRIC_ENDLESS_PENALTY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The common modifier and the personal destinations support this construal if the condemned subsist to undergo the penalty.",
+    "citation": "PHIL.FS.001 verdict 5, R.HIS.AUGUSTINE.SYMMETRIC_ENDLESS_PENALTY, SRC.HIS.AUGUSTINE.DECD.21",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Old Greek Dan 12:2 has life, reproach, and then dispersion and lasting shame. Theodotion distributes the awakened into two groups and joins reproach and lasting shame in the second. Both Greek forms place αἰώνιον with life and with shame. In City of God 21.23 Augustine argues from Matthew's repetition to equal duration. Verona XXVIII (26) witnesses books 11-16 of that work. Its surviving text does not extend to the argument in book 21."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "τότε"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Augustine of Hippo, City of God 21.23 (Defense of Endless Conscious Punishment)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. The adjective by itself gives endless activity to both groups",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Ruled Out\nThe adjective by itself gives endless activity to both groups\nNeither adjective supplies a verb of experiencing. The modified nouns supply the kind of thing that endures."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of The adjective by itself gives endless activity to both groups",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Ruled Out\nThe adjective by itself gives endless activity to both groups\nNeither adjective supplies a verb of experiencing. The modified nouns supply the kind of thing that endures."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. The second occurrence means forever and the first means temporarily solely by position",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Ruled Out\nThe second occurrence means forever and the first means temporarily solely by position\nIdentical inflection and parallel εἰς phrases give no signal for switching lexical senses between the two clauses."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of The second occurrence means forever and the first means temporarily solely by position",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Ruled Out\nThe second occurrence means forever and the first means temporarily solely by position\nIdentical inflection and parallel εἰς phrases give no signal for switching lexical senses between the two clauses."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. The coming age reverses the earthly fortunes of the awakened",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Admissible\nThe coming age reverses the earthly fortunes of the awakened\nThe two outcomes follow awakening from the dust. The age supplies a common horizon. A subsequent end to disgrace would need further evidence."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. The coming age reverses the earthly fortunes of the awakened",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Admissible\nThe coming age reverses the earthly fortunes of the awakened\nThe two outcomes follow awakening from the dust. The age supplies a common horizon. A subsequent end to disgrace would need further evidence."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. The penalty endures as a permanent loss of life",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Admissible\nThe penalty endures as a permanent loss of life\nLife may endure as lived and a sentence as executed. This gives lasting force to both outcomes with one sense of the adjective."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. The penalty endures as a permanent loss of life",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Admissible\nThe penalty endures as a permanent loss of life\nLife may endure as lived and a sentence as executed. This gives lasting force to both outcomes with one sense of the adjective."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Life and experienced punishment both continue",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Admissible\nLife and experienced punishment both continue\nThe common modifier and the personal destinations support this construal if the condemned subsist to undergo the penalty."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Life and experienced punishment both continue",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον\nLinguistically Admissible\nLife and experienced punishment both continue\nThe common modifier and the personal destinations support this construal if the condemned subsist to undergo the penalty."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.FS.001",
+    "hingeOrDomain": "Hinge 4, duration of life and punishment",
+    "title": "What endures in Daniel 12:2 and Matthew 25:46?",
+    "sourceIds": [
+     "SRC.OT.DAN.12.2-3",
+     "SRC.NT.MATT.25.41-46",
+     "SRC.HIS.AUGUSTINE.DECD.21"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "לְחַיֵּי עוֹלָם … לְדִרְאוֹן עוֹלָם / εἰς κόλασιν αἰώνιον … εἰς ζωὴν αἰώνιον",
+    "transliteration": "ləḥayyê ʿôlām … lədirʾôn ʿôlām / eis kolasin aiōnion … eis zōēn aiōnion",
+    "morphologicalAndSyntacticAnalysis": "In Dan 12:2 the noun עוֹלָם completes two construct expressions, life everlasting and lasting abhorrence. The latter can persist in those who look on (Isa 66:24). Exod 21:6 uses לְעֹלָם of a servant's lifelong service. Ps 90:2 applies the word to God's existence across all time. In Matt 25:46 the two-termination adjective αἰώνιος (aiōnios) agrees with each noun in the accusative feminine singular. Each εἰς phrase gives a destination. Mark 10:30 explicitly locates eternal life in the coming age. Belonging to that age and enduring there can coincide.",
+    "secondTempleAndManuscriptEvidence": "Old Greek Dan 12:2 has life, reproach, and then dispersion and lasting shame. Theodotion distributes the awakened into two groups and joins reproach and lasting shame in the second. Both Greek forms place αἰώνιον with life and with shame. In City of God 21.23 Augustine argues from Matthew's repetition to equal duration. Verona XXVIII (26) witnesses books 11-16 of that work. Its surviving text does not extend to the argument in book 21.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.FS001.R1",
+      "readingLabel": "The adjective by itself gives endless activity to both groups",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Neither adjective supplies a verb of experiencing. The modified nouns supply the kind of thing that endures."
+     },
+     {
+      "readingId": "R.PHIL.FS001.R2",
+      "readingLabel": "The second occurrence means forever and the first means temporarily solely by position",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Identical inflection and parallel εἰς phrases give no signal for switching lexical senses between the two clauses."
+     },
+     {
+      "readingId": "R.OT.DAN.12.2-3.AGE_LONG_REVERSAL",
+      "readingLabel": "The coming age reverses the earthly fortunes of the awakened",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The two outcomes follow awakening from the dust. The age supplies a common horizon. A subsequent end to disgrace would need further evidence."
+     },
+     {
+      "readingId": "R.GA.MATT25.46.CONDITIONAL_CESSATION",
+      "readingLabel": "The penalty endures as a permanent loss of life",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Life may endure as lived and a sentence as executed. This gives lasting force to both outcomes with one sense of the adjective."
+     },
+     {
+      "readingId": "R.HIS.AUGUSTINE.SYMMETRIC_ENDLESS_PENALTY",
+      "readingLabel": "Life and experienced punishment both continue",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The common modifier and the personal destinations support this construal if the condemned subsist to undergo the penalty."
+     }
+    ],
+    "frictionResolutionSummary": "Symmetry puts a burden on any proposal that judgment simply expires. The Augustinian model spells out what perpetual collection would require under its rules of justice and embodiment, including outstanding desert at each epoch. The adjective supplies no measure of desert.",
+    "formalWitnessTheorem": "DDF.Rivals.AugustinianReformedECT.ect_iff_desert_at_each_epoch",
+    "witnessModuleName": "DDF.Rivals.AugustinianReformedECT",
+    "witnessTypeSignature": "∀ {a : DDF.Rivals.AugustinianReformedECT.Account} {l : DDF.Rivals.AugustinianReformedECT.Life}, DDF.Rivals.AugustinianReformedECT.Justice a l → DDF.Rivals.AugustinianReformedECT.Embodiment l → Iff (DDF.Rivals.AugustinianReformedECT.ECT l) (And (Eq a.satisfied Bool.false) (And (Eq a.remissionAt instTopENat.top) (∀ (t : Nat), instLTENat.lt t.cast (a.assessed t))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.DAN.12.2-3",
+     "kind": "Scripture",
+     "title": "Daniel 12:2-3 (Awakening to life and contempt)",
+     "sourceDigest": "f29c387f55f53a02f228c75e339b6f817a4bef25e380a144913b4ff40dca5915",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Daniel 12:2. The Hebrew repeats אֵלֶּה after the single verb for waking to distinguish two groups. The life and contempt expressions both end in ʿôlām. Daniel 12:3 speaks of the wise shining.",
+       "stability": "The two outcomes and the repeated duration term are explicit. The experience of the disgraced is left undescribed."
+      }
+     ],
+     "blocks": "hbo/27-Dan.tlr|DAN 12:2-3",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.MATT.25.41-46",
+     "kind": "Scripture",
+     "title": "Matthew 25:41-46 (Punishment and life in the final verdict)",
+     "sourceDigest": "b5e9a01f20c1ce9d42593a8dc0aec1e945c6d128cfe186bc0ece53e488310d94",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Matthew 25:41 names fire prepared for the devil and his angels. Matthew 25:46 repeats the same adjective on both sides of the verdict.",
+       "stability": "The adjectival parallel is explicit."
+      },
+      {
+       "editionOrManuscript": "Vaticanus (B)",
+       "variantNote": "Both predicate destinations in Matthew 25:46 have the adjective αἰώνιον.",
+       "stability": "The repeated adjective has direct manuscript support."
+      },
+      {
+       "editionOrManuscript": "P45",
+       "variantNote": "The fragment at Matthew 25:46 preserves portions of the punishment and righteous clauses. Parts of the line are reconstructed.",
+       "stability": "Fragmentary support for the parallel verdict."
+      }
+     ],
+     "blocks": "grc/01-matthew.tlr|MAT 25:41-46",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.AUGUSTINE.DECD.21",
+     "kind": "Historical",
+     "title": "Augustine of Hippo, City of God 21.23 (Defense of Endless Conscious Punishment)",
+     "sourceDigest": "530524a5f93b15e1a32007004a07b57b4ecd72b547878f7f46f75c3e5f0698cd",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.FS001.R1",
+     "sourceId": "SRC.OT.DAN.12.2-3",
+     "label": "The adjective by itself gives endless activity to both groups",
+     "originalBasis": "Neither adjective supplies a verb of experiencing. The modified nouns supply the kind of thing that endures.",
+     "formalParameterTag": "philology.ruled_out.fs001.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.FS001.R2",
+     "sourceId": "SRC.NT.MATT.25.41-46",
+     "label": "The second occurrence means forever and the first means temporarily solely by position",
+     "originalBasis": "Identical inflection and parallel εἰς phrases give no signal for switching lexical senses between the two clauses.",
+     "formalParameterTag": "philology.ruled_out.fs001.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OT.DAN.12.2-3.AGE_LONG_REVERSAL",
+     "sourceId": "SRC.OT.DAN.12.2-3",
+     "label": "Resurrection reverses earthly fortunes for the coming age",
+     "originalBasis": "The dust-sleepers awaken and the wise shine after the distress of Daniel 12:1. Reading עוֹלָם as the horizon of the coming age gives both outcomes age-long weight and leaves any subsequent reversal of disgrace an open question.",
+     "formalParameterTag": "finality.resurrection.age_long_reversal",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MATT25.46.CONDITIONAL_CESSATION",
+     "sourceId": "SRC.NT.MATT.25.41-46",
+     "label": "The punishment is irreversible loss of life",
+     "originalBasis": "The verdict assigns life to the righteous and punishment to the others. On a conditional-immortality reading the adjective marks the permanence of a death sentence's effect, without requiring an endlessly experienced process.",
+     "formalParameterTag": "finality.judgment.conditional_cessation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HIS.AUGUSTINE.SYMMETRIC_ENDLESS_PENALTY",
+     "sourceId": "SRC.HIS.AUGUSTINE.DECD.21",
+     "label": "Classical Western symmetry argument for endless conscious punishment",
+     "originalBasis": "De Civitate Dei 21.23 insists that parallel occurrences of 'aeternum' ('aionios') in Matthew 25:46 require unending conscious punishment symmetric with unending blessedness.",
+     "formalParameterTag": "finality.endless_punishment.augustine_symmetry",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T05_AUGUSTINIAN_REFORMED_ECT",
+     "verdict": "mixed_with_formal_obstruction",
+     "sharedSources": [
+      "SRC.HIS.AUGUSTINE.DECD.21",
+      "SRC.NT.MATT.25.41-46"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "10d12ef6af093f4b4819a64776ff6717e51ae13cc34996edfe0585596c5ed97a"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of The adjective by itself gives endless activity to both groups",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "10d12ef6af093f4b4819a64776ff6717e51ae13cc34996edfe0585596c5ed97a"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of The second occurrence means forever and the first means temporarily solely by position",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "10d12ef6af093f4b4819a64776ff6717e51ae13cc34996edfe0585596c5ed97a"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. The coming age reverses the earthly fortunes of the awakened",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "10d12ef6af093f4b4819a64776ff6717e51ae13cc34996edfe0585596c5ed97a"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. The penalty endures as a permanent loss of life",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "10d12ef6af093f4b4819a64776ff6717e51ae13cc34996edfe0585596c5ed97a"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Life and experienced punishment both continue",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "10d12ef6af093f4b4819a64776ff6717e51ae13cc34996edfe0585596c5ed97a"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "10d12ef6af093f4b4819a64776ff6717e51ae13cc34996edfe0585596c5ed97a"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "10d12ef6af093f4b4819a64776ff6717e51ae13cc34996edfe0585596c5ed97a"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "10d12ef6af093f4b4819a64776ff6717e51ae13cc34996edfe0585596c5ed97a"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "10d12ef6af093f4b4819a64776ff6717e51ae13cc34996edfe0585596c5ed97a"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "10d12ef6af093f4b4819a64776ff6717e51ae13cc34996edfe0585596c5ed97a"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "10d12ef6af093f4b4819a64776ff6717e51ae13cc34996edfe0585596c5ed97a"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "10d12ef6af093f4b4819a64776ff6717e51ae13cc34996edfe0585596c5ed97a"
+  }
+ ]
+}

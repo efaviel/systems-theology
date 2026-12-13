@@ -1,0 +1,824 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.005",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.005",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "08b91ccedad0065f593a62b6e6e440b9bb93d2cae8b8df131a95c6c793f1ba38"
+    },
+    "text": "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι",
+    "status": "extant",
+    "editionRef": "PHIL.SC.005 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.005",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "e7a8c80c9f639b757dfa08626333c263fdc3d515a1bf7ee2aa3225f649be676e"
+    },
+    "text": "P46 is lacunose before Romans 5:17 and therefore does not witness Rom 3:21-26. Sinaiticus (א), Alexandrinus (A), Vaticanus (B), Ephraemi (C), and Claromontanus (D) all preserve this passage. At v. 22 NA28 prints εἰς πάντας τοὺς πιστεύοντας (א*, A, B, C), while א², D, and the Majority text expand to εἰς πάντας καὶ ἐπὶ πάντας τοὺς πιστεύοντας without altering universal believer scope. At v. 25 NA28 brackets [τῆς] before πίστεως (B, C*, D* include the article; א omits it; A omits διὰ πίστεως). In the LXX Pentateuch, ἱλαστήριον renders Hebrew כַּפֹּרֶת (‘mercy seat’ on the ark in Exod 25:17 and Lev 16:13-15, the place of blood-sprinkling purgation and divine meeting), while 4 Macc 17:22 uses the cognate adjective ἱλαστηρίου (with textual variation) in connection with the martyrs' faithful death on behalf of Israel.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.005 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 3:21",
+     "startToken": "45003021002",
+     "endToken": "45003021002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.PAUL.ROM.3.21-26, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "LEV 16:1",
+     "startToken": "030160010011",
+     "endToken": "030160010011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.LEV.16.1-34, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B1",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "LEV 17:11",
+     "startToken": "030170110011",
+     "endToken": "030170110011",
+     "sourceHash": "142e1d483ccd567b40b6a23bb50059e228847f64266c575303cb728c0fb582e0"
+    },
+    "text": "כִּי",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.LEV.16.1-34, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.ALEXANDRINUS",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "4eaf6031dc1bd2c3c10aa90ef71cf92d7389a55f1296811d911cf04e5e71f0b2"
+    },
+    "text": "Codex Alexandrinus, the longer ending of Mark",
+    "status": "extant",
+    "editionRef": "SRC.HISX.ALEXANDRINUS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.005",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "81235ce7278e7d8ad6327f6f8b56dd53e96ee51857a55626a6f9c17815904119"
+    },
+    "text": "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Ruled Out\nRomans 3:25 depicts an unwilling or hostile God appeased from outside by an independent third party\nIn ὃν προέθετο ὁ θεὸς ἱλαστήριον, ὁ θεός is the explicit active subject of the aorist middle verb προέθετο. God himself initiates and sets Christ forward in grace (v. 24) and righteousness (v. 26).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.005 verdict 1, R.PHIL.SC005.R1, SRC.NT.PAUL.ROM.3.21-26"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.005",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "9b2ad74b8971108a72859de07d15c53036547f9f7c7785a7a4b8580fc5c0108f"
+    },
+    "text": "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Ruled Out\nRomans 3:24 permits justification to be earned as compensation rather than received gratis\nThe adverb δωρεάν (‘freely, without payment’) paired with instrumental dative τῇ αὐτοῦ χάριτι explicitly excludes commercial compensation.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.005 verdict 2, R.PHIL.SC005.R2, SRC.NT.PAUL.ROM.3.21-26"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.005",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "65fba809cbcd7d2aa6395081c457395e929cd1d4ffa0d04371b4f056897aca9c"
+    },
+    "text": "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Admissible\nObjective genitive: God's righteousness comes through human faith directed toward Jesus Christ\nStandard Koine objective genitive following a verbal noun, harmonizing directly with τοὺς πιστεύοντας in v. 22 and τῷ πιστεύοντι in Rom 4:5.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.005 verdict 3, R.PAUL.ROM.3.21-26.FAITH_IN_CHRIST, SRC.NT.PAUL.ROM.3.21-26"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.005",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "fff30fcfbd822d5e8f397f4d47dbb35950d7b319ba17d365fba03508aba096a0"
+    },
+    "text": "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Admissible\nSubjective genitive: God's righteousness is manifested through Christ's own faithfulness\nParallels the unambiguous subjective genitive τὴν πίστιν τοῦ θεοῦ in Rom 3:3, distinguishes Christ's faithful obedience (cf. Rom 5:19) from the believers named by εἰς πάντας τοὺς πιστεύοντας, and aligns with v. 25's narrative focus on Christ's blood.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.005 verdict 4, R.PAUL.ROM.3.21-26.FIDELITY_OF_CHRIST, SRC.NT.PAUL.ROM.3.21-26"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.005",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "76758268fe941e3f776f5472e362f085602769381e952b5fadd05619a12113e0"
+    },
+    "text": "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Constrained\nThe single noun ἱλαστήριον lexically settles the dispute between pure expiation and pure propitiation\nLXX Lev 16 anchors ἱλαστήριον in the mercy seat of purgation and covenant meeting, while Rom 1:18-3:20 frames divine ὀργή in the preceding indictment. Restricting the noun exclusively to either pole adds a systematic premise beyond the lexical form.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.005 verdict 5, PHIL.SC.005.local.5, SRC.NT.PAUL.ROM.3.21-26, SRC.OT.TH.LEV.16.1-34, SRC.HIS.SINAITICUS.VATICANUS, SRC.HISX.ALEXANDRINUS"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. In ὃν προέθετο ὁ θεὸς ἱλαστήριον, ὁ θεός is the explicit active subject of the aorist middle verb προέθετο. God himself initiates and sets Christ forward in grace (v. 24) and righteousness (v. 26).",
+    "citation": "PHIL.SC.005 verdict 1, R.PHIL.SC005.R1, SRC.NT.PAUL.ROM.3.21-26",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The adverb δωρεάν (‘freely, without payment’) paired with instrumental dative τῇ αὐτοῦ χάριτι explicitly excludes commercial compensation.",
+    "citation": "PHIL.SC.005 verdict 2, R.PHIL.SC005.R2, SRC.NT.PAUL.ROM.3.21-26",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι",
+      "senseId": "R.PAUL.ROM.3.21-26.FAITH_IN_CHRIST"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Standard Koine objective genitive following a verbal noun, harmonizing directly with τοὺς πιστεύοντας in v. 22 and τῷ πιστεύοντι in Rom 4:5.",
+    "citation": "PHIL.SC.005 verdict 3, R.PAUL.ROM.3.21-26.FAITH_IN_CHRIST, SRC.NT.PAUL.ROM.3.21-26",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι",
+      "senseId": "R.PAUL.ROM.3.21-26.FIDELITY_OF_CHRIST"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Parallels the unambiguous subjective genitive τὴν πίστιν τοῦ θεοῦ in Rom 3:3, distinguishes Christ's faithful obedience (cf. Rom 5:19) from the believers named by εἰς πάντας τοὺς πιστεύοντας, and aligns with v. 25's narrative focus on Christ's blood.",
+    "citation": "PHIL.SC.005 verdict 4, R.PAUL.ROM.3.21-26.FIDELITY_OF_CHRIST, SRC.NT.PAUL.ROM.3.21-26",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. LXX Lev 16 anchors ἱλαστήριον in the mercy seat of purgation and covenant meeting, while Rom 1:18-3:20 frames divine ὀργή in the preceding indictment. Restricting the noun exclusively to either pole adds a systematic premise beyond the lexical form.",
+    "citation": "PHIL.SC.005 verdict 5, PHIL.SC.005.local.5, SRC.NT.PAUL.ROM.3.21-26, SRC.OT.TH.LEV.16.1-34, SRC.HIS.SINAITICUS.VATICANUS, SRC.HISX.ALEXANDRINUS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι",
+      "senseId": "PHIL.SC.005.local.5"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "LXX Lev 16 anchors ἱλαστήριον in the mercy seat of purgation and covenant meeting, while Rom 1:18-3:20 frames divine ὀργή in the preceding indictment. Restricting the noun exclusively to either pole adds a systematic premise beyond the lexical form.",
+    "citation": "PHIL.SC.005 verdict 5, PHIL.SC.005.local.5, SRC.NT.PAUL.ROM.3.21-26, SRC.OT.TH.LEV.16.1-34, SRC.HIS.SINAITICUS.VATICANUS, SRC.HISX.ALEXANDRINUS",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "P46 is lacunose before Romans 5:17 and therefore does not witness Rom 3:21-26. Sinaiticus (א), Alexandrinus (A), Vaticanus (B), Ephraemi (C), and Claromontanus (D) all preserve this passage. At v. 22 NA28 prints εἰς πάντας τοὺς πιστεύοντας (א*, A, B, C), while א², D, and the Majority text expand to εἰς πάντας καὶ ἐπὶ πάντας τοὺς πιστεύοντας without altering universal believer scope. At v. 25 NA28 brackets [τῆς] before πίστεως (B, C*, D* include the article; א omits it; A omits διὰ πίστεως). In the LXX Pentateuch, ἱλαστήριον renders Hebrew כַּפֹּרֶת (‘mercy seat’ on the ark in Exod 25:17 and Lev 16:13-15, the place of blood-sprinkling purgation and divine meeting), while 4 Macc 17:22 uses the cognate adjective ἱλαστηρίου (with textual variation) in connection with the martyrs' faithful death on behalf of Israel."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S1B1",
+      "status": "extant",
+      "contains": [
+       "כִּי"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Codex Alexandrinus, the longer ending of Mark"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Romans 3:25 depicts an unwilling or hostile God appeased from outside by an independent third party",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Ruled Out\nRomans 3:25 depicts an unwilling or hostile God appeased from outside by an independent third party\nIn ὃν προέθετο ὁ θεὸς ἱλαστήριον, ὁ θεός is the explicit active subject of the aorist middle verb προέθετο. God himself initiates and sets Christ forward in grace (v. 24) and righteousness (v. 26)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Romans 3:25 depicts an unwilling or hostile God appeased from outside by an independent third party",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Ruled Out\nRomans 3:25 depicts an unwilling or hostile God appeased from outside by an independent third party\nIn ὃν προέθετο ὁ θεὸς ἱλαστήριον, ὁ θεός is the explicit active subject of the aorist middle verb προέθετο. God himself initiates and sets Christ forward in grace (v. 24) and righteousness (v. 26)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. Romans 3:24 permits justification to be earned as compensation rather than received gratis",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Ruled Out\nRomans 3:24 permits justification to be earned as compensation rather than received gratis\nThe adverb δωρεάν (‘freely, without payment’) paired with instrumental dative τῇ αὐτοῦ χάριτι explicitly excludes commercial compensation."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of Romans 3:24 permits justification to be earned as compensation rather than received gratis",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Ruled Out\nRomans 3:24 permits justification to be earned as compensation rather than received gratis\nThe adverb δωρεάν (‘freely, without payment’) paired with instrumental dative τῇ αὐτοῦ χάριτι explicitly excludes commercial compensation."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Objective genitive: God's righteousness comes through human faith directed toward Jesus Christ",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Admissible\nObjective genitive: God's righteousness comes through human faith directed toward Jesus Christ\nStandard Koine objective genitive following a verbal noun, harmonizing directly with τοὺς πιστεύοντας in v. 22 and τῷ πιστεύοντι in Rom 4:5."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Objective genitive: God's righteousness comes through human faith directed toward Jesus Christ",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Admissible\nObjective genitive: God's righteousness comes through human faith directed toward Jesus Christ\nStandard Koine objective genitive following a verbal noun, harmonizing directly with τοὺς πιστεύοντας in v. 22 and τῷ πιστεύοντι in Rom 4:5."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Subjective genitive: God's righteousness is manifested through Christ's own faithfulness",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Admissible\nSubjective genitive: God's righteousness is manifested through Christ's own faithfulness\nParallels the unambiguous subjective genitive τὴν πίστιν τοῦ θεοῦ in Rom 3:3, distinguishes Christ's faithful obedience (cf. Rom 5:19) from the believers named by εἰς πάντας τοὺς πιστεύοντας, and aligns with v. 25's narrative focus on Christ's blood."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Subjective genitive: God's righteousness is manifested through Christ's own faithfulness",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Admissible\nSubjective genitive: God's righteousness is manifested through Christ's own faithfulness\nParallels the unambiguous subjective genitive τὴν πίστιν τοῦ θεοῦ in Rom 3:3, distinguishes Christ's faithful obedience (cf. Rom 5:19) from the believers named by εἰς πάντας τοὺς πιστεύοντας, and aligns with v. 25's narrative focus on Christ's blood."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. The single noun ἱλαστήριον lexically settles the dispute between pure expiation and pure propitiation",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Constrained\nThe single noun ἱλαστήριον lexically settles the dispute between pure expiation and pure propitiation\nLXX Lev 16 anchors ἱλαστήριον in the mercy seat of purgation and covenant meeting, while Rom 1:18-3:20 frames divine ὀργή in the preceding indictment. Restricting the noun exclusively to either pole adds a systematic premise beyond the lexical form."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. The single noun ἱλαστήριον lexically settles the dispute between pure expiation and pure propitiation",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι\nLinguistically Constrained\nThe single noun ἱλαστήριον lexically settles the dispute between pure expiation and pure propitiation\nLXX Lev 16 anchors ἱλαστήριον in the mercy seat of purgation and covenant meeting, while Rom 1:18-3:20 frames divine ὀργή in the preceding indictment. Restricting the noun exclusively to either pole adds a systematic premise beyond the lexical form."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.005",
+    "hingeOrDomain": "Divine initiative in atonement, pistis Christou, and righteousness of God",
+    "title": "Romans 3:21-26: hilastērion, objective versus subjective pistis Christou, and dikaiosynē theou",
+    "sourceIds": [
+     "SRC.NT.PAUL.ROM.3.21-26",
+     "SRC.OT.TH.LEV.16.1-34",
+     "SRC.HIS.SINAITICUS.VATICANUS",
+     "SRC.HISX.ALEXANDRINUS"
+    ],
+    "language": "Greek",
+    "originalPhrase": "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ εἰς πάντας τοὺς πιστεύοντας … ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι",
+    "transliteration": "dikaiosynē de theou dia pisteōs Iēsou Christou eis pantas tous pisteuontas … hon proetheto ho theos hilastērion dia [tēs] pisteōs en tōi autou haimati",
+    "morphologicalAndSyntacticAnalysis": "Three Greek constructions organize Rom 3:21-26. First, δικαιοσύνη θεοῦ (vv. 21, 22, 25, 26) admits both a subjective genitive (God's own covenant-keeping righteousness, explicitly echoed in v. 26 εἰς τὸ εἶναι αὐτὸν δίκαιον καὶ δικαιοῦντα) and a genitive of source (righteous status bestowed by God, cf. Phil 3:9). Second, διὰ πίστεως Ἰησοῦ Χριστοῦ (v. 22; compare ἐκ πίστεως Ἰησοῦ in v. 26) leaves the genitive relation grammatically open: as an objective genitive (‘through faith in Jesus Christ’) it links directly to τοὺς πιστεύοντας; as a subjective genitive (‘through the faithfulness of Jesus Christ’) it avoids redundancy with εἰς πάντας τοὺς πιστεύοντας and parallels the clear subjective genitive τὴν πίστιν τοῦ θεοῦ (‘the faithfulness of God’) in Rom 3:3. Third, in v. 25 ὃν προέθετο ὁ θεὸς ἱλαστήριον uses the aorist middle indicative προέθετο (‘put forward publicly / purposed beforehand’) with ὁ θεός as explicit active subject, making God the initiator of the atoning provision rather than a reluctant party appeased from outside. In v. 24 δικαιούμενοι δωρεὰν τῇ αὐτοῦ χάριτι joins the present passive participle with δωρεάν (‘freely, without charge’).",
+    "secondTempleAndManuscriptEvidence": "P46 is lacunose before Romans 5:17 and therefore does not witness Rom 3:21-26. Sinaiticus (א), Alexandrinus (A), Vaticanus (B), Ephraemi (C), and Claromontanus (D) all preserve this passage. At v. 22 NA28 prints εἰς πάντας τοὺς πιστεύοντας (א*, A, B, C), while א², D, and the Majority text expand to εἰς πάντας καὶ ἐπὶ πάντας τοὺς πιστεύοντας without altering universal believer scope. At v. 25 NA28 brackets [τῆς] before πίστεως (B, C*, D* include the article; א omits it; A omits διὰ πίστεως). In the LXX Pentateuch, ἱλαστήριον renders Hebrew כַּפֹּרֶת (‘mercy seat’ on the ark in Exod 25:17 and Lev 16:13-15, the place of blood-sprinkling purgation and divine meeting), while 4 Macc 17:22 uses the cognate adjective ἱλαστηρίου (with textual variation) in connection with the martyrs' faithful death on behalf of Israel.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.SC005.R1",
+      "readingLabel": "Romans 3:25 depicts an unwilling or hostile God appeased from outside by an independent third party",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "In ὃν προέθετο ὁ θεὸς ἱλαστήριον, ὁ θεός is the explicit active subject of the aorist middle verb προέθετο. God himself initiates and sets Christ forward in grace (v. 24) and righteousness (v. 26)."
+     },
+     {
+      "readingId": "R.PHIL.SC005.R2",
+      "readingLabel": "Romans 3:24 permits justification to be earned as compensation rather than received gratis",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The adverb δωρεάν (‘freely, without payment’) paired with instrumental dative τῇ αὐτοῦ χάριτι explicitly excludes commercial compensation."
+     },
+     {
+      "readingId": "R.PAUL.ROM.3.21-26.FAITH_IN_CHRIST",
+      "readingLabel": "Objective genitive: God's righteousness comes through human faith directed toward Jesus Christ",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Standard Koine objective genitive following a verbal noun, harmonizing directly with τοὺς πιστεύοντας in v. 22 and τῷ πιστεύοντι in Rom 4:5."
+     },
+     {
+      "readingId": "R.PAUL.ROM.3.21-26.FIDELITY_OF_CHRIST",
+      "readingLabel": "Subjective genitive: God's righteousness is manifested through Christ's own faithfulness",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Parallels the unambiguous subjective genitive τὴν πίστιν τοῦ θεοῦ in Rom 3:3, distinguishes Christ's faithful obedience (cf. Rom 5:19) from the believers named by εἰς πάντας τοὺς πιστεύοντας, and aligns with v. 25's narrative focus on Christ's blood."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "The single noun ἱλαστήριον lexically settles the dispute between pure expiation and pure propitiation",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "LXX Lev 16 anchors ἱλαστήριον in the mercy seat of purgation and covenant meeting, while Rom 1:18-3:20 frames divine ὀργή in the preceding indictment. Restricting the noun exclusively to either pole adds a systematic premise beyond the lexical form."
+     }
+    ],
+    "frictionResolutionSummary": "Romans 3:21-26 establishes divine initiative (προέθετο ὁ θεός), costless grace (δωρεάν), and demonstrated justice while leaving both genitive construals of πίστις Χριστοῦ open. The formal atonement witness shows that full remission and third-party satisfaction can each settle the same adjudicated guilt assessment via distinct ledger entries while leaving covenant fracture requiring its own repair.",
+    "formalWitnessTheorem": "DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.pardon_and_satisfaction",
+    "witnessModuleName": "DDF.Theology.AtonementModelsComparativeTaxonomy",
+    "witnessTypeSignature": "Exists fun p ↦ And (DDF.Theology.AtonementModelsComparativeTaxonomy.Addresses p DDF.Theology.AtonementModelsComparativeTaxonomy.Wound.guilt) (And (Eq ((p DDF.Theology.AtonementModelsComparativeTaxonomy.Wound.guilt).posted DDF.CorruptionAndFormation.RedemptionHealingAndConsummation.Participant.steward) ((instOfNatNat 0).ofNat 0)) (And (Eq (p DDF.Theology.AtonementModelsComparativeTaxonomy.Wound.guilt).remitted DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.dossier.charge) (And (Eq ((DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.remedies DDF.Theology.AtonementModelsComparativeTaxonomy.Wound.guilt).posted DDF.CorruptionAndFormation.RedemptionHealingAndConsummation.Participant.steward) DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.dossier.charge) (And (Eq (DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.remedies DDF.Theology.AtonementModelsComparativeTaxonomy.Wound.guilt).remitted ((instOfNatNat 0).ofNat 0)) (And (DDF.Theology.AtonementModelsComparativeTaxonomy.Documents p DDF.Theology.AtonementModelsComparativeTaxonomy.Wound.covenantFracture) (DDF.Theology.AtonementModelsComparativeTaxonomy.Documents (DDF.Theology.AtonementModelsComparativeTaxonomy.course DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.remedies DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.injured (List.cons DDF.Theology.AtonementModelsComparativeTaxonomy.Wound.guilt List.nil)) DDF.Theology.AtonementModelsComparativeTaxonomy.Wound.covenantFracture))))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.PAUL.ROM.3.21-26",
+     "kind": "Scripture",
+     "title": "God's righteousness and the genitive of faith",
+     "sourceDigest": "1be949260649537772385a28953fdb68bab40297736474b1e6db6e1719d4c640",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Quoted from 3:22, 3:24. The genitives in v. 22 leave the relation between Christ and faith open. The following substantival participle expressly identifies the believers.",
+       "stability": "NA28 main text"
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 3:21-26",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.TH.LEV.16.1-34",
+     "kind": "Scripture",
+     "title": "Annual purgation and the gift of blood at the altar",
+     "sourceDigest": "0d241ab0fc6470090250fff482f2e6d4cbc62366ea92b400d0f89e8fd44eb905",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Primary locus: Leviticus 17:11. The Hebrew excerpts follow Leviticus 16:30, Leviticus 17:11. Both clauses use Piel forms of kpr. The annual rite also names cleansing, sanctuary rites and the dispatch of the live goat.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      }
+     ],
+     "blocks": "hbo/03-Lev.tlr|LEV 16:1-34;hbo/03-Lev.tlr|LEV 17:11",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.ALEXANDRINUS",
+     "kind": "Historical",
+     "title": "Codex Alexandrinus, the longer ending of Mark",
+     "sourceDigest": "9e227244beaca7d2fd8bd2fa5b6087e8111d7ce37bf958254b6c84f2fdc87060",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.SC005.R1",
+     "sourceId": "SRC.NT.PAUL.ROM.3.21-26",
+     "label": "Romans 3:25 depicts an unwilling or hostile God appeased from outside by an independent third party",
+     "originalBasis": "In ὃν προέθετο ὁ θεὸς ἱλαστήριον, ὁ θεός is the explicit active subject of the aorist middle verb προέθετο. God himself initiates and sets Christ forward in grace (v. 24) and righteousness (v. 26).",
+     "formalParameterTag": "philology.ruled_out.sc005.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.SC005.R2",
+     "sourceId": "SRC.NT.PAUL.ROM.3.21-26",
+     "label": "Romans 3:24 permits justification to be earned as compensation rather than received gratis",
+     "originalBasis": "The adverb δωρεάν (‘freely, without payment’) paired with instrumental dative τῇ αὐτοῦ χάριτι explicitly excludes commercial compensation.",
+     "formalParameterTag": "philology.ruled_out.sc005.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PAUL.ROM.3.21-26.FAITH_IN_CHRIST",
+     "sourceId": "SRC.NT.PAUL.ROM.3.21-26",
+     "label": "Faith directed toward Christ",
+     "originalBasis": "Reading Ἰησοῦ Χριστοῦ as the object of πίστεως connects the phrase to the people who believe in the next clause. The free justification of v. 24 grounds their standing.",
+     "formalParameterTag": "justification.faith.objective_genitive",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PAUL.ROM.3.21-26.FIDELITY_OF_CHRIST",
+     "sourceId": "SRC.NT.PAUL.ROM.3.21-26",
+     "label": "Christ's own fidelity",
+     "originalBasis": "Taking Christ as the subject of the fidelity distinguishes his saving obedience from the believing recipients in v. 22. His death in v. 25 supplies the narrative setting.",
+     "formalParameterTag": "justification.faith.subjective_genitive",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b3128e5a0e56ba4fab342c5e80f20a3ac943a7e19b6df4fd27aa5127820a4f58"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Romans 3:25 depicts an unwilling or hostile God appeased from outside by an independent third party",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b3128e5a0e56ba4fab342c5e80f20a3ac943a7e19b6df4fd27aa5127820a4f58"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of Romans 3:24 permits justification to be earned as compensation rather than received gratis",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b3128e5a0e56ba4fab342c5e80f20a3ac943a7e19b6df4fd27aa5127820a4f58"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Objective genitive: God's righteousness comes through human faith directed toward Jesus Christ",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b3128e5a0e56ba4fab342c5e80f20a3ac943a7e19b6df4fd27aa5127820a4f58"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Subjective genitive: God's righteousness is manifested through Christ's own faithfulness",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b3128e5a0e56ba4fab342c5e80f20a3ac943a7e19b6df4fd27aa5127820a4f58"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. The single noun ἱλαστήριον lexically settles the dispute between pure expiation and pure propitiation",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b3128e5a0e56ba4fab342c5e80f20a3ac943a7e19b6df4fd27aa5127820a4f58"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b3128e5a0e56ba4fab342c5e80f20a3ac943a7e19b6df4fd27aa5127820a4f58"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b3128e5a0e56ba4fab342c5e80f20a3ac943a7e19b6df4fd27aa5127820a4f58"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b3128e5a0e56ba4fab342c5e80f20a3ac943a7e19b6df4fd27aa5127820a4f58"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b3128e5a0e56ba4fab342c5e80f20a3ac943a7e19b6df4fd27aa5127820a4f58"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b3128e5a0e56ba4fab342c5e80f20a3ac943a7e19b6df4fd27aa5127820a4f58"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b3128e5a0e56ba4fab342c5e80f20a3ac943a7e19b6df4fd27aa5127820a4f58"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b3128e5a0e56ba4fab342c5e80f20a3ac943a7e19b6df4fd27aa5127820a4f58"
+  }
+ ]
+}

@@ -1,0 +1,531 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.PLW.015",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.015",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "f5b7a4c2feded6058ff047eee029e080350fb7aa087180d67875f833d9c6d176"
+    },
+    "text": "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.015 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.015",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "d7aa16c0231722b481c97d79be5f7c3c378771ee190f28986cc795822504b73d"
+    },
+    "text": "Codex Sinaiticus (01 / א, British Library Add. MS 43725 et al.) and Codex Vaticanus (03 / B, Vat. gr. 1209) are fourth-century parchment majuscule pandects (c. 325-360 CE) in continuous scriptio continua; both independently conclude the Gospel of Mark at 16:8 (with Vaticanus leaving a vacant column) and omit John 7:53-8:11. Codex Alexandrinus (02 / A, British Library Royal MS 1 D VIII, fifth century CE) copies Mark 16:8 directly into verses 9-20, documenting the longer ending's circulation in a major Greek codex by the fifth century. Codex Bezae Cantabrigiensis (GA 05 and Old Latin d / VL 5, Cambridge University Library Nn.2.41, late fourth to fifth century CE) places Greek and Latin columns on facing pages; because both sides transmit the same Western Sabbath-worker addition within one bilingual manuscript, they reflect a single physically coupled local text rather than two independent witnesses.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.015 documentary assessment"
+   },
+   {
+    "id": "S0",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S0",
+     "endToken": "S0",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.ALEXANDRINUS",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "4eaf6031dc1bd2c3c10aa90ef71cf92d7389a55f1296811d911cf04e5e71f0b2"
+    },
+    "text": "Codex Alexandrinus, the longer ending of Mark",
+    "status": "extant",
+    "editionRef": "SRC.HISX.ALEXANDRINUS registered title"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.BEZAE",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "9311a7e231024f0d5c75b876fc97abf919801fd994e2913949fc06463561155d"
+    },
+    "text": "Codex Bezae, the Sabbath worker",
+    "status": "extant",
+    "editionRef": "SRC.HISX.BEZAE registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.015",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "0f4382a3110f24ce1b702878cf5b874dd153b513b4fb2522b597c5c2881e3c23"
+    },
+    "text": "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es\nLinguistically Admissible\nStemmatic detectability of later scribal expansions\nBoth fourth-century Alexandrian pandects terminate Mark at 16:8 and omit John 7:53-8:11, providing direct manuscript evidence that major textual expansions produce recoverable clade-level divergence patterns across early witnesses.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.015 verdict 1, R.HIS.SINAITICUS_VAT.EXPANSION_DETECTABILITY, SRC.HIS.SINAITICUS.VATICANUS"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.015",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "a5f9d8df1dc04c961f071540d573abf660055da6f01fe8b20fc279ee8b6590ca"
+    },
+    "text": "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es\nLinguistically Admissible\nThe longer ending of Mark was copied with the Gospel\nCodex Alexandrinus runs continuously from Mark 16:8 into 16:9-20, directly dating the longer ending's presence in this Greek witness by the fifth century while leaving its relation to the earliest text to comparative collation.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.015 verdict 2, R.HISX.ALEXANDRINUS.LONG_ENDING, SRC.HISX.ALEXANDRINUS"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.015",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "89d30c6fd655322ae0895ee8b899c37d095e614cd82e558cefef3a6a129879c2"
+    },
+    "text": "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es\nLinguistically Admissible\nThe two languages attest one local form of Luke\nThe Greek and Old Latin Sabbath saying stand on facing pages of Codex Bezae, so their physical and textual coupling precludes treating the two columns as independent witnesses to separate lines of transmission.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.015 verdict 3, R.HISX.BEZAE.BILINGUAL_VARIANT, SRC.HISX.BEZAE"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es",
+      "senseId": "R.HIS.SINAITICUS_VAT.EXPANSION_DETECTABILITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Both fourth-century Alexandrian pandects terminate Mark at 16:8 and omit John 7:53-8:11, providing direct manuscript evidence that major textual expansions produce recoverable clade-level divergence patterns across early witnesses.",
+    "citation": "PHIL.PLW.015 verdict 1, R.HIS.SINAITICUS_VAT.EXPANSION_DETECTABILITY, SRC.HIS.SINAITICUS.VATICANUS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es",
+      "senseId": "R.HISX.ALEXANDRINUS.LONG_ENDING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Codex Alexandrinus runs continuously from Mark 16:8 into 16:9-20, directly dating the longer ending's presence in this Greek witness by the fifth century while leaving its relation to the earliest text to comparative collation.",
+    "citation": "PHIL.PLW.015 verdict 2, R.HISX.ALEXANDRINUS.LONG_ENDING, SRC.HISX.ALEXANDRINUS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es",
+      "senseId": "R.HISX.BEZAE.BILINGUAL_VARIANT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The Greek and Old Latin Sabbath saying stand on facing pages of Codex Bezae, so their physical and textual coupling precludes treating the two columns as independent witnesses to separate lines of transmission.",
+    "citation": "PHIL.PLW.015 verdict 3, R.HISX.BEZAE.BILINGUAL_VARIANT, SRC.HISX.BEZAE",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / א, British Library Add. MS 43725 et al.) and Codex Vaticanus (03 / B, Vat. gr. 1209) are fourth-century parchment majuscule pandects (c. 325-360 CE) in continuous scriptio continua; both independently conclude the Gospel of Mark at 16:8 (with Vaticanus leaving a vacant column) and omit John 7:53-8:11. Codex Alexandrinus (02 / A, British Library Royal MS 1 D VIII, fifth century CE) copies Mark 16:8 directly into verses 9-20, documenting the longer ending's circulation in a major Greek codex by the fifth century. Codex Bezae Cantabrigiensis (GA 05 and Old Latin d / VL 5, Cambridge University Library Nn.2.41, late fourth to fifth century CE) places Greek and Latin columns on facing pages; because both sides transmit the same Western Sabbath-worker addition within one bilingual manuscript, they reflect a single physically coupled local text rather than two independent witnesses."
+      ]
+     },
+     {
+      "site": "S0",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Codex Alexandrinus, the longer ending of Mark"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Codex Bezae, the Sabbath worker"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Stemmatic detectability of later scribal expansions",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es\nLinguistically Admissible\nStemmatic detectability of later scribal expansions\nBoth fourth-century Alexandrian pandects terminate Mark at 16:8 and omit John 7:53-8:11, providing direct manuscript evidence that major textual expansions produce recoverable clade-level divergence patterns across early witnesses."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Stemmatic detectability of later scribal expansions",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es\nLinguistically Admissible\nStemmatic detectability of later scribal expansions\nBoth fourth-century Alexandrian pandects terminate Mark at 16:8 and omit John 7:53-8:11, providing direct manuscript evidence that major textual expansions produce recoverable clade-level divergence patterns across early witnesses."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. The longer ending of Mark was copied with the Gospel",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es\nLinguistically Admissible\nThe longer ending of Mark was copied with the Gospel\nCodex Alexandrinus runs continuously from Mark 16:8 into 16:9-20, directly dating the longer ending's presence in this Greek witness by the fifth century while leaving its relation to the earliest text to comparative collation."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. The longer ending of Mark was copied with the Gospel",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es\nLinguistically Admissible\nThe longer ending of Mark was copied with the Gospel\nCodex Alexandrinus runs continuously from Mark 16:8 into 16:9-20, directly dating the longer ending's presence in this Greek witness by the fifth century while leaving its relation to the earliest text to comparative collation."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. The two languages attest one local form of Luke",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es\nLinguistically Admissible\nThe two languages attest one local form of Luke\nThe Greek and Old Latin Sabbath saying stand on facing pages of Codex Bezae, so their physical and textual coupling precludes treating the two columns as independent witnesses to separate lines of transmission."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. The two languages attest one local form of Luke",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es\nLinguistically Admissible\nThe two languages attest one local form of Luke\nThe Greek and Old Latin Sabbath saying stand on facing pages of Codex Bezae, so their physical and textual coupling precludes treating the two columns as independent witnesses to separate lines of transmission."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.PLW.015",
+    "hingeOrDomain": "New Testament Textual Criticism, Stemmatic Divergence, and Bilingual Witness Dependence",
+    "title": "Codices Sinaiticus, Vaticanus, Alexandrinus, and Bezae: Endings of Mark and Bilingual Variants",
+    "sourceIds": [
+     "SRC.HIS.SINAITICUS.VATICANUS",
+     "SRC.HISX.ALEXANDRINUS",
+     "SRC.HISX.BEZAE"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ἐξελθοῦσαι ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις· καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ. | ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου | εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ | si quidem scis quod facis beatus es",
+    "transliteration": "exelthousai ephygon apo tou mnemeiou, eichen gar autas tromos kai ekstasis; kai oudeni ouden eipan; ephobounto gar. | anastas de prōi prōtē sabbatou | ei men oidas ti poieis, makarios ei | si quidem scis quod facis beatus es",
+    "morphologicalAndSyntacticAnalysis": "Mark 16:8 closes with imperfect middle ἐφοβοῦντο followed by postpositive causal particle γάρ, an unusual though grammatically attested clause-final position in Greek prose. In Codex Alexandrinus (Mark 16:9), the narrative continues with the masculine singular aorist participle ἀναστάς ('having risen') without naming Jesus as subject even though the women were the grammatical subject of 16:8, and substitutes πρώτῃ σαββάτου for Mark 16:2's μιᾷ τῶν σαββάτων. In Codex Bezae after Luke 6:4, the Greek first-class conditional εἰ μὲν οἶδας τί ποιεῖς, μακάριος εἶ ('if indeed you know what you are doing, blessed are you') is mirrored word-for-word on the facing Old Latin page (si quidem scis quod facis beatus es), with regularized accents, punctuation, and word divisions added in modern transcription.",
+    "secondTempleAndManuscriptEvidence": "Codex Sinaiticus (01 / א, British Library Add. MS 43725 et al.) and Codex Vaticanus (03 / B, Vat. gr. 1209) are fourth-century parchment majuscule pandects (c. 325-360 CE) in continuous scriptio continua; both independently conclude the Gospel of Mark at 16:8 (with Vaticanus leaving a vacant column) and omit John 7:53-8:11. Codex Alexandrinus (02 / A, British Library Royal MS 1 D VIII, fifth century CE) copies Mark 16:8 directly into verses 9-20, documenting the longer ending's circulation in a major Greek codex by the fifth century. Codex Bezae Cantabrigiensis (GA 05 and Old Latin d / VL 5, Cambridge University Library Nn.2.41, late fourth to fifth century CE) places Greek and Latin columns on facing pages; because both sides transmit the same Western Sabbath-worker addition within one bilingual manuscript, they reflect a single physically coupled local text rather than two independent witnesses.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.HIS.SINAITICUS_VAT.EXPANSION_DETECTABILITY",
+      "readingLabel": "Stemmatic detectability of later scribal expansions",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Both fourth-century Alexandrian pandects terminate Mark at 16:8 and omit John 7:53-8:11, providing direct manuscript evidence that major textual expansions produce recoverable clade-level divergence patterns across early witnesses."
+     },
+     {
+      "readingId": "R.HISX.ALEXANDRINUS.LONG_ENDING",
+      "readingLabel": "The longer ending of Mark was copied with the Gospel",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Codex Alexandrinus runs continuously from Mark 16:8 into 16:9-20, directly dating the longer ending's presence in this Greek witness by the fifth century while leaving its relation to the earliest text to comparative collation."
+     },
+     {
+      "readingId": "R.HISX.BEZAE.BILINGUAL_VARIANT",
+      "readingLabel": "The two languages attest one local form of Luke",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The Greek and Old Latin Sabbath saying stand on facing pages of Codex Bezae, so their physical and textual coupling precludes treating the two columns as independent witnesses to separate lines of transmission."
+     }
+    ],
+    "frictionResolutionSummary": "Comparing fourth- and fifth-century pandects against bilingual Western witnesses illustrates both how major expansions remain detectable across clades and why physically linked columns cannot multiply witness counts. The formal witness theorem proves that crossing innovations in a mixed copying table exclude any single pure tree stemma.",
+    "formalWitnessTheorem": "DDF.History.CanonFormationAndTextualTransmission.MixedCopy.mixed_table_excludes_stemma",
+    "witnessModuleName": "DDF.History.CanonFormationAndTextualTransmission",
+    "witnessTypeSignature": "∀ {W : Type u_4} {G : DDF.Foundations.CausalGraphsAndProvenance.RankedDAG W} (T : DDF.History.CanonFormationAndTextualTransmission.Stemma G) (tip : Fin ((instOfNatNat 3).ofNat 3) → W) (E : Bool → DDF.History.CanonFormationAndTextualTransmission.ConjunctiveError G), Ne (DDF.History.CanonFormationAndTextualTransmission.collation tip E) (DDF.History.CanonFormationAndTextualTransmission.collation DDF.History.CanonFormationAndTextualTransmission.MixedCopy.Node.copy (DDF.History.CanonFormationAndTextualTransmission.MixedCopy.error Finset.univ))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.ALEXANDRINUS",
+     "kind": "Historical",
+     "title": "Codex Alexandrinus, the longer ending of Mark",
+     "sourceDigest": "9e227244beaca7d2fd8bd2fa5b6087e8111d7ce37bf958254b6c84f2fdc87060",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.BEZAE",
+     "kind": "Historical",
+     "title": "Codex Bezae, the Sabbath worker",
+     "sourceDigest": "297847731a8616581d312a3e980701f0d7f2c6022bfda51de17c90c6619b70b1",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.HIS.SINAITICUS_VAT.EXPANSION_DETECTABILITY",
+     "sourceId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "label": "Stemmatic detectability of later scribal expansions",
+     "originalBasis": "Termination of Mark at 16:8 and omission of John 7:53-8:11 in both fourth-century pandects show that substantial later interpolations leave recoverable phylogenetic signatures across manuscript clades.",
+     "formalParameterTag": "transmission.stemmatics.interpolation_detectability",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISX.ALEXANDRINUS.LONG_ENDING",
+     "sourceId": "SRC.HISX.ALEXANDRINUS",
+     "label": "The longer ending of Mark was copied with the Gospel",
+     "originalBasis": "The manuscript's text runs from 16:8 into the appearance beginning at 16:9. This dates the presence of the longer ending in this copy by the fifth century. Deciding its relation to the earliest text requires other witnesses.",
+     "formalParameterTag": "transmission.stemmatics.mark_long_ending",
+     "isContested": false
+    },
+    {
+     "readingId": "R.HISX.BEZAE.BILINGUAL_VARIANT",
+     "sourceId": "SRC.HISX.BEZAE",
+     "label": "The two languages attest one local form of Luke",
+     "originalBasis": "The Sabbath saying appears in the Greek and the facing Old Latin tradition of the same codex. Both sides attest the reading, but their physical and textual relationship limits the weight of treating them as independent witnesses.",
+     "formalParameterTag": "transmission.stemmatics.bilingual_dependence",
+     "isContested": false
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b161ad2c24b7ab20c29c021ea0d73f94d8e8f35fa690c9a2600394e6e2eab0ab"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Stemmatic detectability of later scribal expansions",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b161ad2c24b7ab20c29c021ea0d73f94d8e8f35fa690c9a2600394e6e2eab0ab"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. The longer ending of Mark was copied with the Gospel",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b161ad2c24b7ab20c29c021ea0d73f94d8e8f35fa690c9a2600394e6e2eab0ab"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. The two languages attest one local form of Luke",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b161ad2c24b7ab20c29c021ea0d73f94d8e8f35fa690c9a2600394e6e2eab0ab"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b161ad2c24b7ab20c29c021ea0d73f94d8e8f35fa690c9a2600394e6e2eab0ab"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b161ad2c24b7ab20c29c021ea0d73f94d8e8f35fa690c9a2600394e6e2eab0ab"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b161ad2c24b7ab20c29c021ea0d73f94d8e8f35fa690c9a2600394e6e2eab0ab"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b161ad2c24b7ab20c29c021ea0d73f94d8e8f35fa690c9a2600394e6e2eab0ab"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b161ad2c24b7ab20c29c021ea0d73f94d8e8f35fa690c9a2600394e6e2eab0ab"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b161ad2c24b7ab20c29c021ea0d73f94d8e8f35fa690c9a2600394e6e2eab0ab"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "b161ad2c24b7ab20c29c021ea0d73f94d8e8f35fa690c9a2600394e6e2eab0ab"
+  }
+ ]
+}

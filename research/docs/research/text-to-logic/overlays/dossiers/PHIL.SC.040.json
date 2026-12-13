@@ -1,0 +1,784 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.040",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.040",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "e527ce96a40ba0c637748934310fcc01578ec1f2f8c5b3a5923dc20649668c85"
+    },
+    "text": "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως",
+    "status": "extant",
+    "editionRef": "PHIL.SC.040 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.040",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "3f6e3f894f847f1c17cafc76a26d39a6a4ec764c21f002a877b2dd8903c4398e"
+    },
+    "text": "Compare SBLGNT John 8:34-36 with Maximus, Disputation, PG 91, 292-293 and 308-313. Natural willing is distinguished from the manner of its exercise. The shorthand τρόπος χρήσεως summarizes one contextual use of γνώμη. Deliberation under uncertainty cannot be read back as a necessary component of Christ’s human will. Justin, Irenaeus and Gregory defend agency in distinct arguments. Chrysostom and John of Damascus discuss cooperation and choice. Late Augustine distinguishes posse non peccare from non posse peccare in De correptione XII.33.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.040 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JHN 8:31",
+     "startToken": "43008031002",
+     "endToken": "43008031002",
+     "sourceHash": "9a4590724ecec27e1477fb954624fc9d27b7368066cc6b5393d8bf1c9731cbad"
+    },
+    "text": "οὖν",
+    "status": "extant",
+    "editionRef": "SRC.NT.JOHN.8.31-32, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JHN 8:33",
+     "startToken": "43008033001",
+     "endToken": "43008033001",
+     "sourceHash": "eb2e9e1d03625ffd2b1c4a289b20689e30405177769208b466be0ac93d09c836"
+    },
+    "text": "ἀποκρίνομαι",
+    "status": "extant",
+    "editionRef": "SRC.SE7.JOHN.8.33-47, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.AG.JUSTIN43",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "2837684bd828827195a1d2ef868caf017c76d0158492057d458957015699c953"
+    },
+    "text": "Justin Martyr, First Apology 43.2-3",
+    "status": "extant",
+    "editionRef": "SRC.HIS.AG.JUSTIN43 registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.AG.IRENAEUS37",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "7164f338f9aed77e1ab99ba6547c0e2d86f21c6a383837c283240b6a02639c9c"
+    },
+    "text": "Irenaeus, Against Heresies IV.37.1",
+    "status": "extant",
+    "editionRef": "SRC.HIS.AG.IRENAEUS37 registered title"
+   },
+   {
+    "id": "S4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.AG.NYSSACAT",
+     "startToken": "S4",
+     "endToken": "S4",
+     "sourceHash": "2b756a7c2dfec78bd0bdfda9b337138eb6c479b6fc745e91541da584cea7ef7b"
+    },
+    "text": "Gregory of Nyssa, Great Catechism 5",
+    "status": "extant",
+    "editionRef": "SRC.HIS.AG.NYSSACAT registered title"
+   },
+   {
+    "id": "S5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.AG.AUGLIB",
+     "startToken": "S5",
+     "endToken": "S5",
+     "sourceHash": "0843cd96acdbbe26f0d2a2bbb1f80844ba7b15da0e6721a7ad32d79ab1f8ca06"
+    },
+    "text": "Augustine, De libero arbitrio II.19.52",
+    "status": "extant",
+    "editionRef": "SRC.HIS.AG.AUGLIB registered title"
+   },
+   {
+    "id": "S6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.AG.AUGCORR",
+     "startToken": "S6",
+     "endToken": "S6",
+     "sourceHash": "423e7a6365a01a76ad8fb2275ca63a3bf34679c9bac44bb3ab8e429b820ee54d"
+    },
+    "text": "Augustine, De correptione et gratia XII.33",
+    "status": "extant",
+    "editionRef": "SRC.HIS.AG.AUGCORR registered title"
+   },
+   {
+    "id": "S7",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.AG.MAXPYR",
+     "startToken": "S7",
+     "endToken": "S7",
+     "sourceHash": "7e93c8929627b50352f9f3c5c698ee61ba4996868673fac8ecb2721692487a15"
+    },
+    "text": "Maximus the Confessor, Disputation with Pyrrhus",
+    "status": "extant",
+    "editionRef": "SRC.HIS.AG.MAXPYR registered title"
+   },
+   {
+    "id": "S8",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.AG.CHRPHIL8",
+     "startToken": "S8",
+     "endToken": "S8",
+     "sourceHash": "2561b1bf7dcbbd13cf55b0c3a3fe41b7d6d4f8e473407ebb0cbabf34e0d126cd"
+    },
+    "text": "John Chrysostom, Homily 8 on Philippians",
+    "status": "extant",
+    "editionRef": "SRC.HIS.AG.CHRPHIL8 registered title"
+   },
+   {
+    "id": "S9",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.AG.DAMII",
+     "startToken": "S9",
+     "endToken": "S9",
+     "sourceHash": "4bf3a955fee998cb293103dbd8461827f34cf50c552cf4d86e2eb0d373ed619a"
+    },
+    "text": "John of Damascus, Exposition of the Orthodox Faith II.22-30",
+    "status": "extant",
+    "editionRef": "SRC.HIS.AG.DAMII registered title"
+   },
+   {
+    "id": "S10",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.AG.DAMIV",
+     "startToken": "S10",
+     "endToken": "S10",
+     "sourceHash": "773d662e4728a9d726be15a72956e0832b571a9d7908887fa12c66a287590e7c"
+    },
+    "text": "John of Damascus, Exposition of the Orthodox Faith IV.19",
+    "status": "extant",
+    "editionRef": "SRC.HIS.AG.DAMIV registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.040",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "fd38af4644f3f364b8c394b223e7aec9c9b343cd5626ba962bb2ce073b588d0e"
+    },
+    "text": "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως\nLinguistically Admissible\nFreedom from dominion\nThe slave and Son contrast specifies the relation.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.040 verdict 1, PHIL.SC.040.local.1, SRC.NT.JOHN.8.31-32, SRC.SE7.JOHN.8.33-47, SRC.HIS.AG.JUSTIN43, SRC.HIS.AG.IRENAEUS37, SRC.HIS.AG.NYSSACAT, SRC.HIS.AG.AUGLIB, SRC.HIS.AG.AUGCORR, SRC.HIS.AG.MAXPYR, SRC.HIS.AG.CHRPHIL8, SRC.HIS.AG.DAMII, SRC.HIS.AG.DAMIV"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.040",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "6d399b0cdca1416e6716b4886cc5836301b58660b54b1bb2310b03b5cba89e8b"
+    },
+    "text": "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως\nLinguistically Admissible\nA distinction of faculty and use\nMaximus distinguishes nature from manner in a Christological debate.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.040 verdict 2, PHIL.SC.040.local.2, SRC.NT.JOHN.8.31-32, SRC.SE7.JOHN.8.33-47, SRC.HIS.AG.JUSTIN43, SRC.HIS.AG.IRENAEUS37, SRC.HIS.AG.NYSSACAT, SRC.HIS.AG.AUGLIB, SRC.HIS.AG.AUGCORR, SRC.HIS.AG.MAXPYR, SRC.HIS.AG.CHRPHIL8, SRC.HIS.AG.DAMII, SRC.HIS.AG.DAMIV"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.040",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "932d8da18ce518fd65d6249585099e8633fc441636faaaf1c4e802dee40d6558"
+    },
+    "text": "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως\nLinguistically Constrained\nA single patristic psychology\nShared opposition to servitude leaves disagreement on initiative, deliberation and final stability.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.040 verdict 3, PHIL.SC.040.local.3, SRC.NT.JOHN.8.31-32, SRC.SE7.JOHN.8.33-47, SRC.HIS.AG.JUSTIN43, SRC.HIS.AG.IRENAEUS37, SRC.HIS.AG.NYSSACAT, SRC.HIS.AG.AUGLIB, SRC.HIS.AG.AUGCORR, SRC.HIS.AG.MAXPYR, SRC.HIS.AG.CHRPHIL8, SRC.HIS.AG.DAMII, SRC.HIS.AG.DAMIV"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως",
+      "senseId": "PHIL.SC.040.local.1"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The slave and Son contrast specifies the relation.",
+    "citation": "PHIL.SC.040 verdict 1, PHIL.SC.040.local.1, SRC.NT.JOHN.8.31-32, SRC.SE7.JOHN.8.33-47, SRC.HIS.AG.JUSTIN43, SRC.HIS.AG.IRENAEUS37, SRC.HIS.AG.NYSSACAT, SRC.HIS.AG.AUGLIB, SRC.HIS.AG.AUGCORR, SRC.HIS.AG.MAXPYR, SRC.HIS.AG.CHRPHIL8, SRC.HIS.AG.DAMII, SRC.HIS.AG.DAMIV",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως",
+      "senseId": "PHIL.SC.040.local.2"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Maximus distinguishes nature from manner in a Christological debate.",
+    "citation": "PHIL.SC.040 verdict 2, PHIL.SC.040.local.2, SRC.NT.JOHN.8.31-32, SRC.SE7.JOHN.8.33-47, SRC.HIS.AG.JUSTIN43, SRC.HIS.AG.IRENAEUS37, SRC.HIS.AG.NYSSACAT, SRC.HIS.AG.AUGLIB, SRC.HIS.AG.AUGCORR, SRC.HIS.AG.MAXPYR, SRC.HIS.AG.CHRPHIL8, SRC.HIS.AG.DAMII, SRC.HIS.AG.DAMIV",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Shared opposition to servitude leaves disagreement on initiative, deliberation and final stability.",
+    "citation": "PHIL.SC.040 verdict 3, PHIL.SC.040.local.3, SRC.NT.JOHN.8.31-32, SRC.SE7.JOHN.8.33-47, SRC.HIS.AG.JUSTIN43, SRC.HIS.AG.IRENAEUS37, SRC.HIS.AG.NYSSACAT, SRC.HIS.AG.AUGLIB, SRC.HIS.AG.AUGCORR, SRC.HIS.AG.MAXPYR, SRC.HIS.AG.CHRPHIL8, SRC.HIS.AG.DAMII, SRC.HIS.AG.DAMIV",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως",
+      "senseId": "PHIL.SC.040.local.3"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Shared opposition to servitude leaves disagreement on initiative, deliberation and final stability.",
+    "citation": "PHIL.SC.040 verdict 3, PHIL.SC.040.local.3, SRC.NT.JOHN.8.31-32, SRC.SE7.JOHN.8.33-47, SRC.HIS.AG.JUSTIN43, SRC.HIS.AG.IRENAEUS37, SRC.HIS.AG.NYSSACAT, SRC.HIS.AG.AUGLIB, SRC.HIS.AG.AUGCORR, SRC.HIS.AG.MAXPYR, SRC.HIS.AG.CHRPHIL8, SRC.HIS.AG.DAMII, SRC.HIS.AG.DAMIV",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Compare SBLGNT John 8:34-36 with Maximus, Disputation, PG 91, 292-293 and 308-313. Natural willing is distinguished from the manner of its exercise. The shorthand τρόπος χρήσεως summarizes one contextual use of γνώμη. Deliberation under uncertainty cannot be read back as a necessary component of Christ’s human will. Justin, Irenaeus and Gregory defend agency in distinct arguments. Chrysostom and John of Damascus discuss cooperation and choice. Late Augustine distinguishes posse non peccare from non posse peccare in De correptione XII.33."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "οὖν"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "ἀποκρίνομαι"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Justin Martyr, First Apology 43.2-3"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Irenaeus, Against Heresies IV.37.1"
+      ]
+     },
+     {
+      "site": "S4",
+      "status": "extant",
+      "contains": [
+       "Gregory of Nyssa, Great Catechism 5"
+      ]
+     },
+     {
+      "site": "S5",
+      "status": "extant",
+      "contains": [
+       "Augustine, De libero arbitrio II.19.52"
+      ]
+     },
+     {
+      "site": "S6",
+      "status": "extant",
+      "contains": [
+       "Augustine, De correptione et gratia XII.33"
+      ]
+     },
+     {
+      "site": "S7",
+      "status": "extant",
+      "contains": [
+       "Maximus the Confessor, Disputation with Pyrrhus"
+      ]
+     },
+     {
+      "site": "S8",
+      "status": "extant",
+      "contains": [
+       "John Chrysostom, Homily 8 on Philippians"
+      ]
+     },
+     {
+      "site": "S9",
+      "status": "extant",
+      "contains": [
+       "John of Damascus, Exposition of the Orthodox Faith II.22-30"
+      ]
+     },
+     {
+      "site": "S10",
+      "status": "extant",
+      "contains": [
+       "John of Damascus, Exposition of the Orthodox Faith IV.19"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Freedom from dominion",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως\nLinguistically Admissible\nFreedom from dominion\nThe slave and Son contrast specifies the relation."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Freedom from dominion",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως\nLinguistically Admissible\nFreedom from dominion\nThe slave and Son contrast specifies the relation."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. A distinction of faculty and use",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως\nLinguistically Admissible\nA distinction of faculty and use\nMaximus distinguishes nature from manner in a Christological debate."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. A distinction of faculty and use",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως\nLinguistically Admissible\nA distinction of faculty and use\nMaximus distinguishes nature from manner in a Christological debate."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. A single patristic psychology",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως\nLinguistically Constrained\nA single patristic psychology\nShared opposition to servitude leaves disagreement on initiative, deliberation and final stability."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. A single patristic psychology",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως\nLinguistically Constrained\nA single patristic psychology\nShared opposition to servitude leaves disagreement on initiative, deliberation and final stability."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.040",
+    "hingeOrDomain": "Agency, formation and grace",
+    "title": "John 8:31-36 and the freedom of a perfected will",
+    "sourceIds": [
+     "SRC.NT.JOHN.8.31-32",
+     "SRC.SE7.JOHN.8.33-47",
+     "SRC.HIS.AG.JUSTIN43",
+     "SRC.HIS.AG.IRENAEUS37",
+     "SRC.HIS.AG.NYSSACAT",
+     "SRC.HIS.AG.AUGLIB",
+     "SRC.HIS.AG.AUGCORR",
+     "SRC.HIS.AG.MAXPYR",
+     "SRC.HIS.AG.CHRPHIL8",
+     "SRC.HIS.AG.DAMII",
+     "SRC.HIS.AG.DAMIV"
+    ],
+    "language": "Greek",
+    "originalPhrase": "δοῦλος τῆς ἁμαρτίας … ἐλευθερώσει … ὄντως ἐλεύθεροι … φυσικὸν θέλημα … γνώμη … τρόπος οὖσα χρήσεως",
+    "transliteration": "doulos tēs hamartias, eleutherōsei, ontōs eleutheroi, physikon thelēma, gnōmē, tropos ousa chrēseōs",
+    "morphologicalAndSyntacticAnalysis": "Remaining in the word, knowing truth and liberation form a sequence. The one doing sin is described as its slave. The household contrast introduces the Son who frees. The verb and predicate adjective express the theme ἐλευθερία. The abstract noun is a heading for the comparison. The text does not count available alternatives.",
+    "secondTempleAndManuscriptEvidence": "Compare SBLGNT John 8:34-36 with Maximus, Disputation, PG 91, 292-293 and 308-313. Natural willing is distinguished from the manner of its exercise. The shorthand τρόπος χρήσεως summarizes one contextual use of γνώμη. Deliberation under uncertainty cannot be read back as a necessary component of Christ’s human will. Justin, Irenaeus and Gregory defend agency in distinct arguments. Chrysostom and John of Damascus discuss cooperation and choice. Late Augustine distinguishes posse non peccare from non posse peccare in De correptione XII.33.",
+    "readingVerdicts": [
+     {
+      "readingId": null,
+      "readingLabel": "Freedom from dominion",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The slave and Son contrast specifies the relation."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "A distinction of faculty and use",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Maximus distinguishes nature from manner in a Christological debate."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "A single patristic psychology",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Shared opposition to servitude leaves disagreement on initiative, deliberation and final stability."
+     }
+    ],
+    "frictionResolutionSummary": "The Eastern accounts of synergy and the late Augustinian account of efficacious grace require distinct arguments.",
+    "formalWitnessTheorem": "DDF.Kernel.TextLogicBridge.son_frees_raw",
+    "witnessModuleName": "DDF.Kernel.TextLogic.Agency",
+    "witnessTypeSignature": "DDF.Kernel.TextLogicBridge.TextHolds DDF.Kernel.TextLogicBridge.Corpus.son_frees List.nil",
+    "witnessAxiomProfile": "propext/Quot"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.JOHN.8.31-32",
+     "kind": "Scripture",
+     "title": "John 8:31-32 (Abiding, truth and freedom)",
+     "sourceDigest": "d0bb4b639f3c751a6ad4191d3e391f41a0b957b7e7095db3cb0ac77e1045b9ab",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "John 8:31 conditions discipleship on remaining in Jesus' word before John 8:32 speaks of knowing the truth and liberation.",
+       "stability": "The promise has a stated discipleship context."
+      },
+      {
+       "editionOrManuscript": "P66",
+       "variantNote": "The papyrus gives truth as the grammatical subject of the future verb for liberation.",
+       "stability": "The relation of agent to beneficiaries is attested."
+      }
+     ],
+     "blocks": "grc/04-john.tlr|JHN 8:31-32",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE7.JOHN.8.33-47",
+     "kind": "Scripture",
+     "title": "John 8:33-47: Dispute over Abraham's paternity and lying",
+     "sourceDigest": "d56f7970fa3826c7bfdb93273c4110fe198da5be645965c32d1051eea6af246e",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P66 / P75 / Sinaiticus (01) / Vaticanus (03)",
+       "variantNote": "All primary early witnesses preserve the exchange (Alexandrinus 02 is lacunose across 6:50-8:52); NA28 prints smooth-breathing imperfect οὐκ ἔστηκεν in 8:44, matching the unelided form οὐκ.",
+       "stability": "Textually stable; syntax of 8:44b is grammatically debated"
+      },
+      {
+       "editionOrManuscript": "Codex Bezae (05 / D) / Washingtonianus (W)",
+       "variantNote": "The closing phrase ὅτι ψεύστης ἐστὶν καὶ ὁ πατὴρ αὐτοῦ is attested across Alexandrian and Western witnesses, leaving open grammatically whether αὐτοῦ refers back to τὸ ψεῦδος ('father of lying') or to a masculine antecedent.",
+       "stability": "Pronoun antecedent in 8:44b debated since antiquity"
+      }
+     ],
+     "blocks": "grc/04-john.tlr|JHN 8:33-47",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.AG.JUSTIN43",
+     "kind": "Historical",
+     "title": "Justin Martyr, First Apology 43.2-3",
+     "sourceDigest": "ac06b1a420d0224272a975510d6cda53535989ff60b085f65c2e187dfdafea78",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.AG.IRENAEUS37",
+     "kind": "Historical",
+     "title": "Irenaeus, Against Heresies IV.37.1",
+     "sourceDigest": "1d4284cda492a23a594978f216ea666fdf2107ec698bc3bf12983023bf71e504",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.AG.NYSSACAT",
+     "kind": "Historical",
+     "title": "Gregory of Nyssa, Great Catechism 5",
+     "sourceDigest": "f2c5c57b3bff4f74904155349e0c456d7949c861704be163568040458785ee20",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.AG.AUGLIB",
+     "kind": "Historical",
+     "title": "Augustine, De libero arbitrio II.19.52",
+     "sourceDigest": "15dc1ed77edc030e12f89eccbdddf77d1f6308d72178bdeb0e9f6f5bec43aff5",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.AG.AUGCORR",
+     "kind": "Historical",
+     "title": "Augustine, De correptione et gratia XII.33",
+     "sourceDigest": "5e65cac8ef29025cb4760c313a85ca9b664fc325ca30e2538a0fa518600afb50",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.AG.MAXPYR",
+     "kind": "Historical",
+     "title": "Maximus the Confessor, Disputation with Pyrrhus",
+     "sourceDigest": "ef559dfe625e43709a2915a00846680b1541497504bd655ea3699f83b79e341e",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.AG.CHRPHIL8",
+     "kind": "Historical",
+     "title": "John Chrysostom, Homily 8 on Philippians",
+     "sourceDigest": "4c25157f1024aee1ff9281696dc2021a57710e59e675735ba53afb9f47f5f300",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.AG.DAMII",
+     "kind": "Historical",
+     "title": "John of Damascus, Exposition of the Orthodox Faith II.22-30",
+     "sourceDigest": "ffdf470a62d74505fe5b135711426f09613e9d2effd861f8ff64cad3161b988d",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.AG.DAMIV",
+     "kind": "Historical",
+     "title": "John of Damascus, Exposition of the Orthodox Faith IV.19",
+     "sourceDigest": "199e4c1327c403422545bbc339122d7e4f56c7efe0d14631dfd272cba565182b",
+     "witnesses": []
+    }
+   ],
+   "readings": [],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67db6735c5f2227ad821ad54b8e1dcbf009fb776022ab3b84e82e28ef4733b77"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Freedom from dominion",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67db6735c5f2227ad821ad54b8e1dcbf009fb776022ab3b84e82e28ef4733b77"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. A distinction of faculty and use",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67db6735c5f2227ad821ad54b8e1dcbf009fb776022ab3b84e82e28ef4733b77"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. A single patristic psychology",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67db6735c5f2227ad821ad54b8e1dcbf009fb776022ab3b84e82e28ef4733b77"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67db6735c5f2227ad821ad54b8e1dcbf009fb776022ab3b84e82e28ef4733b77"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67db6735c5f2227ad821ad54b8e1dcbf009fb776022ab3b84e82e28ef4733b77"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67db6735c5f2227ad821ad54b8e1dcbf009fb776022ab3b84e82e28ef4733b77"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67db6735c5f2227ad821ad54b8e1dcbf009fb776022ab3b84e82e28ef4733b77"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67db6735c5f2227ad821ad54b8e1dcbf009fb776022ab3b84e82e28ef4733b77"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67db6735c5f2227ad821ad54b8e1dcbf009fb776022ab3b84e82e28ef4733b77"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67db6735c5f2227ad821ad54b8e1dcbf009fb776022ab3b84e82e28ef4733b77"
+  }
+ ]
+}

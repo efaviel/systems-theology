@@ -1,0 +1,53 @@
+{
+  "slug": "grounding-gl-modal-collapse",
+  "number": 4,
+  "title": "When does grounding determine a unique source?",
+  "shortTitle": "Grounding and a unique source",
+  "subtitle": "Fixed points, varying domains and the limits of modal observation",
+  "author": "Elijah Faviel",
+  "affiliation": "Systems Theology Research Division",
+  "date": "2026-12-13",
+  "discipline": "Modal Logic, Formal Metaphysics, and Epistemic Bounds",
+  "msc2020": [
+    "03B45",
+    "03F45",
+    "03B35"
+  ],
+  "keywords": [
+    "grounding",
+    "graph kernels",
+    "confluence",
+    "first-order definability",
+    "provability logic",
+    "modal collapse",
+    "bisimulation",
+    "Rényi divergence"
+  ],
+  "abstract": "A unique solution of a grounding equation can select several sources. Conversely, a population can have exactly one ungrounded member while the equation has no solution. Fix a root in a connected population closed under predecessors. Mark every descendant with an immediate predecessor outside the root's reach. We prove that the proposed singleton fails exactly when an immediate fork across this boundary has no common ancestor or an infinite descent visits marked points indefinitely. If all such forks join, one valuation of Löb's formula tests the singleton. We also locate a limit of first-order description in the language of immediate priority and the named root. Local joining suffices within undirected distance two of the root. At distance bound three, two countable acyclic structures agree on every first-order sentence and give opposite answers, even with a unique root and uniformly short joins. Separate models specify what further premises imply necessary residence, which population changes a modal observer can detect and how far forecasts sharing a baseline can diverge.",
+  "keyResults": [
+    "Given a root in a connected population closed under predecessors, its singleton fails the equation precisely when a mixed fork has no common ancestor or a descent visits marked points indefinitely. After excluding the first obstruction, a single valuation of Löb's formula tests the second.",
+    "If every immediate fork joins, undirected distance at most two from the root forces universal reachability. At distance bound three, countable acyclic structures with the same complete first-order theory can disagree even with a unique named root, at most two predecessors and joins within two steps per branch. This compactness proof is a written extension outside the Lean index.",
+    "A fixed population admits a solution exactly when its present minima cover it. Under backward preservation and coverage, a nonempty population has exactly one root if and only if it is connected and confluent. Local joining alone allows either two selected roots or just one root and no solution.",
+    "Finite well-founded priority, reversed-frame Löb validity, absence of nonempty internal maintenance, and vanishing of every supported clearing are equivalent. Backward preservation, connectedness, and local joining identify a unique present root under well-foundedness and actual inhabitation.",
+    "Five of sixteen profiles are realizable. Exactly two allow a common Godlike individual and contingent actual creation. For the ordered profile with both gain and loss, the minimal cardinal budgets are (2,3) and (3,2).",
+    "Creature-presence bisimulation preserves L0 through L3 and allows opposite L4 verdicts. A surjective parity bounded morphism shows that antisymmetry is modally undefinable even among reflexive transitive frames.",
+    "A positive reserve of weight w gives the sharp bound −ln(w) at every positive Rényi order, including infinity. The scalar harmonic deadline bounds the first event crossing. With strictly positive conditional stay probabilities, indefinite non-settlement has positive probability exactly when the hazards are summable."
+  ],
+  "leanModules": [
+    "DDF.Hinges.FreeRefusalVsRestorativeGraceHinge",
+    "DDF.Groundings.FoundationModalProvabilityBridge",
+    "DDF.Meta.ModalCollapseMasterTaxonomy",
+    "DDF.UnifiedReality.MindBioAndFormation.ShiftedPacBayesGoodhartAndClinicalShift",
+    "DDF.UnifiedReality.MetaphysicsAndTheology.FarkasSilhouetteEngineConleyAndPeierls",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDimensionHomologyAndGroundingGL",
+    "DDF.UnifiedReality.MetaphysicsAndTheology.GLAseityAutopoiesisHodgeCantillon",
+    "DDF.UnifiedReality.MetaphysicsAndTheology.FourPillarsAndSharedBudgetCoupling",
+    "DDF.UnifiedReality.MetaphysicsAndTheology.GLCooperationAutopoiesisAndAseity",
+    "DDF.FrontierDiscovery.QuantifiedModalOntologyAndHigherOrderCollapse",
+    "DDF.Reality.AseityCoverage"
+  ],
+  "verifiedDeclarationsCount": 72,
+  "pages": 25,
+  "status": "AI-assisted working paper. Not peer reviewed.",
+  "standaloneProof": false
+}

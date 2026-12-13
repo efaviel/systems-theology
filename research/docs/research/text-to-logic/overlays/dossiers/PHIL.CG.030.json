@@ -1,0 +1,375 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.030",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.030",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "09737dc1dff09573e184f1c3f6f5a5955a81ec6af26e897902452b3ae5d74a5c"
+    },
+    "text": "ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ... ליליא קדמיא כד אתגלי י״י על עלמא למבריה יתיה ... וממריה די״י והוה נהורא ונהר",
+    "status": "extant",
+    "editionRef": "PHIL.CG.030 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.030",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "90042646d1cc99baa9c51651efe1dcff2a1c6c20feb2eb8bc6f0c68b9458d894"
+    },
+    "text": "Three evidential layers must be kept distinct. (1) Manuscript date: Codex Vaticanus Neofiti 1 (rediscovered by A. Diez Macho in 1956; critical edition CSIC 1968-1979) was physically copied in Rome in 1504 CE for Cardinal Egidio da Viterbo. (2) Textual and linguistic layer: its language is Jewish Palestinian (Galilean) Aramaic of roughly the 3rd-4th century CE, distinct from 1st-century Middle Aramaic attested in Judaean Desert manuscripts. (3) Parallel targum witnesses: its Memra expansions align with later Palestinian targum streams (Fragment Targums, Cairo Genizah Palestinian Targum fragments, and Targum Pseudo-Jonathan) alongside Babylonian Targum Onqelos's reverential Memra buffer, whereas the pre-Christian Qumran Aramaic targums (11Q10 Job and 4Q156 Leviticus) do not deploy ממרא as an independent mediating agent. Keeping manuscript date, Galilean linguistic stratum, and parallel targum attestation separate permits comparative study while barring claims that Neofiti proves a pre-Christian personal hypostasis.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.030 documentary assessment"
+   },
+   {
+    "id": "S0",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.TARGUM.NEOFITI.MEMRA",
+     "startToken": "S0",
+     "endToken": "S0",
+     "sourceHash": "083ad97a6006ecba9e9c40c0ccb15b2b604257d930f69a19d5c20dc4a4450e53"
+    },
+    "text": "Targum Neofiti 1, Genesis 1:3 and Exodus 12:42 (Aramaic Memra of the Lord)",
+    "status": "extant",
+    "editionRef": "SRC.HISC.TARGUM.NEOFITI.MEMRA registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.030",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "5e414c155ae4f3d8dbd9b628e7fcc4060ef661e2ef6540ff34861d7056523039"
+    },
+    "text": "ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ... ליליא קדמיא כד אתגלי י״י על עלמא למבריה יתיה ... וממריה די״י והוה נהורא ונהר\nLinguistically Admissible\nPalestinian Targum Memra offers a Jewish Aramaic exegetical comparator for Word, creation, and light\nDirectly grounded in Targum Neofiti Genesis 1:3 and the Exodus 12:42 Poem of the Four Nights pairing ממרא דיי with creation, light, and covenantal presence.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.030 verdict 1, R.HISC.NEOFITI.ARAMAIC_WORD_MEDIATOR, SRC.HISC.TARGUM.NEOFITI.MEMRA"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.030",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "00d595197306cd84696f4b088ce24350bc20a6bf34d5bef30d9641498db3b84d"
+    },
+    "text": "ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ... ליליא קדמיא כד אתגלי י״י על עלמא למבריה יתיה ... וממריה די״י והוה נהורא ונהר\nLinguistically Admissible\nLate 1504 CE manuscript date, Galilean dialect, and reverential periphrasis constrain hypostatic claims\nDirectly grounded in Codex Neofiti 1's 1504 CE colophon, 3rd-4th c. CE Palestinian Aramaic linguistic stratum, absence of mediating Memra in Qumran targums, and periphrastic buffer usage across the Targum corpus.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.030 verdict 2, R.HISC.NEOFITI.PERIPHRASIS_AND_DATING_LIMIT, SRC.HISC.TARGUM.NEOFITI.MEMRA"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ... ליליא קדמיא כד אתגלי י״י על עלמא למבריה יתיה ... וממריה די״י והוה נהורא ונהר",
+      "senseId": "R.HISC.NEOFITI.ARAMAIC_WORD_MEDIATOR"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in Targum Neofiti Genesis 1:3 and the Exodus 12:42 Poem of the Four Nights pairing ממרא דיי with creation, light, and covenantal presence.",
+    "citation": "PHIL.CG.030 verdict 1, R.HISC.NEOFITI.ARAMAIC_WORD_MEDIATOR, SRC.HISC.TARGUM.NEOFITI.MEMRA",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ... ליליא קדמיא כד אתגלי י״י על עלמא למבריה יתיה ... וממריה די״י והוה נהורא ונהר",
+      "senseId": "R.HISC.NEOFITI.PERIPHRASIS_AND_DATING_LIMIT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in Codex Neofiti 1's 1504 CE colophon, 3rd-4th c. CE Palestinian Aramaic linguistic stratum, absence of mediating Memra in Qumran targums, and periphrastic buffer usage across the Targum corpus.",
+    "citation": "PHIL.CG.030 verdict 2, R.HISC.NEOFITI.PERIPHRASIS_AND_DATING_LIMIT, SRC.HISC.TARGUM.NEOFITI.MEMRA",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ... ליליא קדמיא כד אתגלי י״י על עלמא למבריה יתיה ... וממריה די״י והוה נהורא ונהר"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Three evidential layers must be kept distinct. (1) Manuscript date: Codex Vaticanus Neofiti 1 (rediscovered by A. Diez Macho in 1956; critical edition CSIC 1968-1979) was physically copied in Rome in 1504 CE for Cardinal Egidio da Viterbo. (2) Textual and linguistic layer: its language is Jewish Palestinian (Galilean) Aramaic of roughly the 3rd-4th century CE, distinct from 1st-century Middle Aramaic attested in Judaean Desert manuscripts. (3) Parallel targum witnesses: its Memra expansions align with later Palestinian targum streams (Fragment Targums, Cairo Genizah Palestinian Targum fragments, and Targum Pseudo-Jonathan) alongside Babylonian Targum Onqelos's reverential Memra buffer, whereas the pre-Christian Qumran Aramaic targums (11Q10 Job and 4Q156 Leviticus) do not deploy ממרא as an independent mediating agent. Keeping manuscript date, Galilean linguistic stratum, and parallel targum attestation separate permits comparative study while barring claims that Neofiti proves a pre-Christian personal hypostasis."
+      ]
+     },
+     {
+      "site": "S0",
+      "status": "extant",
+      "contains": [
+       "Targum Neofiti 1, Genesis 1:3 and Exodus 12:42 (Aramaic Memra of the Lord)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Palestinian Targum Memra offers a Jewish Aramaic exegetical comparator for Word, creation, and light",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ... ליליא קדמיא כד אתגלי י״י על עלמא למבריה יתיה ... וממריה די״י והוה נהורא ונהר\nLinguistically Admissible\nPalestinian Targum Memra offers a Jewish Aramaic exegetical comparator for Word, creation, and light\nDirectly grounded in Targum Neofiti Genesis 1:3 and the Exodus 12:42 Poem of the Four Nights pairing ממרא דיי with creation, light, and covenantal presence."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Palestinian Targum Memra offers a Jewish Aramaic exegetical comparator for Word, creation, and light",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ... ליליא קדמיא כד אתגלי י״י על עלמא למבריה יתיה ... וממריה די״י והוה נהורא ונהר\nLinguistically Admissible\nPalestinian Targum Memra offers a Jewish Aramaic exegetical comparator for Word, creation, and light\nDirectly grounded in Targum Neofiti Genesis 1:3 and the Exodus 12:42 Poem of the Four Nights pairing ממרא דיי with creation, light, and covenantal presence."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ... ליליא קדמיא כד אתגלי י״י על עלמא למבריה יתיה ... וממריה די״י והוה נהורא ונהר"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Late 1504 CE manuscript date, Galilean dialect, and reverential periphrasis constrain hypostatic claims",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ... ליליא קדמיא כד אתגלי י״י על עלמא למבריה יתיה ... וממריה די״י והוה נהורא ונהר\nLinguistically Admissible\nLate 1504 CE manuscript date, Galilean dialect, and reverential periphrasis constrain hypostatic claims\nDirectly grounded in Codex Neofiti 1's 1504 CE colophon, 3rd-4th c. CE Palestinian Aramaic linguistic stratum, absence of mediating Memra in Qumran targums, and periphrastic buffer usage across the Targum corpus."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Late 1504 CE manuscript date, Galilean dialect, and reverential periphrasis constrain hypostatic claims",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ... ליליא קדמיא כד אתגלי י״י על עלמא למבריה יתיה ... וממריה די״י והוה נהורא ונהר\nLinguistically Admissible\nLate 1504 CE manuscript date, Galilean dialect, and reverential periphrasis constrain hypostatic claims\nDirectly grounded in Codex Neofiti 1's 1504 CE colophon, 3rd-4th c. CE Palestinian Aramaic linguistic stratum, absence of mediating Memra in Qumran targums, and periphrastic buffer usage across the Targum corpus."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ... ליליא קדמיא כד אתגלי י״י על עלמא למבריה יתיה ... וממריה די״י והוה נהורא ונהר"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.030",
+    "hingeOrDomain": "Hinge 3, Aramaic Memra comparator for Logos vs. reverential periphrasis and dating limits",
+    "title": "Aramaic Memra of the Lord in Targum Neofiti 1 (Genesis 1:3 and Exodus 12:42)",
+    "sourceIds": [
+     "SRC.HISC.TARGUM.NEOFITI.MEMRA"
+    ],
+    "language": "Aramaic",
+    "originalPhrase": "ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ... ליליא קדמיא כד אתגלי י״י על עלמא למבריה יתיה ... וממריה די״י והוה נהורא ונהר",
+    "transliteration": "wʾmr mmrʾ dyy yhwy nhwr whwt nhwr kgzyrt mmryh ... lylyʾ qdmyʾ kd ʾtgly yyy ʿl ʿlmʾ lmbryh ytyh ... wmmryh dyyy whwh nhwrʾ wnhr",
+    "morphologicalAndSyntacticAnalysis": "In Palestinian Targum Neofiti 1, Aramaic ממרא (mêmrāʾ, emphatic singular from root אמר, 'word / utterance / decree') is constructed with the divine name as ממרא דיי ('the Word of the Lord'). At Genesis 1:3, Neofiti expands Hebrew 'and God said' into ואמר ממרא דיי יהוי נהור והות נהור כגזירת ממריה ('and the Memra of the Lord said: Let there be light, and there was light according to the decree of his Memra'), and in the Exodus 12:42 Poem of the Four Nights links creation, light, and divine self-manifestation to ממריה די״י. These associations provide a real Jewish Aramaic exegetical comparator for John 1:1-14's Word-and-light motifs. Conversely, Aramaic philology demonstrates that across the Targums ממרא דיי routinely functions as a reverential anti-anthropomorphic buffer or translational periphrasis for YHWH himself (including pronominal uses such as 'my Memra' for 'I'), rather than naming an independent pre-Christian personal hypostasis.",
+    "secondTempleAndManuscriptEvidence": "Three evidential layers must be kept distinct. (1) Manuscript date: Codex Vaticanus Neofiti 1 (rediscovered by A. Diez Macho in 1956; critical edition CSIC 1968-1979) was physically copied in Rome in 1504 CE for Cardinal Egidio da Viterbo. (2) Textual and linguistic layer: its language is Jewish Palestinian (Galilean) Aramaic of roughly the 3rd-4th century CE, distinct from 1st-century Middle Aramaic attested in Judaean Desert manuscripts. (3) Parallel targum witnesses: its Memra expansions align with later Palestinian targum streams (Fragment Targums, Cairo Genizah Palestinian Targum fragments, and Targum Pseudo-Jonathan) alongside Babylonian Targum Onqelos's reverential Memra buffer, whereas the pre-Christian Qumran Aramaic targums (11Q10 Job and 4Q156 Leviticus) do not deploy ממרא as an independent mediating agent. Keeping manuscript date, Galilean linguistic stratum, and parallel targum attestation separate permits comparative study while barring claims that Neofiti proves a pre-Christian personal hypostasis.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.HISC.NEOFITI.ARAMAIC_WORD_MEDIATOR",
+      "readingLabel": "Palestinian Targum Memra offers a Jewish Aramaic exegetical comparator for Word, creation, and light",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in Targum Neofiti Genesis 1:3 and the Exodus 12:42 Poem of the Four Nights pairing ממרא דיי with creation, light, and covenantal presence."
+     },
+     {
+      "readingId": "R.HISC.NEOFITI.PERIPHRASIS_AND_DATING_LIMIT",
+      "readingLabel": "Late 1504 CE manuscript date, Galilean dialect, and reverential periphrasis constrain hypostatic claims",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in Codex Neofiti 1's 1504 CE colophon, 3rd-4th c. CE Palestinian Aramaic linguistic stratum, absence of mediating Memra in Qumran targums, and periphrastic buffer usage across the Targum corpus."
+     }
+    ],
+    "frictionResolutionSummary": "Targum Neofiti 1 enriches the Jewish Aramaic background of Word-and-light theology while its 1504 CE copy date and periphrastic usage keep hypostatic claims rigorously bounded. Both readings stand admissible at Stage 1.",
+    "formalWitnessTheorem": "DDF.Hinges.CreatorVsCommissionedAgentHinge.separation_countermodels",
+    "witnessModuleName": "DDF.Hinges.CreatorVsCommissionedAgentHinge",
+    "witnessTypeSignature": "have odds := fun panel ↦ DDF.Hinges.CreatorVsCommissionedAgentHinge.creatorOdds DDF.Hinges.CreatorVsCommissionedAgentHinge.trialInquiry DDF.Hinges.CreatorVsCommissionedAgentHinge.trialCode (DDF.Hinges.CreatorVsCommissionedAgentHinge.affirmative panel); have wins := fun panel ↦ DDF.Hinges.CreatorVsCommissionedAgentHinge.UniqueWinner DDF.Hinges.CreatorVsCommissionedAgentHinge.trialInquiry DDF.Hinges.CreatorVsCommissionedAgentHinge.trialCode (DDF.Hinges.CreatorVsCommissionedAgentHinge.affirmative panel); And (Eq (odds Finset.instEmptyCollection.emptyCollection) (instHDiv.hDiv (One.toOfNat1.ofNat 1) (instOfNatAtLeastTwo.ofNat 4))) (And (wins Finset.instEmptyCollection.emptyCollection DDF.Hinges.CreatorVsCommissionedAgentHinge.H_agent) (And (∀ (t : DDF.Hinges.CreatorVsCommissionedAgentHinge.Trial), And (Eq (odds (Finset.instSingleton.singleton t)) (instHDiv.hDiv (instOfNatAtLeastTwo.ofNat 3) (instOfNatAtLeastTwo.ofNat 4))) (wins (Finset.instSingleton.singleton t) DDF.Hinges.CreatorVsCommissionedAgentHinge.H_agent)) (And (Eq (odds (Finset.instInsert.insert DDF.Hinges.CreatorVsCommissionedAgentHinge.Trial.mediation (Finset.instSingleton.singleton DDF.Hinges.CreatorVsCommissionedAgentHinge.Trial.identity))) (instHDiv.hDiv (instOfNatAtLeastTwo.ofNat 9) (instOfNatAtLeastTwo.ofNat 4))) (wins (Finset.instInsert.insert DDF.Hinges.CreatorVsCommissionedAgentHinge.Trial.mediation (Finset.instSingleton.singleton DDF.Hinges.CreatorVsCommissionedAgentHinge.Trial.identity)) DDF.Hinges.CreatorVsCommissionedAgentHinge.H_creator))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.HISC.TARGUM.NEOFITI.MEMRA",
+     "kind": "Historical",
+     "title": "Targum Neofiti 1, Genesis 1:3 and Exodus 12:42 (Aramaic Memra of the Lord)",
+     "sourceDigest": "6bf3fcfc134b129a5e9459ec47c65e02a5331522fa19f8ab4c2abf3ff049ea20",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.HISC.NEOFITI.ARAMAIC_WORD_MEDIATOR",
+     "sourceId": "SRC.HISC.TARGUM.NEOFITI.MEMRA",
+     "label": "Palestinian Targum Memra offers a Jewish Aramaic background for Johannine Logos",
+     "originalBasis": "Genesis 1:3 and the Exodus 12:42 Poem of the Four Nights associate the Memra of the Lord with creation, light, and covenantal presence, paralleling John 1:1-14 within synagogue scripture translation.",
+     "formalParameterTag": "second_temple.aramaic.memra_logos_comparator",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISC.NEOFITI.PERIPHRASIS_AND_DATING_LIMIT",
+     "sourceId": "SRC.HISC.TARGUM.NEOFITI.MEMRA",
+     "label": "Late manuscript date and reverential-periphrasis usage limit hypostatic readings",
+     "originalBasis": "Because Codex Neofiti 1 was copied in 1504 CE and Memra often functions as a translation buffer for YHWH's direct speech or action, many scholars resist treating targumic Memra as a distinct pre-Christian personal hypostasis.",
+     "formalParameterTag": "second_temple.aramaic.memra_periphrasis_caution",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e7c5c8f8285391c8f16bddff58b70bb0590ac17b633fb110be91516fe5a65ee6"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Palestinian Targum Memra offers a Jewish Aramaic exegetical comparator for Word, creation, and light",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e7c5c8f8285391c8f16bddff58b70bb0590ac17b633fb110be91516fe5a65ee6"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Late 1504 CE manuscript date, Galilean dialect, and reverential periphrasis constrain hypostatic claims",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e7c5c8f8285391c8f16bddff58b70bb0590ac17b633fb110be91516fe5a65ee6"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e7c5c8f8285391c8f16bddff58b70bb0590ac17b633fb110be91516fe5a65ee6"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e7c5c8f8285391c8f16bddff58b70bb0590ac17b633fb110be91516fe5a65ee6"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e7c5c8f8285391c8f16bddff58b70bb0590ac17b633fb110be91516fe5a65ee6"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e7c5c8f8285391c8f16bddff58b70bb0590ac17b633fb110be91516fe5a65ee6"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e7c5c8f8285391c8f16bddff58b70bb0590ac17b633fb110be91516fe5a65ee6"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e7c5c8f8285391c8f16bddff58b70bb0590ac17b633fb110be91516fe5a65ee6"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e7c5c8f8285391c8f16bddff58b70bb0590ac17b633fb110be91516fe5a65ee6"
+  }
+ ]
+}

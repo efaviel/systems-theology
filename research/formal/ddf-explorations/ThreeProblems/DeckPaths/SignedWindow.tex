@@ -1,0 +1,238 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.88in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\title{The optimal logarithmic excess of the signed-face construction}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+Take the two bounded signed-face orders of \texttt{Core/Arms.tex} or
+\texttt{DeckParity/ExactDeck.lean}, with \(r\ge4\) labels and \(L\ge2\).
+Their first different directed deck size is denoted by \(j(r,L)\).
+For each \(k\) let \(T_k\) be the least total size of one of these
+opposite-sign pairs whose actual directed decks agree through \(k\).
+Every such pair is nonisomorphic and nondual, has the five equal profiles,
+and has connected interiors by \texttt{DeckPaths/FoldAsymptotic.lean}.
+The definition of \(T_k\) includes pairs whose actual decks agree beyond
+the sufficient range provided by the construction.
+
+It also covers two family members initially presented with independent
+parameters. The common joint degree profile recovers the interior rank
+sizes and hence the missing degrees, by subtracting the comparison
+degree from the opposite rank size. The largest missing degree is
+\(r+1\), attained at every positive singleton. Thus the label counts
+coincide, and the common total size then fixes \(L\). Only the
+opposite-sign pair can yield a collision at those parameters.
+
+\begin{theorem}\label{main}
+For every \(r\ge4,\ L\ge2\),
+\[
+  (r-1)L\ \le\ j(r,L)\
+     \le (r-1)L+60(r+2)^2.
+\]
+Consequently the minimum over the signed-face family satisfies
+\[
+                \lim_{k\longrightarrow\infty}
+          \frac{(T_k-k)\log_2 k}{k}=1.
+\]
+\end{theorem}
+
+The polynomial error in the separating card bound is independent of
+the exponential core size. Together with \texttt{PendantLower.tex},
+one can use the smaller of \(60(r+2)^2\) and
+\((r+2)2^r-3+\binom r2+1\) at each finite \(r\).
+
+\section{Counting unmarked walks and marked vertices}
+Work in the undirected graph of missing comparisons. Its branch
+vertices are the signed faces \((S,\sigma)\), one for each sign on each
+nonempty proper subset of \(\{0,\ldots,r-1\}\), and only the instance
+sign on the full set. Each face of size at least two has an ordinary
+link to \((S\setminus\{i\},\sigma(-1)^{|\{a\in S:a<i\}|})\) for every
+\(i\in S\). Replace every such link by a private path of length two.
+The two singleton signs for each label are joined by a private path of
+length four. A private tail of length \(L+i\) attaches to the positive
+singleton of label \(i\). The branch vertices have degree at least
+\(r-1\) and the other vertices have degree at most two. The maximum
+degree of the whole graph is \(r+1\). In fact its only degree values
+are in \(\{1,2,r-1,r,r+1\}\). A nonsingleton face below the penultimate
+rank has \(r\) ordinary incident links. A penultimate face has
+\(r-1\) or \(r\), the full face has \(r\), and a singleton has degree
+\(r\) or \(r+1\) after its pair corridor and possible tail are included.
+
+We use sums over graph vertices of products of adjacency entries and
+equalities or inequalities of vertex variables. If the expansion of
+each term uses at most \(b\) variables, its value is determined by
+the unmarked induced decks through \(b\). Indeed, partition assignments
+according to coincident variables, then count the injections on each
+card of the resulting size. Sums and rational linear combinations
+preserve this assertion. Multiplying two expressions permits independent
+values of all their new variables, so their extra variable costs add.
+An indicator of any subset of the five possible degrees costs at
+most four additional vertices. Interpolate
+the indicator polynomial and expand
+\(\deg x=\sum_y A(x,y)\). Paths below are simple when explicitly
+specified as such, which uses only inequalities of existing variables.
+
+\paragraph{The ordered ports.}
+For a branch vertex \(p\) and a neighbor \(v\), the first edge
+\((p,v)\) of a true tail can be recognized with a fixed-radius
+test. Count the simple paths starting with this edge that meet either
+of two conditions.
+\begin{itemize}
+\item A path of length one, two, or three ends in degree one and
+all its internal vertices have degree two.
+\item A path of length four has all four vertices after \(p\) of
+degree at most two.
+\end{itemize}
+Multiply by the branch indicator at \(p\). The result is exactly
+one on a first tail edge and zero on every other oriented edge.
+Every core corridor from a branch reaches another branch after
+two or four edges, and every first tail edge admits exactly one
+of the listed continuations.
+
+Choose \(r\) distinct marked branch vertices \(p_i\), each with a
+marked first tail edge. For \(0\le i<r-1\) require a simple path
+of length \(L+i\) continuing along that edge, with endpoint of
+degree one. Once the first edge is known to point into the tail,
+the continuation is forced. Thus each of these tails must have
+exactly its prescribed length. Lengths are distinct, and the
+remaining positive port is assigned to \(p_{r-1}\). This pins
+all the \(p_i\) in their original order. The total length of the
+paths actually followed is
+\((r-1)L+\binom{r-1}{2}\).
+
+For each \(i\), identify the other singleton \(n_i\) of the same
+label by requiring a simple length-four path from \(p_i\) to a
+branch \(n_i\) through three vertices of degree two. There is
+exactly one such path. These tests only use the unmarked graph,
+and their only surviving assignments give the stated ordered
+singletons.
+
+\paragraph{Detecting the full rank.}
+Let \(B(x)\) be the branch indicator. The ordinary links between
+distinct branch vertices have indicator
+\[
+      E(x,y)=B(x)B(y)\mathbf1_{x\ne y}\sum_z A(x,z)A(z,y).
+\]
+Two distinct branches share one neighbor exactly when they form one
+ordinary link. Thus \(E\) gives the original graph of signed faces
+with its deletion links, and costs at most nine extra variables.
+A walk of length at most \(r\) with specified endpoints costs at
+most \(10r\) further variables. A sum over a specified set of
+possible endpoints has the same bound.
+
+Let \(W(x)\) count all ordinary-link walks of lengths from zero
+through \(r-2\) from \(x\) to any one of the \(2r\) marked singletons.
+A face of rank \(d\) has distance exactly \(d-1\) to the set of
+singletons, since a link changes the rank by one and successive
+deletions reach rank one. On branches, the condition \(W(x)=0\)
+therefore recognizes precisely the unique full face.
+
+The positive values taken by \(W\) in the two instances together
+form a set \(V\) of at most \(4r\) integers. To see this, a permutation
+\(\pi\) acts on the face graph of either fixed instance by
+\[
+ (S,\sigma)\longmapsto
+   (\pi S,\sigma\,\operatorname{sgn}(\pi)\chi_\pi(S)),
+\]
+where \(\chi_\pi(S)\) is the shuffle sign in the signed-face
+construction. The extra global factor fixes the sign of the full
+face; the deletion rule preserves links. The set of both signs on
+all singletons is invariant. At each rank the supports are transitive,
+and there are at most two orbits of signed faces, one for each possible
+sign over a fixed support. The unequal tails have no effect on \(E\)
+or \(W\) evaluated on the correctly marked singleton set.
+It follows that
+\[
+                 Z(x)=\prod_{v\in V}(1-W(x)/v)
+\]
+evaluates to the indicator of the full face on branches. All coefficients
+are common to the two graphs. This bounded-degree interpolation is
+the step that avoids including the entire core in the graph statistic.
+
+\section{A statistic with opposite outcomes}
+Sum over sequences \(x_1,\ldots,x_r\) with \(x_1=p_0\), using the
+factor \(Z(x_r)\prod_{j=2}^r E(x_{j-1},x_j)\). For each \(2\le j\le r\)
+multiply by the number of ordinary-link walks of length exactly \(j-1\)
+from \(x_j\) to either of \(p_{j-1},n_{j-1}\). Sum also over the
+port and partner assignments with all the tests above.
+
+Whenever the contribution is nonzero, \(x_r\) is the full face.
+A walk of length \(r-1\) from rank one to rank \(r\) increases the
+rank at every step. In particular \(x_j\) has rank \(j\) and its
+support extends the preceding one. A walk of length \(j-1\) down
+to a singleton must delete a label at every step. Such a walk to
+either singleton of label \(j-1\) exists precisely when that
+label lies in the support of \(x_j\). Hence the successive supports
+are exactly \(\{0,\ldots,j-1\}\). Deleting the new, largest
+label \(j-1\) gives a sign change by \((-1)^{j-1}\).
+Starting at \(p_0\) with positive sign forces the last sign to be
+\((-1)^{\binom r2}\). This sequence exists in the instance with that
+sign. The walk from \(x_j\) to either singleton with the new label
+can delete the other \(j-1\) labels in any order, giving
+\((j-1)!\) choices. Thus the statistic evaluates to
+\(\prod_{i=1}^{r-1}i!\) in that instance and zero in the other.
+
+Here is a variable bound for the fully expanded sum. The marked
+ports, first edges, long rays with degree-one endpoints, and paired
+singletons together use at most
+\((r-1)L+\binom{r-1}{2}+50r\) variables. In detail, each first-edge test needs
+at most four further walk vertices and five degree tests, and each
+partner test needs three internal vertices and four degree tests.
+The long rays add at most \((r-1)L+\binom{r-1}{2}\) vertices and
+at most \(r-1\) endpoint degree tests. The full-rank gate costs at
+most \(40r^2\) extra variables. The increasing sequence and
+its link tests cost at most \(10r\). The singleton membership
+tests cost at most \(10\binom r2\). Their sum is below
+\((r-1)L+60(r+2)^2\).
+
+The rank sizes agree in the two orders. As proved in
+\path{RankThresholds.tex} and \path{PendantLower.tex},
+the bounded directed decks through any size and the common degree
+profile determine the unmarked missing-graph decks through that
+size, even when individual induced order cards acquire isolates.
+The separating statistic therefore gives the upper bound on \(j(r,L)\).
+The lower bound is the deck matching theorem
+\path{DeckParity.exact_decks}.
+
+\section{Optimizing across the family}
+Write \(u=\log_2 k\). The known construction with
+\(r=\lfloor u-3\log_2 u\rfloor\) and \(L=\lfloor k/(r-1)\rfloor+1\)
+gives
+\[
+ T_k-k\le \frac{k}{r-1}+(r+2)2^r+r+\binom r2-1.
+\]
+Here \(r/u\to1\), and \((r+2)2^r=O(k/u^2)\), so the upper limit
+in Theorem~\ref{main} is at most one. In particular \(T_k\le2k\)
+eventually. Choose a minimizing pair with parameters \(r,L\)
+at each such \(k\) and write \(M=60(r+2)^2\). From the total size
+\[
+        T_k=(r+2)2^r+rL+\binom r2-1
+\]
+we get \(r\le u+O(1)\) and \(M=O(u^2)\). Its decks agree through
+\(k\), so \(k<j(r,L)\le(r-1)L+M\). The size is at least \(rL\), hence
+\[
+   T_k-k\ge L-M\ge \frac{k-M}{r-1}-M .
+\]
+After multiplying by \(u/k\), the polynomial error tends to zero
+and \(u/(r-1)\ge1-o(1)\). This proves the matching lower limit.
+Other classes of causal orders can have different additive excess.
+
+\paragraph{Check.}
+\path{check_signed_window.py} starts from the raw adjacency
+lists returned by \path{Core/CheckArms.py}, anonymizes each graph,
+recovers the marked singleton tuple using the bounded tests, and
+evaluates the walk expression and rational interpolation directly.
+It verifies the two stated values for both signs at
+\(4\le r\le9\), with \(L=2\) and \(L=9\).
+The kernel theorem \path{DeckPaths.SignedFlag.ordered_walk_sign}
+proves that the actual signed-face links and singleton walk tests
+force the terminal bit. The lemma \path{signAt_choose} identifies
+that bit with \(\binom r2\bmod 2\). The unmarked graph statistic,
+its card budget, and the optimized limit are proved above.
+\end{document}

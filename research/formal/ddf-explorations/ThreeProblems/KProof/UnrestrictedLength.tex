@@ -1,0 +1,188 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\newtheorem{theorem}{Theorem}
+\newcommand{\K}{\mathcal K}
+\newcommand{\T}{\mathsf T}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+\title{A polynomial length bound for greatest-gain walks\\on connected threshold codes}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-3em}
+
+\begin{theorem}
+Fix $n\ge4$. Start at any threshold code on $n$ vertices whose initial
+bits are $01$ and whose last bit is $1$. At each step choose a
+strictly improving flip of greatest random-walk Kemeny gain among
+all flips that preserve those three fixed bits. All ties are allowed.
+For $n\ge20000$, every such walk has at most $24 n^{10}$ flips.
+For $4\le n<20000$ there are at most $2^{n-3}-1$ flips.
+In particular the uniform worst-case length is $O(n^{10})$.
+\end{theorem}
+
+For the certified candidates, \texttt{KProof/CertifiedLength.lean}
+proves a quadratic bound. Here the walk can
+take any legal flip that maximizes the gain. The argument uses the
+strict rational inequalities proved in the cited Lean files and keeps
+their denominators before selecting a flip.
+
+\section*{The range and the size of a step}
+
+Fix a target $v$, and choose $u$ minimizing the first-passage time
+$M(u,v)$. An off-target minimum would give
+$M(u,v)=1+\sum_w P_{uw}M(w,v)\ge1+M(u,v)$, since transition
+probabilities sum to one. The minimum is therefore $M(v,v)=0$.
+Stationary averaging gives $\K\ge0$. The order-$n$ maximum over
+connected threshold codes is attained by a pineapple, by the Wave 16
+optimal selector theorem.
+For $t=n-1$ and a proper pineapple parameter $2\le r\le n-2$ its value is
+\[
+ t-3+\frac2{r+1}+\frac{t(2r+1)}{2t+r(r-1)}<2n.
+\]
+Indeed the last fraction is at most $(2r+1)/2$, since its denominator
+is at least $2t$. It suffices to exhibit, at each suboptimal code of
+order at least $20000$,
+one legal gain of at least $1/(12n^9)$.
+
+Write $R$ for the number of ones and $S$ for the sum of their positions,
+indexed from zero. Thus $S$ is the edge count and $0<S<n^2$. Every
+neighbor considered has the same bound on its edge count.
+Write $\T(R)=R(R+1)/2$ and $D=S-\T(R)$. These are integers.
+There are $n-R-1$ zeros in positive positions, each followed by the
+terminal one. Consequently $D\ge n-R-1$.
+At a code with a first zero after $a$ initial ones, we have $R+2\le n$
+because the leading zero and the first gap are distinct. Write $x=a+1$ for
+that zero and $q=R-a$ for the number of later ones. Codes having a gap
+and $q=1$ are precisely the proper pineapples in this class.
+
+For $q\ge2$, let $j$ be the position of a selected later one and let
+$K\ge2$ count the ones at and after that position. Both $x$ and $j$ are
+interior positions at least two. Put $Q=R+1$, $H=j+K=Q+G$, where $G$
+counts the preceding zeros in positive positions. We have $H\le n$,
+since there are only $n-j$ positions from $j$ onwards.
+Let $\Delta_x,\Delta_j$ be the gains from insertion at $x$ and deletion
+at $j$. The identity \texttt{segment\_pair} in \texttt{KLocal/Pair.lean}
+gives the paired comparison $p$ by
+\[
+ p=\frac{S+x}{x}\Delta_x+\frac{S-j}{j}\Delta_j .
+\]
+Both weights are positive. Their sum is at most $n^2$ because
+$S+x$ and $S-j$ are edge counts at order $n$, each at most
+$n(n-1)/2$. The weights of $jp$ therefore sum to at most $n^3$.
+A positive rational lower bound $u$ on $p$ or $jp$ gives at least
+one gain of size $u/n^2$ or $u/n^3$, respectively.
+A positive rational number with positive integral common denominator
+$A$ is at least $1/A$.
+
+\section*{Uniform bounds for the alternatives}
+
+Use the following cases in order for $n\ge20000$. Every displayed
+denominator is a common denominator, so reduction to lowest terms
+can only strengthen the lower estimate. The integer numerator estimates for
+the six rational expressions are proved in \texttt{KProof/GainDenominators.lean}.
+
+\paragraph{Pineapples and complete codes.}
+A suboptimal proper pineapple has an improving adjacent proper
+pineapple by \texttt{pineapple\_neighbor\_ascent} in
+\texttt{KContinuum/PineappleStep.lean}. Each of the two displayed
+pineapple values has denominator dividing
+$(r+1)(2t+r(r-1))\le n^3$ with its own parameter $r$.
+Their positive difference is at least $1/n^6$.
+At a complete code delete the penultimate bit. In the proof of
+\texttt{preserving\_complete} in \texttt{KSearch/Preserving.lean},
+the magnitude $(R'^2+2R'-1)/2$ for $R'=n-2$ is multiplied by a
+positive integer and divided by the product of the two edge counts.
+The gain is therefore at least $1/(2n^4)$.
+
+\paragraph{At most 65 ones.}
+From now on $q\ge2$. If $R\le65$, then $S\ge n-1\ge R(R+2)$.
+The proof of \texttt{first\_gap\_improves} in
+\texttt{KSearch/FirstGap.lean} gives
+\[
+ S(S+x)\Delta_x \ \ge\ x\,\operatorname{gapFloor}(R,q,S)>0 .
+\]
+Here the negative of the suffix term is nonnegative.
+The denominator of \texttt{gapFloor} divides $4q(R+1)(R+2)$,
+which is at most $4n^3$. Since $x\ge1$ the gain is at least
+$1/(4n^7)$.
+
+\paragraph{Small excess.}
+Suppose $R\ge66$ and $4D^2\le R^3$. For $a\ge2$, delete the last
+initial one. With $e=D-q\ge0$ and
+$S'=\T(R-1)+2q+e$, the proof of \texttt{delete\_initial\_end}
+in \texttt{Core/Head.lean} bounds the positive normalized gain below by
+\[
+ -\operatorname{gapFloor}(R-1,q,S')-\frac{2e^2}{R+2}(1-1/q)>0 .
+\]
+The normalization on the graph gain is the product of two edge counts,
+and the displayed lower bound carries an additional factor $a\ge1$
+in that identity. Its denominator divides $4qR(R+1)(R+2)\le4n^4$.
+The gain is at least $1/(4n^8)$.
+
+If $a=1$, delete the first one after the gap. Write $m=q$, let $b$ be
+the first gap length, $j=b+2$ the deletion position and $E=D-bm$.
+The quantity $\operatorname{shortBound}(m,b,E)>0$ bounds
+$S(S-j)\Delta_j$ from below
+(\texttt{Core/Preserve.lean}, \texttt{delete\_after\_gap\_of\_bound}
+and \texttt{short\_positive}).
+All its parameters are integers and a common denominator is
+\[
+ 4(m-1)m(m+1)(m+2)(j+m)\le4n^5 .
+\]
+Indeed the two head terms have denominators dividing
+$4(m-1)(m+1)$ and $4m(m+2)$. The suffix head denominator divides
+$m(m-1)(j+m)$, and the final correction denominator divides
+$(m-1)(j+m)$. This gives a gain of at least $1/(4n^9)$.
+
+\paragraph{Large excess and $R\le3q$.}
+Now $R\ge66$ and $R^3<4D^2$. At the upper median take
+$K=\lfloor q/2\rfloor+1$. By \texttt{four\_fifths\_bound} in
+\texttt{KContinuum/MedianAscent.lean} and the positive budget in
+\texttt{KContinuum/Budget.lean}, the paired comparison $p$ is at least
+\[
+ \frac{D(5q-R-2)}{5q(R+1)(R+2)}
+ -\frac K{H(H-1)}-\frac{R+q+2}{(R+1)(R+2)}>0 .
+\]
+Its denominator divides $5q(R+1)(R+2)H(H-1)\le5n^5$.
+One of the two candidate gains is at least $1/(5n^7)$.
+
+\paragraph{Large excess and $3q\le R$.}
+If $R<225$ then $D\ge n-R-1\ge19775>qR$, since
+$qR\le224^2/3$. If $D\ge qR$ at any $R\ge66$, the first-rank test
+uses $h=0$, $d=qR$ and the strict coarse bound
+(\texttt{KSearch/FirstCaps.lean} and \texttt{KProof/RankBridge.lean}).
+In the remaining case $R\ge225$ and $D<qR$, take the natural rank
+offset of \texttt{refined\_rank} in \texttt{KLocal/RefinedRank.lean}
+and $d=D$. Its three endpoint tests and the interval lemma give the
+strict coarse bound for the actual integer $G$. In either case
+$h=q-K$, $d$ and $G$ are integers. The proof of \texttt{long\_rough}
+in \texttt{KDelta/LongRank.lean} gives $jp\ge f>0$, where
+\[
+ \begin{aligned}
+ f={}&\frac{G(G-1)}H-\left(1-\frac{3q}R\right)\frac{hG}q
+      -\frac{hG(G+1)}{2q(q-1)}-\frac{4H}{3Q}\\
+    &+\frac{Q(2h+2G+1)}{4q^2H}\max\{d-qG,0\}.
+ \end{aligned}
+\]
+Its denominator divides $12 R q^2(q-1)QH\le12n^6$.
+One of the two candidate gains is at least $1/(12n^9)$.
+
+\section*{Length}
+
+All cases give the stated per-step bound. Greatest-gain selection
+preserves that bound even if the chosen flip differs from both candidates.
+Strict increase and the range $[0,2n)$ bound the number of steps by
+$24n^{10}$ for $n\ge20000$. For the finite remaining orders the
+$n-3$ mutable bits give $2^{n-3}$ states. Strict increase prevents
+repetition. This proves the theorem. \hfill$\square$
+
+The unrestricted bound here is a mathematical consequence of the cited
+Lean inequalities. The kernel also checks the correspondence between certified
+candidates and legal single-bit flips in \texttt{KProof/CandidateFlip.lean}.
+
+\end{document}

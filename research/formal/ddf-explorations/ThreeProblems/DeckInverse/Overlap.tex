@@ -1,0 +1,204 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\title{A full card of overlapping four-point orders in near-full deck collisions}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+Write \(N\) for the four-point order with exactly three strict
+comparisons \(a<b,\ c<b,\ c<d\). Its comparability graph is the
+induced four-vertex path \(P_4\). Every transitive orientation of
+that graph gives an isomorphic order. The directed \(k\)-deck of
+an \(m\)-point order is the multiset of induced \(k\)-point order types.
+For \(k\le m\) it gives all smaller decks by counting extensions.
+
+\begin{theorem}\label{main}
+Let \(k\ge4\) and \(k\le m\le8k/7\). If two nonisomorphic
+\(m\)-point posets have the same directed \(k\)-deck, their common
+deck contains a card with an ordering \(v_1,\ldots,v_k\) such that
+the first four vertices induce \(N\), and each later vertex belongs
+to an induced \(N\) with three earlier vertices. Each initial segment
+of length \(j\ge4\) therefore contains at least \(j-3\) distinct
+induced copies of \(N\).
+\end{theorem}
+
+The theorem gives at least \(k-3\) induced \(N\)'s in each order.
+Along every sequence of ordinary collisions with \(k\to\infty\)
+and \(m/k\to1\) this is at least \((1-o(1))m\), all in one
+induced suborder. It applies to both connected and unrestricted causal
+minima for all sufficiently large \(k\), with \(m\) their interior size.
+The two outer bounds can be removed from deck equality
+by \path{DeckPaths/NearFull.tex}, and \(m/k\to1\) at both minima by
+\path{Core/Arms.tex}. The finite bounds in \path{DeckInverse/Factors.tex}
+put both minimizing interiors in the window for every \(k\ge58688\).
+The nine-port construction of \path{Core/Arms.tex} gives the
+independent cutoff \(k\ge317744\).
+
+\section{The outer component and its directed attachments}
+
+A graph is \(p\)-connected if for every nontrivial partition of
+its vertices an induced \(P_4\) meets both parts. Its \(p\)-components
+are the maximal induced \(p\)-connected subgraphs, including the
+singleton vertices lying on no such path. They partition the vertex
+set. Equivalently they are the components of the hypergraph of induced
+\(P_4\)'s. In particular every \(p\)-connected subset lies entirely
+inside one \(p\)-component.
+
+If a graph \(G\) and its complement are connected and \(G\) is
+not \(p\)-connected, it has a unique proper separable \(p\)-component
+\(J\) with a separation \((A,B)\) such that every vertex of
+\(R=V(G)-J\) is adjacent to all of \(A\) and to none of \(B\).
+Both parts are nonempty. The separation of \(J\) is unique, and
+every vertex of \(J\) belongs to an induced \(P_4\) crossing that
+separation with its middle vertices in \(A\) and its ends in \(B\).
+These are the decomposition and separation theorems of Jamison and
+Olariu, stated as Theorems 2.1 and 2.3 by Babel and Olariu.
+\href{https://doi.org/10.1137/S0895480191196812}{Jamison and Olariu,
+\emph{P-components and the homogeneous decomposition of graphs}}.
+\href{https://digitalcommons.odu.edu/computerscience_fac_pubs/119}
+{Babel and Olariu, \emph{On the structure of graphs with few \(P_4\)'s}}.
+
+Suppose \(G\) is a comparability graph and retain the order on \(J\).
+Each \(a\in A\) is adjacent to some \(b\in B\) by its crossing path.
+If \(a<b\), transitivity forces \(a<x\) for every \(x\in R\), since
+\(x<a<b\) would contradict \(x\)'s nonadjacency to \(b\). If \(b<a\),
+every \(x\in R\) must instead be below \(a\). Each \(b\in B\) is
+incomparable to all of \(R\). Hence \(R\) is an order module, meaning
+that every exterior point is uniformly below it, uniformly above it,
+or incomparable to every member of it. Its entire one-hole substitution
+context is determined by the directed type of \(J\).
+
+Say a vertex outside a \(p\)-component \(C\) has \emph{uniform adjacency}
+to it when it sees all or none of its vertices in \(G\). Write
+\(b(C)\) for the number of such exterior vertices. We have \(b(J)=0\),
+since \(A,B\ne\varnothing\). Every different \(C\) lies inside \(R\)
+and each vertex of \(J\) has uniform adjacency to \(C\).
+Thus \(J\) is exactly the \(p\)-component with \(b(C)=0\).
+
+\section{Whole-component extension counts}
+
+By Theorem 3.6 of Babel and Olariu, each nonsingleton \(p\)-connected
+graph admits a vertex ordering beginning with a headless spider
+and preserving \(p\)-connectivity after each subsequent insertion.
+In a comparability graph a headless spider has only four vertices.
+Its body is a chain and its legs are an antichain. In a thin spider on
+at least three body vertices, a leg adjacent solely to a middle body
+vertex would also have to compare to one of its neighbors in the chain.
+In a thick spider the legs missing the bottom and the top body vertices
+respectively would lie on opposite sides of a middle member, contrary
+to their incomparability. With two body vertices the spider is \(P_4\).
+This proves that a \(p\)-component of a comparability graph of size
+at least \(k\ge4\) contains a \(p\)-connected \(k\)-card of the form
+claimed in Theorem~\ref{main}. At every insertion apply \(p\)-connectivity
+to the cut separating the new singleton from its predecessors.
+\href{https://digitalcommons.odu.edu/computerscience_fac_pubs/119}
+{Babel and Olariu, Theorem 3.6}.
+
+\begin{lemma}\label{rows}
+Suppose the directed \(k\)-deck has no \(p\)-connected \(k\)-card.
+It determines the multiset of directed \(p\)-component types, including
+their largest size \(L<k\). Put \(u=k-L\). For each type \(T\) and
+each \(0\le j\le u\), the deck determines the complete counts of
+marked extensions consisting of a whole \(p\)-component of type \(T\)
+and \(j\) distinct exterior points. The component is a distinguished
+subset and the exterior points are unordered.
+\end{lemma}
+\begin{proof}
+The ordering just established implies that every component has size
+less than \(k\). Descend in size over all directed \(p\)-connected
+types. For a type \(T\) subtract from its raw copy count the known
+contributions from inside each larger component. The remaining copies
+are exactly the whole components of that type. This also works for
+singletons and gives \(L\).
+
+Now descend a second time, computing the marked rows for every
+\(j\le u\) at each size. If \(|T|=h\), the raw counts with an arbitrary
+marked copy \(W\) of \(T\) and \(j\) other vertices are read from the
+\((h+j)\)-deck, since \(h+j\le L+u=k\). Each \(W\) has a unique
+containing component \(C\). For \(|C|>h\), use the already computed
+rows of \(C\) with \(z\) exterior points for every \(0\le z\le j\).
+On each such marked order count the choices of \(W\subset C\) of
+type \(T\) and \(j-z\) more points inside \(C-W\) which, together
+with the \(z\) given exterior points, yield the specified smaller row.
+Each unwanted configuration occurs once since \(C\) and its exterior
+subset are unique. Subtracting all those contributions gives the
+whole-component rows claimed.
+\end{proof}
+
+Let \(g\) be the multiplicity of \(T\). The rows of
+Lemma~\ref{rows} give the binomial moments
+\[
+         \sum_{C\text{ of type }T}\binom{b(C)}j,\qquad 0\le j\le u.
+\]
+Indeed count exactly the marked rows whose exterior points are all
+uniformly adjacent to the marked component. If \(g\le u\), Newton's
+identities recover the entire multiset of \(g\) values from the first
+\(g\) moments, after converting binomial moments to power sums.
+In particular the presence of zero, and therefore the assertion
+that \(T\) is the outer component type, is recognized in this case.
+
+\section{Cancellation in a terminal pair}
+
+\begin{theorem}\label{terminal}
+Let two nonisomorphic orders on \(s>k\ge4\) points have identical
+directed \(k\)-decks. Suppose that in both orders the comparability
+graph and its complement are connected, and that every proper order
+module has size at most \(k\). Their common deck contains a
+\(p\)-connected \(k\)-card. This assertion has no upper bound on \(s/k\).
+\end{theorem}
+\begin{proof}
+Otherwise apply Lemma~\ref{rows}, obtaining a common component catalogue
+and \(u=k-L\ge1\). Both full comparability graphs have a proper outer
+component, since a \(p\)-connected graph on \(s>k\) would give the
+required card. The two outer directed types must differ. If they
+agreed, the directed attachments already proved would give the same
+one-hole context in both orders. Its cancellation recovers equal
+decks through \(k\) for the two residual modules. To see this, for
+each \(j\le k\) subtract all \(j\)-cards meeting the outer component.
+Each nonempty exterior subset uses a residual card of size strictly
+less than \(j\), whose contribution is known by induction. At the
+residual module size, which is at most \(k\), its entire type is
+determined. This would identify the two orders.
+
+Both different outer types must have multiplicity at least \(u+1\)
+in the common catalogue. Otherwise the preceding moment test identifies
+one of them in both orders. Write \(h\) for the smaller of the two
+sizes, and \(d=s-k\ge1\). Take one component of maximum size \(L\).
+At least \(2u+1\) of the catalogue entries of size at least \(h\)
+still remain. Consequently
+\[
+                 (2u+1)h\le s-L=d+u .
+\]
+On the other hand the residual of each outer component is a proper
+order module of size at most \(k\), so \(h\ge d\).
+The two inequalities imply \(2ud\le u\), impossible for positive
+integers \(d,u\). This proves Theorem~\ref{terminal}.
+\end{proof}
+
+For \(k\le m\le8k/7\), the terminal reduction of
+\path{DeckInverse/Factors.tex} gives equal-deck nonisomorphic induced
+suborders on the same \(s>k\) points satisfying the hypotheses of
+Theorem~\ref{terminal}. Its \(p\)-connected \(k\)-card is present in
+the original deck and has the required ordering. Distinct insertions
+supply distinct copies of \(N\) because their last vertices differ.
+This proves Theorem~\ref{main}. In particular the ordinary directed
+\(k\)-deck reconstructs every order in this range whose largest
+\(p\)-component has size strictly less than \(k\).
+
+The Lean kernel checks the forced direction, uniqueness of the corrected
+rows, and component size bound in \path{DeckInverse/ComponentRows.lean}.
+It also checks zero detection from the first \(g\) binomial moments of
+\(g\) natural numbers in \path{DeckInverse/Moments.lean}.
+The native replay in
+\path{DeckInverse/CheckRows.py} recovered 129,397 marked whole-component
+extensions on all 2,451 orders through seven points and three nested
+orders through twelve. It also checked the directed attachments in
+83 proper outer components of 57 types.
+
+\end{document}
+

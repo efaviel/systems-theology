@@ -1,0 +1,789 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.019",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.019",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "32822852e23e16d564163f3ea04d6943aafd6866588bcc50176369a749fa7f77"
+    },
+    "text": "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.019 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.019",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "773d23a95bd4026674e93bc8b8e5402bbb3d24bd669a82d1368512e57b89c460"
+    },
+    "text": "For Hos 2:14-23 (MT 2:16-25), Codex Leningradensis and Old Greek LXX (rendering מְפַתֶּיהָ as πλανῶ αὐτήν and וְאֵרַשְׂתִּיךְ as μνηστεύσομαί σε) preserve the betrothal sequence and three-name reversal (later cited in Rom 9:25 and 1 Pet 2:10). For Mic 7:18-20, Codex Leningradensis (preserving the pronoun shift from 1cp 'our iniquities' to 3mp כָּל־חַטֹּאותָם in 7:19), MurXII (preserving fragments of Micah 7 matching MT), and LXX (smoothing 7:19 to 1cp πάσας τὰς ἁμαρτίας ἡμῶν) closely attest the hymn. For Isa 19:25, Codex Leningradensis (MT) and pre-Christian 1QIsaᵃ agree verbatim on the bold Hebrew apposition naming Egypt 'my people' and Assyria 'work of my hands'; Old Greek LXX diverges sharply (εὐλογημένος ὁ λαός μου ὁ ἐν Αἰγύπτῳ καὶ ὁ ἐν Ἀσσυρίοις καὶ ἡ κληρονομία μου Ἰσραήλ, 'my people who are in Egypt and in Assyria'), reflecting a secondary Hellenistic-Jewish narrowing to diaspora Israelites living inside those empires.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.019 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "HOS 2:16",
+     "startToken": "280020160011",
+     "endToken": "280020160011",
+     "sourceHash": "fef3c224abc0f91969e15a4fe8e4a710f6b6eaf828535f35a89313a0e7292993"
+    },
+    "text": "לָכֵן",
+    "status": "extant",
+    "editionRef": "SRC.SE5.HOS.2.14-23, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "MIC 7:18",
+     "startToken": "330070180011",
+     "endToken": "330070180011",
+     "sourceHash": "fad4ddb1f065f21b15a4f09ed2531d883a07823a66beb58f96d9ffe58e73aa57"
+    },
+    "text": "מִי",
+    "status": "extant",
+    "editionRef": "SRC.SE5.MIC.7.18-20, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ISA 19:23",
+     "startToken": "230190230011",
+     "endToken": "230190230011",
+     "sourceHash": "6987cc72adc12baa6294277bf9973f804729f89685a9ded5cd3b9f470ea213b6"
+    },
+    "text": "בְּ",
+    "status": "extant",
+    "editionRef": "SRC.SE4.ISA.19.23-25, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.019",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "57e6ecfaec857dac91f556a418c2b0c307b8b480c85a0561b88fa2297b2addb8"
+    },
+    "text": "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Admissible\nWilderness speech and renewed betrothal replace mastery with justice, mercy, and peace\nDirectly grounded in MT 2:16-25's מְפַתֶּיהָ, וְדִבַּרְתִּי עַל־לִבָּהּ, replacement of בַּעֲלִי by אִישִׁי, disarmament of bow and sword, and threefold וְאֵרַשְׂתִּיךְ in righteousness, justice, steadfast love, and compassion.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.019 verdict 1, R.SE5.HOS2.RESTORATIVE_COVENANT_PERSUASION, SRC.SE5.HOS.2.14-23"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.019",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "5afa4a40cadd39bf470f1112e2c3ec633ce59b06762dea1127bf84878ceebf11"
+    },
+    "text": "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Admissible\nGod does not retain anger forever because he delights in steadfast love and casts away sins\nDirectly translates לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא and וְתַשְׁלִיךְ בִּמְצֻלוֹת יָם כָּל־חַטֹּאותָם, anchored in ancestral oaths across MT, MurXII, and LXX.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.019 verdict 2, R.SE5.MIC7.ASYMMETRIC_MERCY_OVER_WRATH, SRC.SE5.MIC.7.18-20"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.019",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "ae836a1f8bf73058776eb62c23f5bef838a8495d5888ad97f37d6d199810ddaa"
+    },
+    "text": "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Admissible\nMT extends Israel's own titles directly to former oppressors Egypt and Assyria alongside Israel\nExact appositional grammar attested unanimously by both MT and pre-Christian 1QIsaᵃ (בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל), standing as the harder primary Hebrew reading over against LXX's diaspora-locative paraphrase.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.019 verdict 3, R.SE4.ISA19.RADICAL_COVENANT_EXPANSION_ENEMIES, SRC.SE4.ISA.19.23-25"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.019",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "70b51ae5ba09b6326b21c1cc17fab47e10151b2515289aa8c2b153d50cbb24f0"
+    },
+    "text": "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Constrained\nOld Greek LXX Isaiah 19:25 restricts 'my people' to Israelite diaspora communities living inside Egypt and Assyria\nAttested in Old Greek LXX (ὁ ἐν Αἰγύπτῳ καὶ ὁ ἐν Ἀσσυρίοις), yet text-critically secondary against the unanimous pre-Christian Hebrew apposition in 1QIsaᵃ and MT, which lacks any locative preposition בְּ before Egypt or Assyria.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.019 verdict 4, PHIL.ECE.019.local.4, SRC.SE5.HOS.2.14-23, SRC.SE5.MIC.7.18-20, SRC.SE4.ISA.19.23-25"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.019",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "bb7a7a184ec4e38bc67a077ebaa428a153959097c20ff5a39210b1d4b05fab66"
+    },
+    "text": "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Constrained\nHosea 2:14-23 depicts gentle persuasion in isolation from the coercive threats of MT 2:4-15\nWhile MT 2:16-25 genuinely turns to heart-speech and betrothal in justice and mercy, ignoring the immediately preceding threats of public stripping and hedging in MT 2:4-15 omits the chapter's sharp internal literary tension.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.019 verdict 5, PHIL.ECE.019.local.5, SRC.SE5.HOS.2.14-23, SRC.SE5.MIC.7.18-20, SRC.SE4.ISA.19.23-25"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל",
+      "senseId": "R.SE5.HOS2.RESTORATIVE_COVENANT_PERSUASION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in MT 2:16-25's מְפַתֶּיהָ, וְדִבַּרְתִּי עַל־לִבָּהּ, replacement of בַּעֲלִי by אִישִׁי, disarmament of bow and sword, and threefold וְאֵרַשְׂתִּיךְ in righteousness, justice, steadfast love, and compassion.",
+    "citation": "PHIL.ECE.019 verdict 1, R.SE5.HOS2.RESTORATIVE_COVENANT_PERSUASION, SRC.SE5.HOS.2.14-23",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל",
+      "senseId": "R.SE5.MIC7.ASYMMETRIC_MERCY_OVER_WRATH"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly translates לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא and וְתַשְׁלִיךְ בִּמְצֻלוֹת יָם כָּל־חַטֹּאותָם, anchored in ancestral oaths across MT, MurXII, and LXX.",
+    "citation": "PHIL.ECE.019 verdict 2, R.SE5.MIC7.ASYMMETRIC_MERCY_OVER_WRATH, SRC.SE5.MIC.7.18-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל",
+      "senseId": "R.SE4.ISA19.RADICAL_COVENANT_EXPANSION_ENEMIES"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Exact appositional grammar attested unanimously by both MT and pre-Christian 1QIsaᵃ (בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל), standing as the harder primary Hebrew reading over against LXX's diaspora-locative paraphrase.",
+    "citation": "PHIL.ECE.019 verdict 3, R.SE4.ISA19.RADICAL_COVENANT_EXPANSION_ENEMIES, SRC.SE4.ISA.19.23-25",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Attested in Old Greek LXX (ὁ ἐν Αἰγύπτῳ καὶ ὁ ἐν Ἀσσυρίοις), yet text-critically secondary against the unanimous pre-Christian Hebrew apposition in 1QIsaᵃ and MT, which lacks any locative preposition בְּ before Egypt or Assyria.",
+    "citation": "PHIL.ECE.019 verdict 4, PHIL.ECE.019.local.4, SRC.SE5.HOS.2.14-23, SRC.SE5.MIC.7.18-20, SRC.SE4.ISA.19.23-25",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל",
+      "senseId": "PHIL.ECE.019.local.4"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Attested in Old Greek LXX (ὁ ἐν Αἰγύπτῳ καὶ ὁ ἐν Ἀσσυρίοις), yet text-critically secondary against the unanimous pre-Christian Hebrew apposition in 1QIsaᵃ and MT, which lacks any locative preposition בְּ before Egypt or Assyria.",
+    "citation": "PHIL.ECE.019 verdict 4, PHIL.ECE.019.local.4, SRC.SE5.HOS.2.14-23, SRC.SE5.MIC.7.18-20, SRC.SE4.ISA.19.23-25",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. While MT 2:16-25 genuinely turns to heart-speech and betrothal in justice and mercy, ignoring the immediately preceding threats of public stripping and hedging in MT 2:4-15 omits the chapter's sharp internal literary tension.",
+    "citation": "PHIL.ECE.019 verdict 5, PHIL.ECE.019.local.5, SRC.SE5.HOS.2.14-23, SRC.SE5.MIC.7.18-20, SRC.SE4.ISA.19.23-25",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל",
+      "senseId": "PHIL.ECE.019.local.5"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "While MT 2:16-25 genuinely turns to heart-speech and betrothal in justice and mercy, ignoring the immediately preceding threats of public stripping and hedging in MT 2:4-15 omits the chapter's sharp internal literary tension.",
+    "citation": "PHIL.ECE.019 verdict 5, PHIL.ECE.019.local.5, SRC.SE5.HOS.2.14-23, SRC.SE5.MIC.7.18-20, SRC.SE4.ISA.19.23-25",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "For Hos 2:14-23 (MT 2:16-25), Codex Leningradensis and Old Greek LXX (rendering מְפַתֶּיהָ as πλανῶ αὐτήν and וְאֵרַשְׂתִּיךְ as μνηστεύσομαί σε) preserve the betrothal sequence and three-name reversal (later cited in Rom 9:25 and 1 Pet 2:10). For Mic 7:18-20, Codex Leningradensis (preserving the pronoun shift from 1cp 'our iniquities' to 3mp כָּל־חַטֹּאותָם in 7:19), MurXII (preserving fragments of Micah 7 matching MT), and LXX (smoothing 7:19 to 1cp πάσας τὰς ἁμαρτίας ἡμῶν) closely attest the hymn. For Isa 19:25, Codex Leningradensis (MT) and pre-Christian 1QIsaᵃ agree verbatim on the bold Hebrew apposition naming Egypt 'my people' and Assyria 'work of my hands'; Old Greek LXX diverges sharply (εὐλογημένος ὁ λαός μου ὁ ἐν Αἰγύπτῳ καὶ ὁ ἐν Ἀσσυρίοις καὶ ἡ κληρονομία μου Ἰσραήλ, 'my people who are in Egypt and in Assyria'), reflecting a secondary Hellenistic-Jewish narrowing to diaspora Israelites living inside those empires."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "לָכֵן"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "מִי"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "בְּ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Wilderness speech and renewed betrothal replace mastery with justice, mercy, and peace",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Admissible\nWilderness speech and renewed betrothal replace mastery with justice, mercy, and peace\nDirectly grounded in MT 2:16-25's מְפַתֶּיהָ, וְדִבַּרְתִּי עַל־לִבָּהּ, replacement of בַּעֲלִי by אִישִׁי, disarmament of bow and sword, and threefold וְאֵרַשְׂתִּיךְ in righteousness, justice, steadfast love, and compassion."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Wilderness speech and renewed betrothal replace mastery with justice, mercy, and peace",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Admissible\nWilderness speech and renewed betrothal replace mastery with justice, mercy, and peace\nDirectly grounded in MT 2:16-25's מְפַתֶּיהָ, וְדִבַּרְתִּי עַל־לִבָּהּ, replacement of בַּעֲלִי by אִישִׁי, disarmament of bow and sword, and threefold וְאֵרַשְׂתִּיךְ in righteousness, justice, steadfast love, and compassion."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. God does not retain anger forever because he delights in steadfast love and casts away sins",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Admissible\nGod does not retain anger forever because he delights in steadfast love and casts away sins\nDirectly translates לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא and וְתַשְׁלִיךְ בִּמְצֻלוֹת יָם כָּל־חַטֹּאותָם, anchored in ancestral oaths across MT, MurXII, and LXX."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. God does not retain anger forever because he delights in steadfast love and casts away sins",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Admissible\nGod does not retain anger forever because he delights in steadfast love and casts away sins\nDirectly translates לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא and וְתַשְׁלִיךְ בִּמְצֻלוֹת יָם כָּל־חַטֹּאותָם, anchored in ancestral oaths across MT, MurXII, and LXX."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. MT extends Israel's own titles directly to former oppressors Egypt and Assyria alongside Israel",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Admissible\nMT extends Israel's own titles directly to former oppressors Egypt and Assyria alongside Israel\nExact appositional grammar attested unanimously by both MT and pre-Christian 1QIsaᵃ (בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל), standing as the harder primary Hebrew reading over against LXX's diaspora-locative paraphrase."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. MT extends Israel's own titles directly to former oppressors Egypt and Assyria alongside Israel",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Admissible\nMT extends Israel's own titles directly to former oppressors Egypt and Assyria alongside Israel\nExact appositional grammar attested unanimously by both MT and pre-Christian 1QIsaᵃ (בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל), standing as the harder primary Hebrew reading over against LXX's diaspora-locative paraphrase."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. Old Greek LXX Isaiah 19:25 restricts 'my people' to Israelite diaspora communities living inside Egypt and Assyria",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Constrained\nOld Greek LXX Isaiah 19:25 restricts 'my people' to Israelite diaspora communities living inside Egypt and Assyria\nAttested in Old Greek LXX (ὁ ἐν Αἰγύπτῳ καὶ ὁ ἐν Ἀσσυρίοις), yet text-critically secondary against the unanimous pre-Christian Hebrew apposition in 1QIsaᵃ and MT, which lacks any locative preposition בְּ before Egypt or Assyria."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. Old Greek LXX Isaiah 19:25 restricts 'my people' to Israelite diaspora communities living inside Egypt and Assyria",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Constrained\nOld Greek LXX Isaiah 19:25 restricts 'my people' to Israelite diaspora communities living inside Egypt and Assyria\nAttested in Old Greek LXX (ὁ ἐν Αἰγύπτῳ καὶ ὁ ἐν Ἀσσυρίοις), yet text-critically secondary against the unanimous pre-Christian Hebrew apposition in 1QIsaᵃ and MT, which lacks any locative preposition בְּ before Egypt or Assyria."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. Hosea 2:14-23 depicts gentle persuasion in isolation from the coercive threats of MT 2:4-15",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Constrained\nHosea 2:14-23 depicts gentle persuasion in isolation from the coercive threats of MT 2:4-15\nWhile MT 2:16-25 genuinely turns to heart-speech and betrothal in justice and mercy, ignoring the immediately preceding threats of public stripping and hedging in MT 2:4-15 omits the chapter's sharp internal literary tension."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. Hosea 2:14-23 depicts gentle persuasion in isolation from the coercive threats of MT 2:4-15",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל\nLinguistically Constrained\nHosea 2:14-23 depicts gentle persuasion in isolation from the coercive threats of MT 2:4-15\nWhile MT 2:16-25 genuinely turns to heart-speech and betrothal in justice and mercy, ignoring the immediately preceding threats of public stripping and hedging in MT 2:4-15 omits the chapter's sharp internal literary tension."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.019",
+    "hingeOrDomain": "Restorative persuasion, asymmetric steadfast love over wrath, and former-enemy covenant inclusion",
+    "title": "Wilderness betrothal (Hosea 2:14-23), delight in chesed (Micah 7:18-20), and Egypt/Assyria blessed (Isaiah 19:23-25)",
+    "sourceIds": [
+     "SRC.SE5.HOS.2.14-23",
+     "SRC.SE5.MIC.7.18-20",
+     "SRC.SE4.ISA.19.23-25"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ... וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים / לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא / בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל",
+    "transliteration": "ʾānōkî məpatteyhā ... wədibbartî ʿal-libbāh ... wəʾēraśtîk lî bəṣedeq ûbəmišpāṭ ûbəḥesed ûbəraḥămîm / lōʾ-heḥĕzîq lāʿad ʾappô kî-ḥāpēṣ ḥesed hûʾ / bārûk ʿammî miṣrayim ûmaʿăśēh yāday ʾaššûr wənaḥălātî yiśrāʾēl",
+    "morphologicalAndSyntacticAnalysis": "In Hos 2:14-23 (MT 2:16-25) Piel participle מְפַתֶּיהָ (from פָּתָה, 'persuade/allure') pairs with tender idiom וְדִבַּרְתִּי עַל־לִבָּהּ ('speak to her heart', cf. Gen 34:3; Isa 40:2), replacing domination-title בַּעֲלִי ('my master/Baal') with relational אִישִׁי ('my husband', MT 2:18), breaking bow and sword (MT 2:20), and repeating Piel sequential perfect וְאֵרַשְׂתִּיךְ ('I will betroth you') three times with בְּ-phrases of צֶדֶק (righteousness), מִשְׁפָּט (justice), חֶסֶד (steadfast love), and רַחֲמִים (compassion, MT 2:21-22), reversing the judgment names of Hos 1. Honest contextual reading also notes that these restorative lines immediately follow severe threats of stripping and restraint in MT 2:4-15. In Mic 7:18-20, opening with wordplay on the prophet's name (מִי־אֵל כָּמוֹךָ), Qal participles נֹשֵׂא עָוֺן וְעֹבֵר עַל־פֶּשַׁע echo Exod 34:7, and Hiphil perfect לֹא־הֶחֱזִיק לָעַד אַפּוֹ ('he does not retain his anger forever') is explained by verbal adjective כִּי־חָפֵץ חֶסֶד הוּא ('for he delights in steadfast love'), casting sins into sea depths (7:19) to keep the oaths to Jacob and Abraham (7:20). In Isa 19:23-25, five 'in that day' sayings culminate in a highway (מְסִלָּה) joining Egypt and Assyria in shared worship and a startling threefold appositional blessing: בָּרוּךְ עַמִּי מִצְרַיִם ('blessed is my people, Egypt'), וּמַעֲשֵׂה יָדַי אַשּׁוּר ('and the work of my hands, Assyria'), וְנַחֲלָתִי יִשְׂרָאֵל ('and my inheritance, Israel'), assigning Israel's signature covenant titles directly to former imperial oppressors.",
+    "secondTempleAndManuscriptEvidence": "For Hos 2:14-23 (MT 2:16-25), Codex Leningradensis and Old Greek LXX (rendering מְפַתֶּיהָ as πλανῶ αὐτήν and וְאֵרַשְׂתִּיךְ as μνηστεύσομαί σε) preserve the betrothal sequence and three-name reversal (later cited in Rom 9:25 and 1 Pet 2:10). For Mic 7:18-20, Codex Leningradensis (preserving the pronoun shift from 1cp 'our iniquities' to 3mp כָּל־חַטֹּאותָם in 7:19), MurXII (preserving fragments of Micah 7 matching MT), and LXX (smoothing 7:19 to 1cp πάσας τὰς ἁμαρτίας ἡμῶν) closely attest the hymn. For Isa 19:25, Codex Leningradensis (MT) and pre-Christian 1QIsaᵃ agree verbatim on the bold Hebrew apposition naming Egypt 'my people' and Assyria 'work of my hands'; Old Greek LXX diverges sharply (εὐλογημένος ὁ λαός μου ὁ ἐν Αἰγύπτῳ καὶ ὁ ἐν Ἀσσυρίοις καὶ ἡ κληρονομία μου Ἰσραήλ, 'my people who are in Egypt and in Assyria'), reflecting a secondary Hellenistic-Jewish narrowing to diaspora Israelites living inside those empires.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SE5.HOS2.RESTORATIVE_COVENANT_PERSUASION",
+      "readingLabel": "Wilderness speech and renewed betrothal replace mastery with justice, mercy, and peace",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in MT 2:16-25's מְפַתֶּיהָ, וְדִבַּרְתִּי עַל־לִבָּהּ, replacement of בַּעֲלִי by אִישִׁי, disarmament of bow and sword, and threefold וְאֵרַשְׂתִּיךְ in righteousness, justice, steadfast love, and compassion."
+     },
+     {
+      "readingId": "R.SE5.MIC7.ASYMMETRIC_MERCY_OVER_WRATH",
+      "readingLabel": "God does not retain anger forever because he delights in steadfast love and casts away sins",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly translates לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא and וְתַשְׁלִיךְ בִּמְצֻלוֹת יָם כָּל־חַטֹּאותָם, anchored in ancestral oaths across MT, MurXII, and LXX."
+     },
+     {
+      "readingId": "R.SE4.ISA19.RADICAL_COVENANT_EXPANSION_ENEMIES",
+      "readingLabel": "MT extends Israel's own titles directly to former oppressors Egypt and Assyria alongside Israel",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Exact appositional grammar attested unanimously by both MT and pre-Christian 1QIsaᵃ (בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל), standing as the harder primary Hebrew reading over against LXX's diaspora-locative paraphrase."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Old Greek LXX Isaiah 19:25 restricts 'my people' to Israelite diaspora communities living inside Egypt and Assyria",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Attested in Old Greek LXX (ὁ ἐν Αἰγύπτῳ καὶ ὁ ἐν Ἀσσυρίοις), yet text-critically secondary against the unanimous pre-Christian Hebrew apposition in 1QIsaᵃ and MT, which lacks any locative preposition בְּ before Egypt or Assyria."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Hosea 2:14-23 depicts gentle persuasion in isolation from the coercive threats of MT 2:4-15",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "While MT 2:16-25 genuinely turns to heart-speech and betrothal in justice and mercy, ignoring the immediately preceding threats of public stripping and hedging in MT 2:4-15 omits the chapter's sharp internal literary tension."
+     }
+    ],
+    "frictionResolutionSummary": "Hosea 2, Micah 7, and the primary Hebrew text of Isaiah 19:23-25 (MT and 1QIsaᵃ) anchor covenant renewal in persuasive love, non-permanent wrath subordinate to חֶסֶד, and blessing extended even to former enemy empires without revoking Israel's standing as נַחֲלָתִי. In the formal covenant theorem, incorporating the nations preserves every existing promise owed to Israel identically while extending shared covenant promises to the incorporated nations.",
+    "formalWitnessTheorem": "DDF.CovenantAndCanon.incorporation_preserves_every_israel_promise",
+    "witnessModuleName": "DDF.CovenantAndCanon",
+    "witnessTypeSignature": "∀ {P : Type} (before : DDF.CovenantAndCanon.Covenant P) (shared : P → Prop), And ((before.incorporate shared).member DDF.CovenantAndCanon.People.nations) (And (∀ (p : P), Iff ((before.incorporate shared).owes DDF.CovenantAndCanon.People.israel p) (before.owes DDF.CovenantAndCanon.People.israel p)) (∀ (p : P), shared p → (before.incorporate shared).owes DDF.CovenantAndCanon.People.nations p))",
+    "witnessAxiomProfile": "pure"
+   },
+   "sources": [
+    {
+     "id": "SRC.SE5.HOS.2.14-23",
+     "kind": "Scripture",
+     "title": "Hosea 2:14-23 (Wilderness speech and renewed betrothal)",
+     "sourceDigest": "0112b966adf5011fd52af1b224f7ff0838ee908c2a0bba6fe9ca1a8c5a309c84",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (WLC 4.20)",
+       "variantNote": "MT Hosea 2:16-25 (English Hosea 2:14-23). English Hosea 2:14-23 corresponds to MT Hosea 2:16-25. Replaces baʿălî (my Baal/master) with ʾîšî (my husband), announces a covenant with wild animals and the breaking of bow, sword, and war (MT 2:20), and reverses all three children's names.",
+       "stability": "Attested in WLC; follows immediately after the threats of stripping and restraint in MT 2:4-15 (English 2:2-13)."
+      },
+      {
+       "editionOrManuscript": "LXX, Hosea 2:16-25",
+       "variantNote": "Renders məpatteyhā as planō autēn (I lead her / persuade her) and wəʾēraśtîk as mnēsteusomai se (I will betroth you); the reversed names are cited in Romans 9:25 and 1 Peter 2:10.",
+       "stability": "Preserves the three-name reversal sequence."
+      }
+     ],
+     "blocks": "hbo/28-HOS.tlr|HOS 2:16-25",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE5.MIC.7.18-20",
+     "kind": "Scripture",
+     "title": "Micah 7:18-20 (Who is a God like you, pardoning iniquity and delighting in steadfast love?)",
+     "sourceDigest": "575e0db897583cec1252a2850ddd75da8dcc62dadac2629f3b4d054004091829",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (WLC 4.20)",
+       "variantNote": "Micah 7:18-20. Opens with wordplay on the prophet's name Micah (mî-ʾēl kāmôkā, 'who is a God like you?'), contrasts non-permanent anger with delight in ḥesed (7:18), and closes with casting sins into the depths of the sea and keeping oaths to Jacob and Abraham (7:19-20).",
+       "stability": "Attested in WLC; 7:19 shifts from first-person plural 'our iniquities' to third-person plural 'all their sins'."
+      },
+      {
+       "editionOrManuscript": "MurXII and LXX, Micah 7:18-20",
+       "variantNote": "MurXII preserves fragments of Micah 7 matching MT; LXX reads 'all our sins' (pasas tas hamartias hēmōn) in 7:19, smoothing the pronoun shift.",
+       "stability": "Hebrew and Greek witnesses agree on the closing hymn apart from the pronoun in 7:19."
+      }
+     ],
+     "blocks": "hbo/33-Mic.tlr|MIC 7:18-20",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE4.ISA.19.23-25",
+     "kind": "Scripture",
+     "title": "Isaiah 19:23-25 (Highway joining Egypt, Assyria, and Israel in common blessing)",
+     "sourceDigest": "47a07e54c6f34f2e853f5e93e6e45eadfde13faf69e6f47f90b476be24c5510f",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Isaiah 19:23-25. Closes the five 'in that day' (bayyôm hahûʾ) sayings of Isaiah 19:16-25 with a threefold blessing naming Egypt, Assyria, and Israel in parallel apposition.",
+       "stability": "MT wording is direct and unambiguous."
+      },
+      {
+       "editionOrManuscript": "1QIsa^a and LXX, Isaiah 19:25",
+       "variantNote": "1QIsa^a agrees with MT's wording; LXX renders v. 25 as 'Blessed is my people who are in Egypt and who are in Assyria, and my inheritance Israel,' turning the foreign nations into places where Israel dwells.",
+       "stability": "MT/1QIsa^a and LXX diverge sharply on whether Egypt and Assyria themselves receive the titles."
+      }
+     ],
+     "blocks": "hbo/23-Isa.tlr|ISA 19:23-25",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SE5.HOS2.RESTORATIVE_COVENANT_PERSUASION",
+     "sourceId": "SRC.SE5.HOS.2.14-23",
+     "label": "Wilderness speech and renewed betrothal replace mastery with justice, mercy, and peace",
+     "originalBasis": "אָנֹכִי מְפַתֶּיהָ ... וְדִבַּרְתִּי עַל־לִבָּהּ ('I will allure her ... and speak to her heart', MT 2:16) and the threefold betrothal בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים (MT 2:21) replace בַּעֲלִי ('my master') with אִישִׁי ('my husband') and break the bow and sword (MT 2:20)",
+     "formalParameterTag": "covenant.hos2.persuasive_restorative_betrothal",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SE5.MIC7.ASYMMETRIC_MERCY_OVER_WRATH",
+     "sourceId": "SRC.SE5.MIC.7.18-20",
+     "label": "God does not retain anger forever because he delights in steadfast love and casts away sins",
+     "originalBasis": "לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד הוּא ('he does not retain his anger forever, for he delights in steadfast love', 7:18) and וְתַשְׁלִיךְ בִּמְצֻלוֹת יָם כָּל־חַטֹּאותָם (7:19) anchor pardon in YHWH's character and the oaths to Jacob and Abraham (7:20)",
+     "formalParameterTag": "theology.mic7.asymmetric_mercy_over_bounded_wrath",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE4.ISA19.RADICAL_COVENANT_EXPANSION_ENEMIES",
+     "sourceId": "SRC.SE4.ISA.19.23-25",
+     "label": "MT extends Israel's own titles directly to former oppressors Egypt and Assyria alongside Israel",
+     "originalBasis": "Both MT and 1QIsa^a read bārûk ʿammî miṣrayim ûmaʿăśēh yāday ʾaššûr wənaḥălātî yiśrāʾēl, placing Egypt ('my people'), Assyria ('work of my hands'), and Israel ('my inheritance') in parallel apposition.",
+     "formalParameterTag": "covenant.isa19.former_enemies_blessed_as_peoples",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fbc5ba2e51cdc5f3007597292e57fccea328d29cf1d88f6de16e6f2c30700d5"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Wilderness speech and renewed betrothal replace mastery with justice, mercy, and peace",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fbc5ba2e51cdc5f3007597292e57fccea328d29cf1d88f6de16e6f2c30700d5"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. God does not retain anger forever because he delights in steadfast love and casts away sins",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fbc5ba2e51cdc5f3007597292e57fccea328d29cf1d88f6de16e6f2c30700d5"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. MT extends Israel's own titles directly to former oppressors Egypt and Assyria alongside Israel",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fbc5ba2e51cdc5f3007597292e57fccea328d29cf1d88f6de16e6f2c30700d5"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. Old Greek LXX Isaiah 19:25 restricts 'my people' to Israelite diaspora communities living inside Egypt and Assyria",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fbc5ba2e51cdc5f3007597292e57fccea328d29cf1d88f6de16e6f2c30700d5"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. Hosea 2:14-23 depicts gentle persuasion in isolation from the coercive threats of MT 2:4-15",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fbc5ba2e51cdc5f3007597292e57fccea328d29cf1d88f6de16e6f2c30700d5"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fbc5ba2e51cdc5f3007597292e57fccea328d29cf1d88f6de16e6f2c30700d5"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fbc5ba2e51cdc5f3007597292e57fccea328d29cf1d88f6de16e6f2c30700d5"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fbc5ba2e51cdc5f3007597292e57fccea328d29cf1d88f6de16e6f2c30700d5"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fbc5ba2e51cdc5f3007597292e57fccea328d29cf1d88f6de16e6f2c30700d5"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fbc5ba2e51cdc5f3007597292e57fccea328d29cf1d88f6de16e6f2c30700d5"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fbc5ba2e51cdc5f3007597292e57fccea328d29cf1d88f6de16e6f2c30700d5"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fbc5ba2e51cdc5f3007597292e57fccea328d29cf1d88f6de16e6f2c30700d5"
+  }
+ ]
+}

@@ -1,0 +1,787 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.004",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.004",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "51bbf669d703c9cad2ff987785d0fbba5739579f49718e12e2119c80de3d378a"
+    },
+    "text": "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.004 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.004",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "b5fcbf3ef494529a1e2622bbb16d213e15f7a00d37170af6c8ac39e44b51e23a"
+    },
+    "text": "West Semitic Ugaritic texts attest the exact parallel idioms ʿdt ʾilm ('assembly of the gods', KTU 1.15 II 7,11) and bn ʾil ('sons of El'), illuminating עֲדַת־אֵל and בְּנֵי עֶלְיוֹן (compare 4QDeutʲ and LXX Deut 32:8 'sons of God'). At Qumran, 11Q13 (11QMelchizedek, col. II, lines 9-11) quotes Ps 82:1-2 verbatim and applies the presiding אֱלֹהִים to Melchizedek judging Belial and his spirits, giving early Jewish attestation of a heavenly-council reading. LXX Ps 81:1 translates literally ἐν συναγωγῇ θεῶν, ἐν μέσῳ δὲ θεοὺς διακρίνει. John 10:34-36 cites Ps 82:6 (ἐγὼ εἶπα· θεοί ἐστε) regarding 'those to whom the word of God came', and Targum Psalms and b. Avodah Zarah 5a explore human Israelite or judicial applications.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.004 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "PSA 82:1",
+     "startToken": "190820010011",
+     "endToken": "190820010011",
+     "sourceHash": "dd448c6c99ae778ea08295a15b8d67972b7d61b231e19e2024452bce56216653"
+    },
+    "text": "מִזְמוֹר",
+    "status": "extant",
+    "editionRef": "SRC.OT.PS.82.1-8, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.11QMELCH",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "511c5a2dc1b4b43f430e1a1211f1deeb87d323f2e93aed51fe3a62feaa04e44b"
+    },
+    "text": "Melchizedek and the jubilee",
+    "status": "extant",
+    "editionRef": "SRC.HISX.11QMELCH registered title"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JHN 10:28",
+     "startToken": "43010028001",
+     "endToken": "43010028001",
+     "sourceHash": "70d6b36825f41be7a259d753811533b5f54dac96bfbf3506bd1f0d04da727003"
+    },
+    "text": "κἀγώ",
+    "status": "extant",
+    "editionRef": "SRC.NT.JOHN.10.28-38, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.004",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "a1b1ab31dcab76603299753de816fa575e94520f81ed7ff83f27bdad2822ce50"
+    },
+    "text": "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Ruled Out\nPsalm 82 endorses deference to corrupt rulers on the strength of their exalted titles\nThe prosecutorial question עַד־מָתַי, the four rescue imperatives in vv. 3-4, and the verdict in vv. 6-7 strip officeholders of standing precisely for partiality toward the wicked and neglect of the vulnerable.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.004 verdict 1, R.PHIL.ECE004.R1, SRC.OT.PS.82.1-8"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.004",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "1fe6998bf13f7c1b7ea7b2b852e41801420edf895b1c728ba31bb5d2393d0bcf"
+    },
+    "text": "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Ruled Out\nPsalm 82 affirms metaphysical polytheism of co-equal sovereign deities\nOne presiding God unilaterally convenes the court, condemns the accused אֱלֹהִים to mortal death (v. 7), and claims universal inheritance over all nations (v. 8, תִנְחַל בְּכָל־הַגּוֹיִם).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.004 verdict 2, R.PHIL.ECE004.R2, SRC.OT.PS.82.1-8"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.004",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "104a4620f883fdc9b95217ec3a96b00c22e1a6844bad6b199431538185298331"
+    },
+    "text": "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Admissible\nJudgment on rulers turns decisively on rescuing and defending the powerless\nDirectly anchored in the four plural imperatives of vv. 3-4 and the anti-partiality charge of v. 2, holding identically under either identification of the accused.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.004 verdict 3, R.OT.PS.82.1-8.RESCUE, SRC.OT.PS.82.1-8"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.004",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "6ea0d0c5d8bd07262278f2cdcc7e7488f0dc6314e1270e389e641c16f1d72a6e"
+    },
+    "text": "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Admissible\nThe defendants are heavenly council beings condemned for unjust rule over the nations\nStrongly supported by עֲדַת־אֵל, בְּנֵי עֶלְיוֹן, the adversative contrast כְּאָדָם תְּמוּתוּן ('you shall die like humans'), Ugaritic parallels, and 11Q13.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.004 verdict 4, R.OT.PS.82.1-8.HEAVENLY_COUNCIL, SRC.OT.PS.82.1-8"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.004",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "bd021ba5d3fdf5b3c6e424e19e66878b5cd2a715595c86f7461a8e13c07a7b15"
+    },
+    "text": "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Constrained\nThe defendants are human judges and monarchs addressed with exalted representative titles\nFits the concrete courtroom injunctions of vv. 2-4 and later Targumic/Johannine reception, yet requires reading כְּאָדָם תְּמוּתוּן and עֲדַת־אֵל metaphorically rather than at face value.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.004 verdict 5, R.OT.PS.82.1-8.HUMAN_JUDGES, SRC.OT.PS.82.1-8"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The prosecutorial question עַד־מָתַי, the four rescue imperatives in vv. 3-4, and the verdict in vv. 6-7 strip officeholders of standing precisely for partiality toward the wicked and neglect of the vulnerable.",
+    "citation": "PHIL.ECE.004 verdict 1, R.PHIL.ECE004.R1, SRC.OT.PS.82.1-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. One presiding God unilaterally convenes the court, condemns the accused אֱלֹהִים to mortal death (v. 7), and claims universal inheritance over all nations (v. 8, תִנְחַל בְּכָל־הַגּוֹיִם).",
+    "citation": "PHIL.ECE.004 verdict 2, R.PHIL.ECE004.R2, SRC.OT.PS.82.1-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ",
+      "senseId": "R.OT.PS.82.1-8.RESCUE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly anchored in the four plural imperatives of vv. 3-4 and the anti-partiality charge of v. 2, holding identically under either identification of the accused.",
+    "citation": "PHIL.ECE.004 verdict 3, R.OT.PS.82.1-8.RESCUE, SRC.OT.PS.82.1-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ",
+      "senseId": "R.OT.PS.82.1-8.HEAVENLY_COUNCIL"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Strongly supported by עֲדַת־אֵל, בְּנֵי עֶלְיוֹן, the adversative contrast כְּאָדָם תְּמוּתוּן ('you shall die like humans'), Ugaritic parallels, and 11Q13.",
+    "citation": "PHIL.ECE.004 verdict 4, R.OT.PS.82.1-8.HEAVENLY_COUNCIL, SRC.OT.PS.82.1-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Fits the concrete courtroom injunctions of vv. 2-4 and later Targumic/Johannine reception, yet requires reading כְּאָדָם תְּמוּתוּן and עֲדַת־אֵל metaphorically rather than at face value.",
+    "citation": "PHIL.ECE.004 verdict 5, R.OT.PS.82.1-8.HUMAN_JUDGES, SRC.OT.PS.82.1-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ",
+      "senseId": "R.OT.PS.82.1-8.HUMAN_JUDGES"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Fits the concrete courtroom injunctions of vv. 2-4 and later Targumic/Johannine reception, yet requires reading כְּאָדָם תְּמוּתוּן and עֲדַת־אֵל metaphorically rather than at face value.",
+    "citation": "PHIL.ECE.004 verdict 5, R.OT.PS.82.1-8.HUMAN_JUDGES, SRC.OT.PS.82.1-8",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "West Semitic Ugaritic texts attest the exact parallel idioms ʿdt ʾilm ('assembly of the gods', KTU 1.15 II 7,11) and bn ʾil ('sons of El'), illuminating עֲדַת־אֵל and בְּנֵי עֶלְיוֹן (compare 4QDeutʲ and LXX Deut 32:8 'sons of God'). At Qumran, 11Q13 (11QMelchizedek, col. II, lines 9-11) quotes Ps 82:1-2 verbatim and applies the presiding אֱלֹהִים to Melchizedek judging Belial and his spirits, giving early Jewish attestation of a heavenly-council reading. LXX Ps 81:1 translates literally ἐν συναγωγῇ θεῶν, ἐν μέσῳ δὲ θεοὺς διακρίνει. John 10:34-36 cites Ps 82:6 (ἐγὼ εἶπα· θεοί ἐστε) regarding 'those to whom the word of God came', and Targum Psalms and b. Avodah Zarah 5a explore human Israelite or judicial applications."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "מִזְמוֹר"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Melchizedek and the jubilee"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "κἀγώ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Psalm 82 endorses deference to corrupt rulers on the strength of their exalted titles",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Ruled Out\nPsalm 82 endorses deference to corrupt rulers on the strength of their exalted titles\nThe prosecutorial question עַד־מָתַי, the four rescue imperatives in vv. 3-4, and the verdict in vv. 6-7 strip officeholders of standing precisely for partiality toward the wicked and neglect of the vulnerable."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Psalm 82 endorses deference to corrupt rulers on the strength of their exalted titles",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Ruled Out\nPsalm 82 endorses deference to corrupt rulers on the strength of their exalted titles\nThe prosecutorial question עַד־מָתַי, the four rescue imperatives in vv. 3-4, and the verdict in vv. 6-7 strip officeholders of standing precisely for partiality toward the wicked and neglect of the vulnerable."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. Psalm 82 affirms metaphysical polytheism of co-equal sovereign deities",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Ruled Out\nPsalm 82 affirms metaphysical polytheism of co-equal sovereign deities\nOne presiding God unilaterally convenes the court, condemns the accused אֱלֹהִים to mortal death (v. 7), and claims universal inheritance over all nations (v. 8, תִנְחַל בְּכָל־הַגּוֹיִם)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of Psalm 82 affirms metaphysical polytheism of co-equal sovereign deities",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Ruled Out\nPsalm 82 affirms metaphysical polytheism of co-equal sovereign deities\nOne presiding God unilaterally convenes the court, condemns the accused אֱלֹהִים to mortal death (v. 7), and claims universal inheritance over all nations (v. 8, תִנְחַל בְּכָל־הַגּוֹיִם)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Judgment on rulers turns decisively on rescuing and defending the powerless",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Admissible\nJudgment on rulers turns decisively on rescuing and defending the powerless\nDirectly anchored in the four plural imperatives of vv. 3-4 and the anti-partiality charge of v. 2, holding identically under either identification of the accused."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Judgment on rulers turns decisively on rescuing and defending the powerless",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Admissible\nJudgment on rulers turns decisively on rescuing and defending the powerless\nDirectly anchored in the four plural imperatives of vv. 3-4 and the anti-partiality charge of v. 2, holding identically under either identification of the accused."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. The defendants are heavenly council beings condemned for unjust rule over the nations",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Admissible\nThe defendants are heavenly council beings condemned for unjust rule over the nations\nStrongly supported by עֲדַת־אֵל, בְּנֵי עֶלְיוֹן, the adversative contrast כְּאָדָם תְּמוּתוּן ('you shall die like humans'), Ugaritic parallels, and 11Q13."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. The defendants are heavenly council beings condemned for unjust rule over the nations",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Admissible\nThe defendants are heavenly council beings condemned for unjust rule over the nations\nStrongly supported by עֲדַת־אֵל, בְּנֵי עֶלְיוֹן, the adversative contrast כְּאָדָם תְּמוּתוּן ('you shall die like humans'), Ugaritic parallels, and 11Q13."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. The defendants are human judges and monarchs addressed with exalted representative titles",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Constrained\nThe defendants are human judges and monarchs addressed with exalted representative titles\nFits the concrete courtroom injunctions of vv. 2-4 and later Targumic/Johannine reception, yet requires reading כְּאָדָם תְּמוּתוּן and עֲדַת־אֵל metaphorically rather than at face value."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. The defendants are human judges and monarchs addressed with exalted representative titles",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ\nLinguistically Constrained\nThe defendants are human judges and monarchs addressed with exalted representative titles\nFits the concrete courtroom injunctions of vv. 2-4 and later Targumic/Johannine reception, yet requires reading כְּאָדָם תְּמוּתוּן and עֲדַת־אֵל metaphorically rather than at face value."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.004",
+    "hingeOrDomain": "Judicial accountability of power and non-derogable rescue of the powerless",
+    "title": "The assembly of El (adat-el), the indicted elohim, and defending the weak in Psalm 82:1-8",
+    "sourceIds": [
+     "SRC.OT.PS.82.1-8",
+     "SRC.HISX.11QMELCH",
+     "SRC.NT.JOHN.10.28-38"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט ... שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ׃ פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ",
+    "transliteration": "ʾĕlōhîm niṣṣāb baʿădat-ʾēl bəqereb ʾĕlōhîm yišpōṭ ... šip̄ṭū-dal wəyātôm ʿānî wārāš haṣdîqū; palləṭū-dal wəʾebyôn miyyad rəšāʿîm haṣṣîlū",
+    "morphologicalAndSyntacticAnalysis": "Verse 1 uses אֱלֹהִים twice in contrasting grammatical roles: the presiding God stands (singular Niphal participle נִצָּב) in the construct phrase עֲדַת־אֵל ('assembly of El' or 'divine council') and judges (singular Qal imperfect יִשְׁפֹּט) בְּקֶרֶב אֱלֹהִים ('in the midst of gods / divine beings', semantically plural after בְּקֶרֶב). Verse 2 charges the plural defendants with judicial corruption (תִּשְׁפְּטוּ־עָוֶל) and courtroom partiality (פְנֵי רְשָׁעִים תִּשְׂאוּ, 'lifting up the faces of the wicked'; cf. Lev 19:15; Deut 10:17). Verses 3-4 issue four plural imperatives (שִׁפְטוּ Qal, הַצְדִּיקוּ Hiphil, פַּלְּטוּ Piel, הַצִּילוּ Hiphil) specifying the exact judicial test: vindicating and rescuing the weak (דַל), orphan (יָתוֹם), afflicted (עָנִי), destitute (רָשׁ), and needy (אֶבְיוֹן) from the power of the wicked. Verses 6-7 pronounce the sentence: 'I said, you are אֱלֹהִים and sons of the Most High (בְנֵי עֶלְיוֹן); nevertheless (אָכֵן), like mortals (כְּאָדָם) you shall die.' The adversative simile כְּאָדָם naturally fits heavenly beings stripped of immortality, though later exegesis also read it rhetorically of human rulers humbled to ordinary mortality.",
+    "secondTempleAndManuscriptEvidence": "West Semitic Ugaritic texts attest the exact parallel idioms ʿdt ʾilm ('assembly of the gods', KTU 1.15 II 7,11) and bn ʾil ('sons of El'), illuminating עֲדַת־אֵל and בְּנֵי עֶלְיוֹן (compare 4QDeutʲ and LXX Deut 32:8 'sons of God'). At Qumran, 11Q13 (11QMelchizedek, col. II, lines 9-11) quotes Ps 82:1-2 verbatim and applies the presiding אֱלֹהִים to Melchizedek judging Belial and his spirits, giving early Jewish attestation of a heavenly-council reading. LXX Ps 81:1 translates literally ἐν συναγωγῇ θεῶν, ἐν μέσῳ δὲ θεοὺς διακρίνει. John 10:34-36 cites Ps 82:6 (ἐγὼ εἶπα· θεοί ἐστε) regarding 'those to whom the word of God came', and Targum Psalms and b. Avodah Zarah 5a explore human Israelite or judicial applications.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.ECE004.R1",
+      "readingLabel": "Psalm 82 endorses deference to corrupt rulers on the strength of their exalted titles",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The prosecutorial question עַד־מָתַי, the four rescue imperatives in vv. 3-4, and the verdict in vv. 6-7 strip officeholders of standing precisely for partiality toward the wicked and neglect of the vulnerable."
+     },
+     {
+      "readingId": "R.PHIL.ECE004.R2",
+      "readingLabel": "Psalm 82 affirms metaphysical polytheism of co-equal sovereign deities",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "One presiding God unilaterally convenes the court, condemns the accused אֱלֹהִים to mortal death (v. 7), and claims universal inheritance over all nations (v. 8, תִנְחַל בְּכָל־הַגּוֹיִם)."
+     },
+     {
+      "readingId": "R.OT.PS.82.1-8.RESCUE",
+      "readingLabel": "Judgment on rulers turns decisively on rescuing and defending the powerless",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly anchored in the four plural imperatives of vv. 3-4 and the anti-partiality charge of v. 2, holding identically under either identification of the accused."
+     },
+     {
+      "readingId": "R.OT.PS.82.1-8.HEAVENLY_COUNCIL",
+      "readingLabel": "The defendants are heavenly council beings condemned for unjust rule over the nations",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Strongly supported by עֲדַת־אֵל, בְּנֵי עֶלְיוֹן, the adversative contrast כְּאָדָם תְּמוּתוּן ('you shall die like humans'), Ugaritic parallels, and 11Q13."
+     },
+     {
+      "readingId": "R.OT.PS.82.1-8.HUMAN_JUDGES",
+      "readingLabel": "The defendants are human judges and monarchs addressed with exalted representative titles",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Fits the concrete courtroom injunctions of vv. 2-4 and later Targumic/Johannine reception, yet requires reading כְּאָדָם תְּמוּתוּן and עֲדַת־אֵל metaphorically rather than at face value."
+     }
+    ],
+    "frictionResolutionSummary": "Whether the indicted אֱלֹהִים are angelic princes or human magistrates, Psalm 82 makes protection of the weak and destitute an unconditional test of legitimate authority. In the formal dignity-floor theorem, whenever a candidate policy breaches a non-derogable floor for even one bearer while an alternative upholds every floor, the valid rule is uniquely selected under every welfare ordering, including one scoring the breaching rule higher.",
+    "formalWitnessTheorem": "DDF.LawAndEthics.HumanDignityRightsAndNonDerogableFloors.FloorSystem.equal_standing_independent_of_utility",
+    "witnessModuleName": "DDF.LawAndEthics.HumanDignityRightsAndNonDerogableFloors",
+    "witnessTypeSignature": "∀ {Person : Type u_1} {Gate : Type u_2} {Conduct : Type u_3} {Route : DDF.LawAndEthics.HumanDignityRightsAndNonDerogableFloors.NonDerogableFloor → Type u_4} {standard : DDF.LawAndEthics.HumanDignityRightsAndNonDerogableFloors.FloorStandard Person Gate Conduct Route} (S : DDF.LawAndEthics.HumanDignityRightsAndNonDerogableFloors.FloorSystem Person Gate Conduct Route standard) {Option : Type u_5} {Score : Type u_6} [inst : Preorder Score] (policy : Option → DDF.LawAndEthics.HumanDignityRightsAndNonDerogableFloors.DerogablePolicy Person Gate Conduct) (c : DDF.LawAndEthics.HumanDignityRightsAndNonDerogableFloors.Circumstance) {good bad : Option}, S.ValidAt (policy good) c → ∀ {p : Person} {f : DDF.LawAndEthics.HumanDignityRightsAndNonDerogableFloors.NonDerogableFloor}, S.Breach ((policy bad).effect c p) p f → ∀ (score : Option → Score) (x : Option), Iff (S.Selected policy c (Set.instInsert.insert good (Set.instSingletonSet.singleton bad)) score x) (Eq x good)",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.PS.82.1-8",
+     "kind": "Scripture",
+     "title": "Psalm 82:1-8 (Rescue in the assembly of judgment)",
+     "sourceDigest": "c0a1f421b28c66aa104f8754e55f23900316938114003719dc187ca4d6b86aa2",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Psalm 82:4. The plural commands in Psalm 82:3-4 follow the charge of partiality in Psalm 82:2. The judgment in Psalm 82:6-7 returns to the defendants' status.",
+       "stability": "The obligation to protect is explicit across competing identifications of the defendants."
+      }
+     ],
+     "blocks": "hbo/19-Psa.tlr|PSA 82:1-8",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HISX.11QMELCH",
+     "kind": "Historical",
+     "title": "Melchizedek and the jubilee",
+     "sourceDigest": "e6395934ab37298f63351018a745bb61766d42daaa8c6345e2e06ea7bbd079c2",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.NT.JOHN.10.28-38",
+     "kind": "Scripture",
+     "title": "John 10:28-38 (The Father and the Son keep the sheep)",
+     "sourceDigest": "370a325591d8efc72b1131b27ca3a0efd7eb83d38bf541ea1f4b6c0634f2b58b",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "In John 10:29 the neuter wording makes the Father's gift the object of comparison. A masculine relative and comparative in other witnesses make the Father himself greater than all.",
+       "stability": "The competing constructions precede the unity saying in John 10:30."
+      },
+      {
+       "editionOrManuscript": "P66",
+       "variantNote": "John 10:30 has a neuter predicate for one and a plural verb for the Father and Jesus.",
+       "stability": "The syntax of the unity saying is directly attested."
+      }
+     ],
+     "blocks": "grc/04-john.tlr|JHN 10:28-38",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.ECE004.R1",
+     "sourceId": "SRC.OT.PS.82.1-8",
+     "label": "Psalm 82 endorses deference to corrupt rulers on the strength of their exalted titles",
+     "originalBasis": "The prosecutorial question עַד־מָתַי, the four rescue imperatives in vv. 3-4, and the verdict in vv. 6-7 strip officeholders of standing precisely for partiality toward the wicked and neglect of the vulnerable.",
+     "formalParameterTag": "philology.ruled_out.ece004.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE004.R2",
+     "sourceId": "SRC.OT.PS.82.1-8",
+     "label": "Psalm 82 affirms metaphysical polytheism of co-equal sovereign deities",
+     "originalBasis": "One presiding God unilaterally convenes the court, condemns the accused אֱלֹהִים to mortal death (v. 7), and claims universal inheritance over all nations (v. 8, תִנְחַל בְּכָל־הַגּוֹיִם).",
+     "formalParameterTag": "philology.ruled_out.ece004.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OT.PS.82.1-8.RESCUE",
+     "sourceId": "SRC.OT.PS.82.1-8",
+     "label": "A judgment on rulers turns on their treatment of the powerless",
+     "originalBasis": "The commands in Psalm 82:3-4 progress from securing judgment for the weak to delivering them from the hand of the wicked. A ruler's treatment of particular vulnerable people is the issue before the assembly.",
+     "formalParameterTag": "justice.authority.rescue_of_the_weak",
+     "isContested": false
+    },
+    {
+     "readingId": "R.OT.PS.82.1-8.HEAVENLY_COUNCIL",
+     "sourceId": "SRC.OT.PS.82.1-8",
+     "label": "The defendants are members of a heavenly council",
+     "originalBasis": "The assembly of El, the designation gods, and the warning that they will die like humans in Psalm 82:7 support a reading in which divine beings answer for the injustice under their rule.",
+     "formalParameterTag": "justice.assembly.heavenly_council",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OT.PS.82.1-8.HUMAN_JUDGES",
+     "sourceId": "SRC.OT.PS.82.1-8",
+     "label": "The defendants represent human authorities exercising judgment",
+     "originalBasis": "The charges of partiality and the commands to uphold the poor and fatherless in Psalm 82:2-4 belong to familiar judicial practice. This reading takes the exalted titles as language for human rulers subject to a mortal sentence.",
+     "formalParameterTag": "justice.assembly.human_rulers",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7f15c6c264b668cac5e2e2750159804b1e2f4b986338901d6982f311b28b6c55"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Psalm 82 endorses deference to corrupt rulers on the strength of their exalted titles",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7f15c6c264b668cac5e2e2750159804b1e2f4b986338901d6982f311b28b6c55"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of Psalm 82 affirms metaphysical polytheism of co-equal sovereign deities",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7f15c6c264b668cac5e2e2750159804b1e2f4b986338901d6982f311b28b6c55"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Judgment on rulers turns decisively on rescuing and defending the powerless",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7f15c6c264b668cac5e2e2750159804b1e2f4b986338901d6982f311b28b6c55"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. The defendants are heavenly council beings condemned for unjust rule over the nations",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7f15c6c264b668cac5e2e2750159804b1e2f4b986338901d6982f311b28b6c55"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. The defendants are human judges and monarchs addressed with exalted representative titles",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7f15c6c264b668cac5e2e2750159804b1e2f4b986338901d6982f311b28b6c55"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7f15c6c264b668cac5e2e2750159804b1e2f4b986338901d6982f311b28b6c55"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7f15c6c264b668cac5e2e2750159804b1e2f4b986338901d6982f311b28b6c55"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7f15c6c264b668cac5e2e2750159804b1e2f4b986338901d6982f311b28b6c55"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7f15c6c264b668cac5e2e2750159804b1e2f4b986338901d6982f311b28b6c55"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7f15c6c264b668cac5e2e2750159804b1e2f4b986338901d6982f311b28b6c55"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7f15c6c264b668cac5e2e2750159804b1e2f4b986338901d6982f311b28b6c55"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7f15c6c264b668cac5e2e2750159804b1e2f4b986338901d6982f311b28b6c55"
+  }
+ ]
+}

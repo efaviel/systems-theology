@@ -1,0 +1,929 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.011",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.011",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "59176502a55ac14392d83238a96795ba49c0daf0aaae5a3804dcb151980b8d1e"
+    },
+    "text": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία",
+    "status": "extant",
+    "editionRef": "PHIL.SC.011 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.011",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "2c20a49209a3a262dbd7fb3b97ef814c5765a067bc2313a6fd72b42cc513dcb2"
+    },
+    "text": "P46, א, A, B, C, and D unanimously attest Heb 6:4-8. Codex Vaticanus (B) breaks off at Heb 9:14, while P46, א, A, and D firmly attest Heb 10:26-31 (in v. 30, P46, א*, and NA28 omit λέγει κύριος after ἐγὼ ἀνταποδώσω, whereas א², A, and D add it from Rom 12:19). In Second-Temple covenant law, Num 15:27-31 LXX contrasts inadvertent sins (ἀκουσίως, covered by sacrifice) with defiant high-handed rebellion (ἐν χειρὶ ὑπερηφανίας, leaving no sacrificial recourse), and the Qumran Community Rule (1QS 8:21-24; 9:1) similarly separates inadvertent faults from defiant breach (ביד רמה) that incurs expulsion. In early Christian reception, both Tertullian (De Pudicitia 20) and the Shepherd of Hermas (Mandate 4.3) wrestled with the severity of Heb 6:4-6 in post-baptismal penance debates, while later Greek commentators often restricted ἀνακαινίζειν to forbidding a second baptism rather than excluding divine mercy toward a penitent.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.011 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "HEB 6:4",
+     "startToken": "58006004002",
+     "endToken": "58006004002",
+     "sourceHash": "c51475aa7fc253ea0eb059083fbad7321e9460839455f5059957920fe79ceafa"
+    },
+    "text": "γάρ",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.HEB.6.4-8, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "HEB 10:26",
+     "startToken": "58010026002",
+     "endToken": "58010026002",
+     "sourceHash": "c51475aa7fc253ea0eb059083fbad7321e9460839455f5059957920fe79ceafa"
+    },
+    "text": "γάρ",
+    "status": "extant",
+    "editionRef": "SRC.NT.HEB.10.26-31, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.P46",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "d762255f585b5b37d0899665501335fa6101bb03c9f200e7a2e52f8d38017a3a"
+    },
+    "text": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.P46 registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.011",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "764b57d8a89bc475ee8b6b8bcb299ac70bc29feef20c63ec415afaa8c7d7f571"
+    },
+    "text": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Ruled Out\nHebrews 6:4-6 and 10:26 pronounce irrevocable doom upon any believer who commits a single past sin or stumbles and repents\nFronted ἑκουσίως with present participle ἁμαρτανόντων (10:26), defined in v. 29 as trampling the Son and profaning covenant blood, echoes Num 15:30's high-handed apostasy, and 6:6's present participles depict ongoing public repudiation rather than an isolated lapse.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.011 verdict 1, R.PHIL.SC011.R1, SRC.NT.CR.HEB.6.4-8"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.011",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "d41ec9b2f5eb504d06a3255c3b40822ebb797ec3c2ef1ecc5a74cafc4b40c223"
+    },
+    "text": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Admissible\nSettled apostasy after genuine illumination reaches an objective threshold of irreversible hardening\nSustained by fronted Ἀδύνατον, the single article τούς uniting real participation with falling away, the burned-field outcome of 6:8, and οὐκέτι … ἀπολείπεται θυσία in 10:26.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.011 verdict 2, R.CR.HEB6.IRREVERSIBLE_HARDENING_SEAL, SRC.NT.CR.HEB.6.4-8"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.011",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "909666b37690c17747942ea1bf642f392e86625305d7c8194546fc353b2f9535"
+    },
+    "text": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Admissible\nActive ἀνακαινίζειν and present participles bar renewal during ongoing repudiation or by human ministry without foreclosing divine grace\nGrammatically supported by the unexpressed agent of active ἀνακαινίζειν and the temporal contemporaneous reading of present participles ἀνασταυροῦντας and παραδειγματίζοντας (‘so long as they are re-crucifying’).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.011 verdict 3, R.CR.HEB6.HUMAN_INABILITY_DIVINE_GRACE, SRC.NT.CR.HEB.6.4-8"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.011",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "fe80db931f980bb167291f0bed79722ca543e3816af591cda452ae00bdc7d32b"
+    },
+    "text": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Constrained\nSevere covenant warning functions as a pastoral means preserving genuine believers and exposing nominal adherence\nMotivated by the immediate encouragement in Heb 6:9 (‘we are convinced of better things’), yet reducing the five intense participatory participles governed by one article τούς in 6:4-5 to merely external contact strains their plain wording.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.011 verdict 4, R.CR.HEB6.COVENANTAL_PERSEVERANCE_WARNING, SRC.NT.CR.HEB.6.4-8"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.011",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "f9830d0788de6274e04413090d79248f538ea4c1b2dbe02b2b2b1a57603e73fa"
+    },
+    "text": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Admissible\nDeliberate, persistent repudiation of known grace leaves no alternative atoning sacrifice\nDirectly reflects the logic of 10:26-29: because Christ's offering is singular and final, repudiating it leaves no second sacrificial recourse.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.011 verdict 5, R.ER.HEB10.IRREVERSIBLE_APOSTASY, SRC.NT.HEB.10.26-31"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.011",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "8a3cc1ab171dd3f8fa3d9e6df853b77f6935b0112916f697f965c3dd23dd3d9e"
+    },
+    "text": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Constrained\nWarning serves pastorally as a preservative deterrent alongside Heb 10:39\nFits the pastoral assurance of 10:32-39, yet guaranteeing that no true participant addressed in 10:26-29 can actually apostatize requires an independent perseverance premise.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.011 verdict 6, R.ER.HEB10.MEANS_OF_PERSEVERANCE, SRC.NT.HEB.10.26-31"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Fronted ἑκουσίως with present participle ἁμαρτανόντων (10:26), defined in v. 29 as trampling the Son and profaning covenant blood, echoes Num 15:30's high-handed apostasy, and 6:6's present participles depict ongoing public repudiation rather than an isolated lapse.",
+    "citation": "PHIL.SC.011 verdict 1, R.PHIL.SC011.R1, SRC.NT.CR.HEB.6.4-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία",
+      "senseId": "R.CR.HEB6.IRREVERSIBLE_HARDENING_SEAL"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Sustained by fronted Ἀδύνατον, the single article τούς uniting real participation with falling away, the burned-field outcome of 6:8, and οὐκέτι … ἀπολείπεται θυσία in 10:26.",
+    "citation": "PHIL.SC.011 verdict 2, R.CR.HEB6.IRREVERSIBLE_HARDENING_SEAL, SRC.NT.CR.HEB.6.4-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία",
+      "senseId": "R.CR.HEB6.HUMAN_INABILITY_DIVINE_GRACE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Grammatically supported by the unexpressed agent of active ἀνακαινίζειν and the temporal contemporaneous reading of present participles ἀνασταυροῦντας and παραδειγματίζοντας (‘so long as they are re-crucifying’).",
+    "citation": "PHIL.SC.011 verdict 3, R.CR.HEB6.HUMAN_INABILITY_DIVINE_GRACE, SRC.NT.CR.HEB.6.4-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Motivated by the immediate encouragement in Heb 6:9 (‘we are convinced of better things’), yet reducing the five intense participatory participles governed by one article τούς in 6:4-5 to merely external contact strains their plain wording.",
+    "citation": "PHIL.SC.011 verdict 4, R.CR.HEB6.COVENANTAL_PERSEVERANCE_WARNING, SRC.NT.CR.HEB.6.4-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία",
+      "senseId": "R.CR.HEB6.COVENANTAL_PERSEVERANCE_WARNING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Motivated by the immediate encouragement in Heb 6:9 (‘we are convinced of better things’), yet reducing the five intense participatory participles governed by one article τούς in 6:4-5 to merely external contact strains their plain wording.",
+    "citation": "PHIL.SC.011 verdict 4, R.CR.HEB6.COVENANTAL_PERSEVERANCE_WARNING, SRC.NT.CR.HEB.6.4-8",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία",
+      "senseId": "R.ER.HEB10.IRREVERSIBLE_APOSTASY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly reflects the logic of 10:26-29: because Christ's offering is singular and final, repudiating it leaves no second sacrificial recourse.",
+    "citation": "PHIL.SC.011 verdict 5, R.ER.HEB10.IRREVERSIBLE_APOSTASY, SRC.NT.HEB.10.26-31",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q6",
+    "action": {
+     "selectWitness": {
+      "site": "decision6",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Fits the pastoral assurance of 10:32-39, yet guaranteeing that no true participant addressed in 10:26-29 can actually apostatize requires an independent perseverance premise.",
+    "citation": "PHIL.SC.011 verdict 6, R.ER.HEB10.MEANS_OF_PERSEVERANCE, SRC.NT.HEB.10.26-31",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία",
+      "senseId": "R.ER.HEB10.MEANS_OF_PERSEVERANCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Fits the pastoral assurance of 10:32-39, yet guaranteeing that no true participant addressed in 10:26-29 can actually apostatize requires an independent perseverance premise.",
+    "citation": "PHIL.SC.011 verdict 6, R.ER.HEB10.MEANS_OF_PERSEVERANCE, SRC.NT.HEB.10.26-31",
+    "requires": [
+     "Q6"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "P46, א, A, B, C, and D unanimously attest Heb 6:4-8. Codex Vaticanus (B) breaks off at Heb 9:14, while P46, א, A, and D firmly attest Heb 10:26-31 (in v. 30, P46, א*, and NA28 omit λέγει κύριος after ἐγὼ ἀνταποδώσω, whereas א², A, and D add it from Rom 12:19). In Second-Temple covenant law, Num 15:27-31 LXX contrasts inadvertent sins (ἀκουσίως, covered by sacrifice) with defiant high-handed rebellion (ἐν χειρὶ ὑπερηφανίας, leaving no sacrificial recourse), and the Qumran Community Rule (1QS 8:21-24; 9:1) similarly separates inadvertent faults from defiant breach (ביד רמה) that incurs expulsion. In early Christian reception, both Tertullian (De Pudicitia 20) and the Shepherd of Hermas (Mandate 4.3) wrestled with the severity of Heb 6:4-6 in post-baptismal penance debates, while later Greek commentators often restricted ἀνακαινίζειν to forbidding a second baptism rather than excluding divine mercy toward a penitent."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "γάρ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "γάρ"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Hebrews 6:4-6 and 10:26 pronounce irrevocable doom upon any believer who commits a single past sin or stumbles and repents",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Ruled Out\nHebrews 6:4-6 and 10:26 pronounce irrevocable doom upon any believer who commits a single past sin or stumbles and repents\nFronted ἑκουσίως with present participle ἁμαρτανόντων (10:26), defined in v. 29 as trampling the Son and profaning covenant blood, echoes Num 15:30's high-handed apostasy, and 6:6's present participles depict ongoing public repudiation rather than an isolated lapse."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Hebrews 6:4-6 and 10:26 pronounce irrevocable doom upon any believer who commits a single past sin or stumbles and repents",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Ruled Out\nHebrews 6:4-6 and 10:26 pronounce irrevocable doom upon any believer who commits a single past sin or stumbles and repents\nFronted ἑκουσίως with present participle ἁμαρτανόντων (10:26), defined in v. 29 as trampling the Son and profaning covenant blood, echoes Num 15:30's high-handed apostasy, and 6:6's present participles depict ongoing public repudiation rather than an isolated lapse."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Settled apostasy after genuine illumination reaches an objective threshold of irreversible hardening",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Admissible\nSettled apostasy after genuine illumination reaches an objective threshold of irreversible hardening\nSustained by fronted Ἀδύνατον, the single article τούς uniting real participation with falling away, the burned-field outcome of 6:8, and οὐκέτι … ἀπολείπεται θυσία in 10:26."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Settled apostasy after genuine illumination reaches an objective threshold of irreversible hardening",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Admissible\nSettled apostasy after genuine illumination reaches an objective threshold of irreversible hardening\nSustained by fronted Ἀδύνατον, the single article τούς uniting real participation with falling away, the burned-field outcome of 6:8, and οὐκέτι … ἀπολείπεται θυσία in 10:26."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Active ἀνακαινίζειν and present participles bar renewal during ongoing repudiation or by human ministry without foreclosing divine grace",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Admissible\nActive ἀνακαινίζειν and present participles bar renewal during ongoing repudiation or by human ministry without foreclosing divine grace\nGrammatically supported by the unexpressed agent of active ἀνακαινίζειν and the temporal contemporaneous reading of present participles ἀνασταυροῦντας and παραδειγματίζοντας (‘so long as they are re-crucifying’)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Active ἀνακαινίζειν and present participles bar renewal during ongoing repudiation or by human ministry without foreclosing divine grace",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Admissible\nActive ἀνακαινίζειν and present participles bar renewal during ongoing repudiation or by human ministry without foreclosing divine grace\nGrammatically supported by the unexpressed agent of active ἀνακαινίζειν and the temporal contemporaneous reading of present participles ἀνασταυροῦντας and παραδειγματίζοντας (‘so long as they are re-crucifying’)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. Severe covenant warning functions as a pastoral means preserving genuine believers and exposing nominal adherence",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Constrained\nSevere covenant warning functions as a pastoral means preserving genuine believers and exposing nominal adherence\nMotivated by the immediate encouragement in Heb 6:9 (‘we are convinced of better things’), yet reducing the five intense participatory participles governed by one article τούς in 6:4-5 to merely external contact strains their plain wording."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. Severe covenant warning functions as a pastoral means preserving genuine believers and exposing nominal adherence",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Constrained\nSevere covenant warning functions as a pastoral means preserving genuine believers and exposing nominal adherence\nMotivated by the immediate encouragement in Heb 6:9 (‘we are convinced of better things’), yet reducing the five intense participatory participles governed by one article τούς in 6:4-5 to merely external contact strains their plain wording."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Deliberate, persistent repudiation of known grace leaves no alternative atoning sacrifice",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Admissible\nDeliberate, persistent repudiation of known grace leaves no alternative atoning sacrifice\nDirectly reflects the logic of 10:26-29: because Christ's offering is singular and final, repudiating it leaves no second sacrificial recourse."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Deliberate, persistent repudiation of known grace leaves no alternative atoning sacrifice",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Admissible\nDeliberate, persistent repudiation of known grace leaves no alternative atoning sacrifice\nDirectly reflects the logic of 10:26-29: because Christ's offering is singular and final, repudiating it leaves no second sacrificial recourse."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Constrained. Warning serves pastorally as a preservative deterrent alongside Heb 10:39",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Constrained\nWarning serves pastorally as a preservative deterrent alongside Heb 10:39\nFits the pastoral assurance of 10:32-39, yet guaranteeing that no true participant addressed in 10:26-29 can actually apostatize requires an independent perseverance premise."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test subject to the recorded constraint. Warning serves pastorally as a preservative deterrent alongside Heb 10:39",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία\nLinguistically Constrained\nWarning serves pastorally as a preservative deterrent alongside Heb 10:39\nFits the pastoral assurance of 10:32-39, yet guaranteeing that no true participant addressed in 10:26-29 can actually apostatize requires an independent perseverance premise."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.011",
+    "hingeOrDomain": "High-handed apostasy warnings, participial aspect, and self-hardening thresholds",
+    "title": "Hebrews 6:4-8 and 10:26-31: adynaton palin anakainizein and present participle hamartanontōn",
+    "sourceIds": [
+     "SRC.NT.CR.HEB.6.4-8",
+     "SRC.NT.HEB.10.26-31",
+     "SRC.HIS.P46",
+     "SRC.HIS.SINAITICUS.VATICANUS"
+    ],
+    "language": "Greek",
+    "originalPhrase": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας … καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν, ἀνασταυροῦντας … / Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία",
+    "transliteration": "Adynaton gar tous hapax phōtisthentas … kai parapesontas, palin anakainizein eis metanoian, anastaurountas … / Hekousiōs gar hamartanontōn hēmōn meta to labein tēn epignōsin tēs alētheias, ouketi peri hamartiōn apoleipetai thysia",
+    "morphologicalAndSyntacticAnalysis": "In Heb 6:4-6 fronted predicate adjective Ἀδύνατον (‘impossible’) governs the present active infinitive πάλιν ἀνακαινίζειν εἰς μετάνοιαν (‘to renew again to repentance’, with its logical agent unexpressed). A single definite article τούς binds all five aorist participles (φωτισθέντας, γευσαμένους, γενηθέντας, γευσαμένους, παραπεσόντας), establishing that those who fall away (παραπεσόντας, NT hapax) are grammatically the same persons who shared genuine illumination and the Holy Spirit. In v. 6 the aspect shifts sharply from aorist to two present active participles, ἀνασταυροῦντας (‘re-crucifying for themselves’) and παραδειγματίζοντας (‘holding up to public contempt’), which depict action contemporaneous with ἀνακαινίζειν and admit either causal (‘because they crucify’) or temporal (‘while they continue crucifying’) force. In Heb 10:26 the genitive absolute Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν fronts the adverb ἑκουσίως (‘willfully, deliberately’) before the present active participle ἁμαρτανόντων (‘if/while we go on sinning willfully’). Verse 29 concretely defines this offense as trampling the Son of God, profaning covenant blood, and outraging the Spirit of grace, targeting settled apostasy rather than isolated lapses or repentant weakness.",
+    "secondTempleAndManuscriptEvidence": "P46, א, A, B, C, and D unanimously attest Heb 6:4-8. Codex Vaticanus (B) breaks off at Heb 9:14, while P46, א, A, and D firmly attest Heb 10:26-31 (in v. 30, P46, א*, and NA28 omit λέγει κύριος after ἐγὼ ἀνταποδώσω, whereas א², A, and D add it from Rom 12:19). In Second-Temple covenant law, Num 15:27-31 LXX contrasts inadvertent sins (ἀκουσίως, covered by sacrifice) with defiant high-handed rebellion (ἐν χειρὶ ὑπερηφανίας, leaving no sacrificial recourse), and the Qumran Community Rule (1QS 8:21-24; 9:1) similarly separates inadvertent faults from defiant breach (ביד רמה) that incurs expulsion. In early Christian reception, both Tertullian (De Pudicitia 20) and the Shepherd of Hermas (Mandate 4.3) wrestled with the severity of Heb 6:4-6 in post-baptismal penance debates, while later Greek commentators often restricted ἀνακαινίζειν to forbidding a second baptism rather than excluding divine mercy toward a penitent.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.SC011.R1",
+      "readingLabel": "Hebrews 6:4-6 and 10:26 pronounce irrevocable doom upon any believer who commits a single past sin or stumbles and repents",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Fronted ἑκουσίως with present participle ἁμαρτανόντων (10:26), defined in v. 29 as trampling the Son and profaning covenant blood, echoes Num 15:30's high-handed apostasy, and 6:6's present participles depict ongoing public repudiation rather than an isolated lapse."
+     },
+     {
+      "readingId": "R.CR.HEB6.IRREVERSIBLE_HARDENING_SEAL",
+      "readingLabel": "Settled apostasy after genuine illumination reaches an objective threshold of irreversible hardening",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Sustained by fronted Ἀδύνατον, the single article τούς uniting real participation with falling away, the burned-field outcome of 6:8, and οὐκέτι … ἀπολείπεται θυσία in 10:26."
+     },
+     {
+      "readingId": "R.CR.HEB6.HUMAN_INABILITY_DIVINE_GRACE",
+      "readingLabel": "Active ἀνακαινίζειν and present participles bar renewal during ongoing repudiation or by human ministry without foreclosing divine grace",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Grammatically supported by the unexpressed agent of active ἀνακαινίζειν and the temporal contemporaneous reading of present participles ἀνασταυροῦντας and παραδειγματίζοντας (‘so long as they are re-crucifying’)."
+     },
+     {
+      "readingId": "R.CR.HEB6.COVENANTAL_PERSEVERANCE_WARNING",
+      "readingLabel": "Severe covenant warning functions as a pastoral means preserving genuine believers and exposing nominal adherence",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Motivated by the immediate encouragement in Heb 6:9 (‘we are convinced of better things’), yet reducing the five intense participatory participles governed by one article τούς in 6:4-5 to merely external contact strains their plain wording."
+     },
+     {
+      "readingId": "R.ER.HEB10.IRREVERSIBLE_APOSTASY",
+      "readingLabel": "Deliberate, persistent repudiation of known grace leaves no alternative atoning sacrifice",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly reflects the logic of 10:26-29: because Christ's offering is singular and final, repudiating it leaves no second sacrificial recourse."
+     },
+     {
+      "readingId": "R.ER.HEB10.MEANS_OF_PERSEVERANCE",
+      "readingLabel": "Warning serves pastorally as a preservative deterrent alongside Heb 10:39",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Fits the pastoral assurance of 10:32-39, yet guaranteeing that no true participant addressed in 10:26-29 can actually apostatize requires an independent perseverance premise."
+     }
+    ],
+    "frictionResolutionSummary": "Hebrews 6:4-8 and 10:26-31 target deliberate, persistent repudiation rather than isolated moral failure, leaving open whether impossibility marks a self-hardening threshold or persists strictly during active repudiation. In the formal Hinge 4 hardening model, under a hardening threshold of limit + 1 declines, refusal binds if and only if the threshold is reached (limit ≤ t), while every prior refusal leaves future assent open.",
+    "formalWitnessTheorem": "DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.hardening_binds_exactly_at_threshold",
+    "witnessModuleName": "DDF.Hinges.FreeRefusalVsRestorativeGraceHinge",
+    "witnessTypeSignature": "∀ (limit t : Nat), Iff (DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.BindingRefusalWithin (DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.HardensAfter (instHAdd.hAdd limit ((instOfNatNat 1).ofNat 1))) DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.steadyRefuser t) (instLENat.le limit t)",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.CR.HEB.6.4-8",
+     "kind": "Scripture",
+     "title": "Hebrews 6:4-8: Impossibility of Renewing Apostates to Repentance",
+     "sourceDigest": "6971a4312f4ca9a8ca6f63a6fbaeacdaaa059797288ab7a4602e5bc081342a55",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02)",
+       "variantNote": "Uniformly attested across P46, 01, 02, 03, 04, and 06; present participles ἀνασταυροῦντας and παραδειγματίζοντας may carry temporal ('while they continue crucifying') or causal force.",
+       "stability": "Very high textual stability; major soteriological crux"
+      }
+     ],
+     "blocks": "grc/19-hebrews.tlr|HEB 6:4-8",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.HEB.10.26-31",
+     "kind": "Scripture",
+     "title": "Hebrews 10:26-31: Willful Apostasy, No Remaining Sacrifice, and Consuming Fire",
+     "sourceDigest": "98499d1cf3ce8d746c787af6a037c976e13247bddf271164d054d86854e36f11",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Alexandrinus (02) / Codex Claromontanus (06)",
+       "variantNote": "Vaticanus (03) ends at Heb 9:14; P46, 01, 02, and 06 strongly attest vv. 26-31 (in v. 30, 01^2, 02, 06 add λέγει κύριος after ἐγὼ ἀνταποδώσω, omitted by P46, 01*, 06^2, NA28).",
+       "stability": "High stability in P46 and extant uncials"
+      }
+     ],
+     "blocks": "grc/19-hebrews.tlr|HEB 10:26-31",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.P46",
+     "kind": "Historical",
+     "title": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+     "sourceDigest": "06155c33ea9f051cbbf0f4efd1acc976a2dee486d6fbfb4429d981d82a04544b",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.SC011.R1",
+     "sourceId": "SRC.NT.CR.HEB.6.4-8",
+     "label": "Hebrews 6:4-6 and 10:26 pronounce irrevocable doom upon any believer who commits a single past sin or stumbles and repents",
+     "originalBasis": "Fronted ἑκουσίως with present participle ἁμαρτανόντων (10:26), defined in v. 29 as trampling the Son and profaning covenant blood, echoes Num 15:30's high-handed apostasy, and 6:6's present participles depict ongoing public repudiation rather than an isolated lapse.",
+     "formalParameterTag": "philology.ruled_out.sc011.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.HEB6.IRREVERSIBLE_HARDENING_SEAL",
+     "sourceId": "SRC.NT.CR.HEB.6.4-8",
+     "label": "Postmortem-finality and willful-hardening reading: settled apostasy after full illumination seals off renewal",
+     "originalBasis": "Ἀδύνατον ... παραπεσόντας πάλιν ἀνακαινίζειν εἰς μετάνοιαν read as marking an irreversible threshold of settled apostasy",
+     "formalParameterTag": "hinge4.seal.heb6_irreversible_willful_hardening",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.HEB6.HUMAN_INABILITY_DIVINE_GRACE",
+     "sourceId": "SRC.NT.CR.HEB.6.4-8",
+     "label": "Bounded human-restoration reading: active infinitive limits human or temporal renewal while leaving postmortem or divine grace open",
+     "originalBasis": "Active ἀνακαινίζειν ('for teachers/community to renew') and ongoing present participles ἀνασταυροῦντας ('while continuing to crucify') do not foreclose future divine grace",
+     "formalParameterTag": "hinge4.grace.heb6_human_inability_open_divine_encounter",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.HEB6.COVENANTAL_PERSEVERANCE_WARNING",
+     "sourceId": "SRC.NT.CR.HEB.6.4-8",
+     "label": "Hypothetical-means warning reading: severe warning guards genuine believers and exposes merely external participation",
+     "originalBasis": "Immediate reassurance in Heb 6:9 ('we are convinced of better things concerning you') treating vv. 4-6 as covenantal means of perseverance",
+     "formalParameterTag": "finality.grace.heb6_warning_means_of_perseverance",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.HEB10.IRREVERSIBLE_APOSTASY",
+     "sourceId": "SRC.NT.HEB.10.26-31",
+     "label": "Real covenantal peril: deliberate persistent repudiation of known grace leaves no alternative atonement",
+     "originalBasis": "ἑκουσίως ἁμαρτανόντων ... οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία, φοβερὰ ἐκδοχὴ κρίσεως",
+     "formalParameterTag": "finality.freedom.genuine_apostasy_peril",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.HEB10.MEANS_OF_PERSEVERANCE",
+     "sourceId": "SRC.NT.HEB.10.26-31",
+     "label": "Perseverance-warning reading: warnings guard the elect and expose merely nominal profession",
+     "originalBasis": "Read alongside Heb 10:39 ('we are not of those who shrink back') as covenantal means preserving true believers",
+     "formalParameterTag": "finality.grace.warning_as_perseverance_means",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T01_APOSTOLIC_EARLY_CHURCH",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.P46"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Hebrews 6:4-6 and 10:26 pronounce irrevocable doom upon any believer who commits a single past sin or stumbles and repents",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Settled apostasy after genuine illumination reaches an objective threshold of irreversible hardening",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Active ἀνακαινίζειν and present participles bar renewal during ongoing repudiation or by human ministry without foreclosing divine grace",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. Severe covenant warning functions as a pastoral means preserving genuine believers and exposing nominal adherence",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Deliberate, persistent repudiation of known grace leaves no alternative atoning sacrifice",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  },
+  {
+   "id": "Review6",
+   "description": "Test subject to the recorded constraint. Warning serves pastorally as a preservative deterrent alongside Heb 10:39",
+   "selected": [
+    "Q6",
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4d9d93675450a25014a43146e76e047ff9847989226404c758cabfa740beff3a"
+  }
+ ]
+}

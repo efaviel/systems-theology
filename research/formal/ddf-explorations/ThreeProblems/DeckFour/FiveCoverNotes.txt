@@ -1,0 +1,45 @@
+Classifying the interiors for the five-deck problem
+
+FiveClassified.lean gives the public theorems FiveCover.bounded8 and
+FiveCover.bounded9. They map a bounded ten- or eleven-point order to a
+bounded extension of one of 16,999 or 183,231 triangular codes. For i<j
+the bit for i below j has index j(j−1)/2+i. The two functions FiveRows.get8
+and FiveRows.get9 read the canonical table order used by the separation
+proof. Repetitions among representatives would preserve coverage.
+
+Remove a vertex with a maximum-sized strict past. It is maximal because
+its strict past grows properly along every comparison. The remaining
+order has a representative by induction. Transport the past of the
+removed point across that isomorphism. It is a down-set in the
+representative and its size is at least the past size of every remaining
+point. Each such subset extends to a represented order, as verified by
+the tables. Relabelings are certified by an inverse table and equality
+of every predecessor set.
+
+The finite check packs the truth values for all candidate subsets in
+a 256-bit integer. A comparison i<j forbids subsets containing j and
+omitting i. Intersect these constraints with a bound on cardinality to
+get the required bits. Every required bit must occur among the validated
+extension records. For each record the extended code either equals its
+target or has a permutation with the same directed comparisons.
+Nine source indices and nine target indices fit in an 81-bit square
+mask, so a single mask intersection checks a predecessor row under
+the proposed permutation. FiveOp.lean and FiveVisit.lean prove those
+computations imply an actual directed relation isomorphism.
+
+FiveGenerate.py uses a linear extension and exact partition refinement
+to choose convenient representatives. FiveWitness.py finds the down-set
+and permutation witnesses. For eight points 24,223 records suffice, of
+which 7,224 require relabeling. For nine points 254,351 records suffice,
+including 71,120 requiring relabeling. The relabelings use 306 and 926
+distinct nonidentity permutations. FiveTables.py, FiveCertificateData.py
+and FiveBatches.py produce the Lean data modules and partitions.
+
+To replay the Lean certificates from this directory use
+
+    ..\ReplayLean.ps1 -Modules DeckFour.FiveClassified
+
+To regenerate the data, run native Python with -B on FiveGenerate.py,
+FiveWitness.py, FiveTables.py, FiveCertificateData.py and FiveBatches.py
+in that order. The binary lists under .build contain one unsigned
+little-endian 64-bit word per code. Regeneration is optional for replay.

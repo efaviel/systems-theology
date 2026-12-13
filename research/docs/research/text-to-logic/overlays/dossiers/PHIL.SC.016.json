@@ -1,0 +1,846 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.016",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.016",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "acf99223e03f0e53e2681a00c23e59bcd63f955f103a8015b95c3686a31fcf6c"
+    },
+    "text": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ",
+    "status": "extant",
+    "editionRef": "PHIL.SC.016 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.016",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "913425172f0aa3870cf28d16084921f7e3e28f8d2491cf31f71eda9424c79913"
+    },
+    "text": "The Leningrad Codex (B19a) preserves all four passages stably, with only a minor Ketiv/Qere suffix pair in Ps 24:4 (napšî / napšô). In Jer 10, diplomatic boundaries must be distinguished rigorously between MT, Old Greek (LXX), and 4QJerᵇ (4Q71, DJD XV): Old Greek Jer 10:11-12 translates a shorter text lacking MT vv. 6-8 and v. 10's living-king confession while rendering both Aramaic v. 11 and Hebrew v. 12 into Greek. In 4Q71 fragment 1, the shorter sequence omits MT v. 10, and line 7 physically preserves ink only for the Aramaic judgment clause יאבדו מן ארעא ('shall/may perish from the earth'); the preceding maker clause [לא עבדו] on line 7 and the Hebrew creation hymn of v. 12 on line 8 are editorially restored inside brackets rather than preserved in surviving ink. LXX Ps 23:1 (MT 24:1) adds a liturgical superscription for the first day of the week and is later quoted verbatim in 1 Cor 10:26 (τοῦ κυρίου γὰρ ἡ γῆ καὶ τὸ πλήρωμα αὐτῆς). LXX 1 Paralipomenon 29:11-14 (Codices Vaticanus and Alexandrinus) mirrors MT closely, rendering v. 14b as ὅτι σὰ τὰ πάντα, καὶ ἐκ τῶν σῶν δεδώκαμέν σοι ('for all things are yours, and from what is yours we have given to you').",
+    "status": "extant",
+    "editionRef": "PHIL.SC.016 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "PSA 33:6",
+     "startToken": "190330060011",
+     "endToken": "190330060011",
+     "sourceHash": "6987cc72adc12baa6294277bf9973f804729f89685a9ded5cd3b9f470ea213b6"
+    },
+    "text": "בְּ",
+    "status": "extant",
+    "editionRef": "SRC.OT.PS.33.6-9, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "JER 10:10",
+     "startToken": "240100100011",
+     "endToken": "240100100011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.JER.10.10-12, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "PSA 24:1",
+     "startToken": "190240010011",
+     "endToken": "190240010011",
+     "sourceHash": "27e3b729e3c85a64d51f959be97e048fea66aa0f552046c6794a5c1bc300e592"
+    },
+    "text": "לְ",
+    "status": "extant",
+    "editionRef": "SRC.SE3.PS.24.1-6, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "1CH 29:11",
+     "startToken": "130290110021",
+     "endToken": "130290110021",
+     "sourceHash": "e144a8a3440e04594bbade8a9dba50e2650caa9406b5a83b9414544cf36a051a"
+    },
+    "text": "יהוה",
+    "status": "extant",
+    "editionRef": "SRC.CC.1CHR.29.11-14, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.LENINGRADENSIS",
+     "startToken": "S4",
+     "endToken": "S4",
+     "sourceHash": "28b3e7d8ab13a4d389bba70810aaa5af48656ba904554cb1deb8353d02d2965b"
+    },
+    "text": "Leningrad Codex, the pointed opening of Genesis",
+    "status": "extant",
+    "editionRef": "SRC.HISX.LENINGRADENSIS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.016",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "dfe67569ce7cb23b8b88848590c07c64925fc817215ce6ea38c83798e4baf346"
+    },
+    "text": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Admissible\nCreation responds to effective divine speech\nDirectly sustained by instrumental בִּדְבַר יְהוָה governing Niphal passive נַעֲשׂוּ in parallel with רוּחַ פִּיו (v. 6) and the paired command-realization verbs of v. 9.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.016 verdict 1, R.OT.PS.33.6-9.EFFECTIVE_WORD, SRC.OT.PS.33.6-9"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.016",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "1304a9084d283e7903d7e8dbea7beef0911d7f42ba19049c3724c9f151c90f02"
+    },
+    "text": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Admissible\nThe living king's power to make grounds the critique of idols\nSustained by Hebrew Qal active participle עֹשֵׂה אֶרֶץ בְּכֹחוֹ (v. 12), the Aramaic maker-and-perishing contrast (עֲבַדוּ vs. יֵאבַדוּ) in v. 11, and MT v. 10's living-king confession; in the shorter Old Greek text lacking v. 10 the creator criterion of vv. 11-12 stands intact, while 4Q71 frg. 1 line 7 directly attests surviving Aramaic ink for יאבדו מן ארעא with [לא עבדו] and v. 12 editorially restored.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.016 verdict 2, R.OT.JER.10.10-12.LIVING_MAKER, SRC.OT.JER.10.10-12"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.016",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "2ce33ce572efc70f47e6add11a0c32ed6510cea70f35d2d2ad514f044d0d2bd3"
+    },
+    "text": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Admissible\nDeclaring that the earth and its inhabitants belong to YHWH places human holdings under divine ownership\nFollows directly from fronted possessive לַיהוָה over הָאָרֶץ וּמְלוֹאָהּ and תֵּבֵל וְיֹשְׁבֵי בָהּ in v. 1, explicitly grounded in YHWH's founding act in v. 2.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.016 verdict 3, R.SE3.PS.24.CREATION_OWNERSHIP_RELATIVIZES_PROPERTY, SRC.SE3.PS.24.1-6"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.016",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "5a07aacb566db98700452ea5955e3ab9750fdc7a8ec1f7afcc4acbcea5a1fdfa"
+    },
+    "text": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Admissible\nAll things in heaven and earth belong to YHWH so human gifts return what comes from his hand\nDirectly sustained by doubled fronted לְךָ יְהוָה (v. 11) and the causal verbless clause כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ (v. 14) framing voluntary giving (לְהִתְנַדֵּב) as returning prior divine supply.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.016 verdict 4, R.CC.1CHR29.DERIVATIVE_STEWARDSHIP_ONTOLOGY, SRC.CC.1CHR.29.11-14"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.016",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "44588c0558e3d1484df89a40c6392fdf1249272421141eed0351ce098cd74e14"
+    },
+    "text": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Constrained\nRestricting 1 Chronicles 29:14 solely to post-exilic temple fundraising without broader creaturely dependence\nDavid speaks at a temple-offering assembly, yet v. 11 explicitly spans כֹּל בַּשָּׁמַיִם וּבָאָרֶץ and v. 14 uses definite הַכֹּל (‘everything’); conversely, deriving detailed civil property statutes requires legal premises beyond the doxological text.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.016 verdict 5, PHIL.SC.016.local.5, SRC.OT.PS.33.6-9, SRC.OT.JER.10.10-12, SRC.SE3.PS.24.1-6, SRC.CC.1CHR.29.11-14, SRC.HISX.LENINGRADENSIS"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ",
+      "senseId": "R.OT.PS.33.6-9.EFFECTIVE_WORD"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by instrumental בִּדְבַר יְהוָה governing Niphal passive נַעֲשׂוּ in parallel with רוּחַ פִּיו (v. 6) and the paired command-realization verbs of v. 9.",
+    "citation": "PHIL.SC.016 verdict 1, R.OT.PS.33.6-9.EFFECTIVE_WORD, SRC.OT.PS.33.6-9",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ",
+      "senseId": "R.OT.JER.10.10-12.LIVING_MAKER"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Sustained by Hebrew Qal active participle עֹשֵׂה אֶרֶץ בְּכֹחוֹ (v. 12), the Aramaic maker-and-perishing contrast (עֲבַדוּ vs. יֵאבַדוּ) in v. 11, and MT v. 10's living-king confession; in the shorter Old Greek text lacking v. 10 the creator criterion of vv. 11-12 stands intact, while 4Q71 frg. 1 line 7 directly attests surviving Aramaic ink for יאבדו מן ארעא with [לא עבדו] and v. 12 editorially restored.",
+    "citation": "PHIL.SC.016 verdict 2, R.OT.JER.10.10-12.LIVING_MAKER, SRC.OT.JER.10.10-12",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ",
+      "senseId": "R.SE3.PS.24.CREATION_OWNERSHIP_RELATIVIZES_PROPERTY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Follows directly from fronted possessive לַיהוָה over הָאָרֶץ וּמְלוֹאָהּ and תֵּבֵל וְיֹשְׁבֵי בָהּ in v. 1, explicitly grounded in YHWH's founding act in v. 2.",
+    "citation": "PHIL.SC.016 verdict 3, R.SE3.PS.24.CREATION_OWNERSHIP_RELATIVIZES_PROPERTY, SRC.SE3.PS.24.1-6",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ",
+      "senseId": "R.CC.1CHR29.DERIVATIVE_STEWARDSHIP_ONTOLOGY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by doubled fronted לְךָ יְהוָה (v. 11) and the causal verbless clause כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ (v. 14) framing voluntary giving (לְהִתְנַדֵּב) as returning prior divine supply.",
+    "citation": "PHIL.SC.016 verdict 4, R.CC.1CHR29.DERIVATIVE_STEWARDSHIP_ONTOLOGY, SRC.CC.1CHR.29.11-14",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. David speaks at a temple-offering assembly, yet v. 11 explicitly spans כֹּל בַּשָּׁמַיִם וּבָאָרֶץ and v. 14 uses definite הַכֹּל (‘everything’); conversely, deriving detailed civil property statutes requires legal premises beyond the doxological text.",
+    "citation": "PHIL.SC.016 verdict 5, PHIL.SC.016.local.5, SRC.OT.PS.33.6-9, SRC.OT.JER.10.10-12, SRC.SE3.PS.24.1-6, SRC.CC.1CHR.29.11-14, SRC.HISX.LENINGRADENSIS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ",
+      "senseId": "PHIL.SC.016.local.5"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "David speaks at a temple-offering assembly, yet v. 11 explicitly spans כֹּל בַּשָּׁמַיִם וּבָאָרֶץ and v. 14 uses definite הַכֹּל (‘everything’); conversely, deriving detailed civil property statutes requires legal premises beyond the doxological text.",
+    "citation": "PHIL.SC.016 verdict 5, PHIL.SC.016.local.5, SRC.OT.PS.33.6-9, SRC.OT.JER.10.10-12, SRC.SE3.PS.24.1-6, SRC.CC.1CHR.29.11-14, SRC.HISX.LENINGRADENSIS",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "The Leningrad Codex (B19a) preserves all four passages stably, with only a minor Ketiv/Qere suffix pair in Ps 24:4 (napšî / napšô). In Jer 10, diplomatic boundaries must be distinguished rigorously between MT, Old Greek (LXX), and 4QJerᵇ (4Q71, DJD XV): Old Greek Jer 10:11-12 translates a shorter text lacking MT vv. 6-8 and v. 10's living-king confession while rendering both Aramaic v. 11 and Hebrew v. 12 into Greek. In 4Q71 fragment 1, the shorter sequence omits MT v. 10, and line 7 physically preserves ink only for the Aramaic judgment clause יאבדו מן ארעא ('shall/may perish from the earth'); the preceding maker clause [לא עבדו] on line 7 and the Hebrew creation hymn of v. 12 on line 8 are editorially restored inside brackets rather than preserved in surviving ink. LXX Ps 23:1 (MT 24:1) adds a liturgical superscription for the first day of the week and is later quoted verbatim in 1 Cor 10:26 (τοῦ κυρίου γὰρ ἡ γῆ καὶ τὸ πλήρωμα αὐτῆς). LXX 1 Paralipomenon 29:11-14 (Codices Vaticanus and Alexandrinus) mirrors MT closely, rendering v. 14b as ὅτι σὰ τὰ πάντα, καὶ ἐκ τῶν σῶν δεδώκαμέν σοι ('for all things are yours, and from what is yours we have given to you')."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "בְּ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "לְ"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "יהוה"
+      ]
+     },
+     {
+      "site": "S4",
+      "status": "extant",
+      "contains": [
+       "Leningrad Codex, the pointed opening of Genesis"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Creation responds to effective divine speech",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Admissible\nCreation responds to effective divine speech\nDirectly sustained by instrumental בִּדְבַר יְהוָה governing Niphal passive נַעֲשׂוּ in parallel with רוּחַ פִּיו (v. 6) and the paired command-realization verbs of v. 9."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Creation responds to effective divine speech",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Admissible\nCreation responds to effective divine speech\nDirectly sustained by instrumental בִּדְבַר יְהוָה governing Niphal passive נַעֲשׂוּ in parallel with רוּחַ פִּיו (v. 6) and the paired command-realization verbs of v. 9."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. The living king's power to make grounds the critique of idols",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Admissible\nThe living king's power to make grounds the critique of idols\nSustained by Hebrew Qal active participle עֹשֵׂה אֶרֶץ בְּכֹחוֹ (v. 12), the Aramaic maker-and-perishing contrast (עֲבַדוּ vs. יֵאבַדוּ) in v. 11, and MT v. 10's living-king confession; in the shorter Old Greek text lacking v. 10 the creator criterion of vv. 11-12 stands intact, while 4Q71 frg. 1 line 7 directly attests surviving Aramaic ink for יאבדו מן ארעא with [לא עבדו] and v. 12 editorially restored."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. The living king's power to make grounds the critique of idols",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Admissible\nThe living king's power to make grounds the critique of idols\nSustained by Hebrew Qal active participle עֹשֵׂה אֶרֶץ בְּכֹחוֹ (v. 12), the Aramaic maker-and-perishing contrast (עֲבַדוּ vs. יֵאבַדוּ) in v. 11, and MT v. 10's living-king confession; in the shorter Old Greek text lacking v. 10 the creator criterion of vv. 11-12 stands intact, while 4Q71 frg. 1 line 7 directly attests surviving Aramaic ink for יאבדו מן ארעא with [לא עבדו] and v. 12 editorially restored."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Declaring that the earth and its inhabitants belong to YHWH places human holdings under divine ownership",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Admissible\nDeclaring that the earth and its inhabitants belong to YHWH places human holdings under divine ownership\nFollows directly from fronted possessive לַיהוָה over הָאָרֶץ וּמְלוֹאָהּ and תֵּבֵל וְיֹשְׁבֵי בָהּ in v. 1, explicitly grounded in YHWH's founding act in v. 2."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Declaring that the earth and its inhabitants belong to YHWH places human holdings under divine ownership",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Admissible\nDeclaring that the earth and its inhabitants belong to YHWH places human holdings under divine ownership\nFollows directly from fronted possessive לַיהוָה over הָאָרֶץ וּמְלוֹאָהּ and תֵּבֵל וְיֹשְׁבֵי בָהּ in v. 1, explicitly grounded in YHWH's founding act in v. 2."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. All things in heaven and earth belong to YHWH so human gifts return what comes from his hand",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Admissible\nAll things in heaven and earth belong to YHWH so human gifts return what comes from his hand\nDirectly sustained by doubled fronted לְךָ יְהוָה (v. 11) and the causal verbless clause כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ (v. 14) framing voluntary giving (לְהִתְנַדֵּב) as returning prior divine supply."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. All things in heaven and earth belong to YHWH so human gifts return what comes from his hand",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Admissible\nAll things in heaven and earth belong to YHWH so human gifts return what comes from his hand\nDirectly sustained by doubled fronted לְךָ יְהוָה (v. 11) and the causal verbless clause כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ (v. 14) framing voluntary giving (לְהִתְנַדֵּב) as returning prior divine supply."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. Restricting 1 Chronicles 29:14 solely to post-exilic temple fundraising without broader creaturely dependence",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Constrained\nRestricting 1 Chronicles 29:14 solely to post-exilic temple fundraising without broader creaturely dependence\nDavid speaks at a temple-offering assembly, yet v. 11 explicitly spans כֹּל בַּשָּׁמַיִם וּבָאָרֶץ and v. 14 uses definite הַכֹּל (‘everything’); conversely, deriving detailed civil property statutes requires legal premises beyond the doxological text."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. Restricting 1 Chronicles 29:14 solely to post-exilic temple fundraising without broader creaturely dependence",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ\nLinguistically Constrained\nRestricting 1 Chronicles 29:14 solely to post-exilic temple fundraising without broader creaturely dependence\nDavid speaks at a temple-offering assembly, yet v. 11 explicitly spans כֹּל בַּשָּׁמַיִם וּבָאָרֶץ and v. 14 uses definite הַכֹּל (‘everything’); conversely, deriving detailed civil property statutes requires legal premises beyond the doxological text."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.016",
+    "hingeOrDomain": "Creation by effective speech, living Maker criterion, and derivative stewardship",
+    "title": "Psalm 33:6-9, Jeremiah 10:10-12, Psalm 24:1-6, and 1 Chronicles 29:11-14: effective word, living Maker, and fiduciary ownership",
+    "sourceIds": [
+     "SRC.OT.PS.33.6-9",
+     "SRC.OT.JER.10.10-12",
+     "SRC.SE3.PS.24.1-6",
+     "SRC.CC.1CHR.29.11-14",
+     "SRC.HISX.LENINGRADENSIS"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ … עֹשֵׂה אֶרֶץ בְּכֹחוֹ … לַיהוָה הָאָרֶץ וּמְלוֹאָהּ … כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ",
+    "transliteration": "bidbar YHWH šāmayim naʿăśû … ʿōśēh ʾereṣ bəkōḥô … laYHWH hāʾāreṣ ûməlôʾāh … kî-mimməkā hakkōl ûmiyyādəkā nātannû lāk",
+    "morphologicalAndSyntacticAnalysis": "Four Hebrew creation and ownership constructions reinforce one another across psalmic, prophetic, and chronistic genres. In Ps 33:6 instrumental בְּ on construct דְּבַר יְהוָה governs Niphal perfect 3cp נַעֲשׂוּ (‘were made’) with שָׁמַיִם as subject, paired in parallel with וּבְרוּחַ פִּיו (‘and by the breath of his mouth’) and echoed in v. 9 by matched speech and realization pairs (הוּא אָמַר וַיֶּהִי / הוּא־צִוָּה וַיַּעֲמֹד). In Jer 10:11-12 the text switches languages cleanly across verse boundaries: v. 11 is Biblical Aramaic (אֱלָהַיָּא דִּי־שְׁמַיָּא וְאַרְקָא לָא עֲבַדוּ יֵאבַדוּ מֵאַרְעָא וּמִן־תְּחוֹת שְׁמַיָּא אֵלֶּה), contrasting Peal perfect 3mp עֲבַדוּ ('made', negating idol-makership) with Peal imperfect/jussive 3mp יֵאבַדוּ ('shall/may perish' from the earth, alongside the archaic/later Aramaic orthographic pair אַרְקָא / אַרְעָא), whereas v. 12 resumes Hebrew with Qal active participle construct עֹשֵׂה אֶרֶץ בְּכֹחוֹ ('Maker of earth by his power', followed by wisdom and understanding), expanding MT v. 10's Hebrew confession of YHWH as living God and everlasting king. In Ps 24:1 fronted possessive lamed לַיהוָה predicates universal ownership over הָאָרֶץ וּמְלוֹאָהּ and תֵּבֵל וְיֹשְׁבֵי בָהּ, grounded in v. 2 by causal כִּי־הוּא עַל־יַמִּים יְסָדָהּ ('for he founded it upon the seas'). In 1 Chr 29:11-14 David fronts לְךָ יְהוָה twice over heaven, earth, and הַמַּמְלָכָה ('the kingdom'), then grounds voluntary giving (Hithpael infinitive construct לְהִתְנַדֵּב after naʿṣōr kōaḥ) in the verbless causal clause כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ ('for from you is everything, and from your hand we have given to you').",
+    "secondTempleAndManuscriptEvidence": "The Leningrad Codex (B19a) preserves all four passages stably, with only a minor Ketiv/Qere suffix pair in Ps 24:4 (napšî / napšô). In Jer 10, diplomatic boundaries must be distinguished rigorously between MT, Old Greek (LXX), and 4QJerᵇ (4Q71, DJD XV): Old Greek Jer 10:11-12 translates a shorter text lacking MT vv. 6-8 and v. 10's living-king confession while rendering both Aramaic v. 11 and Hebrew v. 12 into Greek. In 4Q71 fragment 1, the shorter sequence omits MT v. 10, and line 7 physically preserves ink only for the Aramaic judgment clause יאבדו מן ארעא ('shall/may perish from the earth'); the preceding maker clause [לא עבדו] on line 7 and the Hebrew creation hymn of v. 12 on line 8 are editorially restored inside brackets rather than preserved in surviving ink. LXX Ps 23:1 (MT 24:1) adds a liturgical superscription for the first day of the week and is later quoted verbatim in 1 Cor 10:26 (τοῦ κυρίου γὰρ ἡ γῆ καὶ τὸ πλήρωμα αὐτῆς). LXX 1 Paralipomenon 29:11-14 (Codices Vaticanus and Alexandrinus) mirrors MT closely, rendering v. 14b as ὅτι σὰ τὰ πάντα, καὶ ἐκ τῶν σῶν δεδώκαμέν σοι ('for all things are yours, and from what is yours we have given to you').",
+    "readingVerdicts": [
+     {
+      "readingId": "R.OT.PS.33.6-9.EFFECTIVE_WORD",
+      "readingLabel": "Creation responds to effective divine speech",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by instrumental בִּדְבַר יְהוָה governing Niphal passive נַעֲשׂוּ in parallel with רוּחַ פִּיו (v. 6) and the paired command-realization verbs of v. 9."
+     },
+     {
+      "readingId": "R.OT.JER.10.10-12.LIVING_MAKER",
+      "readingLabel": "The living king's power to make grounds the critique of idols",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Sustained by Hebrew Qal active participle עֹשֵׂה אֶרֶץ בְּכֹחוֹ (v. 12), the Aramaic maker-and-perishing contrast (עֲבַדוּ vs. יֵאבַדוּ) in v. 11, and MT v. 10's living-king confession; in the shorter Old Greek text lacking v. 10 the creator criterion of vv. 11-12 stands intact, while 4Q71 frg. 1 line 7 directly attests surviving Aramaic ink for יאבדו מן ארעא with [לא עבדו] and v. 12 editorially restored."
+     },
+     {
+      "readingId": "R.SE3.PS.24.CREATION_OWNERSHIP_RELATIVIZES_PROPERTY",
+      "readingLabel": "Declaring that the earth and its inhabitants belong to YHWH places human holdings under divine ownership",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Follows directly from fronted possessive לַיהוָה over הָאָרֶץ וּמְלוֹאָהּ and תֵּבֵל וְיֹשְׁבֵי בָהּ in v. 1, explicitly grounded in YHWH's founding act in v. 2."
+     },
+     {
+      "readingId": "R.CC.1CHR29.DERIVATIVE_STEWARDSHIP_ONTOLOGY",
+      "readingLabel": "All things in heaven and earth belong to YHWH so human gifts return what comes from his hand",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by doubled fronted לְךָ יְהוָה (v. 11) and the causal verbless clause כִּי־מִמְּךָ הַכֹּל וּמִיָּדְךָ נָתַנּוּ לָךְ (v. 14) framing voluntary giving (לְהִתְנַדֵּב) as returning prior divine supply."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Restricting 1 Chronicles 29:14 solely to post-exilic temple fundraising without broader creaturely dependence",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "David speaks at a temple-offering assembly, yet v. 11 explicitly spans כֹּל בַּשָּׁמַיִם וּבָאָרֶץ and v. 14 uses definite הַכֹּל (‘everything’); conversely, deriving detailed civil property statutes requires legal premises beyond the doxological text."
+     }
+    ],
+    "frictionResolutionSummary": "Psalm 33, Jeremiah 10, Psalm 24, and 1 Chronicles 29 jointly ground cosmic existence and human stewardship in YHWH's effective speech and prior ownership, even when accounting for the shorter 4QJerᵇ/LXX form of Jeremiah 10. In the formal grounding model, under grounding adequacy and well-foundedness, every contingent reality terminates in an independent ground.",
+    "formalWitnessTheorem": "DDF.Reality.GroundAndContingency.contingent_reaches_ground",
+    "witnessModuleName": "DDF.Reality.GroundAndContingency",
+    "witnessTypeSignature": "∀ {World : Type u_1} {Entity : Type u_2} (F : DDF.Reality.GroundAndContingency.GroundingFrame World Entity), DDF.Reality.GroundAndContingency.GroundingAdequacy F → WellFounded F.sustains → ∀ {x : Entity}, DDF.Reality.GroundAndContingency.Contingent F x → Exists fun g ↦ And (DDF.Reality.GroundAndContingency.SelfExistentGround F g) (Relation.TransGen F.sustains g x)",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.PS.33.6-9",
+     "kind": "Scripture",
+     "title": "Psalm 33:6-9 (The heavens made by a word)",
+     "sourceDigest": "868482cb5b8b38ebbfd6517d4582cf37e9c3249ad4c4ce2a0aec0231e0fa45d1",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Psalm 33:6. Word in the first poetic line corresponds to breath of his mouth in the next. Psalm 33:9 repeats the pattern of command and result.",
+       "stability": "The parallel lines identify the effective speaker and the created host."
+      }
+     ],
+     "blocks": "hbo/19-Psa.tlr|PSA 33:6-9",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.JER.10.10-12",
+     "kind": "Scripture",
+     "title": "Jeremiah 10:10-12 (The living king and the Maker of earth)",
+     "sourceDigest": "07ada2aa26ce9ae626b83ac909e90d8dc6b91039b53285a14ed88cba6508e3ce",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Jeremiah 10:12. The excerpt comes from Hebrew Jeremiah 10:12. An Aramaic saying in Jeremiah 10:11 intervenes between the living king confession and this hymn.",
+       "stability": "MT preserves both the confession and the making of the earth."
+      },
+      {
+       "editionOrManuscript": "4QJer^b (4Q71) and LXX, Jeremiah 10",
+       "variantNote": "The Greek has a shorter sequence lacking the counterpart of MT Jeremiah 10:10. The reconstruction of fragmentary 4Q71 in DJD XV supports that shorter sequence.",
+       "stability": "The wording about the living king is specific to the longer form here. The creator hymn also appears in Greek."
+      }
+     ],
+     "blocks": "hbo/24-Jer.tlr|JER 10:10-12",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE3.PS.24.1-6",
+     "kind": "Scripture",
+     "title": "Psalm 24:1-6 (The earth belongs to YHWH; clean hands and a pure heart)",
+     "sourceDigest": "7703ff37a7fae2f0122c0a9e7682b3f1783c69e2ad438fd922ecb1a0071a720b",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Psalm 24:1, 4. Opens by attributing the earth and its inhabitants to YHWH as founder over the seas (24:1-2), then asks who may ascend YHWH's hill. Verse 4 has a Ketiv/Qere pair: Ketiv napšî (my soul) vs Qere napšô (his soul) not lifted up to falsehood.",
+       "stability": "Both outward hands and inward heart are joined in 24:4; MT marks the suffix variant in Ketiv/Qere."
+      },
+      {
+       "editionOrManuscript": "LXX, Psalm 23:1, 4",
+       "variantNote": "Adds a superscription assigning the psalm to the first day of the week and follows Qere napšô (tēn psychēn autou); Psalm 24:1 is cited in 1 Corinthians 10:26.",
+       "stability": "Attests early liturgical use and agrees with the MT Qere in 24:4."
+      }
+     ],
+     "blocks": "hbo/19-Psa.tlr|PSA 24:1-6",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.CC.1CHR.29.11-14",
+     "kind": "Scripture",
+     "title": "1 Chronicles 29:11-14 (David blesses YHWH before the assembly and declares that all offerings come from YHWH's hand)",
+     "sourceDigest": "c103664a6a7a0c16e8ef39e00e4c794c5e02d2be26ed3cd38e3b098323508b57",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "1 Chronicles 29:11-14. Quoted from vv. 11 and 14. The verbless clause kî-kōl baššāmayim ûbāʾāreṣ in v. 11 omits an explicit predicate ('for all in the heavens and on the earth [is yours]').",
+       "stability": "Stable Masoretic text."
+      },
+      {
+       "editionOrManuscript": "LXX (1 Paralipomenon 29:11-14, Codices Vaticanus and Alexandrinus)",
+       "variantNote": "Renders v. 11 as soi, kyrie, hē megalōsynē kai hē dynamis ('yours, Lord, are the greatness and the power') and v. 14b as hoti sa ta panta, kai ek tōn sōn dedōkamen soi ('for all things are yours, and from what is yours we have given to you').",
+       "stability": "Early Greek witness matching the MT clauses."
+      }
+     ],
+     "blocks": "hbo/13-1Ch.tlr|1CH 29:11-14",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HISX.LENINGRADENSIS",
+     "kind": "Historical",
+     "title": "Leningrad Codex, the pointed opening of Genesis",
+     "sourceDigest": "7ce6044b79582b841bf18e69f91d9bcb965b5afde711d517340efa7b8d794771",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.OT.PS.33.6-9.EFFECTIVE_WORD",
+     "sourceId": "SRC.OT.PS.33.6-9",
+     "label": "Creation responds to effective divine speech",
+     "originalBasis": "The heavens are made by the word and their host by the breath of God's mouth. In Psalm 33:9 the parallel verbs of speaking and commanding lead directly to being and standing firm.",
+     "formalParameterTag": "creation.agency.effective_word",
+     "isContested": false
+    },
+    {
+     "readingId": "R.OT.JER.10.10-12.LIVING_MAKER",
+     "sourceId": "SRC.OT.JER.10.10-12",
+     "label": "The living king's power to make grounds the critique of idols",
+     "originalBasis": "MT calls YHWH living and then depicts the earth made by his power. The intervening Aramaic saying in Jeremiah 10:11 tests the gods by the making of heaven and earth, the very work affirmed in the hymn.",
+     "formalParameterTag": "divine_identity.idols.creator_criterion",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE3.PS.24.CREATION_OWNERSHIP_RELATIVIZES_PROPERTY",
+     "sourceId": "SRC.SE3.PS.24.1-6",
+     "label": "Declaring that the earth and its inhabitants belong to YHWH places human holdings under divine ownership",
+     "originalBasis": "Psalm 24:1 states laYHWH hāʾāreṣ ûməlôʾāh tēbēl wəyōšəbê bāh (to YHWH belong the earth and its fullness, the world and those who dwell in it) because he founded it on the seas (24:2); the clause is later quoted in 1 Corinthians 10:26.",
+     "formalParameterTag": "creation.ps24.universal_divine_ownership",
+     "isContested": false
+    },
+    {
+     "readingId": "R.CC.1CHR29.DERIVATIVE_STEWARDSHIP_ONTOLOGY",
+     "sourceId": "SRC.CC.1CHR.29.11-14",
+     "label": "All things in heaven and earth belong to YHWH so human gifts return what comes from his hand",
+     "originalBasis": "David fronts ləkā YHWH ('yours, YHWH') twice in v. 11 over heaven, earth, and hammamlākâ ('the kingdom'), then grounds voluntary giving (ləhitnaddēb) in the causal clause kî-mimməkā hakkōl ûmiyyādəkā nātannû lāk ('for from you is everything, and from your hand we have given to you'). Human ownership and capacity to give are traced directly to prior divine supply.",
+     "formalParameterTag": "stewardship.1chr29.derivative_creaturely_fiduciary_ownership",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "20aee30ac67a3b04384a4ec3e9461cf4104773f2a1c4bb9ea61ff311755656c1"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Creation responds to effective divine speech",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "20aee30ac67a3b04384a4ec3e9461cf4104773f2a1c4bb9ea61ff311755656c1"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. The living king's power to make grounds the critique of idols",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "20aee30ac67a3b04384a4ec3e9461cf4104773f2a1c4bb9ea61ff311755656c1"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Declaring that the earth and its inhabitants belong to YHWH places human holdings under divine ownership",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "20aee30ac67a3b04384a4ec3e9461cf4104773f2a1c4bb9ea61ff311755656c1"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. All things in heaven and earth belong to YHWH so human gifts return what comes from his hand",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "20aee30ac67a3b04384a4ec3e9461cf4104773f2a1c4bb9ea61ff311755656c1"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. Restricting 1 Chronicles 29:14 solely to post-exilic temple fundraising without broader creaturely dependence",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "20aee30ac67a3b04384a4ec3e9461cf4104773f2a1c4bb9ea61ff311755656c1"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "20aee30ac67a3b04384a4ec3e9461cf4104773f2a1c4bb9ea61ff311755656c1"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "20aee30ac67a3b04384a4ec3e9461cf4104773f2a1c4bb9ea61ff311755656c1"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "20aee30ac67a3b04384a4ec3e9461cf4104773f2a1c4bb9ea61ff311755656c1"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "20aee30ac67a3b04384a4ec3e9461cf4104773f2a1c4bb9ea61ff311755656c1"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "20aee30ac67a3b04384a4ec3e9461cf4104773f2a1c4bb9ea61ff311755656c1"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "20aee30ac67a3b04384a4ec3e9461cf4104773f2a1c4bb9ea61ff311755656c1"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "20aee30ac67a3b04384a4ec3e9461cf4104773f2a1c4bb9ea61ff311755656c1"
+  }
+ ]
+}

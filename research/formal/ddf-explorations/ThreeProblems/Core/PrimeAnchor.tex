@@ -1,0 +1,86 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\title{Recognizing a prime substitution from ordinary directed cards}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+In a substitution \(H[P_1,\ldots,P_t]\), each \(P_i\) is nonempty.
+Every comparison between distinct children is prescribed uniformly
+by \(H\). A module is a set whose vertices have identical relations
+to each exterior vertex. A prime poset has no proper module of size
+greater than one. Write \(H\) for a prime on \(t\ge4\) labelled
+positions with trivial automorphism group.
+
+\begin{theorem}
+Let \(P=H[P_1,\ldots,P_t]\). Suppose
+no child contains an induced copy of \(H\). For \(t+2\le k\le |P|\),
+every ordinary directed \(k\)-deck mate \(Q\) has the form
+\(H[Q_1,\ldots,Q_t]\). The named child sizes agree, and each pair
+\(P_i,Q_i\) has the same directed decks through \(k-t+1\).
+In particular \(P\) is reconstructible if every child has size at
+most \(k-t+1\). If all but one of the named children can be recovered
+from these data, the full \(k\)-deck of the last child is determined
+(with its whole order available if it has at most \(k\) points).
+\end{theorem}
+
+\begin{proof}
+An induced prime crossing a proper substitution module occupies at
+most one of its points unless the whole induced prime lies there.
+Thus every copy of \(H\) in \(P\) is a transversal of the displayed
+children. No exterior point is uniformly below, above or incomparable
+to every member of such a copy. Otherwise its own port would have a
+uniform relation to all other ports, making the complement of that
+port a proper nontrivial module of \(H\). Consequently the counts
+of \(H\)-copies and of their uniform one-point extensions in \(P\)
+are respectively positive and zero. Both facts transfer through
+the \((t+1)\)-deck.
+
+Fix a named \(H\)-copy in \(Q\). In \(P\) every extra point has
+a unique tag \(i\): its relations to all representatives other than
+\(i\) equal those of port \(i\). The tag is unique because two ports
+have different relations to at least one third port, as otherwise
+they would form a module. Counts of named \(H\)-copies with an
+untaggable point are zero, so every exterior point of the specified
+copy in \(Q\) has a tag. In \(P\) any two extras of different tags
+have their indicated port relation. The counts of every violation
+on a marked \(H\) and two extra points are zero and transfer to \(Q\)
+through \(t+2\) cards. Combining each tag class with its representative
+now gives a partition of \(Q\) into nonempty children with all cross
+relations correct. This establishes \(Q=H[Q_1,\ldots,Q_t]\) without
+any prior bound on the complexity of either order.
+
+Every \(H\)-copy in this new partition of \(Q\) is a transversal:
+a copy inside a proper child has a uniformly attached exterior point,
+which was excluded by the \((t+1)\)-deck, and a crossing copy is a
+transversal by primality. The trivial automorphism group identifies
+the port naming uniquely. If \(s_i=|P_i|\), there are \(\prod_j s_j\) named transversals.
+The average count of extra vertices tagged \(i\) is \(s_i-1\),
+so their values are fixed in every mate.
+
+Fix a named rooted test \(T\) of size \(b\le k-t+1\). Require its
+root to be the representative at \(i\) and all other test vertices
+to be distinct, outside the transversal and tagged \(i\). The number
+of compatible injective assignments is a sum of marked induced
+counts on \(t+b-1\) points. It equals
+\(\operatorname{emb}(T,P_i)\prod_{j\ne i}s_j\), with the root image
+free inside \(P_i\). This recovers all claimed child decks.
+
+For the last assertion, identify the known children in the two orders.
+Every exterior point of the missing child has a known uniform relation
+to it. For a fixed \(j\)-point test, its total count consists of the
+internal count plus counts using a nonempty subset of the known
+exterior. The latter depend only on the labelled exterior and internal
+cards of sizes below \(j\). Induct on \(j\le k\) and subtract to
+recover the internal count. This is the general substitution
+cancellation in \texttt{DeckInverse/Factors.tex}.
+\end{proof}
+
+For \(k=9\), a rigid five-port root can read every child through size
+five and a rigid seven-port root through size three. These statements
+include arbitrary children satisfying the hypotheses. The joint
+degree profile and the other causal invariants are unnecessary.
+\end{document}

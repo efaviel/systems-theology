@@ -1,0 +1,943 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.HTQ.020",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.020",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "47477d119ab835f2fac0dcdd08743b16fe7f7c77fba3e321a4d9e5bcbf52f7fc"
+    },
+    "text": "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.020 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.020",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "b9a11ca38992789050f0baa6ccb2a29eafadc0bb54ce9dedb4a5461f0af72d2c"
+    },
+    "text": "At Giv'at ha-Mivtar a nail pierces Yehohanan's right heel bone, recovered from an ossuary. The find establishes burial after crucifixion in one Jerusalem case. Magdala's two first-century synagogues attest places of Jewish assembly in Galilee. Neither building identifies a visit by Jesus. Athanasius, bishop of Alexandria, enumerates all twenty-seven New Testament books in Festal Letter 39 (367 CE) and separately names works suitable for instruction. The letter dates his list. Reception in other churches requires their own witnesses.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.020 documentary assessment"
+   },
+   {
+    "id": "S0",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.MERNEPTAH.STELE",
+     "startToken": "S0",
+     "endToken": "S0",
+     "sourceHash": "3b972cdd8297df4ef6923f6af7f74c1bed2f456700bd66d2e4899e8a21964ed3"
+    },
+    "text": "Merneptah's victory stele, line 27",
+    "status": "extant",
+    "editionRef": "SRC.HISC.MERNEPTAH.STELE registered title"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.ELEPHANTINE.PAPYRI",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "8b54dbf701bf03a4951b009bf27466948286834063a1a9b1aa6a229f7856f0e5"
+    },
+    "text": "The YHW temple petition and donation account from Elephantine",
+    "status": "extant",
+    "editionRef": "SRC.HISC.ELEPHANTINE.PAPYRI registered title"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.YEHOHANAN.HEELBONE",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "c8fb8fe142c61ee394235548219bc2f064962daf7de8af209c98e3c3d0506e7d"
+    },
+    "text": "Yehohanan's nailed heel bone and family ossuary",
+    "status": "extant",
+    "editionRef": "SRC.HISC.YEHOHANAN.HEELBONE registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.MAGDALA.SYNAGOGUES",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "6d31300d5bff431bcad98106029ad30f234bc07c43ba90135b22b9d7b92af610"
+    },
+    "text": "The first-century synagogues at Magdala (Migdal), Galilee",
+    "status": "extant",
+    "editionRef": "SRC.HISC.MAGDALA.SYNAGOGUES registered title"
+   },
+   {
+    "id": "S4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.EPIDAURUS.IAMATA",
+     "startToken": "S4",
+     "endToken": "S4",
+     "sourceHash": "0b7093b0aca2aaae7a521e5465aeb39d27b1a06983f3b6082b1f100ea743db12"
+    },
+    "text": "The iamata of the sanctuary of Asclepius at Epidaurus",
+    "status": "extant",
+    "editionRef": "SRC.HISC.EPIDAURUS.IAMATA registered title"
+   },
+   {
+    "id": "S5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.ATHANASIUS.FESTAL39",
+     "startToken": "S5",
+     "endToken": "S5",
+     "sourceHash": "a3c3017eaacffb90e495eedf8bfb0dfdb4babd53f16b32903e31d0c37dc6ca1e"
+    },
+    "text": "Athanasius of Alexandria, Festal Letter 39",
+    "status": "extant",
+    "editionRef": "SRC.HISC.ATHANASIUS.FESTAL39 registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.020",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "fffebe6147bc8f6517e7ed832bd221c4249df8112376fdd16e86979d32ab685a"
+    },
+    "text": "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Ruled Out\nAthanasius's Festal Letter 39 reproduces the modern 66-book Protestant canon in both Testaments\nThe New Testament list agrees book for book. In §4 Athanasius includes Baruch and the Letter of Jeremiah with Jeremiah. In §7 he assigns Esther to the books for instruction.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.020 verdict 1, R.PHIL.HTQ020.R1, SRC.HISC.ATHANASIUS.FESTAL39"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.020",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "cf4e5cc2290bb078c7133b00089ff846289d49cf0296bbefac35f2d6fb444085"
+    },
+    "text": "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Admissible\nMerneptah's scribe designates Israel as a people in Canaan\nThe human figures and plural strokes classify Israel differently from the neighboring place-names in the campaign list.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.020 verdict 2, R.HISC.MERNEPTAH.ISRAEL_PEOPLE_DETERMINATIVE, SRC.HISC.MERNEPTAH.STELE"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.020",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "e35d3cb322af469d50bcc30852e9e7f8206ede89cf40f33269a2f03623731e0e"
+    },
+    "text": "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Admissible\nThe Elephantine community maintained a temple of YHW in the Persian period\nThe petition describes the destruction of the temple whose rebuilding it requests. The collection list gives local evidence of support.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.020 verdict 3, R.HISC.ELEPHANTINE.PERSIAN_ERA_YHW_TEMPLE, SRC.HISC.ELEPHANTINE.PAPYRI"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.020",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "b93cecb78187d652af2c58ba4947ab67b90084fda7216588cb822e4975c263b8"
+    },
+    "text": "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Admissible\nBurial of a crucified person was possible in first-century Jerusalem\nThe pierced heel and its ossuary context jointly attest one instance of crucifixion followed by burial.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.020 verdict 4, R.HISC.YEHOHANAN.CRUCIFIED_BURIAL_POSSIBILITY, SRC.HISC.YEHOHANAN.HEELBONE"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.020",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "76e04b15be252a7e0fb71b3404d9675c87e40418ad80ddc25c8c5836b220ed95"
+    },
+    "text": "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Admissible\nAthanasius lists the twenty-seven New Testament books in 367 CE\nThe letter enumerates the books and then distinguishes a further group for reading. Its author, date, and audience locate this judgment.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.020 verdict 5, R.HISC.ATHANASIUS.TWENTY_SEVEN_NT_CANON_LIST, SRC.HISC.ATHANASIUS.FESTAL39"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.020",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "2a282fc8cafd9245ac2469c7180c072b1c2898da60504dd539b013e8dac3f641"
+    },
+    "text": "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Constrained\nThe frequency of burial after crucifixion remains underdetermined\nOne preserved example supplies no denominator for those crucified and no estimate of the chance that other burials would be recovered.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.020 verdict 6, R.HISC.YEHOHANAN.FREQUENCY_UNDERDETERMINED, SRC.HISC.YEHOHANAN.HEELBONE"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The New Testament list agrees book for book. In §4 Athanasius includes Baruch and the Letter of Jeremiah with Jeremiah. In §7 he assigns Esther to the books for instruction.",
+    "citation": "PHIL.HTQ.020 verdict 1, R.PHIL.HTQ020.R1, SRC.HISC.ATHANASIUS.FESTAL39",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης",
+      "senseId": "R.HISC.MERNEPTAH.ISRAEL_PEOPLE_DETERMINATIVE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The human figures and plural strokes classify Israel differently from the neighboring place-names in the campaign list.",
+    "citation": "PHIL.HTQ.020 verdict 2, R.HISC.MERNEPTAH.ISRAEL_PEOPLE_DETERMINATIVE, SRC.HISC.MERNEPTAH.STELE",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης",
+      "senseId": "R.HISC.ELEPHANTINE.PERSIAN_ERA_YHW_TEMPLE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The petition describes the destruction of the temple whose rebuilding it requests. The collection list gives local evidence of support.",
+    "citation": "PHIL.HTQ.020 verdict 3, R.HISC.ELEPHANTINE.PERSIAN_ERA_YHW_TEMPLE, SRC.HISC.ELEPHANTINE.PAPYRI",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης",
+      "senseId": "R.HISC.YEHOHANAN.CRUCIFIED_BURIAL_POSSIBILITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The pierced heel and its ossuary context jointly attest one instance of crucifixion followed by burial.",
+    "citation": "PHIL.HTQ.020 verdict 4, R.HISC.YEHOHANAN.CRUCIFIED_BURIAL_POSSIBILITY, SRC.HISC.YEHOHANAN.HEELBONE",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης",
+      "senseId": "R.HISC.ATHANASIUS.TWENTY_SEVEN_NT_CANON_LIST"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The letter enumerates the books and then distinguishes a further group for reading. Its author, date, and audience locate this judgment.",
+    "citation": "PHIL.HTQ.020 verdict 5, R.HISC.ATHANASIUS.TWENTY_SEVEN_NT_CANON_LIST, SRC.HISC.ATHANASIUS.FESTAL39",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q6",
+    "action": {
+     "selectWitness": {
+      "site": "decision6",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. One preserved example supplies no denominator for those crucified and no estimate of the chance that other burials would be recovered.",
+    "citation": "PHIL.HTQ.020 verdict 6, R.HISC.YEHOHANAN.FREQUENCY_UNDERDETERMINED, SRC.HISC.YEHOHANAN.HEELBONE",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης",
+      "senseId": "R.HISC.YEHOHANAN.FREQUENCY_UNDERDETERMINED"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "One preserved example supplies no denominator for those crucified and no estimate of the chance that other burials would be recovered.",
+    "citation": "PHIL.HTQ.020 verdict 6, R.HISC.YEHOHANAN.FREQUENCY_UNDERDETERMINED, SRC.HISC.YEHOHANAN.HEELBONE",
+    "requires": [
+     "Q6"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At Giv'at ha-Mivtar a nail pierces Yehohanan's right heel bone, recovered from an ossuary. The find establishes burial after crucifixion in one Jerusalem case. Magdala's two first-century synagogues attest places of Jewish assembly in Galilee. Neither building identifies a visit by Jesus. Athanasius, bishop of Alexandria, enumerates all twenty-seven New Testament books in Festal Letter 39 (367 CE) and separately names works suitable for instruction. The letter dates his list. Reception in other churches requires their own witnesses."
+      ]
+     },
+     {
+      "site": "S0",
+      "status": "extant",
+      "contains": [
+       "Merneptah's victory stele, line 27"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "The YHW temple petition and donation account from Elephantine"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Yehohanan's nailed heel bone and family ossuary"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "The first-century synagogues at Magdala (Migdal), Galilee"
+      ]
+     },
+     {
+      "site": "S4",
+      "status": "extant",
+      "contains": [
+       "The iamata of the sanctuary of Asclepius at Epidaurus"
+      ]
+     },
+     {
+      "site": "S5",
+      "status": "extant",
+      "contains": [
+       "Athanasius of Alexandria, Festal Letter 39"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Athanasius's Festal Letter 39 reproduces the modern 66-book Protestant canon in both Testaments",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Ruled Out\nAthanasius's Festal Letter 39 reproduces the modern 66-book Protestant canon in both Testaments\nThe New Testament list agrees book for book. In §4 Athanasius includes Baruch and the Letter of Jeremiah with Jeremiah. In §7 he assigns Esther to the books for instruction."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Athanasius's Festal Letter 39 reproduces the modern 66-book Protestant canon in both Testaments",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Ruled Out\nAthanasius's Festal Letter 39 reproduces the modern 66-book Protestant canon in both Testaments\nThe New Testament list agrees book for book. In §4 Athanasius includes Baruch and the Letter of Jeremiah with Jeremiah. In §7 he assigns Esther to the books for instruction."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Merneptah's scribe designates Israel as a people in Canaan",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Admissible\nMerneptah's scribe designates Israel as a people in Canaan\nThe human figures and plural strokes classify Israel differently from the neighboring place-names in the campaign list."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Merneptah's scribe designates Israel as a people in Canaan",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Admissible\nMerneptah's scribe designates Israel as a people in Canaan\nThe human figures and plural strokes classify Israel differently from the neighboring place-names in the campaign list."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. The Elephantine community maintained a temple of YHW in the Persian period",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Admissible\nThe Elephantine community maintained a temple of YHW in the Persian period\nThe petition describes the destruction of the temple whose rebuilding it requests. The collection list gives local evidence of support."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. The Elephantine community maintained a temple of YHW in the Persian period",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Admissible\nThe Elephantine community maintained a temple of YHW in the Persian period\nThe petition describes the destruction of the temple whose rebuilding it requests. The collection list gives local evidence of support."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Burial of a crucified person was possible in first-century Jerusalem",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Admissible\nBurial of a crucified person was possible in first-century Jerusalem\nThe pierced heel and its ossuary context jointly attest one instance of crucifixion followed by burial."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Burial of a crucified person was possible in first-century Jerusalem",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Admissible\nBurial of a crucified person was possible in first-century Jerusalem\nThe pierced heel and its ossuary context jointly attest one instance of crucifixion followed by burial."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Athanasius lists the twenty-seven New Testament books in 367 CE",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Admissible\nAthanasius lists the twenty-seven New Testament books in 367 CE\nThe letter enumerates the books and then distinguishes a further group for reading. Its author, date, and audience locate this judgment."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Athanasius lists the twenty-seven New Testament books in 367 CE",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Admissible\nAthanasius lists the twenty-seven New Testament books in 367 CE\nThe letter enumerates the books and then distinguishes a further group for reading. Its author, date, and audience locate this judgment."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Constrained. The frequency of burial after crucifixion remains underdetermined",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Constrained\nThe frequency of burial after crucifixion remains underdetermined\nOne preserved example supplies no denominator for those crucified and no estimate of the chance that other burials would be recovered."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test subject to the recorded constraint. The frequency of burial after crucifixion remains underdetermined",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης\nLinguistically Constrained\nThe frequency of burial after crucifixion remains underdetermined\nOne preserved example supplies no denominator for those crucified and no estimate of the chance that other burials would be recovered."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.HTQ.020",
+    "hingeOrDomain": "Scope of archaeological evidence, healing reports, and canon lists",
+    "title": "Merneptah, Elephantine, Yehohanan, Magdala, Epidaurus, and Athanasius's Festal Letter 39",
+    "sourceIds": [
+     "SRC.HISC.MERNEPTAH.STELE",
+     "SRC.HISC.ELEPHANTINE.PAPYRI",
+     "SRC.HISC.YEHOHANAN.HEELBONE",
+     "SRC.HISC.MAGDALA.SYNAGOGUES",
+     "SRC.HISC.EPIDAURUS.IAMATA",
+     "SRC.HISC.ATHANASIUS.FESTAL39"
+    ],
+    "language": "Greek",
+    "originalPhrase": "יהו ... ἰάματα ... τὰ τῆς καινῆς διαθήκης",
+    "transliteration": "YHW ... iamata ... ta tēs kainēs diathēkēs",
+    "morphologicalAndSyntacticAnalysis": "On Merneptah's Egyptian victory stele (CG 34025, c. 1208 BCE), the scribal determinative after Israel classifies the name as a people in Canaan. It gives neither a state boundary nor an account of that people's origins. The Aramaic petition from Elephantine (TAD A4.7, 407 BCE) seeks permission to rebuild the local temple of YHW. TAD C3.15 lists contributions. These documents locate a worshipping community in Persian Egypt. At Epidaurus the Greek plural ἰάματα, 'healings', names the cures reported at the sanctuary of Asclepius. The inscriptions supply a comparison for the genre of healing reports. Verifying an individual cure or a literary link to a Gospel takes independent evidence.",
+    "secondTempleAndManuscriptEvidence": "At Giv'at ha-Mivtar a nail pierces Yehohanan's right heel bone, recovered from an ossuary. The find establishes burial after crucifixion in one Jerusalem case. Magdala's two first-century synagogues attest places of Jewish assembly in Galilee. Neither building identifies a visit by Jesus. Athanasius, bishop of Alexandria, enumerates all twenty-seven New Testament books in Festal Letter 39 (367 CE) and separately names works suitable for instruction. The letter dates his list. Reception in other churches requires their own witnesses.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.HTQ020.R1",
+      "readingLabel": "Athanasius's Festal Letter 39 reproduces the modern 66-book Protestant canon in both Testaments",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The New Testament list agrees book for book. In §4 Athanasius includes Baruch and the Letter of Jeremiah with Jeremiah. In §7 he assigns Esther to the books for instruction."
+     },
+     {
+      "readingId": "R.HISC.MERNEPTAH.ISRAEL_PEOPLE_DETERMINATIVE",
+      "readingLabel": "Merneptah's scribe designates Israel as a people in Canaan",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The human figures and plural strokes classify Israel differently from the neighboring place-names in the campaign list."
+     },
+     {
+      "readingId": "R.HISC.ELEPHANTINE.PERSIAN_ERA_YHW_TEMPLE",
+      "readingLabel": "The Elephantine community maintained a temple of YHW in the Persian period",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The petition describes the destruction of the temple whose rebuilding it requests. The collection list gives local evidence of support."
+     },
+     {
+      "readingId": "R.HISC.YEHOHANAN.CRUCIFIED_BURIAL_POSSIBILITY",
+      "readingLabel": "Burial of a crucified person was possible in first-century Jerusalem",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The pierced heel and its ossuary context jointly attest one instance of crucifixion followed by burial."
+     },
+     {
+      "readingId": "R.HISC.ATHANASIUS.TWENTY_SEVEN_NT_CANON_LIST",
+      "readingLabel": "Athanasius lists the twenty-seven New Testament books in 367 CE",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The letter enumerates the books and then distinguishes a further group for reading. Its author, date, and audience locate this judgment."
+     },
+     {
+      "readingId": "R.HISC.YEHOHANAN.FREQUENCY_UNDERDETERMINED",
+      "readingLabel": "The frequency of burial after crucifixion remains underdetermined",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "One preserved example supplies no denominator for those crucified and no estimate of the chance that other burials would be recovered."
+     }
+    ],
+    "frictionResolutionSummary": "A name with a determinative can locate a people, a petition can locate a temple, and an ossuary can establish a possibility. The Magdala buildings and the Greek healing texts each preserve a local setting. The canon list records what one bishop explicitly counted as Scripture in 367.",
+    "formalWitnessTheorem": "DDF.History.CanonFormationAndTextualTransmission.CodexRecord.inclusion_and_use_countermodels",
+    "witnessModuleName": "DDF.History.CanonFormationAndTextualTransmission",
+    "witnessTypeSignature": "And (Eq (DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.false).contents (DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.true).contents) (And (Eq (DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.false).readings (DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.true).readings) (And (List.instMembership.mem (DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.false).contents ⟨0, Fin.instOfNat⟩) (And (∀ (a : DDF.History.CanonFormationAndTextualTransmission.CodexRecord.Attestor) (u : DDF.History.CanonFormationAndTextualTransmission.ReadingUse), Not (SetLike.instMembership.mem ((DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.false).readings a u) ⟨0, Fin.instOfNat⟩)) (And (List.instMembership.mem (DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.false).contents ⟨1, Fin.instOfNat⟩) (And (SetLike.instMembership.mem ((DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.false).readings DDF.History.CanonFormationAndTextualTransmission.CodexRecord.Attestor.community DDF.History.CanonFormationAndTextualTransmission.ReadingUse.liturgical) ⟨1, Fin.instOfNat⟩) (And (SetLike.instMembership.mem ((DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.false).readings DDF.History.CanonFormationAndTextualTransmission.CodexRecord.Attestor.scribe DDF.History.CanonFormationAndTextualTransmission.ReadingUse.devotional) ⟨1, Fin.instOfNat⟩) (And (∀ (a : DDF.History.CanonFormationAndTextualTransmission.CodexRecord.Attestor), Not (SetLike.instMembership.mem ((DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.false).listed a) ⟨1, Fin.instOfNat⟩)) (And (SetLike.instMembership.mem ((DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.true).listed DDF.History.CanonFormationAndTextualTransmission.CodexRecord.Attestor.scribe) ⟨1, Fin.instOfNat⟩) (And (Not (SetLike.instMembership.mem ((DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.true).listed DDF.History.CanonFormationAndTextualTransmission.CodexRecord.Attestor.community) ⟨1, Fin.instOfNat⟩)) (And (∀ (a : DDF.History.CanonFormationAndTextualTransmission.CodexRecord.Attestor), SetLike.instMembership.mem ((DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.false).listed a) ⟨2, Fin.instOfNat⟩) (Not (Exists fun f ↦ Eq ((DDF.Reality.LayeredCategories.meaningToSyntax DDF.History.CanonFormationAndTextualTransmission.CodexRecord.Attestor).map f) (DDF.Reality.LayeredCategories.instCategorySyntacticSystem.id ((DDF.Reality.LayeredCategories.meaningToSyntax DDF.History.CanonFormationAndTextualTransmission.CodexRecord.Attestor).obj (DDF.History.CanonFormationAndTextualTransmission.CodexRecord.specimen Bool.false).recognitionLanguage))))))))))))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.HISC.MERNEPTAH.STELE",
+     "kind": "Historical",
+     "title": "Merneptah's victory stele, line 27",
+     "sourceDigest": "33316aaa367ee1aac47b5a700ae0fb2490b0e01e3c951da3cd13bbf2fc0f9cae",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISC.ELEPHANTINE.PAPYRI",
+     "kind": "Historical",
+     "title": "The YHW temple petition and donation account from Elephantine",
+     "sourceDigest": "7d566d6a241ed887b2de04ad877e5ec7fa46e56810ac50ff8982a380298be480",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISC.YEHOHANAN.HEELBONE",
+     "kind": "Historical",
+     "title": "Yehohanan's nailed heel bone and family ossuary",
+     "sourceDigest": "7abdf0d744686a82d65e4e4a2bfa905bbe26c4752ac7826a09d9e6b7b450a965",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISC.MAGDALA.SYNAGOGUES",
+     "kind": "Historical",
+     "title": "The first-century synagogues at Magdala (Migdal), Galilee",
+     "sourceDigest": "71835b4a867f09658e79bc6aa85a3efc5d1fe5c34277972b79c3b48706484e80",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISC.EPIDAURUS.IAMATA",
+     "kind": "Historical",
+     "title": "The iamata of the sanctuary of Asclepius at Epidaurus",
+     "sourceDigest": "d077c26a2922f32ae4b67305f6228f3c68a4047fead60edad358c6d199fe3e31",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISC.ATHANASIUS.FESTAL39",
+     "kind": "Historical",
+     "title": "Athanasius of Alexandria, Festal Letter 39",
+     "sourceDigest": "70f959b634bb637952c1f3d3a70354ce82a1f16a77e2cb6391704a35d27cef7e",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.HTQ020.R1",
+     "sourceId": "SRC.HISC.ATHANASIUS.FESTAL39",
+     "label": "Athanasius's Festal Letter 39 reproduces the modern 66-book Protestant canon in both Testaments",
+     "originalBasis": "In 367 CE Athanasius lists the same 27 New Testament books. His Old Testament groups Baruch and the Letter of Jeremiah with Jeremiah. Esther occurs outside that list among the books appointed for instruction.",
+     "formalParameterTag": "philology.ruled_out.htq020.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISC.MERNEPTAH.ISRAEL_PEOPLE_DETERMINATIVE",
+     "sourceId": "SRC.HISC.MERNEPTAH.STELE",
+     "label": "The Egyptian scribe classifies Israel as a people",
+     "originalBasis": "In line 27 the seated man and woman with plural strokes classify Israel as a population. The neighboring entries for Ashkelon, Gezer, and Yanoam carry place signs.",
+     "formalParameterTag": "archaeology.merneptah.people_determinative",
+     "isContested": false
+    },
+    {
+     "readingId": "R.HISC.ELEPHANTINE.PERSIAN_ERA_YHW_TEMPLE",
+     "sourceId": "SRC.HISC.ELEPHANTINE.PAPYRI",
+     "label": "The petition documents a Persian-period YHW temple in Egypt",
+     "originalBasis": "In TAD A4.7 the priests name the temple of YHW at Elephantine, report its destruction, and ask Bagavahya to support its rebuilding on its former site.",
+     "formalParameterTag": "archaeology.elephantine.yhw_temple",
+     "isContested": false
+    },
+    {
+     "readingId": "R.HISC.YEHOHANAN.CRUCIFIED_BURIAL_POSSIBILITY",
+     "sourceId": "SRC.HISC.YEHOHANAN.HEELBONE",
+     "label": "A crucified man could receive honorable family burial in Roman Judea",
+     "originalBasis": "The nail retained in the right calcaneus and the recovery of that bone in a named family ossuary document crucifixion and secondary burial in the same case.",
+     "formalParameterTag": "archaeology.yehohanan.family_burial_possible",
+     "isContested": false
+    },
+    {
+     "readingId": "R.HISC.ATHANASIUS.TWENTY_SEVEN_NT_CANON_LIST",
+     "sourceId": "SRC.HISC.ATHANASIUS.FESTAL39",
+     "label": "Festal Letter 39 lists the twenty-seven books of the New Testament",
+     "originalBasis": "Section 5 enumerates four Gospels, Acts, seven catholic letters, fourteen letters under Paul's name including Hebrews, and the Revelation of John.",
+     "formalParameterTag": "canon.athanasius.nt_twenty_seven",
+     "isContested": false
+    },
+    {
+     "readingId": "R.HISC.YEHOHANAN.FREQUENCY_UNDERDETERMINED",
+     "sourceId": "SRC.HISC.YEHOHANAN.HEELBONE",
+     "label": "The frequency of family burial after crucifixion remains undetermined",
+     "originalBasis": "One identified burial supplies a case. Estimating a rate would also require the number of crucified people and the likelihood that each burial left identifiable remains.",
+     "formalParameterTag": "archaeology.yehohanan.burial_frequency",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Athanasius's Festal Letter 39 reproduces the modern 66-book Protestant canon in both Testaments",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Merneptah's scribe designates Israel as a people in Canaan",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. The Elephantine community maintained a temple of YHW in the Persian period",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Burial of a crucified person was possible in first-century Jerusalem",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Athanasius lists the twenty-seven New Testament books in 367 CE",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  },
+  {
+   "id": "Review6",
+   "description": "Test subject to the recorded constraint. The frequency of burial after crucifixion remains underdetermined",
+   "selected": [
+    "Q6",
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "935e9eb231a774549cb50ac23a65a331b5b35f58cc1131039cb37ef646f18f66"
+  }
+ ]
+}

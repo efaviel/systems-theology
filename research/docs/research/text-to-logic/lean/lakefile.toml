@@ -1,0 +1,12 @@
+name = "textlogic"
+version = "0.1.0"
+defaultTargets = ["TextLogic"]
+
+# No dependencies on purpose: the library must be usable outside this repository.
+
+[[lean_lib]]
+name = "TextLogic"
+
+[[lean_exe]]
+name = "textlogic"
+root = "Main"

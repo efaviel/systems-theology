@@ -1,0 +1,130 @@
+% Include inside a LaTeX document using amsmath and amssymb.
+\section{A three-path construction with a small constant}
+\label{sec:three-path-counterexample}
+
+For all integers $m,p\geq 1$ put $k=2m+p+5$. Then
+\[
+  N_k\leq N_k^{\mathrm{conn}}\leq 3m+2p+12
+      = 2k+2-m.
+\]
+Taking $p=1$ for even $k$ and $p=2$ for odd $k$ gives
+$N_k^{\mathrm{conn}}\leq \lceil 3k/2\rceil+5$ for every $k\geq8$.
+In particular the proposed formula fails at $k=8$ with $17$ events
+and at $k=9$ with $19$ events.
+
+\paragraph{The two orders.}
+Use indices $i\in\{0,1,2\}$, taken modulo three in subscripts.
+Make paths of respective edge lengths $m,m+p,m+p+1$.
+Call the vertex at depth $d$ on path $i$ by the name $v_{i,d}$,
+and call its starting vertex $a_i=v_{i,0}$ a port.
+Write $L$ and $U$ for vertices at even and odd depths.
+For a sign $\epsilon\in\{1,-1\}$ impose the following strict comparisons.
+\begin{enumerate}
+\item Each vertex in $L$ is below each vertex in $U$ except for
+consecutive vertices on the same path.
+\item Add two triples $B=\{b_i\}$ and $C=\{c_i\}$, with $b_i<c_i$.
+Every nonport in $L$ lies below all of $B\cup C$. The comparisons from a
+port to these triples are precisely $a_i<b_i,c_i,c_{i+\epsilon}$.
+\item Adjoin a universal least and a universal greatest vertex.
+\end{enumerate}
+These are all comparisons. The only two-step interior chains have a
+middle point $b_i$, so the relation is transitive. The three paths
+contribute $3m+2p+4$ vertices, the two triples contribute six, and the
+bounds contribute two. The interior is connected. A nonport of $L$
+joins all of $B\cup C$, each port joins $B$, and every member of $U$
+is above all but at most two members of $L$, which has at least five
+vertices.
+
+\paragraph{Recovering the sign.}
+The members of $B$ are precisely the interior vertices that have both
+predecessors and successors in the interior. Each has one interior
+successor and at least three interior predecessors. This excludes duality.
+Their successors identify $C$. The minimal interior vertices identify
+$L$, and the remaining maximal ones identify $U$. Across $L,U$, the
+missing comparisons recover the three paths. Their lengths are distinct,
+and the ports are exactly the members of $L$ below just one member of
+$B$. Thus the ports are fixed individually by any prospective isomorphism
+between the orders. The relations to $B$ and then from $B$ to $C$ force
+the corresponding labels as well. Since $a_0<c_1$ holds for exactly one
+sign, no isomorphism exists.
+
+\paragraph{An explicit card bijection.}
+Fix a subset of at most $k$ events. A transposition of two path indices
+is a reflection of the cyclic order, so applying it to $B,C$ and all ports
+reverses the sign. We choose how far along the three paths this
+transposition acts. Always fix both global bounds. Test the following
+cases in the listed order. All transpositions also act on $B,C$.
+\begin{enumerate}
+\item Put $X_d=v_{1,m+d}$ and $Y_d=v_{2,m+d}$ at the extra depths
+of the two longer paths. If $X_1$ is absent, transpose indices $0,1$
+through depth $m$. Otherwise, if $Y_1$ is absent, transpose $0,2$
+through depth $m$. Otherwise, if $Y_{p+1}$ is absent, transpose $1,2$
+through depth $m+p$.
+\item If both $X_d,Y_d$ are absent for some $2\leq d\leq p$, take the
+greatest such $d$ and transpose $1,2$ through depth $m+d-1$.
+\item If some common depth $d\in\{0,\ldots,m\}$ contains at most one
+chosen vertex, take the greatest such depth. Transpose the lexicographically
+first pair of missing indices at that depth, acting on $B,C$ and the
+depths strictly less than $d$. In particular when $d=0$, only $B,C$
+are permuted.
+\item Otherwise the card has at least $p+2$ vertices beyond the common
+depths, since $X_1,Y_1,Y_{p+1}$ and at least one vertex from each
+intervening pair are present. The common depths account for at least
+$2(m+1)$ further vertices. Thus the card contains at most one vertex
+of $B\cup C$. If $B$ is absent, keep the paths fixed and send
+$c_j$ to $c_{j-\epsilon}$. This sends the pair of indices
+$\{i,i+\epsilon\}$ to $\{i-\epsilon,i\}$. If $B$ is present then
+$C$ is absent, so use the identity.
+\end{enumerate}
+In all transposition cases the only potentially broken path adjacencies
+across the cut have an endpoint absent. All other path comparisons
+are preserved because depth and membership in the same path are
+preserved wherever consecutive selected vertices are tested. When
+$d=0$ every selected port is fixed by the transposition, as required.
+Nonport comparisons with $B,C$ are uniform. Hence the indicated maps
+preserve and reflect every directed comparison on each card.
+
+The inverse rule starts with the opposite sign. In the first two tests
+for $X_1,Y_1$ the pertinent extra vertices stay fixed. In the
+$Y_{p+1}$ test the two already present vertices $X_1,Y_1$ are exchanged.
+In both depth tests the occupancy of each depth stays the same, and
+the chosen depth itself is untouched. The last case preserves presence
+or absence of both triples, and changing the sign inverts the translation
+on $C$. Thus the inverse chooses the same case and undoes the permutation.
+This establishes equality of the full directed decks with multiplicities.
+
+\paragraph{All five invariants.}
+A chain misses $X_1$ or $Y_1$ because their depths agree. An antichain
+containing both misses the whole next depth, since a path vertex at
+that depth is comparable to the chosen vertex on the other path.
+For $p=1$ this forces $Y_2$ absent. For $p\geq2$ both $X_2,Y_2$ are
+absent. Thus the first two numbered cases alone give bijections on
+chains and on antichains of every size. Each order chain has a unique
+increasing listing. The three-point counts follow from the directed deck.
+Each vertex has the same two directed degrees for either sign. This
+also matches all intervals having a global endpoint. Internally the
+only intervals with a point strictly between the tips run through
+some $b_i$, with fixed incident edges. The varying pairs
+$a_i<c_{i+\epsilon}$ have empty open interval and their number stays
+three. This gives every interval bin.
+
+\paragraph{Reproducible instances.}
+For $m=p=1$, the paths in the Lean certificate are $(8,4)$,
+$(9,6,2)$ and $(10,7,3,5)$, the two triples are $(11,12,13)$
+and $(14,15,16)$, and the bounds are $0,1$.
+The independent enumeration in \texttt{verify\_rotor.py} checks $65\,536$
+cards through size eight and all five invariants.
+On nine vertices, the multiset of directed degree pairs
+\[
+  \big\{(0,3)^4,(0,4),(3,0),(4,0)^2,(5,0)\big\},
+\]
+where exponents denote multiplicity, occurs $20$ times for the positive
+sign and $18$ times for the negative sign. Thus the matching stops
+exactly at eight for this pair.
+For $m=1,p=2$ the same script checks $262\,144$ cards through size nine.
+The degree shape
+\[
+  \big\{(0,3)^3,(0,4),(0,5),(2,0),(3,0),(4,0)^2,(5,0)\big\}
+\]
+on ten vertices occurs $16$ times and $15$ times, respectively.
+

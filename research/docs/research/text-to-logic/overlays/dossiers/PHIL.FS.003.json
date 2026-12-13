@@ -1,0 +1,664 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.FS.003",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.003",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "810f0402bf1fc6daeed7c68f10e3b9c273f162781df3e9a5f082d3cc97a6f9e8"
+    },
+    "text": "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν",
+    "status": "extant",
+    "editionRef": "PHIL.FS.003 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.003",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "f621129a17fe185ad9f75fc8a469aabf12dc7aa240a885c81a011ac6807b48af"
+    },
+    "text": "In 2 Macc 4:38 the execution of Andronicus for murdering Onias is his deserved κόλασις. In 4 Macc 8:9 the tyrant threatens the brothers with terrible punishments, κολάσεσιν, and death under torture. Conversely, 2 Macc 6:12 assigns τὰς τιμωρίας a disciplinary purpose for the people. The bound excerpt of Philo, De Opificio Mundi 20 and 24, concerns the creative Logos. In a different passage, On Creation 156, he uses κολάσεις for the penalties in Eden. In Embassy to Gaius 7 he says punishment often corrects offenders and can instruct onlookers. Josephus, Antiquities 16 §4, calls Herod's harsh penalty both κόλασις and τιμωρία in the same assessment.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.003 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MAT 25:41",
+     "startToken": "40025041001",
+     "endToken": "40025041001",
+     "sourceHash": "b9fba93e3a2691e1c95eed62215a0d76dfdb778bbc432fd64de843ea7390beb5"
+    },
+    "text": "τότε",
+    "status": "extant",
+    "editionRef": "SRC.NT.MATT.25.41-46, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.PHILO.DEOP",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "872e43100dceb154d1e60ccb4316f8be5f600065666b2091743b909dab0b4e84"
+    },
+    "text": "Philo of Alexandria, On the Creation of the World 20 and 24 (Second-Temple Logos Background)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.PHILO.DEOP registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.003",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "bbc70e708df27daa84fdc3f5269a5c3326485404c15b5fa162d0f573f41553db"
+    },
+    "text": "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν\nLinguistically Ruled Out\nEvery κόλασις is remedial pruning that heals its recipient\nThe deserved execution in 2 Macc 4:38 uses the noun for a lethal sanction. Etymology cannot supply Matthew with a promised recovery.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.003 verdict 1, R.PHIL.FS003.R1, SRC.NT.MATT.25.41-46"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.003",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "5bcb584203e1043bcbb11e3182d17f00f268acd5279de49f37c7008effea068c"
+    },
+    "text": "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν\nLinguistically Ruled Out\nκόλασις can only mean retribution and excludes correction\nAristotle explicitly considers the sufferer's interest, and Philo still specifies correction as a purpose in Jewish Greek.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.003 verdict 2, R.PHIL.FS003.R2, SRC.NT.MATT.25.41-46"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.003",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "9a57339a97173f2d468528343b7eea3871f0b910a4034c8ebac73c9615de3940"
+    },
+    "text": "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν\nLinguistically Constrained\nThe judicial penalty ultimately corrects the person\nA corrective purpose lies within the attested range. Successful correction in every case requires evidence beyond the choice of noun.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.003 verdict 3, R.GA.MATT25.46.RESTORATIVE_PRUNING, SRC.NT.MATT.25.41-46"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.003",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "acff7859b024af950c2c12c63c8384c6b49ffa97fa309f9980a3d0264f6947e2"
+    },
+    "text": "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν\nLinguistically Admissible\nThe sentence imposes an enduring punitive experience\nPenal usage fits the separation and the repeated αἰώνιον. To understand this as a felt penalty throughout, the condemned must continue as its subjects.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.003 verdict 4, R.GA.MATT25.46.ECT, SRC.NT.MATT.25.41-46"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The deserved execution in 2 Macc 4:38 uses the noun for a lethal sanction. Etymology cannot supply Matthew with a promised recovery.",
+    "citation": "PHIL.FS.003 verdict 1, R.PHIL.FS003.R1, SRC.NT.MATT.25.41-46",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Aristotle explicitly considers the sufferer's interest, and Philo still specifies correction as a purpose in Jewish Greek.",
+    "citation": "PHIL.FS.003 verdict 2, R.PHIL.FS003.R2, SRC.NT.MATT.25.41-46",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. A corrective purpose lies within the attested range. Successful correction in every case requires evidence beyond the choice of noun.",
+    "citation": "PHIL.FS.003 verdict 3, R.GA.MATT25.46.RESTORATIVE_PRUNING, SRC.NT.MATT.25.41-46",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν",
+      "senseId": "R.GA.MATT25.46.RESTORATIVE_PRUNING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "A corrective purpose lies within the attested range. Successful correction in every case requires evidence beyond the choice of noun.",
+    "citation": "PHIL.FS.003 verdict 3, R.GA.MATT25.46.RESTORATIVE_PRUNING, SRC.NT.MATT.25.41-46",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν",
+      "senseId": "R.GA.MATT25.46.ECT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Penal usage fits the separation and the repeated αἰώνιον. To understand this as a felt penalty throughout, the condemned must continue as its subjects.",
+    "citation": "PHIL.FS.003 verdict 4, R.GA.MATT25.46.ECT, SRC.NT.MATT.25.41-46",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "In 2 Macc 4:38 the execution of Andronicus for murdering Onias is his deserved κόλασις. In 4 Macc 8:9 the tyrant threatens the brothers with terrible punishments, κολάσεσιν, and death under torture. Conversely, 2 Macc 6:12 assigns τὰς τιμωρίας a disciplinary purpose for the people. The bound excerpt of Philo, De Opificio Mundi 20 and 24, concerns the creative Logos. In a different passage, On Creation 156, he uses κολάσεις for the penalties in Eden. In Embassy to Gaius 7 he says punishment often corrects offenders and can instruct onlookers. Josephus, Antiquities 16 §4, calls Herod's harsh penalty both κόλασις and τιμωρία in the same assessment."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "τότε"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Philo of Alexandria, On the Creation of the World 20 and 24 (Second-Temple Logos Background)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Every κόλασις is remedial pruning that heals its recipient",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν\nLinguistically Ruled Out\nEvery κόλασις is remedial pruning that heals its recipient\nThe deserved execution in 2 Macc 4:38 uses the noun for a lethal sanction. Etymology cannot supply Matthew with a promised recovery."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Every κόλασις is remedial pruning that heals its recipient",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν\nLinguistically Ruled Out\nEvery κόλασις is remedial pruning that heals its recipient\nThe deserved execution in 2 Macc 4:38 uses the noun for a lethal sanction. Etymology cannot supply Matthew with a promised recovery."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. κόλασις can only mean retribution and excludes correction",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν\nLinguistically Ruled Out\nκόλασις can only mean retribution and excludes correction\nAristotle explicitly considers the sufferer's interest, and Philo still specifies correction as a purpose in Jewish Greek."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of κόλασις can only mean retribution and excludes correction",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν\nLinguistically Ruled Out\nκόλασις can only mean retribution and excludes correction\nAristotle explicitly considers the sufferer's interest, and Philo still specifies correction as a purpose in Jewish Greek."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. The judicial penalty ultimately corrects the person",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν\nLinguistically Constrained\nThe judicial penalty ultimately corrects the person\nA corrective purpose lies within the attested range. Successful correction in every case requires evidence beyond the choice of noun."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. The judicial penalty ultimately corrects the person",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν\nLinguistically Constrained\nThe judicial penalty ultimately corrects the person\nA corrective purpose lies within the attested range. Successful correction in every case requires evidence beyond the choice of noun."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. The sentence imposes an enduring punitive experience",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν\nLinguistically Admissible\nThe sentence imposes an enduring punitive experience\nPenal usage fits the separation and the repeated αἰώνιον. To understand this as a felt penalty throughout, the condemned must continue as its subjects."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. The sentence imposes an enduring punitive experience",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν\nLinguistically Admissible\nThe sentence imposes an enduring punitive experience\nPenal usage fits the separation and the repeated αἰώνιον. To understand this as a felt penalty throughout, the condemned must continue as its subjects."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.FS.003",
+    "hingeOrDomain": "Hinge 4, the purpose of punishment",
+    "title": "Who benefits from κόλασις?",
+    "sourceIds": [
+     "SRC.NT.MATT.25.41-46",
+     "SRC.HIS.PHILO.DEOP"
+    ],
+    "language": "Greek",
+    "originalPhrase": "κόλασιν αἰώνιον / κόλασις … τιμωρία / ἐπὶ δειναῖς κολάσεσιν",
+    "transliteration": "kolasin aiōnion / kolasis … timōria / epi deinais kolasesin",
+    "morphologicalAndSyntacticAnalysis": "Aristotle, Rhetoric 1.10.17 (1369b), distinguishes κόλασις for the sake of the sufferer from τιμωρία for the satisfaction of the punisher. The distinction concerns purpose and licenses a corrective use. Matthew's κόλασιν is the accusative singular of the feminine action noun κόλασις and follows εἰς. It names the penalty to which people go. The judicial separation and the reasons given in 25:41-45 identify the offense. The sentence supplies neither a pruning metaphor nor a clause specifying a cure.",
+    "secondTempleAndManuscriptEvidence": "In 2 Macc 4:38 the execution of Andronicus for murdering Onias is his deserved κόλασις. In 4 Macc 8:9 the tyrant threatens the brothers with terrible punishments, κολάσεσιν, and death under torture. Conversely, 2 Macc 6:12 assigns τὰς τιμωρίας a disciplinary purpose for the people. The bound excerpt of Philo, De Opificio Mundi 20 and 24, concerns the creative Logos. In a different passage, On Creation 156, he uses κολάσεις for the penalties in Eden. In Embassy to Gaius 7 he says punishment often corrects offenders and can instruct onlookers. Josephus, Antiquities 16 §4, calls Herod's harsh penalty both κόλασις and τιμωρία in the same assessment.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.FS003.R1",
+      "readingLabel": "Every κόλασις is remedial pruning that heals its recipient",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The deserved execution in 2 Macc 4:38 uses the noun for a lethal sanction. Etymology cannot supply Matthew with a promised recovery."
+     },
+     {
+      "readingId": "R.PHIL.FS003.R2",
+      "readingLabel": "κόλασις can only mean retribution and excludes correction",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Aristotle explicitly considers the sufferer's interest, and Philo still specifies correction as a purpose in Jewish Greek."
+     },
+     {
+      "readingId": "R.GA.MATT25.46.RESTORATIVE_PRUNING",
+      "readingLabel": "The judicial penalty ultimately corrects the person",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "A corrective purpose lies within the attested range. Successful correction in every case requires evidence beyond the choice of noun."
+     },
+     {
+      "readingId": "R.GA.MATT25.46.ECT",
+      "readingLabel": "The sentence imposes an enduring punitive experience",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Penal usage fits the separation and the repeated αἰώνιον. To understand this as a felt penalty throughout, the condemned must continue as its subjects."
+     }
+    ],
+    "frictionResolutionSummary": "Matthew establishes accountability. A further account of the will explains how correction might end in consent. The formal witness requires the removal of obstruction and a premise about what could still motivate withholding assent.",
+    "formalWitnessTheorem": "DDF.Rivals.UniversalReconciliationSteelman.assent_after_purification",
+    "witnessModuleName": "DDF.Rivals.UniversalReconciliationSteelman",
+    "witnessTypeSignature": "∀ {w : DDF.Rivals.UniversalReconciliationSteelman.FiniteRationalWill}, DDF.Rivals.UniversalReconciliationSteelman.UnendingTruthfulGrace w → DDF.Rivals.UniversalReconciliationSteelman.WithholdingRequiresApparentSubstitute w → ∀ {t : Nat}, Eq (w.obstruction t) ((instOfNatNat 0).ofNat 0) → Eq (w.answer t) DDF.Rivals.UniversalReconciliationSteelman.Answer.consent",
+    "witnessAxiomProfile": "pure"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.MATT.25.41-46",
+     "kind": "Scripture",
+     "title": "Matthew 25:41-46 (Punishment and life in the final verdict)",
+     "sourceDigest": "b5e9a01f20c1ce9d42593a8dc0aec1e945c6d128cfe186bc0ece53e488310d94",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Matthew 25:41 names fire prepared for the devil and his angels. Matthew 25:46 repeats the same adjective on both sides of the verdict.",
+       "stability": "The adjectival parallel is explicit."
+      },
+      {
+       "editionOrManuscript": "Vaticanus (B)",
+       "variantNote": "Both predicate destinations in Matthew 25:46 have the adjective αἰώνιον.",
+       "stability": "The repeated adjective has direct manuscript support."
+      },
+      {
+       "editionOrManuscript": "P45",
+       "variantNote": "The fragment at Matthew 25:46 preserves portions of the punishment and righteous clauses. Parts of the line are reconstructed.",
+       "stability": "Fragmentary support for the parallel verdict."
+      }
+     ],
+     "blocks": "grc/01-matthew.tlr|MAT 25:41-46",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.PHILO.DEOP",
+     "kind": "Historical",
+     "title": "Philo of Alexandria, On the Creation of the World 20 and 24 (Second-Temple Logos Background)",
+     "sourceDigest": "6e1090b5db3040647971b3da84bc7c55e9381c917368813a4337c7858c36b971",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.FS003.R1",
+     "sourceId": "SRC.NT.MATT.25.41-46",
+     "label": "Every κόλασις is remedial pruning that heals its recipient",
+     "originalBasis": "The deserved execution in 2 Macc 4:38 uses the noun for a lethal sanction. Etymology cannot supply Matthew with a promised recovery.",
+     "formalParameterTag": "philology.ruled_out.fs003.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.FS003.R2",
+     "sourceId": "SRC.NT.MATT.25.41-46",
+     "label": "κόλασις can only mean retribution and excludes correction",
+     "originalBasis": "Aristotle explicitly considers the sufferer's interest, and Philo still specifies correction as a purpose in Jewish Greek.",
+     "formalParameterTag": "philology.ruled_out.fs003.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MATT25.46.RESTORATIVE_PRUNING",
+     "sourceId": "SRC.NT.MATT.25.41-46",
+     "label": "The punishment of the coming age is corrective",
+     "originalBasis": "Κόλασις names a penalty and can carry a corrective purpose. This reading takes αἰώνιος as locating it in the age to come and infers eventual healing. Pruning is an interpretive analogy, and Matthew supplies no explicit endpoint.",
+     "formalParameterTag": "finality.judgment.restorative_punishment",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MATT25.46.ECT",
+     "sourceId": "SRC.NT.MATT.25.41-46",
+     "label": "Punishment and life both continue without end",
+     "originalBasis": "The same αἰώνιον qualifies the two destinations in a balanced sentence. Reading the symmetry as one of duration supports eternal conscious punishment if the condemned continue to experience their penalty.",
+     "formalParameterTag": "finality.judgment.eternal_conscious_punishment",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T05_AUGUSTINIAN_REFORMED_ECT",
+     "verdict": "mixed_with_formal_obstruction",
+     "sharedSources": [
+      "SRC.NT.MATT.25.41-46"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67ab8bfde6f562effd45aa6e71a7e65ec7a0fd137308d43baefdd62e9af0d66d"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Every κόλασις is remedial pruning that heals its recipient",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67ab8bfde6f562effd45aa6e71a7e65ec7a0fd137308d43baefdd62e9af0d66d"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of κόλασις can only mean retribution and excludes correction",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67ab8bfde6f562effd45aa6e71a7e65ec7a0fd137308d43baefdd62e9af0d66d"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. The judicial penalty ultimately corrects the person",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67ab8bfde6f562effd45aa6e71a7e65ec7a0fd137308d43baefdd62e9af0d66d"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. The sentence imposes an enduring punitive experience",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67ab8bfde6f562effd45aa6e71a7e65ec7a0fd137308d43baefdd62e9af0d66d"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67ab8bfde6f562effd45aa6e71a7e65ec7a0fd137308d43baefdd62e9af0d66d"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67ab8bfde6f562effd45aa6e71a7e65ec7a0fd137308d43baefdd62e9af0d66d"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67ab8bfde6f562effd45aa6e71a7e65ec7a0fd137308d43baefdd62e9af0d66d"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67ab8bfde6f562effd45aa6e71a7e65ec7a0fd137308d43baefdd62e9af0d66d"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67ab8bfde6f562effd45aa6e71a7e65ec7a0fd137308d43baefdd62e9af0d66d"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67ab8bfde6f562effd45aa6e71a7e65ec7a0fd137308d43baefdd62e9af0d66d"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "67ab8bfde6f562effd45aa6e71a7e65ec7a0fd137308d43baefdd62e9af0d66d"
+  }
+ ]
+}

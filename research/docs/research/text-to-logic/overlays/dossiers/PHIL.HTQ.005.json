@@ -1,0 +1,854 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.HTQ.005",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.005",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "c180ed80429058cc67bb2d91bb39ec36d1c2fc922c70500695f7ad41de60e83f"
+    },
+    "text": "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.005 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.005",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "cafd89dab7ef7be209aa91c7fe2755d8518c84ddb8b7d32986617c63b108c084"
+    },
+    "text": "Deuteronomy 17:14-20 is stably transmitted across Codex Leningradensis and the Samaritan Pentateuch. Notably, Old Greek LXX Deuteronomy 17:18 rendered מִשְׁנֵה הַתּוֹרָה literally as τὸ δευτερονόμιον τοῦτο ('this second law / duplicate law'), giving the book of Deuteronomy its Greek title. At Qumran, the Temple Scroll (11Q19 = 11QT^a cols. 56-59) expands Deuteronomy 17 into an explicit anti-absolutist constitutional code requiring a 36-member judicial council of priests, Levites, and laity so the king cannot decide cases unilaterally. In 1 Samuel 8:6-18, Qumran scroll 4QSam^a (4Q51) and LXX (1 Kingdoms 8, Codices Vaticanus and Alexandrinus) corroborate MT's relentless 'he will take' (λήμψεται) extraction catalog and concluding servitude warning (ἔσεσθε αὐτῷ εἰς δούλους). Josephus (Ant. 4.223-224; 6.35-42) likewise reads both passages as subjecting Israelite monarchy to written law and warning citizens against autocratic taxation and conscription.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.005 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "DEU 17:14",
+     "startToken": "050170140011",
+     "endToken": "050170140011",
+     "sourceHash": "142e1d483ccd567b40b6a23bb50059e228847f64266c575303cb728c0fb582e0"
+    },
+    "text": "כִּי",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.DEUT.17.14-20, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "1SA 8:6",
+     "startToken": "090080060011",
+     "endToken": "090080060011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.1SAM.8.6-18, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B1",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "1SA 14:47",
+     "startToken": "090140470011",
+     "endToken": "090140470011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.1SAM.8.6-18, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.005",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "f3da686929220e9db4c6e072decbd52eb3a520b9c47ecc2d5cccea319c60b236"
+    },
+    "text": "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Ruled Out\nDeuteronomy 17:14-20 and 1 Samuel 8:6-18 establish unconstrained divine-right absolutism placing the king above written law\nDeuteronomy 17:16-20 imposes triple לֹא־יַרְבֶּה־לּוֹ caps, mandates daily adherence to an externally custodied Torah copy, and forbids elevating the monarch above his kin, while 1 Samuel 8:9-18 explicitly warns against royal extraction.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.005 verdict 1, R.PHIL.HTQ005.R1, SRC.OT.TH.DEUT.17.14-20"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.005",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "b9bace37b2d67880d6e211958e01a9ebfee4b8b5c6ff51281416d484c2ce676c"
+    },
+    "text": "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Ruled Out\nIn 1 Samuel 8:9-11, מִשְׁפַּט הַמֶּלֶךְ confers divine moral approval for the king to confiscate fields and enslave citizens\nVerse 9 commands Samuel הָעֵד תָּעִיד בָּהֶם ('solemnly warn them') and v. 18 predicts bitter cries of distress because of the chosen king; מִשְׁפַּט here denotes predictable autocratic custom, not normative sanction.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.005 verdict 2, R.PHIL.HTQ005.R2, SRC.OT.TH.1SAM.8.6-18"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.005",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "c3144bfcd4be4c48deff332528fb7a3f308efd3473ebe088f82895d57b866cc5"
+    },
+    "text": "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Admissible\nA written covenant law held outside royal custody limits even a legitimate Israelite king\nDirectly grounded in מִשְׁנֵה הַתּוֹרָה copied from the Levitical priests' text, triple accumulation caps, and לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.005 verdict 3, R.OTTH.DEUT.17.14-20.LIMIT, SRC.OT.TH.DEUT.17.14-20"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.005",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "4cd5f0a4fe4f8d5143d514aa95aa3f20eede87a611daf34f8089d084efdb18be"
+    },
+    "text": "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Admissible\nThe constitutional restrictions hedge the structural risks of a conditionally conceded office\nDirectly sustained by the conditional popular demand 'like all the nations' (v. 14) paired with protective constraints throughout vv. 15-20.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.005 verdict 4, R.OTTH.DEUT.17.14-20.CONCESSION, SRC.OT.TH.DEUT.17.14-20"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.005",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "5eca77ee3c264263eb3b9e49d97c3ca266c5bb55a2a42d9854acfcbb1222144b"
+    },
+    "text": "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Admissible\nSamuel's sixfold extraction inventory exposes royal taking to public scrutiny and judgment\nDirectly grounded in the repeated יִקָּח catalog warning citizens beforehand of the human and economic costs of centralized monarchy.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.005 verdict 5, R.OTTH.1SAM.8.6-18.LIMIT, SRC.OT.TH.1SAM.8.6-18"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.005",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "fd0ea7f4a8d283c56007feff84d3b8a1dc27af1ba98566b747b1d3e7cfae6fb2"
+    },
+    "text": "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Admissible\nThe demand for a king like surrounding nations can itself displace divine kingship\nExplicitly stated in YHWH's reply in 1 Samuel 8:7 (כִּי אֹתִי מָאֲסוּ מִמְּלֹךְ עֲלֵיהֶם, 'for they have rejected me from reigning over them').",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.005 verdict 6, R.OTTH.1SAM.8.6-18.REJECTION, SRC.OT.TH.1SAM.8.6-18"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Deuteronomy 17:16-20 imposes triple לֹא־יַרְבֶּה־לּוֹ caps, mandates daily adherence to an externally custodied Torah copy, and forbids elevating the monarch above his kin, while 1 Samuel 8:9-18 explicitly warns against royal extraction.",
+    "citation": "PHIL.HTQ.005 verdict 1, R.PHIL.HTQ005.R1, SRC.OT.TH.DEUT.17.14-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Verse 9 commands Samuel הָעֵד תָּעִיד בָּהֶם ('solemnly warn them') and v. 18 predicts bitter cries of distress because of the chosen king; מִשְׁפַּט here denotes predictable autocratic custom, not normative sanction.",
+    "citation": "PHIL.HTQ.005 verdict 2, R.PHIL.HTQ005.R2, SRC.OT.TH.1SAM.8.6-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים",
+      "senseId": "R.OTTH.DEUT.17.14-20.LIMIT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in מִשְׁנֵה הַתּוֹרָה copied from the Levitical priests' text, triple accumulation caps, and לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו.",
+    "citation": "PHIL.HTQ.005 verdict 3, R.OTTH.DEUT.17.14-20.LIMIT, SRC.OT.TH.DEUT.17.14-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים",
+      "senseId": "R.OTTH.DEUT.17.14-20.CONCESSION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by the conditional popular demand 'like all the nations' (v. 14) paired with protective constraints throughout vv. 15-20.",
+    "citation": "PHIL.HTQ.005 verdict 4, R.OTTH.DEUT.17.14-20.CONCESSION, SRC.OT.TH.DEUT.17.14-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים",
+      "senseId": "R.OTTH.1SAM.8.6-18.LIMIT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in the repeated יִקָּח catalog warning citizens beforehand of the human and economic costs of centralized monarchy.",
+    "citation": "PHIL.HTQ.005 verdict 5, R.OTTH.1SAM.8.6-18.LIMIT, SRC.OT.TH.1SAM.8.6-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים",
+      "senseId": "R.OTTH.1SAM.8.6-18.REJECTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Explicitly stated in YHWH's reply in 1 Samuel 8:7 (כִּי אֹתִי מָאֲסוּ מִמְּלֹךְ עֲלֵיהֶם, 'for they have rejected me from reigning over them').",
+    "citation": "PHIL.HTQ.005 verdict 6, R.OTTH.1SAM.8.6-18.REJECTION, SRC.OT.TH.1SAM.8.6-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Deuteronomy 17:14-20 is stably transmitted across Codex Leningradensis and the Samaritan Pentateuch. Notably, Old Greek LXX Deuteronomy 17:18 rendered מִשְׁנֵה הַתּוֹרָה literally as τὸ δευτερονόμιον τοῦτο ('this second law / duplicate law'), giving the book of Deuteronomy its Greek title. At Qumran, the Temple Scroll (11Q19 = 11QT^a cols. 56-59) expands Deuteronomy 17 into an explicit anti-absolutist constitutional code requiring a 36-member judicial council of priests, Levites, and laity so the king cannot decide cases unilaterally. In 1 Samuel 8:6-18, Qumran scroll 4QSam^a (4Q51) and LXX (1 Kingdoms 8, Codices Vaticanus and Alexandrinus) corroborate MT's relentless 'he will take' (λήμψεται) extraction catalog and concluding servitude warning (ἔσεσθε αὐτῷ εἰς δούλους). Josephus (Ant. 4.223-224; 6.35-42) likewise reads both passages as subjecting Israelite monarchy to written law and warning citizens against autocratic taxation and conscription."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "כִּי"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S1B1",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Deuteronomy 17:14-20 and 1 Samuel 8:6-18 establish unconstrained divine-right absolutism placing the king above written law",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Ruled Out\nDeuteronomy 17:14-20 and 1 Samuel 8:6-18 establish unconstrained divine-right absolutism placing the king above written law\nDeuteronomy 17:16-20 imposes triple לֹא־יַרְבֶּה־לּוֹ caps, mandates daily adherence to an externally custodied Torah copy, and forbids elevating the monarch above his kin, while 1 Samuel 8:9-18 explicitly warns against royal extraction."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Deuteronomy 17:14-20 and 1 Samuel 8:6-18 establish unconstrained divine-right absolutism placing the king above written law",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Ruled Out\nDeuteronomy 17:14-20 and 1 Samuel 8:6-18 establish unconstrained divine-right absolutism placing the king above written law\nDeuteronomy 17:16-20 imposes triple לֹא־יַרְבֶּה־לּוֹ caps, mandates daily adherence to an externally custodied Torah copy, and forbids elevating the monarch above his kin, while 1 Samuel 8:9-18 explicitly warns against royal extraction."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. In 1 Samuel 8:9-11, מִשְׁפַּט הַמֶּלֶךְ confers divine moral approval for the king to confiscate fields and enslave citizens",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Ruled Out\nIn 1 Samuel 8:9-11, מִשְׁפַּט הַמֶּלֶךְ confers divine moral approval for the king to confiscate fields and enslave citizens\nVerse 9 commands Samuel הָעֵד תָּעִיד בָּהֶם ('solemnly warn them') and v. 18 predicts bitter cries of distress because of the chosen king; מִשְׁפַּט here denotes predictable autocratic custom, not normative sanction."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of In 1 Samuel 8:9-11, מִשְׁפַּט הַמֶּלֶךְ confers divine moral approval for the king to confiscate fields and enslave citizens",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Ruled Out\nIn 1 Samuel 8:9-11, מִשְׁפַּט הַמֶּלֶךְ confers divine moral approval for the king to confiscate fields and enslave citizens\nVerse 9 commands Samuel הָעֵד תָּעִיד בָּהֶם ('solemnly warn them') and v. 18 predicts bitter cries of distress because of the chosen king; מִשְׁפַּט here denotes predictable autocratic custom, not normative sanction."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. A written covenant law held outside royal custody limits even a legitimate Israelite king",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Admissible\nA written covenant law held outside royal custody limits even a legitimate Israelite king\nDirectly grounded in מִשְׁנֵה הַתּוֹרָה copied from the Levitical priests' text, triple accumulation caps, and לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. A written covenant law held outside royal custody limits even a legitimate Israelite king",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Admissible\nA written covenant law held outside royal custody limits even a legitimate Israelite king\nDirectly grounded in מִשְׁנֵה הַתּוֹרָה copied from the Levitical priests' text, triple accumulation caps, and לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. The constitutional restrictions hedge the structural risks of a conditionally conceded office",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Admissible\nThe constitutional restrictions hedge the structural risks of a conditionally conceded office\nDirectly sustained by the conditional popular demand 'like all the nations' (v. 14) paired with protective constraints throughout vv. 15-20."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. The constitutional restrictions hedge the structural risks of a conditionally conceded office",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Admissible\nThe constitutional restrictions hedge the structural risks of a conditionally conceded office\nDirectly sustained by the conditional popular demand 'like all the nations' (v. 14) paired with protective constraints throughout vv. 15-20."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Samuel's sixfold extraction inventory exposes royal taking to public scrutiny and judgment",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Admissible\nSamuel's sixfold extraction inventory exposes royal taking to public scrutiny and judgment\nDirectly grounded in the repeated יִקָּח catalog warning citizens beforehand of the human and economic costs of centralized monarchy."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Samuel's sixfold extraction inventory exposes royal taking to public scrutiny and judgment",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Admissible\nSamuel's sixfold extraction inventory exposes royal taking to public scrutiny and judgment\nDirectly grounded in the repeated יִקָּח catalog warning citizens beforehand of the human and economic costs of centralized monarchy."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. The demand for a king like surrounding nations can itself displace divine kingship",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Admissible\nThe demand for a king like surrounding nations can itself displace divine kingship\nExplicitly stated in YHWH's reply in 1 Samuel 8:7 (כִּי אֹתִי מָאֲסוּ מִמְּלֹךְ עֲלֵיהֶם, 'for they have rejected me from reigning over them')."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. The demand for a king like surrounding nations can itself displace divine kingship",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים\nLinguistically Admissible\nThe demand for a king like surrounding nations can itself displace divine kingship\nExplicitly stated in YHWH's reply in 1 Samuel 8:7 (כִּי אֹתִי מָאֲסוּ מִמְּלֹךְ עֲלֵיהֶם, 'for they have rejected me from reigning over them')."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.HTQ.005",
+    "hingeOrDomain": "Constitutional limits on monarchy and public audit of royal extraction",
+    "title": "Constitutional royal caps (lo yarbeh lo, Deuteronomy 17:14-20) and Samuel's extraction inventory (yiqqah, 1 Samuel 8:6-18)",
+    "sourceIds": [
+     "SRC.OT.TH.DEUT.17.14-20",
+     "SRC.OT.TH.1SAM.8.6-18"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים ... וְלֹא יַרְבֶּה־לּוֹ נָשִׁים ... וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד ... וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ... לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו / מִשְׁפַּט הַמֶּלֶךְ ... אֶת־בְּנֵיכֶם יִקָּח ... וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים",
+    "transliteration": "raq lōʾ-yarbeh-llô sûsîm ... wəlōʾ yarbeh-llô nāšîm ... wəkesep wəzāhāb lōʾ yarbeh-llô məʾōd ... wəkātab lô ʾet-mišnēh hattôrâ hazzōʾt ... ləbiltî rûm-ləbābô mēʾeḥāyw / mišpaṭ hammelek ... ʾet-bənêkem yiqqāḥ ... wəʾattem tihyû-lô laʿăbādîm",
+    "morphologicalAndSyntacticAnalysis": "Deuteronomy 17:14-20 frames kingship as a conditional concession ('I will set a king over me like all the nations', v. 14) and immediately hedges the throne with a triple Hiphil prohibition bearing the reflexive dative לֹא־יַרְבֶּה־לּוֹ ('he shall not multiply for himself', vv. 16-17): capping military horses (preventing return to Egypt), royal diplomatic wives, and personal silver and gold. Verse 18 places the crown under an external written charter: וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת ('he shall write for himself a copy of this instruction/law') transcribed from the master text held in independent custody מִלִּפְנֵי הַכֹּהֲנִים הַלְוִיִּם ('before the Levitical priests'), read daily for a stated anti-elitist end expressed by negative purpose infinitive לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו ('so that his heart may not be lifted up above his kin', v. 20). In 1 Samuel 8:6-18, the construct מִשְׁפַּט הַמֶּלֶךְ ('the custom / predictable exaction-practice of the king', vv. 9, 11) is delivered explicitly as a solemn warning (הָעֵד תָּעִיד בָּהֶם, v. 9), hammering six iterations of Qal imperfect יִקָּח ('he will take/seize', vv. 11, 13, 14, 16) plus יַעְשֹׂר ('he will tithe/tax', vv. 15, 17) across sons, daughters, prime fields, grain, servants, and flocks, climaxing in an ominous Exodus inversion: וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים ('and you yourselves shall become his slaves', v. 17).",
+    "secondTempleAndManuscriptEvidence": "Deuteronomy 17:14-20 is stably transmitted across Codex Leningradensis and the Samaritan Pentateuch. Notably, Old Greek LXX Deuteronomy 17:18 rendered מִשְׁנֵה הַתּוֹרָה literally as τὸ δευτερονόμιον τοῦτο ('this second law / duplicate law'), giving the book of Deuteronomy its Greek title. At Qumran, the Temple Scroll (11Q19 = 11QT^a cols. 56-59) expands Deuteronomy 17 into an explicit anti-absolutist constitutional code requiring a 36-member judicial council of priests, Levites, and laity so the king cannot decide cases unilaterally. In 1 Samuel 8:6-18, Qumran scroll 4QSam^a (4Q51) and LXX (1 Kingdoms 8, Codices Vaticanus and Alexandrinus) corroborate MT's relentless 'he will take' (λήμψεται) extraction catalog and concluding servitude warning (ἔσεσθε αὐτῷ εἰς δούλους). Josephus (Ant. 4.223-224; 6.35-42) likewise reads both passages as subjecting Israelite monarchy to written law and warning citizens against autocratic taxation and conscription.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.HTQ005.R1",
+      "readingLabel": "Deuteronomy 17:14-20 and 1 Samuel 8:6-18 establish unconstrained divine-right absolutism placing the king above written law",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Deuteronomy 17:16-20 imposes triple לֹא־יַרְבֶּה־לּוֹ caps, mandates daily adherence to an externally custodied Torah copy, and forbids elevating the monarch above his kin, while 1 Samuel 8:9-18 explicitly warns against royal extraction."
+     },
+     {
+      "readingId": "R.PHIL.HTQ005.R2",
+      "readingLabel": "In 1 Samuel 8:9-11, מִשְׁפַּט הַמֶּלֶךְ confers divine moral approval for the king to confiscate fields and enslave citizens",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Verse 9 commands Samuel הָעֵד תָּעִיד בָּהֶם ('solemnly warn them') and v. 18 predicts bitter cries of distress because of the chosen king; מִשְׁפַּט here denotes predictable autocratic custom, not normative sanction."
+     },
+     {
+      "readingId": "R.OTTH.DEUT.17.14-20.LIMIT",
+      "readingLabel": "A written covenant law held outside royal custody limits even a legitimate Israelite king",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in מִשְׁנֵה הַתּוֹרָה copied from the Levitical priests' text, triple accumulation caps, and לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו."
+     },
+     {
+      "readingId": "R.OTTH.DEUT.17.14-20.CONCESSION",
+      "readingLabel": "The constitutional restrictions hedge the structural risks of a conditionally conceded office",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by the conditional popular demand 'like all the nations' (v. 14) paired with protective constraints throughout vv. 15-20."
+     },
+     {
+      "readingId": "R.OTTH.1SAM.8.6-18.LIMIT",
+      "readingLabel": "Samuel's sixfold extraction inventory exposes royal taking to public scrutiny and judgment",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in the repeated יִקָּח catalog warning citizens beforehand of the human and economic costs of centralized monarchy."
+     },
+     {
+      "readingId": "R.OTTH.1SAM.8.6-18.REJECTION",
+      "readingLabel": "The demand for a king like surrounding nations can itself displace divine kingship",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Explicitly stated in YHWH's reply in 1 Samuel 8:7 (כִּי אֹתִי מָאֲסוּ מִמְּלֹךְ עֲלֵיהֶם, 'for they have rejected me from reigning over them')."
+     }
+    ],
+    "frictionResolutionSummary": "Hebrew constitutional syntax in Deuteronomy 17 and Samuel's warning inventory in 1 Samuel 8 rule out royal absolutism while leaving open the balance between legitimate bounded kingship and anti-monarchic critique. The formal civic-judgments theorem proves that legal office authorization, popular majority demand, and substantive justice are mutually independent: a lawfully installed and popularly demanded ruler can still violate substantive justice unless held to an external standard.",
+    "formalWitnessTheorem": "DDF.Reality.InstitutionsPowerAndAccountability.civic_judgments_jointly_independent",
+    "witnessModuleName": "DDF.Reality.InstitutionsPowerAndAccountability",
+    "witnessTypeSignature": "∀ (valid majority just : Bool), Exists fun d ↦ And (Iff (DDF.Reality.InstitutionsPowerAndAccountability.LegalValidity DDF.Reality.InstitutionsPowerAndAccountability.equalClaims d) (Eq valid Bool.true)) (And (Iff (DDF.Reality.InstitutionsPowerAndAccountability.MajorityApproval DDF.Reality.InstitutionsPowerAndAccountability.equalClaims d) (Eq majority Bool.true)) (And (Iff (DDF.Reality.InstitutionsPowerAndAccountability.SubstantiveJustice DDF.Reality.InstitutionsPowerAndAccountability.equalClaims d) (Eq just Bool.true)) (And (Eq (instHAdd.hAdd (d.received Bool.true) (d.received Bool.false)) (instOfNatAtLeastTwo.ofNat 2)) (And (instLTNat.lt ((instOfNatNat 0).ofNat 0) (Finset.instMin.min DDF.Reality.InstitutionsPowerAndAccountability.equalClaims.electorate d.supporters).card) (instLTNat.lt (Finset.instMin.min DDF.Reality.InstitutionsPowerAndAccountability.equalClaims.electorate d.supporters).card DDF.Reality.InstitutionsPowerAndAccountability.equalClaims.electorate.card)))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.TH.DEUT.17.14-20",
+     "kind": "Scripture",
+     "title": "A king under a written law",
+     "sourceDigest": "702236e9c2e08001b76867b3a0db5295019f18971d5f0c0f9aae09d7e597273b",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Primary locus: Deuteronomy 17:14. The Hebrew excerpts follow Deuteronomy 17:14, Deuteronomy 17:18, Deuteronomy 17:20. The people's request is followed by rules for the king. The copy is written in relation to the Levitical priests' text and read throughout his life.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      }
+     ],
+     "blocks": "hbo/05-Deu.tlr|DEU 17:14-20",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.TH.1SAM.8.6-18",
+     "kind": "Scripture",
+     "title": "Samuel's warning about what a king will take",
+     "sourceDigest": "f66f1c4e155433b299b89db5bc1a6cc5cff56e01f0cd5db6ff9750e03667d23e",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Primary locus: 1 Samuel 14:47. The Hebrew excerpts follow 1 Samuel 8:11, 1 Samuel 8:17, 1 Samuel 14:47. The warning catalogs sons, daughters, fields, produce and labor. The later regnal summary presents Saul taking up kingship and waging war.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      }
+     ],
+     "blocks": "hbo/09-1Sa.tlr|1SA 8:6-18;hbo/09-1Sa.tlr|1SA 14:47",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.HTQ005.R1",
+     "sourceId": "SRC.OT.TH.DEUT.17.14-20",
+     "label": "Deuteronomy 17:14-20 and 1 Samuel 8:6-18 establish unconstrained divine-right absolutism placing the king above written law",
+     "originalBasis": "Deuteronomy 17:16-20 imposes triple לֹא־יַרְבֶּה־לּוֹ caps, mandates daily adherence to an externally custodied Torah copy, and forbids elevating the monarch above his kin, while 1 Samuel 8:9-18 explicitly warns against royal extraction.",
+     "formalParameterTag": "philology.ruled_out.htq005.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.HTQ005.R2",
+     "sourceId": "SRC.OT.TH.1SAM.8.6-18",
+     "label": "In 1 Samuel 8:9-11, מִשְׁפַּט הַמֶּלֶךְ confers divine moral approval for the king to confiscate fields and enslave citizens",
+     "originalBasis": "Verse 9 commands Samuel הָעֵד תָּעִיד בָּהֶם ('solemnly warn them') and v. 18 predicts bitter cries of distress because of the chosen king; מִשְׁפַּט here denotes predictable autocratic custom, not normative sanction.",
+     "formalParameterTag": "philology.ruled_out.htq005.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTTH.DEUT.17.14-20.LIMIT",
+     "sourceId": "SRC.OT.TH.DEUT.17.14-20",
+     "label": "A written law limits even a legitimate king",
+     "originalBasis": "The king must keep and read a copy of the instruction under limits on horses, wives and silver. The stated end is that his heart should not rise above his kin. Read with 1 Samuel 8:6-18, these provisions give Israel a standard by which to judge royal taking.",
+     "formalParameterTag": "royalPower.constitutionalLimit",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTTH.DEUT.17.14-20.CONCESSION",
+     "sourceId": "SRC.OT.TH.DEUT.17.14-20",
+     "label": "The restrictions contain the risks of a conceded office",
+     "originalBasis": "The law begins with the people's wish for a king like surrounding nations. Its repeated restrictions can be read as a concession that restrains a dangerous imitation. Samuel's warning supplies the corresponding account of what kingship can cost.",
+     "formalParameterTag": "royalPower.concessionUnderConstraint",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTTH.1SAM.8.6-18.LIMIT",
+     "sourceId": "SRC.OT.TH.1SAM.8.6-18",
+     "label": "Samuel's inventory exposes royal extraction to public judgment",
+     "originalBasis": "The repeated yiqqāḥ names what the king will take, from sons to productive property. Read with Deuteronomy 17:14-20, the warning identifies acts by which a community can recognize a ruler who exceeds those limits.",
+     "formalParameterTag": "royalPower.constitutionalLimit",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTTH.1SAM.8.6-18.REJECTION",
+     "sourceId": "SRC.OT.TH.1SAM.8.6-18",
+     "label": "The request itself can displace divine kingship",
+     "originalBasis": "In 1 Samuel 8:7 YHWH interprets the request as rejection of his reign. On this reading the list of exactions exposes the theological cost of seeking security in a king like other nations. Saul's subsequent military success leaves that objection in force.",
+     "formalParameterTag": "royalPower.displacementOfDivineRule",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Deuteronomy 17:14-20 and 1 Samuel 8:6-18 establish unconstrained divine-right absolutism placing the king above written law",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of In 1 Samuel 8:9-11, מִשְׁפַּט הַמֶּלֶךְ confers divine moral approval for the king to confiscate fields and enslave citizens",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. A written covenant law held outside royal custody limits even a legitimate Israelite king",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. The constitutional restrictions hedge the structural risks of a conditionally conceded office",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Samuel's sixfold extraction inventory exposes royal taking to public scrutiny and judgment",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. The demand for a king like surrounding nations can itself displace divine kingship",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0187207852f68e36cf916adc257d01b514bb59cf39ffaf4a6c4572078c8d9742"
+  }
+ ]
+}

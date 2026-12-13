@@ -1,0 +1,130 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\newtheorem{theorem}{Theorem}
+\title{Nine-card reconstruction for posets of modular width at most four}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+\begin{theorem}
+Let \(9\le m\le15\). Among all \(m\)-point posets, every poset built
+by substitutions into disjoint unions, ordinal sums and the four-point
+\(N\) is determined by its ordinary directed nine-deck alone. This includes all series-parallel
+posets. In particular, every possible causal nine-deck witness at
+interior order 14 or 15 must contain an indecomposable induced poset
+on five or six points on each side.
+\end{theorem}
+
+A subset is a module if every outside point is uniformly below,
+above, or incomparable to its members. A prime poset on at least
+three points has no proper module of size greater than one. Fix
+\(N\) on ports \(0,1,2,3\) with exactly \(0<2,\ 1<2,\ 1<3\).
+The family in the theorem is hereditary. A prime induced suborder
+crossing two or more substitution children takes at most one point
+from each, hence has size at most four. Conversely, a nontrivial
+module may be contracted to one of its members, making a poset
+a substitution of two smaller induced orders. If every prime induced
+suborder has size at most four, induction gives the displayed family:
+up to four points the only prime of size greater than two is \(N\).
+A prime on at least seven points has a prime induced suborder two
+points smaller by Schmerl and Trotter. Iteration reaches five or six.
+Thus membership in this family can be recognized from the six-deck,
+which follows by double counting from the nine-deck.
+\href{https://trotter.math.gatech.edu/papers/83.pdf}{Schmerl and Trotter,
+Discrete Mathematics 113 (1993)}.
+
+The recursive inventory is irredundant. Disjoint-union factors are
+the components of the comparability graph. Ordinal factors are the
+ordered components of its complement. In a substitution into \(N\)
+the four nonempty children are exactly the maximal proper modules:
+the support of a module crossing children is a module of \(N\), and
+if it touches all four children, a point left outside it would need
+a uniform relation to all three other ports. This never holds in \(N\).
+Its port automorphism group is trivial. The program lists each ordinal
+sum by its first ordinally indecomposable factor and the remaining
+suffix. It lists each disjoint union by its least connected factor
+under the same fixed enumeration and its remaining multiset. Each
+four-tuple is ordered by the four distinguishable ports.
+
+\section*{A small arithmetic filter}
+
+Work in \(2\)-by-\(2\) matrices over \(\mathbb Z/2^{32}\mathbb Z\).
+Ordinal sum uses ordinary matrix multiplication. Disjoint union uses
+a commutative associative bilinear product: conjugate coordinatewise
+multiplication by the invertible linear map in \texttt{SeriesNine.cpp}
+which sends the identity matrix to \((1,1,1,1)\).
+The leaf is a fixed matrix and the empty order is the common identity.
+These operations therefore define an invariant on series-parallel
+forms. For \(N\)-substitution choose the multilinear expression
+\[
+ \Phi_{N-\{02\}}+\Phi_{N-\{13\}}-\Phi_{N-\{02,13\}},
+\]
+where each term evaluates the indicated series-parallel quotient
+with the same four named children. If any port is empty, at least
+one of the two disjoint edges is already absent. The corresponding
+terms cancel to leave the value of the actual restricted quotient.
+With all ports occupied this formula defines the four-input
+invariant. Canonical decomposition makes it an invariant of the
+directed poset.
+
+Store the coefficients through degree nine of
+\(\sum_{U\subseteq P}z^{|U|}\Phi(P[U])\). Bilinearity and the
+four-input extension compute them by convolution. At the required
+size the coefficient of \(z^9\) depends only on the nine-deck.
+The first run used the full joint-degree invariant as a second
+filter. An independent ordinary-deck run chooses \(u,v\equiv1\pmod{128}\)
+and computes \(\sum_xu^{|\downarrow x|}v^{|\uparrow x|}\pmod{2^{63}}\),
+using strict pasts and futures. Each term of its binomial expansion
+with total exponent at least nine vanishes. A lower term counts a
+marked point with selected predecessors and successors, using at most
+nine points. Thus both filters used in the ordinary-deck run follow
+from that deck. Both runs gave the same numbers of candidate pairs.
+A distinct numerical pair proves a genuine data difference. Equal numerical pairs receive the additional exact
+test below. There is no probabilistic inference.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Interior size & Series-parallel types & All types of width at most four
+ & Tied pairs in the latter filter\\
+\midrule
+9  &8,660&23,072&0\\
+10 &33,958&109,978&0\\
+11 &135,292&532,489&0\\
+12 &546,422&2,612,799&2\\
+13 &2,231,462&12,963,482&16\\
+14 &9,199,869&64,929,904&93\\
+15 &38,237,213&327,851,776&520\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The pure series-parallel lists gave zero ties at every displayed
+size. At sizes 12 through 15, respectively 2, 10, 42 and 155 tied
+pairs split as soon as common connected components were cancelled.
+The largest differing connected component then had at most nine
+vertices. Its own induced count differs, since the contributions of
+larger components cancel. The other 6, 51 and 365 pairs at sizes 13,
+14 and 15 split on exact directed nine-deck multiplicities. The
+independent Python implementation reconstructs these multiplicities
+from the one-vertex deletion recurrence, dividing exactly by \(m-9\)
+at each step. It computes full integer multiplicities, checks their
+sum against \(\binom m9\), and independently recomputes the C++ filter
+on 24 sampled orders at each size in each of the two runs.
+At sizes below nine, through-nine data contain the whole order.
+
+\section*{Replay}
+From the \texttt{Core} exploration directory, use native tools and
+place the output in the local build directory:
+\begin{verbatim}
+clang++ -std=c++20 -O3 SeriesNine.cpp -o .build/SeriesNine.exe
+.build/SeriesNine.exe 15 .build/FourFull width4 cards-only
+python -I -B SeriesCheck.py .build/FourFull --cards-only
+.build/SeriesNine.exe 15 .build/SeriesFull
+python -I -B SeriesCheck.py .build/SeriesFull
+\end{verbatim}
+This is an external exact finite proof. It excludes the indicated
+class of interiors; arbitrary prime interiors of larger modular width
+remain part of the nine-card problem.
+\end{document}

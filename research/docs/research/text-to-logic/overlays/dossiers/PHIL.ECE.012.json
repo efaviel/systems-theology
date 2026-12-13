@@ -1,0 +1,1150 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.012",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.012",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "40b8106a26934c47191e2bd0076e9fc2b75688d2319721607b868e1c563301d5"
+    },
+    "text": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.012 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.012",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "a580e67568546d3841f29eadab08ab3625122db30229c8c3e5b5c5db8da7b530"
+    },
+    "text": "At Rom 13:1 P46, א, A, B, and NA28 attest agentive ὑπὸ θεοῦ over later ἀπὸ θεοῦ (D², Majority); at 13:3 א, A, B, D* attest singular dative τῷ ἀγαθῷ ἔργῳ over Majority plural. (The bound SRC.HIS.P46 record samples Phil 2:6-7; P46 independently transmits Rom 13:1-7.) At Rev 13:7 the clause καὶ ἐδόθη αὐτῷ ποιῆσαι πόλεμον μετὰ τῶν ἁγίων καὶ νικῆσαι αὐτούς is omitted by homoioteleuton in P47, A, and C, while retained by א, 046, 1611, and NA28. At Rev 13:18 P47 (χξς), א, and A read 666 (ἑξακόσιοι ἑξήκοντα ἕξ), whereas P115 (P.Oxy. 4499, c. 300 CE, reading χις), Codex Ephraemi (C, ἑξακόσιοι δέκα ἕξ), and a variant already discussed by Irenaeus (Adv. Haer. 5.30.1) attest 616. In Hebrew gematria, Greek-form Neron Kaisar (נרון קסר) sums to 666 while Latin-form Nero Caesar without final nun (נרו קסר) sums to 616, anchoring the beast imagery directly in Roman imperial coercion.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.012 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 13:1",
+     "startToken": "45013001001",
+     "endToken": "45013001001",
+     "sourceHash": "68fb25280161f8ce0812f9aacf9dcbfc9153db04e1123a385e97e0099ab4eeb3"
+    },
+    "text": "πᾶς",
+    "status": "extant",
+    "editionRef": "SRC.NT.ROM.13.1-7, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "REV 13:1",
+     "startToken": "66013001001",
+     "endToken": "66013001001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.REV.13.1-18, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ACT 5:29",
+     "startToken": "44005029002",
+     "endToken": "44005029002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.JA.ACTS.5.29, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.P46",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "d762255f585b5b37d0899665501335fa6101bb03c9f200e7a2e52f8d38017a3a"
+    },
+    "text": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.P46 registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.012",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "a6e793453f1b8b1d7aadaec56b6365b40da36a5bd1d655a74233b1efab7a7901"
+    },
+    "text": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Ruled Out\nRomans 13:1-7 grants rulers unconditional divine authorization to coerce conscience or persecute good conduct\nRom 13:3-5 defines civic authority teleologically as θεοῦ διάκονος ... εἰς τὸ ἀγαθόν answering to συνείδησιν, ruling out unlimited license to invert good and evil or demand idolatrous worship (barred by Acts 5:29 and Rev 13).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.012 verdict 1, R.PHIL.ECE012.R1, SRC.NT.ROM.13.1-7"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.012",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "eefac4cb57d11e099d0c94149a89df35ef9bf2a5dd64f97690623a6188801112"
+    },
+    "text": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Ruled Out\nRevelation 13:18's number 666 is unanimously transmitted without any ancient variant linked to imperial naming\nP115 and Codex Ephraemi (C) attest the ancient variant 616 (noted by Irenaeus), matching the Hebrew gematria shift between Neron Kaisar (666) and Nero Caesar (616).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.012 verdict 2, R.PHIL.ECE012.R2, SRC.NT.CR.REV.13.1-18"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.012",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "ad7ab59e43622f3fe3271895cc402bf9d1a59063f7b24881b8b89bb8fb53d6b1"
+    },
+    "text": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Admissible\nCivil authority holds qualified functional legitimacy bounded by public good and restraint of harm\nDirectly supported by the repeated teleological clause θεοῦ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος ... τῷ τὸ κακὸν πράσσοντι and διὰ τὴν συνείδησιν, cohering with Acts 5:29 and Rev 13.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.012 verdict 3, R.ER.ROM13.FUNCTIONAL_QUALIFIED, SRC.NT.ROM.13.1-7"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.012",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "44024adb12cb91bbcbe25e3cc6df168dd7354c31a3a1aa2dd12fdf1cd3b2c655"
+    },
+    "text": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Admissible\nStrict nonviolent civic deference even under flawed pagan administration\nSupported by Paul's unqualified opening imperative written during Nero's administration without an insurrection clause, while remaining bounded by Rom 12:1-2 and Acts 5:29.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.012 verdict 4, R.ER.ROM13.STRICT_DEFERENCE, SRC.NT.ROM.13.1-7"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.012",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "3a7dd32617c7e15caca6da74b5a72a0fcc8b33d3dcf2c3f1791a38b94fe7af62"
+    },
+    "text": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Constrained\nHidden-transcript reading demoting Caesar to a mere subordinate servant while protecting house churches\nCalling imperial officers merely θεοῦ διάκονος genuinely demotes imperial self-deification, yet construing Paul's conscience appeal as ironic subversion goes beyond the direct syntax.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.012 verdict 5, R.ER.ROM13.IRONIC_SUBVERSIVE, SRC.NT.ROM.13.1-7"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.012",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "a564991a0e63b0c7f4a2ee465e9cf133777075d3af07e631a49a983139280672"
+    },
+    "text": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Admissible\nCanonical counterweight unmasking self-deifying empire enforcing conformity by economic blacklisting\nDirectly sustained by dragon empowerment, Daniel 7 beast imagery, commercial exclusion via χάραγμα, and the 666/616 Nero gematria.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.012 verdict 6, R.CR.REV13.IMPERIAL_COERCION_COUNTER_ROM13, SRC.NT.CR.REV.13.1-18"
+   },
+   {
+    "id": "decision7",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.012",
+     "startToken": "decision7",
+     "endToken": "decision7",
+     "sourceHash": "df12659cef7c940a9829b6a218c864a889d755beebffcb22d039f7cc9e2b4a1d"
+    },
+    "text": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Constrained\nFuturist projection of the beast and economic mark onto a final global totalitarian regime\nUniversal scope phrases ('every tribe, people, language, and nation') permit typological extension, yet detaching the text from first-century Roman Nero gematria adds a further eschatological premise.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.012 verdict 7, R.CR.REV13.FUTURIST_ENDTIME_POLITY, SRC.NT.CR.REV.13.1-18"
+   },
+   {
+    "id": "decision8",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.012",
+     "startToken": "decision8",
+     "endToken": "decision8",
+     "sourceHash": "3c832ae51ffbeef4a71ad1f63b13a3d9bfd2aa6e94bedc0f333b190a3d9fcae1"
+    },
+    "text": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Admissible\nHuman authority hits a strict moral limit whenever rulers forbid truthfulness or command disobedience to God\nDirectly translates the comparative necessity πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις in Acts 5:29.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.012 verdict 8, R.JA.ACTS5.BOUNDED_CIVIL_OBEDIENCE, SRC.NT.JA.ACTS.5.29"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Rom 13:3-5 defines civic authority teleologically as θεοῦ διάκονος ... εἰς τὸ ἀγαθόν answering to συνείδησιν, ruling out unlimited license to invert good and evil or demand idolatrous worship (barred by Acts 5:29 and Rev 13).",
+    "citation": "PHIL.ECE.012 verdict 1, R.PHIL.ECE012.R1, SRC.NT.ROM.13.1-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. P115 and Codex Ephraemi (C) attest the ancient variant 616 (noted by Irenaeus), matching the Hebrew gematria shift between Neron Kaisar (666) and Nero Caesar (616).",
+    "citation": "PHIL.ECE.012 verdict 2, R.PHIL.ECE012.R2, SRC.NT.CR.REV.13.1-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα",
+      "senseId": "R.ER.ROM13.FUNCTIONAL_QUALIFIED"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly supported by the repeated teleological clause θεοῦ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος ... τῷ τὸ κακὸν πράσσοντι and διὰ τὴν συνείδησιν, cohering with Acts 5:29 and Rev 13.",
+    "citation": "PHIL.ECE.012 verdict 3, R.ER.ROM13.FUNCTIONAL_QUALIFIED, SRC.NT.ROM.13.1-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα",
+      "senseId": "R.ER.ROM13.STRICT_DEFERENCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Supported by Paul's unqualified opening imperative written during Nero's administration without an insurrection clause, while remaining bounded by Rom 12:1-2 and Acts 5:29.",
+    "citation": "PHIL.ECE.012 verdict 4, R.ER.ROM13.STRICT_DEFERENCE, SRC.NT.ROM.13.1-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Calling imperial officers merely θεοῦ διάκονος genuinely demotes imperial self-deification, yet construing Paul's conscience appeal as ironic subversion goes beyond the direct syntax.",
+    "citation": "PHIL.ECE.012 verdict 5, R.ER.ROM13.IRONIC_SUBVERSIVE, SRC.NT.ROM.13.1-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα",
+      "senseId": "R.ER.ROM13.IRONIC_SUBVERSIVE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Calling imperial officers merely θεοῦ διάκονος genuinely demotes imperial self-deification, yet construing Paul's conscience appeal as ironic subversion goes beyond the direct syntax.",
+    "citation": "PHIL.ECE.012 verdict 5, R.ER.ROM13.IRONIC_SUBVERSIVE, SRC.NT.ROM.13.1-7",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα",
+      "senseId": "R.CR.REV13.IMPERIAL_COERCION_COUNTER_ROM13"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by dragon empowerment, Daniel 7 beast imagery, commercial exclusion via χάραγμα, and the 666/616 Nero gematria.",
+    "citation": "PHIL.ECE.012 verdict 6, R.CR.REV13.IMPERIAL_COERCION_COUNTER_ROM13, SRC.NT.CR.REV.13.1-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q7",
+    "action": {
+     "selectWitness": {
+      "site": "decision7",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Universal scope phrases ('every tribe, people, language, and nation') permit typological extension, yet detaching the text from first-century Roman Nero gematria adds a further eschatological premise.",
+    "citation": "PHIL.ECE.012 verdict 7, R.CR.REV13.FUTURIST_ENDTIME_POLITY, SRC.NT.CR.REV.13.1-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R7",
+    "action": {
+     "selectSense": {
+      "site": "decision7",
+      "lemmaName": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα",
+      "senseId": "R.CR.REV13.FUTURIST_ENDTIME_POLITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Universal scope phrases ('every tribe, people, language, and nation') permit typological extension, yet detaching the text from first-century Roman Nero gematria adds a further eschatological premise.",
+    "citation": "PHIL.ECE.012 verdict 7, R.CR.REV13.FUTURIST_ENDTIME_POLITY, SRC.NT.CR.REV.13.1-18",
+    "requires": [
+     "Q7"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R8",
+    "action": {
+     "selectSense": {
+      "site": "decision8",
+      "lemmaName": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα",
+      "senseId": "R.JA.ACTS5.BOUNDED_CIVIL_OBEDIENCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly translates the comparative necessity πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις in Acts 5:29.",
+    "citation": "PHIL.ECE.012 verdict 8, R.JA.ACTS5.BOUNDED_CIVIL_OBEDIENCE, SRC.NT.JA.ACTS.5.29",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At Rom 13:1 P46, א, A, B, and NA28 attest agentive ὑπὸ θεοῦ over later ἀπὸ θεοῦ (D², Majority); at 13:3 א, A, B, D* attest singular dative τῷ ἀγαθῷ ἔργῳ over Majority plural. (The bound SRC.HIS.P46 record samples Phil 2:6-7; P46 independently transmits Rom 13:1-7.) At Rev 13:7 the clause καὶ ἐδόθη αὐτῷ ποιῆσαι πόλεμον μετὰ τῶν ἁγίων καὶ νικῆσαι αὐτούς is omitted by homoioteleuton in P47, A, and C, while retained by א, 046, 1611, and NA28. At Rev 13:18 P47 (χξς), א, and A read 666 (ἑξακόσιοι ἑξήκοντα ἕξ), whereas P115 (P.Oxy. 4499, c. 300 CE, reading χις), Codex Ephraemi (C, ἑξακόσιοι δέκα ἕξ), and a variant already discussed by Irenaeus (Adv. Haer. 5.30.1) attest 616. In Hebrew gematria, Greek-form Neron Kaisar (נרון קסר) sums to 666 while Latin-form Nero Caesar without final nun (נרו קסר) sums to 616, anchoring the beast imagery directly in Roman imperial coercion."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "πᾶς"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Romans 13:1-7 grants rulers unconditional divine authorization to coerce conscience or persecute good conduct",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Ruled Out\nRomans 13:1-7 grants rulers unconditional divine authorization to coerce conscience or persecute good conduct\nRom 13:3-5 defines civic authority teleologically as θεοῦ διάκονος ... εἰς τὸ ἀγαθόν answering to συνείδησιν, ruling out unlimited license to invert good and evil or demand idolatrous worship (barred by Acts 5:29 and Rev 13)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Romans 13:1-7 grants rulers unconditional divine authorization to coerce conscience or persecute good conduct",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Ruled Out\nRomans 13:1-7 grants rulers unconditional divine authorization to coerce conscience or persecute good conduct\nRom 13:3-5 defines civic authority teleologically as θεοῦ διάκονος ... εἰς τὸ ἀγαθόν answering to συνείδησιν, ruling out unlimited license to invert good and evil or demand idolatrous worship (barred by Acts 5:29 and Rev 13)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. Revelation 13:18's number 666 is unanimously transmitted without any ancient variant linked to imperial naming",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Ruled Out\nRevelation 13:18's number 666 is unanimously transmitted without any ancient variant linked to imperial naming\nP115 and Codex Ephraemi (C) attest the ancient variant 616 (noted by Irenaeus), matching the Hebrew gematria shift between Neron Kaisar (666) and Nero Caesar (616)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of Revelation 13:18's number 666 is unanimously transmitted without any ancient variant linked to imperial naming",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Ruled Out\nRevelation 13:18's number 666 is unanimously transmitted without any ancient variant linked to imperial naming\nP115 and Codex Ephraemi (C) attest the ancient variant 616 (noted by Irenaeus), matching the Hebrew gematria shift between Neron Kaisar (666) and Nero Caesar (616)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Civil authority holds qualified functional legitimacy bounded by public good and restraint of harm",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Admissible\nCivil authority holds qualified functional legitimacy bounded by public good and restraint of harm\nDirectly supported by the repeated teleological clause θεοῦ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος ... τῷ τὸ κακὸν πράσσοντι and διὰ τὴν συνείδησιν, cohering with Acts 5:29 and Rev 13."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Civil authority holds qualified functional legitimacy bounded by public good and restraint of harm",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Admissible\nCivil authority holds qualified functional legitimacy bounded by public good and restraint of harm\nDirectly supported by the repeated teleological clause θεοῦ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος ... τῷ τὸ κακὸν πράσσοντι and διὰ τὴν συνείδησιν, cohering with Acts 5:29 and Rev 13."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Strict nonviolent civic deference even under flawed pagan administration",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Admissible\nStrict nonviolent civic deference even under flawed pagan administration\nSupported by Paul's unqualified opening imperative written during Nero's administration without an insurrection clause, while remaining bounded by Rom 12:1-2 and Acts 5:29."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Strict nonviolent civic deference even under flawed pagan administration",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Admissible\nStrict nonviolent civic deference even under flawed pagan administration\nSupported by Paul's unqualified opening imperative written during Nero's administration without an insurrection clause, while remaining bounded by Rom 12:1-2 and Acts 5:29."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. Hidden-transcript reading demoting Caesar to a mere subordinate servant while protecting house churches",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Constrained\nHidden-transcript reading demoting Caesar to a mere subordinate servant while protecting house churches\nCalling imperial officers merely θεοῦ διάκονος genuinely demotes imperial self-deification, yet construing Paul's conscience appeal as ironic subversion goes beyond the direct syntax."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. Hidden-transcript reading demoting Caesar to a mere subordinate servant while protecting house churches",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Constrained\nHidden-transcript reading demoting Caesar to a mere subordinate servant while protecting house churches\nCalling imperial officers merely θεοῦ διάκονος genuinely demotes imperial self-deification, yet construing Paul's conscience appeal as ironic subversion goes beyond the direct syntax."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. Canonical counterweight unmasking self-deifying empire enforcing conformity by economic blacklisting",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Admissible\nCanonical counterweight unmasking self-deifying empire enforcing conformity by economic blacklisting\nDirectly sustained by dragon empowerment, Daniel 7 beast imagery, commercial exclusion via χάραγμα, and the 666/616 Nero gematria."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. Canonical counterweight unmasking self-deifying empire enforcing conformity by economic blacklisting",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Admissible\nCanonical counterweight unmasking self-deifying empire enforcing conformity by economic blacklisting\nDirectly sustained by dragon empowerment, Daniel 7 beast imagery, commercial exclusion via χάραγμα, and the 666/616 Nero gematria."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record7",
+    "label": "Recorded as Linguistically Constrained. Futurist projection of the beast and economic mark onto a final global totalitarian regime",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Constrained\nFuturist projection of the beast and economic mark onto a final global totalitarian regime\nUniversal scope phrases ('every tribe, people, language, and nation') permit typological extension, yet detaching the text from first-century Roman Nero gematria adds a further eschatological premise."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply7",
+    "label": "Test subject to the recorded constraint. Futurist projection of the beast and economic mark onto a final global totalitarian regime",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Constrained\nFuturist projection of the beast and economic mark onto a final global totalitarian regime\nUniversal scope phrases ('every tribe, people, language, and nation') permit typological extension, yet detaching the text from first-century Roman Nero gematria adds a further eschatological premise."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R7"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record8",
+    "label": "Recorded as Linguistically Admissible. Human authority hits a strict moral limit whenever rulers forbid truthfulness or command disobedience to God",
+    "evidence": [
+     {
+      "site": "decision8",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Admissible\nHuman authority hits a strict moral limit whenever rulers forbid truthfulness or command disobedience to God\nDirectly translates the comparative necessity πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις in Acts 5:29."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply8",
+    "label": "Test reading. Human authority hits a strict moral limit whenever rulers forbid truthfulness or command disobedience to God",
+    "evidence": [
+     {
+      "site": "decision8",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα\nLinguistically Admissible\nHuman authority hits a strict moral limit whenever rulers forbid truthfulness or command disobedience to God\nDirectly translates the comparative necessity πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις in Acts 5:29."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R8"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.012",
+    "hingeOrDomain": "Bounded civic mandate, freedom of conscience, and resistance to coercive empire",
+    "title": "God's servant for the good (Romans 13:1-7) vs. the coercive beast-empire (Revelation 13:1-18)",
+    "sourceIds": [
+     "SRC.NT.ROM.13.1-7",
+     "SRC.NT.CR.REV.13.1-18",
+     "SRC.NT.JA.ACTS.5.29",
+     "SRC.HIS.P46"
+    ],
+    "language": "Greek",
+    "originalPhrase": "θεοῦ γὰρ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι ... διὰ τὴν συνείδησιν / ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα",
+    "transliteration": "theou gar diakonos estin soi eis to agathon ... ekdikos eis orgēn tōi to kakon prassonti ... dia tēn syneidēsin / hina mē tis dynētai agorasai ē pōlēsai ei mē ho echōn to charagma",
+    "morphologicalAndSyntacticAnalysis": "In Rom 13:1-7 Paul commands ὑποτασσέσθω (present middle/passive imperative 3sg, 'order oneself under / recognize lawful jurisdiction', distinct from unconditional ὑπακούω) and calls governing officials θεοῦ διάκονος ('God's servant/minister') twice, legitimizing civic order while stripping rulers of imperial divinity. Crucially, vv. 3-4 bound that office teleologically: rulers are not a terror τῷ ἀγαθῷ ἔργῳ ἀλλὰ τῷ κακῷ ('to good conduct, but to bad'), serving εἰς τὸ ἀγαθόν ('for the good') and executing redress as ἔκδικος ... τῷ τὸ κακὸν πράσσοντι ('against the wrongdoer'). Verse 5 invokes διὰ τὴν συνείδησιν ('for the sake of conscience'), grounding civil duty in moral discernment rather than blind compliance. Revelation 13:1-18 exhibits the canonical inversion when empire claims worship and punishes fidelity: drawing on Daniel 7's four-beast typology, the dragon (ὁ δράκων) grants the beast power and throne (13:2), the beast speaks blasphemy (13:5-6), wars against the saints (13:7), and enforces idolatrous allegiance through economic blacklisting (ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα, 'buy or sell' without the imperial stamp/seal). Acts 5:29 (πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις) states the explicit boundary whenever human commands contradict divine obligation.",
+    "secondTempleAndManuscriptEvidence": "At Rom 13:1 P46, א, A, B, and NA28 attest agentive ὑπὸ θεοῦ over later ἀπὸ θεοῦ (D², Majority); at 13:3 א, A, B, D* attest singular dative τῷ ἀγαθῷ ἔργῳ over Majority plural. (The bound SRC.HIS.P46 record samples Phil 2:6-7; P46 independently transmits Rom 13:1-7.) At Rev 13:7 the clause καὶ ἐδόθη αὐτῷ ποιῆσαι πόλεμον μετὰ τῶν ἁγίων καὶ νικῆσαι αὐτούς is omitted by homoioteleuton in P47, A, and C, while retained by א, 046, 1611, and NA28. At Rev 13:18 P47 (χξς), א, and A read 666 (ἑξακόσιοι ἑξήκοντα ἕξ), whereas P115 (P.Oxy. 4499, c. 300 CE, reading χις), Codex Ephraemi (C, ἑξακόσιοι δέκα ἕξ), and a variant already discussed by Irenaeus (Adv. Haer. 5.30.1) attest 616. In Hebrew gematria, Greek-form Neron Kaisar (נרון קסר) sums to 666 while Latin-form Nero Caesar without final nun (נרו קסר) sums to 616, anchoring the beast imagery directly in Roman imperial coercion.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.ECE012.R1",
+      "readingLabel": "Romans 13:1-7 grants rulers unconditional divine authorization to coerce conscience or persecute good conduct",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Rom 13:3-5 defines civic authority teleologically as θεοῦ διάκονος ... εἰς τὸ ἀγαθόν answering to συνείδησιν, ruling out unlimited license to invert good and evil or demand idolatrous worship (barred by Acts 5:29 and Rev 13)."
+     },
+     {
+      "readingId": "R.PHIL.ECE012.R2",
+      "readingLabel": "Revelation 13:18's number 666 is unanimously transmitted without any ancient variant linked to imperial naming",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "P115 and Codex Ephraemi (C) attest the ancient variant 616 (noted by Irenaeus), matching the Hebrew gematria shift between Neron Kaisar (666) and Nero Caesar (616)."
+     },
+     {
+      "readingId": "R.ER.ROM13.FUNCTIONAL_QUALIFIED",
+      "readingLabel": "Civil authority holds qualified functional legitimacy bounded by public good and restraint of harm",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly supported by the repeated teleological clause θεοῦ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος ... τῷ τὸ κακὸν πράσσοντι and διὰ τὴν συνείδησιν, cohering with Acts 5:29 and Rev 13."
+     },
+     {
+      "readingId": "R.ER.ROM13.STRICT_DEFERENCE",
+      "readingLabel": "Strict nonviolent civic deference even under flawed pagan administration",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Supported by Paul's unqualified opening imperative written during Nero's administration without an insurrection clause, while remaining bounded by Rom 12:1-2 and Acts 5:29."
+     },
+     {
+      "readingId": "R.ER.ROM13.IRONIC_SUBVERSIVE",
+      "readingLabel": "Hidden-transcript reading demoting Caesar to a mere subordinate servant while protecting house churches",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Calling imperial officers merely θεοῦ διάκονος genuinely demotes imperial self-deification, yet construing Paul's conscience appeal as ironic subversion goes beyond the direct syntax."
+     },
+     {
+      "readingId": "R.CR.REV13.IMPERIAL_COERCION_COUNTER_ROM13",
+      "readingLabel": "Canonical counterweight unmasking self-deifying empire enforcing conformity by economic blacklisting",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by dragon empowerment, Daniel 7 beast imagery, commercial exclusion via χάραγμα, and the 666/616 Nero gematria."
+     },
+     {
+      "readingId": "R.CR.REV13.FUTURIST_ENDTIME_POLITY",
+      "readingLabel": "Futurist projection of the beast and economic mark onto a final global totalitarian regime",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Universal scope phrases ('every tribe, people, language, and nation') permit typological extension, yet detaching the text from first-century Roman Nero gematria adds a further eschatological premise."
+     },
+     {
+      "readingId": "R.JA.ACTS5.BOUNDED_CIVIL_OBEDIENCE",
+      "readingLabel": "Human authority hits a strict moral limit whenever rulers forbid truthfulness or command disobedience to God",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly translates the comparative necessity πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις in Acts 5:29."
+     }
+    ],
+    "frictionResolutionSummary": "Romans 13 ties civic legitimacy to public good and conscience while Revelation 13 exposes coercive empire enforcing conformity by economic exclusion. The formal Lockean noncoercion theorem proves that a pure penalty carries an uninformative likelihood ratio: once threat exceeds integrity cost, outward signing becomes uniquely optimal while the dissenter's genuine inner assent remains completely unchanged.",
+    "formalWitnessTheorem": "DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Conscience.lockean_noncoercion",
+    "witnessModuleName": "DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism",
+    "witnessTypeSignature": "∀ {e : DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Conscience.Evidence}, Eq (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Conscience.InnerAssent e) Bool.false → ∀ {integrity threat weight : Nat}, instLTNat.lt ((instOfNatNat 0).ofNat 0) integrity → instLTNat.lt integrity threat → instLTNat.lt ((instOfNatNat 0).ofNat 0) weight → have after := e.update weight weight; And (instLTNat.lt ((instOfNatNat 0).ofNat 0) threat) (And (Eq (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Conscience.InnerAssent after) (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Conscience.InnerAssent e)) (And (∀ (s : Bool), Iff (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Conscience.PublicSign e integrity ((instOfNatNat 0).ofNat 0) s) (Eq s Bool.false)) (And (∀ (s : Bool), Iff (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Conscience.PublicSign after integrity threat s) (Eq s Bool.true)) (Ne (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Conscience.InnerAssent after) Bool.true))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.ROM.13.1-7",
+     "kind": "Scripture",
+     "title": "Romans 13:1-7: Civic Authorities as God's Servant for Good and Restraint of Evil",
+     "sourceDigest": "198280b9638f1dcaba2283cb760e9bed2cd1d1a5edd521474fc85695f605b182",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02)",
+       "variantNote": "In v. 1, ὑπὸ θεοῦ (P46, 01, 02, 03, NA28) is superior to ἀπὸ θεοῦ (06^2, Majority); in v. 3, singular dative τῷ ἀγαθῷ ἔργῳ (01, 02, 03, 06, NA28) is preferred over plural τῶν ἀγαθῶν ἔργων (Majority).",
+       "stability": "High stability"
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 13:1-7",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.CR.REV.13.1-18",
+     "kind": "Scripture",
+     "title": "Revelation 13:1-18: The Beast from the Sea, Deceptive Signs, and the Mark Required to Buy or Sell",
+     "sourceDigest": "944c93e4c7ab04c1dab5df3a41ca224712efbdc3ea3c382782e9fb2eefe8eaa0",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P47 (late 3rd c.) / Codex Sinaiticus (01) / Codex Alexandrinus (02)",
+       "variantNote": "In v. 7, the clause καὶ ἐδόθη αὐτῷ ποιῆσαι πόλεμον ... νικῆσαι αὐτούς is omitted by homoioteleuton in P47, 02, and 04 but retained by 01, 046, 1611, and NA28; P47 (χξς), 01, and 02 attest 666 in v. 18.",
+       "stability": "High stability with famous numerical variant in v. 18"
+      },
+      {
+       "editionOrManuscript": "P115 (P.Oxy. 4499, c. 300 CE) / Codex Ephraemi (04) / Irenaeus",
+       "variantNote": "Both P115 (χις) and Codex Ephraemi (ἑξακόσιοι δέκα ἕξ) preserve the ancient variant 616 in v. 18, matching Latin-form Nero Caesar (Nero Qsr without final nun) in gematria.",
+       "stability": "Important early numerical variant (666 vs 616)"
+      }
+     ],
+     "blocks": "grc/27-revelation.tlr|REV 13:1-18",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.JA.ACTS.5.29",
+     "kind": "Scripture",
+     "title": "Acts 5:29: Obeying God Rather Than Human Authorities",
+     "sourceDigest": "8aa5fc46289a83d3d6c92f57818a2da96abdf3759e087c9e1ba074021c89999c",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Sinaiticus (01) / Vaticanus (03) / Alexandrinus (02)",
+       "variantNote": "Uniformly transmitted across all major Alexandrian codices; NA28 prints first-aorist εἶπαν (01, 02, 03) over second-aorist εἶπον (05).",
+       "stability": "Very high stability"
+      },
+      {
+       "editionOrManuscript": "Bezae (05)",
+       "variantNote": "Bezae preserves the concise maxim πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις verbatim.",
+       "stability": "Very high stability"
+      }
+     ],
+     "blocks": "grc/05-acts.tlr|ACT 5:29",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.P46",
+     "kind": "Historical",
+     "title": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+     "sourceDigest": "06155c33ea9f051cbbf0f4efd1acc976a2dee486d6fbfb4429d981d82a04544b",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.ECE012.R1",
+     "sourceId": "SRC.NT.ROM.13.1-7",
+     "label": "Romans 13:1-7 grants rulers unconditional divine authorization to coerce conscience or persecute good conduct",
+     "originalBasis": "Rom 13:3-5 defines civic authority teleologically as θεοῦ διάκονος ... εἰς τὸ ἀγαθόν answering to συνείδησιν, ruling out unlimited license to invert good and evil or demand idolatrous worship (barred by Acts 5:29 and Rev 13).",
+     "formalParameterTag": "philology.ruled_out.ece012.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE012.R2",
+     "sourceId": "SRC.NT.CR.REV.13.1-18",
+     "label": "Revelation 13:18's number 666 is unanimously transmitted without any ancient variant linked to imperial naming",
+     "originalBasis": "P115 and Codex Ephraemi (C) attest the ancient variant 616 (noted by Irenaeus), matching the Hebrew gematria shift between Neron Kaisar (666) and Nero Caesar (616).",
+     "formalParameterTag": "philology.ruled_out.ece012.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.ROM13.FUNCTIONAL_QUALIFIED",
+     "sourceId": "SRC.NT.ROM.13.1-7",
+     "label": "Qualified functional legitimacy: civil law is God's servant specifically for public good and restraint of harm",
+     "originalBasis": "Repeated teleological definition θεοῦ διάκονός ἐστίν σοι εἰς τὸ ἀγαθόν ... ἔκδικος τῷ τὸ κακὸν πράσσοντι limits moral authority when rulers systematically invert justice (cf. Acts 5:29, Rev 13)",
+     "formalParameterTag": "ethics.civil_law.qualified_functional_legitimacy",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.ROM13.STRICT_DEFERENCE",
+     "sourceId": "SRC.NT.ROM.13.1-7",
+     "label": "Strict nonviolent civic deference even under flawed pagan empires",
+     "originalBasis": "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω written under Nero's imperial administration without an explicit rebellion clause",
+     "formalParameterTag": "ethics.civil_law.strict_nonviolent_deference",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.ROM13.IRONIC_SUBVERSIVE",
+     "sourceId": "SRC.NT.ROM.13.1-7",
+     "label": "Hidden-transcript reading: tactical survival counsel that subtly demotes Caesar to a mere subordinate servant",
+     "originalBasis": "Naming imperial officers merely θεοῦ διάκονος strips Roman rulers of sacral self-deification while protecting vulnerable Roman house churches from retaliation",
+     "formalParameterTag": "ethics.civil_law.subversive_demotion_of_empire",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.REV13.IMPERIAL_COERCION_COUNTER_ROM13",
+     "sourceId": "SRC.NT.CR.REV.13.1-18",
+     "label": "Canonical counterweight to Romans 13: unmasks self-deifying empire enforcing idolatrous conformity via economic blacklisting",
+     "originalBasis": "Beast empowered by the dragon controlling ἀγοράσαι ἢ πωλῆσαι via χάραγμα, with 666/616 gematria decoding Nero Caesar",
+     "formalParameterTag": "ethics.civil_law.rev13_imperial_coercion_counterweight",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.REV13.FUTURIST_ENDTIME_POLITY",
+     "sourceId": "SRC.NT.CR.REV.13.1-18",
+     "label": "Futurist apocalyptic reading: projects the beast, false prophet, and economic mark onto a final global totalitarian regime",
+     "originalBasis": "Universal scope clauses (every tribe, people, language, and nation) read as exceeding first-century Roman provincial administration",
+     "formalParameterTag": "eschatology.apocalyptic.rev13_futurist_global_polity",
+     "isContested": true
+    },
+    {
+     "readingId": "R.JA.ACTS5.BOUNDED_CIVIL_OBEDIENCE",
+     "sourceId": "SRC.NT.JA.ACTS.5.29",
+     "label": "Human rulers' commands are bounded by higher obedience to God when authorities forbid faithful witness",
+     "originalBasis": "πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις establishes a principled, non-violent hierarchy of allegiance",
+     "formalParameterTag": "ethics.civil_law.bounded_obedience_moral_override",
+     "isContested": false
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T01_APOSTOLIC_EARLY_CHURCH",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.P46"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Romans 13:1-7 grants rulers unconditional divine authorization to coerce conscience or persecute good conduct",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of Revelation 13:18's number 666 is unanimously transmitted without any ancient variant linked to imperial naming",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Civil authority holds qualified functional legitimacy bounded by public good and restraint of harm",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Strict nonviolent civic deference even under flawed pagan administration",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. Hidden-transcript reading demoting Caesar to a mere subordinate servant while protecting house churches",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. Canonical counterweight unmasking self-deifying empire enforcing conformity by economic blacklisting",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "Review7",
+   "description": "Test subject to the recorded constraint. Futurist projection of the beast and economic mark onto a final global totalitarian regime",
+   "selected": [
+    "Q7",
+    "R7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "Review8",
+   "description": "Test reading. Human authority hits a strict moral limit whenever rulers forbid truthfulness or command disobedience to God",
+   "selected": [
+    "R8"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2e4b1ce2374cf0f15189b256749c04b6b42da8f8689789e38ad235fa41b11455"
+  }
+ ]
+}

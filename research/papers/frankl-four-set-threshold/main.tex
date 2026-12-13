@@ -1,0 +1,486 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\IfFileExists{../../shared/fonts/FreeSerif.otf}
+  {\setmainfont{FreeSerif}[Path=../../shared/fonts/,Extension=.otf,
+     UprightFont=FreeSerif,ItalicFont=FreeSerifItalic,BoldFont=FreeSerifBold,
+     BoldItalicFont=FreeSerifBoldItalic]}
+  {\IfFontExistsTF{FreeSerif}{\setmainfont{FreeSerif}}{}}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable,array,enumitem}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The Frankl-complete threshold for four-sets},pdfauthor={Elijah Faviel}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\FC}{\mathrm{FC}}
+\newcommand{\G}{\mathcal G}
+\newcommand{\B}{\mathcal B}
+\newcommand{\A}{\mathcal A}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\sub}{\subseteq}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\bigc}{C_0}
+\newcommand{\code}[1]{\path{#1}}
+\setlength{\emergencystretch}{1.5em}
+\allowdisplaybreaks
+\title{The Frankl-complete threshold for four-sets\\[3pt]
+\large The leading constant, ordered stability and a packing by pairs}
+\author{Elijah Faviel\\[1pt]\small Systems Theology Research Division}
+\date{\small Working paper \(\cdot\) December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+How many distinct four-sets on \(n\) points guarantee that in every finite union-closed extension some point of the original family occurs in at least half the members? We prove that the threshold is \(n^2/4+O(n)\), answering the four-set case of a limit question of Liu. The factor \(1/4\) comes from a packing. We order the points of a non-forcing family and discard \(O(n)\) sets. Each remaining set receives two pairs of its own points, both ending at its last point, with no pair used twice. A family within \(O(n)\) of the threshold therefore uses all but \(O(n)\) pairs. The same order controls every induced prefix and bounds the point degrees from both sides with linear total error. We give finite certificates and a formalization of the counting argument in Lean 4.
+\end{abstract}
+
+\noindent\textit{2020 Mathematics Subject Classification.} 05D05, 05B05, 68V15.\\
+\textit{Keywords.} Union-closed families, Frankl-completeness, stability, pair packing, formal proof.
+
+\section{The threshold and the shape of near equality}
+
+A finite family is \emph{union-closed} if it contains the union of any two of its members. Call a point \emph{abundant} if it occurs in at least half the members. A family \(\G\) of four-sets is \emph{Frankl-complete} (FC) if every finite union-closed family containing \(\G\) has an abundant point in the support \(\bigcup\G\). The extension may contain extra points. In particular, a witness to non-completeness can have an abundant point outside the support.
+
+On \([n]\) we allow unused labels and write \(F(n)\) for one plus the largest size of a non-FC four-uniform family. The empty family is non-FC. Since every subfamily of a non-FC family is non-FC, \(F(n)\) agrees with the usual threshold \(\FC(4,n)\) whenever the latter exists, in particular for \(n\ge 6\) by \cite[Theorem 11]{morris}. This convention also gives a value when even the full family is non-FC.
+
+Morris \cite{morris} proposed the order \(n^{k-2}\) for each fixed uniformity \(k\ge2\). Liu \cite[Theorems 1.1 and 1.3]{liu} proved that order and obtained
+\[
+ (1/4+o(1))n^2\le \FC(4,n)\le (18+o(1))n^2.
+\]
+In Section~7 he asked whether \(\FC(k,n)/n^{k-2}\) converges for \(k\ge4\) and which families approach the maximum. We match his lower coefficient for \(k=4\) and describe how the sets of a near-extremal family are distributed in one ordering of its points. For small thresholds and other uniformities see \cite{pulaj,wood}.
+
+\begin{theorem}\label{main}
+Put \(L=11\,289\,599\), \(D=8L+32\), and
+\[
+ \bigc=12D+48+432\cdot12\,288=1\,089\,110\,352.
+\]
+For every \(n\ge0\),
+\[
+ n^2+4\le 4F(n)+3n,\qquad
+ 4F(n)+n\le n^2+4\bigc n+4.
+\]
+Consequently \(F(n)=n^2/4+O(n)\) and \(F(n)/n^2\to1/4\).
+\end{theorem}
+
+\begin{theorem}[Last points]\label{profile}
+Every non-FC four-uniform family \(\G\) on \([n]\) admits an ordering \(x_0,\ldots,x_{n-1}\) with the following property. If \(d_j\) counts members of \(\G\) whose last point is \(x_j\), then
+\begin{equation}\label{prof}
+ 2\sum_{j=0}^{n-1}|2d_j-j|+4|\G|+n\le n^2+8\bigc n.
+\end{equation}
+If \(A\ge0\) and \(|\G|\ge n^2/4-An\), the same ordering works simultaneously for every set \(J\) of positions, with
+\[
+ \left|\sum_{j\in J} d_j-\frac12\sum_{j\in J}j\right|
+ \le \bigl(\bigc+\max\{0,A-1/4\}\bigr)n.
+\]
+\end{theorem}
+
+For a prefix of length \(m\), the number of sets wholly inside it is \(m(m-1)/4+O_A(n)\), uniformly in \(m\). More generally, the last position of a uniform random member differs in total variation by \(O_A(1/n)\) from the later position of a uniform random pair. Indeed, divide the estimate for \(J\) by \(|\G|=\tfrac12\binom n2+O_A(n)\) and compare with \(\sum_{j\in J}j/\binom n2\). Thus the probability that all four points lie in the first \(\lfloor un\rfloor\) positions is \(u^2+O_A(1/n)\), uniformly on \(0\le u\le1\).
+
+\begin{theorem}[A packing by pairs]\label{packing}
+The ordering in Theorem~\ref{profile} can be chosen so that, after discarding at most \(\bigc n\) members of \(\G\), each remaining four-set receives two distinct pairs of its own points meeting at its last point. No pair is assigned twice. If \(|\G|\ge n^2/4-An\), the number of unassigned pairs is at most \((2\bigc+2A-1/2)n\).
+\end{theorem}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=.87,font=\small]
+\foreach \x/\y in {0/a,1.15/b,2.3/c,3.45/d}{
+  \node[draw,circle,inner sep=2pt] (\y) at (\x,0) {\(\y\)};
+}
+\node[draw,circle,inner sep=2pt] (x) at (1.725,1.65) {\(x\)};
+\draw[very thick] (a)--(x)--(c);
+\draw[thick,dashed] (b)--(x)--(d);
+\node[anchor=west] at (4.6,1.32) {Four-set};
+\node[anchor=west] at (7.25,1.32) {Assigned pairs};
+\draw[very thick] (4,.70)--(4.52,.70);
+\draw[thick,dashed] (4,.06)--(4.52,.06);
+\node[anchor=west] at (4.6,.70) {\(abcx\)};
+\node[anchor=west] at (4.6,.06) {\(abdx\)};
+\node[anchor=west] at (7.25,.70) {\(ax,\ cx\)};
+\node[anchor=west] at (7.25,.06) {\(bx,\ dx\)};
+\end{tikzpicture}
+\caption{Two sets end at \(x\). Choosing \(a,b\) for \(abcx\) would leave only \(d\) for \(abdx\). Matching both sets at once uses all four earlier points.}
+\label{fig:packing}
+\end{figure}
+
+There are only \(\binom n2\) pairs, so the packing gives \(2(|\G|-\bigc n)\le\binom n2\). Counting pairs through each point also gives the degree estimates in Corollary~\ref{degrees}. The explicit constant is large because we use one cutoff for all finite obstructions.
+
+\paragraph{Proof strategy.}
+A triple with many four-set extensions will be called heavy. Only \(O(n)\) sets contain no heavy triple. A witness of non-completeness orders the points so that, with \(O(n)\) exceptions, each heavy triple precedes the point extending it. Fix a last point and examine the triples it completes. Two kinds of finite certificate control their intersections. One excludes patterns throughout the heavy family. The other bounds how many last points can complete a given pattern. After removing the exceptions, every \(r\) triples at a common last point use at least \(2r\) earlier points. This is precisely the condition needed for the matching in Section~\ref{packingproof}.
+
+\section{Separation and the lower construction}
+
+A \emph{test} for \(\G\) is a union-closed family \(\B\sub 2^{[n]}\) stable under adjoining the generators, meaning \(X\cup g\in\B\) whenever \(X\in\B\) and \(g\in\G\). A test need contain neither \(\varnothing\) nor the generators. We call its members rows and write
+\[
+ b_i(\B)=2|\{X\in\B:i\in X\}|-|\B|.
+\]
+Call a multiset of tests a \emph{strict separator} if the sum of their balance vectors \(b(\B)\) is strictly negative in every coordinate. We use the following form of Poonen's criterion \cite{poonen,wood}.
+
+\begin{lemma}\label{separate}
+The family \(\G\) is non-FC if and only if it has a strict separator. Equivalently, \(\G\) is FC if and only if some nonzero vector \(w\ge0\) satisfies \(w\cdot b(\B)\ge0\) for every test.
+\end{lemma}
+\begin{proof}
+In a witnessing extension relabel all extra points outside \([n]\). Every label in \([n]\) now occurs in fewer than half the rows, including any unused label. For each exact outside trace \(U\), the slice \(\{X\subseteq[n]: X\cup U\text{ is a row}\}\) is a test. Summing the slice balances recovers the balances of the extension.
+
+Conversely, use the marker construction of \cite[Lemma 2.4]{liu}. Repeat the separator sufficiently many times and give each copy of a test a fresh marker. On a singleton marker trace take the corresponding test. On the empty trace take the family generated by \(\G\) under unions, including \(\varnothing\). On each trace of size at least two take the full cube \(2^{[n]}\). Stability under the generators implies stability under their unions, so the resulting family is union-closed. The full cubes contribute zero balance, and sufficiently many repetitions dominate the contribution at the empty trace.
+
+Finally, the convex hull of the finitely many test vectors either meets the open negative orthant or is separated from it by a nonzero nonnegative functional. In the first case strictness permits rational approximation and clearing denominators to give a strict separator. The case \(n=0\) follows directly from the test \(\{\varnothing\}\).
+\end{proof}
+
+\begin{lemma}\label{lower}
+For \(n\ge0\) we have \(F(n+4)\ge F(n)+2n+1\).
+\end{lemma}
+\begin{proof}
+Start with any non-FC family on the old points. Retain every old set and introduce four new points \(a,b,c,d\). Add \(abcd\) and the sets \(abcx,abdx\) for every old point \(x\), writing juxtaposition for union. This is the ordered-block step of Morris \cite{morris}. Liu \cite[Proposition B.3]{liu} gave a certificate for repeated blocks followed by a tail of at least seven points. The following separator allows any non-FC family on the tail, even an empty tail.
+
+For each test in an old separator use the full old cube over the three new traces containing \(abc\) or \(abd\), and the old test over the remaining thirteen. This gives a test since the three special traces form an up-set and adjoining any new generator reaches that up-set. Old balances are multiplied by thirteen.
+
+For each new point \(i\) take all traces omitting \(i\) together with all traces containing a core from \(\{abc,abd\}\) that contains \(i\). Use the full old cube over each selected trace. These four tests have zero old balances. With rows and columns indexed by \(a,b,c,d\), their new balances divided by \(2^n\) satisfy
+\[
+ (5,5,2,2)
+ \begin{pmatrix}
+ -5&3&1&1\\3&-5&1&1\\2&2&-6&0\\2&2&0&-6
+ \end{pmatrix}=(-2,-2,-2,-2).
+\]
+For instance, the first test uses the eight traces missing \(a\) and the three traces \(abc,abd,abcd\). Enough copies of this combination make every new balance negative. Taking a largest old non-FC family and counting the \(2n+1\) new sets proves the recurrence.
+\end{proof}
+
+For \(n=0,1,2,3\) we have \(F(n)=1\). The recurrence preserves the inequality \(4F(n)+3n\ge n^2+4\), proving the lower bound.
+
+\section{The cost of sets without heavy triples}
+
+For any test and nonempty direction \(P\), write \(L_{\B}(P)\) for the number of \(X\in\B\) disjoint from \(P\) with \(X\cup P\notin\B\). Write \(H_{\B}(P)\) for the number of \(Y\in\B\) containing \(P\) with \(Y\setminus P\notin\B\). These count unmatched lower and upper endpoints. When \(|P|\) is one or two, cancellation gives
+\begin{equation}\label{end}
+ \sum_{i\in P} b_i(\B)=|P|\bigl(H_{\B}(P)-L_{\B}(P)\bigr).
+\end{equation}
+For a pair the intermediate traces contribute zero.
+
+\begin{lemma}\label{light}
+If no pair belongs to more than \(D\) members of a non-FC four-uniform family, the family has at most \(12Dn\) members.
+\end{lemma}
+\begin{proof}
+We use the minimal-extension argument of Long \cite[Section 2]{long} with a coarse count adapted to four-sets. For each lower endpoint \(X\) in direction \(v\) and each \(g\ni v\) choose an inclusion-minimal row \(Y\in\B\) with
+\[
+ X\cup\{v\}\sub Y\sub X\cup g.
+\]
+Stability provides the upper bound and \(X\cup\{v\}\) is missing. Choose \(j\in Y\setminus(X\cup\{v\})\). Every row contained in \(Y\) and containing \(v\) contains \(j\), since otherwise its union with \(X\) contradicts minimality. Thus \(Y\) is an upper endpoint in direction \(j\).
+
+Fix a receiving pair \((j,Y)\) and the \(v\) from any one assignment to it. Every incoming row \(X'\) omits \(j\), hence also \(v\), by the implication just proved. Its generator must contain both. There are at most \(D\) choices for that generator, at most three choices for the charged point other than \(j\), and at most four for \(X'\). Indeed outside the generator \(X'\) agrees with \(Y\), and two of its four bits are fixed to zero. Therefore
+\[
+ \sum_v \deg_{\G}(v)L_{\B}(\{v\})\le12D\sum_j H_{\B}(\{j\}).
+\]
+If every point has degree greater than \(12D\), summing over a strict separator contradicts \eqref{end}. Delete a point of degree at most \(12D\) and its incident sets. Non-completeness is inherited by subfamilies. Iteration proves the claim.
+\end{proof}
+
+Long's Theorem~2 \cite{long} gives the stronger estimate \(|\G|<7Dn/12\) for nonempty families in Lemma~\ref{light}, by assigning capacity \(1/D\) to every four-set. This uses the arbitrary-intersection part of that theorem. The Lean argument uses only the preceding elementary estimate.
+
+Call a triple \(T\) \emph{heavy} if its leaf set
+\(S_T=\{x\notin T:T\cup\{x\}\in\G\}\) has size at least \(L+1\). Let \(\HH\) consist of these triples. Call a block light if it contains no heavy triple.
+
+\begin{lemma}
+There are at most \(12Dn\) light blocks.
+\end{lemma}
+\begin{proof}
+Fix a pair \(C\) and form the simple graph of pairs completing it to light blocks. A matching of size nine is impossible by Liu's nine-petal theorem \cite[Theorem 1.2]{liu}, first proved in \cite{sun}. We derive the needed implication from \eqref{exchange} below. A maximal matching therefore gives a vertex cover of size at most sixteen. Degrees are at most \(L\) since a vertex of larger degree would form a heavy triple with \(C\). At most eight vertices have degree at least eighteen. Otherwise each of nine such vertices can choose a distinct neighbor outside the nine, avoiding eight other centers and at most eight earlier choices.
+
+If there are eight such vertices, every edge meets one. An edge avoiding all eight would extend to a matching of nine by avoiding its two endpoints, seven other centers and at most seven earlier choices at each step. With at most seven such vertices there are at most \(7L+16\cdot17\) edges by the cover. Either way the number is at most \(8L+32\). Apply Lemma~\ref{light} to the light family.
+\end{proof}
+
+\section{One ordering for all triples}
+
+Fix a strict separator. From now on \(H(P)\) and \(L(P)\) denote sums of the corresponding endpoint counts over all its test copies. Put \(\ell_x=L(\{x\})\) and order the points by decreasing \(\ell_x\), breaking ties arbitrarily. By \eqref{end}, \(H(P)<L(P)\) for singletons and pairs. In particular all \(\ell_x\) are positive. For disjoint nonempty \(P,Q\),
+\begin{equation}\label{split}
+ H(P\cup Q)\le H(P)+H(Q).
+\end{equation}
+Indeed, starting at an upper endpoint, delete \(P\) and then \(Q\). The first failed deletion gives an upper endpoint for one direction. In the second case restoring \(P\) recovers the starting set, so this assignment is injective within each case.
+
+Write \(D_{\B}(T)=|\{X\in\B:X\cup T\notin\B\}|\), and let \(D_*(T)\) be its sum over the separator. We use an endpoint estimate in the spirit of Liu's sunflower argument \cite{sun,liu}. For pairwise disjoint petals \(P_i\), each disjoint from \(C\),
+\begin{equation}\label{exchange}
+ \sum_i L(P_i)\le(2^{|C|}-1)H(C)+\sum_i D_*(C\cup P_i).
+\end{equation}
+For a lower endpoint \(X\) in direction \(P_i\), either \(Y=X\cup C\cup P_i\) is missing or record \((Y,X\cap C)\). In the second case \(X\cap C\ne C\), and \(Y\setminus C\) is absent since its union with \(X\) would be \(X\cup P_i\). The record determines \(X\) for a fixed petal. If two distinct petals gave the same record from \(X,X'\), disjointness would give \(X\cup X'=X\cup P_i\), again impossible. This proves \eqref{exchange} test by test.
+
+For example, suppose \(C\) and each of nine disjoint petals \(P_i\) are pairs and \(C\cup P_i\in\G\) for every \(i\). All defects in \eqref{exchange} vanish. Using \(C\) as core gives \(\sum_i L(P_i)\le3H(C)\), while using \(P_i\) as core gives \(L(C)\le3H(P_i)\). Hence
+\[
+ 9H(C)<9L(C)\le3\sum_i H(P_i)<3\sum_i L(P_i)\le9H(C),
+\]
+which proves the matching exclusion used above.
+
+\begin{lemma}\label{rank}
+For each triple \(T\), at most \(48\) leaves \(x\in S_T\) have \(\ell_x\ge\min_{y\in T}\ell_y\).
+\end{lemma}
+\begin{proof}
+Choose a minimizing \(c\), put \(P=T\setminus\{c\}\), \(a=\ell_c\), \(h=H(P)\). For any set \(S\sub S_T\), \eqref{exchange} with core \(T\) and singleton petals and then \eqref{split} give
+\[
+ \sum_{x\in S}\ell_x\le7H(T)\le7(h+a).
+\]
+For every leaf \(x\), use \eqref{exchange} with core \(\{c,x\}\) and single petal \(P\). The defect vanishes. Hence
+\(h<L(P)\le3H(\{c,x\})<3(a+\ell_x)\).
+If \(49\) leaves had \(\ell_x\ge a\), summing the first estimate would give \(h\ge6a\), while the second would give \(49h<147a+21(h+a)\), or \(h<6a\).
+\end{proof}
+
+We also need to control a triple that has many leaves but need not itself be a generator. For \(x\in S_T\) and \(X\cup T\notin\B\) with \(X\in\B\), stability gives \(X\cup T\cup\{x\}\in\B\). In particular \(x\notin X\). This row is an upper endpoint for \(x\), and \(X\cap T\) is one of seven proper traces that suffice to recover \(X\). Thus \(D_*(T)\le7H(\{x\})\) for each leaf. Sum over the leaves and use \eqref{exchange} to obtain
+\begin{equation}\label{defect}
+ |S_T|D_*(T)\le 49H(T).
+\end{equation}
+
+\section{Two kinds of finite certificate}\label{certs}
+
+For a family \(\A\) of triples on \(v\) points and weights \(w_i\), write \(s_w(\B)=\sum_i w_i b_i(\B)\). All weights in the tables are positive integers, with sum \(W\). A mask \(m\) denotes the set of bit positions equal to one, starting at bit zero. Thus \(7,11,28\) specifies \(\{0,1,2\},\{0,1,3\},\{2,3,4\}\). Occurrence means an injective copy, with no restriction on additional triples.
+
+\subsection{Patterns excluded from the heavy family}
+
+We strengthen the nonnegative score in Poonen's criterion by a boundary term, as in Liu's robustness condition \cite[Section~2]{liu}. For every row of Table~\ref{robust}, every test \(\B\) for the indicated triples on their own \(v\) points satisfies
+\begin{equation}\label{signed}
+ s_w(\B)\ \ge\ \sum_{T\in\A} H_{\B}(T).
+\end{equation}
+Section~\ref{verification} gives the integer checks and identifies the certificates. The first three rows concern triples meeting at a point. The remaining ten concern intersections in families with point degrees at most two. The boundary term on stable slices offsets possible losses on slices where stability fails.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Patterns satisfying the boundary inequality \eqref{signed}.}\label{robust}
+\begin{tabular}{crll}
+\toprule
+ & \(v\)&Triple masks&Weights in point order\\
+\midrule
+R1&4&\(11,13,14\)&\(2,2,2,3\)\\
+R2&5&\(19,22,25\)&\(3,3,2,2,4\)\\
+R3&6&\(35,38,56\)&\(9,15,11,9,9,19\)\\
+\midrule
+1&5&\(7,11,28\)&\(4,4,5,5,3\)\\
+2&8&\(7,25,50,196\)&\(5,5,3,3,5,3,1,1\)\\
+3&7&\(7,25,50,100\)&\(2,2,2,1,2,2,1\)\\
+4&7&\(7,25,26,100\)&\(6,6,4,5,5,1,1\)\\
+5&6&\(7,25,44,50\)&\(1,1,1,1,1,1\)\\
+6&7&\(7,11,52,88\)&\(4,4,5,5,5,3,3\)\\
+7&6&\(7,11,52,56\)&\(4,4,5,5,4,4\)\\
+8&9&\(7,56,67,140,304\)&\(14,14,20,20,14,14,9,13,9\)\\
+9&9&\(7,35,76,152,304\)&\(4,4,5,5,5,5,3,3,3\)\\
+10&10&\(7,35,76,152,784\)&\(24,24,34,33,25,15,22,19,12,12\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{lemma}\label{avoid}
+No pattern in Table~\ref{robust} occurs in \(\HH\).
+\end{lemma}
+\begin{proof}
+Suppose a copy occurs. Slice each separator test by the exact trace outside the copy. Each slice remains union-closed. For a slice stable under the triples, use \eqref{signed}. For any other slice the shortfall is at most \(K=2^v(W+|\A|)\), and at least one defect is counted there. Summing over all slices and tests, the pooled left side of \eqref{signed} is at least
+\[
+ \sum_{T\in\A}\bigl(H(T)-K D_*(T)\bigr)
+ \ge \left(1-\frac{49K}{L+1}\right)\sum_{T\in\A}H(T).
+\]
+The maximum of \(49K\) in the table is \(49\cdot 2^{10}(220+5)=L+1\). This contradicts the strict negativity of the pooled score.
+\end{proof}
+
+\begin{lemma}\label{degree}
+Each point belongs to at most three heavy triples. Three through one point either share a pair or are otherwise disjoint.
+\end{lemma}
+\begin{proof}
+Delete the point from the triples passing through it to obtain a simple graph. R1, R2 and R3 exclude a triangle, a path of three edges, and two incident edges with a disjoint edge. Thus the graph is a star or a matching. Indeed if two edges meet, any additional edge must also pass through their meeting point.
+
+Four edges would give triples \(C\cup P_i\) with four disjoint petals of size \(p=3-|C|\), where \(|C|\) is one or two. Write \(h=H(C)\), \(s=\sum_i H(P_i)\), \(e=\sum_iD_*(C\cup P_i)\), \(a=2^{|C|}-1\), \(b=2^p-1\). Then \(ab=3\), and \eqref{exchange} in both directions gives
+\[
+ s<ah+e,\qquad 4h<bs+e.
+\]
+For the second inequality apply \eqref{exchange} separately with each \(P_i\) as core. Thus \(h<(b+1)e\le4e\) and \(s<13e\). But \eqref{defect} and \eqref{split} imply \(e\le49(4h+s)/(L+1)<49\cdot29e/(L+1)\), an impossibility. Hence \(|\HH|\le n\) by summing degrees.
+\end{proof}
+
+\subsection{Patterns with few common leaves}
+
+The second finite check asserts, for every test \(\B\) for each pattern in Table~\ref{common},
+\begin{equation}\label{root}
+ s_w(\B)\ge0,\qquad
+ \B\ne\varnothing,\ \varnothing\notin\B\ \Longrightarrow\ s_w(\B)>0 .
+\end{equation}
+\begin{table}[htbp]
+\centering\small
+\caption{Patterns satisfying \eqref{root} and their strict common-leaf bounds.}\label{common}
+\begin{tabular}{lrllr}
+\toprule
+Pattern&\(v\)&Triple masks&Weights&\(2^{v+1}W\)\\
+\midrule
+Pair star&5&\(7,11,19\)&\(3,3,2,2,2\)&768\\
+Matching star&7&\(7,25,97\)&\(2,1,1,1,1,1,1\)&2048\\
+Claw&9&\(7,25,98,388\)&\(2,2,2,1,1,1,1,1,1\)&12288\\
+Adjacent doubles&7&\(7,28,35,88\)&\(3,3,4,3,3,2,2\)&5120\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{lemma}\label{sat}
+The triples of a copy of a pattern in Table~\ref{common} have fewer than \(2^{v+1}W\) common leaves in \(\G\).
+\end{lemma}
+\begin{proof}
+Suppose there are \(m\ge2^{v+1}W\) common leaves. They lie outside the union of the triples. Use weight \(mw_i\) on each old point and \(W\) on each of these leaves. It suffices by Lemma~\ref{separate} to certify the subfamily consisting of every triple of the pattern extended by each of the \(m\) leaves.
+
+In any test on these \(v+m\) points write \(B_U\) for the slice on the old points with exact leaf trace \(U\). Put \(s_U=s_w(B_U)\). If \(U\ne\varnothing\), adjoining a triple with a leaf already in \(U\) shows that \(B_U\) is stable under the triples. We claim that each such \(U\) satisfies
+\[
+ m s_U+W\sum_{y\in U}(|B_U|-|B_{U\setminus\{y\}}|)
+       +\mathbf 1_{\{|U|=1\}}s_\varnothing\ \ge0 .
+\]
+If \(s_U=0\), each predecessor \(B_{U\setminus\{y\}}\) lies in \(B_U\). Indeed, given any predecessor row, adjoining one triple together with \(y\) makes \(B_U\) nonempty. Now \eqref{root} gives \(\varnothing\in B_U\). Taking the union of the predecessor row with the full test row \(U\) copies it into \(B_U\). When \(U\) is a singleton, each extra row in \(B_U\setminus B_\varnothing\) has score at most \(W\), so
+\[
+ -s_\varnothing=s_w(B_U\setminus B_\varnothing)\le W(|B_U|-|B_\varnothing|).
+\]
+
+Otherwise \(s_U\ge1\). An old row absent from \(B_U\) can belong to at most one predecessor slice, since two such rows unite to place it in \(B_U\). The sum of cardinality differences is therefore at least \(-2^v\). Also \(s_\varnothing\ge-2^vW\), proving the claim. Summing over nonempty \(U\) counts the empty slice score \(m\) times and each leaf balance once with multiplier \(W\). This gives a nonnegative weighted score on every test, a contradiction.
+\end{proof}
+
+\section{Counting triples at a last point}
+
+For \(x\in[n]\) put \(P_x=\{y:\ell_y>\ell_x\}\), \(p_x=|P_x|\). Form the family
+\[
+ \A_x=\{T\in\HH:x\in S_T,\ T\sub P_x\}.
+\]
+By Lemmas~\ref{rank} and \ref{degree} the cost of the ordering is at most \(48|\HH|\le48n\) missed incidences. Each incidence retained gives a different four-set, since \(x\) has strictly smallest weight on that four-set.
+
+Each triple in \(\HH\) meets at most six others. Every copy of a pattern from Table~\ref{common} can be listed as \(T,U,V,W\), allowing a repetition for patterns of size three, where \(U,V\) meet \(T\) and \(W\) meets \(T\) or \(U\). In this listing each neighbor differs from the triple used to select it. Thus there are at most \(6\cdot6\cdot12|\HH|\) distinct copies as families of triples. For each copy choose one triple and remove it from every \(\A_x\) containing the entire copy. Lemma~\ref{sat} bounds the number of removals by \(432\cdot12\,288n\). Write \(\mathcal C_x\) for what remains, \(c_x=|\mathcal C_x|\). We have
+\begin{equation}\label{cost}
+ |\G|-\bigc n\le\sum_x c_x\le|\G|.
+\end{equation}
+This count charges a deletion once for each occurrence that requires it, even if several occurrences disappear together.
+
+\begin{lemma}\label{half}
+For every \(x\) and every \(\mathcal D\subseteq\mathcal C_x\) we have
+\(\left|\bigcup\mathcal D\right|\ge2|\mathcal D|\). In particular \(2c_x\le p_x\).
+\end{lemma}
+\begin{proof}
+Point degrees in \(\mathcal C_x\) are at most two by Lemma~\ref{degree} and the first two rows of Table~\ref{common}. Make a multigraph on \(\mathcal D\) with one edge for each point shared by two triples. Degrees are at most three and multiplicities at most two. The multigraph determines the triples up to relabeling. Give each edge a distinct shared point, then fill each triple to size three with private points. Thus we can check occurrences in the two tables by reading the edge multiplicities on induced subgraphs. The multiplicity between masks \(a,b\) is the number of set bits in their bitwise intersection.
+
+Suppose a vertex has three distinct neighbors. All three incident edges are single. With no edges among the neighbors we obtain the claw in Table~\ref{common}. With one, two or three single edges among them we obtain rows 2, 3 or 5 of Table~\ref{robust}. A double edge between neighbors leaves no other edge among them and gives row 4. All cases are excluded. The underlying simple graph therefore consists of paths and cycles, allowing isolated vertices.
+
+Consecutive double edges would violate the degree bound. Three further sequences of multiplicities are forbidden on induced paths, namely
+\[
+ (2,1,2),\qquad (2,1,1,2),\qquad (2,1,1,1),
+\]
+which give the adjacent doubles in Table~\ref{common} and rows 8 and 10 of Table~\ref{robust}, respectively. Starting at a double and walking in either direction, we can therefore traverse at most two more edges of a path, both single. This also rules out a double on any cycle of length at least six, where every four consecutive edges form an induced path.
+
+For the short cycles, a triangle with a double gives row 1. A four-cycle with one or two doubles gives row 6 or 7. A five-cycle with one double gives row 9, and with two it contains an induced \(2,1,2\) path. This exhausts the possibilities.
+
+In a component of \(t\) triples the number of edges, counted with multiplicity, is \(t\) for a cycle or a path with one double, and \(t-1\) for an ordinary path. Each edge reduces the support size by one from \(3t\). Thus, writing \(q(\mathcal D)\) for the number of path components with no double, including isolated vertices, we obtain the exact formula
+\begin{equation}\label{support}
+ \left|\bigcup\mathcal D\right|=2|\mathcal D|+q(\mathcal D).
+\end{equation}
+\end{proof}
+
+\subsection{Assigning the pairs}\label{packingproof}
+\begin{proof}[Proof of Theorem~\ref{packing}]
+Fix \(x\). Make two copies of every triple in \(\mathcal C_x\) and join each copy to its three points. For any selection of copies let \(\mathcal D\) be the family of distinct triples represented. The selection has at most \(2|\mathcal D|\) copies and, by Lemma~\ref{half}, at least that many neighbors. Hall's marriage theorem \cite{hall} assigns distinct earlier points to all the copies. Join each assigned point to \(x\). Pairs assigned at different last points cannot coincide, because their later endpoints differ.
+
+By \eqref{cost} the retained families omit at most \(\bigc n\) members. The number of unused pairs is \(\binom n2-2\sum_x c_x\). Substituting the lower bound on \(|\G|\) gives the stated estimate.
+\end{proof}
+
+\begin{corollary}[Degrees in a near-extremal family]\label{degrees}
+For the packing just constructed let \(u_j\) count unused pairs incident with \(x_j\), and \(r_j\) discarded sets containing \(x_j\). If \(|\G|\ge n^2/4-An\), then
+\[
+ n-1-\frac j2-u_j\ \le\ \deg_{\G}(x_j)\ \le\ 2(n-1)-\frac{3j}{2}+r_j,
+\]
+where
+\[
+ \sum_j u_j\le(4\bigc+4A-1)n,\qquad \sum_j r_j\le4\bigc n.
+\]
+For fixed \(A\) and \(\varepsilon>0\), all but \(O_{A,\varepsilon}(1)\) points satisfy both bounds with \(u_j,r_j\) replaced by \(\varepsilon n\). In particular, all but that many points occur in at least \((n-1)/2-\varepsilon n\) members.
+\end{corollary}
+\begin{proof}
+Among the \(n-1-u_j\) assigned pairs at \(x_j\), two come from the same member exactly when that member ends there. This happens \(c_{x_j}\le j/2\) times, giving the lower bound. For the upper bound, at each of the \(n-1-j\) later points \(x_k\), at most two triples in \(\mathcal C_{x_k}\) contain \(x_j\). The retained degree is therefore at most \(j/2+2(n-1-j)\). Each unused pair contributes twice and each discarded set four times to the respective sums. At most \((8\bigc+4A-1)/\varepsilon\) points have either error greater than \(\varepsilon n\).
+\end{proof}
+
+\paragraph{Sharpness in the ordered-block construction.}
+For \(n=4s\), iterate Lemma~\ref{lower} from the empty family, ordering the successive blocks from newest to oldest and each block as \(a,b,c,d\). The family has \(n(n-3)/4\) members. For each block and later point \(x\), use the assignment in Figure~\ref{fig:packing}. Give \(abcd\) the pairs \(ad,bd\). Every pair between blocks is used, and exactly four pairs per block remain unused. Thus the linear order of the unused-pair bound is necessary even with no deletions.
+
+Write \(j=4i+t\) with \(0\le t\le3\). Each point occurs in two sets from each earlier block and in its own block. Each later point contributes two more sets through \(a,b\) and one through \(c,d\). Consequently
+\[
+ \deg_{\G}(x_j)=2i+1+
+ \begin{cases}
+  2(n-4i-4), & t=0,1,\\
+  n-4i-4, & t=2,3 .
+ \end{cases}
+\]
+The first two points of every block come within five of the upper bound without its error term. The last two come within one of the lower bound without its error term.
+
+\subsection{The threshold and the last-point counts}
+\begin{proof}[Proof of Theorems~\ref{main} and \ref{profile}]
+Let \(T_0\) count unordered pairs with equal \(\ell\), and put \(\delta_x=p_x-2c_x\). Since \(\sum_x p_x=\binom n2-T_0\), \eqref{cost} gives
+\begin{equation}\label{defsum}
+ 4|\G|+n+2T_0+2\sum_x\delta_x\le n^2+4\bigc n.
+\end{equation}
+All additional terms are nonnegative. Take a largest non-FC family and use Lemma~\ref{lower} for the other direction.
+
+In our decreasing order of \(\ell\) we have \(2c_{x_j}\le p_{x_j}\le j\) and \(c_{x_j}\le d_j\). Write the error as a difference of nonnegative quantities,
+\[
+ d_j-j/2=(d_j-c_{x_j})-(j/2-c_{x_j}).
+\]
+The first terms sum to at most \(\bigc n\) by \eqref{cost}. The second sum to at most \(n(n-1)/4-|\G|+\bigc n\). Adding the two bounds and multiplying by four gives \eqref{prof}. On any set \(J\) the absolute value of the signed sum is at most the larger of the two bounds. Substitution of \(|\G|\ge n^2/4-An\) proves the last assertion.
+\end{proof}
+
+The component count identifies every source of slack. By \eqref{support} the number of unused pairs is exactly
+\[
+ T_0+\sum_x\delta_x
+ = T_0+\sum_x\left(\left|P_x\setminus\bigcup\mathcal C_x\right|+q(\mathcal C_x)\right).
+\]
+Thus near equality allows only \(O_A(n)\) ordinary path components across all last points, counting components regardless of their length. For fixed \(\varepsilon>0\), at most \(O_{A,\varepsilon}(1)\) points have deficit \(\delta_x\ge\varepsilon n\). These counts leave open how many individual sets must change to obtain an ordered-block construction.
+
+Using Long's stronger light estimate in the written argument replaces \(12D\) by \(7D/12\) in \(\bigc\). The optimal linear term in the threshold remains undetermined.
+
+\section{Checking the finite proof}\label{verification}
+
+The finite assertions \eqref{signed} and \eqref{root} are universal statements about tests. Their variables can be specified without any search software. For each subset \(X\) of the \(v\) points introduce a membership bit \(u_X\). Impose
+\[
+ u_X+u_Y-1\le u_{X\cup Y},\qquad u_X\le u_{X\cup T}\quad(T\in\A).
+\]
+These are exactly the union and stability requirements. For Table~\ref{robust} the cost of selecting a row is
+\[
+ c_X=\sum_i w_i(2\mathbf 1_{\{i\in X\}}-1)
+ -\sum_{T\in\A}(\mathbf 1_{\{T\sub X\}}-\mathbf 1_{\{T\cap X=\varnothing\}}).
+\]
+The second sum counts unmatched upper endpoints after summing over selected rows, since stability pairs each disjoint row with its union with \(T\). The check is \(\sum_X c_Xu_X\ge0\). For Table~\ref{common} omit the second sum and require the additional lower bound one when \(u_\varnothing=0\) and some row is present. Every nonempty stable family contains the full set since the listed masks span the ground set. Thus the latter condition can also be checked using just the two extreme rows.
+
+For example, row 10 of Table~\ref{robust} has a certificate with \(1\,164\) terms. Given a set \(Z\), let \(R_Z\) be the union of the listed triples contained in \(Z\). Whenever \(X\cup R_Z=Y\cup R_Z=Z\), we have
+\[
+ u_{X\cup Y}+u_Z-u_X-u_Y\ge0.
+\]
+Indeed, either selected input forces \(Z\) by stability, and two selected inputs also force \(X\cup Y\). The certificate adds these inequalities with nonnegative integer multipliers. The resulting coefficient of every \(u_X\) is \(2\,865\,892\,853\,007\,903\,816\,c_X\). Lean checks the set identities and all \(1\,024\) coefficients, so reconstruction requires no search for the multipliers. The following modules are relative to \code{FranklFourSets} in the main source tree and \code{FourSets} in the supplement.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.32\linewidth}>{\raggedright\arraybackslash}p{.62\linewidth}@{}}
+\toprule
+Check&Source modules\\
+\midrule
+Endpoint counts and order & \code{FCHeavyAudit.HeavyTriples}, \code{FCAsym.EveryCore}\\
+Light blocks & \code{FCProjection.PairDegree}\\
+R1 to R3 & \code{FCDesign.Score10}, \code{Score11}, \code{Score12Original} in the same directory\\
+Rows 1 to 9 and row 10 & \code{FCDesign.ConeResidualScores}, \code{DeckGraphs.LongPathScore}, \code{FCDesign.ResidualCases}\\
+Common leaves & \code{FCPositive.AmbientCaps}, \code{FCStructure.CommonLift}\\
+Projection and counting & \code{FCProjection.ProfileExclusions}, \code{LocalCharge}, \code{ExceptionalCounts}, \code{RankedCleanup} in that directory\\
+Bounds, profile and matching & \code{FCProjection.QuarterBound}, \code{FCProjection.Quarter}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Replay.}
+The standalone supplement uses Lean 4.36.0 and Mathlib v4.36.0. It retains the proofs in the main development, shortens import names and extracts the required sections of three shared modules. Starting in the supplement directory, run
+{\small
+\begin{verbatim}
+lake build FourSets.FCProjection.Quarter
+lake env lean FourSetResults.lean
+\end{verbatim}
+}
+The index prints the definitions of the obstruction, threshold, error constant and last-point count. It checks the types and axiom dependencies of 25 declarations. Lean's dependency reports for these declarations use only propositional extensionality, classical choice and quotient soundness. In particular, \code{FCProjection.fcFour_tendsto_quarter} has no certificate hypothesis. The theorem \code{FCProjection.last_point_profile} proves \eqref{prof} using an injective weight in decreasing order and the cardinality of the strictly earlier set as the position.
+
+For Lemma~\ref{half} Lean checks the possible chords of the forbidden paths and bounds the number of edges by assigning distinct leaves to degree-three vertices. The declaration \code{FCProjection.assign_two_points} then proves the matching at one last point under the degree and exclusion hypotheses. The exact component count \eqref{support}, the assembly across last points, Corollary~\ref{degrees}, the sharper estimate on \(J\), the sampling interpretation and the improvement using Long's Theorem~2 are written deductions outside the indexed checks.
+
+\paragraph{Research assistance.}
+AI tools generated mathematical arguments, Lean proofs and manuscript text, and assisted with proof checking and literature searches. In this study OpenAI Codex, including GPT-6.3 Astra, proposed the pair assignment, the two-sided degree bounds and the refined discrepancy estimate, developed the matching lemma in Lean, and worked on the component count, proofs, diagram and exposition.
+
+\begin{thebibliography}{9}\raggedright
+\bibitem{hall} P. Hall, On representatives of subsets, \emph{Journal of the London Mathematical Society} \textbf{10} (1935), 26--30. \href{https://doi.org/10.1112/jlms/s1-10.37.26}{doi:10.1112/jlms/s1-10.37.26}.
+\bibitem{long} C. D. Long, Frankl-completeness of linear set systems, \href{https://hexagonmath.org/pdf/2612.01186v1}{Hexagon 2612.01186v1}, 10 December 2026.
+\bibitem{liu} M. Liu, Frankl-complete configurations and Morris's asymptotic conjecture, \href{https://doi.org/10.5281/zenodo.22734469}{Zenodo 22734469} (2026), especially Section 7 and Appendix B.
+\bibitem{sun} M. Liu, Frankl-complete sunflowers and extremal families of four-sets, \href{https://doi.org/10.5281/zenodo.22702735}{Zenodo 22702735} (2026), earlier version.
+\bibitem{morris} R. Morris, FC-families and improved bounds for Frankl's conjecture, \emph{European Journal of Combinatorics} \textbf{27} (2006), 269--282. \href{https://doi.org/10.1016/j.ejc.2004.07.012}{doi:10.1016/j.ejc.2004.07.012}.
+\bibitem{poonen} B. Poonen, Union-closed families, \emph{Journal of Combinatorial Theory, Series A} \textbf{59} (1992), 253--268. See the author's \href{https://math.mit.edu/~poonen/papers/errata.pdf}{correction to Theorem 1, condition 2}.
+\bibitem{pulaj} J. Pulaj, Characterizing 3-sets in union-closed families, \emph{Experimental Mathematics} \textbf{32} (2023), 350--361. \href{https://arxiv.org/abs/1903.02317}{arXiv:1903.02317}.
+\bibitem{wood} J. Pulaj and K. Wood, Local configurations in union-closed families, \emph{Experimental Mathematics} \textbf{34} (2025), 719--727. \href{https://arxiv.org/abs/2301.01331}{arXiv:2301.01331}.
+\end{thebibliography}
+\end{document}

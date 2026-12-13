@@ -1,0 +1,389 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.021",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.021",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "bc1e5bb5df140e470c95d232d3002d7e923e54436a0bdbaf1ab7f0b534a15044"
+    },
+    "text": "ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν ... ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί",
+    "status": "extant",
+    "editionRef": "PHIL.CG.021 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.021",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "2b37e32d9bdd69ad9b577b295baabec856bdeda422b6f5865a880dcb4eb2f42c"
+    },
+    "text": "P66, P75, Sinaiticus (א), Alexandrinus (A), Vaticanus (B), Bezae (D), Washingtonianus (W), and NA28 uniformly attest ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν in v. 30 and the reciprocal indwelling formula in v. 38. Verse 29 exhibits a well-known gender variant: NA28 prints neuter ὃ δέδωκέν μοι πάντων μεῖζόν ἐστιν ('what my Father has given me is greater than all', following B* and Latin witnesses), whereas א, W, and Byzantine witnesses read masculine ὃς δέδωκέν μοι πάντων μείζων ἐστίν ('my Father, who has given them to me, is greater than all'), with P66 and A showing mixed gender forms; neither variant alters v. 30. Qumran 11QMelchizedek (11Q13) independently confirms active Second Temple Jewish debate over Psalm 82's divine-assembly language.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.021 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JHN 10:28",
+     "startToken": "43010028001",
+     "endToken": "43010028001",
+     "sourceHash": "70d6b36825f41be7a259d753811533b5f54dac96bfbf3506bd1f0d04da727003"
+    },
+    "text": "κἀγώ",
+    "status": "extant",
+    "editionRef": "SRC.NT.JOHN.10.28-38, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.021",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "350646860cb91eb76b1b6d22aebf0a88a918e304c21a3d9cc486912783e3bd33"
+    },
+    "text": "ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν ... ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί\nLinguistically Admissible\nIndestructible keeping, giving eternal life, and reciprocal indwelling express shared divine identity\nDirectly grounded in parallel hand-of-God keeping (vv. 28-29), giving eternal life, neuter ἕν preserving distinction within unity (v. 30), and mutual indwelling (v. 38).",
+    "status": "extant",
+    "editionRef": "PHIL.CG.021 verdict 1, R.GA.JOHN10.30.SHARED_DIVINE_IDENTITY, SRC.NT.JOHN.10.28-38"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.021",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "e41911722211384f8f99f60df53a02c314a3246d29feda5354aa55ca088b11c7"
+    },
+    "text": "ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν ... ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί\nLinguistically Admissible\nNeuter ἕν, Psalm 82:6, and being consecrated and sent express functional unity of mission\nDirectly sustained by plural ἐσμεν with neuter ἕν (compare John 17:11, 21), the consecrated-and-sent language of v. 36 (ἡγίασεν καὶ ἀπέστειλεν), and appeal to shared works in vv. 37-38.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.021 verdict 2, R.GA.JOHN10.30.UNITY_OF_ACTION, SRC.NT.JOHN.10.28-38"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν ... ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί",
+      "senseId": "R.GA.JOHN10.30.SHARED_DIVINE_IDENTITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in parallel hand-of-God keeping (vv. 28-29), giving eternal life, neuter ἕν preserving distinction within unity (v. 30), and mutual indwelling (v. 38).",
+    "citation": "PHIL.CG.021 verdict 1, R.GA.JOHN10.30.SHARED_DIVINE_IDENTITY, SRC.NT.JOHN.10.28-38",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν ... ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί",
+      "senseId": "R.GA.JOHN10.30.UNITY_OF_ACTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by plural ἐσμεν with neuter ἕν (compare John 17:11, 21), the consecrated-and-sent language of v. 36 (ἡγίασεν καὶ ἀπέστειλεν), and appeal to shared works in vv. 37-38.",
+    "citation": "PHIL.CG.021 verdict 2, R.GA.JOHN10.30.UNITY_OF_ACTION, SRC.NT.JOHN.10.28-38",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν ... ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "P66, P75, Sinaiticus (א), Alexandrinus (A), Vaticanus (B), Bezae (D), Washingtonianus (W), and NA28 uniformly attest ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν in v. 30 and the reciprocal indwelling formula in v. 38. Verse 29 exhibits a well-known gender variant: NA28 prints neuter ὃ δέδωκέν μοι πάντων μεῖζόν ἐστιν ('what my Father has given me is greater than all', following B* and Latin witnesses), whereas א, W, and Byzantine witnesses read masculine ὃς δέδωκέν μοι πάντων μείζων ἐστίν ('my Father, who has given them to me, is greater than all'), with P66 and A showing mixed gender forms; neither variant alters v. 30. Qumran 11QMelchizedek (11Q13) independently confirms active Second Temple Jewish debate over Psalm 82's divine-assembly language."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "κἀγώ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Indestructible keeping, giving eternal life, and reciprocal indwelling express shared divine identity",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν ... ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί\nLinguistically Admissible\nIndestructible keeping, giving eternal life, and reciprocal indwelling express shared divine identity\nDirectly grounded in parallel hand-of-God keeping (vv. 28-29), giving eternal life, neuter ἕν preserving distinction within unity (v. 30), and mutual indwelling (v. 38)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Indestructible keeping, giving eternal life, and reciprocal indwelling express shared divine identity",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν ... ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί\nLinguistically Admissible\nIndestructible keeping, giving eternal life, and reciprocal indwelling express shared divine identity\nDirectly grounded in parallel hand-of-God keeping (vv. 28-29), giving eternal life, neuter ἕν preserving distinction within unity (v. 30), and mutual indwelling (v. 38)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν ... ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Neuter ἕν, Psalm 82:6, and being consecrated and sent express functional unity of mission",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν ... ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί\nLinguistically Admissible\nNeuter ἕν, Psalm 82:6, and being consecrated and sent express functional unity of mission\nDirectly sustained by plural ἐσμεν with neuter ἕν (compare John 17:11, 21), the consecrated-and-sent language of v. 36 (ἡγίασεν καὶ ἀπέστειλεν), and appeal to shared works in vv. 37-38."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Neuter ἕν, Psalm 82:6, and being consecrated and sent express functional unity of mission",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν ... ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί\nLinguistically Admissible\nNeuter ἕν, Psalm 82:6, and being consecrated and sent express functional unity of mission\nDirectly sustained by plural ἐσμεν with neuter ἕν (compare John 17:11, 21), the consecrated-and-sent language of v. 36 (ἡγίασεν καὶ ἀπέστειλεν), and appeal to shared works in vv. 37-38."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν ... ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.021",
+    "hingeOrDomain": "Hinge 3, neuter hen unity, indestructible keeping, and Psalm 82 citation",
+    "title": "Father and Son are one (hen esmen) and mutual indwelling in John 10:28-38",
+    "sourceIds": [
+     "SRC.NT.JOHN.10.28-38"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν ... ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί",
+    "transliteration": "egō kai ho patēr hen esmen ... hina gnōte kai ginōskēte hoti en emoi ho patēr kagō en tōi patri",
+    "morphologicalAndSyntacticAnalysis": "In John 10:30, the coordinated personal subjects ἐγὼ καὶ ὁ πατήρ govern the first-person plural verb ἐσμεν ('we are') with the neuter singular predicate numeral ἕν ('one unity / one thing'), rather than masculine εἷς ('one person'). The plural verb preserves personal distinction while neuter ἕν predicates unity. Immediately preceding vv. 28-29 ground that unity in shared indestructible keeping of the sheep (οὐχ ἁρπάσει τις αὐτὰ ἐκ τῆς χειρός μου / ἐκ τῆς χειρὸς τοῦ πατρός, echoing Deut 32:39 and Isa 43:13) and granting eternal life, prompting the blasphemy charge of v. 33 (ποιεῖς σεαυτὸν θεόν). In vv. 34-38, however, Jesus answers by citing Psalm 82:6 (θεοί ἐστε, LXX 81:6) in an a fortiori argument, calling himself the one whom the Father consecrated and sent (ὃν ὁ πατὴρ ἡγίασεν καὶ ἀπέστειλεν, v. 36), and appealing to shared works and reciprocal indwelling (ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί, v. 38; compare relational ἕν in John 17:11, 21-22).",
+    "secondTempleAndManuscriptEvidence": "P66, P75, Sinaiticus (א), Alexandrinus (A), Vaticanus (B), Bezae (D), Washingtonianus (W), and NA28 uniformly attest ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν in v. 30 and the reciprocal indwelling formula in v. 38. Verse 29 exhibits a well-known gender variant: NA28 prints neuter ὃ δέδωκέν μοι πάντων μεῖζόν ἐστιν ('what my Father has given me is greater than all', following B* and Latin witnesses), whereas א, W, and Byzantine witnesses read masculine ὃς δέδωκέν μοι πάντων μείζων ἐστίν ('my Father, who has given them to me, is greater than all'), with P66 and A showing mixed gender forms; neither variant alters v. 30. Qumran 11QMelchizedek (11Q13) independently confirms active Second Temple Jewish debate over Psalm 82's divine-assembly language.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.GA.JOHN10.30.SHARED_DIVINE_IDENTITY",
+      "readingLabel": "Indestructible keeping, giving eternal life, and reciprocal indwelling express shared divine identity",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in parallel hand-of-God keeping (vv. 28-29), giving eternal life, neuter ἕν preserving distinction within unity (v. 30), and mutual indwelling (v. 38)."
+     },
+     {
+      "readingId": "R.GA.JOHN10.30.UNITY_OF_ACTION",
+      "readingLabel": "Neuter ἕν, Psalm 82:6, and being consecrated and sent express functional unity of mission",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by plural ἐσμεν with neuter ἕν (compare John 17:11, 21), the consecrated-and-sent language of v. 36 (ἡγίασεν καὶ ἀπέστειλεν), and appeal to shared works in vv. 37-38."
+     }
+    ],
+    "frictionResolutionSummary": "John 10:28-38 anchors ἕν ἐσμεν both in divine keeping power and mutual indwelling and in a Psalm 82 sent-agent rejoinder. Both shared-identity and unity-of-action readings stand admissible at Stage 1.",
+    "formalWitnessTheorem": "DDF.Theology.TrinityRelationalOntologyAndSocialAnalogy.one_indivisible_essence",
+    "witnessModuleName": "DDF.Theology.TrinityRelationalOntologyAndSocialAnalogy",
+    "witnessTypeSignature": "And (ExistsUnique fun e ↦ ∀ (p : DDF.Theology.TrinityRelationalOntologyAndSocialAnalogy.Person), Eq (DDF.Theology.TrinityRelationalOntologyAndSocialAnalogy.essenceOf p) e) (∀ (p : DDF.Theology.TrinityRelationalOntologyAndSocialAnalogy.Person), IsAtom (DDF.Theology.TrinityRelationalOntologyAndSocialAnalogy.essenceOf p).extent)",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.JOHN.10.28-38",
+     "kind": "Scripture",
+     "title": "John 10:28-38 (The Father and the Son keep the sheep)",
+     "sourceDigest": "370a325591d8efc72b1131b27ca3a0efd7eb83d38bf541ea1f4b6c0634f2b58b",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "In John 10:29 the neuter wording makes the Father's gift the object of comparison. A masculine relative and comparative in other witnesses make the Father himself greater than all.",
+       "stability": "The competing constructions precede the unity saying in John 10:30."
+      },
+      {
+       "editionOrManuscript": "P66",
+       "variantNote": "John 10:30 has a neuter predicate for one and a plural verb for the Father and Jesus.",
+       "stability": "The syntax of the unity saying is directly attested."
+      }
+     ],
+     "blocks": "grc/04-john.tlr|JHN 10:28-38",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.GA.JOHN10.30.SHARED_DIVINE_IDENTITY",
+     "sourceId": "SRC.NT.JOHN.10.28-38",
+     "label": "One divine work of giving life and keeping the sheep",
+     "originalBasis": "The inability to snatch the sheep from either hand leads into ἕν. Giving eternal life and the mutual indwelling in John 10:38 support reading the unity as participation in divine identity.",
+     "formalParameterTag": "christology.identity.creator_self_revelation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.JOHN10.30.UNITY_OF_ACTION",
+     "sourceId": "SRC.NT.JOHN.10.28-38",
+     "label": "Father and Son act together to protect the flock",
+     "originalBasis": "The neuter ἕν and plural ἐσμεν allow unity of action between distinct agents. Jesus invokes Psalm 82 and describes himself as consecrated and sent in John 10:34-36.",
+     "formalParameterTag": "christology.identity.commissioned_agent",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f0ffe75eccc761dab978c2c849afdd89dfda8eaf84fc9e012f7b147b15217b0c"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Indestructible keeping, giving eternal life, and reciprocal indwelling express shared divine identity",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f0ffe75eccc761dab978c2c849afdd89dfda8eaf84fc9e012f7b147b15217b0c"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Neuter ἕν, Psalm 82:6, and being consecrated and sent express functional unity of mission",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f0ffe75eccc761dab978c2c849afdd89dfda8eaf84fc9e012f7b147b15217b0c"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f0ffe75eccc761dab978c2c849afdd89dfda8eaf84fc9e012f7b147b15217b0c"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f0ffe75eccc761dab978c2c849afdd89dfda8eaf84fc9e012f7b147b15217b0c"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f0ffe75eccc761dab978c2c849afdd89dfda8eaf84fc9e012f7b147b15217b0c"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f0ffe75eccc761dab978c2c849afdd89dfda8eaf84fc9e012f7b147b15217b0c"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f0ffe75eccc761dab978c2c849afdd89dfda8eaf84fc9e012f7b147b15217b0c"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f0ffe75eccc761dab978c2c849afdd89dfda8eaf84fc9e012f7b147b15217b0c"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f0ffe75eccc761dab978c2c849afdd89dfda8eaf84fc9e012f7b147b15217b0c"
+  }
+ ]
+}

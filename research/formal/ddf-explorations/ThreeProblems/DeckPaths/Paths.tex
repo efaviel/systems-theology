@@ -1,0 +1,47 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\title{Small connected collisions of directed induced decks}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+\noindent
+Let $N_k$ be the least size of two finite bounded strict orders that
+are neither isomorphic nor order dual, agree on all directed induced
+decks through size $k$, and have equal chain, interval, antichain,
+ordered degree and three-point profiles. The decks count each vertex
+subset once, with multiplicities of directed isomorphism types.
+The size includes the global bounds. Let $N_k^{\mathrm{conn}}$
+require both interiors to be connected in the undirected
+comparability graph. These are the minima of the Wave 14 and Wave 18
+sets \texttt{CollisionSizes} and \texttt{ConnectedCollisionSizes}.
+
+\begin{theorem}
+For every integer $k\geq8$,
+\[
+ N_k\leq N_k^{\mathrm{conn}}\leq \lfloor 3k/2\rfloor+5<2k+2 .
+\]
+\end{theorem}
+\begin{proof}
+For even $k$, Section~\ref{sec:three-path-counterexample} gives
+$3m+14=3k/2+5$ events at $m=(k-6)/2$ and $p=1$.
+For odd $k$, Section~\ref{sec:parity-counterexample} gives
+$3m+18=(3k-1)/2+5$ events at $m=(k-9)/2$.
+Connected pairs are admissible without the connectivity restriction.
+The final strict inequality follows from $k\geq8$.
+\end{proof}
+
+The constructions below prove upper bounds. The exact minima are
+a separate question. We distinguish the mathematical proofs of the
+families from the finite certificates. The Lean modules
+\texttt{DeckPaths.Collision} and \texttt{DeckPaths.Nine}
+verify the two three-path examples on $17$ and $19$ events.
+The parity example with $(k,n)=(9,18)$ has a direct enumeration
+in addition to the proof below.
+
+\IfFileExists{Rotor.tex}{\input{Rotor.tex}}{\input{DeckPaths/Rotor.tex}}
+\IfFileExists{Parity.tex}{\input{Parity.tex}}{\input{DeckPaths/Parity.tex}}
+\end{document}
+

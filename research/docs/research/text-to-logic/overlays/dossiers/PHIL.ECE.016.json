@@ -1,0 +1,591 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.016",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.016",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "269814ad63fe0c878d543ae1f01a58bb71a98ecd30abb84342db9beb53fdb2b2"
+    },
+    "text": "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.016 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.016",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "0b27d33a8a0e93ef8e66357c8cccf52c02a250e51cd0c580d5e4dcc273398737"
+    },
+    "text": "For Isa 10:1-4, Codex Leningradensis (MT) and 1QIsaᵃ agree closely across the woe against decree-writers, and Old Greek LXX renders הַחֹקְקִים as οἱ γράφοντες πονηρίαν ('those who write wickedness'), keeping written legislation in focus. For Jer 8:8-9, MT preserves the objectless clause with double שֶׁקֶר, whereas Old Greek LXX renders εἰς μάτην ἐγενήθη σχοῖνος ψευδὴς γραμματεῦσιν ('in vain has the false stylus become for the scribes'), parsing the verb intransitively without making תּוֹרָה the falsified direct object. For Mic 3:1-12, Codex Leningradensis (noting Ketiv רָע / Qere רָעָה in 3:2), the Wadi Murabbaʿat Minor Prophets scroll (MurXII, preserving portions of Micah 3 in agreement with MT), and Old Greek LXX all preserve both the flaying/meat-pot indictment (3:2-3) and the closing verdict of Zion plowed as a field (3:12), which Jeremiah 26:18-19 quotes verbatim as a recognized precedent.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.016 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ISA 10:1",
+     "startToken": "230100010011",
+     "endToken": "230100010011",
+     "sourceHash": "f4be45bd38fc223013b63076850b3cf6e6719997fdf65ee62a23c5ab3bb56359"
+    },
+    "text": "הוֹי",
+    "status": "extant",
+    "editionRef": "SRC.SE4.ISA.10.1-4, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "JER 8:8",
+     "startToken": "240080080011",
+     "endToken": "240080080011",
+     "sourceHash": "7d3ea8a22830029e990c11c607bc5f823e6e821f4b561317a42d5b32d6678b5a"
+    },
+    "text": "אֵיכָה",
+    "status": "extant",
+    "editionRef": "SRC.SE4.JER.8.8-9, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "MIC 3:1",
+     "startToken": "330030010011",
+     "endToken": "330030010011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE5.MIC.3.1-12, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.016",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "5d62aa48b7bccbb7dcd5fe10b5971bc1f24d03feecb98a7d98b668df5684ee13"
+    },
+    "text": "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ\nLinguistically Admissible\nWritten decrees and official statutes can themselves be condemned as robbery of the poor\nDirectly sustained by הַחֹקְקִים חִקְקֵי־אָוֶן, Piel מְכַתְּבִים עָמָל כִּתֵּבוּ, and the purpose infinitives לְהַטּוֹת and וְלִגְזֹל naming widows, orphans, and the poor across MT, 1QIsaᵃ, and LXX.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.016 verdict 1, R.SE4.ISA10.CODIFIED_STATUTORY_INJUSTICE, SRC.SE4.ISA.10.1-4"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.016",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "b12ba45fbd0f2954c8e68573e3ebde9030ff7ba886e4a3916f7f513d5d405135"
+    },
+    "text": "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ\nLinguistically Constrained\nSaying 'the lying pen of the scribes has made it into a lie' indicts written scribal activity itself as vulnerable to falsification\nSyntactically admissible in elliptical MT Hebrew by supplying תּוֹרַת יְהוָה from v. 8a as the unexpressed object of עָשָׂה, yet linguistically constrained because no overt object stands in the clause and Old Greek LXX parses the verb intransitively (εἰς μάτην ἐγενήθη) rather than asserting alteration of the written Torah text itself.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.016 verdict 2, R.SE4.JER8.TEXTUAL_FALSIFICATION_SCRIBAL_POLEMIC, SRC.SE4.JER.8.8-9"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.016",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "80d6a8541ef44dac3fb0478de3d26975b2d5225093d10d464a644539aebf2deb"
+    },
+    "text": "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ\nLinguistically Admissible\nBribed judges, fee-charging priests, and paid prophets cannot rely on YHWH's presence in Zion for protection\nDirectly tracks the triple commercial corruption clauses (בְּשֹׁחַד, בִּמְחִיר, בְּכֶסֶף) paired with the quoted immunity slogan הֲלוֹא יְהוָה בְּקִרְבֵּנוּ and the direct causal verdict צִיּוֹן שָׂדֶה תֵחָרֵשׁ across MT, MurXII, LXX, and Jer 26:18.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.016 verdict 3, R.SE5.MIC3.INSTITUTIONAL_CORRUPTION_DEMOLISHES_IMMUNITY, SRC.SE5.MIC.3.1-12"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ",
+      "senseId": "R.SE4.ISA10.CODIFIED_STATUTORY_INJUSTICE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by הַחֹקְקִים חִקְקֵי־אָוֶן, Piel מְכַתְּבִים עָמָל כִּתֵּבוּ, and the purpose infinitives לְהַטּוֹת and וְלִגְזֹל naming widows, orphans, and the poor across MT, 1QIsaᵃ, and LXX.",
+    "citation": "PHIL.ECE.016 verdict 1, R.SE4.ISA10.CODIFIED_STATUTORY_INJUSTICE, SRC.SE4.ISA.10.1-4",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Syntactically admissible in elliptical MT Hebrew by supplying תּוֹרַת יְהוָה from v. 8a as the unexpressed object of עָשָׂה, yet linguistically constrained because no overt object stands in the clause and Old Greek LXX parses the verb intransitively (εἰς μάτην ἐγενήθη) rather than asserting alteration of the written Torah text itself.",
+    "citation": "PHIL.ECE.016 verdict 2, R.SE4.JER8.TEXTUAL_FALSIFICATION_SCRIBAL_POLEMIC, SRC.SE4.JER.8.8-9",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ",
+      "senseId": "R.SE4.JER8.TEXTUAL_FALSIFICATION_SCRIBAL_POLEMIC"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Syntactically admissible in elliptical MT Hebrew by supplying תּוֹרַת יְהוָה from v. 8a as the unexpressed object of עָשָׂה, yet linguistically constrained because no overt object stands in the clause and Old Greek LXX parses the verb intransitively (εἰς μάτην ἐγενήθη) rather than asserting alteration of the written Torah text itself.",
+    "citation": "PHIL.ECE.016 verdict 2, R.SE4.JER8.TEXTUAL_FALSIFICATION_SCRIBAL_POLEMIC, SRC.SE4.JER.8.8-9",
+    "requires": [
+     "Q2"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ",
+      "senseId": "R.SE5.MIC3.INSTITUTIONAL_CORRUPTION_DEMOLISHES_IMMUNITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly tracks the triple commercial corruption clauses (בְּשֹׁחַד, בִּמְחִיר, בְּכֶסֶף) paired with the quoted immunity slogan הֲלוֹא יְהוָה בְּקִרְבֵּנוּ and the direct causal verdict צִיּוֹן שָׂדֶה תֵחָרֵשׁ across MT, MurXII, LXX, and Jer 26:18.",
+    "citation": "PHIL.ECE.016 verdict 3, R.SE5.MIC3.INSTITUTIONAL_CORRUPTION_DEMOLISHES_IMMUNITY, SRC.SE5.MIC.3.1-12",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "For Isa 10:1-4, Codex Leningradensis (MT) and 1QIsaᵃ agree closely across the woe against decree-writers, and Old Greek LXX renders הַחֹקְקִים as οἱ γράφοντες πονηρίαν ('those who write wickedness'), keeping written legislation in focus. For Jer 8:8-9, MT preserves the objectless clause with double שֶׁקֶר, whereas Old Greek LXX renders εἰς μάτην ἐγενήθη σχοῖνος ψευδὴς γραμματεῦσιν ('in vain has the false stylus become for the scribes'), parsing the verb intransitively without making תּוֹרָה the falsified direct object. For Mic 3:1-12, Codex Leningradensis (noting Ketiv רָע / Qere רָעָה in 3:2), the Wadi Murabbaʿat Minor Prophets scroll (MurXII, preserving portions of Micah 3 in agreement with MT), and Old Greek LXX all preserve both the flaying/meat-pot indictment (3:2-3) and the closing verdict of Zion plowed as a field (3:12), which Jeremiah 26:18-19 quotes verbatim as a recognized precedent."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "הוֹי"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "אֵיכָה"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Written decrees and official statutes can themselves be condemned as robbery of the poor",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ\nLinguistically Admissible\nWritten decrees and official statutes can themselves be condemned as robbery of the poor\nDirectly sustained by הַחֹקְקִים חִקְקֵי־אָוֶן, Piel מְכַתְּבִים עָמָל כִּתֵּבוּ, and the purpose infinitives לְהַטּוֹת and וְלִגְזֹל naming widows, orphans, and the poor across MT, 1QIsaᵃ, and LXX."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Written decrees and official statutes can themselves be condemned as robbery of the poor",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ\nLinguistically Admissible\nWritten decrees and official statutes can themselves be condemned as robbery of the poor\nDirectly sustained by הַחֹקְקִים חִקְקֵי־אָוֶן, Piel מְכַתְּבִים עָמָל כִּתֵּבוּ, and the purpose infinitives לְהַטּוֹת and וְלִגְזֹל naming widows, orphans, and the poor across MT, 1QIsaᵃ, and LXX."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Constrained. Saying 'the lying pen of the scribes has made it into a lie' indicts written scribal activity itself as vulnerable to falsification",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ\nLinguistically Constrained\nSaying 'the lying pen of the scribes has made it into a lie' indicts written scribal activity itself as vulnerable to falsification\nSyntactically admissible in elliptical MT Hebrew by supplying תּוֹרַת יְהוָה from v. 8a as the unexpressed object of עָשָׂה, yet linguistically constrained because no overt object stands in the clause and Old Greek LXX parses the verb intransitively (εἰς μάτην ἐγενήθη) rather than asserting alteration of the written Torah text itself."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test subject to the recorded constraint. Saying 'the lying pen of the scribes has made it into a lie' indicts written scribal activity itself as vulnerable to falsification",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ\nLinguistically Constrained\nSaying 'the lying pen of the scribes has made it into a lie' indicts written scribal activity itself as vulnerable to falsification\nSyntactically admissible in elliptical MT Hebrew by supplying תּוֹרַת יְהוָה from v. 8a as the unexpressed object of עָשָׂה, yet linguistically constrained because no overt object stands in the clause and Old Greek LXX parses the verb intransitively (εἰς μάτην ἐγενήθη) rather than asserting alteration of the written Torah text itself."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Bribed judges, fee-charging priests, and paid prophets cannot rely on YHWH's presence in Zion for protection",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ\nLinguistically Admissible\nBribed judges, fee-charging priests, and paid prophets cannot rely on YHWH's presence in Zion for protection\nDirectly tracks the triple commercial corruption clauses (בְּשֹׁחַד, בִּמְחִיר, בְּכֶסֶף) paired with the quoted immunity slogan הֲלוֹא יְהוָה בְּקִרְבֵּנוּ and the direct causal verdict צִיּוֹן שָׂדֶה תֵחָרֵשׁ across MT, MurXII, LXX, and Jer 26:18."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Bribed judges, fee-charging priests, and paid prophets cannot rely on YHWH's presence in Zion for protection",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ\nLinguistically Admissible\nBribed judges, fee-charging priests, and paid prophets cannot rely on YHWH's presence in Zion for protection\nDirectly tracks the triple commercial corruption clauses (בְּשֹׁחַד, בִּמְחִיר, בְּכֶסֶף) paired with the quoted immunity slogan הֲלוֹא יְהוָה בְּקִרְבֵּנוּ and the direct causal verdict צִיּוֹן שָׂדֶה תֵחָרֵשׁ across MT, MurXII, LXX, and Jer 26:18."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.016",
+    "hingeOrDomain": "Institutional accountability, codified statutory injustice, and scribal/temple corruption",
+    "title": "Decrees of iniquity (Isaiah 10:1-4), the lying pen of scribes (Jeremiah 8:8-9), and bribed leadership (Micah 3:1-12)",
+    "sourceIds": [
+     "SRC.SE4.ISA.10.1-4",
+     "SRC.SE4.JER.8.8-9",
+     "SRC.SE5.MIC.3.1-12"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "הוֹי הַחֹקְקִים חִקְקֵי־אָוֶן וּמְכַתְּבִים עָמָל כִּתֵּבוּ / אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים / רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ",
+    "transliteration": "hôy haḥōqəqîm ḥiqəqê-ʾāwen ûməkatəbîm ʿāmāl kittēbû / ʾākēn hinnēh laššeqer ʿāśâ ʿēṭ šeqer sōpərîm / rāʾšeyhā bəšōḥad yišpōṭû wəkōhăneyhā bimḥîr yôrû ûnəbîʾeyhā bəkesep yiqsōmû ... ṣiyyôn śādeh tēḥārēš",
+    "morphologicalAndSyntacticAnalysis": "In Isa 10:1-2 the interjection הוֹי introduces articular Qal active participle הַחֹקְקִים governing the cognate construct phrase חִקְקֵי־אָוֶן ('enactors of decrees of iniquity'), paralleled by Piel participle and perfect מְכַתְּבִים עָמָל כִּתֵּבוּ ('writers who keep inscribing trouble'). Coordinated purpose infinitives לְהַטּוֹת מִדִּין דַּלִּים וְלִגְזֹל מִשְׁפַּט עֲנִיֵּי עַמִּי ('to turn the needy aside from judgment and rob the right of the poor') place formal written legislation directly under the verb גזל ('plunder/rob') ahead of יוֹם פְּקֻדָּה ('the day of reckoning', v. 3). In Jer 8:8-9 the sages' boast וְתוֹרַת יְהוָה אִתָּנוּ ('and YHWH's Torah is with us') meets the sharply elliptical clause אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים. Because Qal perfect עָשָׂה has no overt direct object, Hebrew syntax admits either supplying תּוֹרַת יְהוָה as implicit object ('the lying stylus of scribes has made it into a lie') or parsing עָשָׂה intransitively ('has acted/worked for falsehood'), contrasted in v. 9 with rejecting דְבַר־יְהוָה. In Mic 3:11-12 three parallel imperfect clauses indict every civic and cultic office: judges adjudicate בְּשֹׁחַד ('for a bribe'), priests instruct בִּמְחִיר ('for a fee'), and prophets divine בְּכֶסֶף ('for silver', using pejorative קָסַם, 'practice divination'), while leaning on YHWH (הֲלוֹא יְהוָה בְּקִרְבֵּנוּ). Inferential לָכֵן בִּגְלַלְכֶם ('therefore on your account') announces Niphal תֵחָרֵשׁ: Zion shall be plowed as a field.",
+    "secondTempleAndManuscriptEvidence": "For Isa 10:1-4, Codex Leningradensis (MT) and 1QIsaᵃ agree closely across the woe against decree-writers, and Old Greek LXX renders הַחֹקְקִים as οἱ γράφοντες πονηρίαν ('those who write wickedness'), keeping written legislation in focus. For Jer 8:8-9, MT preserves the objectless clause with double שֶׁקֶר, whereas Old Greek LXX renders εἰς μάτην ἐγενήθη σχοῖνος ψευδὴς γραμματεῦσιν ('in vain has the false stylus become for the scribes'), parsing the verb intransitively without making תּוֹרָה the falsified direct object. For Mic 3:1-12, Codex Leningradensis (noting Ketiv רָע / Qere רָעָה in 3:2), the Wadi Murabbaʿat Minor Prophets scroll (MurXII, preserving portions of Micah 3 in agreement with MT), and Old Greek LXX all preserve both the flaying/meat-pot indictment (3:2-3) and the closing verdict of Zion plowed as a field (3:12), which Jeremiah 26:18-19 quotes verbatim as a recognized precedent.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SE4.ISA10.CODIFIED_STATUTORY_INJUSTICE",
+      "readingLabel": "Written decrees and official statutes can themselves be condemned as robbery of the poor",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by הַחֹקְקִים חִקְקֵי־אָוֶן, Piel מְכַתְּבִים עָמָל כִּתֵּבוּ, and the purpose infinitives לְהַטּוֹת and וְלִגְזֹל naming widows, orphans, and the poor across MT, 1QIsaᵃ, and LXX."
+     },
+     {
+      "readingId": "R.SE4.JER8.TEXTUAL_FALSIFICATION_SCRIBAL_POLEMIC",
+      "readingLabel": "Saying 'the lying pen of the scribes has made it into a lie' indicts written scribal activity itself as vulnerable to falsification",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Syntactically admissible in elliptical MT Hebrew by supplying תּוֹרַת יְהוָה from v. 8a as the unexpressed object of עָשָׂה, yet linguistically constrained because no overt object stands in the clause and Old Greek LXX parses the verb intransitively (εἰς μάτην ἐγενήθη) rather than asserting alteration of the written Torah text itself."
+     },
+     {
+      "readingId": "R.SE5.MIC3.INSTITUTIONAL_CORRUPTION_DEMOLISHES_IMMUNITY",
+      "readingLabel": "Bribed judges, fee-charging priests, and paid prophets cannot rely on YHWH's presence in Zion for protection",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly tracks the triple commercial corruption clauses (בְּשֹׁחַד, בִּמְחִיר, בְּכֶסֶף) paired with the quoted immunity slogan הֲלוֹא יְהוָה בְּקִרְבֵּנוּ and the direct causal verdict צִיּוֹן שָׂדֶה תֵחָרֵשׁ across MT, MurXII, LXX, and Jer 26:18."
+     }
+    ],
+    "frictionResolutionSummary": "Isaiah 10 and Micah 3 unambiguously dismantle appeals to statutory legality or sacred office when officials monetize courts, priesthood, and prophecy against the poor, while Jeremiah 8:8-9's elliptical syntax leaves open whether scribal falsehood distorts written transmission or deceptive legal interpretation. The formal accountability theorem proves that whenever an entrusted institution controls budget, evidence, or retaliation channels, it collapses into self-policing and loses independent accountability.",
+    "formalWitnessTheorem": "DDF.Reality.InstitutionsPowerAndAccountability.EntrustedInstitution.control_collapses_accountability",
+    "witnessModuleName": "DDF.Reality.InstitutionsPowerAndAccountability",
+    "witnessTypeSignature": "∀ {A : Type u_1} {B : Type u_2} (g : DDF.Reality.InstitutionsPowerAndAccountability.EntrustedInstitution A B) (p : A) (b : B), Or (g.BudgetControl p b) (Or (g.EvidenceControl p b) (g.RetaliationChannel p b)) → And (g.SelfPolicing p b) (Not (g.IndependentAccountability p b))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.SE4.ISA.10.1-4",
+     "kind": "Scripture",
+     "title": "Isaiah 10:1-4 (Woe against writers of unjust decrees who rob the poor)",
+     "sourceDigest": "93ce59d279d437cf60614f55b591a93fd5ef950d4b63c7ec87cde0374d4aa63e",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Isaiah 10:1-3. Pairs the Qal participle haḥōqəqîm with Piel participle and perfect məkatəbîm ʿāmāl kittēbû (writers who keep writing trouble), followed by purpose infinitives describing turning the needy from justice and making widows and orphans spoil.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      },
+      {
+       "editionOrManuscript": "1QIsa^a and LXX, Isaiah 10:1-4",
+       "variantNote": "1QIsa^a agrees closely with MT; LXX renders haḥōqəqîm as hoi graphontes ponērian (those who write wickedness), keeping the focus on written decrees.",
+       "stability": "Hebrew and Greek witnesses agree closely."
+      }
+     ],
+     "blocks": "hbo/23-Isa.tlr|ISA 10:1-4",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE4.JER.8.8-9",
+     "kind": "Scripture",
+     "title": "Jeremiah 8:8-9 (The lying pen of the scribes and rejection of YHWH's word)",
+     "sourceDigest": "10d65f0ebde084e1ef985fdb9034b7f7ef531c1951ce180d7b82bca285d0cde3",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Jeremiah 8:8-9. The compact clause laššeqer ʿāśâ ʿēṭ šeqer sōpərîm (v. 8b) omits an explicit object for ʿāśâ, allowing either 'the lying pen of the scribes has made it [the law] into a lie' or 'the lying pen of the scribes has acted for falsehood.'",
+       "stability": "Both the omitted object in v. 8b and the exact target of the rebuke are syntactically open."
+      },
+      {
+       "editionOrManuscript": "LXX, Jeremiah 8:8-9",
+       "variantNote": "Renders v. 8b as eis matēn egenēthē schoinos pseudēs grammateusin ('in vain has the false stylus become for the scribes'), keeping the indictment of scribes without making tôrâ the direct object.",
+       "stability": "Hebrew and Greek both preserve the rebuke of scribal falsehood."
+      }
+     ],
+     "blocks": "hbo/24-Jer.tlr|JER 8:8-9",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE5.MIC.3.1-12",
+     "kind": "Scripture",
+     "title": "Micah 3:1-12 (Bribed leaders, paid prophets, and Zion plowed as a field)",
+     "sourceDigest": "1032887993e583d13d6d2c76dbb1cd51872ff9d1e17ab06d20d118392620cfe5",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (WLC 4.20)",
+       "variantNote": "Micah 3:1-12. Moves from rulers depicted as flaying and chopping the people like meat in a pot (3:2-3; Ketiv rāʿ / Qere rāʿâ), to prophets who prophesy according to pay (3:5-7), to bribed heads, fee-taking priests, and paid prophets who lean on YHWH saying 'Is not YHWH in our midst?' (3:11), ending with Zion plowed as a field (3:12, quoted in Jeremiah 26:18).",
+       "stability": "Attested in WLC. Jeremiah 26:18-19 cites 3:12 verbatim as a warning that prompted Hezekiah's entreaty."
+      },
+      {
+       "editionOrManuscript": "MurXII and LXX, Micah 3:1-12",
+       "variantNote": "MurXII preserves parts of Micah 3 matching MT; LXX preserves both the meat-pot imagery (3:2-3) and the announcement that Zion will be plowed as a field (3:12).",
+       "stability": "Hebrew and Greek witnesses agree across the indictment and closing verdict."
+      }
+     ],
+     "blocks": "hbo/33-Mic.tlr|MIC 3:1-12",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SE4.ISA10.CODIFIED_STATUTORY_INJUSTICE",
+     "sourceId": "SRC.SE4.ISA.10.1-4",
+     "label": "Written decrees and official statutes can themselves be condemned as robbery of the poor",
+     "originalBasis": "The woe targets haḥōqəqîm ḥiqəqê-ʾāwen (those enacting decrees of iniquity) and writers of trouble whose edicts turn the needy from justice and turn widows and orphans into spoil (vv. 1-2).",
+     "formalParameterTag": "justice.isa10.unjust_decrees_and_legalized_plunder",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE4.JER8.TEXTUAL_FALSIFICATION_SCRIBAL_POLEMIC",
+     "sourceId": "SRC.SE4.JER.8.8-9",
+     "label": "Saying 'the lying pen of the scribes has made it into a lie' indicts written scribal activity itself as vulnerable to falsification",
+     "originalBasis": "MT v. 8b reads ʾākēn hinnēh laššeqer ʿāśâ ʿēṭ šeqer sōpərîm directly after tôrat YHWH, allowing the implicit object of ʿāśâ ('made into a lie') to be the written law handled by Judah's scribes.",
+     "formalParameterTag": "criticism.jer8.written_torah_scribal_falsification_risk",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SE5.MIC3.INSTITUTIONAL_CORRUPTION_DEMOLISHES_IMMUNITY",
+     "sourceId": "SRC.SE5.MIC.3.1-12",
+     "label": "Bribed judges, fee-charging priests, and paid prophets cannot rely on YHWH's presence in Zion for protection",
+     "originalBasis": "רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ (3:11) stands directly beside their question הֲלוֹא יְהוָה בְּקִרְבֵּנוּ ('is not YHWH in our midst?') and is answered by 'therefore because of you Zion shall be plowed as a field' (3:12)",
+     "formalParameterTag": "governance.mic3.bribery_forfeits_sacred_immunity",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4f0c4155c05793b137f7998d23bdab470176def3e901806318f408cf7df07049"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Written decrees and official statutes can themselves be condemned as robbery of the poor",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4f0c4155c05793b137f7998d23bdab470176def3e901806318f408cf7df07049"
+  },
+  {
+   "id": "Review2",
+   "description": "Test subject to the recorded constraint. Saying 'the lying pen of the scribes has made it into a lie' indicts written scribal activity itself as vulnerable to falsification",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4f0c4155c05793b137f7998d23bdab470176def3e901806318f408cf7df07049"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Bribed judges, fee-charging priests, and paid prophets cannot rely on YHWH's presence in Zion for protection",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4f0c4155c05793b137f7998d23bdab470176def3e901806318f408cf7df07049"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4f0c4155c05793b137f7998d23bdab470176def3e901806318f408cf7df07049"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4f0c4155c05793b137f7998d23bdab470176def3e901806318f408cf7df07049"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4f0c4155c05793b137f7998d23bdab470176def3e901806318f408cf7df07049"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4f0c4155c05793b137f7998d23bdab470176def3e901806318f408cf7df07049"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4f0c4155c05793b137f7998d23bdab470176def3e901806318f408cf7df07049"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4f0c4155c05793b137f7998d23bdab470176def3e901806318f408cf7df07049"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4f0c4155c05793b137f7998d23bdab470176def3e901806318f408cf7df07049"
+  }
+ ]
+}

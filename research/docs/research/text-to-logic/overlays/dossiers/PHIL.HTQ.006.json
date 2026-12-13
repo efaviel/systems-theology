@@ -1,0 +1,856 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.HTQ.006",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.006",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "112cbfa022b80451757e1f2f416b64585c99b65bf9206bee6988dbe8c8078395"
+    },
+    "text": "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.006 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.006",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "fc43a51dd0f26beb96d6554e7d4e199f013d1f9ded6e71d49997fc7ba705c8a6"
+    },
+    "text": "At 2 Samuel 12:1-14, Codex Leningradensis (MT) is corroborated by Qumran scroll 4QSam^a (4Q51, preserving substantial text of 2 Samuel 12 confirming Nathan's rebuke and David's judgment, with a minor variant at v. 14 concerning contempt toward YHWH's word/enemies) and Old Greek LXX (2 Kingdoms 12, kaige section in Vaticanus alongside Antiochene witnesses: σὺ εἶ ὁ ἀνήρ). At 2 Kings 22:8-13, MT is tightly corroborated by LXX (4 Kingdoms 22:8-13, Vaticanus and Alexandrinus: βιβλίον τοῦ νόμου εὗρον ἐν οἴκῳ κυρίου); the parallel in 2 Chronicles 34:14-21 expands the title to 'the scroll of the law of YHWH by the hand of Moses'. Since W. M. L. de Wette (1805), historical-critical scholarship has actively debated whether Hilkiah's scroll was a genuinely neglected earlier covenant document rediscovered during temple renovation or a seventh-century BCE Deuteronomic legal program newly composed or adapted under Josiah to underwrite centralization reforms in 2 Kings 23; both perspectives recognize the text's institutional anatomy of an external written norm authenticated by an independent prophetess auditing royal and priestly drift.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.006 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "2SA 12:1",
+     "startToken": "100120010011",
+     "endToken": "100120010011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.2SAM.12.1-14, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "2KI 22:8",
+     "startToken": "120220080011",
+     "endToken": "120220080011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.CC.2KGS.22.8-13, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.006",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "826d0e870c7b02cb7fa7ea178d6f6cd3bc6353cdc860ecf549088eb32ff2d66c"
+    },
+    "text": "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Ruled Out\n2 Samuel 12:9 absolves King David of Uriah's death because Ammonite soldiers physically delivered the fatal blow\nNathan indicts David with direct Hiphil 2ms causation (אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב) and explicitly names killing him 'by the sword of the Ammonites' as David's own guilty act, rejecting proxy-delegation evasion.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.006 verdict 1, R.PHIL.HTQ006.R1, SRC.OT.TH.2SAM.12.1-14"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.006",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "7d84923db6682fd494a9f616e13cdd1f55558f64fc97a5886373063507497f41"
+    },
+    "text": "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Ruled Out\n2 Kings 22:8-13 portrays King Josiah concealing the temple scroll or unilaterally suppressing prophetic verification\nJosiah responds to public reading of סֵפֶר הַתּוֹרָה by tearing his royal robes (v. 11) and commanding plural delegation לְכוּ דִרְשׁוּ אֶת־יְהוָה, executed via the independent prophetess Huldah (vv. 14-20).",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.006 verdict 2, R.PHIL.HTQ006.R2, SRC.CC.2KGS.22.8-13"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.006",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "c380cc912cdb9701526655f9ec934b1cef7202312e5751933df8be565cadb496"
+    },
+    "text": "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Admissible\nA ruler's lethal abuse and coverup warrant direct, independent prophetic confrontation\nDirectly grounded in YHWH dispatching Nathan outside royal patronage, the disarming parable, אַתָּה הָאִישׁ, and direct attribution of proxy murder.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.006 verdict 3, R.OTTH.2SAM.12.1-14.ACCOUNTABILITY, SRC.OT.TH.2SAM.12.1-14"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.006",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "a66373e8cd3b202a647735cec322bfb681f3317e253767408fb4f8861da8edd0"
+    },
+    "text": "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Admissible\nThe narrative grounds Nathan's standing specifically in an individual divine commission\nFaithful to v. 1 (וַיִּשְׁלַח יְהוָה אֶת־נָתָן), showing that formalizing recurring institutional audit rules draws on wider canonical synthesis beyond this single episode.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.006 verdict 4, R.OTTH.2SAM.12.1-14.COMMISSION, SRC.OT.TH.2SAM.12.1-14"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.006",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "5441a4848bae50d206619b8bf6ca7678cb837dbe19d57e674caaa1482b9adcd4"
+    },
+    "text": "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Admissible\nRediscovery of a neglected covenant scroll exposes generational drift and triggers transparent verification\nDirectly mirrors the Hebrew narrative sequence מָצָאתִי (v. 8), public reading and repentance (vv. 10-11), and prophetic inquiry through Huldah (vv. 13-20).",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.006 verdict 5, R.CC.2KGS22.INSTITUTIONAL_REDISCOVERY_AUDIT, SRC.CC.2KGS.22.8-13"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.006",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "30b59a7e654ea6dc844f9a567e54811381b4f779c7f82d7d52a0ed103318a618"
+    },
+    "text": "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Constrained\nHistorical-critical composition hypothesis viewing the scroll as a seventh-century Deuteronomic reform text\nA live historical-critical reconstruction supported by tight thematic alignment with Deuteronomy and Josiah's centralization in 2 Kings 23, yet constrained linguistically because the Hebrew text explicitly narrates finding (מָצָאתִי / הַנִּמְצָא) an existing scroll, requiring an additional source-critical premise.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.006 verdict 6, R.CC.2KGS22.DEUTERONOMIC_COMPOSITION_REFORM, SRC.CC.2KGS.22.8-13"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Nathan indicts David with direct Hiphil 2ms causation (אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב) and explicitly names killing him 'by the sword of the Ammonites' as David's own guilty act, rejecting proxy-delegation evasion.",
+    "citation": "PHIL.HTQ.006 verdict 1, R.PHIL.HTQ006.R1, SRC.OT.TH.2SAM.12.1-14",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Josiah responds to public reading of סֵפֶר הַתּוֹרָה by tearing his royal robes (v. 11) and commanding plural delegation לְכוּ דִרְשׁוּ אֶת־יְהוָה, executed via the independent prophetess Huldah (vv. 14-20).",
+    "citation": "PHIL.HTQ.006 verdict 2, R.PHIL.HTQ006.R2, SRC.CC.2KGS.22.8-13",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה",
+      "senseId": "R.OTTH.2SAM.12.1-14.ACCOUNTABILITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in YHWH dispatching Nathan outside royal patronage, the disarming parable, אַתָּה הָאִישׁ, and direct attribution of proxy murder.",
+    "citation": "PHIL.HTQ.006 verdict 3, R.OTTH.2SAM.12.1-14.ACCOUNTABILITY, SRC.OT.TH.2SAM.12.1-14",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה",
+      "senseId": "R.OTTH.2SAM.12.1-14.COMMISSION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Faithful to v. 1 (וַיִּשְׁלַח יְהוָה אֶת־נָתָן), showing that formalizing recurring institutional audit rules draws on wider canonical synthesis beyond this single episode.",
+    "citation": "PHIL.HTQ.006 verdict 4, R.OTTH.2SAM.12.1-14.COMMISSION, SRC.OT.TH.2SAM.12.1-14",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה",
+      "senseId": "R.CC.2KGS22.INSTITUTIONAL_REDISCOVERY_AUDIT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly mirrors the Hebrew narrative sequence מָצָאתִי (v. 8), public reading and repentance (vv. 10-11), and prophetic inquiry through Huldah (vv. 13-20).",
+    "citation": "PHIL.HTQ.006 verdict 5, R.CC.2KGS22.INSTITUTIONAL_REDISCOVERY_AUDIT, SRC.CC.2KGS.22.8-13",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q6",
+    "action": {
+     "selectWitness": {
+      "site": "decision6",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. A live historical-critical reconstruction supported by tight thematic alignment with Deuteronomy and Josiah's centralization in 2 Kings 23, yet constrained linguistically because the Hebrew text explicitly narrates finding (מָצָאתִי / הַנִּמְצָא) an existing scroll, requiring an additional source-critical premise.",
+    "citation": "PHIL.HTQ.006 verdict 6, R.CC.2KGS22.DEUTERONOMIC_COMPOSITION_REFORM, SRC.CC.2KGS.22.8-13",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה",
+      "senseId": "R.CC.2KGS22.DEUTERONOMIC_COMPOSITION_REFORM"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "A live historical-critical reconstruction supported by tight thematic alignment with Deuteronomy and Josiah's centralization in 2 Kings 23, yet constrained linguistically because the Hebrew text explicitly narrates finding (מָצָאתִי / הַנִּמְצָא) an existing scroll, requiring an additional source-critical premise.",
+    "citation": "PHIL.HTQ.006 verdict 6, R.CC.2KGS22.DEUTERONOMIC_COMPOSITION_REFORM, SRC.CC.2KGS.22.8-13",
+    "requires": [
+     "Q6"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At 2 Samuel 12:1-14, Codex Leningradensis (MT) is corroborated by Qumran scroll 4QSam^a (4Q51, preserving substantial text of 2 Samuel 12 confirming Nathan's rebuke and David's judgment, with a minor variant at v. 14 concerning contempt toward YHWH's word/enemies) and Old Greek LXX (2 Kingdoms 12, kaige section in Vaticanus alongside Antiochene witnesses: σὺ εἶ ὁ ἀνήρ). At 2 Kings 22:8-13, MT is tightly corroborated by LXX (4 Kingdoms 22:8-13, Vaticanus and Alexandrinus: βιβλίον τοῦ νόμου εὗρον ἐν οἴκῳ κυρίου); the parallel in 2 Chronicles 34:14-21 expands the title to 'the scroll of the law of YHWH by the hand of Moses'. Since W. M. L. de Wette (1805), historical-critical scholarship has actively debated whether Hilkiah's scroll was a genuinely neglected earlier covenant document rediscovered during temple renovation or a seventh-century BCE Deuteronomic legal program newly composed or adapted under Josiah to underwrite centralization reforms in 2 Kings 23; both perspectives recognize the text's institutional anatomy of an external written norm authenticated by an independent prophetess auditing royal and priestly drift."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. 2 Samuel 12:9 absolves King David of Uriah's death because Ammonite soldiers physically delivered the fatal blow",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Ruled Out\n2 Samuel 12:9 absolves King David of Uriah's death because Ammonite soldiers physically delivered the fatal blow\nNathan indicts David with direct Hiphil 2ms causation (אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב) and explicitly names killing him 'by the sword of the Ammonites' as David's own guilty act, rejecting proxy-delegation evasion."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of 2 Samuel 12:9 absolves King David of Uriah's death because Ammonite soldiers physically delivered the fatal blow",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Ruled Out\n2 Samuel 12:9 absolves King David of Uriah's death because Ammonite soldiers physically delivered the fatal blow\nNathan indicts David with direct Hiphil 2ms causation (אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב) and explicitly names killing him 'by the sword of the Ammonites' as David's own guilty act, rejecting proxy-delegation evasion."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. 2 Kings 22:8-13 portrays King Josiah concealing the temple scroll or unilaterally suppressing prophetic verification",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Ruled Out\n2 Kings 22:8-13 portrays King Josiah concealing the temple scroll or unilaterally suppressing prophetic verification\nJosiah responds to public reading of סֵפֶר הַתּוֹרָה by tearing his royal robes (v. 11) and commanding plural delegation לְכוּ דִרְשׁוּ אֶת־יְהוָה, executed via the independent prophetess Huldah (vv. 14-20)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of 2 Kings 22:8-13 portrays King Josiah concealing the temple scroll or unilaterally suppressing prophetic verification",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Ruled Out\n2 Kings 22:8-13 portrays King Josiah concealing the temple scroll or unilaterally suppressing prophetic verification\nJosiah responds to public reading of סֵפֶר הַתּוֹרָה by tearing his royal robes (v. 11) and commanding plural delegation לְכוּ דִרְשׁוּ אֶת־יְהוָה, executed via the independent prophetess Huldah (vv. 14-20)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. A ruler's lethal abuse and coverup warrant direct, independent prophetic confrontation",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Admissible\nA ruler's lethal abuse and coverup warrant direct, independent prophetic confrontation\nDirectly grounded in YHWH dispatching Nathan outside royal patronage, the disarming parable, אַתָּה הָאִישׁ, and direct attribution of proxy murder."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. A ruler's lethal abuse and coverup warrant direct, independent prophetic confrontation",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Admissible\nA ruler's lethal abuse and coverup warrant direct, independent prophetic confrontation\nDirectly grounded in YHWH dispatching Nathan outside royal patronage, the disarming parable, אַתָּה הָאִישׁ, and direct attribution of proxy murder."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. The narrative grounds Nathan's standing specifically in an individual divine commission",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Admissible\nThe narrative grounds Nathan's standing specifically in an individual divine commission\nFaithful to v. 1 (וַיִּשְׁלַח יְהוָה אֶת־נָתָן), showing that formalizing recurring institutional audit rules draws on wider canonical synthesis beyond this single episode."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. The narrative grounds Nathan's standing specifically in an individual divine commission",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Admissible\nThe narrative grounds Nathan's standing specifically in an individual divine commission\nFaithful to v. 1 (וַיִּשְׁלַח יְהוָה אֶת־נָתָן), showing that formalizing recurring institutional audit rules draws on wider canonical synthesis beyond this single episode."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Rediscovery of a neglected covenant scroll exposes generational drift and triggers transparent verification",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Admissible\nRediscovery of a neglected covenant scroll exposes generational drift and triggers transparent verification\nDirectly mirrors the Hebrew narrative sequence מָצָאתִי (v. 8), public reading and repentance (vv. 10-11), and prophetic inquiry through Huldah (vv. 13-20)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Rediscovery of a neglected covenant scroll exposes generational drift and triggers transparent verification",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Admissible\nRediscovery of a neglected covenant scroll exposes generational drift and triggers transparent verification\nDirectly mirrors the Hebrew narrative sequence מָצָאתִי (v. 8), public reading and repentance (vv. 10-11), and prophetic inquiry through Huldah (vv. 13-20)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Constrained. Historical-critical composition hypothesis viewing the scroll as a seventh-century Deuteronomic reform text",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Constrained\nHistorical-critical composition hypothesis viewing the scroll as a seventh-century Deuteronomic reform text\nA live historical-critical reconstruction supported by tight thematic alignment with Deuteronomy and Josiah's centralization in 2 Kings 23, yet constrained linguistically because the Hebrew text explicitly narrates finding (מָצָאתִי / הַנִּמְצָא) an existing scroll, requiring an additional source-critical premise."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test subject to the recorded constraint. Historical-critical composition hypothesis viewing the scroll as a seventh-century Deuteronomic reform text",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה\nLinguistically Constrained\nHistorical-critical composition hypothesis viewing the scroll as a seventh-century Deuteronomic reform text\nA live historical-critical reconstruction supported by tight thematic alignment with Deuteronomy and Josiah's centralization in 2 Kings 23, yet constrained linguistically because the Hebrew text explicitly narrates finding (מָצָאתִי / הַנִּמְצָא) an existing scroll, requiring an additional source-critical premise."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.HTQ.006",
+    "hingeOrDomain": "Independent prophetic confrontation of royal abuse and external written-Torah audit",
+    "title": "Nathan's indictment (attah ha-ish, 2 Samuel 12:1-14) and Josiah's Torah-scroll audit (sefer ha-torah, 2 Kings 22:8-13)",
+    "sourceIds": [
+     "SRC.OT.TH.2SAM.12.1-14",
+     "SRC.CC.2KGS.22.8-13"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ... אַתָּה הָאִישׁ ... אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ... חָטָאתִי לַיהוָה / סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה ... לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה",
+    "transliteration": "wayyišlaḥ YHWH ʾet-nātān ʾel-dāwid ... ʾattāh hāʾîš ... ʾēt ʾûriyyâ haḥittî hikkîtā baḥereb ... ḥāṭāʾtî laYHWH / sēper hattôrâ māṣāʾtî bəbêt YHWH ... ləkû diršû ʾet-YHWH ... ʿal-dibrê hassēper hannimṣāʾ hazzeh",
+    "morphologicalAndSyntacticAnalysis": "In 2 Samuel 12:1-14, the narrative anchors prophetic independence in the opening wayyiqtol clause וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד ('and YHWH sent Nathan to David', v. 1). Nathan uses a judicial ewe-lamb parable to elicit David's own unbiased moral judgment (בֶן־מָוֶת הָאִישׁ הָעֹשֶׂה זֹאת, v. 5) before stripping away royal insulation with the terse two-word nominal clause אַתָּה הָאִישׁ ('You are the man!', v. 7). Crucially, v. 9 dismantles proxy-delegation excuses by deploying direct Hiphil 2ms causation, אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב ('Uriah the Hittite you struck down with the sword'), assigning culpability directly to the commander who engineered the battlefield coverup; David's unqualified confession חָטָאתִי לַיהוָה (Qal perfect 1cs, v. 13) receives pardon without suspending public consequences (vv. 10-14). In 2 Kings 22:8-13, High Priest Hilkiah tells scribe Shaphan סֵפֶר הַתּוֹרָה מָצָאתִי בְּבֵית יְהוָה (construct noun phrase 'the scroll of the law' plus Qal perfect 1cs 'I have found in the house of YHWH', v. 8). Rather than burying an incriminating temple audit, King Josiah tears his garments upon hearing the scroll read (v. 11) and issues plural imperative לְכוּ דִרְשׁוּ אֶת־יְהוָה ... עַל־דִּבְרֵי הַסֵּפֶר הַנִּמְצָא הַזֶּה (Niphal participle הַנִּמְצָא, 'this found scroll', v. 13), routing external prophetic authentication through the prophetess Huldah (vv. 14-20).",
+    "secondTempleAndManuscriptEvidence": "At 2 Samuel 12:1-14, Codex Leningradensis (MT) is corroborated by Qumran scroll 4QSam^a (4Q51, preserving substantial text of 2 Samuel 12 confirming Nathan's rebuke and David's judgment, with a minor variant at v. 14 concerning contempt toward YHWH's word/enemies) and Old Greek LXX (2 Kingdoms 12, kaige section in Vaticanus alongside Antiochene witnesses: σὺ εἶ ὁ ἀνήρ). At 2 Kings 22:8-13, MT is tightly corroborated by LXX (4 Kingdoms 22:8-13, Vaticanus and Alexandrinus: βιβλίον τοῦ νόμου εὗρον ἐν οἴκῳ κυρίου); the parallel in 2 Chronicles 34:14-21 expands the title to 'the scroll of the law of YHWH by the hand of Moses'. Since W. M. L. de Wette (1805), historical-critical scholarship has actively debated whether Hilkiah's scroll was a genuinely neglected earlier covenant document rediscovered during temple renovation or a seventh-century BCE Deuteronomic legal program newly composed or adapted under Josiah to underwrite centralization reforms in 2 Kings 23; both perspectives recognize the text's institutional anatomy of an external written norm authenticated by an independent prophetess auditing royal and priestly drift.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.HTQ006.R1",
+      "readingLabel": "2 Samuel 12:9 absolves King David of Uriah's death because Ammonite soldiers physically delivered the fatal blow",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Nathan indicts David with direct Hiphil 2ms causation (אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב) and explicitly names killing him 'by the sword of the Ammonites' as David's own guilty act, rejecting proxy-delegation evasion."
+     },
+     {
+      "readingId": "R.PHIL.HTQ006.R2",
+      "readingLabel": "2 Kings 22:8-13 portrays King Josiah concealing the temple scroll or unilaterally suppressing prophetic verification",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Josiah responds to public reading of סֵפֶר הַתּוֹרָה by tearing his royal robes (v. 11) and commanding plural delegation לְכוּ דִרְשׁוּ אֶת־יְהוָה, executed via the independent prophetess Huldah (vv. 14-20)."
+     },
+     {
+      "readingId": "R.OTTH.2SAM.12.1-14.ACCOUNTABILITY",
+      "readingLabel": "A ruler's lethal abuse and coverup warrant direct, independent prophetic confrontation",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in YHWH dispatching Nathan outside royal patronage, the disarming parable, אַתָּה הָאִישׁ, and direct attribution of proxy murder."
+     },
+     {
+      "readingId": "R.OTTH.2SAM.12.1-14.COMMISSION",
+      "readingLabel": "The narrative grounds Nathan's standing specifically in an individual divine commission",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Faithful to v. 1 (וַיִּשְׁלַח יְהוָה אֶת־נָתָן), showing that formalizing recurring institutional audit rules draws on wider canonical synthesis beyond this single episode."
+     },
+     {
+      "readingId": "R.CC.2KGS22.INSTITUTIONAL_REDISCOVERY_AUDIT",
+      "readingLabel": "Rediscovery of a neglected covenant scroll exposes generational drift and triggers transparent verification",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly mirrors the Hebrew narrative sequence מָצָאתִי (v. 8), public reading and repentance (vv. 10-11), and prophetic inquiry through Huldah (vv. 13-20)."
+     },
+     {
+      "readingId": "R.CC.2KGS22.DEUTERONOMIC_COMPOSITION_REFORM",
+      "readingLabel": "Historical-critical composition hypothesis viewing the scroll as a seventh-century Deuteronomic reform text",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "A live historical-critical reconstruction supported by tight thematic alignment with Deuteronomy and Josiah's centralization in 2 Kings 23, yet constrained linguistically because the Hebrew text explicitly narrates finding (מָצָאתִי / הַנִּמְצָא) an existing scroll, requiring an additional source-critical premise."
+     }
+    ],
+    "frictionResolutionSummary": "Both narratives rule out royal immunity and coverup while leaving source-critical debates over the prehistory of Josiah's scroll honestly open. The formal institutional-capture theorem proves that an independent charter combining immediate first-notice protection, direct document access, independent funding and authority, and mandatory external referral breaks capture, whereas omitting even a single safeguard enables suppression.",
+    "formalWitnessTheorem": "DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.independent_charter_and_minimal_failures",
+    "witnessModuleName": "DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture",
+    "witnessTypeSignature": "And DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.independentCharter.BreaksCapture (∀ (d : DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.Defect), Exists fun r ↦ And (DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.BestReply ((DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.omitSafeguard d).payoff DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice (DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.OfficeMove.seal DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice) (instOfNatAtLeastTwo.ofNat 2) (One.toOfNat1.ofNat 1) (instOfNatAtLeastTwo.ofNat 2)) r) (Or (Ne ((DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.omitSafeguard d).processed DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice (DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.OfficeMove.seal DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice) r) DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice.primary) (Ne ((DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.omitSafeguard d).civilSent DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice (DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.OfficeMove.seal DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice)) Bool.true)))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.TH.2SAM.12.1-14",
+     "kind": "Scripture",
+     "title": "Nathan confronts David over Uriah and his wife",
+     "sourceDigest": "228fd161ebca08e46c55792d32faa4fabb3f96de2cfa4ae9e0b53d518d1f2c8d",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Primary locus: 2 Samuel 12:1. The Hebrew excerpts follow 2 Samuel 12:1, 2 Samuel 12:7, 2 Samuel 12:9, 2 Samuel 12:13. The narrator identifies Nathan's sender before the ewe-lamb story. The accusation names Uriah and assigns the killing to David.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      }
+     ],
+     "blocks": "hbo/10-2Sa.tlr|2SA 12:1-14",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.CC.2KGS.22.8-13",
+     "kind": "Scripture",
+     "title": "2 Kings 22:8-13 (Hilkiah reports finding the scroll of the law and Josiah sends officials to inquire of YHWH)",
+     "sourceDigest": "f589131cf00d97c0fb268b5fe14f6e8131ad6531506d83a585d2fd7ea78c16d0",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "2 Kings 22:8-13. Quoted from vv. 8, 11, and 13. The preposition ʿal before Shaphan in v. 8 reflects the common Kings interchange with ʾel. The parallel account in 2 Chronicles 34:14-21 expands the title to 'the scroll of the law of YHWH by the hand of Moses'.",
+       "stability": "Consonantal and vocalized Hebrew are stable."
+      },
+      {
+       "editionOrManuscript": "LXX (4 Kingdoms 22:8-13, Codices Vaticanus and Alexandrinus)",
+       "variantNote": "Falls in the kaige section of 4 Kingdoms in Vaticanus and tracks MT closely: biblion tou nomou heuron en oikōi kyriou ('I found the scroll of the law in the house of the Lord').",
+       "stability": "Early Greek witness matching the MT discovery and inquiry sequence."
+      }
+     ],
+     "blocks": "hbo/12-2Ki.tlr|2KI 22:8-13",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.HTQ006.R1",
+     "sourceId": "SRC.OT.TH.2SAM.12.1-14",
+     "label": "2 Samuel 12:9 absolves King David of Uriah's death because Ammonite soldiers physically delivered the fatal blow",
+     "originalBasis": "Nathan indicts David with direct Hiphil 2ms causation (אֵת אוּרִיָּה הַחִתִּי הִכִּיתָ בַחֶרֶב) and explicitly names killing him 'by the sword of the Ammonites' as David's own guilty act, rejecting proxy-delegation evasion.",
+     "formalParameterTag": "philology.ruled_out.htq006.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.HTQ006.R2",
+     "sourceId": "SRC.CC.2KGS.22.8-13",
+     "label": "2 Kings 22:8-13 portrays King Josiah concealing the temple scroll or unilaterally suppressing prophetic verification",
+     "originalBasis": "Josiah responds to public reading of סֵפֶר הַתּוֹרָה by tearing his royal robes (v. 11) and commanding plural delegation לְכוּ דִרְשׁוּ אֶת־יְהוָה, executed via the independent prophetess Huldah (vv. 14-20).",
+     "formalParameterTag": "philology.ruled_out.htq006.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTTH.2SAM.12.1-14.ACCOUNTABILITY",
+     "sourceId": "SRC.OT.TH.2SAM.12.1-14",
+     "label": "A ruler's abuse warrants independent prophetic confrontation",
+     "originalBasis": "YHWH sends Nathan to David. The ewe-lamb parable elicits the king's verdict before Nathan applies it to the taking of Uriah's wife and Uriah's killing. This supports a norm of accountability in which the ruler cannot control the accusation against himself.",
+     "formalParameterTag": "authority.independentConfrontation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTTH.2SAM.12.1-14.COMMISSION",
+     "sourceId": "SRC.OT.TH.2SAM.12.1-14",
+     "label": "The episode authorizes this prophet's rebuke through a particular commission",
+     "originalBasis": "Nathan speaks because YHWH sends him and entrusts an oracle to him. The narrative directly shows this prophet confronting a wrongdoing king independently. Extending the episode to a permanent civic office goes beyond the text itself.",
+     "formalParameterTag": "authority.specificPropheticCommission",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CC.2KGS22.INSTITUTIONAL_REDISCOVERY_AUDIT",
+     "sourceId": "SRC.CC.2KGS.22.8-13",
+     "label": "Josiah treats the found scroll as an inherited written standard requiring prophetic inquiry",
+     "originalBasis": "Hilkiah reports sēper hattôrâ māṣāʾtî bəbêt YHWH ('I have found the scroll of the law in the house of YHWH'). Upon hearing its words read aloud, Josiah tears his garments and issues the plural imperative ləkû diršû ʾet-YHWH ('go, inquire of YHWH') concerning hassēper hannimṣāʾ hazzeh ('this scroll that was found'), sending officials to consult Huldah in vv. 14-20 rather than suppressing the text.",
+     "formalParameterTag": "institutions.2kgs22.external_normative_audit_and_rediscovery",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CC.2KGS22.DEUTERONOMIC_COMPOSITION_REFORM",
+     "sourceId": "SRC.CC.2KGS.22.8-13",
+     "label": "The narrative leaves open how old the scroll was and what portion of Deuteronomy it contained",
+     "originalBasis": "Verses 8-13 call the document only sēper hattôrâ ('the scroll of the law') without naming Moses, whereas 2 Chronicles 34:14 adds 'by the hand of Moses'. Because the text does not quote the scroll's contents directly and links its reading to Josiah's centralization measures in 2 Kings 23, readers debate whether the scroll was an older temple copy or a seventh-century BCE Deuteronomic draft compiled for that reform.",
+     "formalParameterTag": "criticism.2kgs22.josianic_deuteronomic_composition_hypothesis",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of 2 Samuel 12:9 absolves King David of Uriah's death because Ammonite soldiers physically delivered the fatal blow",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of 2 Kings 22:8-13 portrays King Josiah concealing the temple scroll or unilaterally suppressing prophetic verification",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. A ruler's lethal abuse and coverup warrant direct, independent prophetic confrontation",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. The narrative grounds Nathan's standing specifically in an individual divine commission",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Rediscovery of a neglected covenant scroll exposes generational drift and triggers transparent verification",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  },
+  {
+   "id": "Review6",
+   "description": "Test subject to the recorded constraint. Historical-critical composition hypothesis viewing the scroll as a seventh-century Deuteronomic reform text",
+   "selected": [
+    "Q6",
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "71e00a52783e73d1d9c586724a8ce375c08968c662dad72d75dad9cbf963dbeb"
+  }
+ ]
+}

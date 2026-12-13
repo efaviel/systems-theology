@@ -1,0 +1,610 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.006",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.006",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "9cd15e8b37e3dfb38463e220c13420031a82fd088da0866257022bf0b7924794"
+    },
+    "text": "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός",
+    "status": "extant",
+    "editionRef": "PHIL.CG.006 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.006",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "42cbb197bdef3ab1f49a250d9c6b85a3a442477c69af4de433d24246ecd05818"
+    },
+    "text": "NA28 prints anarthrous μονογενὴς θεός. P66, א* (Sinaiticus), B (Vaticanus) and C* (Ephraemi) support that form. P75, a corrector of Sinaiticus (א¹) and minuscule 33 support ὁ μονογενὴς θεός. A (Alexandrinus), C³ and much of the later Greek tradition have ὁ μονογενὴς υἱός. Article and noun are separate variants. The contracted sacred names ΘΣ and ΥΣ differ by one letter. The familiar Johannine title ‘only Son’ also offers a route to harmonization. Neither consideration independently fixes the direction of change.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.006 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JHN 1:1",
+     "startToken": "43001001001",
+     "endToken": "43001001001",
+     "sourceHash": "b54dde23852133bdbef5b10623b18c7ab384cc0017cdef663bf34a6ec9ad474a"
+    },
+    "text": "ἐν",
+    "status": "extant",
+    "editionRef": "SRC.NT.JOHN.1.1-18, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.006",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "4e95ffe19162c3e5aee4049fbebce74f6f42b9b312980d7193f4787e3166a719"
+    },
+    "text": "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός\nLinguistically Admissible\nThe earliest recoverable text calls the unique revealer θεός\nBoth early papyri and the first hands of several majuscules support the noun. Their disagreement over the article leaves that agreement intact.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.006 verdict 1, PHIL.CG.006.local.1, SRC.NT.JOHN.1.1-18"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.006",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "47e3f22fc53f4ae5bb4abd09e3727c3f026dce4e5dba139d75bc19ec79aad0af"
+    },
+    "text": "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός\nLinguistically Constrained\nThe original title was ‘the only Son’\nThe υἱός reading is well attested and numerically widespread. Giving it priority requires explaining the early spread of θεός in both article forms.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.006 verdict 2, PHIL.CG.006.local.2, SRC.NT.JOHN.1.1-18"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.006",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "b8a2f057abb0c8e46f38a9f2b010b6bb6f45cc866a8b13935b87b5ee7412c9a0"
+    },
+    "text": "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός\nLinguistically Admissible\nA unique filial relationship with the Father\nThe Father's bosom and the language of sonship in 1:14 license a familial sense under either noun. Uniqueness receives its reference from the relation.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.006 verdict 3, PHIL.CG.006.local.3, SRC.NT.JOHN.1.1-18"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.006",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "11f42f9b4ce9430989f91ca6231f00f41a0d7574b45d7f8f6a2037d646ff488c"
+    },
+    "text": "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός\nLinguistically Ruled Out\nμονογενής itself asserts begetting or creation at a point in time\nThe word is an adjective, distinct from a finite form of γεννάω. Wisdom 7:22 even applies it to the spirit in Wisdom. Supplying an event and dating it would add two pieces of information absent from the word.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.006 verdict 4, R.PHIL.CG006.R1, SRC.NT.JOHN.1.1-18"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός",
+      "senseId": "PHIL.CG.006.local.1"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Both early papyri and the first hands of several majuscules support the noun. Their disagreement over the article leaves that agreement intact.",
+    "citation": "PHIL.CG.006 verdict 1, PHIL.CG.006.local.1, SRC.NT.JOHN.1.1-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. The υἱός reading is well attested and numerically widespread. Giving it priority requires explaining the early spread of θεός in both article forms.",
+    "citation": "PHIL.CG.006 verdict 2, PHIL.CG.006.local.2, SRC.NT.JOHN.1.1-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός",
+      "senseId": "PHIL.CG.006.local.2"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The υἱός reading is well attested and numerically widespread. Giving it priority requires explaining the early spread of θεός in both article forms.",
+    "citation": "PHIL.CG.006 verdict 2, PHIL.CG.006.local.2, SRC.NT.JOHN.1.1-18",
+    "requires": [
+     "Q2"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός",
+      "senseId": "PHIL.CG.006.local.3"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The Father's bosom and the language of sonship in 1:14 license a familial sense under either noun. Uniqueness receives its reference from the relation.",
+    "citation": "PHIL.CG.006 verdict 3, PHIL.CG.006.local.3, SRC.NT.JOHN.1.1-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The word is an adjective, distinct from a finite form of γεννάω. Wisdom 7:22 even applies it to the spirit in Wisdom. Supplying an event and dating it would add two pieces of information absent from the word.",
+    "citation": "PHIL.CG.006 verdict 4, R.PHIL.CG006.R1, SRC.NT.JOHN.1.1-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "NA28 prints anarthrous μονογενὴς θεός. P66, א* (Sinaiticus), B (Vaticanus) and C* (Ephraemi) support that form. P75, a corrector of Sinaiticus (א¹) and minuscule 33 support ὁ μονογενὴς θεός. A (Alexandrinus), C³ and much of the later Greek tradition have ὁ μονογενὴς υἱός. Article and noun are separate variants. The contracted sacred names ΘΣ and ΥΣ differ by one letter. The familiar Johannine title ‘only Son’ also offers a route to harmonization. Neither consideration independently fixes the direction of change."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "ἐν"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. The earliest recoverable text calls the unique revealer θεός",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός\nLinguistically Admissible\nThe earliest recoverable text calls the unique revealer θεός\nBoth early papyri and the first hands of several majuscules support the noun. Their disagreement over the article leaves that agreement intact."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. The earliest recoverable text calls the unique revealer θεός",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός\nLinguistically Admissible\nThe earliest recoverable text calls the unique revealer θεός\nBoth early papyri and the first hands of several majuscules support the noun. Their disagreement over the article leaves that agreement intact."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Constrained. The original title was ‘the only Son’",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός\nLinguistically Constrained\nThe original title was ‘the only Son’\nThe υἱός reading is well attested and numerically widespread. Giving it priority requires explaining the early spread of θεός in both article forms."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test subject to the recorded constraint. The original title was ‘the only Son’",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός\nLinguistically Constrained\nThe original title was ‘the only Son’\nThe υἱός reading is well attested and numerically widespread. Giving it priority requires explaining the early spread of θεός in both article forms."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. A unique filial relationship with the Father",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός\nLinguistically Admissible\nA unique filial relationship with the Father\nThe Father's bosom and the language of sonship in 1:14 license a familial sense under either noun. Uniqueness receives its reference from the relation."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. A unique filial relationship with the Father",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός\nLinguistically Admissible\nA unique filial relationship with the Father\nThe Father's bosom and the language of sonship in 1:14 license a familial sense under either noun. Uniqueness receives its reference from the relation."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Ruled Out. μονογενής itself asserts begetting or creation at a point in time",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός\nLinguistically Ruled Out\nμονογενής itself asserts begetting or creation at a point in time\nThe word is an adjective, distinct from a finite form of γεννάω. Wisdom 7:22 even applies it to the spirit in Wisdom. Supplying an event and dating it would add two pieces of information absent from the word."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Apply exclusion of μονογενής itself asserts begetting or creation at a point in time",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός\nLinguistically Ruled Out\nμονογενής itself asserts begetting or creation at a point in time\nThe word is an adjective, distinct from a finite form of γεννάω. Wisdom 7:22 even applies it to the spirit in Wisdom. Supplying an event and dating it would add two pieces of information absent from the word."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.006",
+    "hingeOrDomain": "Hinge 3, the unique revealer and the textual form of his title",
+    "title": "John 1:18 and the witnesses to θεός and υἱός",
+    "sourceIds": [
+     "SRC.NT.JOHN.1.1-18"
+    ],
+    "language": "Greek",
+    "originalPhrase": "μονογενὴς θεός / ὁ μονογενὴς θεός / ὁ μονογενὴς υἱός",
+    "transliteration": "monogenēs theos / ho monogenēs theos / ho monogenēs huios",
+    "morphologicalAndSyntacticAnalysis": "The opening Θεόν is the accusative object of seeing. The nominative title names the revealer, resumed by ἐκεῖνος with ἐξηγήσατο. The intervening ὁ ὢν εἰς τὸν κόλπον τοῦ πατρός places him in intimate relation to the Father. The adjective μονογενής combines μονο- (μόνος) and -γενής (compare γένος). Usage establishes ‘only’ or ‘unique of its kind’. In Luke 7:12 it describes an only son. Hebrews 11:17 uses it of Isaac, Abraham's unique son in the line of the promise. Kinship is real in such contexts. The adjective carries no tense and supplies no act of temporal creation. For the range of Greek usage, see Pendrick, NTS 41 (1995), 587-600.",
+    "secondTempleAndManuscriptEvidence": "NA28 prints anarthrous μονογενὴς θεός. P66, א* (Sinaiticus), B (Vaticanus) and C* (Ephraemi) support that form. P75, a corrector of Sinaiticus (א¹) and minuscule 33 support ὁ μονογενὴς θεός. A (Alexandrinus), C³ and much of the later Greek tradition have ὁ μονογενὴς υἱός. Article and noun are separate variants. The contracted sacred names ΘΣ and ΥΣ differ by one letter. The familiar Johannine title ‘only Son’ also offers a route to harmonization. Neither consideration independently fixes the direction of change.",
+    "readingVerdicts": [
+     {
+      "readingId": null,
+      "readingLabel": "The earliest recoverable text calls the unique revealer θεός",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Both early papyri and the first hands of several majuscules support the noun. Their disagreement over the article leaves that agreement intact."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "The original title was ‘the only Son’",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "The υἱός reading is well attested and numerically widespread. Giving it priority requires explaining the early spread of θεός in both article forms."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "A unique filial relationship with the Father",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The Father's bosom and the language of sonship in 1:14 license a familial sense under either noun. Uniqueness receives its reference from the relation."
+     },
+     {
+      "readingId": "R.PHIL.CG006.R1",
+      "readingLabel": "μονογενής itself asserts begetting or creation at a point in time",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The word is an adjective, distinct from a finite form of γεννάω. Wisdom 7:22 even applies it to the spirit in Wisdom. Supplying an event and dating it would add two pieces of information absent from the word."
+     }
+    ],
+    "frictionResolutionSummary": "The θεός witnesses strengthen the case for a divine designation. Both textual families retain the revealer's relation to the Father. The witness on personal identity distinguishes a shared nature from the identity of the person who reveals.",
+    "formalWitnessTheorem": "DDF.Reality.GroundAndContingency.personal_identity_does_not_factor_through_nature",
+    "witnessModuleName": "DDF.Reality.GroundAndContingency",
+    "witnessTypeSignature": "∀ {Pole : Type u_1} {Part : Type u_2} [inst : PartialOrder Part] [inst_1 : OrderBot Part] {D : DDF.Reality.GroundAndContingency.OriginDiagram Pole} (U : DDF.Reality.GroundAndContingency.RelationalUnity D Part), Not (Exists fun identify ↦ Eq id (Function.comp identify U.nature))",
+    "witnessAxiomProfile": "propext/Quot"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.JOHN.1.1-18",
+     "kind": "Scripture",
+     "title": "John 1:1-18 (The Word and the flesh)",
+     "sourceDigest": "1520914cbef6067aee39364c13bc3bafb9895a034dc749dc3b9709641a8e57bc",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "John 1:18 prints μονογενὴς θεός. The predicate in John 1:1 and the incarnation clause in John 1:14 occur at separate points in the prologue.",
+       "stability": "The noun and article in John 1:18 vary."
+      },
+      {
+       "editionOrManuscript": "P66",
+       "variantNote": "The papyrus has the God reading without the article before μονογενής in John 1:18.",
+       "stability": "Supports the wording printed in NA28."
+      },
+      {
+       "editionOrManuscript": "P75",
+       "variantNote": "The papyrus reads ὁ μονογενὴς θεός with the article in John 1:18.",
+       "stability": "Agrees on the noun while differing on the article."
+      },
+      {
+       "editionOrManuscript": "Alexandrinus (A)",
+       "variantNote": "The codex reads ὁ μονογενὴς υἱός in John 1:18.",
+       "stability": "An alternative noun explicitly identifies the Son."
+      }
+     ],
+     "blocks": "grc/04-john.tlr|JHN 1:1-18",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.CG006.R1",
+     "sourceId": "SRC.NT.JOHN.1.1-18",
+     "label": "μονογενής itself asserts begetting or creation at a point in time",
+     "originalBasis": "The word is an adjective, distinct from a finite form of γεννάω. Wisdom 7:22 even applies it to the spirit in Wisdom. Supplying an event and dating it would add two pieces of information absent from the word.",
+     "formalParameterTag": "philology.ruled_out.cg006.r1",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T03_NICENE_CHALCEDONIAN",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.NT.JOHN.1.1-18"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "83901aa3f74b65f0303a89b4bb23da9e523a26749d81cd57e0cf4c06458702cd"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. The earliest recoverable text calls the unique revealer θεός",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "83901aa3f74b65f0303a89b4bb23da9e523a26749d81cd57e0cf4c06458702cd"
+  },
+  {
+   "id": "Review2",
+   "description": "Test subject to the recorded constraint. The original title was ‘the only Son’",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "83901aa3f74b65f0303a89b4bb23da9e523a26749d81cd57e0cf4c06458702cd"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. A unique filial relationship with the Father",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "83901aa3f74b65f0303a89b4bb23da9e523a26749d81cd57e0cf4c06458702cd"
+  },
+  {
+   "id": "Review4",
+   "description": "Apply exclusion of μονογενής itself asserts begetting or creation at a point in time",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "83901aa3f74b65f0303a89b4bb23da9e523a26749d81cd57e0cf4c06458702cd"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "83901aa3f74b65f0303a89b4bb23da9e523a26749d81cd57e0cf4c06458702cd"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "83901aa3f74b65f0303a89b4bb23da9e523a26749d81cd57e0cf4c06458702cd"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "83901aa3f74b65f0303a89b4bb23da9e523a26749d81cd57e0cf4c06458702cd"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "83901aa3f74b65f0303a89b4bb23da9e523a26749d81cd57e0cf4c06458702cd"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "83901aa3f74b65f0303a89b4bb23da9e523a26749d81cd57e0cf4c06458702cd"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "83901aa3f74b65f0303a89b4bb23da9e523a26749d81cd57e0cf4c06458702cd"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "83901aa3f74b65f0303a89b4bb23da9e523a26749d81cd57e0cf4c06458702cd"
+  }
+ ]
+}

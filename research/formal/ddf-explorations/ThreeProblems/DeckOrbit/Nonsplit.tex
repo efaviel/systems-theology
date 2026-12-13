@@ -1,0 +1,391 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}[proposition]{Theorem}
+\newcommand{\Alt}{\operatorname{Alt}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\F}{\mathbb F}
+\title{Alternating quotients of binary port gadgets}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+The companion \texttt{BinaryFlow.tex} proves that the
+Guralnick--Liebeck lower bound $t(t-1)$ on faithful permutation
+degree is attained whenever $4\mid t$, $t>20$.
+\texttt{PartialSums.tex} constructs genuine nonsplit binary sign
+cores of size $O(t^2 2^t)$ and uses them for actual all-$k$ directed
+deck collisions. These meet the logarithmic excess coefficient one
+along both odd- and even-characteristic constructions.
+
+Let a finite structure have an invariant set $P$ of $t$ labelled ports.
+Its data consist of unary predicates and directed binary relations. A
+parity gadget has full induced group $\Alt(P)$ on its ports. Write
+$\pi:H\to A_t$ for this restriction map, where $H$ is the full
+automorphism group, and $M=\ker\pi$. A section is a homomorphism
+$s:A_t\to H$ with $\pi s=1$. A faithfully represented nonsplit
+extension supplies candidate symmetries. To make a gadget from that
+action one must additionally rule out odd port maps preserving its
+orbits on ordered pairs.
+
+\section{General bounds}
+
+\begin{proposition}
+For $t>20$, a parity gadget has at least $t(t-1)$ auxiliary vertices.
+If its restriction map is nonsplit, $t>22$, and
+$\gcd(|M|,2t)=1$, it has at least $t(t-1)(t-2)/2$ auxiliary vertices.
+\end{proposition}
+\begin{proof}
+In the nonsplit case $H$ acts faithfully on the auxiliary vertices
+alone. Indeed the kernel $N$ of this action acts faithfully on $P$,
+and $\pi(N)\lhd A_t$. If $N$ were nontrivial, $\pi|_N$ would be an
+isomorphism onto $A_t$. Apply Theorems 1.1 and 2.2 of Guralnick and
+Liebeck to this auxiliary action. In the split case the orbit theorem
+of \texttt{Core/OrbitBarrier.tex} gives an auxiliary orbit of size at
+least $C_t=\binom{t}{\lfloor t/2\rfloor}\ge t(t-1)$ for $t>20$.
+The proof of the orbit theorem checks independently against
+Dixon and Mortimer, Theorem 5.2A. The extra midpoint possibility is the
+orbit of unordered equal bisections. Two bisections divide the labels
+into four cells, one of which contains two labels. One bisection and
+one small support likewise admit a transposition in one half outside
+that support. These transpositions fix the two points simultaneously.
+\end{proof}
+
+Suppose $t$ disjoint tails containing at least $L$ new vertices each
+are attached, and the deck agreement at size $k$ uses $k<(t-1)L$.
+Writing $n$ for total order, the core bound yields
+\[
+ n-k>t^2+\frac{k}{t-1}>t^2+\frac{k}{t}
+       \ge \frac{3}{2^{2/3}}k^{2/3}.
+\]
+The last inequality minimizes $x^2+k/x$ over $x>0$. Bounded $t$
+gives linear excess, so the same constant is a lower limit for
+unrestricted sequences of this particular type of certificate.
+Coprimality gives excess $\Omega(k^{3/4})$ by the same argument.
+
+\begin{proposition}
+For a nonsplit central kernel and $t\ge 10$, one auxiliary orbit under
+a subgroup $2.A_t$ has at least $2C_t$ points. For $t\ge28$ the lower
+bound for the size of this orbit improves to
+\[
+ \mu(2.A_t)=
+ \begin{cases}
+ t!/\lfloor t/2\rfloor! & 4\mid\lfloor t/2\rfloor,\\
+ 2t!/\lfloor t/2\rfloor! & 4\nmid\lfloor t/2\rfloor.
+ \end{cases}
+\]
+Here $\mu$ denotes minimum faithful permutation degree.
+\end{proposition}
+\begin{proof}
+Let $D=[H,H]$. Since $A_t$ is perfect, $\pi(D)=A_t$, and $H=DM$.
+Centrality of $M$ gives $D=[D,D]$. The universal central extension of
+$A_t$ is its Schur double cover in the given range. Its universal map
+onto $D$ is surjective, since its image times the central kernel is
+$D$ and $D$ is perfect. A trivial stem kernel would give a section.
+Thus $D\cong 2.A_t$. Write $z$ for its central involution and choose
+an orbit moved by $z$. It is auxiliary. Its stabilizer $U$ misses $z$,
+and is core-free in $D$ since every nontrivial normal subgroup of $D$
+contains $z$.
+
+Both lifts of a double transposition square to $z$. This follows
+directly by multiplying lifts of disjoint adjacent transpositions in
+the Schur presentation and using their commutator $z$. Therefore
+$\pi(U)$ contains no double transposition. All subgroups of $A_t$
+of index $<C_t$ in Dixon and Mortimer's Theorem 5.2A contain a
+double transposition, including the midpoint stabilizer. Hence
+$[D:U]=2[A_t:\pi(U)]\ge 2C_t$. The exact faithful-degree formula is
+Chamberlain's Theorem 3.1.17 and the table immediately preceding it.
+\end{proof}
+
+For those central kernels the same tail certificate satisfies
+\[
+ \liminf_{k\to\infty}
+ \frac{(n-k)\log k}{k\log\log k}\ge\frac12.
+\]
+Indeed, along a subsequence with bounded displayed ratio $n/k\to1$.
+The central-orbit bound and Stirling's formula give
+$(1/2+o(1))t\log t\le\log k+o(1)$ when $t$ grows. Thus
+$t\le(2+o(1))\log k/\log\log k$, and $n-k>k/(t-1)$ finishes.
+Bounded $t$ gives divergent ratio.
+
+\begin{proposition}
+For $t\ge6$, the component containing all ports of a parity gadget
+has maximum degree at least $t-1$ in its Gaifman graph.
+\end{proposition}
+\begin{proof}
+Join two distinct vertices if a binary relation contains them in
+either order. The partition of $P$ by connected components is
+$A_t$-invariant. Primitivity gives one part or $t$ singleton parts.
+In the latter case the $t$ port components are pairwise isomorphic as
+structures with distinguished port, by transitivity. Arbitrary
+permutations of the components extend through fixed choices of
+isomorphisms, giving the full symmetric action. Thus all ports share
+a component $C$. Restrict $H$ to its action on $C$. The stabilizer
+of a port $v$ still surjects onto the simple group $A_{t-1}$.
+
+Write $d$ for the maximum degree of $C$. The pointwise stabilizers
+of the successive balls around $v$ form a normal series in the
+port stabilizer. Each quotient embeds in a product of copies of
+$S_d$, by the induced actions on neighbors of the current boundary
+points. Their kernels fix the next ball. Since $C$ is finite and
+connected, the last kernel is trivial. In the images of this series
+under the epimorphism onto $A_{t-1}$ one quotient maps onto
+$A_{t-1}$. If a subgroup of a direct product of copies of $S_d$
+surjects onto a simple group, filter that subgroup by kernels of
+successive coordinate projections. One factor, a subgroup of $S_d$,
+surjects onto the same simple group. Hence $(t-1)!/2\le d!$ and
+$d\ge t-1$.
+\end{proof}
+
+\section{A quadratic nonsplit action whose exact arity can be computed}
+
+Fix an odd prime $p\mid t$ and $t\ge 7$. Let $V$ be the additive
+group of antisymmetric edge assignments $v_{ij}=-v_{ji}$ on the
+ordered edges of the complete graph $K_t$, over $\F_p$. Define the
+divergence by $(\partial v)_i=\sum_{j\ne i}v_{ij}$. Its image consists
+of the vectors of coordinate sum zero, as routing such a demand along a
+spanning tree shows. Put $\eta=e_1$ and define
+\[
+ H=\{(v,\sigma)\in V\rtimes A_t:\ \partial v=\eta-\sigma\eta\}.
+\]
+Here $(\sigma v)_{ij}=v_{\sigma^{-1}i,\sigma^{-1}j}$. Projection onto
+$A_t$ is surjective and its kernel is the cycle space $\ker\partial$.
+Add to the natural ports the symbols $[i,j,b]$, subject to
+$[j,i,-b]=[i,j,b]$, with $i\ne j$ and $b\in\F_p$. The faithful action is
+\[
+ (v,\sigma)[i,j,b]=[\sigma i,\sigma j,b+v_{\sigma i,\sigma j}].
+\]
+The auxiliary orbit has $p\binom t2$ points. This gives an elementary
+signed-edge construction in the module setting of Guralnick and
+Liebeck's odd-prime examples.
+
+\begin{proposition}
+The extension just defined is nonsplit.
+\end{proposition}
+\begin{proof}
+A section would give a cocycle $s_{\sigma\tau}=s_\sigma+\sigma s_\tau$
+in $V$ with $\partial s_\sigma=\eta-\sigma\eta$. We show directly that
+it must have the form $s_\sigma=v-\sigma v$. Interpretation as affine
+maps of the edge fibres gives a short proof. The stabilizer of a base
+edge $e$ in $A_t$ is $S_{t-2}$, with its sign acting on orientations.
+Its $A_{t-2}$ subgroup acts on the base fibre by translations, hence
+trivially by perfectness. A reversal acts as $b\mapsto-b+c$ and fixes
+$c/2$. This point is fixed by the entire edge stabilizer. Transport
+the point to every edge by the assumed section. This gives an
+invariant choice of one value on each oriented edge, a vector $v$
+with $s_\sigma=v-\sigma v$. Taking divergences now makes
+$\eta-\partial v$ fixed by $A_t$, hence constant. Its coordinate sum
+is $1$, whereas any constant vector has sum zero because $p\mid t$.
+\end{proof}
+
+Call the least arity that can express port parity on this domain the
+smallest $r$ for which a structure on the same vertices, with
+$H$-invariant relations of arity at most $r$, induces exactly $A_t$
+on the ports. Port roles and edge incidence may be named.
+
+\begin{theorem}
+The least arity expressing port parity in this model is
+\[
+ r_0=\left\lceil\frac{2(t-1)}3\right\rceil.
+\]
+For every $r<r_0$, the $H$-orbits on ordered $r$-tuples are precisely
+those of the full affine relabelling group $V\rtimes S_t$.
+\end{theorem}
+\begin{proof}
+Prescribing values on fewer than $t-1$ edges leaves a connected
+complement in $K_t$. Consequently any such prescription extends to an
+edge assignment with any specified divergence of sum zero, by routing
+the remaining demand along a spanning tree in the complement.
+
+Consider a tuple of length $r<r_0$ and its image under $(u,\rho)$ in
+$V\rtimes S_t$. To obtain the same image with $H$, it suffices to
+find an even label permutation giving the same images of all support
+incidences and a consistent requested shift on each used target edge.
+For even $\rho$ use $\rho$ itself. For odd $\rho$, mark every selected
+port on the source labels and draw the support edge of every selected
+auxiliary point. A transposition of two unused labels fixes the tuple's
+support incidences pointwise. Another possible correction flips an
+isolated selected edge with no marked endpoint that occurs just once.
+One freely adjustable translation sends its single selected source
+point to its required target, regardless of which orientation is used.
+
+If neither correction exists, at least $t-1$ labels are occupied. A
+component on $c\ge3$ occupied labels uses at least $c-1\ge 2c/3$
+slots. A two-label component uses at least two since its sole edge is
+marked at some endpoint or selected more than once. A singleton uses a
+port slot. Summing gives $r\ge 2(t-1)/3$, a contradiction. Thus use
+$\sigma=\rho\tau$ for one of the correcting transpositions. On every
+unflipped selected edge all requested shifts are those of $(u,\rho)$.
+The corrections on unused labels and singly used edges preserve
+consistency. Complete these at most $r<t-1$ edge assignments to a
+vector $v$ of divergence $\eta-\sigma\eta$. Then $(v,\sigma)\in H$
+realizes the required tuple image.
+
+For the converse, take $\lfloor t/3\rfloor$ disjoint triples of
+labels. In each select one zero-valued point on each of two adjacent
+edges, in a fixed tuple order. If $t\equiv2\bmod3$, append one of
+the two leftover ports. This tuple has length $r_0$. A label map
+preserving its ordered support incidences fixes each participating
+triple pointwise and leaves at most one other label free, so is the
+identity. Name the port predicate, edge-to-port incidence, and the
+single relation consisting of the $H$-orbit of this tuple. Every
+automorphism sends the distinguished tuple to its image under a
+member of $H$. Its port permutation is therefore that member's even
+permutation. Each member of $H$ is an automorphism.
+\end{proof}
+
+In particular, taking vertices from a union of $H$-orbits on ordered
+$q$-tuples still cannot encode parity by binary relations if $2q<r_0$.
+Every element of $V\rtimes S_t$ preserves each of these vertex orbits
+and each pair orbit, by concatenating two tuples. The same holds after
+quotienting by an $H$-invariant equivalence relation, since it too is
+determined by orbits on concatenated tuples. This applies with copies
+tagged by fixed roles and with the original ports retained.
+
+\section{Quadratic coset actions in odd and even characteristic}
+
+For $t\ge10$, the explicit odd-prime action above is equivalent to
+the coset construction of Guralnick and Liebeck, Theorem 1.2(i).
+Here are the module identifications. Their ambient induced module is
+$V$, the module of oriented edges. Their kernel module is precisely
+$\ker\partial$. Indeed $V$ has simple constituents $D,\F_p,L,L$
+in their notation, and $\operatorname{im}\partial$ is the standard
+augmentation module $W_0$ with constituents $\F_p,L$. Their
+Lemma 3.2(i) makes the submodule with constituents $D,L$ unique.
+Their proof of Lemma 3.2 gives
+$H^2(A_t,M)\cong H^1(A_t,W_0)$. The right side has dimension one.
+Indeed in the augmentation sequence $0\to W_0\to\F_p^t\to\F_p\to0$,
+the sum map on invariants vanishes and
+$H^1(A_t,\F_p^t)=H^1(A_{t-1},\F_p)=0$ by Shapiro's lemma and
+perfectness. All nonzero extension classes are consequently
+equivalent up to scaling $M$. Evaluation of a circulation at a base
+edge is nonzero (use an oriented triangle) and transforms by the
+sign of its setwise stabilizer $Y$. The sign factor occurs only
+once in $M|_Y$ by their proof of Lemma 3.2(ii)(b). This forces its
+kernel to be their hyperplane $M_0$. The coset stabilizer is a
+complement modulo $M_0$ in the local affine group over $Y$. All
+such complements are conjugate because $H^1(Y,\F_p^{\rm sign})=0$,
+as also follows from the fixed-point proof above. Thus the arity
+calculation applies to their coset actions.
+
+For the even-characteristic construction, restrict to $t\equiv3
+\pmod4$ and $t\ge11$. Put $E=\binom{[t]}2$. The action in
+Guralnick and Liebeck, Corollary 4.3, has two points above each
+\emph{ordered} pair of distinct ports. Hence over an unordered edge
+$e$ it has four points, two in each orientation. Its elementary
+abelian kernel $M$ acts by a common flip on both orientations,
+controlled by one binary coordinate $\lambda_e$. Their Section 4
+identifies $M$ with the binary code
+\[
+  M=\{\mathbf1_E,\delta(1),\ldots,\delta(t)\}^{\perp}
+       \subseteq\F_2^E,
+\]
+where $\delta(i)$ is the edge set of a one-vertex cut. In fact their
+hyperplane functional is pairing with
+$u_e=\mathbf1_E+\delta(i)+\delta(j)+e_{ij}$ for $e=\{i,j\}$, giving
+on $M$ the functional $\lambda_e(v)=v_e$.
+
+\begin{proposition}
+On these $2t(t-1)$ auxiliary points together with the natural ports,
+the least arity of an invariant structure whose port action is
+exactly $A_t$ equals $\lceil(t-1)/2\rceil$.
+\end{proposition}
+\begin{proof}
+The dual code consists of cuts and their complements. A nonempty cut
+has size at least $t-1$. Any complementary cut has size at least
+$\binom t2-\lfloor t^2/4\rfloor\ge t-1$. Thus $M$ projects onto the
+individual flip coordinates of any collection of fewer than $t-1$
+unordered edges.
+
+For each odd port map $\rho$, define a permutation $F$ of the full
+domain as follows. On ports use $\rho$. For each unordered pair $e$,
+choose an even permutation agreeing with $\rho$ on its two labels,
+lift it to $H$, and apply that lift on the entire four-point fibre.
+This defines a bijection. When two lifts agree on the endpoints of
+$e$, their actions on the four points over $e$ differ by at most a
+common flip. To see this, the group above the pointwise stabilizer
+$A_{t-2}$ acts through $C_2\times C_2$ on the two orientations.
+Modulo the common flip, this action factors through the perfect group
+$A_{t-2}$, so its image is trivial.
+
+Consider any tuple of length $r<\lceil(t-1)/2\rceil$. It uses at
+most $2r\le t-2$ labels. An even permutation $\sigma$ agrees with
+$\rho$ on all these labels by exchanging two unused ones. For a lift
+of $\sigma$, its discrepancy from $F$ on each selected fibre is one
+common flip. Prescribe the corresponding flips on these at most $r$
+target fibres and use the dual-code calculation to realize them by
+one element of $M$. Hence $F$ preserves every $H$-orbit on such
+tuples. Conversely, select one fibre point above each of
+$(t-1)/2$ disjoint ordered pairs. Once each fibre point names its
+first and second port by binary relations, this tuple determines all
+but one of the ports, hence the whole port permutation. Naming its
+$H$-orbit therefore cuts the induced group to $A_t$.
+\end{proof}
+
+\section{Scope and sources}
+Jaffke, de Oliveira Oliveira and Tiwary describe polynomial graph
+embeddings of the natural alternating action as open in 2020, and give
+lower bounds subject to restrictions on the host. A 2021 Oberwolfach
+report, on its printed page 2081, states a superpolynomial lower bound
+for the version with extra vertices, without giving its proof there.
+The authors' later journal paper on perfect refiners gives a general
+construction with extra vertices. Babai separately conjectures an
+exponential bound for arbitrary alternating quotients of full graph
+automorphism groups. The Guralnick--Liebeck permutation actions and
+the example here give no polynomial binary gadget. The general
+nonsplit noncentral binary case and the unrestricted all-$k$ deck
+minimum remain unresolved here. The companion \texttt{SimpleFibres.tex}
+establishes the full $C_t$ lower bound for all natural port kernels
+with prime-sized orbits, and for the larger quasiprimitive class
+specified there. \texttt{OddCharacters.tex} proves the full bound for
+arbitrary odd-order abelian kernels. \texttt{CyclicPrimary.tex}
+also permits an even part whose induced group on each kernel orbit
+is cyclic. The shorter \texttt{OddPairs.tex} gives an independent
+square-root bound by working directly on ordered pairs.
+\texttt{TwoBitRealization.tex} realizes every elementary abelian
+two-extension with local kernel orbits of size at most four using
+factorially many base points. Its four-port nonsplit example is
+checked by full automorphism enumeration in \texttt{CheckTwoBit.py}.
+
+One can reduce a general search to nilpotent kernels. In any
+surjection $H\to A_t$, choose $H_0\le H$ minimal among subgroups
+still surjecting, and put $K_0=H_0\cap K$. Each maximal subgroup
+of $H_0$ must contain $K_0$, since a maximal subgroup missing $K_0$
+would multiply with $K_0$ to give $H_0$ and would itself surject. Thus $K_0$ lies in
+the finite Frattini subgroup and is nilpotent. Every relation of the
+original gadget is $H_0$-invariant, so an odd permutation preserving
+all its pair orbits would already be an automorphism. This reduction
+also appears in the proof of Guralnick and Liebeck, Theorem 2.1.
+
+\begin{thebibliography}{9}
+\bibitem{DM} J. D. Dixon and B. Mortimer, \emph{Permutation Groups},
+Theorem 5.2A. \href{https://doi.org/10.1007/978-1-4612-0731-3}{Springer}.
+\bibitem{GL} R. M. Guralnick and M. W. Liebeck, \emph{Permutation
+representations of nonsplit extensions involving alternating groups},
+Theorems 1.1, 1.2 and 2.2. \href{https://arxiv.org/pdf/1710.10838}{Paper}.
+\bibitem{Schur} M. Fayers and L. Morotti, \emph{Representations of
+symmetric and alternating groups and their double covers that remain
+irreducible modulo every prime}, Section 4.1.
+\href{https://doi.org/10.1007/s00209-024-03646-x}{Paper}.
+\bibitem{Chamberlain} R. Chamberlain, \emph{Permutation representations
+of group quotients and of quasisimple groups}, Warwick PhD thesis
+(2020), Theorem 3.1.17 and Chapter 3 tables.
+\href{https://wrap.warwick.ac.uk/id/eprint/149881/}{Thesis}.
+\bibitem{JOT} L. Jaffke, M. de Oliveira Oliveira and H. R. Tiwary,
+\emph{Compressing permutation groups into grammars and polytopes},
+MFCS (2020), page 3 and Problem 23.
+\href{https://doi.org/10.4230/LIPIcs.MFCS.2020.50}{Paper}.
+\bibitem{MFO} C. Jefferson, R. Waldecker and M. S. Chang, question in
+\emph{Computational Group Theory}, Oberwolfach Report 38/2021,
+printed pages 2080--2081.
+\href{https://doi.org/10.4171/OWR/2021/38}{Report}.
+\bibitem{JWW} C. Jefferson, R. Waldecker and W. A. Wilson,
+\emph{Perfect refiners for permutation group backtracking algorithms},
+Section 6. \href{https://doi.org/10.1016/j.jsc.2022.04.007}{Paper}.
+\bibitem{Babai} L. Babai, \emph{Asymmetric coloring of locally finite
+graphs}, Conjecture 16.2. \href{https://arxiv.org/pdf/2110.08492}{Paper}.
+\end{thebibliography}
+\end{document}

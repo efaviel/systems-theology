@@ -1,0 +1,710 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.026",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.026",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "b285f6c5cb10292cbe6f73a9d63b09f7b238b7bea0741bd688940f418e91d5d4"
+    },
+    "text": "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם",
+    "status": "extant",
+    "editionRef": "PHIL.SC.026 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.026",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "6c6a53a0eb12c62dd4c6f875e3a4b958fffceb623aa81c67127cfca859395b2e"
+    },
+    "text": "In 1 Kings 21, Old Greek (3 Reigns 20:1-24) transposes MT chapters 20 and 21, placing Naboth's vineyard before the Aramean wars while preserving the letters, rigged trial, euphemistic blasphemy charge, and Elijah's indictment verbatim. For Psalm 94, Qumran scroll 4QPsᵇ (4Q84) attests portions of Psalm 94 aligning with MT, and LXX Ps 93:20 translates יֹצֵר עָמָל עֲלֵי־חֹק directly as ὁ πλάσσων κόπον ἐπὶ προστάγματι (‘framing trouble upon an ordinance’). For Obadiah 1:10-15, MT and LXX (Codices Sinaiticus, Vaticanus, and Alexandrinus) agree closely, rendering עֲמָדְךָ מִנֶּגֶד as ἀντιστῆναί σε ἐξ ἐναντίας (‘when you stood opposite’) and v. 15b as ὃν τρόπον ἐποίησας, οὕτως ἔσται σοι.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.026 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "1KI 21:1",
+     "startToken": "110210010011",
+     "endToken": "110210010011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE2.1KGS.21.1-24, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "PSA 94:1",
+     "startToken": "190940010011",
+     "endToken": "190940010011",
+     "sourceHash": "453a4f8bc8f39847fcd9d5bccfb8aca6441271a29f43c05e5b46f11c2891961f"
+    },
+    "text": "אֵל",
+    "status": "extant",
+    "editionRef": "SRC.SE3.PS.94.1-23, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "OBA 1:10",
+     "startToken": "310010100011",
+     "endToken": "310010100011",
+     "sourceHash": "8161c0c652346ef556f55e4ca8e8581a7984cfeb1c211944d105222165ee078b"
+    },
+    "text": "מִן",
+    "status": "extant",
+    "editionRef": "SRC.CC.OBAD.1.10-15, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.LENINGRADENSIS",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "28b3e7d8ab13a4d389bba70810aaa5af48656ba904554cb1deb8353d02d2965b"
+    },
+    "text": "Leningrad Codex, the pointed opening of Genesis",
+    "status": "extant",
+    "editionRef": "SRC.HISX.LENINGRADENSIS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.026",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "0cfce3efeed415f82ffda47d0fb0fabd33b6d72b88274eab3425f2ec012311c7"
+    },
+    "text": "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם\nLinguistically Admissible\nAncestral land law limits the king, and Naboth's rigged trial is indicted as murder\nDirectly sustained by נַחֲלַת אֲבֹתַי (21:3), the orchestrated two-witness trial (vv. 8-13), and Elijah's explicit murder-and-seizure indictment הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ (21:19), preserved across MT and LXX.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.026 verdict 1, R.SE2.1KGS.21.1-24.WEAPONIZED_LAW_AS_STATE_MURDER, SRC.SE2.1KGS.21.1-24"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.026",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "62838416cd7d91435795d7ece01a1b7ea38b2fa239c2c3643d7a88ed0dc15661"
+    },
+    "text": "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם\nLinguistically Admissible\nA throne that creates wrongdoing by enacted statute cannot stand in alliance with God\nDirectly follows the rhetorical rejection הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק (94:20) in context of v. 6's murder of widow, alien, and orphan, corroborated by 4QPsᵇ and LXX Ps 93:20.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.026 verdict 2, R.SE3.PS.94.CRITIQUE_OF_LEGALIZED_OPPRESSION, SRC.SE3.PS.94.1-23"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.026",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "7122961a7d78ccb929edbeb8ec7e03c6802335234a3a069f8a8290a1c0d06a79"
+    },
+    "text": "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם\nLinguistically Admissible\nStanding aloof and profiting during a neighbor's disaster counts Edom as one of the attackers\nDirectly sustained by בְּיוֹם עֲמָדְךָ מִנֶּגֶד paired with גַּם־אַתָּה כְּאַחַד מֵהֶם (v. 11), the specific acts of vv. 12-14, and the proportional verdict of v. 15.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.026 verdict 3, R.CC.OBAD1.BYSTANDER_COMPLICITY_ETHIC, SRC.CC.OBAD.1.10-15"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.026",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "385d4271c5a9622037a9ced5dc8ab7fae1541e0378f8e54501de6ef08f7c410d"
+    },
+    "text": "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם\nLinguistically Constrained\nRestricting Obadiah 1:10-15 solely to a localized post-586 BCE Judean-Edomite polemic without broader ethical reach\nVerse 10 addresses Edom specifically as brother Jacob's kin after Jerusalem's sack, yet v. 15a immediately sets the measure inside כִּי־קָרוֹב יוֹם־יְהוָה עַל־כָּל־הַגּוֹיִם (‘for the day of YHWH is near upon all the nations’).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.026 verdict 4, PHIL.SC.026.local.4, SRC.SE2.1KGS.21.1-24, SRC.SE3.PS.94.1-23, SRC.CC.OBAD.1.10-15, SRC.HISX.LENINGRADENSIS"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם",
+      "senseId": "R.SE2.1KGS.21.1-24.WEAPONIZED_LAW_AS_STATE_MURDER"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by נַחֲלַת אֲבֹתַי (21:3), the orchestrated two-witness trial (vv. 8-13), and Elijah's explicit murder-and-seizure indictment הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ (21:19), preserved across MT and LXX.",
+    "citation": "PHIL.SC.026 verdict 1, R.SE2.1KGS.21.1-24.WEAPONIZED_LAW_AS_STATE_MURDER, SRC.SE2.1KGS.21.1-24",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם",
+      "senseId": "R.SE3.PS.94.CRITIQUE_OF_LEGALIZED_OPPRESSION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly follows the rhetorical rejection הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק (94:20) in context of v. 6's murder of widow, alien, and orphan, corroborated by 4QPsᵇ and LXX Ps 93:20.",
+    "citation": "PHIL.SC.026 verdict 2, R.SE3.PS.94.CRITIQUE_OF_LEGALIZED_OPPRESSION, SRC.SE3.PS.94.1-23",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם",
+      "senseId": "R.CC.OBAD1.BYSTANDER_COMPLICITY_ETHIC"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by בְּיוֹם עֲמָדְךָ מִנֶּגֶד paired with גַּם־אַתָּה כְּאַחַד מֵהֶם (v. 11), the specific acts of vv. 12-14, and the proportional verdict of v. 15.",
+    "citation": "PHIL.SC.026 verdict 3, R.CC.OBAD1.BYSTANDER_COMPLICITY_ETHIC, SRC.CC.OBAD.1.10-15",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Verse 10 addresses Edom specifically as brother Jacob's kin after Jerusalem's sack, yet v. 15a immediately sets the measure inside כִּי־קָרוֹב יוֹם־יְהוָה עַל־כָּל־הַגּוֹיִם (‘for the day of YHWH is near upon all the nations’).",
+    "citation": "PHIL.SC.026 verdict 4, PHIL.SC.026.local.4, SRC.SE2.1KGS.21.1-24, SRC.SE3.PS.94.1-23, SRC.CC.OBAD.1.10-15, SRC.HISX.LENINGRADENSIS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם",
+      "senseId": "PHIL.SC.026.local.4"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Verse 10 addresses Edom specifically as brother Jacob's kin after Jerusalem's sack, yet v. 15a immediately sets the measure inside כִּי־קָרוֹב יוֹם־יְהוָה עַל־כָּל־הַגּוֹיִם (‘for the day of YHWH is near upon all the nations’).",
+    "citation": "PHIL.SC.026 verdict 4, PHIL.SC.026.local.4, SRC.SE2.1KGS.21.1-24, SRC.SE3.PS.94.1-23, SRC.CC.OBAD.1.10-15, SRC.HISX.LENINGRADENSIS",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "In 1 Kings 21, Old Greek (3 Reigns 20:1-24) transposes MT chapters 20 and 21, placing Naboth's vineyard before the Aramean wars while preserving the letters, rigged trial, euphemistic blasphemy charge, and Elijah's indictment verbatim. For Psalm 94, Qumran scroll 4QPsᵇ (4Q84) attests portions of Psalm 94 aligning with MT, and LXX Ps 93:20 translates יֹצֵר עָמָל עֲלֵי־חֹק directly as ὁ πλάσσων κόπον ἐπὶ προστάγματι (‘framing trouble upon an ordinance’). For Obadiah 1:10-15, MT and LXX (Codices Sinaiticus, Vaticanus, and Alexandrinus) agree closely, rendering עֲמָדְךָ מִנֶּגֶד as ἀντιστῆναί σε ἐξ ἐναντίας (‘when you stood opposite’) and v. 15b as ὃν τρόπον ἐποίησας, οὕτως ἔσται σοι."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "אֵל"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "מִן"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Leningrad Codex, the pointed opening of Genesis"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Ancestral land law limits the king, and Naboth's rigged trial is indicted as murder",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם\nLinguistically Admissible\nAncestral land law limits the king, and Naboth's rigged trial is indicted as murder\nDirectly sustained by נַחֲלַת אֲבֹתַי (21:3), the orchestrated two-witness trial (vv. 8-13), and Elijah's explicit murder-and-seizure indictment הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ (21:19), preserved across MT and LXX."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Ancestral land law limits the king, and Naboth's rigged trial is indicted as murder",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם\nLinguistically Admissible\nAncestral land law limits the king, and Naboth's rigged trial is indicted as murder\nDirectly sustained by נַחֲלַת אֲבֹתַי (21:3), the orchestrated two-witness trial (vv. 8-13), and Elijah's explicit murder-and-seizure indictment הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ (21:19), preserved across MT and LXX."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. A throne that creates wrongdoing by enacted statute cannot stand in alliance with God",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם\nLinguistically Admissible\nA throne that creates wrongdoing by enacted statute cannot stand in alliance with God\nDirectly follows the rhetorical rejection הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק (94:20) in context of v. 6's murder of widow, alien, and orphan, corroborated by 4QPsᵇ and LXX Ps 93:20."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. A throne that creates wrongdoing by enacted statute cannot stand in alliance with God",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם\nLinguistically Admissible\nA throne that creates wrongdoing by enacted statute cannot stand in alliance with God\nDirectly follows the rhetorical rejection הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק (94:20) in context of v. 6's murder of widow, alien, and orphan, corroborated by 4QPsᵇ and LXX Ps 93:20."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Standing aloof and profiting during a neighbor's disaster counts Edom as one of the attackers",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם\nLinguistically Admissible\nStanding aloof and profiting during a neighbor's disaster counts Edom as one of the attackers\nDirectly sustained by בְּיוֹם עֲמָדְךָ מִנֶּגֶד paired with גַּם־אַתָּה כְּאַחַד מֵהֶם (v. 11), the specific acts of vv. 12-14, and the proportional verdict of v. 15."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Standing aloof and profiting during a neighbor's disaster counts Edom as one of the attackers",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם\nLinguistically Admissible\nStanding aloof and profiting during a neighbor's disaster counts Edom as one of the attackers\nDirectly sustained by בְּיוֹם עֲמָדְךָ מִנֶּגֶד paired with גַּם־אַתָּה כְּאַחַד מֵהֶם (v. 11), the specific acts of vv. 12-14, and the proportional verdict of v. 15."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. Restricting Obadiah 1:10-15 solely to a localized post-586 BCE Judean-Edomite polemic without broader ethical reach",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם\nLinguistically Constrained\nRestricting Obadiah 1:10-15 solely to a localized post-586 BCE Judean-Edomite polemic without broader ethical reach\nVerse 10 addresses Edom specifically as brother Jacob's kin after Jerusalem's sack, yet v. 15a immediately sets the measure inside כִּי־קָרוֹב יוֹם־יְהוָה עַל־כָּל־הַגּוֹיִם (‘for the day of YHWH is near upon all the nations’)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. Restricting Obadiah 1:10-15 solely to a localized post-586 BCE Judean-Edomite polemic without broader ethical reach",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם\nLinguistically Constrained\nRestricting Obadiah 1:10-15 solely to a localized post-586 BCE Judean-Edomite polemic without broader ethical reach\nVerse 10 addresses Edom specifically as brother Jacob's kin after Jerusalem's sack, yet v. 15a immediately sets the measure inside כִּי־קָרוֹב יוֹם־יְהוָה עַל־כָּל־הַגּוֹיִם (‘for the day of YHWH is near upon all the nations’)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.026",
+    "hingeOrDomain": "Weaponized legalism, corrupt enacted statutes, and bystander complicity in violence",
+    "title": "1 Kings 21:1-24, Psalm 94:1-23, and Obadiah 1:10-15: Naboth's rigged trial, ʿāmāl ʿălê-ḥōq, and standing aloof (ʿāmad minneged)",
+    "sourceIds": [
+     "SRC.SE2.1KGS.21.1-24",
+     "SRC.SE3.PS.94.1-23",
+     "SRC.CC.OBAD.1.10-15",
+     "SRC.HISX.LENINGRADENSIS"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ … הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ / הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק / בְּיוֹם עֲמָדְךָ מִנֶּגֶד … גַּם־אַתָּה כְּאַחַד מֵהֶם",
+    "transliteration": "ḥālīlāh llī mēYHWH mittittī ʾet-naḥălat ʾăbōtay lāk … hărāṣaḥtā wəgam-yārāštā / hayəḥobrəkā kissēʾ hawwôt yōṣēr ʿāmāl ʿălê-ḥōq / bəyôm ʿămādəkā minneged … gam-ʾattâ kəʾaḥad mēhem",
+    "morphologicalAndSyntacticAnalysis": "Three Hebrew texts expose how formal legal trappings and passive complicity mask violent expropriation. In 1 Kgs 21:3 Naboth grounds his refusal to sell to King Ahab in ancestral land tenure (נַחֲלַת אֲבֹתַי, cf. Lev 25:23). Jezebel uses royal seals, a fast, local elders, and two suborned witnesses accusing Naboth with euphemistic Piel בֵּרַךְ (‘blessed’, i.e. cursed, God and king, vv. 10, 13) to satisfy formal two-witness stoning procedure; Elijah then pierces the procedural sham with the blunt interrogative Qal perfects הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ (‘have you murdered and also seized possession?’, v. 19). In Ps 94:1-23, invoking אֵל־נְקָמוֹת (‘God of judicial redress’) and שֹׁפֵט הָאָרֶץ (‘Judge of the earth’) against rulers who slay widow, alien, and orphan (v. 6), v. 20 poses the rhetorical question הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק (‘can a throne of ruin be allied with you, one that fashions mischief by means of a statute?’), severing enacted ḥōq from divine legitimacy whenever statutes weaponize harm. In Obad 1:10-15 causal מֵחֲמַס אָחִיךָ יַעֲקֹב introduces Qal infinitive construct plus compound preposition בְּיוֹם עֲמָדְךָ מִנֶּגֶד (‘on the day of your standing aloof/opposite’, v. 11), immediately equating passive aloofness and opportunistic looting or fugitive betrayal (eight negated jussives, vv. 12-14) with perpetrator status: גַּם־אַתָּה כְּאַחַד מֵהֶם (‘you also were like one of them’), under proportional recompense כַּאֲשֶׁר עָשִׂיתָ יֵעָשֶׂה לָּךְ (v. 15).",
+    "secondTempleAndManuscriptEvidence": "In 1 Kings 21, Old Greek (3 Reigns 20:1-24) transposes MT chapters 20 and 21, placing Naboth's vineyard before the Aramean wars while preserving the letters, rigged trial, euphemistic blasphemy charge, and Elijah's indictment verbatim. For Psalm 94, Qumran scroll 4QPsᵇ (4Q84) attests portions of Psalm 94 aligning with MT, and LXX Ps 93:20 translates יֹצֵר עָמָל עֲלֵי־חֹק directly as ὁ πλάσσων κόπον ἐπὶ προστάγματι (‘framing trouble upon an ordinance’). For Obadiah 1:10-15, MT and LXX (Codices Sinaiticus, Vaticanus, and Alexandrinus) agree closely, rendering עֲמָדְךָ מִנֶּגֶד as ἀντιστῆναί σε ἐξ ἐναντίας (‘when you stood opposite’) and v. 15b as ὃν τρόπον ἐποίησας, οὕτως ἔσται σοι.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SE2.1KGS.21.1-24.WEAPONIZED_LAW_AS_STATE_MURDER",
+      "readingLabel": "Ancestral land law limits the king, and Naboth's rigged trial is indicted as murder",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by נַחֲלַת אֲבֹתַי (21:3), the orchestrated two-witness trial (vv. 8-13), and Elijah's explicit murder-and-seizure indictment הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ (21:19), preserved across MT and LXX."
+     },
+     {
+      "readingId": "R.SE3.PS.94.CRITIQUE_OF_LEGALIZED_OPPRESSION",
+      "readingLabel": "A throne that creates wrongdoing by enacted statute cannot stand in alliance with God",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly follows the rhetorical rejection הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק (94:20) in context of v. 6's murder of widow, alien, and orphan, corroborated by 4QPsᵇ and LXX Ps 93:20."
+     },
+     {
+      "readingId": "R.CC.OBAD1.BYSTANDER_COMPLICITY_ETHIC",
+      "readingLabel": "Standing aloof and profiting during a neighbor's disaster counts Edom as one of the attackers",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by בְּיוֹם עֲמָדְךָ מִנֶּגֶד paired with גַּם־אַתָּה כְּאַחַד מֵהֶם (v. 11), the specific acts of vv. 12-14, and the proportional verdict of v. 15."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Restricting Obadiah 1:10-15 solely to a localized post-586 BCE Judean-Edomite polemic without broader ethical reach",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Verse 10 addresses Edom specifically as brother Jacob's kin after Jerusalem's sack, yet v. 15a immediately sets the measure inside כִּי־קָרוֹב יוֹם־יְהוָה עַל־כָּל־הַגּוֹיִם (‘for the day of YHWH is near upon all the nations’)."
+     }
+    ],
+    "frictionResolutionSummary": "1 Kings 21, Psalm 94, and Obadiah 1 strip moral cover from rigged courts, oppressive statutes, and opportunistic bystander aloofness alike. In the formal structural-capture theorem, an institutional charter breaks capture if and only if all four safeguards hold jointly: preserved primary records, retaliation-protected filing, non-suppressible review, and civil dispatch.",
+    "formalWitnessTheorem": "DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.breaksCapture_iff_four_safeguards",
+    "witnessModuleName": "DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture",
+    "witnessTypeSignature": "∀ (p : DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.Charter), Iff p.BreaksCapture p.FourSafeguards",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.SE2.1KGS.21.1-24",
+     "kind": "Scripture",
+     "title": "Naboth's vineyard, his stoning, and Elijah's indictment of Ahab",
+     "sourceDigest": "5c464d372703079c2e2af1bdd3b1b9a6f994993ae59187cc6cedf92cbce64aed",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Hebrew excerpts follow 1 Kings 21:3, 1 Kings 21:13, 1 Kings 21:19. Jezebel writes in Ahab's name instructing elders to proclaim a fast and seat two witnesses accusing Naboth of cursing God and the king; Elijah confronts Ahab directly in the vineyard.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      },
+      {
+       "editionOrManuscript": "Septuagint (Old Greek, 3 Reigns 20:1-24)",
+       "variantNote": "Old Greek places Naboth's vineyard before the Aramean war chapters (transposing MT 1 Kings 20 and 21), while keeping the same letters, trial, and prophetic charge.",
+       "stability": "Chapter order differs between MT and LXX; the wording of the charge matches."
+      }
+     ],
+     "blocks": "hbo/11-1Ki.tlr|1KI 21:1-24",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE3.PS.94.1-23",
+     "kind": "Scripture",
+     "title": "Psalm 94:1-23 (Wrongdoing framed by statute and appeal to the Judge of the earth)",
+     "sourceDigest": "0513b249ccfd09039d4c7e90e5251e70a33c30371a61b6faee5706a8a76f73c4",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Psalm 94:1, 20. Accuses arrogant rulers of crushing YHWH's people and killing widow, resident alien, and orphan (94:5-6) while asserting YHWH does not see (94:7), and asks whether a throne of ruin that fashions mischief by statute can be allied with God (94:20).",
+       "stability": "The wording is stable; readers examine both the charge against abusive statutes in 94:20 and the opening appeal to ʾēl-nəqāmôt in 94:1."
+      },
+      {
+       "editionOrManuscript": "4QPs^b (4Q84) and LXX, Psalm 93:1, 20",
+       "variantNote": "Qumran scroll 4QPs^b attests portions of Psalm 94 matching MT; LXX translates yōṣēr ʿāmāl ʿălê-ḥōq as ho plassōn kopon epi prostagmati (framing trouble upon an ordinance).",
+       "stability": "Qumran, MT, and LXX agree on the phrasing about trouble framed by decree."
+      }
+     ],
+     "blocks": "hbo/19-Psa.tlr|PSA 94:1-23",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.CC.OBAD.1.10-15",
+     "kind": "Scripture",
+     "title": "Obadiah 1:10-15 (Obadiah indicts Edom for standing aloof, looting, and betraying fugitives when Jerusalem fell)",
+     "sourceDigest": "689e782e36a732e6fb523bd07ba1a92fe08e4e365410656ebe9fdd1c4ccb0819",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Obadiah 1:10-15. Quoted from vv. 10, 11, and 15b. Verses 12-14 chain eight negated jussives ('do not gloat', 'do not loot', 'do not hand over survivors') detailing Edom's actions.",
+       "stability": "Stable Masoretic text."
+      },
+      {
+       "editionOrManuscript": "LXX (Obadiah 1:10-15, Codices Sinaiticus, Vaticanus, and Alexandrinus)",
+       "variantNote": "Renders ʿămādəkā minneged as antistēnai se ex enantias ('when you stood opposite') and v. 15b as hon tropon epoiēsas, houtōs estai soi ('in the manner you did, so shall it be to you').",
+       "stability": "Consistent early Greek witness."
+      }
+     ],
+     "blocks": "hbo/31-Oba.tlr|OBA 1:10-15",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HISX.LENINGRADENSIS",
+     "kind": "Historical",
+     "title": "Leningrad Codex, the pointed opening of Genesis",
+     "sourceDigest": "7ce6044b79582b841bf18e69f91d9bcb965b5afde711d517340efa7b8d794771",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SE2.1KGS.21.1-24.WEAPONIZED_LAW_AS_STATE_MURDER",
+     "sourceId": "SRC.SE2.1KGS.21.1-24",
+     "label": "Ancestral land law limits the king, and Naboth's rigged trial is indicted as murder",
+     "originalBasis": "Naboth refuses sale on the ground of his fathers' inheritance (naḥălāh, 21:3); Jezebel uses a proclaimed fast and two false witnesses to have him stoned, and Elijah charges Ahab directly with murder and seizure (hărāṣaḥtā wəgam-yārāštā, 21:19).",
+     "formalParameterTag": "justice.weaponizedLegalismIndictedAsMurder",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE3.PS.94.CRITIQUE_OF_LEGALIZED_OPPRESSION",
+     "sourceId": "SRC.SE3.PS.94.1-23",
+     "label": "A throne that creates wrongdoing by enacted statute cannot stand in alliance with God",
+     "originalBasis": "Psalm 94:20 asks rhetorically hayəḥobrəkā kissēʾ hawwôt yōṣēr ʿāmāl ʿălê-ḥōq (can a throne of ruin be allied with you, one that fashions mischief by statute?), following the charge in 94:6 that these rulers murder the widow, resident alien, and orphan.",
+     "formalParameterTag": "law.ps94.critique_of_legal_positivism",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CC.OBAD1.BYSTANDER_COMPLICITY_ETHIC",
+     "sourceId": "SRC.CC.OBAD.1.10-15",
+     "label": "Standing aloof and profiting during a neighbor's disaster counts Edom as one of the attackers",
+     "originalBasis": "Verse 11 pairs bəyôm ʿămādəkā minneged ('on the day you stood opposite') with the verdict gam-ʾattâ kəʾaḥad mēhem ('you also were like one of them'), followed in vv. 12-14 by gloating, looting, and handing over fugitives. Verse 15 states the proportional measure kaʾăšer ʿāśîtā yēʿāśeh lāk ('as you have done, it shall be done to you'), holding opportunistic onlookers equally liable with the invaders.",
+     "formalParameterTag": "ethics.obad1.bystander_complicity_moral_accountability",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "701762012801300c9b27ff619380798f554c6d54f74f23843a644d3112ba1fde"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Ancestral land law limits the king, and Naboth's rigged trial is indicted as murder",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "701762012801300c9b27ff619380798f554c6d54f74f23843a644d3112ba1fde"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. A throne that creates wrongdoing by enacted statute cannot stand in alliance with God",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "701762012801300c9b27ff619380798f554c6d54f74f23843a644d3112ba1fde"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Standing aloof and profiting during a neighbor's disaster counts Edom as one of the attackers",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "701762012801300c9b27ff619380798f554c6d54f74f23843a644d3112ba1fde"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. Restricting Obadiah 1:10-15 solely to a localized post-586 BCE Judean-Edomite polemic without broader ethical reach",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "701762012801300c9b27ff619380798f554c6d54f74f23843a644d3112ba1fde"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "701762012801300c9b27ff619380798f554c6d54f74f23843a644d3112ba1fde"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "701762012801300c9b27ff619380798f554c6d54f74f23843a644d3112ba1fde"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "701762012801300c9b27ff619380798f554c6d54f74f23843a644d3112ba1fde"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "701762012801300c9b27ff619380798f554c6d54f74f23843a644d3112ba1fde"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "701762012801300c9b27ff619380798f554c6d54f74f23843a644d3112ba1fde"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "701762012801300c9b27ff619380798f554c6d54f74f23843a644d3112ba1fde"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "701762012801300c9b27ff619380798f554c6d54f74f23843a644d3112ba1fde"
+  }
+ ]
+}

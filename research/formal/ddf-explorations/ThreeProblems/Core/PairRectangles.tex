@@ -1,0 +1,144 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\newcommand{\FC}{\mathrm{FC}}
+\title{Classifying complete bipartite extensions of a fixed pair}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+Take pairwise disjoint sets \(C,L,R\), with \(|C|=2\), \(|L|=a\)
+and \(|R|=b\). Put
+\[
+ B(a,b)=\{C\cup\{u,v\}: u\in L,\ v\in R\}.
+\]
+A family is Frankl-complete when each union-closed extension contains
+an original element in at least half its sets. Extra ground elements
+are allowed in the extension.
+\begin{theorem}
+For \(1\le a\le b\), the family \(B(a,b)\) is Frankl-complete exactly
+when \(a\ge3,\ b\ge5\), or \(a=b=4\).
+\end{theorem}
+
+\section*{Two minimal positive cases}
+Number the points of \(C,L,R\) consecutively, starting at zero.
+In Poonen's finite formulation, it suffices to exhibit nonnegative
+weights of positive sum for which every stable union-closed test on the
+ten original points has nonnegative weighted row sum. A stable test is
+closed under adjoining each generator. For the row at a point use twice
+its occurrence count minus the total number of sets in the test.
+Here are weights per individual point, with equal weights within each
+part.
+\[
+\begin{array}{c|rrr|r}
+ & C&L&R&\text{stored proof nodes}\\\hline
+ B(3,5)&15&10&8&514413\\
+ B(4,4)&3&2&2&261175
+\end{array}
+\]
+For each case the stored binary-branch certificate on stable tests uses
+only integer inequalities. At a node, the available implications between
+subsets give a directed network with positive and negative score terms
+at the terminals. A flow attaining the total negative cost proves
+nonnegative score for every test satisfying the node's constraints.
+At a split, a test either contains a member of the chosen symmetry
+orbit or omits the entire orbit. In the first branch an automorphism
+relocates the chosen member to the recorded representative. The
+stabilizer preserves earlier choices and the weights. Every stable
+union-closed test is covered by this branching, including tests which
+omit many sets away from every single point.
+
+Run \texttt{python -B PairRectangle.py --independent} in the
+\texttt{Core} directory. The script compiles the two independent native
+checkers directly from their source, validates both expanded archive
+hashes, replays both full trees, and separately searches over the
+rooted branch decomposition. The stored trees are \texttt{K35.tree.gz}
+and \texttt{K44.tree.gz}. The first rooted search for \(B(3,5)\)
+closed 54,597 leaves in 67,169 nodes. For \(B(4,4)\) the independent
+search closed 31,465 leaves in 38,618 nodes. These are external exact proofs.
+Lean separately verifies the negative \(B(3,4)\) certificate and the
+general Poonen framework.
+
+\section*{Negative cases and monotonicity}
+\(B(2,b)\) embeds as a subfamily of the four-point attachment to the
+empty \(b\)-point family. Its two old triples share the fixed pair,
+and are independently joined to each singleton in the tail. The
+attachment is non-FC by Wave 14's four-point recurrence, and its
+subfamilies inherit the deficient extension. This also covers \(a=1\).
+The explicit integer strict separator for \(B(3,4)\) is in
+\texttt{FCDesign/LocalRepairs.lean}, theorem
+\texttt{complete\_three\_by\_four}. Its signed margins are \(-12\) on
+each core point and \(-4\) on each of the seven outer points.
+Subfamilies include \(B(3,3)\). Conversely any family containing either
+of the displayed positive examples is FC. These implications cover all
+positive \(a,b\).
+
+\section*{Sharp leading coefficient for pair degree}
+Let \(D_2(n)\) be the maximum number of members of a non-FC four-family
+which contain a fixed pair of an \(n\)-point ground set, taking the
+maximum over the family and pair. For \(n\ge4\),
+\[
+             2n-7\le D_2(n)\le 2(n-2)+264.
+\]
+In particular \(D_2(n)/n\to2\). The upper bound only requires
+the positive case \(B(3,5)\).
+
+Indeed remove a chosen pair from all blocks which contain it. Their
+remainders are the edges of a graph on \(m=n-2\) vertices. The
+kernel-checked theorem \texttt{FCDesign.CliqueCenters.thirty\_two}
+supplies a set \(S\) of \(s\le8\) vertices missed by at most 32 edges.
+Write \(d_S(x)\) for the number of neighbors of \(x\) in \(S\).
+A given three members of \(S\) have at most four common neighbors
+outside \(S\), since five would give \(B(3,5)\). Thus
+\[
+ \sum_{x\notin S}d_S(x)\le 2(m-s)
+      +\sum_{x\notin S}\binom{d_S(x)}3
+ \le 2(m-s)+4\binom{s}3.
+\]
+The edges within \(S\) number at most
+\(\min(\binom{s}2,24)\), by the kernel-checked five-clique exclusion.
+For integers \(0\le s\le8\), the maximum of
+\(32-2s+4\binom{s}3+\min(\binom{s}2,24)\) is 264.
+For the lower bound use the full four-point attachment to an empty
+tail on \(n-4\) points. Its fixed pair occurs in its one prefix block
+and its \(2(n-4)\) mixed blocks.
+The additive gap in this pair-degree estimate remains open.
+
+\section*{Effect on the dense-family argument}
+For three heavy triples sharing a pair, at most four points can be
+fourth points for all three of them. In a five-point isolated component
+of that shape, a given destination can consequently receive at most two
+extensions from the component, apart from at most four exceptional
+destinations. Across disjoint components these exceptions cost \(O(n)\)
+blocks. In particular, any two-layer proposal containing the complete
+\(B(3,5)\) rectangle already forces FC.
+
+In the structural argument with maximum heavy degree three, all points
+of heavy degree three occur in isolated three-edge components of
+one of two types. This stronger premise has exact finite flow checks
+and a written promotion argument. The remaining components have degree
+at most two. Order all vertices by decreasing separator weight.
+A triple with a typical outgoing extension has at least two points
+before its destination, by \texttt{FCAsym.at\_most\_twenty\_median\_leaves}.
+At a prefix of \(p\) points the ordinary degree-two components can
+supply at most one activated triple per used point and at most two
+thirds of their total number of points. A three-edge component on seven
+points with only its center shared needs at least \(j\) used points to
+activate \(j\) sources, and has just three sources. The five-point
+component over a pair can supply at most two typical sources to any
+destination. At least two prefix points are required even for its
+first activation. Its effective capacity is thus at most its number of
+used points and at most two fifths of its entire support.
+Summing over components bounds the typical completions at position \(p\)
+by \(\min(p,2n/3)\). The light and exceptional completions together
+number \(O(n\log n)\). This proves
+\[
+           \limsup_{n\to\infty} FC(4,n)/n^2\le4/9.
+\]
+This intermediate bound uses the isolated-component classification and
+the rectangle result. The stronger full-source ordering and the
+nine-point claw calculation in \texttt{Core/Quarter.tex} complete the
+proof of the sharp unrestricted coefficient \(1/4\).
+\end{document}

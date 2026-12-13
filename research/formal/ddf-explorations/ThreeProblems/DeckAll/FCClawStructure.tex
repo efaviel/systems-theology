@@ -1,0 +1,109 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\title{A claw with 726 common satellites}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+Let \(H=\{123,145,267,389\}\) on the old ground \(V=[9]\).
+The three central elements have weight two, and the six peripheral
+elements have weight one. Write \(w(s)\) for the sum of these weights
+on \(s\), \(W=12\), \(q(s)=2w(s)-W\), and \(Q(D)=\sum_{s\in D}q(s)\).
+The terminal nine-point certificate in \texttt{FCPositive/ClawTerminal.lean}
+gives, for every old union-closed test \(D\) stable under adjoining
+any member of \(H\),
+\[
+       Q(D)\ \ge\ {\bf1}_{V\in D}-{\bf1}_{\varnothing\in D}.
+\]
+The ordinary unperturbed old weights also occur in Table 6 of
+J. Pulaj, \emph{Characterizing 3-sets in Union-Closed Families},
+arXiv:1903.02317. The perturbed inequality is the finite input
+used here.
+
+\begin{theorem}
+The four-family \(\{E\cup\{y\}:E\in H,\,y\in[t]\}\) is FC for
+\(t\ge726\). At \(t=726\) integer weights are 242 on each central
+point, 121 on each peripheral point, and 2 on each satellite.
+\end{theorem}
+Divide by the total weight to obtain \(1/12\) per central point,
+\(1/24\) per peripheral point, and \(1/(2t)\) per satellite.
+Equivalently, before normalization give weight \(tw_i/W\) on old
+points and one on satellites.
+
+For an arbitrary stable test let \(C_U\) be the old part at exact
+satellite set \(U\). Every slice is closed under union, and all
+nonempty satellite slices are old-stable by adjoining a generator
+using a satellite already in \(U\). For an edge of the satellite
+cube let \(C\) denote its lower slice and \(D\) its upper slice.
+For \(s\in C\), we have \(s\cup E\in D\) for every \(E\in H\) and
+\(s\cup d\in D\) for every \(d\in D\). Consequently both
+\(C\cup D\) and \(D\cup\{s\}\) are old-stable and union-closed.
+Every nonempty old-stable family contains \(V\), since the
+generators span \(V\).
+
+The contribution of the satellites is the sum of \(|D|-|C|\) over
+cube edges. Assign \(Q(C_\varnothing)/W\) to each of the \(t\)
+edges leaving the bottom. This uses exactly its original weighted
+score. If an upper slice \(D\) is empty, compatibility forces
+its lower slices empty. If it contains \(\varnothing\), every
+predecessor is contained in \(D\). These incoming edges have
+nonnegative combined score, including an edge from the bottom
+because \(1-q(s)/W\ge0\) and
+\[
+ |C|-|D|-Q(C)/W
+ \le \sum_{s\in D}(1-q(s)/W)-|D|=-Q(D)/W\le0 .
+\]
+
+It remains to consider an upper \(D\) that is nonempty and misses
+\(\varnothing\). Its score \(\delta=Q(D)\) is positive and even.
+Each old set lying outside \(D\) can occur in at most one incoming
+predecessor, since the union of two copies with different predecessor
+satellite sets would put it in \(D\). Thus the total deficit on all
+incoming edges is at most the number of possible such old sets.
+For an edge from the bottom the same bound includes its assigned old
+score. Indeed
+\[
+ |C|-|D|-Q(C)/W
+ \le |C\setminus D|-Q(C\cup D)/W
+ \le |C\setminus D|.
+\]
+Here \(C\cup D\) is old-stable, and the first inequality sums the
+nonnegative summands \(1-q(s)/W\) over that larger family.
+
+If \(s\in C\setminus D\), it contains no generator in \(H\).
+Moreover \(D\cup\{s\}\) is old-stable. If \(s\ne\varnothing\) it
+still misses the empty set, so \(\delta+q(s)\ge2\). If
+\(s=\varnothing\), its admissibility requires \(\delta\ge12\).
+The weight generating polynomial for sets containing no old generator
+is
+\[
+ (1+2x+2x^2+2x^3)^3-(x^2+2x^3)^3.
+\]
+The product treats the three disjoint petals separately. The
+subtraction removes selections containing all the central points.
+Weights zero through eight have coefficients
+\[
+                    1,6,18,38,60,72,67,42,12.
+\]
+For
+\(\delta=2,4,6,8,10\) the possible deficit is at most
+\(121,193,253,291,309\), respectively. For \(\delta\ge12\) it is
+at most the total of 316. In every case it is at most
+\(726\delta/12\). Each upper slice has its entire weighted old
+score \(t\delta/12\) available to pay this deficit.
+This proves the theorem by Poonen's criterion.
+
+\paragraph{Normalization of the general lift.}
+The two-slice theorem in \texttt{Core/CommonLift.tex} assigns
+\(bQ(C_\varnothing)\) on every outgoing bottom edge and \(aQ(C_U)\)
+on each other outgoing edge. The remaining score on nonempty
+\(C_U\) is \((tb-(t-|U|)a)Q(C_U)\), at least \(t(b-a)Q(C_U)\).
+The number of missing old sets seen from an upper slice is at most
+\(2^v\) by the same unique-predecessor argument. Only a singleton
+upper satellite set can receive a bottom-edge debit, with
+magnitude at most \(bW2^v\). These are the stated constants in that
+theorem. With \(a=0,b=1/12\) it yields 12,288 common satellites
+before using the claw-specific count above.
+\end{document}

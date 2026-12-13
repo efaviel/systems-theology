@@ -1,0 +1,899 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.009",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.009",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "b31394c7c1da76875e1a7305c222bf679c2f8a7585ac2817a715ec4fa5b8c4ab"
+    },
+    "text": "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.009 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.009",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "2570111df1f28babbc4ff5a3b1053ca2c691a7c04a067b581e5f170ddfb79684"
+    },
+    "text": "At Matt 5:44 Codex Sinaiticus (א), Codex Vaticanus (B), f¹, and NA28 preserve the shorter two-clause imperative (ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς), whereas D, W, Θ, and the Majority Text expand from Luke 6:27-28 by adding clauses on blessing and doing good. At Luke 6:35-36 P75 attests enemy-love and οἰκτίρμονες, with NA28 bracketing καί in v. 36. Didache 1:3-5 and Justin (1 Apol. 15.9) witness early Christian circulation of these enemy-love injunctions. Josephus (Ant. 4.280) and m. Bava Qamma 8:1 confirm that Second-Temple Judaism already treated lex talionis as a judicial limit or compensation rule rather than private retaliation. Paul in Rom 12:19-21 parallels Matt 5:39 (μὴ ἑαυτοὺς ἐκδικοῦντες) immediately before affirming civic restraint of wrongdoing in Rom 13:4.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.009 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MAT 5:3",
+     "startToken": "40005003001",
+     "endToken": "40005003001",
+     "sourceHash": "c3496b115ca13d60e360ad02c7ae04625d5c13ff389eecde9fef8693f0f51283"
+    },
+    "text": "μακάριος",
+    "status": "extant",
+    "editionRef": "SRC.NT.MATT.5.3-48, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "LUK 6:27",
+     "startToken": "42006027001",
+     "endToken": "42006027001",
+     "sourceHash": "dde7d437df57c64967a34a026cc8cc949061cc2caca49b7d8c1c4463e80b62ab"
+    },
+    "text": "ἀλλά",
+    "status": "extant",
+    "editionRef": "SRC.NT.SYN.LUKE.6.27-38, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 12:1",
+     "startToken": "45012001002",
+     "endToken": "45012001002",
+     "sourceHash": "9a4590724ecec27e1477fb954624fc9d27b7368066cc6b5393d8bf1c9731cbad"
+    },
+    "text": "οὖν",
+    "status": "extant",
+    "editionRef": "SRC.NT.PAUL.ROM.12.1-21, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.009",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "50ba3ee30422db4918bcae37d299dac3e210b1896aafbe024412e3a4d5cd0be5"
+    },
+    "text": "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Ruled Out\nMatthew 5:39 commands passive moral complicity with abuse or forbids protecting endangered third parties\nAll four concrete illustrations in 5:39b-42 address personal slights, lawsuits, or demands directed at the disciple himself, and ἀγαπᾶτε plus Lukan οἰκτίρμονες demands active love rather than abandoning vulnerable neighbors to harm.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.009 verdict 1, R.PHIL.ECE009.R1, SRC.NT.MATT.5.3-48"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.009",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "70cec68c282a7e5dbdf52fbb555196448a56f14470c1ed59e7a761705012eeef"
+    },
+    "text": "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Ruled Out\nMatthew 5:48's τέλειοι denotes detached moralistic sinlessness unrelated to inclusive mercy\nInferential οὖν binds τέλειοι directly to the Father's indiscriminate sun and rain in 5:44-47, and the parallel in Luke 6:36 explicitly renders the exact same maxim with οἰκτίρμονες ('merciful').",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.009 verdict 2, R.PHIL.ECE009.R2, SRC.NT.MATT.5.3-48"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.009",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "dfbbc18630b9e6e9775010a1d037c98a84793fcd7735bccb496fe7a7820cc14b"
+    },
+    "text": "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Admissible\nEnemy-love and non-retaliation prohibit violent counter-force by disciples in all roles\nSupported by the sweeping form of μὴ ἀντιστῆναι τῷ πονηρῷ, the unqualified enemy-love imperative, and early pre-Constantinian pacifist exegesis.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.009 verdict 3, R.GA.MATT5.NONRETALIATION_IN_ALL_ROLES, SRC.NT.MATT.5.3-48"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.009",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "3edd372ad8b14eca79e7186b12a474925b35fed9cdce03f0a8e08af4e5e8b85f"
+    },
+    "text": "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Admissible\nJesus prohibits personal vengeance while leaving room for proportionate defense of others\nDirectly fits the lex talionis frame (5:38), the four self-directed examples in 5:39b-42, and Paul's pairing of Rom 12:19 with Rom 13:4.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.009 verdict 4, R.GA.MATT5.PERSONAL_VENGEANCE_SCOPE, SRC.NT.MATT.5.3-48"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.009",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "57ac821e972536f3a5eea96c8c3c5bb05cbbf7f59de73061a7156b81b30d1bd1"
+    },
+    "text": "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Admissible\nActive mercy extends beyond expected reciprocity in imitation of the Father\nDirectly grounded in ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν, lending without return, and Γίνεσθε οἰκτίρμονες (Luke 6:35-36).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.009 verdict 5, R.SYN.LUKE.6.27-38.ENEMIES, SRC.NT.SYN.LUKE.6.27-38"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.009",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "2e132f6a71da92ebb6e2b24851a1016976b43dbd867792eb0a82593427648565"
+    },
+    "text": "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Constrained\nRenouncing personal vengeance extends to declining civil reporting of serious harm\nRom 12:19 forbids private self-avenging (μὴ ἑαυτοὺς ἐκδικοῦντες); extending that ban to bar notifying civil protectors named five verses later in Rom 13:4 adds a further policy premise not present in the Greek reflexive.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.009 verdict 6, R.PAUL.ROM.12.1-21.NONREPORTING, SRC.NT.PAUL.ROM.12.1-21"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. All four concrete illustrations in 5:39b-42 address personal slights, lawsuits, or demands directed at the disciple himself, and ἀγαπᾶτε plus Lukan οἰκτίρμονες demands active love rather than abandoning vulnerable neighbors to harm.",
+    "citation": "PHIL.ECE.009 verdict 1, R.PHIL.ECE009.R1, SRC.NT.MATT.5.3-48",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Inferential οὖν binds τέλειοι directly to the Father's indiscriminate sun and rain in 5:44-47, and the parallel in Luke 6:36 explicitly renders the exact same maxim with οἰκτίρμονες ('merciful').",
+    "citation": "PHIL.ECE.009 verdict 2, R.PHIL.ECE009.R2, SRC.NT.MATT.5.3-48",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν",
+      "senseId": "R.GA.MATT5.NONRETALIATION_IN_ALL_ROLES"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Supported by the sweeping form of μὴ ἀντιστῆναι τῷ πονηρῷ, the unqualified enemy-love imperative, and early pre-Constantinian pacifist exegesis.",
+    "citation": "PHIL.ECE.009 verdict 3, R.GA.MATT5.NONRETALIATION_IN_ALL_ROLES, SRC.NT.MATT.5.3-48",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν",
+      "senseId": "R.GA.MATT5.PERSONAL_VENGEANCE_SCOPE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly fits the lex talionis frame (5:38), the four self-directed examples in 5:39b-42, and Paul's pairing of Rom 12:19 with Rom 13:4.",
+    "citation": "PHIL.ECE.009 verdict 4, R.GA.MATT5.PERSONAL_VENGEANCE_SCOPE, SRC.NT.MATT.5.3-48",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν",
+      "senseId": "R.SYN.LUKE.6.27-38.ENEMIES"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν, lending without return, and Γίνεσθε οἰκτίρμονες (Luke 6:35-36).",
+    "citation": "PHIL.ECE.009 verdict 5, R.SYN.LUKE.6.27-38.ENEMIES, SRC.NT.SYN.LUKE.6.27-38",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q6",
+    "action": {
+     "selectWitness": {
+      "site": "decision6",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Rom 12:19 forbids private self-avenging (μὴ ἑαυτοὺς ἐκδικοῦντες); extending that ban to bar notifying civil protectors named five verses later in Rom 13:4 adds a further policy premise not present in the Greek reflexive.",
+    "citation": "PHIL.ECE.009 verdict 6, R.PAUL.ROM.12.1-21.NONREPORTING, SRC.NT.PAUL.ROM.12.1-21",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν",
+      "senseId": "R.PAUL.ROM.12.1-21.NONREPORTING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Rom 12:19 forbids private self-avenging (μὴ ἑαυτοὺς ἐκδικοῦντες); extending that ban to bar notifying civil protectors named five verses later in Rom 13:4 adds a further policy premise not present in the Greek reflexive.",
+    "citation": "PHIL.ECE.009 verdict 6, R.PAUL.ROM.12.1-21.NONREPORTING, SRC.NT.PAUL.ROM.12.1-21",
+    "requires": [
+     "Q6"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At Matt 5:44 Codex Sinaiticus (א), Codex Vaticanus (B), f¹, and NA28 preserve the shorter two-clause imperative (ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς), whereas D, W, Θ, and the Majority Text expand from Luke 6:27-28 by adding clauses on blessing and doing good. At Luke 6:35-36 P75 attests enemy-love and οἰκτίρμονες, with NA28 bracketing καί in v. 36. Didache 1:3-5 and Justin (1 Apol. 15.9) witness early Christian circulation of these enemy-love injunctions. Josephus (Ant. 4.280) and m. Bava Qamma 8:1 confirm that Second-Temple Judaism already treated lex talionis as a judicial limit or compensation rule rather than private retaliation. Paul in Rom 12:19-21 parallels Matt 5:39 (μὴ ἑαυτοὺς ἐκδικοῦντες) immediately before affirming civic restraint of wrongdoing in Rom 13:4."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "μακάριος"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "ἀλλά"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "οὖν"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Matthew 5:39 commands passive moral complicity with abuse or forbids protecting endangered third parties",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Ruled Out\nMatthew 5:39 commands passive moral complicity with abuse or forbids protecting endangered third parties\nAll four concrete illustrations in 5:39b-42 address personal slights, lawsuits, or demands directed at the disciple himself, and ἀγαπᾶτε plus Lukan οἰκτίρμονες demands active love rather than abandoning vulnerable neighbors to harm."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Matthew 5:39 commands passive moral complicity with abuse or forbids protecting endangered third parties",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Ruled Out\nMatthew 5:39 commands passive moral complicity with abuse or forbids protecting endangered third parties\nAll four concrete illustrations in 5:39b-42 address personal slights, lawsuits, or demands directed at the disciple himself, and ἀγαπᾶτε plus Lukan οἰκτίρμονες demands active love rather than abandoning vulnerable neighbors to harm."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. Matthew 5:48's τέλειοι denotes detached moralistic sinlessness unrelated to inclusive mercy",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Ruled Out\nMatthew 5:48's τέλειοι denotes detached moralistic sinlessness unrelated to inclusive mercy\nInferential οὖν binds τέλειοι directly to the Father's indiscriminate sun and rain in 5:44-47, and the parallel in Luke 6:36 explicitly renders the exact same maxim with οἰκτίρμονες ('merciful')."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of Matthew 5:48's τέλειοι denotes detached moralistic sinlessness unrelated to inclusive mercy",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Ruled Out\nMatthew 5:48's τέλειοι denotes detached moralistic sinlessness unrelated to inclusive mercy\nInferential οὖν binds τέλειοι directly to the Father's indiscriminate sun and rain in 5:44-47, and the parallel in Luke 6:36 explicitly renders the exact same maxim with οἰκτίρμονες ('merciful')."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Enemy-love and non-retaliation prohibit violent counter-force by disciples in all roles",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Admissible\nEnemy-love and non-retaliation prohibit violent counter-force by disciples in all roles\nSupported by the sweeping form of μὴ ἀντιστῆναι τῷ πονηρῷ, the unqualified enemy-love imperative, and early pre-Constantinian pacifist exegesis."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Enemy-love and non-retaliation prohibit violent counter-force by disciples in all roles",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Admissible\nEnemy-love and non-retaliation prohibit violent counter-force by disciples in all roles\nSupported by the sweeping form of μὴ ἀντιστῆναι τῷ πονηρῷ, the unqualified enemy-love imperative, and early pre-Constantinian pacifist exegesis."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Jesus prohibits personal vengeance while leaving room for proportionate defense of others",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Admissible\nJesus prohibits personal vengeance while leaving room for proportionate defense of others\nDirectly fits the lex talionis frame (5:38), the four self-directed examples in 5:39b-42, and Paul's pairing of Rom 12:19 with Rom 13:4."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Jesus prohibits personal vengeance while leaving room for proportionate defense of others",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Admissible\nJesus prohibits personal vengeance while leaving room for proportionate defense of others\nDirectly fits the lex talionis frame (5:38), the four self-directed examples in 5:39b-42, and Paul's pairing of Rom 12:19 with Rom 13:4."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Active mercy extends beyond expected reciprocity in imitation of the Father",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Admissible\nActive mercy extends beyond expected reciprocity in imitation of the Father\nDirectly grounded in ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν, lending without return, and Γίνεσθε οἰκτίρμονες (Luke 6:35-36)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Active mercy extends beyond expected reciprocity in imitation of the Father",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Admissible\nActive mercy extends beyond expected reciprocity in imitation of the Father\nDirectly grounded in ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν, lending without return, and Γίνεσθε οἰκτίρμονες (Luke 6:35-36)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Constrained. Renouncing personal vengeance extends to declining civil reporting of serious harm",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Constrained\nRenouncing personal vengeance extends to declining civil reporting of serious harm\nRom 12:19 forbids private self-avenging (μὴ ἑαυτοὺς ἐκδικοῦντες); extending that ban to bar notifying civil protectors named five verses later in Rom 13:4 adds a further policy premise not present in the Greek reflexive."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test subject to the recorded constraint. Renouncing personal vengeance extends to declining civil reporting of serious harm",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν\nLinguistically Constrained\nRenouncing personal vengeance extends to declining civil reporting of serious harm\nRom 12:19 forbids private self-avenging (μὴ ἑαυτοὺς ἐκδικοῦντες); extending that ban to bar notifying civil protectors named five verses later in Rom 13:4 adds a further policy premise not present in the Greek reflexive."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.009",
+    "hingeOrDomain": "Non-retaliation, protective proportionality, and inclusive mercy",
+    "title": "Non-retaliation (me antistenai to ponero) and inclusive completeness (teleioi) in Matthew 5:38-48",
+    "sourceIds": [
+     "SRC.NT.MATT.5.3-48",
+     "SRC.NT.SYN.LUKE.6.27-38",
+     "SRC.NT.PAUL.ROM.12.1-21"
+    ],
+    "language": "Greek",
+    "originalPhrase": "μὴ ἀντιστῆναι τῷ πονηρῷ ... ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς ... ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν",
+    "transliteration": "mē antistēnai tōi ponērōi ... agapate tous echthrous hymōn kai proseuchesthe hyper tōn diōkontōn hymas ... esesthe oun hymeis teleioi hōs ho patēr hymōn ho ouranios teleios estin",
+    "morphologicalAndSyntacticAnalysis": "In Matt 5:38-39 Jesus quotes the Pentateuchal judicial ceiling (ὀφθαλμὸν ἀντὶ ὀφθαλμοῦ, Exod 21:24; Lev 24:20; Deut 19:21) and responds with the negated aorist active infinitive μὴ ἀντιστῆναι governing dative singular τῷ πονηρῷ (masculine 'the evildoer' or neuter 'evil'). In LXX and Koine Greek, ἀνθίστημι frequently denotes armed counter-opposition, hostile battle array, or retaliatory legal counter-suit (Deut 7:24; Josh 7:13; 2 Chr 20:6; Rom 13:2; Eph 6:13). All four concrete illustrations in 5:39b-42 position the disciple as the direct target of personal affront or demand: a right-cheek slap (ῥαπίζει εἰς τὴν δεξιὰν σιαγόνα), a civil suit over a tunic (κριθῆναι), Roman requisitioned transport (ἀγγαρεύσει), and a borrower's request. None portrays standing idle while an aggressor harms an endangered third party. In 5:44 present imperatives ἀγαπᾶτε and προσεύχεσθε command active benevolence mirroring the Father's sun and rain (5:45). In 5:48 inferential οὖν ties predicate adjective τέλειοι ('complete, whole, undivided', echoing LXX Deut 18:13 תָּמִים) directly to boundary-crossing mercy, confirmed by the Lukan parallel Γίνεσθε οἰκτίρμονες ('become merciful', Luke 6:36).",
+    "secondTempleAndManuscriptEvidence": "At Matt 5:44 Codex Sinaiticus (א), Codex Vaticanus (B), f¹, and NA28 preserve the shorter two-clause imperative (ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς), whereas D, W, Θ, and the Majority Text expand from Luke 6:27-28 by adding clauses on blessing and doing good. At Luke 6:35-36 P75 attests enemy-love and οἰκτίρμονες, with NA28 bracketing καί in v. 36. Didache 1:3-5 and Justin (1 Apol. 15.9) witness early Christian circulation of these enemy-love injunctions. Josephus (Ant. 4.280) and m. Bava Qamma 8:1 confirm that Second-Temple Judaism already treated lex talionis as a judicial limit or compensation rule rather than private retaliation. Paul in Rom 12:19-21 parallels Matt 5:39 (μὴ ἑαυτοὺς ἐκδικοῦντες) immediately before affirming civic restraint of wrongdoing in Rom 13:4.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.ECE009.R1",
+      "readingLabel": "Matthew 5:39 commands passive moral complicity with abuse or forbids protecting endangered third parties",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "All four concrete illustrations in 5:39b-42 address personal slights, lawsuits, or demands directed at the disciple himself, and ἀγαπᾶτε plus Lukan οἰκτίρμονες demands active love rather than abandoning vulnerable neighbors to harm."
+     },
+     {
+      "readingId": "R.PHIL.ECE009.R2",
+      "readingLabel": "Matthew 5:48's τέλειοι denotes detached moralistic sinlessness unrelated to inclusive mercy",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Inferential οὖν binds τέλειοι directly to the Father's indiscriminate sun and rain in 5:44-47, and the parallel in Luke 6:36 explicitly renders the exact same maxim with οἰκτίρμονες ('merciful')."
+     },
+     {
+      "readingId": "R.GA.MATT5.NONRETALIATION_IN_ALL_ROLES",
+      "readingLabel": "Enemy-love and non-retaliation prohibit violent counter-force by disciples in all roles",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Supported by the sweeping form of μὴ ἀντιστῆναι τῷ πονηρῷ, the unqualified enemy-love imperative, and early pre-Constantinian pacifist exegesis."
+     },
+     {
+      "readingId": "R.GA.MATT5.PERSONAL_VENGEANCE_SCOPE",
+      "readingLabel": "Jesus prohibits personal vengeance while leaving room for proportionate defense of others",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly fits the lex talionis frame (5:38), the four self-directed examples in 5:39b-42, and Paul's pairing of Rom 12:19 with Rom 13:4."
+     },
+     {
+      "readingId": "R.SYN.LUKE.6.27-38.ENEMIES",
+      "readingLabel": "Active mercy extends beyond expected reciprocity in imitation of the Father",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν, lending without return, and Γίνεσθε οἰκτίρμονες (Luke 6:35-36)."
+     },
+     {
+      "readingId": "R.PAUL.ROM.12.1-21.NONREPORTING",
+      "readingLabel": "Renouncing personal vengeance extends to declining civil reporting of serious harm",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Rom 12:19 forbids private self-avenging (μὴ ἑαυτοὺς ἐκδικοῦντες); extending that ban to bar notifying civil protectors named five verses later in Rom 13:4 adds a further policy premise not present in the Greek reflexive."
+     }
+    ],
+    "frictionResolutionSummary": "Matthew 5:38-48 rules out personal vengeance and passive indifference while leaving thoroughgoing pacifism versus proportionate third-party protection open to ethical synthesis. The formal self-defense theorem proves that defensive force is permissible if and only if all four independent safeguards hold jointly (imminence, necessity with no lesser viable means, proportionality, and immediate cessation upon neutralization), cleanly excluding retaliation.",
+    "formalWitnessTheorem": "DDF.LawAndEthics.ProportionalityNecessityAndSelfDefense.permissible_iff_all_safeguards",
+    "witnessModuleName": "DDF.LawAndEthics.ProportionalityNecessityAndSelfDefense",
+    "witnessTypeSignature": "∀ {α : Type u_1} [inst : DDF.LawAndEthics.ProportionalityNecessityAndSelfDefense.ForceClassification α] {e : DDF.LawAndEthics.ProportionalityNecessityAndSelfDefense.Episode α} (graveFloor : PNat) (r : DDF.LawAndEthics.ProportionalityNecessityAndSelfDefense.Response e), Iff (DDF.LawAndEthics.ProportionalityNecessityAndSelfDefense.PermissibleDefensiveForce graveFloor r) (∀ (c : DDF.LawAndEthics.ProportionalityNecessityAndSelfDefense.Safeguard), DDF.LawAndEthics.ProportionalityNecessityAndSelfDefense.Safeguard.Holds graveFloor r c)",
+    "witnessAxiomProfile": "pure"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.MATT.5.3-48",
+     "kind": "Scripture",
+     "title": "Matthew 5:3-48 (Blessing, retaliation and enemy love)",
+     "sourceDigest": "24b8eb0ab1672202f1c5bba095c16c6c1cdb5bfcd7e7245e8bdb26f51a62f7f8",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Matthew 5:44 joins loving enemies to praying for persecutors. Some witnesses expand the instructions with blessing and doing good, as in Luke 6:27-28.",
+       "stability": "The expansion affects the list of actions."
+      },
+      {
+       "editionOrManuscript": "Sinaiticus (א)",
+       "variantNote": "The codex gives the shorter sequence of loving enemies and praying for persecutors.",
+       "stability": "Both core directives are present."
+      }
+     ],
+     "blocks": "grc/01-matthew.tlr|MAT 5:3-48",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.SYN.LUKE.6.27-38",
+     "kind": "Scripture",
+     "title": "Luke 6:27-38 (Enemy-love and the Father's mercy)",
+     "sourceDigest": "b41741aaeccee65406d53dab980920395a6fad637877581e074a23316f05c441",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P75",
+       "variantNote": "P75 witnesses the renewed instruction to love enemies in 6:35. NA28 brackets an additional καί inside the comparison at 6:36.",
+       "stability": "The commands to love and show mercy stand independently of the small variant."
+      }
+     ],
+     "blocks": "grc/03-luke.tlr|LUK 6:27-38",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.PAUL.ROM.12.1-21",
+     "kind": "Scripture",
+     "title": "Renewed judgment and the renunciation of vengeance",
+     "sourceDigest": "e185b1cb5a82a3210da9d94d5a92862f0d44f11bae07a819257f016ae5e8fb84",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Quoted from 12:2, 12:19, 12:21. The reflexive in v. 19 identifies who would be avenged. The concluding command in v. 21 addresses each hearer in the singular.",
+       "stability": "NA28 main text"
+      },
+      {
+       "editionOrManuscript": "Alexandrinus (02)",
+       "variantNote": "At 12:19 the prohibition has the plural reflexive before the participle for taking vengeance.",
+       "stability": "Agreement on the reflexive object"
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 12:1-21",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.ECE009.R1",
+     "sourceId": "SRC.NT.MATT.5.3-48",
+     "label": "Matthew 5:39 commands passive moral complicity with abuse or forbids protecting endangered third parties",
+     "originalBasis": "All four concrete illustrations in 5:39b-42 address personal slights, lawsuits, or demands directed at the disciple himself, and ἀγαπᾶτε plus Lukan οἰκτίρμονες demands active love rather than abandoning vulnerable neighbors to harm.",
+     "formalParameterTag": "philology.ruled_out.ece009.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE009.R2",
+     "sourceId": "SRC.NT.MATT.5.3-48",
+     "label": "Matthew 5:48's τέλειοι denotes detached moralistic sinlessness unrelated to inclusive mercy",
+     "originalBasis": "Inferential οὖν binds τέλειοι directly to the Father's indiscriminate sun and rain in 5:44-47, and the parallel in Luke 6:36 explicitly renders the exact same maxim with οἰκτίρμονες ('merciful').",
+     "formalParameterTag": "philology.ruled_out.ece009.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MATT5.NONRETALIATION_IN_ALL_ROLES",
+     "sourceId": "SRC.NT.MATT.5.3-48",
+     "label": "Enemy love rules out violent retaliation by disciples in any role",
+     "originalBasis": "The sequence from turning the other cheek to prayer for persecutors culminates in imitation of the Father's generosity to his enemies. This reading extends the commands across private and public roles.",
+     "formalParameterTag": "ethics.nonretaliation.all_roles",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MATT5.PERSONAL_VENGEANCE_SCOPE",
+     "sourceId": "SRC.NT.MATT.5.3-48",
+     "label": "Jesus forbids personal vengeance while allowing protection of others",
+     "originalBasis": "The examples in Matthew 5:39-42 address a person who has been struck, sued or pressed into service. This reading limits the direct ban to retaliation and leaves room for proportionate intervention on another's behalf.",
+     "formalParameterTag": "ethics.nonretaliation.personal_vengeance",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SYN.LUKE.6.27-38.ENEMIES",
+     "sourceId": "SRC.NT.SYN.LUKE.6.27-38",
+     "label": "Mercy extends beyond expected reciprocity",
+     "originalBasis": "The imperative names enemies among the objects of love. Lending and doing good give the command practical content, while the comparison with the Father gives mercy its model.",
+     "formalParameterTag": "ethics.enemyLove",
+     "isContested": false
+    },
+    {
+     "readingId": "R.PAUL.ROM.12.1-21.NONREPORTING",
+     "sourceId": "SRC.NT.PAUL.ROM.12.1-21",
+     "label": "Leaving redress to God extends to declining to report",
+     "originalBasis": "This reading treats a complaint that triggers punishment as vengeance by proxy. Its extension from personal repayment to passive non-reporting is an inference. The text names neither an investigative process nor a duty of silence.",
+     "formalParameterTag": "ethics.nonretaliation.passive_nonreporting",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Matthew 5:39 commands passive moral complicity with abuse or forbids protecting endangered third parties",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of Matthew 5:48's τέλειοι denotes detached moralistic sinlessness unrelated to inclusive mercy",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Enemy-love and non-retaliation prohibit violent counter-force by disciples in all roles",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Jesus prohibits personal vengeance while leaving room for proportionate defense of others",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Active mercy extends beyond expected reciprocity in imitation of the Father",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  },
+  {
+   "id": "Review6",
+   "description": "Test subject to the recorded constraint. Renouncing personal vengeance extends to declining civil reporting of serious harm",
+   "selected": [
+    "Q6",
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bc0d8799c1e9c2c56d6dd9c76294f5e80920af713243517e06aee29ddc30d9b8"
+  }
+ ]
+}

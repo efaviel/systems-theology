@@ -1,0 +1,375 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.031",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.031",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "ccfa2fe7f46ca3c215ab30732499b75f89a8a9607d0331f8d5d6a954844c9d2b"
+    },
+    "text": "τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε ... ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων ... εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ... ἀτεχνῶς σκωλήκων ἡ ἐλπίς",
+    "status": "extant",
+    "editionRef": "PHIL.CG.031 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.031",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "2507a517f269937147bcf0aef8236532cc026ee06ea20783418aed260f54b20d"
+    },
+    "text": "Celsus's treatise Alethes Logos ('True Doctrine', composed ca. 177-180 CE under Marcus Aurelius) survives exclusively through extensive verbatim quotations preserved in Origen's eight-book refutation Contra Celsum (composed ca. 248 CE in Caesarea; transmitted primarily by the 13th-century Codex Vaticanus Graecus 386 alongside Philocalia extracts and the 6th-7th century Tura papyrus fragments covering Books 1-2; critical editions M. Borret, SC 132-227, and M. Marcovich, Brill 2001). Because Origen quotes an explicit adversary to answer him clause by clause, Celsus provides both a primary second-century philosophical objection to divine incarnation and an independent hostile witness to early Christian kerygmatic claims.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.031 documentary assessment"
+   },
+   {
+    "id": "S0",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISC.CELSUS.CONTRA",
+     "startToken": "S0",
+     "endToken": "S0",
+     "sourceHash": "c29186c178e1e0a27256765bb6ee4e3df637d83c9ff97e29f87da4033b726ddb"
+    },
+    "text": "Celsus, Alethes Logos in Origen's Contra Celsum (Pagan Philosophical Critique)",
+    "status": "extant",
+    "editionRef": "SRC.HISC.CELSUS.CONTRA registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.031",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "29c85f3d5fcfc6ee78c073cf2ded15e2d7c2fb337f014c465915f56548e43ec3"
+    },
+    "text": "τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε ... ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων ... εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ... ἀτεχνῶς σκωλήκων ἡ ἐλπίς\nLinguistically Admissible\nMiddle-Platonic immutability poses a direct classical philosophical objection to divine incarnation\nDirectly grounded in Celsus's conditional argument in Contra Celsum 4.14 (εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ) and anti-bodily critique in 5.14.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.031 verdict 1, R.HISC.CELSUS.PLATONIC_INCARNATION_OBJECTION, SRC.HISC.CELSUS.CONTRA"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.031",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "742fa1c4ce853ebaab9182438ef4d235bff23627e75a6cccf3fa2448956eacd9"
+    },
+    "text": "τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε ... ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων ... εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ... ἀτεχνῶς σκωλήκων ἡ ἐλπίς\nLinguistically Admissible\nHostile second-century pagan polemic independently corroborates core Christian crucifixion and witness claims\nDirectly grounded in Celsus's adversarial concessions (including Contra Celsum 2.55 mocking the female resurrection witness) presupposing widespread second-century Christian proclamation.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.031 verdict 2, R.HISC.CELSUS.HOSTILE_CONCESSION_EVIDENCE, SRC.HISC.CELSUS.CONTRA"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε ... ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων ... εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ... ἀτεχνῶς σκωλήκων ἡ ἐλπίς",
+      "senseId": "R.HISC.CELSUS.PLATONIC_INCARNATION_OBJECTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in Celsus's conditional argument in Contra Celsum 4.14 (εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ) and anti-bodily critique in 5.14.",
+    "citation": "PHIL.CG.031 verdict 1, R.HISC.CELSUS.PLATONIC_INCARNATION_OBJECTION, SRC.HISC.CELSUS.CONTRA",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε ... ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων ... εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ... ἀτεχνῶς σκωλήκων ἡ ἐλπίς",
+      "senseId": "R.HISC.CELSUS.HOSTILE_CONCESSION_EVIDENCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in Celsus's adversarial concessions (including Contra Celsum 2.55 mocking the female resurrection witness) presupposing widespread second-century Christian proclamation.",
+    "citation": "PHIL.CG.031 verdict 2, R.HISC.CELSUS.HOSTILE_CONCESSION_EVIDENCE, SRC.HISC.CELSUS.CONTRA",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε ... ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων ... εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ... ἀτεχνῶς σκωλήκων ἡ ἐλπίς"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Celsus's treatise Alethes Logos ('True Doctrine', composed ca. 177-180 CE under Marcus Aurelius) survives exclusively through extensive verbatim quotations preserved in Origen's eight-book refutation Contra Celsum (composed ca. 248 CE in Caesarea; transmitted primarily by the 13th-century Codex Vaticanus Graecus 386 alongside Philocalia extracts and the 6th-7th century Tura papyrus fragments covering Books 1-2; critical editions M. Borret, SC 132-227, and M. Marcovich, Brill 2001). Because Origen quotes an explicit adversary to answer him clause by clause, Celsus provides both a primary second-century philosophical objection to divine incarnation and an independent hostile witness to early Christian kerygmatic claims."
+      ]
+     },
+     {
+      "site": "S0",
+      "status": "extant",
+      "contains": [
+       "Celsus, Alethes Logos in Origen's Contra Celsum (Pagan Philosophical Critique)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Middle-Platonic immutability poses a direct classical philosophical objection to divine incarnation",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε ... ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων ... εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ... ἀτεχνῶς σκωλήκων ἡ ἐλπίς\nLinguistically Admissible\nMiddle-Platonic immutability poses a direct classical philosophical objection to divine incarnation\nDirectly grounded in Celsus's conditional argument in Contra Celsum 4.14 (εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ) and anti-bodily critique in 5.14."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Middle-Platonic immutability poses a direct classical philosophical objection to divine incarnation",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε ... ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων ... εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ... ἀτεχνῶς σκωλήκων ἡ ἐλπίς\nLinguistically Admissible\nMiddle-Platonic immutability poses a direct classical philosophical objection to divine incarnation\nDirectly grounded in Celsus's conditional argument in Contra Celsum 4.14 (εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ) and anti-bodily critique in 5.14."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε ... ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων ... εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ... ἀτεχνῶς σκωλήκων ἡ ἐλπίς"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Hostile second-century pagan polemic independently corroborates core Christian crucifixion and witness claims",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε ... ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων ... εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ... ἀτεχνῶς σκωλήκων ἡ ἐλπίς\nLinguistically Admissible\nHostile second-century pagan polemic independently corroborates core Christian crucifixion and witness claims\nDirectly grounded in Celsus's adversarial concessions (including Contra Celsum 2.55 mocking the female resurrection witness) presupposing widespread second-century Christian proclamation."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Hostile second-century pagan polemic independently corroborates core Christian crucifixion and witness claims",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε ... ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων ... εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ... ἀτεχνῶς σκωλήκων ἡ ἐλπίς\nLinguistically Admissible\nHostile second-century pagan polemic independently corroborates core Christian crucifixion and witness claims\nDirectly grounded in Celsus's adversarial concessions (including Contra Celsum 2.55 mocking the female resurrection witness) presupposing widespread second-century Christian proclamation."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε ... ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων ... εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ... ἀτεχνῶς σκωλήκων ἡ ἐλπίς"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.031",
+    "hingeOrDomain": "Hinge 3 and historical testimony, Middle-Platonic incarnation critique and hostile corroboration",
+    "title": "Middle-Platonic immutability critique and hostile concessions in Celsus (Origen, Contra Celsum 2.55; 4.14; 5.14)",
+    "sourceIds": [
+     "SRC.HISC.CELSUS.CONTRA"
+    ],
+    "language": "Greek",
+    "originalPhrase": "τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε ... ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων ... εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ... ἀτεχνῶς σκωλήκων ἡ ἐλπίς",
+    "transliteration": "tis touto eide? gynē paroistros, hōs phate ... ho theos agathos estin kai kalos kai eudaimōn ... ei dē es anthrōpous kateisi, metabolēs autōi dei ... atechnōs skōlēkōn hē elpis",
+    "morphologicalAndSyntacticAnalysis": "In Contra Celsum 4.14, the Middle-Platonist philosopher Celsus invokes Platonic divine perfection axioms (Plato, Republic 380d-381c: ὁ θεὸς ἀγαθός ἐστι καὶ καλὸς καὶ εὐδαίμων) to argue against Christian incarnation by conditional syllogism: εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ ('if indeed he descends to mortals, he requires change', arguing that any change in a perfect being must be from better to worse). In 5.14, Celsus likewise mocks Christian bodily resurrection as ἀτεχνῶς σκωλήκων ἡ ἐλπίς ('literally the hope of worms'), reflecting classical Platonic disdain for material embodiment. Yet across Books 1-2 (including 2.55: τίς τοῦτο εἶδε; γυνὴ πάροιστρος, ὥς φατε, 'Who saw this? A hysterical woman, as you say', targeting Mary Magdalene), Celsus's hostile polemic independently presupposes and concedes widely known Gospel claims regarding Jesus' crucifixion, reported wonders (attributed by Celsus to Egyptian sorcery), female resurrection witnesses, and Christian divine devotion.",
+    "secondTempleAndManuscriptEvidence": "Celsus's treatise Alethes Logos ('True Doctrine', composed ca. 177-180 CE under Marcus Aurelius) survives exclusively through extensive verbatim quotations preserved in Origen's eight-book refutation Contra Celsum (composed ca. 248 CE in Caesarea; transmitted primarily by the 13th-century Codex Vaticanus Graecus 386 alongside Philocalia extracts and the 6th-7th century Tura papyrus fragments covering Books 1-2; critical editions M. Borret, SC 132-227, and M. Marcovich, Brill 2001). Because Origen quotes an explicit adversary to answer him clause by clause, Celsus provides both a primary second-century philosophical objection to divine incarnation and an independent hostile witness to early Christian kerygmatic claims.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.HISC.CELSUS.PLATONIC_INCARNATION_OBJECTION",
+      "readingLabel": "Middle-Platonic immutability poses a direct classical philosophical objection to divine incarnation",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in Celsus's conditional argument in Contra Celsum 4.14 (εἰ δὴ ἐς ἀνθρώπους κάτεισι, μεταβολῆς αὐτῷ δεῖ) and anti-bodily critique in 5.14."
+     },
+     {
+      "readingId": "R.HISC.CELSUS.HOSTILE_CONCESSION_EVIDENCE",
+      "readingLabel": "Hostile second-century pagan polemic independently corroborates core Christian crucifixion and witness claims",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in Celsus's adversarial concessions (including Contra Celsum 2.55 mocking the female resurrection witness) presupposing widespread second-century Christian proclamation."
+     }
+    ],
+    "frictionResolutionSummary": "Celsus's preserved fragments document both the genuine classical Platonic philosophical resistance to divine embodiment (which incarnational two-natures accounts must answer) and independent hostile attestation of second-century Christian testimony. Both readings pass Stage 1 openly.",
+    "formalWitnessTheorem": "DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Frame.qualified_predications",
+    "witnessModuleName": "DDF.Theology.IncarnationTwoNaturesLogicalConsistency",
+    "witnessTypeSignature": "∀ {Person : Type u_1} {Nature : Type u_2} (m : DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Frame Person Nature) {p : Person}, m.Realizes p → And (And (m.HasVia p m.divine DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Omniscient) (m.HasVia p m.human fun x ↦ Not (DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Omniscient x))) (And (And (m.HasVia p m.divine DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Immortal) (m.HasVia p m.human fun x ↦ Not (DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Immortal x))) (And (m.HasVia p m.human DDF.Theology.IncarnationTwoNaturesLogicalConsistency.FiniteGrowth) (And (m.HasVia p m.human DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Mortal) (m.HasVia p m.human DDF.Theology.IncarnationTwoNaturesLogicalConsistency.EmbodiedSuffering))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.HISC.CELSUS.CONTRA",
+     "kind": "Historical",
+     "title": "Celsus, Alethes Logos in Origen's Contra Celsum (Pagan Philosophical Critique)",
+     "sourceDigest": "e01a0ec90de30c51768fcf7322ac5cbf3ded50f0063770f2a6f63ff9997bbac3",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.HISC.CELSUS.PLATONIC_INCARNATION_OBJECTION",
+     "sourceId": "SRC.HISC.CELSUS.CONTRA",
+     "label": "Middle-Platonic immutability poses a deep philosophical objection to incarnation and bodily rising",
+     "originalBasis": "Celsus argues in Contra Celsum 4.14 and 5.14 that divine perfection excludes descent into mutable flesh and that bodily resurrection contradicts rational liberation of the soul.",
+     "formalParameterTag": "philosophy.ancient_skeptic.celsus_immutability_critique",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISC.CELSUS.HOSTILE_CONCESSION_EVIDENCE",
+     "sourceId": "SRC.HISC.CELSUS.CONTRA",
+     "label": "Hostile pagan polemic independently corroborates second-century Christian core kerygma",
+     "originalBasis": "Even while mocking female resurrection witnesses (2.55) and attributing wonders to sorcery, Celsus presupposes widely known Gospel narratives of Jesus's crucifixion, miracle reports, and resurrection proclamation.",
+     "formalParameterTag": "history.hostile_witness.celsus_corroboration",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2be063a14c4ae6568321fc2626b812a946a0607f3e655a7d977eab6c9c9a2f39"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Middle-Platonic immutability poses a direct classical philosophical objection to divine incarnation",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2be063a14c4ae6568321fc2626b812a946a0607f3e655a7d977eab6c9c9a2f39"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Hostile second-century pagan polemic independently corroborates core Christian crucifixion and witness claims",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2be063a14c4ae6568321fc2626b812a946a0607f3e655a7d977eab6c9c9a2f39"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2be063a14c4ae6568321fc2626b812a946a0607f3e655a7d977eab6c9c9a2f39"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2be063a14c4ae6568321fc2626b812a946a0607f3e655a7d977eab6c9c9a2f39"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2be063a14c4ae6568321fc2626b812a946a0607f3e655a7d977eab6c9c9a2f39"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2be063a14c4ae6568321fc2626b812a946a0607f3e655a7d977eab6c9c9a2f39"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2be063a14c4ae6568321fc2626b812a946a0607f3e655a7d977eab6c9c9a2f39"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2be063a14c4ae6568321fc2626b812a946a0607f3e655a7d977eab6c9c9a2f39"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2be063a14c4ae6568321fc2626b812a946a0607f3e655a7d977eab6c9c9a2f39"
+  }
+ ]
+}

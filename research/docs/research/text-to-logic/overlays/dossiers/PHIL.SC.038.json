@@ -1,0 +1,643 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.038",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.038",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "f20640041ba679b9bba4e4d04bf6ce65a7588d413e5589bacb29f9e050e2a751"
+    },
+    "text": "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω",
+    "status": "extant",
+    "editionRef": "PHIL.SC.038 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.038",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "1e6600629366cad5f4237490cfef589f389c44d15043c407da9ff0e4a47a0365"
+    },
+    "text": "NA28 and SBLGNT print the short form, supported by א A B C. Compare the negative plus εὑρίσκω in D Ψ and Byzantine transmission. P46 has no extant Romans 7:18. Its gap after 6:14 reaches 8:15. Augustine’s early Expositio 44-46 and later Contra duas I.17-22 illustrate a change of speaker placement. Prosopopoeia remains a rhetorical hypothesis.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.038 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 7:14",
+     "startToken": "45007014002",
+     "endToken": "45007014002",
+     "sourceHash": "c51475aa7fc253ea0eb059083fbad7321e9460839455f5059957920fe79ceafa"
+    },
+    "text": "γάρ",
+    "status": "extant",
+    "editionRef": "SRC.NT.PAUL.ROM.7.14-8.4, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 7:7",
+     "startToken": "45007007002",
+     "endToken": "45007007002",
+     "sourceHash": "9a4590724ecec27e1477fb954624fc9d27b7368066cc6b5393d8bf1c9731cbad"
+    },
+    "text": "οὖν",
+    "status": "extant",
+    "editionRef": "SRC.NT.ROM.7.7-13, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 8:1",
+     "startToken": "45008001002",
+     "endToken": "45008001002",
+     "sourceHash": "047e7f487c66cd658d79f93a76dfb6028e08ee1cc1f82fbb5cec056ad858e433"
+    },
+    "text": "ἄρα",
+    "status": "extant",
+    "editionRef": "SRC.SE8.ROM.8.1-4, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.AG.AUGROMEARLY",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "e480a4506f21e8d76ff8a20d18d2896ab68ac03ffa0b04c990b15b56ca0010a0"
+    },
+    "text": "Augustine, Expositio quarundam propositionum ex epistula ad Romanos 44-46",
+    "status": "extant",
+    "editionRef": "SRC.HIS.AG.AUGROMEARLY registered title"
+   },
+   {
+    "id": "S4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.AG.AUGPEL",
+     "startToken": "S4",
+     "endToken": "S4",
+     "sourceHash": "1f757ec72d30c3ef9fe2020c8ec71731a45640893fe7f9f956a35e4500b4421d"
+    },
+    "text": "Augustine, Against Two Letters of the Pelagians I.17-22",
+    "status": "extant",
+    "editionRef": "SRC.HIS.AG.AUGPEL registered title"
+   },
+   {
+    "id": "S5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.AG.AUGCONF8",
+     "startToken": "S5",
+     "endToken": "S5",
+     "sourceHash": "f5571c600d54a558dd10aea2e6b881e1dd30a2782ce7de90662fce25e93a6784"
+    },
+    "text": "Augustine, Confessions VIII.5.10-11",
+    "status": "extant",
+    "editionRef": "SRC.HIS.AG.AUGCONF8 registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.038",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "2548a5a98b1459b1159b5577e5db0dc004f3525030c32e7afac235066d20691b"
+    },
+    "text": "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω\nLinguistically Admissible\nWilling without achievement\nThe adversative pair and 7:19 retain the discrepancy in either text.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.038 verdict 1, PHIL.SC.038.local.1, SRC.NT.PAUL.ROM.7.14-8.4, SRC.NT.ROM.7.7-13, SRC.SE8.ROM.8.1-4, SRC.HIS.AG.AUGROMEARLY, SRC.HIS.AG.AUGPEL, SRC.HIS.AG.AUGCONF8"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.038",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "52e3c4e04fd574087f1db6cebe8cc26bfdcea3474c313d608f3becc6ae983721"
+    },
+    "text": "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω\nLinguistically Admissible\nA represented speaker\nFirst person permits a staged voice as well as self-report.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.038 verdict 2, PHIL.SC.038.local.2, SRC.NT.PAUL.ROM.7.14-8.4, SRC.NT.ROM.7.7-13, SRC.SE8.ROM.8.1-4, SRC.HIS.AG.AUGROMEARLY, SRC.HIS.AG.AUGPEL, SRC.HIS.AG.AUGCONF8"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.038",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "1579ad6379573007145dd0be94c9446defe929df193aa1f4c59ec4332328a76d"
+    },
+    "text": "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω\nLinguistically Constrained\nPresent tense fixes the Christian status of Paul\nTense and person do not settle dramatic identity or the historical situation.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.038 verdict 3, PHIL.SC.038.local.3, SRC.NT.PAUL.ROM.7.14-8.4, SRC.NT.ROM.7.7-13, SRC.SE8.ROM.8.1-4, SRC.HIS.AG.AUGROMEARLY, SRC.HIS.AG.AUGPEL, SRC.HIS.AG.AUGCONF8"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω",
+      "senseId": "PHIL.SC.038.local.1"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The adversative pair and 7:19 retain the discrepancy in either text.",
+    "citation": "PHIL.SC.038 verdict 1, PHIL.SC.038.local.1, SRC.NT.PAUL.ROM.7.14-8.4, SRC.NT.ROM.7.7-13, SRC.SE8.ROM.8.1-4, SRC.HIS.AG.AUGROMEARLY, SRC.HIS.AG.AUGPEL, SRC.HIS.AG.AUGCONF8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω",
+      "senseId": "PHIL.SC.038.local.2"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "First person permits a staged voice as well as self-report.",
+    "citation": "PHIL.SC.038 verdict 2, PHIL.SC.038.local.2, SRC.NT.PAUL.ROM.7.14-8.4, SRC.NT.ROM.7.7-13, SRC.SE8.ROM.8.1-4, SRC.HIS.AG.AUGROMEARLY, SRC.HIS.AG.AUGPEL, SRC.HIS.AG.AUGCONF8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Tense and person do not settle dramatic identity or the historical situation.",
+    "citation": "PHIL.SC.038 verdict 3, PHIL.SC.038.local.3, SRC.NT.PAUL.ROM.7.14-8.4, SRC.NT.ROM.7.7-13, SRC.SE8.ROM.8.1-4, SRC.HIS.AG.AUGROMEARLY, SRC.HIS.AG.AUGPEL, SRC.HIS.AG.AUGCONF8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω",
+      "senseId": "PHIL.SC.038.local.3"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Tense and person do not settle dramatic identity or the historical situation.",
+    "citation": "PHIL.SC.038 verdict 3, PHIL.SC.038.local.3, SRC.NT.PAUL.ROM.7.14-8.4, SRC.NT.ROM.7.7-13, SRC.SE8.ROM.8.1-4, SRC.HIS.AG.AUGROMEARLY, SRC.HIS.AG.AUGPEL, SRC.HIS.AG.AUGCONF8",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "NA28 and SBLGNT print the short form, supported by א A B C. Compare the negative plus εὑρίσκω in D Ψ and Byzantine transmission. P46 has no extant Romans 7:18. Its gap after 6:14 reaches 8:15. Augustine’s early Expositio 44-46 and later Contra duas I.17-22 illustrate a change of speaker placement. Prosopopoeia remains a rhetorical hypothesis."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "γάρ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "οὖν"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "ἄρα"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Augustine, Expositio quarundam propositionum ex epistula ad Romanos 44-46"
+      ]
+     },
+     {
+      "site": "S4",
+      "status": "extant",
+      "contains": [
+       "Augustine, Against Two Letters of the Pelagians I.17-22"
+      ]
+     },
+     {
+      "site": "S5",
+      "status": "extant",
+      "contains": [
+       "Augustine, Confessions VIII.5.10-11"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Willing without achievement",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω\nLinguistically Admissible\nWilling without achievement\nThe adversative pair and 7:19 retain the discrepancy in either text."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Willing without achievement",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω\nLinguistically Admissible\nWilling without achievement\nThe adversative pair and 7:19 retain the discrepancy in either text."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. A represented speaker",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω\nLinguistically Admissible\nA represented speaker\nFirst person permits a staged voice as well as self-report."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. A represented speaker",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω\nLinguistically Admissible\nA represented speaker\nFirst person permits a staged voice as well as self-report."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. Present tense fixes the Christian status of Paul",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω\nLinguistically Constrained\nPresent tense fixes the Christian status of Paul\nTense and person do not settle dramatic identity or the historical situation."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. Present tense fixes the Christian status of Paul",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω\nLinguistically Constrained\nPresent tense fixes the Christian status of Paul\nTense and person do not settle dramatic identity or the historical situation."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.038",
+    "hingeOrDomain": "Agency, formation and grace",
+    "title": "Willing and doing from Romans 7:14 to 8:4",
+    "sourceIds": [
+     "SRC.NT.PAUL.ROM.7.14-8.4",
+     "SRC.NT.ROM.7.7-13",
+     "SRC.SE8.ROM.8.1-4",
+     "SRC.HIS.AG.AUGROMEARLY",
+     "SRC.HIS.AG.AUGPEL",
+     "SRC.HIS.AG.AUGCONF8"
+    ],
+    "language": "Greek",
+    "originalPhrase": "τὸ θέλειν παράκειταί μοι … τὸ δὲ κατεργάζεσθαι τὸ καλὸν οὔ … οὐχ εὑρίσκω",
+    "transliteration": "to thelein parakeitai moi, to de katergazesthai to kalon ou, ouch heuriskō",
+    "morphologicalAndSyntacticAnalysis": "Two articular present infinitives contrast willing (θέλω) with accomplishing (κατεργάζομαι). The dative marks the person for whom willing lies ready. παράκειται is third singular. The shorter reading leaves the second predication elliptical. The expanded first singular makes failure to find explicit. The repeated first person in 7:15-25 shifts to the proclamation in 8:1-4. Autobiographical reference, location under Law and a dramatized voice answer different questions.",
+    "secondTempleAndManuscriptEvidence": "NA28 and SBLGNT print the short form, supported by א A B C. Compare the negative plus εὑρίσκω in D Ψ and Byzantine transmission. P46 has no extant Romans 7:18. Its gap after 6:14 reaches 8:15. Augustine’s early Expositio 44-46 and later Contra duas I.17-22 illustrate a change of speaker placement. Prosopopoeia remains a rhetorical hypothesis.",
+    "readingVerdicts": [
+     {
+      "readingId": null,
+      "readingLabel": "Willing without achievement",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The adversative pair and 7:19 retain the discrepancy in either text."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "A represented speaker",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "First person permits a staged voice as well as self-report."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Present tense fixes the Christian status of Paul",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Tense and person do not settle dramatic identity or the historical situation."
+     }
+    ],
+    "frictionResolutionSummary": "Neither reading quantifies over all future circumstances. The conflict does not decide impossibility.",
+    "formalWitnessTheorem": "DDF.Kernel.TextLogicBridge.willing_gap_raw",
+    "witnessModuleName": "DDF.Kernel.TextLogic.Agency",
+    "witnessTypeSignature": "DDF.Kernel.TextLogicBridge.TextHolds DDF.Kernel.TextLogicBridge.Corpus.willing_gap List.nil",
+    "witnessAxiomProfile": "propext/Quot"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.PAUL.ROM.7.14-8.4",
+     "kind": "Scripture",
+     "title": "The captive speaker and the verdict in Christ",
+     "sourceDigest": "cde2f01cebd989bd9e115d87349e5c941e473fd5f23c88e774794a5fbce07fdf",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Quoted from 7:24, 8:1. NA28 ends 8:1 at the name of Jesus. The walking qualification occurs in 8:4. The two excerpts follow the cry in 7:24 across the thanksgiving in 7:25.",
+       "stability": "NA28 main text"
+      },
+      {
+       "editionOrManuscript": "Vaticanus (03)",
+       "variantNote": "At 8:1 the verse ends with the abbreviated names of Christ and Jesus, before the explanatory clause in 8:2.",
+       "stability": "Attests the short ending"
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 7:14-25,8:1-4",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.ROM.7.7-13",
+     "kind": "Scripture",
+     "title": "Romans 7:7-13 (Sin exploits a holy command)",
+     "sourceDigest": "4a7b49bad735a135f50af344d2ba5b04de82dd15c827ca463130adccc247a924",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Sinaiticus (01) / Vaticanus (03)",
+       "variantNote": "P46 has a gap here between 6:14 and 8:15. Compare the prohibition of coveting in Exod 20:17 and Deut 5:21.",
+       "stability": "Verses 8 and 11 repeat the opportunity motif. Verse 12 calls the command holy and v. 13 makes sin the agent of death."
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 7:7-13",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE8.ROM.8.1-4",
+     "kind": "Scripture",
+     "title": "Romans 8:1-4: Freedom from condemnation in Christ",
+     "sourceDigest": "ead4f36479946d621114046a7202fb09b3303ea057025c8ba8d8c3b7aef031b1",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Michael W. Holmes, The Greek New Testament: SBL Edition (SBLGNT, 2010), CC BY 4.0",
+       "variantNote": "SBLGNT running text of Romans 8:1-4 with apparatus sigla omitted.",
+       "stability": "Text of the named edition."
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 8:1-4",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.AG.AUGROMEARLY",
+     "kind": "Historical",
+     "title": "Augustine, Expositio quarundam propositionum ex epistula ad Romanos 44-46",
+     "sourceDigest": "9c860d766847da2c09e68406aca3ce7e8cb03b6c7a70b2199db076329d7229ba",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.AG.AUGPEL",
+     "kind": "Historical",
+     "title": "Augustine, Against Two Letters of the Pelagians I.17-22",
+     "sourceDigest": "004863f03e7cd9794a177740a7233f2db8a81b22d1be51c80ed83b7cd09057ad",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.AG.AUGCONF8",
+     "kind": "Historical",
+     "title": "Augustine, Confessions VIII.5.10-11",
+     "sourceDigest": "f595b5683745d3a5b28d07dbeaf913943270b4802cec3f416990a46748ce3184",
+     "witnesses": []
+    }
+   ],
+   "readings": [],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3fea7a83feb27dd968de75e32813aa921cbb6fdcb3355d8c5b1fb1d8cbf9c3fb"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Willing without achievement",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3fea7a83feb27dd968de75e32813aa921cbb6fdcb3355d8c5b1fb1d8cbf9c3fb"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. A represented speaker",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3fea7a83feb27dd968de75e32813aa921cbb6fdcb3355d8c5b1fb1d8cbf9c3fb"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. Present tense fixes the Christian status of Paul",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3fea7a83feb27dd968de75e32813aa921cbb6fdcb3355d8c5b1fb1d8cbf9c3fb"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3fea7a83feb27dd968de75e32813aa921cbb6fdcb3355d8c5b1fb1d8cbf9c3fb"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3fea7a83feb27dd968de75e32813aa921cbb6fdcb3355d8c5b1fb1d8cbf9c3fb"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3fea7a83feb27dd968de75e32813aa921cbb6fdcb3355d8c5b1fb1d8cbf9c3fb"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3fea7a83feb27dd968de75e32813aa921cbb6fdcb3355d8c5b1fb1d8cbf9c3fb"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3fea7a83feb27dd968de75e32813aa921cbb6fdcb3355d8c5b1fb1d8cbf9c3fb"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3fea7a83feb27dd968de75e32813aa921cbb6fdcb3355d8c5b1fb1d8cbf9c3fb"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3fea7a83feb27dd968de75e32813aa921cbb6fdcb3355d8c5b1fb1d8cbf9c3fb"
+  }
+ ]
+}

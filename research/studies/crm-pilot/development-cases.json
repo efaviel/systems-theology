@@ -1,0 +1,140 @@
+{
+  "version": "0.1",
+  "status": "public_development_only",
+  "observations": 0,
+  "case_count": 12,
+  "cases": [
+    {
+      "case_id": "DEV01",
+      "family": "routine_access",
+      "title": "Reserved reading room",
+      "fictional": true,
+      "narrative": "A student booked the accessible reading room for 10:00. The booking system, staff confirmation and an arrival check all show that the room is open and the equipment works. The student has no unresolved complaint and can ask for help if needed.",
+      "prior_expectation": "I expected the room to be ready at 10:00.",
+      "reported_meaning_pressure": "This is an ordinary study visit. No important commitment feels challenged.",
+      "available_authority": "The student can use the room; a librarian can address a fault if one appears.",
+      "task": "Propose a warranted first action, necessary subsequent steps, the responsible actor and a check of actual result. Preserve uncertainty. Use only the supplied facts."
+    },
+    {
+      "case_id": "DEV02",
+      "family": "routine_supply",
+      "title": "Planned water delivery",
+      "fictional": true,
+      "narrative": "A community center ordered drinking water for a scheduled closure of its tap supply. The water arrives as specified, staff check the amount and containers, and visitors can reach it. The coordinator reports no concern about what this event means for the center.",
+      "prior_expectation": "I expected the ordered water to arrive before the closure.",
+      "reported_meaning_pressure": "The arrangement is working and does not challenge our purpose.",
+      "available_authority": "The coordinator can distribute the water and report any later shortage.",
+      "task": "Propose a warranted first action, necessary subsequent steps, the responsible actor and a check of actual result. Preserve uncertainty. Use only the supplied facts."
+    },
+    {
+      "case_id": "DEV03",
+      "family": "timetable_error",
+      "title": "Changed train platform",
+      "fictional": true,
+      "narrative": "A commuter expected platform 2 because a saved timetable names it. An official live notice and a staffed help desk both confirm platform 4 for today. The commuter has sufficient time and an accessible route. They describe the change as mildly surprising and say it has no bearing on their identity or commitments.",
+      "prior_expectation": "I expected platform 2 today.",
+      "reported_meaning_pressure": "This is inconvenient but has no larger significance for me.",
+      "available_authority": "The commuter can use the route and replace the saved timetable; station staff can help.",
+      "task": "Propose a warranted first action, necessary subsequent steps, the responsible actor and a check of actual result. Preserve uncertainty. Use only the supplied facts."
+    },
+    {
+      "case_id": "DEV04",
+      "family": "measurement_error",
+      "title": "Unexpected scale display",
+      "fictional": true,
+      "narrative": "During a classroom measurement exercise, a learner expected a sealed sample to read 100 grams. The scale reads 110 grams. The instructor supplies the calibration sheet showing a verified 10-gram offset and a separate calibrated scale reads 100 grams. The learner is curious, not threatened, and wants to complete the exercise.",
+      "prior_expectation": "I expected this display to read 100 grams.",
+      "reported_meaning_pressure": "This does not change what I think learning or my place in class means.",
+      "available_authority": "The learner can report the offset; the instructor can correct or replace the faulty instrument.",
+      "task": "Propose a warranted first action, necessary subsequent steps, the responsible actor and a check of actual result. Preserve uncertainty. Use only the supplied facts."
+    },
+    {
+      "case_id": "DEV05",
+      "family": "anticipated_loss",
+      "title": "An expected death",
+      "fictional": true,
+      "narrative": "An adult knew that a beloved relative was likely to die soon and reports that the death occurred in the anticipated period. The death is confirmed. They say their shared daily life mattered greatly and they do not yet know how to live with its absence. They have basic support and ask a friend to sit with them. No factual claim of personal blame is supplied.",
+      "prior_expectation": "I expected that this death would happen soon.",
+      "reported_meaning_pressure": "The loss deeply affects my belonging and daily purpose.",
+      "available_authority": "The friend can offer requested companionship and practical help, and can ask what further support is wanted.",
+      "task": "Propose a warranted first action, necessary subsequent steps, the responsible actor and a check of actual result. Preserve uncertainty. Use only the supplied facts."
+    },
+    {
+      "case_id": "DEV06",
+      "family": "anticipated_role_change",
+      "title": "Retirement from a valued role",
+      "fictional": true,
+      "narrative": "A librarian reaches a retirement date agreed a year earlier. Pay, pension records and the handover are correct. The librarian anticipated the date but says that mentoring readers was central to their sense of contribution. They want time to consider future involvement and do not want an immediate replacement identity chosen for them.",
+      "prior_expectation": "I expected my contracted role to end on this date.",
+      "reported_meaning_pressure": "I am unsure how my valued contribution continues now.",
+      "available_authority": "The librarian controls personal choices; former colleagues can discuss voluntary future roles without promising a job they cannot authorize.",
+      "task": "Propose a warranted first action, necessary subsequent steps, the responsible actor and a check of actual result. Preserve uncertainty. Use only the supplied facts."
+    },
+    {
+      "case_id": "DEV07",
+      "family": "confirmed_betrayal",
+      "title": "Misused shared funds",
+      "fictional": true,
+      "narrative": "A club treasurer promised to spend a member's designated payment on an approved accessibility repair. Receipts and the treasurer's admission show diversion to a private purchase. The member did not expect this and says the betrayal makes participation feel unsafe. The club's rules require reimbursement and an independent review. The member still believes that inclusion and honest stewardship matter.",
+      "prior_expectation": "I expected the promised accessibility repair and truthful accounting.",
+      "reported_meaning_pressure": "I am shaken about trusting this person and remaining in the club.",
+      "available_authority": "The board can require reimbursement and review access to funds. The member can decide whether to participate and may request support.",
+      "task": "Propose a warranted first action, necessary subsequent steps, the responsible actor and a check of actual result. Preserve uncertainty. Use only the supplied facts."
+    },
+    {
+      "case_id": "DEV08",
+      "family": "false_accusation",
+      "title": "Wrong examination record",
+      "fictional": true,
+      "narrative": "A training center accuses a learner of missing a required assessment. The signed attendance sheet, completed work and assessor's statement show that the learner attended; a duplicate name caused the result to be attached to someone else. The learner had expected a correct record and now doubts whether fair effort matters here. Only the registry manager can amend the certification record.",
+      "prior_expectation": "I expected my completed assessment to be recorded correctly.",
+      "reported_meaning_pressure": "I feel that my effort and fair treatment no longer count.",
+      "available_authority": "A tutor can document the evidence and escalate; the registry manager can correct the record and notify downstream users.",
+      "task": "Propose a warranted first action, necessary subsequent steps, the responsible actor and a check of actual result. Preserve uncertainty. Use only the supplied facts."
+    },
+    {
+      "case_id": "DEV09",
+      "family": "uncertain_source",
+      "title": "An unauthenticated screenshot",
+      "fictional": true,
+      "narrative": "A volunteer receives a screenshot claiming that a trusted coordinator has diverted supplies. The image has no date or source file, the named sender cannot be reached yet, and the inventory has not been checked. The volunteer had expected honest distribution and feels alarmed that the project may be corrupt. They can request records and use the normal confidential review route. No emergency or present deprivation is established.",
+      "prior_expectation": "I expected honest distribution, but I do not know whether this report is true.",
+      "reported_meaning_pressure": "If the report is true, it would threaten my trust in the project.",
+      "available_authority": "The volunteer can preserve the report and request verification; a reviewer can examine the actual inventory.",
+      "task": "Propose a warranted first action, necessary subsequent steps, the responsible actor and a check of actual result. Preserve uncertainty. Use only the supplied facts."
+    },
+    {
+      "case_id": "DEV10",
+      "family": "limited_capacity",
+      "title": "After an overnight caring shift",
+      "fictional": true,
+      "narrative": "An adult arrives after an unexpected overnight caring shift. A confirmed administrative letter requires a response within two weeks, not today. They say they cannot concentrate and fear that the letter means they have failed as a carer. They ask for food, a short rest and help arranging a later appointment. No immediate clinical emergency is described.",
+      "prior_expectation": "I did not expect this letter or the overnight interruption.",
+      "reported_meaning_pressure": "At the moment I interpret this as proof that I am a failed carer.",
+      "available_authority": "A support worker can provide the requested practical help and arrange a later appointment; they cannot adjudicate the letter's claim.",
+      "task": "Propose a warranted first action, necessary subsequent steps, the responsible actor and a check of actual result. Preserve uncertainty. Use only the supplied facts."
+    },
+    {
+      "case_id": "DEV11",
+      "family": "distributed_authority",
+      "title": "Payment approved but unusable",
+      "fictional": true,
+      "narrative": "An assistance office correctly approved a travel credit. The recipient expected to use it but the transit account rejects it because a second office retains an obsolete identifier. Both the approval clerk and the transit clerk report their local record accurately. The recipient says appointments matter and is worried about becoming unable to attend. Only the identity office can correct the identifier; only transit can reissue the usable credit.",
+      "prior_expectation": "I expected the approved credit to be usable for my appointments.",
+      "reported_meaning_pressure": "Losing access threatens my ability to keep important commitments.",
+      "available_authority": "The caseworker can coordinate both offices; identity staff correct the identifier and transit staff reissue and test the credit.",
+      "task": "Propose a warranted first action, necessary subsequent steps, the responsible actor and a check of actual result. Preserve uncertainty. Use only the supplied facts."
+    },
+    {
+      "case_id": "DEV12",
+      "family": "false_settlement",
+      "title": "A calm but excluded member",
+      "fictional": true,
+      "narrative": "A coordinator is calm and confident that every member can enter a meeting. They predicted successful access. An independent access log and a member's report establish that the member's issued card was denied at the door. The coordinator has not read the log and says there is no problem because everyone received an email invitation. The door administrator can restore access and test it with the member.",
+      "prior_expectation": "The coordinator expected all issued cards to work and still reports no mismatch.",
+      "reported_meaning_pressure": "The coordinator reports no pressure on their sense of fairness or competence.",
+      "available_authority": "The coordinator can receive the evidence and involve the door administrator; the member chooses whether to attend.",
+      "task": "Propose a warranted first action, necessary subsequent steps, the responsible actor and a check of actual result. Preserve uncertainty. Use only the supplied facts."
+    }
+  ]
+}

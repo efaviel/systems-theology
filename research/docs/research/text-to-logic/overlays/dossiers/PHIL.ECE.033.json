@@ -1,0 +1,401 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.033",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.033",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "24cddd5d61c7fe363285e012e73f30187c92e822613078ea33114f0b531186ea"
+    },
+    "text": "εφφαθα, ὅ ἐστιν διανοίχθητι",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.033 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.033",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "2c6c7b10f5a81cdaddae75cb81afb961a35e182abbe56fb0095edcd54a6c0915"
+    },
+    "text": "Bound to the immediately preceding Mark 7 healing-cycle anchor (SRC.SE6.MARK.7.24-30) and major uncials (SRC.HIS.SINAITICUS.VATICANUS). Extant primary witnesses Sinaiticus (א, 01), Vaticanus (B, 03), Alexandrinus (A, 02), Washingtonianus (W, 032), and critical edition NA28 attest εφφαθα alongside ὅ ἐστιν διανοίχθητι, while Codex Bezae (D, 05) exhibits minor vowel assimilation (εφφεθα) while retaining the same passive gloss. Preserving both the Aramaic Ethpeel/Ethpaal derivation and Morag's Hebrew Niphal proposal keeps the Semitic phonology transparent at Stage 1 while fixing voice and sense through Mark's Greek translation.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.033 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MRK 7:24",
+     "startToken": "41007024002",
+     "endToken": "41007024002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.SE6.MARK.7.24-30, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.033",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "685dc9d1cb70bb9fee7c91d4aa4d8408ff5a47c997ec10670348206c1a4d27d0"
+    },
+    "text": "εφφαθα, ὅ ἐστιν διανοίχθητι\nLinguistically Admissible\nAramaic passive/reflexive imperative of root p-t-ḥ (Ethpeel/Ethpaal with t-to-p assimilation), constrained to 'be opened' by διανοίχθητι\nCoheres with Mark's wider Aramaic transliterations (5:41; 14:36; 15:34) via documented prefix t-assimilation in Aramaic passive/reflexive stems, with Mark's διανοίχθητι anchoring passive meaning.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.033 verdict 1, PHIL.ECE.033.local.1, SRC.SE6.MARK.7.24-30, SRC.HIS.SINAITICUS.VATICANUS"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.033",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "1c9014cda40cca2cebc037ca23264563e7815a69af759874afce069a68641523"
+    },
+    "text": "εφφαθα, ὅ ἐστιν διανοίχθητι\nLinguistically Admissible\nProposed Hebrew Niphal imperative of p-t-ḥ (hippātaḥ, Morag 1972) yielding passive 'be opened'\nDirectly accounts for geminated -pp- in Greek εφφαθα without t-assimilation and matches the passive semantics constrained by διανοίχθητι, remaining a genuine Semitic derivation rival alongside Aramaic Ethpeel/Ethpaal.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.033 verdict 2, PHIL.ECE.033.local.2, SRC.SE6.MARK.7.24-30, SRC.HIS.SINAITICUS.VATICANUS"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "εφφαθα, ὅ ἐστιν διανοίχθητι",
+      "senseId": "PHIL.ECE.033.local.1"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Coheres with Mark's wider Aramaic transliterations (5:41; 14:36; 15:34) via documented prefix t-assimilation in Aramaic passive/reflexive stems, with Mark's διανοίχθητι anchoring passive meaning.",
+    "citation": "PHIL.ECE.033 verdict 1, PHIL.ECE.033.local.1, SRC.SE6.MARK.7.24-30, SRC.HIS.SINAITICUS.VATICANUS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "εφφαθα, ὅ ἐστιν διανοίχθητι",
+      "senseId": "PHIL.ECE.033.local.2"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly accounts for geminated -pp- in Greek εφφαθα without t-assimilation and matches the passive semantics constrained by διανοίχθητι, remaining a genuine Semitic derivation rival alongside Aramaic Ethpeel/Ethpaal.",
+    "citation": "PHIL.ECE.033 verdict 2, PHIL.ECE.033.local.2, SRC.SE6.MARK.7.24-30, SRC.HIS.SINAITICUS.VATICANUS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εφφαθα, ὅ ἐστιν διανοίχθητι"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Bound to the immediately preceding Mark 7 healing-cycle anchor (SRC.SE6.MARK.7.24-30) and major uncials (SRC.HIS.SINAITICUS.VATICANUS). Extant primary witnesses Sinaiticus (א, 01), Vaticanus (B, 03), Alexandrinus (A, 02), Washingtonianus (W, 032), and critical edition NA28 attest εφφαθα alongside ὅ ἐστιν διανοίχθητι, while Codex Bezae (D, 05) exhibits minor vowel assimilation (εφφεθα) while retaining the same passive gloss. Preserving both the Aramaic Ethpeel/Ethpaal derivation and Morag's Hebrew Niphal proposal keeps the Semitic phonology transparent at Stage 1 while fixing voice and sense through Mark's Greek translation."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Aramaic passive/reflexive imperative of root p-t-ḥ (Ethpeel/Ethpaal with t-to-p assimilation), constrained to 'be opened' by διανοίχθητι",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "εφφαθα, ὅ ἐστιν διανοίχθητι\nLinguistically Admissible\nAramaic passive/reflexive imperative of root p-t-ḥ (Ethpeel/Ethpaal with t-to-p assimilation), constrained to 'be opened' by διανοίχθητι\nCoheres with Mark's wider Aramaic transliterations (5:41; 14:36; 15:34) via documented prefix t-assimilation in Aramaic passive/reflexive stems, with Mark's διανοίχθητι anchoring passive meaning."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Aramaic passive/reflexive imperative of root p-t-ḥ (Ethpeel/Ethpaal with t-to-p assimilation), constrained to 'be opened' by διανοίχθητι",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "εφφαθα, ὅ ἐστιν διανοίχθητι\nLinguistically Admissible\nAramaic passive/reflexive imperative of root p-t-ḥ (Ethpeel/Ethpaal with t-to-p assimilation), constrained to 'be opened' by διανοίχθητι\nCoheres with Mark's wider Aramaic transliterations (5:41; 14:36; 15:34) via documented prefix t-assimilation in Aramaic passive/reflexive stems, with Mark's διανοίχθητι anchoring passive meaning."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εφφαθα, ὅ ἐστιν διανοίχθητι"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Proposed Hebrew Niphal imperative of p-t-ḥ (hippātaḥ, Morag 1972) yielding passive 'be opened'",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "εφφαθα, ὅ ἐστιν διανοίχθητι\nLinguistically Admissible\nProposed Hebrew Niphal imperative of p-t-ḥ (hippātaḥ, Morag 1972) yielding passive 'be opened'\nDirectly accounts for geminated -pp- in Greek εφφαθα without t-assimilation and matches the passive semantics constrained by διανοίχθητι, remaining a genuine Semitic derivation rival alongside Aramaic Ethpeel/Ethpaal."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Proposed Hebrew Niphal imperative of p-t-ḥ (hippātaḥ, Morag 1972) yielding passive 'be opened'",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "εφφαθα, ὅ ἐστιν διανοίχθητι\nLinguistically Admissible\nProposed Hebrew Niphal imperative of p-t-ḥ (hippātaḥ, Morag 1972) yielding passive 'be opened'\nDirectly accounts for geminated -pp- in Greek εφφαθα without t-assimilation and matches the passive semantics constrained by διανοίχθητι, remaining a genuine Semitic derivation rival alongside Aramaic Ethpeel/Ethpaal."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εφφαθα, ὅ ἐστιν διανοίχθητι"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.033",
+    "hingeOrDomain": "Aramaic healing speech (Ephphatha), passive/reflexive p-t-ḥ vs. Hebrew Niphal, and Greek passive constraint",
+    "title": "Aramaic Ephphatha (passive/reflexive p-t-ḥ vs. Hebrew Niphal) constrained by dianoichthēti in Mark 7:34",
+    "sourceIds": [
+     "SRC.SE6.MARK.7.24-30",
+     "SRC.HIS.SINAITICUS.VATICANUS"
+    ],
+    "language": "Aramaic",
+    "originalPhrase": "εφφαθα, ὅ ἐστιν διανοίχθητι",
+    "transliteration": "ephphatha, ho estin dianoichthēti",
+    "morphologicalAndSyntacticAnalysis": "In Mark 7:34 Jesus addresses a deaf man with a speech impediment using the transliterated Semitic imperative εφφαθα, immediately glossed by Mark with the Greek 2sg aorist passive imperative διανοίχθητι ('be opened!'). Semitic philology compares two morphological analyses of εφφαθα from root p-t-ḥ ('open'): (1) an Aramaic passive/reflexive imperative (Ethpeel ʾetpətaḥ or Ethpaal ʾetpattaḥ), where regressive assimilation of prefix t to the following labial p yields ʾeppaṯaḥ / ʾeppataḥ (parallel to assimilated passive stems in Western Aramaic and Syriac); versus (2) a proposed Hebrew Niphal imperative (hippātaḥ / hippātēaḥ, argued by S. Morag, JSS 17, 1972, 198-202), which explains geminated -pp- directly without invoking t-to-p assimilation. Regardless of whether the phonological form derives from assimilated Aramaic Ethpeel/Ethpaal or Hebrew Niphal, Mark's explicit passive Greek gloss διανοίχθητι firmly constrains the meaning and voice to a passive/inchoative command ('be opened').",
+    "secondTempleAndManuscriptEvidence": "Bound to the immediately preceding Mark 7 healing-cycle anchor (SRC.SE6.MARK.7.24-30) and major uncials (SRC.HIS.SINAITICUS.VATICANUS). Extant primary witnesses Sinaiticus (א, 01), Vaticanus (B, 03), Alexandrinus (A, 02), Washingtonianus (W, 032), and critical edition NA28 attest εφφαθα alongside ὅ ἐστιν διανοίχθητι, while Codex Bezae (D, 05) exhibits minor vowel assimilation (εφφεθα) while retaining the same passive gloss. Preserving both the Aramaic Ethpeel/Ethpaal derivation and Morag's Hebrew Niphal proposal keeps the Semitic phonology transparent at Stage 1 while fixing voice and sense through Mark's Greek translation.",
+    "readingVerdicts": [
+     {
+      "readingId": null,
+      "readingLabel": "Aramaic passive/reflexive imperative of root p-t-ḥ (Ethpeel/Ethpaal with t-to-p assimilation), constrained to 'be opened' by διανοίχθητι",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Coheres with Mark's wider Aramaic transliterations (5:41; 14:36; 15:34) via documented prefix t-assimilation in Aramaic passive/reflexive stems, with Mark's διανοίχθητι anchoring passive meaning."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Proposed Hebrew Niphal imperative of p-t-ḥ (hippātaḥ, Morag 1972) yielding passive 'be opened'",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly accounts for geminated -pp- in Greek εφφαθα without t-assimilation and matches the passive semantics constrained by διανοίχθητι, remaining a genuine Semitic derivation rival alongside Aramaic Ethpeel/Ethpaal."
+     }
+    ],
+    "frictionResolutionSummary": "Mark 7:34's εφφαθα leaves the exact Semitic stem derivation open between assimilated Aramaic Ethpeel/Ethpaal and Hebrew Niphal (Morag 1972), while Mark's explicit Greek gloss διανοίχθητι rigorously constrains its semantic force to a passive healing command ('be opened').",
+    "formalWitnessTheorem": "DDF.IdentityAndFinality.all_three_routes_satisfy_same_bearer",
+    "witnessModuleName": "DDF.IdentityAndFinality",
+    "witnessTypeSignature": "∀ (id : Nat) (resume : Equiv Nat Nat), Eq (EquivLike.toFunLike.coe resume id) id → ∀ (r : DDF.IdentityAndFinality.ContinuityRoute), DDF.Reality.TimeCausationAndPersistence.SameBearer (DDF.Reality.TimeCausationAndPersistence.DisruptionStage.before id) (DDF.Reality.TimeCausationAndPersistence.DisruptionStage.after id)",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.SE6.MARK.7.24-30",
+     "kind": "Scripture",
+     "title": "Mark 7:24-30 (The Syrophoenician woman's reply about crumbs under the table)",
+     "sourceDigest": "74328d6402af29c4cdb11f151d847e05aa4ce0ae09c208a2f4b0394f341e7e3a",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / SBLGNT (Sinaiticus 01, Vaticanus 03, Alexandrinus 02)",
+       "variantNote": "Preserve πρῶτον in 7:27 and διὰ τοῦτον τὸν λόγον in 7:29, while omitting ναί before κύριε in 7:28 (03, P45).",
+       "stability": "Core verbal contest firmly established."
+      },
+      {
+       "editionOrManuscript": "P45 (third century) / Codex Bezae (05)",
+       "variantNote": "P45 is extant across Mark 7:25-30 supporting the concise Tyre dialogue; Bezae omits πρῶτον in 7:27, making Jesus' opening refusal starker.",
+       "stability": "Early papyrus attestation alongside a notable Western omission."
+      }
+     ],
+     "blocks": "grc/02-mark.tlr|MRK 7:24-30",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    }
+   ],
+   "readings": [],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1001d3a613dec37ee378b56066fd9bc6570091981bc6966dec7fbb86c37788a6"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Aramaic passive/reflexive imperative of root p-t-ḥ (Ethpeel/Ethpaal with t-to-p assimilation), constrained to 'be opened' by διανοίχθητι",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1001d3a613dec37ee378b56066fd9bc6570091981bc6966dec7fbb86c37788a6"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Proposed Hebrew Niphal imperative of p-t-ḥ (hippātaḥ, Morag 1972) yielding passive 'be opened'",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1001d3a613dec37ee378b56066fd9bc6570091981bc6966dec7fbb86c37788a6"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1001d3a613dec37ee378b56066fd9bc6570091981bc6966dec7fbb86c37788a6"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1001d3a613dec37ee378b56066fd9bc6570091981bc6966dec7fbb86c37788a6"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1001d3a613dec37ee378b56066fd9bc6570091981bc6966dec7fbb86c37788a6"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1001d3a613dec37ee378b56066fd9bc6570091981bc6966dec7fbb86c37788a6"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1001d3a613dec37ee378b56066fd9bc6570091981bc6966dec7fbb86c37788a6"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1001d3a613dec37ee378b56066fd9bc6570091981bc6966dec7fbb86c37788a6"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1001d3a613dec37ee378b56066fd9bc6570091981bc6966dec7fbb86c37788a6"
+  }
+ ]
+}

@@ -1,0 +1,395 @@
+{
+  "fields": {
+    "ONT": {
+      "question": "What would it mean for a sustaining cause to leave room for a creature’s own act?",
+      "focus": "K.ONT.044",
+      "requires": "K.SUF.019",
+      "test": "Hold the outcome fixed and vary the creature’s input. Check which response functions actually screen off its contribution.",
+      "guide": "theology"
+    },
+    "MAT": {
+      "question": "What does erasing one bit cost under the stated physical conditions?",
+      "focus": "K.MAT.082",
+      "requires": "K.PHY.011",
+      "test": "Change the input bias before reusing the fair-bit bound. Compare the role of entropy here with the information discarded by a proxy.",
+      "guide": "math"
+    },
+    "PHY": {
+      "question": "Can a local gain in order coexist with dissipation?",
+      "focus": "K.PHY.033",
+      "requires": "K.BIO.001",
+      "test": "Track the boundary and the exported entropy term explicitly. Then contrast that accounting with the separate resource constraints on shared quantum records.",
+      "guide": "physics"
+    },
+    "BIO": {
+      "question": "What breaks when the only basal producer disappears?",
+      "focus": "K.BIO.009",
+      "requires": "K.MAT.001",
+      "test": "Replace the unique basal producer with two possible supports. Check whether a surviving path is enough for the particular definition of viability.",
+      "guide": "applied"
+    },
+    "MND": {
+      "question": "When does optimizing a measured proxy preserve what matters?",
+      "focus": "K.MND.051",
+      "requires": "K.MAT.005",
+      "test": "Construct two policies with overlapping observations. Ask whether a score distinction survives both observational ambiguity and all permitted value orderings.",
+      "guide": "methods"
+    },
+    "HIS": {
+      "question": "How much can independent traces add to a shared text?",
+      "focus": "K.HIS.044",
+      "requires": "K.HNG.005",
+      "test": "Group dependent copies by origin before counting evidence. Then test an alternative history with the same surviving record.",
+      "guide": "text-to-logic"
+    },
+    "PER": {
+      "question": "What follows about a population when some observations are missing?",
+      "focus": "K.PER.049",
+      "requires": "K.INS.050",
+      "test": "Check the denominator and bound the unobserved cases in both directions before introducing any sampling model.",
+      "guide": "applied"
+    },
+    "INS": {
+      "question": "Can one allocation work in every history the observer cannot distinguish?",
+      "focus": "K.INS.065",
+      "requires": "K.MAT.005",
+      "test": "Compare intersecting eligibility before matching with matching separately in each account. Ask what single new observation would separate the conflicting assignments.",
+      "guide": "methods"
+    },
+    "SUF": {
+      "question": "Which judgments change when a resolution is hidden?",
+      "focus": "K.SUF.018",
+      "requires": "K.HNG.007",
+      "test": "Separate the probability of observing a resolution from the assumption that one exists. Compare accounts under the same visibility conditions.",
+      "guide": "theology"
+    },
+    "CHR": {
+      "question": "Which conclusions about agency and Christology depend on the scope assigned to a clause?",
+      "focus": "K.CHR.018",
+      "requires": "K.HNG.012",
+      "test": "Trace the original reading through its linguistic constraints, then vary the coding and dependence assumptions separately.",
+      "guide": "text-to-logic"
+    },
+    "FIN": {
+      "question": "Does describing a restoration law determine who continues?",
+      "focus": "K.FIN.018",
+      "requires": "K.HNG.027",
+      "test": "Compare two continuations agreeing on every finite report. State which identity criterion or tail condition supplies the missing distinction.",
+      "guide": "theology"
+    },
+    "HNG": {
+      "question": "When can a different explanation length change a verdict?",
+      "focus": "K.HNG.042",
+      "requires": "K.MAT.025",
+      "test": "Check the coding law and vary the evidential bundle independently. A switch settled by language must remain outside this sensitivity exercise.",
+      "guide": "methods"
+    }
+  },
+  "studies": [
+    {
+      "id": "study:coverage",
+      "title": "When can infinite dependence have a single ground?",
+      "areas": [
+        "ONT",
+        "MAT",
+        "HNG"
+      ],
+      "module": "DDF.Reality.AseityCoverage",
+      "theorem": "guarded_loeb_iff",
+      "detail": "Solvability for the actual presence assignment is equivalent to a single valuation of Löb’s formula. Solvability for every assignment recovers well-foundedness. Coverage, connectedness and full joining recover unity even with infinite descent.",
+      "see": [
+        "K.ONT.033",
+        "K.PHY.046",
+        "study:joint"
+      ],
+      "paper": "grounding-gl-modal-collapse"
+    },
+    {
+      "id": "study:joint",
+      "title": "What disappears when observations are separated?",
+      "areas": [
+        "ONT",
+        "MAT",
+        "HIS",
+        "CHR",
+        "PHY"
+      ],
+      "module": "DDF.Reality.GroundingObservations",
+      "theorem": "determined_iff",
+      "detail": "For a finite nonempty binary panel with every one-question omission observed, exactly the targets with zero alternating sum have identifiable means. Uniform opposite parities attain the bound. Applications include root counts and matched reading submissions.",
+      "see": [
+        "K.ONT.033",
+        "K.HIS.019",
+        "study:panels",
+        "study:coverage",
+        "study:switches"
+      ],
+      "paper": "grounding-gl-modal-collapse"
+    },
+    {
+      "id": "study:switches",
+      "title": "A sharp one-eighth gap for the modal profiles",
+      "areas": [
+        "ONT",
+        "MAT"
+      ],
+      "module": "DDF.Reality.SwitchSeparation",
+      "theorem": "matched_triples_sharp",
+      "detail": "All triple frequencies can match while the mass of consistent four-switch profiles differs by exactly one eighth. Contingent possibility is already determined by triples. One negative rigidity by distinctness interaction makes a threshold classifier exact.",
+      "see": [
+        "K.ONT.033",
+        "study:joint"
+      ],
+      "paper": "grounding-gl-modal-collapse"
+    },
+    {
+      "id": "study:personal",
+      "title": "Can a new observation distinguish a personal source?",
+      "areas": [
+        "ONT",
+        "HNG",
+        "MND",
+        "MAT"
+      ],
+      "module": "DDF.Reality.SourceDiscrimination",
+      "theorem": "bands_recovery_iff",
+      "detail": "Adaptive interrogation leaves the two source models tied on current constraints. An extended experiment separates restricted mixture weights under shared row and column offsets exactly when the gap exceeds eight times the cell error.",
+      "see": [
+        "K.HNG.003",
+        "K.ONT.036",
+        "study:joint",
+        "study:gift"
+      ],
+      "paper": "grounding-gl-modal-collapse"
+    },
+    {
+      "id": "study:gift",
+      "title": "What could distinguish generosity from control?",
+      "areas": [
+        "ONT",
+        "HNG",
+        "PER"
+      ],
+      "module": "DDF.Reality.FullnessAndGift",
+      "namespace": "DDF.Reality.FullnessAndGift.Inquiry",
+      "theorem": "recipient_reason_iff",
+      "detail": "A positive choice and absence of intrinsic gain do not identify its reason. In the monotone model a rejected comparison and a positive comparison jointly certify a recipient-directed reason. Individually indispensable benefits require distinct negative comparisons.",
+      "see": [
+        "K.ONT.039",
+        "K.ONT.041",
+        "study:personal"
+      ],
+      "paper": "grounding-gl-modal-collapse"
+    },
+    {
+      "id": "study:scope",
+      "title": "What happens when passage loss and narrower readings occur together?",
+      "areas": [
+        "HIS",
+        "SUF",
+        "CHR",
+        "HNG"
+      ],
+      "module": "DDF.Kernel.JointScopeSensitivity",
+      "theorem": "expanded_cube",
+      "detail": "After Ecclesiastes 9 is removed and Job 42 and John 9 are limited to their episodes, the original corpus loses both determinations. Under the expanded encoding each of Psalm 73, Psalm 146 and Romans 8 suffices to restore them. The tests use the registered assignments.",
+      "see": [
+        "K.MAT.067",
+        "K.HIS.033",
+        "study:visibility"
+      ],
+      "paper": "computational-biblical-philology-sheaves"
+    },
+    {
+      "id": "study:cells",
+      "title": "An exact common device test with noisy binary records",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.SignedRecordCells",
+      "theorem": "signed_iff",
+      "detail": "Every finite device yields colored cells with two arm weights and one bounded signed mass. Conversely, four real qubit rows per cell realize every admissible table. Combining complementary colors gives a finite convex test.",
+      "see": [
+        "study:cuts",
+        "study:phase",
+        "study:relative",
+        "guide:physics/joint-records"
+      ],
+      "paper": "quantum-binary-records-ports"
+    },
+    {
+      "id": "study:triple",
+      "title": "Four intervals decide whether three noisy readers can share a device",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.ThreeReaderCriterion",
+      "theorem": "three_iff",
+      "detail": "Complementary binary patterns compress to four cells. The exact test is polynomial in the nine observed rates. Even strict agreement with every pair constraint and the aggregate split bound can miss a contradiction.",
+      "see": [
+        "study:cells",
+        "study:relative"
+      ],
+      "paper": "quantum-binary-records-ports"
+    },
+    {
+      "id": "study:panels",
+      "title": "Four readers can agree where five are impossible",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelEnvelope",
+      "theorem": "four_but_not_five",
+      "detail": "With error 2/25 and pair rates 2/17 and 25/136, a common device exists for four readers. At five the required bias exceeds the dual bound by 3/1700. Both single-arm moment tests still pass. The linked guide derives a general symmetric panel rule.",
+      "see": [
+        "study:triple",
+        "study:cells",
+        "study:cuts"
+      ],
+      "paper": "quantum-binary-records-ports"
+    },
+    {
+      "id": "study:interviews",
+      "title": "Which conclusions survive a persistently wrong answer?",
+      "areas": [
+        "HIS",
+        "HNG",
+        "MAT",
+        "PER"
+      ],
+      "module": "DDF.UnifiedReality.HingesAndCalibration.RobustInterviews",
+      "namespace": "DDF.UnifiedReality.RobustInterviews",
+      "theorem": "recovery_iff_constant_on_components",
+      "detail": "A label can be recovered exactly when it is constant along every chain of profiles with overlapping replies under the specified fault budget. In TextLogic the answer depends sharply on whether one uses the named profiles or all legal switch selections.",
+      "see": [
+        "study:visibility",
+        "study:relative",
+        "study:intervention",
+        "guide:text-to-logic/COMPLETION",
+        "tl:ch5:intentional_echo"
+      ],
+      "paper": "computational-biblical-philology-sheaves"
+    },
+    {
+      "id": "study:cuts",
+      "title": "One device for a whole panel of quantum records",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.JointRecordCuts",
+      "theorem": "panel_iff",
+      "detail": "With ordinary unanimity, the phased disagreement matrix must be a mixture of binary cuts scaled by at most 4a(1-a). A qubit realizes every allowed matrix. Even with positive ordinary disagreement, three feasible pairs can fail the joint test.",
+      "see": [
+        "study:phase"
+      ],
+      "paper": "quantum-binary-records-ports"
+    },
+    {
+      "id": "study:phase",
+      "title": "How far can a coherent sign gate move disagreement?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PhaseContrast",
+      "theorem": "contrast_iff",
+      "detail": "For calibration errors a,b the squared change is at most 16a(1-a)b(1-b). Every signed change within that limit occurs. Nearly maximal change also constrains the midpoint.",
+      "see": [
+        "K.PHY.051"
+      ],
+      "paper": "quantum-binary-records-ports"
+    },
+    {
+      "id": "study:relative",
+      "title": "Which contrasts survive shared failures and an unknown baseline?",
+      "areas": [
+        "HIS",
+        "MAT",
+        "HNG"
+      ],
+      "module": "DDF.UnifiedReality.HingesAndCalibration.RelativeEvidence",
+      "theorem": "recovery_iff",
+      "namespace": "DDF.UnifiedReality.RelativeEvidence.Experiment",
+      "detail": "Two rival explanations can share a record exactly when at most twice the fault budget in origins cover every incompatible contrast. Repetition within an origin need not help.",
+      "see": [
+        "K.HIS.044"
+      ],
+      "paper": "computational-biblical-philology-sheaves"
+    },
+    {
+      "id": "study:intervention",
+      "title": "How many trials distinguish internal, clamped and proxy responses?",
+      "areas": [
+        "MND",
+        "PER",
+        "FIN"
+      ],
+      "module": "DDF.UnifiedReality.MindBioAndFormation.InterventionCodes",
+      "theorem": "middle_iff",
+      "namespace": "DDF.UnifiedReality.InterventionCodes",
+      "detail": "With f arbitrary trial failures the minimum is 3f+2 below quarter-unit error and 6f+3 from one quarter up to one half. At one half guaranteed recovery fails.",
+      "see": [
+        "study:relative",
+        "K.PER.051"
+      ],
+      "paper": "goodhart-comonotonicity-minimax-hall"
+    },
+    {
+      "id": "study:proxy",
+      "title": "The finest proxy a common observer can report",
+      "areas": [
+        "INS",
+        "MND",
+        "BIO",
+        "PER"
+      ],
+      "module": "DDF.UnifiedReality.JusticeAndInstitutions.ObservableProxy",
+      "theorem": "finest",
+      "namespace": "DDF.UnifiedReality.ObservableProxy",
+      "detail": "Preserve exactly the score cuts that separate possible records and respect every candidate value order. This maximizes distinctions among coarsenings with universal monotonicity under Gibbs tilting.",
+      "see": [
+        "study:relative",
+        "K.MND.051",
+        "K.INS.065"
+      ],
+      "paper": "goodhart-comonotonicity-minimax-hall"
+    },
+    {
+      "id": "study:visibility",
+      "title": "Which interpretation switches must a reviewer see?",
+      "areas": [
+        "HIS",
+        "HNG",
+        "CHR",
+        "ONT"
+      ],
+      "module": "DDF.Kernel.TextLogic.VerdictVisibility",
+      "theorem": "sufficient_iff",
+      "namespace": "DDF.Kernel.TextLogicBridge.Visibility",
+      "detail": "On all consistent sublists, the union of minimal supports is the smallest sufficient set of visible switches for binary entailment. Reporting conflicts or interviewing only named profiles changes the problem.",
+      "see": [
+        "K.HIS.046",
+        "K.PER.053"
+      ],
+      "paper": "computational-biblical-philology-sheaves"
+    },
+    {
+      "id": "study:moves",
+      "title": "A complete local search for threshold graph optima",
+      "areas": [
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KSearch.SharpMoves",
+      "theorem": "terminal_iff_global",
+      "detail": "Allow all legal single flips and one possible move of the first one to the left. Strict ascent terminates at a global Kemeny optimum. The five-bit word 00101 requires the extra move.",
+      "see": [
+        "K.MAT.098"
+      ],
+      "paper": "kemeny-conjecture-3-13"
+    }
+  ]
+}

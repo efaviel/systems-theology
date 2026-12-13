@@ -1,0 +1,324 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Sym}{\mathfrak S}
+\title{Sharp small-rank thresholds for directed induced decks}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+A bounded strict order has a least and a greatest point. Remove both to
+obtain its interior. Suppose the interior has height at most two. Its
+nonisolated vertices form a lower rank and an upper rank, denoted by
+$L$ and $U$. Write $r=|L|$ and $h=|U|$. Vertices of either rank may
+have identical neighborhoods. A directed deck counts induced
+isomorphism types with multiplicity, once per subset. The five profiles
+are the chain and antichain histograms, open-interval sizes on comparable
+pairs, the multiset of directed degree pairs, and the three-point counts.
+
+\begin{theorem}\label{thm:sharp}
+Among bounded orders with interiors of height at most two, the following
+deck sizes suffice to reconstruct the order up to isomorphism, given the
+five profiles and all directed decks up to the indicated size.
+\[
+\begin{array}{c|ccc}
+ \text{size of a specified nonisolated rank} & 0,1,2 & 3 & 4\\
+ \hline
+ \text{deck size needed} & 0 & 5 & 8
+\end{array}
+\]
+The thresholds for ranks three and four are sharp, even for connected
+interiors and even if dual pairs are excluded from the search for
+collisions. The opposite rank is allowed to vary in size.
+\end{theorem}
+
+For example, at deck size eight or larger, any collision between such
+orders has at least five points on each nonisolated rank. The theorem
+does not assert an unrestricted minimum for arbitrary interior height.
+
+\section{Recovering colored counts and orbit moments}
+
+The degree profile of the bounded order yields the interior profile
+by removing the global bounds and subtracting one from each coordinate
+of each remaining pair. This gives $r,h$ and the number of isolated
+vertices. The degenerate orders of size at most two are unique.
+Also, the bounded decks through any $k$ recover the interior decks through
+$k$. At each size subtract the contributions obtained by adjoining a
+least point, a greatest point, or both to smaller interior cards.
+This is an identity of multisets with multiplicities, so the subtraction
+works even for cards admitting more than one description.
+The same argument removes isolated points using the known binomial
+multiplicities for the number selected.
+
+\begin{lemma}\label{lem:colored}
+The directed decks through $k$, with $r,h$ known, determine every
+induced bipartite incidence count on at most $k$ vertices with its two
+ranks labeled, even for cards that contain isolated vertices.
+\end{lemma}
+\begin{proof}
+First count injections of a fixed labeled bipartite pattern that
+preserve its edges. On its nonisolated part the orientations force
+each endpoint to the correct side. Thus the directed deck determines
+this count by summing the number of such injections onto each card.
+For the remaining isolated pattern vertices, multiply by the falling
+factorials for the numbers of unused vertices on their specified sides.
+Inclusion and exclusion over all cross-rank nonedges now gives the
+induced count. In the other direction one can always forget the colors.
+\end{proof}
+
+Label $L$ by $1,\ldots,r$. For $A\subseteq L$ let $m_A$ count upper
+vertices whose neighborhood is exactly $A$, and let
+$c_A=\sum_{B\supseteq A}m_B$ count those whose neighborhood contains $A$.
+In particular $c_\varnothing=h$. Permuting the labels of $L$ acts on
+the coordinates of $m$. Its orbit determines the incidence matrix
+up to independent row and column permutations.
+
+\begin{lemma}\label{lem:moments}
+For $k\ge r$, the data determine the average over $\Sym_r$ of each
+polynomial in $m$ of total degree at most $k-r$.
+More generally, a product $c_{A_1}\cdots c_{A_j}$ has a determined
+orbit average whenever $j+|\bigcup_t A_t|\le k$.
+\end{lemma}
+\begin{proof}
+Select all $r$ labeled rows and $j$ ordered, distinct upper vertices,
+prescribing the neighborhood of each of the latter. For each labeling
+the count is $\prod_A(m_A)_{a_A}$, where $a_A$ is the number of times
+$A$ was prescribed and $(x)_a=x(x-1)\cdots(x-a+1)$. The colored
+counts of Lemma~\ref{lem:colored}, divided by $r!$, therefore give the
+corresponding orbit averages. Falling factorials span ordinary
+polynomials degree by degree.
+
+For the second assertion, only label the rows in the union, and
+require each upper vertex to have at least its prescribed incident
+edges. A product of the $c_A$ allows repeated choices of an upper
+vertex. Partition the positions by equality of their chosen vertices,
+taking the union of requirements in each block. Each resulting count
+uses distinct upper vertices and is known by the same edge-preserving
+injection argument. Unused row labels have a constant number of
+extensions. This gives the stated averages.
+\end{proof}
+
+\section{Three rows and fewer}
+
+With at most two rows the numbers of upper vertices of each degree and
+the row degrees determine the matrix. For two rows, subtract the number
+of degree-two columns from each row degree to recover its singleton
+columns.
+
+For three rows put $d_i=c_{\{i\}}$ and $e_i=c_{L\setminus\{i\}}$.
+Five-point data determine the three paired vectors $(d_i,e_i)$ as
+an unordered list. Indeed the sums $\sum_i d_i^a$ and $\sum_i e_i^b$
+are available for $a,b\le3$. For positive $a,b$ with $a+b\le3$,
+the sum $\sum_{i\ne j}d_i^a e_j^b$ is available by
+Lemma~\ref{lem:moments} because the union of its row requirements
+has size two. Subtracting from the product of the two pure sums
+gives the diagonal sum $\sum_i d_i^a e_i^b$.
+For indeterminates $X,Y$ these are precisely the data needed for the
+first three power sums of the three linear forms $Xd_i+Ye_i$.
+Newton's identities give the monic polynomial with these roots, so
+unique factorization recovers the unordered list of forms.
+The common-neighbor count of all three rows is known as well.
+Inverting $c_A=\sum_{B\supseteq A}m_B$ recovers every neighborhood
+multiplicity in this labeling.
+
+\section{Four rows}
+
+Index the rows by $0,1,2,3$. Write
+$x_i=m_{\{i\}}$, $y_i=m_{L\setminus\{i\}}$, and
+$z_{ij}=m_{\{i,j\}}$. The empty and full neighborhoods and the two
+totals $\sum x_i,\sum y_i$ are known. For $i=1,2,3$, let $j,\ell$ be
+the other two nonzero labels and form
+\[
+ p_i=z_{0i}+z_{j\ell},\qquad
+ w_i=(x_0+x_i-x_j-x_\ell,\quad
+      y_0+y_i-y_j-y_\ell,\quad z_{0i}-z_{j\ell}).
+\]
+Together with the totals these coordinates are invertible over
+$\mathbb Q$. For example the first three signed sums and the total
+are the four mutually orthogonal rows of a Hadamard transform on $x$.
+
+A permutation of the four labels permutes the three opposite-pair
+partitions. Within each partition, exchanging its two halves negates
+the corresponding $w_i$. The number of sign changes is even.
+Indeed the three sign functions that equal $+1$ on $\{0,i\}$ and
+$-1$ on its complement have pointwise product $+1$.
+The action is faithful because the sign triples distinguish the four
+row labels. There are $3!\cdot 4=24$ signed permutations with an even
+number of sign changes. Therefore all these signed permutations occur.
+
+At $k=8$ Lemma~\ref{lem:moments} supplies all invariant polynomials
+of degree at most four in the original coordinates. In particular,
+the first three power sums give the multiset of the $p_i$.
+For a formal linear functional $f$ in three indeterminates, write
+$q_i=f(w_i)^2$. We can therefore evaluate the invariants
+\[
+ \sum_i q_i,\qquad \sum_i q_i^2,\qquad
+ H=\prod_i f(w_i),\qquad \sum_i p_i^a q_i\quad(a=0,1,2).
+\]
+Their degrees in the original coordinates are at most four. The
+elementary symmetric functions of the $q_i$ are
+$\sum q_i$, $\big((\sum q_i)^2-\sum q_i^2\big)/2$, and $H^2$.
+Hence we recover the multiset of the three quadratic forms $q_i$.
+
+The last three mixed sums give the sum of $q_i$ within each class of
+equal $p_i$ by a Vandermonde system on the distinct $p_i$. With
+three positions this matches the forms to their classes. If the
+classes have sizes one and two, choose the form for the singleton
+and remove one occurrence of it from the full multiset.
+If there are three singletons or just one class the conclusion is immediate.
+A quadratic form $f(w_i)^2$ determines $w_i$ up to its sign. When no
+$w_i$ vanishes, $H$ fixes the product of the signs. When a $w_i$
+vanishes its sign can absorb any required parity adjustment.
+Thus the only freedom left is the signed permutation group just
+identified with $\Sym_4$. This proves the reconstruction assertions
+of Theorem~\ref{thm:sharp}. Reversing all comparisons gives the
+same results with the upper rank as the anchor.
+
+\section{Sharpness and explicit witnesses}
+
+We use a simple counting principle. If all cards selecting at most
+$a$ rows and every column can be paired by color-preserving
+isomorphisms, then any number of selected columns can be transported
+by the same maps. Use this matching when at most $a$ rows are present.
+If there is also such a matching for at most $b$ columns and all rows,
+use it in the other cases up to size $a+b+1$. The number of selected
+rows is preserved, so the cases fit together bijectively. Both bounds
+can be fixed independently.
+
+\paragraph{Three rows.}
+Use column masks with bit zero denoting row zero. The two lists are
+\[
+ (1,1,2,3,6,6),\qquad (1,1,2,5,5,6).
+\]
+They each have row degrees $2,3,4$. Their two-column types are
+specified by the two column sizes and the size of their intersection.
+For the types $(1,1,0),(1,1,1),(1,2,0),(1,2,1),(2,2,1),(2,2,2)$
+the counts in either list are $2,1,4,5,2,1$. This gives the two
+matchings with $a=1,b=2$, hence agreement through size four.
+Both graphs are connected. The only row meeting two singleton
+columns has degree three in the first graph and four in the second.
+Thus the orders are nonisomorphic. Unequal rank sizes exclude duality.
+
+\paragraph{Four rows.}
+Use the three perfect matchings of four labels indexed by $t=1,2,3$,
+where $i,j$ are matched in $t$ if their bitwise exclusive or equals
+$t$. Give every row degree 16 and prescribe the three pairwise
+common-neighbor counts $E_1,E_2,E_3=4,7,8$ respectively.
+No upper vertex meets all four rows. The counts of triple neighborhoods
+omitting $i$ are the entries of one of
+\[
+ u=(0,2,3,1),\qquad v=(0,3,1,2).
+\]
+For $w=u$ or $v$, use $3-w_i$ singleton columns at $i$,
+$w_i$ triple columns missing $i$, and $E_t-6+w_i+w_j$
+columns on a pair $\{i,j\}$ in matching $t$. All multiplicities
+are nonnegative. The six singleton, six triple, and twenty pair
+columns give 32 upper vertices. The formulas give the indicated
+row degrees and pair counts directly.
+
+Deleting a row leaves a triangle with its three different pair
+counts $4,7,8$, three equal row degrees and a triple count equal to
+the entry at the deleted row. These data determine the projected
+column counts by inclusion and exclusion. The two lists $u,v$
+are permutations of one another. Thus the complete three-row
+restrictions match and so do the smaller restrictions by counting
+their extensions to three rows.
+
+To match up to three columns, each labeled pattern count is a
+polynomial of degree at most three in the $E_t,w_i$, since the
+column multiplicities are affine in them and the count uses falling
+factorials. Sum the count over all row permutations. Terms involving
+only one list of variables have the same average. For terms linear
+in $w$ and of any allowed degree in $E$, the four permutations
+preserving all the matchings act transitively on the rows. Hence
+only $\sum w_i$ matters. In terms quadratic in $w$ and linear in $E$,
+a square $w_i^2$ gives the same argument. For a product $w_iw_j$
+with $i\ne j$, the simultaneous orbits are distinguished solely by
+whether the pair lies in the specified matching. It is therefore
+enough to compare
+\[
+ \sum_t E_t\sum_{\{i,j\}\text{ in } t}w_iw_j.
+\]
+For $u$ this is $4\cdot3+7\cdot2+8\cdot6=74$.
+For $v$ it is $4\cdot2+7\cdot6+8\cdot3=74$.
+The row averages determine the counts of unlabeled patterns because
+the number of labelings of a fixed pattern is constant.
+Consequently the two matchings work with $a=b=3$, giving all decks
+through seven.
+
+All pair counts are positive, and no column is empty, so the
+interiors are connected. Each $E_t$ is different, forcing any
+isomorphism to fix all three matching classes. The only permutations
+that do so are the identity and three double transpositions.
+The assignment of the four distinct entries from $u$ to $v$ is
+a three-cycle, so no such permutation works. The two rank sizes
+again exclude duality.
+
+\paragraph{The global invariants.}
+In both examples the ordered degrees and column-size distributions
+agree. Because the interior has height two, every interior comparison
+has an empty open interval. Interval counts involving the bounds
+follow from the degrees. Chains have size at most four in the bounded
+order, and the three-point counts are also deck statistics.
+For the antichain polynomial of the interior use
+\[
+ \sum_{S\subseteq L} X^{|S|}(1+X)^{|\{j\in U:N(j)\cap S=\varnothing\}|}.
+\]
+In the four-row example every proper row restriction has the same
+distribution, and only the empty choice of columns is possible when
+$S=L$. In the three-row example the exponents for $|S|=0,1,2,3$
+are respectively the lists $(6),(2,3,4),(0,1,2),(0)$ on each side.
+The bounds add two singleton antichains. This completes the sharpness
+proof. The companion script \texttt{check\_orbit.py} independently
+checks the profiles, both types of restriction matching and a
+separating colored card at the following size for both pairs.
+
+\section{A multiplicity-dependent bound for any rank}
+
+\begin{theorem}
+Suppose two nonisomorphic interiors as above agree through $k\ge r$.
+Let $M\ge1$ bound the multiplicity of any upper neighborhood in either
+order. Write $k-r+1=aM+b$ with $0\le b<M$. Then
+\[
+             (M+1)^a(b+1)\le 2r!.
+\]
+For distinct upper neighborhoods in each order this implies
+$k\le r+\lfloor\log_2(r!)\rfloor$.
+\end{theorem}
+\begin{proof}
+Subtract the uniform measures on the two disjoint orbits of the
+neighborhood-count vectors. The resulting signed measure $\mu$
+is supported on at most $2r!$ points of the grid $\{0,\ldots,M\}^{2^r}$.
+By Lemma~\ref{lem:moments} it annihilates all monomials through
+degree $k-r$. Some monomial has nonzero integral by interpolation
+on the finite grid. Choose its exponent vector $\alpha$ first in
+graded lexicographic order. Every $\alpha_i\le M$, since reducing
+a larger exponent modulo $\prod_{j=0}^M(X_i-j)$ lowers the degree.
+
+Index a matrix by vectors $0\le\beta,\gamma\le\alpha$ coordinatewise,
+ordered by the same monomial order, with entries
+\[
+      H_{\beta,\gamma}=\int X^{\beta+\alpha-\gamma}\,d\mu.
+\]
+When $\beta$ precedes $\gamma$ the exponent precedes $\alpha$,
+so this entry vanishes. Its diagonal is a nonzero constant. On the
+other hand each point of the support contributes an outer product
+of two vectors, hence has rank at most one. It follows that
+$\prod_i(1+\alpha_i)\le2r!$.
+The total degree is at least $aM+b$. At this lower total, the product
+is minimized by filling $a$ coordinates to $M$ and one to $b$.
+Indeed transferring one unit from a smaller positive entry to a
+larger entry below $M$ decreases the product. This proves the bound.
+\end{proof}
+
+The binary case cannot be justified by a general support claim for
+unrestricted integer coordinates. Equal unit masses on $0,4,5$ and
+on $1,2,6$ have the same moments through degree two but only three
+support points on either side. The bound above accounts explicitly
+for multiplicity.
+\end{document}
+

@@ -1,0 +1,197 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks}
+\newtheorem{theorem}{Theorem}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\Hh}{\mathcal H}
+\newcommand{\G}{\mathcal G}
+\title{The sharp leading coefficient for Frankl-complete four-set thresholds}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+For \(n\) ground points, \(FC(4,n)\) is the least number of distinct
+four-sets forcing a Frankl-complete collection. An abundant point in
+each union-closed extension must belong to the original ground set.
+\begin{theorem}
+\[
+            FC(4,n)=\frac{n^2}{4}+O(n\log n),\qquad
+            \lim_{n\to\infty} \frac{FC(4,n)}{n^2}=\frac14 .
+\]
+\end{theorem}
+This is a mathematical proof with exact integer computer assistance.
+The key ordering and light-part estimates have unconditional kernel
+proofs. The full extremal theorem still has outstanding kernel
+formalization. The additive term allows irregularities at finite orders.
+
+\section*{Selecting and ordering the sources}
+Let \(\G\) be any non-FC four-family on \(n\ge1\) points. For a triple
+\(T\) count the points \(x\notin T\) with \(T\cup\{x\}\in\G\).
+Set \(M=12{,}000{,}000\) and let \(\Hh\) be the triples with at least
+\(M\) extensions. Put \(R=\lceil\log_{8/7}(4n)\rceil\).
+At most \(48(M-1)nR\) blocks contain no heavy triple. Indeed the
+hereditary matching bound applied to the light subfamily bounds it by
+\(3(8(M-1)+32)nR\), which suffices at this \(M\).
+See \code{Core/LightPeeling.lean}.
+
+The strict Poonen separator supplies a common ordering of the points.
+For each triple \(T\), at most 48 of its fourth points do not occur
+strictly after all three members of \(T\) in that ordering.
+\code{FCAsym/EveryCore.lean} proves this on the original family. For
+clarity, write the least singleton weight on \(T\) as \(l_c\) and its
+opposite pair as \(P\). The separator inequalities give
+\(X_P<3(l_c+l_x)\) for every fourth point and
+\(\sum_x l_x<7(X_P+l_c)\). If 49 of those weights were at least
+\(l_c\), the second inequality gives \(6l_c\le X_P\), while summing
+the first over the 49 gives \(X_P<6l_c\). Ties can consequently be
+broken in any order.
+
+\section*{Finite exclusions on the heavy triples}
+A robust source pattern \(A\) admits nonnegative integral weights
+such that every stable test \(D\) satisfies
+\[
+  Q(D)\ge\sum_{E\in A} X_E(D).
+\]
+Here \(X_E\) counts the absent lower endpoints disjoint from \(E\)
+whose union with \(E\) is present. It equals
+\(\sum_{S\in D}({\bf1}_{E\subseteq S}-{\bf1}_{S\cap E=\varnothing})\)
+on stable tests. If the pattern has \(v\) points, \(m\) members and total
+weight \(W\), it is forbidden among heavy triples once the cutoff is
+at least \(49\,2^v(W+m)\). This allows different triples to use
+different satellites. The proof lifts the inequality through exact
+outside slices, then charges each defect through the available fourth
+points. See \code{FCStructure/RobustLift.lean},
+\code{FCStructure/RobustScore.lean} and
+\code{FCStructure/RobustPromotion.lean}.
+
+The integer certificates in \code{FCDesign/ScoreProofs.py} test the
+individual shapes below. The largest simple cutoff used here is
+\(49\cdot2^{10}(220+5)=11{,}289{,}600\).
+\begin{itemize}
+\item No point lies in four heavy triples. The complementary pairs of
+four triples through a point give eleven simple four-edge graphs.
+Ten have explicit robust weights; the four-edge matching has an
+analytic sunflower certificate. Hence \(|\Hh|\le n\).
+\item A point lying in three heavy triples has two possible links:
+three disjoint pairs, or three pairs sharing a point. The other three
+types of three-edge graph have robust certificates. In each of the
+two exceptional shapes, the first extra triple in a larger connected
+component would give one of eight further robust patterns. Thus the
+only components with a point of degree three are isolated three-edge
+stars on five or seven points. Every other heavy component has maximum
+point degree two.
+\item Within this degree-two part, a triple sharing its three points
+with three distinct other triples either gives a linear claw with those
+three triples or contains a robust overlap among the four chosen
+triples. The local enumerations include the case of an additional
+shared point between the two neighbours of a double connection.
+Additional robust directed-source exclusions needed for the short
+cycles and paths below are listed as \code{CUBIC} and \code{PULAJ}
+in the same certificate file.
+\end{itemize}
+The isomorphism tests and independent numerical replays for the first
+two items are in \code{FCAsym/RobustAudit.py}. The finite local shapes
+are considered as full sets of triples, so extra intersections among
+the selected triples are part of their type.
+
+\section*{The three exceptions at a single destination}
+A different certificate suffices if a pattern in \(\Hh\) has many
+\emph{common} destinations. For each point \(x\) retain the triples
+from which \(x\) is an allowed fourth point after all three members.
+\begin{enumerate}
+\item In a five-point star with three triples through a pair, at most
+four destinations receive all three. Five would produce the positive
+common-pair rectangle \(B(3,5)\). Drop one incidence at each such
+destination. Any remaining selection of \(j\le2\) triples has \(2+j\)
+source points, at least \(2j\). A seven-point star with only its center
+shared uses \(1+2j\) source points for any \(j\) selected triples.
+See \code{Core/PairRectangles.tex}.
+\item The four-triple path with intersection multiplicities \(2,1,2\)
+has at most two common destinations. With three of them it is FC:
+on source masks \([7,28,35,88]\) and three extra points, the weight
+vector \((6,6,8,6,6,4,4,7,7,7)\) satisfies Poonen's inequalities
+on all stable tests. The integral flow certificate has 107,921 nodes.
+\item The nine-point linear claw has source masks \([7,25,98,388]\).
+With old point weights \((2,2,2,1,1,1,1,1,1)\), its stable tests
+satisfy the stronger inequality
+\[
+       Q(D)\ \ge\ {\bf1}_{[9]\in D}-{\bf1}_{\varnothing\in D}.
+\]
+The stored proof has 1,061 nodes. \code{Core/ClawCertificate.py}
+also runs an independent rooted verification. Every nonempty tight
+old test contains the empty set. The common-satellite theorem in
+\code{Core/CommonLift.tex} therefore proves that 12,288 common
+destinations force FC. A direct certificate on the twelve points of
+the claw with three satellites improves the cutoff to three. Use
+weight two on the three centers and the three satellites and one on
+the six peripheral points. The 200 nonnegative integer transfers in
+\code{FCRectangles/Claw3.json} sum, after symmetry averaging, to the
+claimed score at scale 5,830,249. Each transfer uses
+\(X_a+X_b\le X_{a\cup b}+X_v\) when \(v\) is reachable from each of
+\(a,b\) by adjoining generators. Union closure and stability give the
+inequality for every test. \code{FCRectangles/VerifyCommon.py} checks
+reachability and the coefficient of every one of the 4,096 old and
+new subset masks. Thus at most two destinations may receive the
+entire claw. The nine-point root inequality also passed strict Lean
+checking in \code{FCPositive/ClawTerminal.lean}.
+\end{enumerate}
+For each occurrence of the latter two configurations at a destination
+delete one of its incidences there. The intersection graph of
+\(\Hh\) has degree at most six. For either connected four-triple
+pattern the number of copies is at most
+\(|\Hh|\,6^3\,3!\le1296n\): build a connected ordering, with the new
+triple adjacent to any previously chosen one. Hence these deletions
+cost only \(O(n)\) incidences over all destinations together.
+
+\section*{Counting each remaining destination}
+Fix an ordinary component of a retained destination family on source
+points of heavy degree at most two. Construct a multigraph with its
+selected triples as vertices. Every point shared by two selected
+triples gives an edge; unshared points are private. A component with
+\(t\) vertices and \(e\) edges uses \(3t-e\) ground points. We prove
+\(e\le t\), giving at least two ground points per selected triple.
+
+The maximum multigraph degree is three and edge multiplicity is at
+most two. By the robust overlap and claw exclusions, every cubic
+vertex belongs to a double edge. Contract each such double edge,
+also contracting any double edge whose endpoints have smaller degree.
+Mark its image. The quotient has maximum degree two and is a path
+or a cycle (two parallel quotient edges count as a cycle). Each
+contraction removes two edges and one vertex. Thus a component with
+\(e>t\) would contain two marks on a path or at least one on a cycle.
+
+Choose consecutive marks of least distance when there are at least
+two. Distance one gives the excluded \(2,1,2\) path, or the four-edge
+cycle with opposite doubles. Distance two gives the robust \(2,1,1,2\)
+path. At distance at least three, start at the first doubled edge
+and follow three consecutive single edges. This gives the robust
+\(2,1,1,1\) path. A cycle with one mark gives this same path if its
+quotient length is at least five. Shorter cycles give the triangle
+with a double, the four-cycle with one double, or the five-cycle with
+one double. All these short configurations have robust certificates.
+\code{FCProjection/PulajFibers.md} gives the full incidence masks and
+the exceptional wrapping cases. \code{FCProjection/PulajModels.py}
+independently constructs those masks from the abstract multigraphs.
+These are local incidence counts. No implication from a cone's FC
+status to that of its source is assumed. Related classifications are in
+\href{https://arxiv.org/abs/1903.02317}{Pulaj's work on three-sets}.
+
+Different components use disjoint point sets. At a destination with \(p\)
+preceding points, at most \(p/2\) retained triples therefore contribute.
+Every retained block is counted at its unique last point. Charging a
+discarded block once to any lost incidence bounds the discarded count.
+The light, ordering and pattern exceptions just proved give
+\[
+  |\G|
+  \le \frac{n(n-1)}4+
+       \bigl(48(M-1)R+5236\bigr)n .
+\]
+The last constant covers \(48n\) ordering incidences, at most \(4n\)
+star corrections and \(1296(2+2)n\) remaining incidences.
+Add one for the forcing threshold. In the other direction the
+kernel-checked four-point attachment and \code{FCAsym.fcFour_lower}
+give \(n^2+4\le4FC(4,n)+3n\). Since \(R=O(\log n)\), both asserted
+asymptotic statements follow.
+\end{document}

@@ -1,0 +1,404 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.PLW.023",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.023",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "46af2415eb66ae6c85e4f829f5b2e18cf86f0012d2edcebb25426bae273518e3"
+    },
+    "text": "τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν | οἱονεὶ σύνδεσμός τις φυσικός … παρὰ φύσιν ἑκὼν ἀνοήτως κεκίνηται",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.023 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.023",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "c9ffe70f1a0c2bcc13e173aaafd7cb09cd48c8f59da3fa4fa36f6ff99b36bec3"
+    },
+    "text": "Arrian compiled Epictetus's Encheiridion in the early to mid-second century CE; G. Boter's critical edition (The Encheiridion of Epictetus and Its Three Christian Adaptations) collates the direct Greek manuscripts alongside Simplicius's sixth-century commentary and Byzantine Christian adaptations, confirming stable transmission of the opening dichotomy. Maximus the Confessor composed the Ambigua to John in the first half of the seventh century CE (usually c. 628-630 CE); both clauses occur in Difficulty 41, critically presented with Greek text and translation in N. Constas (On Difficulties in the Church Fathers, II).",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.023 documentary assessment"
+   },
+   {
+    "id": "S0",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.EPICTETUS.ENCHIR",
+     "startToken": "S0",
+     "endToken": "S0",
+     "sourceHash": "eb8f28bc3c8d153d6c4b74e75919665c0729fbaca4e436f312152ba9b10d08af"
+    },
+    "text": "Epictetus, what depends on us",
+    "status": "extant",
+    "editionRef": "SRC.HISX.EPICTETUS.ENCHIR registered title"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.MAXIMUS.AMBIGUA",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "a1ed59208615d564d2ded95d55b17f12b5dd487c8332e2ae7053ed2a5529e9c4"
+    },
+    "text": "Maximus the Confessor on creation and human choice",
+    "status": "extant",
+    "editionRef": "SRC.HISX.MAXIMUS.AMBIGUA registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.023",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "fef12a29e37582fa2a6fe98e06f393e0e20e073737974b546fabbd8a136bef57"
+    },
+    "text": "τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν | οἱονεὶ σύνδεσμός τις φυσικός … παρὰ φύσιν ἑκὼν ἀνοήτως κεκίνηται\nLinguistically Admissible\nResponsibility follows what is up to the agent\nThe opening μέν ... δέ division and its examples in 1.1 explicitly place judgment and impulse within ἐφ᾽ ἡμῖν while excluding reputation and office, directly grounding moral responsibility in the agent's responses even when external outcomes lie outside control.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.023 verdict 1, R.HISX.EPICTETUS.ENCHIR.RESPONSIBLE_JUDGMENT, SRC.HISX.EPICTETUS.ENCHIR"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.023",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "ea888a4d784dd813e7467fc0059b0da6ef71b696c7b435d1e253152be08295f0"
+    },
+    "text": "τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν | οἱονεὶ σύνδεσμός τις φυσικός … παρὰ φύσιν ἑκὼν ἀνοήτως κεκίνηται\nLinguistically Admissible\nA unifying power can be turned toward division\nMaximus explicitly qualifies humanity's contrary movement with ἑκών ('voluntarily') and παρὰ φύσιν, directly expressing that possession of a natural unifying capacity does not mechanically determine the will's direction.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.023 verdict 2, R.HISX.MAXIMUS.AMBIGUA.VOLUNTARY_MISUSE, SRC.HISX.MAXIMUS.AMBIGUA"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν | οἱονεὶ σύνδεσμός τις φυσικός … παρὰ φύσιν ἑκὼν ἀνοήτως κεκίνηται",
+      "senseId": "R.HISX.EPICTETUS.ENCHIR.RESPONSIBLE_JUDGMENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The opening μέν ... δέ division and its examples in 1.1 explicitly place judgment and impulse within ἐφ᾽ ἡμῖν while excluding reputation and office, directly grounding moral responsibility in the agent's responses even when external outcomes lie outside control.",
+    "citation": "PHIL.PLW.023 verdict 1, R.HISX.EPICTETUS.ENCHIR.RESPONSIBLE_JUDGMENT, SRC.HISX.EPICTETUS.ENCHIR",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν | οἱονεὶ σύνδεσμός τις φυσικός … παρὰ φύσιν ἑκὼν ἀνοήτως κεκίνηται",
+      "senseId": "R.HISX.MAXIMUS.AMBIGUA.VOLUNTARY_MISUSE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Maximus explicitly qualifies humanity's contrary movement with ἑκών ('voluntarily') and παρὰ φύσιν, directly expressing that possession of a natural unifying capacity does not mechanically determine the will's direction.",
+    "citation": "PHIL.PLW.023 verdict 2, R.HISX.MAXIMUS.AMBIGUA.VOLUNTARY_MISUSE, SRC.HISX.MAXIMUS.AMBIGUA",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν | οἱονεὶ σύνδεσμός τις φυσικός … παρὰ φύσιν ἑκὼν ἀνοήτως κεκίνηται"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Arrian compiled Epictetus's Encheiridion in the early to mid-second century CE; G. Boter's critical edition (The Encheiridion of Epictetus and Its Three Christian Adaptations) collates the direct Greek manuscripts alongside Simplicius's sixth-century commentary and Byzantine Christian adaptations, confirming stable transmission of the opening dichotomy. Maximus the Confessor composed the Ambigua to John in the first half of the seventh century CE (usually c. 628-630 CE); both clauses occur in Difficulty 41, critically presented with Greek text and translation in N. Constas (On Difficulties in the Church Fathers, II)."
+      ]
+     },
+     {
+      "site": "S0",
+      "status": "extant",
+      "contains": [
+       "Epictetus, what depends on us"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Maximus the Confessor on creation and human choice"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Responsibility follows what is up to the agent",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν | οἱονεὶ σύνδεσμός τις φυσικός … παρὰ φύσιν ἑκὼν ἀνοήτως κεκίνηται\nLinguistically Admissible\nResponsibility follows what is up to the agent\nThe opening μέν ... δέ division and its examples in 1.1 explicitly place judgment and impulse within ἐφ᾽ ἡμῖν while excluding reputation and office, directly grounding moral responsibility in the agent's responses even when external outcomes lie outside control."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Responsibility follows what is up to the agent",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν | οἱονεὶ σύνδεσμός τις φυσικός … παρὰ φύσιν ἑκὼν ἀνοήτως κεκίνηται\nLinguistically Admissible\nResponsibility follows what is up to the agent\nThe opening μέν ... δέ division and its examples in 1.1 explicitly place judgment and impulse within ἐφ᾽ ἡμῖν while excluding reputation and office, directly grounding moral responsibility in the agent's responses even when external outcomes lie outside control."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν | οἱονεὶ σύνδεσμός τις φυσικός … παρὰ φύσιν ἑκὼν ἀνοήτως κεκίνηται"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. A unifying power can be turned toward division",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν | οἱονεὶ σύνδεσμός τις φυσικός … παρὰ φύσιν ἑκὼν ἀνοήτως κεκίνηται\nLinguistically Admissible\nA unifying power can be turned toward division\nMaximus explicitly qualifies humanity's contrary movement with ἑκών ('voluntarily') and παρὰ φύσιν, directly expressing that possession of a natural unifying capacity does not mechanically determine the will's direction."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. A unifying power can be turned toward division",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν | οἱονεὶ σύνδεσμός τις φυσικός … παρὰ φύσιν ἑκὼν ἀνοήτως κεκίνηται\nLinguistically Admissible\nA unifying power can be turned toward division\nMaximus explicitly qualifies humanity's contrary movement with ἑκών ('voluntarily') and παρὰ φύσιν, directly expressing that possession of a natural unifying capacity does not mechanically determine the will's direction."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν | οἱονεὶ σύνδεσμός τις φυσικός … παρὰ φύσιν ἑκὼν ἀνοήτως κεκίνηται"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.PLW.023",
+    "hingeOrDomain": "Hellenistic and Patristic Moral Psychology: Locus of Responsibility and Voluntary Deviation",
+    "title": "Epictetus (Encheiridion 1.1) and Maximus the Confessor (Ambigua 41): What Depends on Us and Voluntary Misuse",
+    "sourceIds": [
+     "SRC.HISX.EPICTETUS.ENCHIR",
+     "SRC.HISX.MAXIMUS.AMBIGUA"
+    ],
+    "language": "Greek",
+    "originalPhrase": "τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν | οἱονεὶ σύνδεσμός τις φυσικός … παρὰ φύσιν ἑκὼν ἀνοήτως κεκίνηται",
+    "transliteration": "tōn ontōn ta men estin eph’ hēmin, ta de ouk eph’ hēmin | hoionei syndesmos tis physikos … para physin hekōn anoētōs kekinētai",
+    "morphologicalAndSyntacticAnalysis": "Epictetus's handbook opens with a binary partitive genitive τῶν ὄντων ('of existing things') partitioned by correlative τὰ μέν ... τὰ δέ into two exhaustive classes: ἐφ᾽ ἡμῖν ('up to us / within our power') and οὐκ ἐφ᾽ ἡμῖν ('not up to us'). The immediate examples in 1.1 place judgment (ὑπόληψις), impulse (ὁρμή), desire, and aversion inside the agent's power while assigning body, property, reputation, and office outside it, anchoring responsibility in voluntary interior response rather than external control. In Ambigua to John 41 (PG 91, 1305B-1308D), Maximus the Confessor designates humanity as οἱονεὶ σύνδεσμός τις φυσικός ('a kind of natural bond') uniting the divisions of creation, and then characterizes the fall with the perfect middle-passive verb κεκίνηται ('has moved itself / been moved') modified by prepositional phrase παρὰ φύσιν ('contrary to nature'), predicative nominative adjective ἑκών ('willingly/voluntarily'), and adverb ἀνοήτως ('foolishly'). Calling the contrary motion explicitly voluntary (ἑκών) separates natural capacity from its self-directed misuse.",
+    "secondTempleAndManuscriptEvidence": "Arrian compiled Epictetus's Encheiridion in the early to mid-second century CE; G. Boter's critical edition (The Encheiridion of Epictetus and Its Three Christian Adaptations) collates the direct Greek manuscripts alongside Simplicius's sixth-century commentary and Byzantine Christian adaptations, confirming stable transmission of the opening dichotomy. Maximus the Confessor composed the Ambigua to John in the first half of the seventh century CE (usually c. 628-630 CE); both clauses occur in Difficulty 41, critically presented with Greek text and translation in N. Constas (On Difficulties in the Church Fathers, II).",
+    "readingVerdicts": [
+     {
+      "readingId": "R.HISX.EPICTETUS.ENCHIR.RESPONSIBLE_JUDGMENT",
+      "readingLabel": "Responsibility follows what is up to the agent",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The opening μέν ... δέ division and its examples in 1.1 explicitly place judgment and impulse within ἐφ᾽ ἡμῖν while excluding reputation and office, directly grounding moral responsibility in the agent's responses even when external outcomes lie outside control."
+     },
+     {
+      "readingId": "R.HISX.MAXIMUS.AMBIGUA.VOLUNTARY_MISUSE",
+      "readingLabel": "A unifying power can be turned toward division",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Maximus explicitly qualifies humanity's contrary movement with ἑκών ('voluntarily') and παρὰ φύσιν, directly expressing that possession of a natural unifying capacity does not mechanically determine the will's direction."
+     }
+    ],
+    "frictionResolutionSummary": "Epictetus's partition of what lies within our power and Maximus's attribution of contrary movement to voluntary choice both decouple moral responsibility from external coercion or natural determinism. The formal witness theorem proves that an identical shared past history remains compatible with three distinct future trajectories: open continuation, free reconciliation, or binding refusal.",
+    "formalWitnessTheorem": "DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.same_past_three_futures",
+    "witnessModuleName": "DDF.Hinges.FreeRefusalVsRestorativeGraceHinge",
+    "witnessTypeSignature": "∀ (d : Nat), have openLife := DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.course Bool.true d Option.none; have yes := DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.course Bool.true d (Option.some DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.Reply.assent); have no := DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.course Bool.true d (Option.some DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.Reply.seal); And (DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.ContinuesThrough openLife yes d) (And (DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.ContinuesThrough openLife no d) (And (DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.Reconciled yes) (And (DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.BindingRefusalAt no (instHAdd.hAdd d ((instOfNatNat 1).ofNat 1))) (DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.Unsettled openLife))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.HISX.EPICTETUS.ENCHIR",
+     "kind": "Historical",
+     "title": "Epictetus, what depends on us",
+     "sourceDigest": "e546618f5e82919da537e53f0a97dde884d3c17bce14a4a419b500db63ecca2c",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.MAXIMUS.AMBIGUA",
+     "kind": "Historical",
+     "title": "Maximus the Confessor on creation and human choice",
+     "sourceDigest": "382c7d7eb38d493ba39b9281c8f5e705097118bfc78edca34a35f5e9fe1c3667",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.HISX.EPICTETUS.ENCHIR.RESPONSIBLE_JUDGMENT",
+     "sourceId": "SRC.HISX.EPICTETUS.ENCHIR",
+     "label": "Responsibility follows what is up to the agent",
+     "originalBasis": "The examples in 1.1 put judgment and impulse within our power and place reputation and office outside it. The distinction assigns responsibility for responses even where an agent cannot secure the external outcome.",
+     "formalParameterTag": "worldview.Stoicism.locus_of_responsibility",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISX.MAXIMUS.AMBIGUA.VOLUNTARY_MISUSE",
+     "sourceId": "SRC.HISX.MAXIMUS.AMBIGUA",
+     "label": "A unifying power can be turned toward division",
+     "originalBasis": "Maximus explicitly calls the contrary movement voluntary. A will can exercise a natural capacity in a way that frustrates its end, so possession of that capacity alone cannot determine the agent's course.",
+     "formalParameterTag": "agency.will.voluntary_misuse",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "416e4d9821e017b45f2361eb11bbf8f0f95363a96688099673fc2eeb11216a22"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Responsibility follows what is up to the agent",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "416e4d9821e017b45f2361eb11bbf8f0f95363a96688099673fc2eeb11216a22"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. A unifying power can be turned toward division",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "416e4d9821e017b45f2361eb11bbf8f0f95363a96688099673fc2eeb11216a22"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "416e4d9821e017b45f2361eb11bbf8f0f95363a96688099673fc2eeb11216a22"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "416e4d9821e017b45f2361eb11bbf8f0f95363a96688099673fc2eeb11216a22"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "416e4d9821e017b45f2361eb11bbf8f0f95363a96688099673fc2eeb11216a22"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "416e4d9821e017b45f2361eb11bbf8f0f95363a96688099673fc2eeb11216a22"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "416e4d9821e017b45f2361eb11bbf8f0f95363a96688099673fc2eeb11216a22"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "416e4d9821e017b45f2361eb11bbf8f0f95363a96688099673fc2eeb11216a22"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "416e4d9821e017b45f2361eb11bbf8f0f95363a96688099673fc2eeb11216a22"
+  }
+ ]
+}

@@ -1,0 +1,908 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.015",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.015",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "eb5c68005ebfe79a5e44cbd64c3da340c162413dadc6dd5fd31022b2a75cb966"
+    },
+    "text": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.015 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.015",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "f15c47c524c8933fee7c55a0695a66fc596ef1b274481960cbc0099f8b61c814"
+    },
+    "text": "At 2 Tim 3:16 neither P46 nor Codex Vaticanus (B, lacunose after Heb 9:14) preserves 2 Timothy; Codex Sinaiticus (א, 01), Codex Alexandrinus (A, 02), Codex Ephraemi (C, 04), and Codex Claromontanus (D, 06) all unanimously include καί between θεόπνευστος and ὠφέλιμος (some Old Latin witnesses and Syriac Peshitta omit a conjunction, facilitating the attributive parse; Origen De Princ. 4.1.6 and Hom. Josh. 20.2 cites the clause to anchor divinely breathed Scripture). Outside the NT, Hellenistic Jewish Greek attests θεόπνευστος in Pseudo-Phocylides 129 and Sibylline Oracles 5.308,406. At 2 Pet 1:4, P72, א, B, A, and C attest θείας κοινωνοὶ φύσεως. 01 reads τὰ τίμια ἡμῖν καὶ μέγιστα. In 03 and P72 τίμια precedes μέγιστα (P72: τίμια καὶ μέγιστα ἐπαγγέλματα ὑμῖν). The order in 04 and TR is τὰ μέγιστα ἡμῖν καὶ τίμια, and 02 has τὰ μέγιστα καὶ τίμια ὑμῖν. Hellenistic Jewish writers (Philo De decalogo 104; Josephus Contra Apionem 1.232) use θεία φύσις for divine incorruptibility and moral perfection; Athanasius (De Incarnatione 54.3, Αὐτὸς γὰρ ἐνηνθρώπησεν, ἵνα ἡμεῖς θεοποιηθῶμεν) develops participatory deification strictly inside the Creator-creature distinction.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.015 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "2TI 3:14",
+     "startToken": "55003014002",
+     "endToken": "55003014002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.PAUL.2TIM.3.14-17, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "2PE 1:3",
+     "startToken": "61001003001",
+     "endToken": "61001003001",
+     "sourceHash": "de21a66fcf7146fec2a94868ba592174490acb410a665a34053b56babc7bfe20"
+    },
+    "text": "ὡς",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.2PET.1.3-8, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "2PE 1:16",
+     "startToken": "61001016002",
+     "endToken": "61001016002",
+     "sourceHash": "c51475aa7fc253ea0eb059083fbad7321e9460839455f5059957920fe79ceafa"
+    },
+    "text": "γάρ",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.2PET.1.16-21, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.ATHANASIUS.DEINC",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "22b3a874ad3cf48db8749650ab8235276b460aa8a42a77820df0d08991d173ef"
+    },
+    "text": "Athanasius of Alexandria, On the Incarnation 54.3 (Divine Logos and Restoration)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.ATHANASIUS.DEINC registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.015",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "4df009e4a3012979e34fbb5a12e0a11b20375f0516f08e2f4cc2c755455a1851"
+    },
+    "text": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Ruled Out\n2 Timothy 3:16's θεόπνευστος dictates a mechanical verbal-dictation theory or makes every statute a timeless civil blueprint\nθεόπνευστος predicates divine origination/breathing without specifying a dictation mechanism, and vv. 16-17 state formative equipment for good works without flattening distinct covenantal jurisdictions or literary genres.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.015 verdict 1, R.PHIL.ECE015.R1, SRC.NT.PAUL.2TIM.3.14-17"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.015",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "66b7281009689cf1d1cde4567436bea272ef5031f57078fe54a68755dcdbb99e"
+    },
+    "text": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Ruled Out\n2 Peter 1:4's θείας κοινωνοὶ φύσεως teaches pantheistic ontological absorption dissolving personal creaturely identity\nκοινωνοί lexically denotes partners/sharers who remain distinct subjects, syntactically linked to escaping mortal/moral φθορά and practicing cumulative personal virtues in vv. 5-8 (ἐπιχορηγήσατε).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.015 verdict 2, R.PHIL.ECE015.R2, SRC.NT.CR.2PET.1.3-8"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.015",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "1aa0c82805a81fc3f7455db820441ef0516fb96db8b50b154393c2f5d4e21e51"
+    },
+    "text": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Admissible\nEvery Scripture is God-breathed and profitable for teaching, reproof, correction, and training\nStrongly supported by standard Greek coordination of two predicate adjectives across καί (compare 1 Tim 4:4) and unanimous early Greek manuscript attestation of καί.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.015 verdict 3, R.PAUL.2TIM.3.14-17.PREDICATIVE_INSPIRATION, SRC.NT.PAUL.2TIM.3.14-17"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.015",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "fac7c190d853c6760b872fb3c743e309baf48adeee42ebba80e682a5c5612ff5"
+    },
+    "text": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Admissible\nEvery God-breathed scripture is also profitable for formative equipping\nSyntactically viable in a verbless clause construing θεόπνευστος attributively and καί adverbially ('also'), echoed in parts of the Old Latin and Peshitta traditions.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.015 verdict 4, R.PAUL.2TIM.3.14-17.ATTRIBUTIVE_INSPIRATION, SRC.NT.PAUL.2TIM.3.14-17"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.015",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "4db9e2dff12f47bf49a54bc7b76485e71e26591d074e49c12059f3c02c8e8544"
+    },
+    "text": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Admissible\nMoral and eschatological participation in God's incorruptible life without collapsing Creator-creature distinction\nDirectly sustained by θείας κοινωνοὶ φύσεως, escape from φθορά, cumulative virtue cultivation (vv. 5-8), and patristic reception in Athanasius (De Inc. 54.3).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.015 verdict 5, R.CR.2PET1.PARTICIPATORY_THEOSIS_ETHICS, SRC.NT.CR.2PET.1.3-8"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.015",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "aa06a060029095ff031df1394275470301adb66c9237b7dec88bac2f8368bea6"
+    },
+    "text": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Admissible\nHellenistic Jewish idiom denoting moral likeness to God and deliverance from mortal decay\nWell-attested in Philo and Josephus and closely aligned with the ethical sequence leading from escaping ἐπιθυμία/φθορά to cultivating ἀρετή and γνῶσις.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.015 verdict 6, R.CR.2PET1.ETHICAL_IMMORTALITY_IDIOM, SRC.NT.CR.2PET.1.3-8"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. θεόπνευστος predicates divine origination/breathing without specifying a dictation mechanism, and vv. 16-17 state formative equipment for good works without flattening distinct covenantal jurisdictions or literary genres.",
+    "citation": "PHIL.ECE.015 verdict 1, R.PHIL.ECE015.R1, SRC.NT.PAUL.2TIM.3.14-17",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. κοινωνοί lexically denotes partners/sharers who remain distinct subjects, syntactically linked to escaping mortal/moral φθορά and practicing cumulative personal virtues in vv. 5-8 (ἐπιχορηγήσατε).",
+    "citation": "PHIL.ECE.015 verdict 2, R.PHIL.ECE015.R2, SRC.NT.CR.2PET.1.3-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς",
+      "senseId": "R.PAUL.2TIM.3.14-17.PREDICATIVE_INSPIRATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Strongly supported by standard Greek coordination of two predicate adjectives across καί (compare 1 Tim 4:4) and unanimous early Greek manuscript attestation of καί.",
+    "citation": "PHIL.ECE.015 verdict 3, R.PAUL.2TIM.3.14-17.PREDICATIVE_INSPIRATION, SRC.NT.PAUL.2TIM.3.14-17",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς",
+      "senseId": "R.PAUL.2TIM.3.14-17.ATTRIBUTIVE_INSPIRATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Syntactically viable in a verbless clause construing θεόπνευστος attributively and καί adverbially ('also'), echoed in parts of the Old Latin and Peshitta traditions.",
+    "citation": "PHIL.ECE.015 verdict 4, R.PAUL.2TIM.3.14-17.ATTRIBUTIVE_INSPIRATION, SRC.NT.PAUL.2TIM.3.14-17",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς",
+      "senseId": "R.CR.2PET1.PARTICIPATORY_THEOSIS_ETHICS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by θείας κοινωνοὶ φύσεως, escape from φθορά, cumulative virtue cultivation (vv. 5-8), and patristic reception in Athanasius (De Inc. 54.3).",
+    "citation": "PHIL.ECE.015 verdict 5, R.CR.2PET1.PARTICIPATORY_THEOSIS_ETHICS, SRC.NT.CR.2PET.1.3-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς",
+      "senseId": "R.CR.2PET1.ETHICAL_IMMORTALITY_IDIOM"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Well-attested in Philo and Josephus and closely aligned with the ethical sequence leading from escaping ἐπιθυμία/φθορά to cultivating ἀρετή and γνῶσις.",
+    "citation": "PHIL.ECE.015 verdict 6, R.CR.2PET1.ETHICAL_IMMORTALITY_IDIOM, SRC.NT.CR.2PET.1.3-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At 2 Tim 3:16 neither P46 nor Codex Vaticanus (B, lacunose after Heb 9:14) preserves 2 Timothy; Codex Sinaiticus (א, 01), Codex Alexandrinus (A, 02), Codex Ephraemi (C, 04), and Codex Claromontanus (D, 06) all unanimously include καί between θεόπνευστος and ὠφέλιμος (some Old Latin witnesses and Syriac Peshitta omit a conjunction, facilitating the attributive parse; Origen De Princ. 4.1.6 and Hom. Josh. 20.2 cites the clause to anchor divinely breathed Scripture). Outside the NT, Hellenistic Jewish Greek attests θεόπνευστος in Pseudo-Phocylides 129 and Sibylline Oracles 5.308,406. At 2 Pet 1:4, P72, א, B, A, and C attest θείας κοινωνοὶ φύσεως. 01 reads τὰ τίμια ἡμῖν καὶ μέγιστα. In 03 and P72 τίμια precedes μέγιστα (P72: τίμια καὶ μέγιστα ἐπαγγέλματα ὑμῖν). The order in 04 and TR is τὰ μέγιστα ἡμῖν καὶ τίμια, and 02 has τὰ μέγιστα καὶ τίμια ὑμῖν. Hellenistic Jewish writers (Philo De decalogo 104; Josephus Contra Apionem 1.232) use θεία φύσις for divine incorruptibility and moral perfection; Athanasius (De Incarnatione 54.3, Αὐτὸς γὰρ ἐνηνθρώπησεν, ἵνα ἡμεῖς θεοποιηθῶμεν) develops participatory deification strictly inside the Creator-creature distinction."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "ὡς"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "γάρ"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Athanasius of Alexandria, On the Incarnation 54.3 (Divine Logos and Restoration)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. 2 Timothy 3:16's θεόπνευστος dictates a mechanical verbal-dictation theory or makes every statute a timeless civil blueprint",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Ruled Out\n2 Timothy 3:16's θεόπνευστος dictates a mechanical verbal-dictation theory or makes every statute a timeless civil blueprint\nθεόπνευστος predicates divine origination/breathing without specifying a dictation mechanism, and vv. 16-17 state formative equipment for good works without flattening distinct covenantal jurisdictions or literary genres."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of 2 Timothy 3:16's θεόπνευστος dictates a mechanical verbal-dictation theory or makes every statute a timeless civil blueprint",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Ruled Out\n2 Timothy 3:16's θεόπνευστος dictates a mechanical verbal-dictation theory or makes every statute a timeless civil blueprint\nθεόπνευστος predicates divine origination/breathing without specifying a dictation mechanism, and vv. 16-17 state formative equipment for good works without flattening distinct covenantal jurisdictions or literary genres."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. 2 Peter 1:4's θείας κοινωνοὶ φύσεως teaches pantheistic ontological absorption dissolving personal creaturely identity",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Ruled Out\n2 Peter 1:4's θείας κοινωνοὶ φύσεως teaches pantheistic ontological absorption dissolving personal creaturely identity\nκοινωνοί lexically denotes partners/sharers who remain distinct subjects, syntactically linked to escaping mortal/moral φθορά and practicing cumulative personal virtues in vv. 5-8 (ἐπιχορηγήσατε)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of 2 Peter 1:4's θείας κοινωνοὶ φύσεως teaches pantheistic ontological absorption dissolving personal creaturely identity",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Ruled Out\n2 Peter 1:4's θείας κοινωνοὶ φύσεως teaches pantheistic ontological absorption dissolving personal creaturely identity\nκοινωνοί lexically denotes partners/sharers who remain distinct subjects, syntactically linked to escaping mortal/moral φθορά and practicing cumulative personal virtues in vv. 5-8 (ἐπιχορηγήσατε)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Every Scripture is God-breathed and profitable for teaching, reproof, correction, and training",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Admissible\nEvery Scripture is God-breathed and profitable for teaching, reproof, correction, and training\nStrongly supported by standard Greek coordination of two predicate adjectives across καί (compare 1 Tim 4:4) and unanimous early Greek manuscript attestation of καί."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Every Scripture is God-breathed and profitable for teaching, reproof, correction, and training",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Admissible\nEvery Scripture is God-breathed and profitable for teaching, reproof, correction, and training\nStrongly supported by standard Greek coordination of two predicate adjectives across καί (compare 1 Tim 4:4) and unanimous early Greek manuscript attestation of καί."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Every God-breathed scripture is also profitable for formative equipping",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Admissible\nEvery God-breathed scripture is also profitable for formative equipping\nSyntactically viable in a verbless clause construing θεόπνευστος attributively and καί adverbially ('also'), echoed in parts of the Old Latin and Peshitta traditions."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Every God-breathed scripture is also profitable for formative equipping",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Admissible\nEvery God-breathed scripture is also profitable for formative equipping\nSyntactically viable in a verbless clause construing θεόπνευστος attributively and καί adverbially ('also'), echoed in parts of the Old Latin and Peshitta traditions."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Moral and eschatological participation in God's incorruptible life without collapsing Creator-creature distinction",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Admissible\nMoral and eschatological participation in God's incorruptible life without collapsing Creator-creature distinction\nDirectly sustained by θείας κοινωνοὶ φύσεως, escape from φθορά, cumulative virtue cultivation (vv. 5-8), and patristic reception in Athanasius (De Inc. 54.3)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Moral and eschatological participation in God's incorruptible life without collapsing Creator-creature distinction",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Admissible\nMoral and eschatological participation in God's incorruptible life without collapsing Creator-creature distinction\nDirectly sustained by θείας κοινωνοὶ φύσεως, escape from φθορά, cumulative virtue cultivation (vv. 5-8), and patristic reception in Athanasius (De Inc. 54.3)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. Hellenistic Jewish idiom denoting moral likeness to God and deliverance from mortal decay",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Admissible\nHellenistic Jewish idiom denoting moral likeness to God and deliverance from mortal decay\nWell-attested in Philo and Josephus and closely aligned with the ethical sequence leading from escaping ἐπιθυμία/φθορά to cultivating ἀρετή and γνῶσις."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. Hellenistic Jewish idiom denoting moral likeness to God and deliverance from mortal decay",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς\nLinguistically Admissible\nHellenistic Jewish idiom denoting moral likeness to God and deliverance from mortal decay\nWell-attested in Philo and Josephus and closely aligned with the ethical sequence leading from escaping ἐπιθυμία/φθορά to cultivating ἀρετή and γνῶσις."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.015",
+    "hingeOrDomain": "Scriptural inspiration vs. hermeneutical force, and participatory renewal vs. absorption",
+    "title": "God-breathed Scripture (2 Timothy 3:14-17) and sharing in divine nature (2 Peter 1:3-8)",
+    "sourceIds": [
+     "SRC.NT.PAUL.2TIM.3.14-17",
+     "SRC.NT.CR.2PET.1.3-8",
+     "SRC.NT.CR.2PET.1.16-21",
+     "SRC.HIS.ATHANASIUS.DEINC"
+    ],
+    "language": "Greek",
+    "originalPhrase": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν ... πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος / ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς",
+    "transliteration": "pasa graphē theopneustos kai ōphelimos pros didaskalian ... pros pan ergon agathon exērtismenos / hina dia toutōn genēsthe theias koinōnoi physeōs apophygontes tēs en tōi kosmōi en epithymiai phthoras",
+    "morphologicalAndSyntacticAnalysis": "In 2 Tim 3:16 the verbless clause πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος places anarthrous πᾶσα γραφή ('every scripture' or 'all Scripture', resuming ἱερὰ γράμματα in v. 15) before two nominative feminine singular adjectives joined by καί: θεόπνευστος (NT hapax, 'God-breathed') and ὠφέλιμος ('useful/profitable'). Because no copula ἐστίν is expressed, Greek syntax supports both (a) a predicative parse coordinating both adjectives across καί ('every Scripture is God-breathed and profitable', cf. 1 Tim 4:4 πᾶν κτίσμα θεοῦ καλὸν καὶ οὐδὲν ἀπόβλητον) and (b) an attributive parse taking καί adverbially ('every God-breathed scripture is also profitable'). Under either parse, vv. 16-17 define Scripture's functional end (equipping fully, ἐξηρτισμένος, for every good work) without specifying mechanical verbal dictation or collapsing distinct biblical genres and covenantal jurisdictions. In 2 Pet 1:4 the purpose clause ἵνα ... γένησθε θείας κοινωνοὶ φύσεως pairs aorist middle subjunctive γένησθε ('may become') with plural noun κοινωνοί ('sharers/partners/participants', governing genitive 'divine nature') and aorist participle ἀποφυγόντες ('having escaped corruption in the world through disordered desire', φθορᾶς). Lexically, κοινωνός denotes partnership or shared fellowship (Luke 5:10; 1 Cor 10:18; 1 Pet 5:1) preserving distinct subjects, never pantheistic ontological absorption; vv. 5-8 immediately operationalize participation through cumulative ethical virtues supplied via imperative ἐπιχορηγήσατε.",
+    "secondTempleAndManuscriptEvidence": "At 2 Tim 3:16 neither P46 nor Codex Vaticanus (B, lacunose after Heb 9:14) preserves 2 Timothy; Codex Sinaiticus (א, 01), Codex Alexandrinus (A, 02), Codex Ephraemi (C, 04), and Codex Claromontanus (D, 06) all unanimously include καί between θεόπνευστος and ὠφέλιμος (some Old Latin witnesses and Syriac Peshitta omit a conjunction, facilitating the attributive parse; Origen De Princ. 4.1.6 and Hom. Josh. 20.2 cites the clause to anchor divinely breathed Scripture). Outside the NT, Hellenistic Jewish Greek attests θεόπνευστος in Pseudo-Phocylides 129 and Sibylline Oracles 5.308,406. At 2 Pet 1:4, P72, א, B, A, and C attest θείας κοινωνοὶ φύσεως. 01 reads τὰ τίμια ἡμῖν καὶ μέγιστα. In 03 and P72 τίμια precedes μέγιστα (P72: τίμια καὶ μέγιστα ἐπαγγέλματα ὑμῖν). The order in 04 and TR is τὰ μέγιστα ἡμῖν καὶ τίμια, and 02 has τὰ μέγιστα καὶ τίμια ὑμῖν. Hellenistic Jewish writers (Philo De decalogo 104; Josephus Contra Apionem 1.232) use θεία φύσις for divine incorruptibility and moral perfection; Athanasius (De Incarnatione 54.3, Αὐτὸς γὰρ ἐνηνθρώπησεν, ἵνα ἡμεῖς θεοποιηθῶμεν) develops participatory deification strictly inside the Creator-creature distinction.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.ECE015.R1",
+      "readingLabel": "2 Timothy 3:16's θεόπνευστος dictates a mechanical verbal-dictation theory or makes every statute a timeless civil blueprint",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "θεόπνευστος predicates divine origination/breathing without specifying a dictation mechanism, and vv. 16-17 state formative equipment for good works without flattening distinct covenantal jurisdictions or literary genres."
+     },
+     {
+      "readingId": "R.PHIL.ECE015.R2",
+      "readingLabel": "2 Peter 1:4's θείας κοινωνοὶ φύσεως teaches pantheistic ontological absorption dissolving personal creaturely identity",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "κοινωνοί lexically denotes partners/sharers who remain distinct subjects, syntactically linked to escaping mortal/moral φθορά and practicing cumulative personal virtues in vv. 5-8 (ἐπιχορηγήσατε)."
+     },
+     {
+      "readingId": "R.PAUL.2TIM.3.14-17.PREDICATIVE_INSPIRATION",
+      "readingLabel": "Every Scripture is God-breathed and profitable for teaching, reproof, correction, and training",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Strongly supported by standard Greek coordination of two predicate adjectives across καί (compare 1 Tim 4:4) and unanimous early Greek manuscript attestation of καί."
+     },
+     {
+      "readingId": "R.PAUL.2TIM.3.14-17.ATTRIBUTIVE_INSPIRATION",
+      "readingLabel": "Every God-breathed scripture is also profitable for formative equipping",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Syntactically viable in a verbless clause construing θεόπνευστος attributively and καί adverbially ('also'), echoed in parts of the Old Latin and Peshitta traditions."
+     },
+     {
+      "readingId": "R.CR.2PET1.PARTICIPATORY_THEOSIS_ETHICS",
+      "readingLabel": "Moral and eschatological participation in God's incorruptible life without collapsing Creator-creature distinction",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by θείας κοινωνοὶ φύσεως, escape from φθορά, cumulative virtue cultivation (vv. 5-8), and patristic reception in Athanasius (De Inc. 54.3)."
+     },
+     {
+      "readingId": "R.CR.2PET1.ETHICAL_IMMORTALITY_IDIOM",
+      "readingLabel": "Hellenistic Jewish idiom denoting moral likeness to God and deliverance from mortal decay",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Well-attested in Philo and Josephus and closely aligned with the ethical sequence leading from escaping ἐπιθυμία/φθορά to cultivating ἀρετή and γνῶσις."
+     }
+    ],
+    "frictionResolutionSummary": "Both predicative and attributive parses of 2 Tim 3:16 remain grammatically admissible without collapsing covenantal jurisdiction, and 2 Pet 1:4's κοινωνοί rules out pantheistic absorption while grounding participatory incorruptibility and virtue formation. The formal canon theorem constructs an inspired passage that genuinely regulates conduct under an original Israelite jurisdiction while refuting universal inferences that every inspired text is a continuing moral command or a timeless civil blueprint.",
+    "formalWitnessTheorem": "DDF.CovenantAndCanon.inspiration_does_not_determine_force",
+    "witnessModuleName": "DDF.CovenantAndCanon",
+    "witnessTypeSignature": "Exists fun p ↦ And (Eq p.inspired Bool.true) (And (Exists fun u ↦ And (List.instMembership.mem p.uses u) (And (Eq u.force DDF.CovenantAndCanon.DirectiveForce.restrain) (u.applies (DDF.CovenantAndCanon.Address.israel ((instOfNatNat 0).ofNat 0))))) (And (Not (p.hasForce DDF.CovenantAndCanon.DirectiveForce.continuingMoralCommand)) (Not p.timelessCivilBlueprint)))",
+    "witnessAxiomProfile": "propext/Quot"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.PAUL.2TIM.3.14-17",
+     "kind": "Scripture",
+     "title": "Sacred writings, divine breath and equipment for good work",
+     "sourceDigest": "4b15cb688f974fae317bac440f59209eceb7a9e37e7ba219c1ff53d00ff1a477",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Quoted from 3:16, 3:17. The clause in v. 16 has no expressed copula. The two adjectives stand on either side of καί. The following purpose clause names the equipped person.",
+       "stability": "NA28 main text"
+      }
+     ],
+     "blocks": "grc/16-2timothy.tlr|2TI 3:14-17",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.CR.2PET.1.3-8",
+     "kind": "Scripture",
+     "title": "2 Peter 1:3-8: Participation in the Divine Nature and Cumulative Virtue Formation",
+     "sourceDigest": "f08ab6263f3012c1dd2e7e7b3f62ae55dfc42d3756132c31796ee31f45d84435",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P72 (3rd-4th c.) / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02) / Codex Ephraemi (04)",
+       "variantNote": "At 1:4, 01 reads τὰ τίμια ἡμῖν καὶ μέγιστα. In 03 and P72 τίμια precedes μέγιστα (P72: τίμια καὶ μέγιστα ἐπαγγέλματα ὑμῖν). The order in 04 and TR is τὰ μέγιστα ἡμῖν καὶ τίμια, and 02 has τὰ μέγιστα καὶ τίμια ὑμῖν.",
+       "stability": "Very high stability"
+      }
+     ],
+     "blocks": "grc/22-2peter.tlr|2PE 1:3-8",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.CR.2PET.1.16-21",
+     "kind": "Scripture",
+     "title": "2 Peter 1:16-21: Rejection of Clever Myths, Eyewitness Testimony, and Spirit-Borne Prophecy",
+     "sourceDigest": "eae959768ab61cca01ce3d5f70bcc7db5c7c61518797e98ec53d6f7a87a5fd5b",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P72 (3rd-4th c.) / Codex Vaticanus (03) / Codex Sinaiticus (01) / Codex Alexandrinus (02) / Codex Ephraemi (04)",
+       "variantNote": "In v. 21, NA28 reads ἀπὸ θεοῦ ἄνθρωποι (P72, 03, 1739) over οἱ ἅγιοι θεοῦ ἄνθρωποι (01, 02, 04, Majority); v. 16 and v. 20 are unanimous across all major witnesses.",
+       "stability": "High stability; minor noun-modifier variant in v. 21"
+      }
+     ],
+     "blocks": "grc/22-2peter.tlr|2PE 1:16-21",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.ATHANASIUS.DEINC",
+     "kind": "Historical",
+     "title": "Athanasius of Alexandria, On the Incarnation 54.3 (Divine Logos and Restoration)",
+     "sourceDigest": "4d495ac5983e1af007acc36ed745b440a2fa127cafc0480bfe2fdc9ef83ec77c",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.ECE015.R1",
+     "sourceId": "SRC.NT.PAUL.2TIM.3.14-17",
+     "label": "2 Timothy 3:16's θεόπνευστος dictates a mechanical verbal-dictation theory or makes every statute a timeless civil blueprint",
+     "originalBasis": "θεόπνευστος predicates divine origination/breathing without specifying a dictation mechanism, and vv. 16-17 state formative equipment for good works without flattening distinct covenantal jurisdictions or literary genres.",
+     "formalParameterTag": "philology.ruled_out.ece015.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE015.R2",
+     "sourceId": "SRC.NT.CR.2PET.1.3-8",
+     "label": "2 Peter 1:4's θείας κοινωνοὶ φύσεως teaches pantheistic absorption dissolving personal creaturely identity",
+     "originalBasis": "κοινωνοί lexically denotes partners/sharers who remain distinct subjects, syntactically linked to escaping mortal/moral φθορά and practicing cumulative personal virtues in vv. 5-8 (ἐπιχορηγήσατε).",
+     "formalParameterTag": "philology.ruled_out.ece015.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PAUL.2TIM.3.14-17.PREDICATIVE_INSPIRATION",
+     "sourceId": "SRC.NT.PAUL.2TIM.3.14-17",
+     "label": "Every scripture is God-breathed and useful",
+     "originalBasis": "Supplying a copula makes both adjectives predicates of γραφή. The four uses in v. 16 and the purpose in v. 17 explain the practical force of the second predicate.",
+     "formalParameterTag": "scripture.syntax.paired_predicates",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PAUL.2TIM.3.14-17.ATTRIBUTIVE_INSPIRATION",
+     "sourceId": "SRC.NT.PAUL.2TIM.3.14-17",
+     "label": "Every God-breathed scripture is also useful",
+     "originalBasis": "Taking θεόπνευστος attributively and καί adverbially makes usefulness the predicate. The argument then concerns the training supplied by writings Timothy already recognizes as sacred.",
+     "formalParameterTag": "scripture.syntax.attributive_inspiration",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.2PET1.PARTICIPATORY_THEOSIS_ETHICS",
+     "sourceId": "SRC.NT.CR.2PET.1.3-8",
+     "label": "Participatory theosis reading: moral and eschatological sharing in God's incorruptible life without collapsing Creator-creature distinction",
+     "originalBasis": "θείας κοινωνοὶ φύσεως linked directly to escaping φθορά and cultivating cumulative virtues (ἀρετή, γνῶσις)",
+     "formalParameterTag": "soteriology.formation.2pet1_participatory_theosis",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.2PET1.ETHICAL_IMMORTALITY_IDIOM",
+     "sourceId": "SRC.NT.CR.2PET.1.3-8",
+     "label": "Hellenistic-idiom reading: uses philosophical language strictly to express ethical renewal and future incorruptibility",
+     "originalBasis": "Hellenistic Jewish parallels (Philo, Josephus) where sharing divine attributes denotes moral likeness and freedom from decay",
+     "formalParameterTag": "soteriology.formation.2pet1_ethical_incorruptibility_idiom",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T03_NICENE_CHALCEDONIAN",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.ATHANASIUS.DEINC"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of 2 Timothy 3:16's θεόπνευστος dictates a mechanical verbal-dictation theory or makes every statute a timeless civil blueprint",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of 2 Peter 1:4's θείας κοινωνοὶ φύσεως teaches pantheistic ontological absorption dissolving personal creaturely identity",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Every Scripture is God-breathed and profitable for teaching, reproof, correction, and training",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Every God-breathed scripture is also profitable for formative equipping",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Moral and eschatological participation in God's incorruptible life without collapsing Creator-creature distinction",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. Hellenistic Jewish idiom denoting moral likeness to God and deliverance from mortal decay",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eb7cbc1d2a50dc47eb54b7e9b4cde24bb8ebc2c5f333bdf10886a894576d3037"
+  }
+ ]
+}

@@ -1,0 +1,646 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.003",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.003",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "6022117dc4f780fdd8a6206d9d1cb627a9cc5e2fe8014caf9e77db5dad92c1fc"
+    },
+    "text": "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.003 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.003",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "daa00dbfeb9a113ecec6548f9951e94c0dc70068483d1a75c59e9de5a4477a0e"
+    },
+    "text": "At Qumran, 4Q29 (4QDeutᵇ, mid-second to early first century BCE) preserves Deut 30:3-14 closely aligned with proto-MT (Codex Leningradensis). Old Greek Deut 30:11 renders לֹא־נִפְלֵאת as οὐχ ὑπέρογκός ἐστιν ('not too weighty/excessive') and adds καὶ ἐν ταῖς χερσίν σου ('and in your hands') in 30:14, emphasizing practical enactability. Sirach 15:14-17 directly echoes Deut 30:15-19 ('before humanity are life and death, and whichever one chooses will be given'), documenting Second-Temple reading in terms of responsible choice. Baruch 3:29-30 adapts vv. 12-13 to accessible Wisdom, and Paul in Rom 10:6-8 re-reads vv. 12-14 for the nearness of the proclaimed word of faith.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.003 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "DEU 30:11",
+     "startToken": "050300110011",
+     "endToken": "050300110011",
+     "sourceHash": "142e1d483ccd567b40b6a23bb50059e228847f64266c575303cb728c0fb582e0"
+    },
+    "text": "כִּי",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.DEUT.30.11-20, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.LENINGRADENSIS",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "28b3e7d8ab13a4d389bba70810aaa5af48656ba904554cb1deb8353d02d2965b"
+    },
+    "text": "Leningrad Codex, the pointed opening of Genesis",
+    "status": "extant",
+    "editionRef": "SRC.HISX.LENINGRADENSIS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.003",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "0bc84f29f297904469cc45d161e21775916b8807af3d4348b358084a59c2111a"
+    },
+    "text": "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה\nLinguistically Ruled Out\nDeuteronomy 30:11-14 teaches that moral command is secret, esoteric, or beyond ordinary human grasp\nThe double negation לֹא־נִפְלֵאת ... וְלֹא רְחֹקָה and the affirmative קָרוֹב ... בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ explicitly assert epistemic and practical accessibility.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.003 verdict 1, R.PHIL.ECE003.R1, SRC.OT.TH.DEUT.30.11-20"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.003",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "25ea1f312d625a6b6b2a62df1c68d32b6714d1db7caae4b9dfd834fbe0a98ba1"
+    },
+    "text": "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה\nLinguistically Ruled Out\nDeuteronomy 30:19 depicts mechanical agency-bypassing compulsion rather than deliberate response\nThe directive וּבָחַרְתָּ בַּחַיִּים framed by explicit witnesses and stated consequences addresses reasoned deliberation rather than externally imposed bypass.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.003 verdict 2, R.PHIL.ECE003.R2, SRC.OT.TH.DEUT.30.11-20"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.003",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "816659026f77c4d72c1e562b4b0248553be03e04f168c73a88e1c13bef9ad483"
+    },
+    "text": "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה\nLinguistically Admissible\nThe covenant appeal presupposes genuine alternative possibilities for Israel's response\nDirectly fits the opposed paths (הַחַיִּים וְהַמָּוֶת), the imperative-force election וּבָחַרְתָּ, and early reception in Sir 15:14-17, while noting that libertarian indeterminism as a metaphysical thesis goes beyond Hebrew syntax.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.003 verdict 3, R.OTTH.DEUT.30.11-20.ALTERNATIVES, SRC.OT.TH.DEUT.30.11-20"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.003",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "b07d62234342acae15a5dec87e2abf63eea21302ebb0ec36a75c1fc01e9321f7"
+    },
+    "text": "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה\nLinguistically Constrained\nAn intelligible moral summons coexists with divine enabling or determination\nDeut 30:6 explicitly links wholehearted love to divine heart-circumcision; upgrading covenantal enabling into universal causal determinism adds a further metaphysical premise not stated by וּבָחַרְתָּ.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.003 verdict 4, R.OTTH.DEUT.30.11-20.COMPATIBILITY, SRC.OT.TH.DEUT.30.11-20"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The double negation לֹא־נִפְלֵאת ... וְלֹא רְחֹקָה and the affirmative קָרוֹב ... בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ explicitly assert epistemic and practical accessibility.",
+    "citation": "PHIL.ECE.003 verdict 1, R.PHIL.ECE003.R1, SRC.OT.TH.DEUT.30.11-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The directive וּבָחַרְתָּ בַּחַיִּים framed by explicit witnesses and stated consequences addresses reasoned deliberation rather than externally imposed bypass.",
+    "citation": "PHIL.ECE.003 verdict 2, R.PHIL.ECE003.R2, SRC.OT.TH.DEUT.30.11-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה",
+      "senseId": "R.OTTH.DEUT.30.11-20.ALTERNATIVES"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly fits the opposed paths (הַחַיִּים וְהַמָּוֶת), the imperative-force election וּבָחַרְתָּ, and early reception in Sir 15:14-17, while noting that libertarian indeterminism as a metaphysical thesis goes beyond Hebrew syntax.",
+    "citation": "PHIL.ECE.003 verdict 3, R.OTTH.DEUT.30.11-20.ALTERNATIVES, SRC.OT.TH.DEUT.30.11-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Deut 30:6 explicitly links wholehearted love to divine heart-circumcision; upgrading covenantal enabling into universal causal determinism adds a further metaphysical premise not stated by וּבָחַרְתָּ.",
+    "citation": "PHIL.ECE.003 verdict 4, R.OTTH.DEUT.30.11-20.COMPATIBILITY, SRC.OT.TH.DEUT.30.11-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה",
+      "senseId": "R.OTTH.DEUT.30.11-20.COMPATIBILITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Deut 30:6 explicitly links wholehearted love to divine heart-circumcision; upgrading covenantal enabling into universal causal determinism adds a further metaphysical premise not stated by וּבָחַרְתָּ.",
+    "citation": "PHIL.ECE.003 verdict 4, R.OTTH.DEUT.30.11-20.COMPATIBILITY, SRC.OT.TH.DEUT.30.11-20",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At Qumran, 4Q29 (4QDeutᵇ, mid-second to early first century BCE) preserves Deut 30:3-14 closely aligned with proto-MT (Codex Leningradensis). Old Greek Deut 30:11 renders לֹא־נִפְלֵאת as οὐχ ὑπέρογκός ἐστιν ('not too weighty/excessive') and adds καὶ ἐν ταῖς χερσίν σου ('and in your hands') in 30:14, emphasizing practical enactability. Sirach 15:14-17 directly echoes Deut 30:15-19 ('before humanity are life and death, and whichever one chooses will be given'), documenting Second-Temple reading in terms of responsible choice. Baruch 3:29-30 adapts vv. 12-13 to accessible Wisdom, and Paul in Rom 10:6-8 re-reads vv. 12-14 for the nearness of the proclaimed word of faith."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "כִּי"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Leningrad Codex, the pointed opening of Genesis"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Deuteronomy 30:11-14 teaches that moral command is secret, esoteric, or beyond ordinary human grasp",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה\nLinguistically Ruled Out\nDeuteronomy 30:11-14 teaches that moral command is secret, esoteric, or beyond ordinary human grasp\nThe double negation לֹא־נִפְלֵאת ... וְלֹא רְחֹקָה and the affirmative קָרוֹב ... בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ explicitly assert epistemic and practical accessibility."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Deuteronomy 30:11-14 teaches that moral command is secret, esoteric, or beyond ordinary human grasp",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה\nLinguistically Ruled Out\nDeuteronomy 30:11-14 teaches that moral command is secret, esoteric, or beyond ordinary human grasp\nThe double negation לֹא־נִפְלֵאת ... וְלֹא רְחֹקָה and the affirmative קָרוֹב ... בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ explicitly assert epistemic and practical accessibility."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. Deuteronomy 30:19 depicts mechanical agency-bypassing compulsion rather than deliberate response",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה\nLinguistically Ruled Out\nDeuteronomy 30:19 depicts mechanical agency-bypassing compulsion rather than deliberate response\nThe directive וּבָחַרְתָּ בַּחַיִּים framed by explicit witnesses and stated consequences addresses reasoned deliberation rather than externally imposed bypass."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of Deuteronomy 30:19 depicts mechanical agency-bypassing compulsion rather than deliberate response",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה\nLinguistically Ruled Out\nDeuteronomy 30:19 depicts mechanical agency-bypassing compulsion rather than deliberate response\nThe directive וּבָחַרְתָּ בַּחַיִּים framed by explicit witnesses and stated consequences addresses reasoned deliberation rather than externally imposed bypass."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. The covenant appeal presupposes genuine alternative possibilities for Israel's response",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה\nLinguistically Admissible\nThe covenant appeal presupposes genuine alternative possibilities for Israel's response\nDirectly fits the opposed paths (הַחַיִּים וְהַמָּוֶת), the imperative-force election וּבָחַרְתָּ, and early reception in Sir 15:14-17, while noting that libertarian indeterminism as a metaphysical thesis goes beyond Hebrew syntax."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. The covenant appeal presupposes genuine alternative possibilities for Israel's response",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה\nLinguistically Admissible\nThe covenant appeal presupposes genuine alternative possibilities for Israel's response\nDirectly fits the opposed paths (הַחַיִּים וְהַמָּוֶת), the imperative-force election וּבָחַרְתָּ, and early reception in Sir 15:14-17, while noting that libertarian indeterminism as a metaphysical thesis goes beyond Hebrew syntax."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. An intelligible moral summons coexists with divine enabling or determination",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה\nLinguistically Constrained\nAn intelligible moral summons coexists with divine enabling or determination\nDeut 30:6 explicitly links wholehearted love to divine heart-circumcision; upgrading covenantal enabling into universal causal determinism adds a further metaphysical premise not stated by וּבָחַרְתָּ."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. An intelligible moral summons coexists with divine enabling or determination",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה\nLinguistically Constrained\nAn intelligible moral summons coexists with divine enabling or determination\nDeut 30:6 explicitly links wholehearted love to divine heart-circumcision; upgrading covenantal enabling into universal causal determinism adds a further metaphysical premise not stated by וּבָחַרְתָּ."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.003",
+    "hingeOrDomain": "Epistemic accessibility of moral instruction and covenantal agency",
+    "title": "Accessible command (lo niflet hi) and choosing life (u-vacharta ba-chayyim) in Deuteronomy 30:11-20",
+    "sourceIds": [
+     "SRC.OT.TH.DEUT.30.11-20",
+     "SRC.HISX.LENINGRADENSIS"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "כִּי הַמִּצְוָה הַזֹּאת ... לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא ... כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ ... וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה",
+    "transliteration": "kî hammiṣwāh hazzōʾt ... lōʾ-nip̄lēʾt hîʾ mimməkā wəlōʾ rəḥōqāh hîʾ ... kî-qārôb ʾēleykā haddābār məʾōd bəpîkā ūbilbābəkā laʿăśōtō ... ūbāḥartā baḥayyîm ləmaʿan tiḥyeh",
+    "morphologicalAndSyntacticAnalysis": "In Deut 30:11 נִפְלֵאת is the Niphal feminine singular participle of פלא ('be beyond reach, incomprehensible, esoteric'; cf. Deut 17:8; Job 42:3), negated by לֹא and paired with וְלֹא רְחֹקָה ('nor far off'). The rhetorical questions of vv. 12-13 (ascending to heaven or crossing the sea) clarify that the negation rejects esoteric concealment or superhuman access barriers. Verse 14 answers with predicate adjective קָרוֹב ... מְאֹד ('very near'), locating הַדָּבָר in mouth and heart with purpose infinitive לַעֲשֹׂתוֹ ('to do it'). In vv. 15 and 19 YHWH sets opposed covenant outcomes before Israel (נָתַתִּי לְפָנֶיךָ) under cosmic witnesses (הַעִידֹתִי, Hiphil perfect) and issues וּבָחַרְתָּ בַּחַיִּים (Qal perfect 2ms with waw-consecutive carrying directive force, 'choose life'), where בחר + בְּ denotes reasoned election among options. Earlier in the same chapter (30:6), YHWH promises to circumcise Israel's heart (וּמָל יְהוָה אֱלֹהֶיךָ אֶת־לְבָבְךָ) for love and life, pairing divine enabling with deliberate moral choice without stating a metaphysical thesis of causal determinism or libertarian indeterminism.",
+    "secondTempleAndManuscriptEvidence": "At Qumran, 4Q29 (4QDeutᵇ, mid-second to early first century BCE) preserves Deut 30:3-14 closely aligned with proto-MT (Codex Leningradensis). Old Greek Deut 30:11 renders לֹא־נִפְלֵאת as οὐχ ὑπέρογκός ἐστιν ('not too weighty/excessive') and adds καὶ ἐν ταῖς χερσίν σου ('and in your hands') in 30:14, emphasizing practical enactability. Sirach 15:14-17 directly echoes Deut 30:15-19 ('before humanity are life and death, and whichever one chooses will be given'), documenting Second-Temple reading in terms of responsible choice. Baruch 3:29-30 adapts vv. 12-13 to accessible Wisdom, and Paul in Rom 10:6-8 re-reads vv. 12-14 for the nearness of the proclaimed word of faith.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.ECE003.R1",
+      "readingLabel": "Deuteronomy 30:11-14 teaches that moral command is secret, esoteric, or beyond ordinary human grasp",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The double negation לֹא־נִפְלֵאת ... וְלֹא רְחֹקָה and the affirmative קָרוֹב ... בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ explicitly assert epistemic and practical accessibility."
+     },
+     {
+      "readingId": "R.PHIL.ECE003.R2",
+      "readingLabel": "Deuteronomy 30:19 depicts mechanical agency-bypassing compulsion rather than deliberate response",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The directive וּבָחַרְתָּ בַּחַיִּים framed by explicit witnesses and stated consequences addresses reasoned deliberation rather than externally imposed bypass."
+     },
+     {
+      "readingId": "R.OTTH.DEUT.30.11-20.ALTERNATIVES",
+      "readingLabel": "The covenant appeal presupposes genuine alternative possibilities for Israel's response",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly fits the opposed paths (הַחַיִּים וְהַמָּוֶת), the imperative-force election וּבָחַרְתָּ, and early reception in Sir 15:14-17, while noting that libertarian indeterminism as a metaphysical thesis goes beyond Hebrew syntax."
+     },
+     {
+      "readingId": "R.OTTH.DEUT.30.11-20.COMPATIBILITY",
+      "readingLabel": "An intelligible moral summons coexists with divine enabling or determination",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Deut 30:6 explicitly links wholehearted love to divine heart-circumcision; upgrading covenantal enabling into universal causal determinism adds a further metaphysical premise not stated by וּבָחַרְתָּ."
+     }
+    ],
+    "frictionResolutionSummary": "Deuteronomy 30 rules out esoteric hiddenness and agency-bypassing compulsion while leaving compatibilist versus libertarian metaphysics underdetermined by grammar alone. The formal agency theorem separates attributable reasoned settlement from agency-bypassing imposition even when both produce the identical outward public answer.",
+    "formalWitnessTheorem": "DDF.FormationAndCRM.Agency.same_public_answer_different_attribution",
+    "witnessModuleName": "DDF.FormationAndCRM",
+    "witnessTypeSignature": "Exists fun e ↦ Exists fun f ↦ And (Eq e.publicAnswer f.publicAnswer) (And (DDF.FormationAndCRM.Agency.AttributableAgency DDF.FormationAndCRM.Agency.witnessPast e) (And (DDF.FormationAndCRM.Agency.Bypass f) (Not (DDF.FormationAndCRM.Agency.AttributableAgency DDF.FormationAndCRM.Agency.witnessPast f))))",
+    "witnessAxiomProfile": "pure"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.TH.DEUT.30.11-20",
+     "kind": "Scripture",
+     "title": "A near commandment and the choice of life",
+     "sourceDigest": "e5e9568c99775f6f35b4c818c9e056e995fb42c19f9601ae52d70b6e120bfe87",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Primary locus: Deuteronomy 30:19. The Hebrew excerpts follow Deuteronomy 30:14, Deuteronomy 30:19. The near word is in mouth and heart for doing. Heaven and earth witness the alternatives set before the addressee.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      }
+     ],
+     "blocks": "hbo/05-Deu.tlr|DEU 30:11-20",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HISX.LENINGRADENSIS",
+     "kind": "Historical",
+     "title": "Leningrad Codex, the pointed opening of Genesis",
+     "sourceDigest": "7ce6044b79582b841bf18e69f91d9bcb965b5afde711d517340efa7b8d794771",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.ECE003.R1",
+     "sourceId": "SRC.OT.TH.DEUT.30.11-20",
+     "label": "Deuteronomy 30:11-14 teaches that moral command is secret, esoteric, or beyond ordinary human grasp",
+     "originalBasis": "The double negation לֹא־נִפְלֵאת ... וְלֹא רְחֹקָה and the affirmative קָרוֹב ... בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ explicitly assert intelligible and practical accessibility.",
+     "formalParameterTag": "philology.ruled_out.ece003.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE003.R2",
+     "sourceId": "SRC.OT.TH.DEUT.30.11-20",
+     "label": "Deuteronomy 30:19 depicts mechanical agency-bypassing compulsion rather than deliberate response",
+     "originalBasis": "The directive וּבָחַרְתָּ בַּחַיִּים framed by explicit witnesses and stated consequences addresses reasoned deliberation rather than externally imposed bypass.",
+     "formalParameterTag": "philology.ruled_out.ece003.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTTH.DEUT.30.11-20.ALTERNATIVES",
+     "sourceId": "SRC.OT.TH.DEUT.30.11-20",
+     "label": "The appeal presupposes a genuine alternative for Israel",
+     "originalBasis": "Deuteronomy 30:15-20 places life and death before the hearer and directs a choice under public witness. One reading takes the accessible command and the two stated outcomes to imply a genuine capacity to choose either path.",
+     "formalParameterTag": "agency.alternativePossibilities",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTTH.DEUT.30.11-20.COMPATIBILITY",
+     "sourceId": "SRC.OT.TH.DEUT.30.11-20",
+     "label": "An effective summons can coexist with divine determination",
+     "originalBasis": "Deuteronomy 30:6 promises divine circumcision of Israel's heart, while 30:19 addresses the hearer with reasons and consequences. Another reading holds that the command itself functions as a means by which God brings about a willing response, though reading this as full causal determination adds a premise beyond the passage.",
+     "formalParameterTag": "agency.determinedResponseThroughReasons",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "27d3c325289ae300e60a0e13bef5361f9c4086832a3c5bc8781452fe8709583a"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Deuteronomy 30:11-14 teaches that moral command is secret, esoteric, or beyond ordinary human grasp",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "27d3c325289ae300e60a0e13bef5361f9c4086832a3c5bc8781452fe8709583a"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of Deuteronomy 30:19 depicts mechanical agency-bypassing compulsion rather than deliberate response",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "27d3c325289ae300e60a0e13bef5361f9c4086832a3c5bc8781452fe8709583a"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. The covenant appeal presupposes genuine alternative possibilities for Israel's response",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "27d3c325289ae300e60a0e13bef5361f9c4086832a3c5bc8781452fe8709583a"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. An intelligible moral summons coexists with divine enabling or determination",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "27d3c325289ae300e60a0e13bef5361f9c4086832a3c5bc8781452fe8709583a"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "27d3c325289ae300e60a0e13bef5361f9c4086832a3c5bc8781452fe8709583a"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "27d3c325289ae300e60a0e13bef5361f9c4086832a3c5bc8781452fe8709583a"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "27d3c325289ae300e60a0e13bef5361f9c4086832a3c5bc8781452fe8709583a"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "27d3c325289ae300e60a0e13bef5361f9c4086832a3c5bc8781452fe8709583a"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "27d3c325289ae300e60a0e13bef5361f9c4086832a3c5bc8781452fe8709583a"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "27d3c325289ae300e60a0e13bef5361f9c4086832a3c5bc8781452fe8709583a"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "27d3c325289ae300e60a0e13bef5361f9c4086832a3c5bc8781452fe8709583a"
+  }
+ ]
+}

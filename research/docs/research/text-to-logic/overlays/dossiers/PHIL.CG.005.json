@@ -1,0 +1,915 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.005",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.005",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "937a16fdaf59a8392469edf3a85643990ab9b9d47376920523c701e3df265f03"
+    },
+    "text": "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος",
+    "status": "extant",
+    "editionRef": "PHIL.CG.005 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.005",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "bca248ed90776e46b929c779131c1c5be4545ab341609f1fa5f2bd4dd9d1f48f"
+    },
+    "text": "P66 and P75 preserve the order θεὸς ἦν ὁ λόγος. The opening ἐν ἀρχῇ recalls Greek Genesis 1:1. Wisdom 9:1-2 can speak of God making all things by his word and fashioning humanity by his wisdom. That Jewish usage gives an intermediary reading a point of comparison. John's predicate and the exclusion χωρὶς αὐτοῦ … οὐδὲ ἕν add further evidence.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.005 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JHN 1:1",
+     "startToken": "43001001001",
+     "endToken": "43001001001",
+     "sourceHash": "b54dde23852133bdbef5b10623b18c7ab384cc0017cdef663bf34a6ec9ad474a"
+    },
+    "text": "ἐν",
+    "status": "extant",
+    "editionRef": "SRC.NT.JOHN.1.1-18, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "GEN 1:1",
+     "startToken": "010010010011",
+     "endToken": "010010010011",
+     "sourceHash": "6987cc72adc12baa6294277bf9973f804729f89685a9ded5cd3b9f470ea213b6"
+    },
+    "text": "בְּ",
+    "status": "extant",
+    "editionRef": "SRC.OT.GEN.1.1-3, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.005",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "2a26524c07362b7f60ca19f04e849acd4adf97e8fe40d218cc03d5292266b0f7"
+    },
+    "text": "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Admissible\nThe Word shares the creator's nature\nQualitative predication preserves the relation in 1:1b. The comprehensive scope of creation through the Word in v. 3 strengthens this reading.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.005 verdict 1, R.GA.JOHN1.CREATOR_LOGOS, SRC.NT.JOHN.1.1-18"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.005",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "c282bd827726686e7e6c66d1c05208df0072795473f2a1afa8a172f8d7b483e6"
+    },
+    "text": "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Constrained\nThe Word is God's preexistent agent\nπρός and δι᾽ αὐτοῦ sustain distinction and mediation. Assigning the Word an exclusively delegated status also requires an account of θεός and of how everything that came into being did so through him.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.005 verdict 2, R.GA.JOHN1.COMMISSIONED_AGENT, SRC.NT.JOHN.1.1-18"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.005",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "eeeb48874784a9139c67cfee14b388e6d28db348b71a8c383b49d40ccae323c5"
+    },
+    "text": "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Ruled Out\nJohn 1:1c explicitly asserts a reversible personal equation with the one named in 1:1b\nThe articular λόγος is the subject and θεός is its predicate. In 1:1b and v. 2 πρός relates the Word to a personal referent. These clauses give no explicit convertible equation. Anarthrous predicates can be definite, and article placement alone settles neither definiteness nor personal identity.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.005 verdict 3, R.PHIL.CG005.R1, SRC.NT.JOHN.1.1-18"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.005",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "e75962ff02f66ab3cd3fb9b7b3844ab4c1d38c398361409b52fee42b30ff3a68"
+    },
+    "text": "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Ruled Out\nA crude indefinite ‘a god’ supplied by the missing article itself\nGreek has no indefinite article. A bare predicate before the copula also occurs in qualitative and definite predications. Article counting cannot insert a numeral or make the Word one more god in a class.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.005 verdict 4, R.PHIL.CG005.R2, SRC.NT.JOHN.1.1-18"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.005",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "f7777d2ccbffa1a983d1de9cf00f01ed6190404fd4ad2565c93610197aa7b44a"
+    },
+    "text": "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Constrained\nAn indefinite class of lesser divine beings supplied by the interpreter\nA preverbal predicate can classify a subject, as ‘a prophet’ does in John 4:19. This proposal needs independent evidence for such a class in the prologue and must explain the Word's relation to everything that came into being.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.005 verdict 5, PHIL.CG.005.local.5, SRC.NT.JOHN.1.1-18, SRC.OT.GEN.1.1-3"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.005",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "71aecbe93e7386485a8bf40e6e992e5ed801d82f9b61eb711354bdaf6f5a0ce4"
+    },
+    "text": "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Constrained\nPersonified Wisdom acquires a personal embodiment in 1:14\nJewish Wisdom poetry supplies a precedent. The reading takes the repeated relation to God figuratively up to the point where the same Word becomes flesh.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.005 verdict 6, R.GA.JOHN1.IMPERSONAL_WISDOM, SRC.NT.JOHN.1.1-18"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος",
+      "senseId": "R.GA.JOHN1.CREATOR_LOGOS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Qualitative predication preserves the relation in 1:1b. The comprehensive scope of creation through the Word in v. 3 strengthens this reading.",
+    "citation": "PHIL.CG.005 verdict 1, R.GA.JOHN1.CREATOR_LOGOS, SRC.NT.JOHN.1.1-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. πρός and δι᾽ αὐτοῦ sustain distinction and mediation. Assigning the Word an exclusively delegated status also requires an account of θεός and of how everything that came into being did so through him.",
+    "citation": "PHIL.CG.005 verdict 2, R.GA.JOHN1.COMMISSIONED_AGENT, SRC.NT.JOHN.1.1-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος",
+      "senseId": "R.GA.JOHN1.COMMISSIONED_AGENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "πρός and δι᾽ αὐτοῦ sustain distinction and mediation. Assigning the Word an exclusively delegated status also requires an account of θεός and of how everything that came into being did so through him.",
+    "citation": "PHIL.CG.005 verdict 2, R.GA.JOHN1.COMMISSIONED_AGENT, SRC.NT.JOHN.1.1-18",
+    "requires": [
+     "Q2"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The articular λόγος is the subject and θεός is its predicate. In 1:1b and v. 2 πρός relates the Word to a personal referent. These clauses give no explicit convertible equation. Anarthrous predicates can be definite, and article placement alone settles neither definiteness nor personal identity.",
+    "citation": "PHIL.CG.005 verdict 3, R.PHIL.CG005.R1, SRC.NT.JOHN.1.1-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Greek has no indefinite article. A bare predicate before the copula also occurs in qualitative and definite predications. Article counting cannot insert a numeral or make the Word one more god in a class.",
+    "citation": "PHIL.CG.005 verdict 4, R.PHIL.CG005.R2, SRC.NT.JOHN.1.1-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. A preverbal predicate can classify a subject, as ‘a prophet’ does in John 4:19. This proposal needs independent evidence for such a class in the prologue and must explain the Word's relation to everything that came into being.",
+    "citation": "PHIL.CG.005 verdict 5, PHIL.CG.005.local.5, SRC.NT.JOHN.1.1-18, SRC.OT.GEN.1.1-3",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος",
+      "senseId": "PHIL.CG.005.local.5"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "A preverbal predicate can classify a subject, as ‘a prophet’ does in John 4:19. This proposal needs independent evidence for such a class in the prologue and must explain the Word's relation to everything that came into being.",
+    "citation": "PHIL.CG.005 verdict 5, PHIL.CG.005.local.5, SRC.NT.JOHN.1.1-18, SRC.OT.GEN.1.1-3",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q6",
+    "action": {
+     "selectWitness": {
+      "site": "decision6",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Jewish Wisdom poetry supplies a precedent. The reading takes the repeated relation to God figuratively up to the point where the same Word becomes flesh.",
+    "citation": "PHIL.CG.005 verdict 6, R.GA.JOHN1.IMPERSONAL_WISDOM, SRC.NT.JOHN.1.1-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος",
+      "senseId": "R.GA.JOHN1.IMPERSONAL_WISDOM"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Jewish Wisdom poetry supplies a precedent. The reading takes the repeated relation to God figuratively up to the point where the same Word becomes flesh.",
+    "citation": "PHIL.CG.005 verdict 6, R.GA.JOHN1.IMPERSONAL_WISDOM, SRC.NT.JOHN.1.1-18",
+    "requires": [
+     "Q6"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "P66 and P75 preserve the order θεὸς ἦν ὁ λόγος. The opening ἐν ἀρχῇ recalls Greek Genesis 1:1. Wisdom 9:1-2 can speak of God making all things by his word and fashioning humanity by his wisdom. That Jewish usage gives an intermediary reading a point of comparison. John's predicate and the exclusion χωρὶς αὐτοῦ … οὐδὲ ἕν add further evidence."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "ἐν"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "בְּ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. The Word shares the creator's nature",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Admissible\nThe Word shares the creator's nature\nQualitative predication preserves the relation in 1:1b. The comprehensive scope of creation through the Word in v. 3 strengthens this reading."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. The Word shares the creator's nature",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Admissible\nThe Word shares the creator's nature\nQualitative predication preserves the relation in 1:1b. The comprehensive scope of creation through the Word in v. 3 strengthens this reading."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Constrained. The Word is God's preexistent agent",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Constrained\nThe Word is God's preexistent agent\nπρός and δι᾽ αὐτοῦ sustain distinction and mediation. Assigning the Word an exclusively delegated status also requires an account of θεός and of how everything that came into being did so through him."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test subject to the recorded constraint. The Word is God's preexistent agent",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Constrained\nThe Word is God's preexistent agent\nπρός and δι᾽ αὐτοῦ sustain distinction and mediation. Assigning the Word an exclusively delegated status also requires an account of θεός and of how everything that came into being did so through him."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Ruled Out. John 1:1c explicitly asserts a reversible personal equation with the one named in 1:1b",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Ruled Out\nJohn 1:1c explicitly asserts a reversible personal equation with the one named in 1:1b\nThe articular λόγος is the subject and θεός is its predicate. In 1:1b and v. 2 πρός relates the Word to a personal referent. These clauses give no explicit convertible equation. Anarthrous predicates can be definite, and article placement alone settles neither definiteness nor personal identity."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Apply exclusion of John 1:1c explicitly asserts a reversible personal equation with the one named in 1:1b",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Ruled Out\nJohn 1:1c explicitly asserts a reversible personal equation with the one named in 1:1b\nThe articular λόγος is the subject and θεός is its predicate. In 1:1b and v. 2 πρός relates the Word to a personal referent. These clauses give no explicit convertible equation. Anarthrous predicates can be definite, and article placement alone settles neither definiteness nor personal identity."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Ruled Out. A crude indefinite ‘a god’ supplied by the missing article itself",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Ruled Out\nA crude indefinite ‘a god’ supplied by the missing article itself\nGreek has no indefinite article. A bare predicate before the copula also occurs in qualitative and definite predications. Article counting cannot insert a numeral or make the Word one more god in a class."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Apply exclusion of A crude indefinite ‘a god’ supplied by the missing article itself",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Ruled Out\nA crude indefinite ‘a god’ supplied by the missing article itself\nGreek has no indefinite article. A bare predicate before the copula also occurs in qualitative and definite predications. Article counting cannot insert a numeral or make the Word one more god in a class."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. An indefinite class of lesser divine beings supplied by the interpreter",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Constrained\nAn indefinite class of lesser divine beings supplied by the interpreter\nA preverbal predicate can classify a subject, as ‘a prophet’ does in John 4:19. This proposal needs independent evidence for such a class in the prologue and must explain the Word's relation to everything that came into being."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. An indefinite class of lesser divine beings supplied by the interpreter",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Constrained\nAn indefinite class of lesser divine beings supplied by the interpreter\nA preverbal predicate can classify a subject, as ‘a prophet’ does in John 4:19. This proposal needs independent evidence for such a class in the prologue and must explain the Word's relation to everything that came into being."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Constrained. Personified Wisdom acquires a personal embodiment in 1:14",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Constrained\nPersonified Wisdom acquires a personal embodiment in 1:14\nJewish Wisdom poetry supplies a precedent. The reading takes the repeated relation to God figuratively up to the point where the same Word becomes flesh."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test subject to the recorded constraint. Personified Wisdom acquires a personal embodiment in 1:14",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος\nLinguistically Constrained\nPersonified Wisdom acquires a personal embodiment in 1:14\nJewish Wisdom poetry supplies a precedent. The reading takes the repeated relation to God figuratively up to the point where the same Word becomes flesh."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.005",
+    "hingeOrDomain": "Hinge 3, the Word's nature and personal distinction",
+    "title": "John 1:1-4 and the predicate of the Word",
+    "sourceIds": [
+     "SRC.NT.JOHN.1.1-18",
+     "SRC.OT.GEN.1.1-3"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος",
+    "transliteration": "ho logos ēn pros ton theon, kai theos ēn ho logos",
+    "morphologicalAndSyntacticAnalysis": "The article identifies ὁ λόγος as subject in 1:1c. The fronted θεός is an anarthrous predicate nominative. In 1:1b πρός with the accusative places the Word in relation to God, a relation repeated in v. 2. Colwell (JBL 52, 1933, 12-21) found that predicates judged definite on other grounds often lack the article before the verb. The converse inference fails. Harner (JBL 92, 1973, 75-87, especially 84-85) compares alternative word orders and reads the actual order as primarily qualitative. The predicate says what the Word was. The repeated imperfect ἦν sets the Word at the beginning. The aorist ἐγένετο in v. 3 describes all that came into being through him. At 1:3-4, ὃ γέγονεν can close the creation statement or begin the clause about life, as NA28 punctuates it. Both divisions retain πάντα and οὐδὲ ἕν in the preceding assertion.",
+    "secondTempleAndManuscriptEvidence": "P66 and P75 preserve the order θεὸς ἦν ὁ λόγος. The opening ἐν ἀρχῇ recalls Greek Genesis 1:1. Wisdom 9:1-2 can speak of God making all things by his word and fashioning humanity by his wisdom. That Jewish usage gives an intermediary reading a point of comparison. John's predicate and the exclusion χωρὶς αὐτοῦ … οὐδὲ ἕν add further evidence.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.GA.JOHN1.CREATOR_LOGOS",
+      "readingLabel": "The Word shares the creator's nature",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Qualitative predication preserves the relation in 1:1b. The comprehensive scope of creation through the Word in v. 3 strengthens this reading."
+     },
+     {
+      "readingId": "R.GA.JOHN1.COMMISSIONED_AGENT",
+      "readingLabel": "The Word is God's preexistent agent",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "πρός and δι᾽ αὐτοῦ sustain distinction and mediation. Assigning the Word an exclusively delegated status also requires an account of θεός and of how everything that came into being did so through him."
+     },
+     {
+      "readingId": "R.PHIL.CG005.R1",
+      "readingLabel": "John 1:1c explicitly asserts a reversible personal equation with the one named in 1:1b",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The articular λόγος is the subject and θεός is its predicate. In 1:1b and v. 2 πρός relates the Word to a personal referent. These clauses give no explicit convertible equation. Anarthrous predicates can be definite, and article placement alone settles neither definiteness nor personal identity."
+     },
+     {
+      "readingId": "R.PHIL.CG005.R2",
+      "readingLabel": "A crude indefinite ‘a god’ supplied by the missing article itself",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Greek has no indefinite article. A bare predicate before the copula also occurs in qualitative and definite predications. Article counting cannot insert a numeral or make the Word one more god in a class."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "An indefinite class of lesser divine beings supplied by the interpreter",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "A preverbal predicate can classify a subject, as ‘a prophet’ does in John 4:19. This proposal needs independent evidence for such a class in the prologue and must explain the Word's relation to everything that came into being."
+     },
+     {
+      "readingId": "R.GA.JOHN1.IMPERSONAL_WISDOM",
+      "readingLabel": "Personified Wisdom acquires a personal embodiment in 1:14",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Jewish Wisdom poetry supplies a precedent. The reading takes the repeated relation to God figuratively up to the point where the same Word becomes flesh."
+     }
+    ],
+    "frictionResolutionSummary": "Qualitative force strengthens the creator reading while preserving personal distinction. The shared-nature witness models how one nature can belong to distinct persons. The Greek clause supplies neither a count of divine persons nor numerical odds for Hinge 3.",
+    "formalWitnessTheorem": "DDF.Theology.TrinityRelationalOntologyAndSocialAnalogy.one_indivisible_essence",
+    "witnessModuleName": "DDF.Theology.TrinityRelationalOntologyAndSocialAnalogy",
+    "witnessTypeSignature": "And (ExistsUnique fun e ↦ ∀ (p : DDF.Theology.TrinityRelationalOntologyAndSocialAnalogy.Person), Eq (DDF.Theology.TrinityRelationalOntologyAndSocialAnalogy.essenceOf p) e) (∀ (p : DDF.Theology.TrinityRelationalOntologyAndSocialAnalogy.Person), IsAtom (DDF.Theology.TrinityRelationalOntologyAndSocialAnalogy.essenceOf p).extent)",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.JOHN.1.1-18",
+     "kind": "Scripture",
+     "title": "John 1:1-18 (The Word and the flesh)",
+     "sourceDigest": "1520914cbef6067aee39364c13bc3bafb9895a034dc749dc3b9709641a8e57bc",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "John 1:18 prints μονογενὴς θεός. The predicate in John 1:1 and the incarnation clause in John 1:14 occur at separate points in the prologue.",
+       "stability": "The noun and article in John 1:18 vary."
+      },
+      {
+       "editionOrManuscript": "P66",
+       "variantNote": "The papyrus has the God reading without the article before μονογενής in John 1:18.",
+       "stability": "Supports the wording printed in NA28."
+      },
+      {
+       "editionOrManuscript": "P75",
+       "variantNote": "The papyrus reads ὁ μονογενὴς θεός with the article in John 1:18.",
+       "stability": "Agrees on the noun while differing on the article."
+      },
+      {
+       "editionOrManuscript": "Alexandrinus (A)",
+       "variantNote": "The codex reads ὁ μονογενὴς υἱός in John 1:18.",
+       "stability": "An alternative noun explicitly identifies the Son."
+      }
+     ],
+     "blocks": "grc/04-john.tlr|JHN 1:1-18",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.GEN.1.1-3",
+     "kind": "Scripture",
+     "title": "Genesis 1:1-3 (Heaven and earth at the beginning)",
+     "sourceDigest": "f04f52ef707315a425f6414d60248f48c0b6feebbf686597f9d10494f374c616",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Genesis 1:1. A finite verb follows the initial time expression. Genesis 1:2 describes the earth, darkness and deep before the first command.",
+       "stability": "The consonants allow debate over the opening clause's dependence on what follows."
+      },
+      {
+       "editionOrManuscript": "LXX, Genesis 1:1",
+       "variantNote": "The Greek opens with en archē and a finite aorist, epoiēsen, presenting an independent statement about God's making.",
+       "stability": "Early evidence for the sentence division. The Greek supplies no phrase meaning from nothing."
+      }
+     ],
+     "blocks": "hbo/01-Gen.tlr|GEN 1:1-3",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.GA.JOHN1.CREATOR_LOGOS",
+     "sourceId": "SRC.NT.JOHN.1.1-18",
+     "label": "The Word shares the Creator's identity",
+     "originalBasis": "The Word already was when all things came to be through him. The predicate θεός and the same subject becoming flesh support reading Jesus as the Creator's personal self-revelation.",
+     "formalParameterTag": "christology.identity.creator_self_revelation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.JOHN1.COMMISSIONED_AGENT",
+     "sourceId": "SRC.NT.JOHN.1.1-18",
+     "label": "The Word is God's preexistent agent",
+     "originalBasis": "The Word is with God, mediates creation through δι’ αὐτοῦ, and makes the unseen Father known. This reading treats those relations as the work of a distinct, commissioned agent and must account for θεός in John 1:1.",
+     "formalParameterTag": "christology.identity.commissioned_agent",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.CG005.R1",
+     "sourceId": "SRC.NT.JOHN.1.1-18",
+     "label": "John 1:1c explicitly asserts a reversible personal equation with the one named in 1:1b",
+     "originalBasis": "The articular λόγος is the subject and θεός is its predicate. In 1:1b and v. 2 πρός relates the Word to a personal referent. These clauses give no explicit convertible equation. Anarthrous predicates can be definite, and article placement alone settles neither definiteness nor personal identity.",
+     "formalParameterTag": "philology.ruled_out.cg005.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.CG005.R2",
+     "sourceId": "SRC.NT.JOHN.1.1-18",
+     "label": "A crude indefinite ‘a god’ supplied by the missing article itself",
+     "originalBasis": "Greek has no indefinite article. A bare predicate before the copula also occurs in qualitative and definite predications. Article counting cannot insert a numeral or make the Word one more god in a class.",
+     "formalParameterTag": "philology.ruled_out.cg005.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.JOHN1.IMPERSONAL_WISDOM",
+     "sourceId": "SRC.NT.JOHN.1.1-18",
+     "label": "God's personified wisdom takes human form",
+     "originalBasis": "The beginning and creation language recalls Jewish depictions of divine Wisdom. This reading locates personal embodiment in John 1:14 and takes the earlier personal language as personification.",
+     "formalParameterTag": "christology.logos.personified_wisdom",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T03_NICENE_CHALCEDONIAN",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.NT.JOHN.1.1-18"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. The Word shares the creator's nature",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  },
+  {
+   "id": "Review2",
+   "description": "Test subject to the recorded constraint. The Word is God's preexistent agent",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  },
+  {
+   "id": "Review3",
+   "description": "Apply exclusion of John 1:1c explicitly asserts a reversible personal equation with the one named in 1:1b",
+   "selected": [
+    "V3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  },
+  {
+   "id": "Review4",
+   "description": "Apply exclusion of A crude indefinite ‘a god’ supplied by the missing article itself",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. An indefinite class of lesser divine beings supplied by the interpreter",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  },
+  {
+   "id": "Review6",
+   "description": "Test subject to the recorded constraint. Personified Wisdom acquires a personal embodiment in 1:14",
+   "selected": [
+    "Q6",
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V3",
+    "V4",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V3",
+    "V4",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V3",
+    "V4",
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V3",
+    "V4",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V3",
+    "V4",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V3",
+    "V4",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V3",
+    "V4",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "eef1be31e7846dbb9e72d34b967ec8ee41723150efa92716864be8c557bf693f"
+  }
+ ]
+}

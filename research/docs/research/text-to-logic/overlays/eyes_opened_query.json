@@ -1,0 +1,19 @@
+{
+  "id": "opened-eyes.v1",
+  "claims": ["shared_phrase", "lexical_link", "emmaus_echo", "restoration"],
+  "greek": {
+    "slots": [["διανοίγω"], ["ὀφθαλμός"], ["γινώσκω", "ἐπιγινώσκω"]],
+    "morph": ["VAPI3P", "NNPM", "VAAI3P"],
+    "phrase": ["διηνοίχθησαν", "οἱ", "ὀφθαλμοὶ"]
+  },
+  "hebrew": {
+    "slots": [["פקח"], ["עין"], ["ידע"]],
+    "morph": ["VNw3fp", "Ncbdc", "Vqw3mp"],
+    "phrase": ["תפקחנה", "עיני"]
+  },
+  "samples": {
+    "lxx": ["Gen 3:7", "Gen 21:19", "2Kgs 6:17"],
+    "grc": ["LUK 24:31"],
+    "hbo": ["GEN 3:7", "GEN 21:19", "2KI 6:17"]
+  }
+}

@@ -1,0 +1,255 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\height}{\operatorname{ht}}
+\newcommand{\width}{\operatorname{wd}}
+\title{Reconstructing orders close to a chain or an antichain}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+Let \(P\) be an \(m\)-point finite poset. Its ordinary directed
+\(k\)-deck records the isomorphism types of the induced orders on the
+\(k\)-subsets with their multiplicities. For \(k\le m\) it determines
+all smaller decks by counting extensions. We use only these decks.
+Competitors can be arbitrary \(m\)-point posets.
+
+\begin{theorem}\label{chain}
+Suppose \(P\) contains a chain of \(m-c\) points. Define
+\[
+ T(c)=\max\left\{(c+1)(c+2),\
+ c(c+2)+\max\left(2,c+1,\binom{c+1}{2}\right)\right\}.
+\]
+If \(k\ge T(c)\), the directed \(k\)-deck determines \(P\)
+up to isomorphism, uniformly in \(m\).
+\end{theorem}
+
+For an integer \(M\ge0\), put \(q(M)=\max\{j:\binom{j+1}{2}\le M\}\).
+Thus \(q(M)\le\sqrt{2M}\). For integers \(d\ge1\), \(g\ge1\) put
+\[
+ J(d,g)=\left\lfloor\frac{d\log(2g)}{\log(1+d)}\right\rfloor,
+ \qquad J(0,g)=0.
+\]
+
+\begin{theorem}\label{antichain}
+Suppose \(P\) contains an antichain of \(m-c\) points. Put
+\(d=\min(q(m),3^c)\) and \(e=\min(q(2m),2\cdot3^c)\).
+The directed \(k\)-deck determines \(P\) up to isomorphism if
+\[
+ k\ \ge\ \max\{(c+1)(c+2),\ c(c+2)+\max(2,e,J(d,c!))\}.
+\]
+In particular for fixed \(c\) the sufficient deck size is bounded
+independently of \(m\).
+\end{theorem}
+
+\section{Recognizing the distinguished suborder}
+
+In the chain case let \(G\) be the incomparability graph of \(P\).
+In the antichain case let \(G\) be its comparability graph. Edges in
+either graph are read from the directed two-point relation. The \(c\)
+points outside the chosen homogeneous set give a vertex cover of \(G\).
+
+Let \(D\) be the set of vertices of \(G\) of degree greater than \(c\),
+write \(a=|D|\), and let \(B\) be the set of nonisolated vertices of
+\(G-D\), with \(b=|B|\). Every vertex cover of size \(c\) contains \(D\).
+The graph \(G-D\) has maximum degree at most \(c\) and has a vertex
+cover of size at most \(c-a\). Consequently
+\[
+ a\le c,\qquad b\le(c+1)(c-a),\qquad
+ p:=a(c+2)+b\le c(c+1)+a\le c(c+2).
+ \tag{1}
+\]
+Indeed, every nonisolated vertex lies in that residual cover or in its
+neighborhood. Set \(K=P|_{D\cup B}\) and mark \(D\) as a subset of \(K\).
+Write \(X=P-(D\cup B)\) and \(M=|X|\).
+
+\begin{lemma}\label{core}
+Decks through \(\max((a+1)(c+2),p+2)\) determine \(a,b\) and
+the isomorphism type of \((K,D)\). After choosing a labeling of this
+marked order, the decks through \(p+j\) also give the averages, over
+all its identifications with the true marked suborder, of counts of
+prescribed extensions by at most \(j\) exterior points. In a comparison
+of two orders the same recognition bound applies throughout.
+\end{lemma}
+\begin{proof}
+Mark an ordered list of \(u\) distinct vertices by choosing \(c+1\)
+distinct neighbors for each. Choices for different roots may overlap
+and may use other roots. Existence of a marking is equivalent to at least
+\(u\) vertices having degree greater than \(c\). Use \(u=a,a+1\) to
+fix \(a\) in any competing order. Such configurations need at most
+\(u(c+2)\) distinct vertices. Counts here and below are obtained by
+grouping labeled configurations according to their entire image. On a
+card of a given size count just those configurations spanning that card.
+This also accounts for all permitted coincidences.
+
+Take \(u=a\), so the root set is exactly \(D\). Away from the roots
+the maximum size of a subset inducing a graph without isolated vertices
+is \(b\), realized by \(B\). To certify that maximum, it suffices to
+observe a set of size \(b\) and exclude such sets of sizes \(b+1,b+2\).
+Indeed, build a subset without isolates by adding the endpoints of
+an edge containing any as yet unused nonisolated vertex. Each step
+adds one or two vertices. Starting from the empty set, a graph with
+more than \(b\) nonisolated vertices must pass one of \(b+1,b+2\).
+The empty graph on no vertices has no isolated vertices. Thus the full
+set \(B\) is identified by any successful \(b\)-tuple of this kind.
+
+At that size read the induced order and distinguish the high roots.
+Each labeling that realizes the marked order has exactly
+\(\prod_{v\in D}\binom{\deg_G(v)}{c+1}>0\) permitted choices of
+neighbors for its high roots. This product is independent of the
+labeling and of the selected exterior points. Count all labeled
+realizations of \((K,D)\) and the requested exterior configuration,
+and divide by the count for the same labeled core with no exterior
+conditions. The denominators are positive. This gives precisely the
+stated averages. In particular no prior degree data are needed.
+\end{proof}
+
+\section{Recovering the chain by its cuts}
+
+In the first case \(X\) is a chain. For \(v\in K\) put
+\[
+ l_v=|\{x\in X:x<v\}|,\qquad u_v=|\{x\in X:v<x\}|,\qquad
+ z_v=l_v+(M+1)u_v.
+\]
+The code \(z_v\) determines both cuts, including when \(M=0\).
+On the chain \(X\) the predecessors of \(v\) form a prefix and its
+successors a suffix. Thus \(K\) and the vector \(z\) up to
+\(\Aut(K,D)\) determine the entire order. Each factor of a monomial
+in these codes requires a single chosen exterior vertex for a
+predecessor or a successor. Such vertices may repeat. Lemma~\ref{core}
+supplies every orbit-averaged moment of total degree at most \(j\) using
+\(p+j\) deck positions.
+
+Let \(O\) range over the vertex orbits of \(\Aut(K,D)\), with
+\(s_O=|O|\). Each orbit is an antichain, since an automorphism
+taking a point to a strict successor would produce a strict cycle
+after iteration. The given chain meets each orbit at most once. Hence
+\[
+ \sum_O(s_O-1)\le c,\qquad \max_O s_O\le c+1.
+ \tag{2}
+\]
+If \(K\) is empty then \(P\) is already the chain of the known order.
+Otherwise, for any coordinate in \(O\) its first \(s_O\) moments are
+the power sums of the \(s_O\) entries on \(O\), divided by \(s_O\).
+Newton's identities recover the multiset on every orbit.
+
+Fix the target assignment \(z\). On each orbit let its distinct values
+be \(a_1,\ldots,a_e\). For every position \(i\) whose target value is
+\(a_j\), multiply a polynomial by
+\(\prod_{h>j}(Z_i-a_h)\). Multiply these products over all orbits.
+On assignments with the recovered orbit multisets this polynomial is
+nonzero exactly at the target. To see this, the positions targeted
+at \(a_1\) must take \(a_1\) and exhaust its multiplicity. Induction
+then treats \(a_2,\ldots,a_e\). Its degree on an orbit is at most
+\(\binom{s_O}{2}\), since each factor can be assigned to a distinct
+pair of positions with different target values by choosing in advance
+one representative position of each value. Therefore the total degree is
+\[
+   \sum_O\binom{s_O}{2}
+    \le \binom{1+\sum_O(s_O-1)}{2}
+    \le \binom{c+1}{2}.
+\]
+The first inequality follows by repeatedly combining \(u=s_O-1\)
+using \(\binom{1+u+v}{2}-\binom{1+u}{2}-\binom{1+v}{2}=uv\).
+At the target the polynomial has one fixed nonzero value. Its group
+average is nonzero in the target order and vanishes for any candidate
+whose assignment lies outside the target orbit. Lemma~\ref{core},
+(1) and (2) prove Theorem~\ref{chain}.
+
+\section{Recovering the antichain by attachment counts}
+
+In the second case \(X\) is an antichain, with no comparabilities
+to \(B\). Its points are specified by their relation to the \(a\)
+labeled high roots. There are at most \(3^a\) possible types
+\(\tau\), including unused types. Let \(w_\tau\) count their points.
+For fixed \((K,D)\), this vector determines \(P\) up to the permutation
+action on types induced by \(\Aut(K,D)\). The acting group has order
+\(g\le a!\), since the action factors through the permutation of \(D\).
+Orbit-averaged polynomial moments through degree \(j\) use at most
+\(j\) exterior points. An occurrence of each variable chooses one
+exterior point of its indicated type, with coincidences permitted.
+
+Here is a finite separation argument. For any two proposed orders,
+each vector \(w\) has nonnegative integer entries with total \(M\).
+Across the two vectors the number of distinct positive entries is at
+most \(q(2M)\), since \(d\) distinct positive integers sum to at least
+\(\binom{d+1}{2}\). It is also at most \(2\cdot 3^a\).
+Every possible value of any coordinate under either group orbit is one
+of these entries or zero. Lagrange interpolation gives the indicator
+of each coordinate value on that finite alphabet, of degree at most
+\(\min(q(2M),2\cdot3^a)\). Equal univariate moments through this degree
+therefore give the same support of coordinate values in both orders.
+Each common coordinate alphabet has at most \(1+\min(q(M),3^a)\)
+members by the same argument on the first vector alone.
+
+We give a degree-sensitive separation argument. Suppose the two
+uniform orbit measures differ. Their signed difference has a nonempty
+support of at most \(2g\) words. Given a surviving support of size
+\(s>1\), choose a coordinate taking \(h\ge2\) different values and
+restrict to its smallest nonempty fiber. That fiber has size at most
+\(s/h\). Multiply the separating polynomial by the \(h-1\) linear
+factors \(Z_i-a\) for the other surviving values of the coordinate.
+This product vanishes at every atom lost in this step and is nonzero
+on the retained fiber. Atoms discarded earlier remain zeros of the
+whole product. Eventually one signed atom remains, and the product has
+nonzero signed average.
+
+Write \(h_i\) for the successive alphabet sizes. Their product is at
+most \(2g\), each \(h_i\le 1+d\), and the polynomial degree is
+\(\sum_i(h_i-1)\). Since \((x-1)/\log x\) increases for \(x>1\),
+\[
+ \sum_i(h_i-1)\le\frac{d}{\log(1+d)}\sum_i\log h_i
+                 \le\frac{d\log(2g)}{\log(1+d)}.
+\]
+Monotonicity follows from \(\log x\ge1-1/x\). If \(d=0\) then
+\(M=0\) and the exterior is empty. Otherwise the integral degree is at
+most \(J(d,c!)\). Such a discrepancy contradicts the moments already
+supplied by Lemma~\ref{core}. This proves Theorem~\ref{antichain}.
+
+\section{Consequences for causal collisions}
+
+Let \(m\) denote the interior cardinality in a causal collision with
+decks through \(k\). Removing the unique two bounds preserves agreement
+of the interior decks by the triangular identity in
+\path{DeckPaths/NearFull.tex}. The preceding proofs apply separately
+to each interior. In particular, along any sequence with \(k\to\infty\),
+\[
+ \liminf\frac{m-\height(P)}{\sqrt k}\ \ge\sqrt{2/3}.
+\]
+Indeed \(T(c)=(3/2)c^2+O(c)\) and a mate implies \(k<T(c)\).
+In addition, along any such sequence with \(m/k\to1\),
+\[
+ \liminf\frac{m-\width(P)}{\sqrt k}\ \ge \frac{\sqrt6-\sqrt2}{2}.
+\]
+For this conclusion let \(\lambda=(\sqrt6-\sqrt2)/2\), so that
+\(\lambda^2+\sqrt2\lambda=1\), and put \(c=m-\width(P)\).
+Along any subsequence with \(c/\sqrt k\le\lambda-\epsilon\),
+we have \(q(2m)=O(\sqrt k)\) and
+\(\log(2c!)\le\log 2+c\log(\max(2,c))\).
+Using monotonicity of \(d/\log(1+d)\), bound it by its value at
+\(q(m)=(\sqrt2+o(1))\sqrt k\). The logarithm in this denominator
+is \((1/2+o(1))\log k\), while
+\(\log(\max(2,c))\le (1/2+o(1))\log k\).
+It follows that \(J(d,c!)\le(\sqrt2+o(1))c\sqrt k+o(k)\).
+Both terms on the right of Theorem~\ref{antichain} are then strictly
+smaller than \(k\) eventually, contradicting a collision.
+The minimum connected and unrestricted
+sequences both have \(m/k\to1\) by \path{Core/Arms.tex}.
+
+These restrictions concern the shapes of both orders at a minimum.
+Determining the additive gap \(N_k-k\) for unrestricted orders still
+includes the general ordinary reconstruction problem.
+The core cardinality estimate, reconstruction from chain cuts, and
+finite-support separation steps are kernel-checked in
+\path{DeckInverse/Core.lean}, \path{DeckInverse/Cuts.lean},
+\path{DeckInverse/Sparse.lean} and \path{DeckInverse/Weighted.lean}.
+\path{DeckInverse/CheckHomogeneous.py} tests the core construction
+on all 2,451 orders through seven points and on 144 larger completions.
+
+\end{document}
+

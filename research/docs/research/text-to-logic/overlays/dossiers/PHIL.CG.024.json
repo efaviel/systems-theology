@@ -1,0 +1,518 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.024",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.024",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "dfb501282ee6e5c569a64d96cef33443fad3e14864ef2f19081b9de304404565"
+    },
+    "text": "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ",
+    "status": "extant",
+    "editionRef": "PHIL.CG.024 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.024",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "e10d6df07bfc59ab796b3a406ef6ecc18ba8b62dd9c68b7a67b953a2d70bdd86"
+    },
+    "text": "Title-construction witnesses and final-name variation must be recorded separately, and this dossier restricts individual manuscript citations at 2:13 to witnesses verified directly from the CNTR collation. The title clause τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν is stable without syntactic variation across the directly collated early uncial Pastoral witnesses Codex Sinaiticus (א, 01), Codex Alexandrinus (A, 02), and Codex Ephraemi Rescriptus (C, 04), and stands in the critical edition NA28 (which is an edition rather than a manuscript; P46 and Vaticanus B lack the Pastoral Epistles, and P32 preserves only Titus 1:11-15 and 2:3-8 so is not extant at 2:13). By contrast, the final-name order varies across these collated early uncials: Codex Sinaiticus's first hand (א*, 01) reads Χριστοῦ Ἰησοῦ, whereas Codex Alexandrinus (A, 02) and Codex Ephraemi Rescriptus (C, 04) read Ἰησοῦ Χριστοῦ; later corrector hands and uncollated witnesses are not cited individually here. Hellenistic royal and civic inscriptions (including Ptolemaic and Roman imperial honorifics) frequently combine μέγας θεὸς καὶ σωτήρ under one article for a single ruler or deity, giving the single-referent title construction direct contemporary Greek epigraphic support.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.024 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "TIT 2:13",
+     "startToken": "56002013001",
+     "endToken": "56002013001",
+     "sourceHash": "ed4499e6fe881608508856f2eae81fd0c0670ba03ff10501c51524279b6f60c8"
+    },
+    "text": "προσδέχομαι",
+    "status": "extant",
+    "editionRef": "SRC.NT.TITUS.2.13, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.024",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "20e947fea30a2149853864d172fd89ef89cfd037215c3c0ef235392cdfa98813"
+    },
+    "text": "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ\nLinguistically Admissible\nSingle-article TSKS syntax identifies Jesus Christ as 'our great God and Savior'\nDirectly grounded in single article τοῦ binding singular personal non-proper nouns μεγάλου θεοῦ καὶ σωτῆρος in immediate apposition to Ἰησοῦ Χριστοῦ, reinforced by exclusive Christological use of ἐπιφάνεια in the Pastoral Epistles and Hellenistic epigraphic parallels.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.024 verdict 1, R.ER.TITUS2.SHARP_SINGLE_REFERENT, SRC.NT.TITUS.2.13"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.024",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "035f9c1c4b5e9f1e57fce8b8ecdd4164fa9e1597814a1d879ec0891e1243d071"
+    },
+    "text": "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ\nLinguistically Constrained\nDual-referent split reading separates the great God (Father) from our Savior Jesus Christ\nDraws contextual motivation from Pastoral salutations separating God and Christ (Titus 1:4; 3:4-6), yet remains linguistically constrained because it divides the two titles across a single shared article τοῦ in a personal singular TSKS construction and works against the Pastoral pattern applying ἐπιφάνεια solely to Christ.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.024 verdict 2, R.ER.TITUS2.DUAL_REFERENT_GLORY, SRC.NT.TITUS.2.13"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.024",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "ef2d67f488e44e4da544e50031ff1e5cccc310a44541614237ddc13a66f43b62"
+    },
+    "text": "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ\nLinguistically Constrained\nGlory-apposition reading attaches Ἰησοῦ Χριστοῦ remotely to τῆς δόξης while reserving 'great God and Savior' for the Father\nPreserves both the single shared article τοῦ on the Father and Christ as the appearing figure (Hort, Abbot, Fee, Towner), yet remains linguistically constrained because remote apposition of Ἰησοῦ Χριστοῦ back to τῆς δόξης (or the δόξης phrase) across τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν incurs genuine syntactic distance cost (Harris).",
+    "status": "extant",
+    "editionRef": "PHIL.CG.024 verdict 3, R.ER.TITUS2.CHRIST_AS_GLORY, SRC.NT.TITUS.2.13"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ",
+      "senseId": "R.ER.TITUS2.SHARP_SINGLE_REFERENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in single article τοῦ binding singular personal non-proper nouns μεγάλου θεοῦ καὶ σωτῆρος in immediate apposition to Ἰησοῦ Χριστοῦ, reinforced by exclusive Christological use of ἐπιφάνεια in the Pastoral Epistles and Hellenistic epigraphic parallels.",
+    "citation": "PHIL.CG.024 verdict 1, R.ER.TITUS2.SHARP_SINGLE_REFERENT, SRC.NT.TITUS.2.13",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Draws contextual motivation from Pastoral salutations separating God and Christ (Titus 1:4; 3:4-6), yet remains linguistically constrained because it divides the two titles across a single shared article τοῦ in a personal singular TSKS construction and works against the Pastoral pattern applying ἐπιφάνεια solely to Christ.",
+    "citation": "PHIL.CG.024 verdict 2, R.ER.TITUS2.DUAL_REFERENT_GLORY, SRC.NT.TITUS.2.13",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ",
+      "senseId": "R.ER.TITUS2.DUAL_REFERENT_GLORY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Draws contextual motivation from Pastoral salutations separating God and Christ (Titus 1:4; 3:4-6), yet remains linguistically constrained because it divides the two titles across a single shared article τοῦ in a personal singular TSKS construction and works against the Pastoral pattern applying ἐπιφάνεια solely to Christ.",
+    "citation": "PHIL.CG.024 verdict 2, R.ER.TITUS2.DUAL_REFERENT_GLORY, SRC.NT.TITUS.2.13",
+    "requires": [
+     "Q2"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Preserves both the single shared article τοῦ on the Father and Christ as the appearing figure (Hort, Abbot, Fee, Towner), yet remains linguistically constrained because remote apposition of Ἰησοῦ Χριστοῦ back to τῆς δόξης (or the δόξης phrase) across τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν incurs genuine syntactic distance cost (Harris).",
+    "citation": "PHIL.CG.024 verdict 3, R.ER.TITUS2.CHRIST_AS_GLORY, SRC.NT.TITUS.2.13",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ",
+      "senseId": "R.ER.TITUS2.CHRIST_AS_GLORY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Preserves both the single shared article τοῦ on the Father and Christ as the appearing figure (Hort, Abbot, Fee, Towner), yet remains linguistically constrained because remote apposition of Ἰησοῦ Χριστοῦ back to τῆς δόξης (or the δόξης phrase) across τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν incurs genuine syntactic distance cost (Harris).",
+    "citation": "PHIL.CG.024 verdict 3, R.ER.TITUS2.CHRIST_AS_GLORY, SRC.NT.TITUS.2.13",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Title-construction witnesses and final-name variation must be recorded separately, and this dossier restricts individual manuscript citations at 2:13 to witnesses verified directly from the CNTR collation. The title clause τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν is stable without syntactic variation across the directly collated early uncial Pastoral witnesses Codex Sinaiticus (א, 01), Codex Alexandrinus (A, 02), and Codex Ephraemi Rescriptus (C, 04), and stands in the critical edition NA28 (which is an edition rather than a manuscript; P46 and Vaticanus B lack the Pastoral Epistles, and P32 preserves only Titus 1:11-15 and 2:3-8 so is not extant at 2:13). By contrast, the final-name order varies across these collated early uncials: Codex Sinaiticus's first hand (א*, 01) reads Χριστοῦ Ἰησοῦ, whereas Codex Alexandrinus (A, 02) and Codex Ephraemi Rescriptus (C, 04) read Ἰησοῦ Χριστοῦ; later corrector hands and uncollated witnesses are not cited individually here. Hellenistic royal and civic inscriptions (including Ptolemaic and Roman imperial honorifics) frequently combine μέγας θεὸς καὶ σωτήρ under one article for a single ruler or deity, giving the single-referent title construction direct contemporary Greek epigraphic support."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "προσδέχομαι"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Single-article TSKS syntax identifies Jesus Christ as 'our great God and Savior'",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ\nLinguistically Admissible\nSingle-article TSKS syntax identifies Jesus Christ as 'our great God and Savior'\nDirectly grounded in single article τοῦ binding singular personal non-proper nouns μεγάλου θεοῦ καὶ σωτῆρος in immediate apposition to Ἰησοῦ Χριστοῦ, reinforced by exclusive Christological use of ἐπιφάνεια in the Pastoral Epistles and Hellenistic epigraphic parallels."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Single-article TSKS syntax identifies Jesus Christ as 'our great God and Savior'",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ\nLinguistically Admissible\nSingle-article TSKS syntax identifies Jesus Christ as 'our great God and Savior'\nDirectly grounded in single article τοῦ binding singular personal non-proper nouns μεγάλου θεοῦ καὶ σωτῆρος in immediate apposition to Ἰησοῦ Χριστοῦ, reinforced by exclusive Christological use of ἐπιφάνεια in the Pastoral Epistles and Hellenistic epigraphic parallels."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Constrained. Dual-referent split reading separates the great God (Father) from our Savior Jesus Christ",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ\nLinguistically Constrained\nDual-referent split reading separates the great God (Father) from our Savior Jesus Christ\nDraws contextual motivation from Pastoral salutations separating God and Christ (Titus 1:4; 3:4-6), yet remains linguistically constrained because it divides the two titles across a single shared article τοῦ in a personal singular TSKS construction and works against the Pastoral pattern applying ἐπιφάνεια solely to Christ."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test subject to the recorded constraint. Dual-referent split reading separates the great God (Father) from our Savior Jesus Christ",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ\nLinguistically Constrained\nDual-referent split reading separates the great God (Father) from our Savior Jesus Christ\nDraws contextual motivation from Pastoral salutations separating God and Christ (Titus 1:4; 3:4-6), yet remains linguistically constrained because it divides the two titles across a single shared article τοῦ in a personal singular TSKS construction and works against the Pastoral pattern applying ἐπιφάνεια solely to Christ."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. Glory-apposition reading attaches Ἰησοῦ Χριστοῦ remotely to τῆς δόξης while reserving 'great God and Savior' for the Father",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ\nLinguistically Constrained\nGlory-apposition reading attaches Ἰησοῦ Χριστοῦ remotely to τῆς δόξης while reserving 'great God and Savior' for the Father\nPreserves both the single shared article τοῦ on the Father and Christ as the appearing figure (Hort, Abbot, Fee, Towner), yet remains linguistically constrained because remote apposition of Ἰησοῦ Χριστοῦ back to τῆς δόξης (or the δόξης phrase) across τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν incurs genuine syntactic distance cost (Harris)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. Glory-apposition reading attaches Ἰησοῦ Χριστοῦ remotely to τῆς δόξης while reserving 'great God and Savior' for the Father",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ\nLinguistically Constrained\nGlory-apposition reading attaches Ἰησοῦ Χριστοῦ remotely to τῆς δόξης while reserving 'great God and Savior' for the Father\nPreserves both the single shared article τοῦ on the Father and Christ as the appearing figure (Hort, Abbot, Fee, Towner), yet remains linguistically constrained because remote apposition of Ἰησοῦ Χριστοῦ back to τῆς δόξης (or the δόξης phrase) across τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν incurs genuine syntactic distance cost (Harris)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.024",
+    "hingeOrDomain": "Hinge 3, Granville Sharp single-article syntax vs. dual-referent Pastoral phrasing",
+    "title": "Single-article syntax (tou megalou theou kai soteros) in Titus 2:13",
+    "sourceIds": [
+     "SRC.NT.TITUS.2.13"
+    ],
+    "language": "Greek",
+    "originalPhrase": "προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ",
+    "transliteration": "prosdechomenoi tēn makarian elpida kai epiphaneian tēs doxēs tou megalou theou kai sōtēros hēmōn Iēsou Christou",
+    "morphologicalAndSyntacticAnalysis": "The participle προσδεχόμενοι governs two coordinated feminine accusative nouns (ἐλπίδα καὶ ἐπιφάνειαν) followed by the genitive chain τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ. Three grammatical parses compete in primary scholarship. First, on the single-referent Granville Sharp parse, a single definite article τοῦ governs two singular, personal, non-proper genitive substantives linked by καί (μεγάλου θεοῦ and σωτῆρος), binding both nouns to one referent named in apposition as Ἰησοῦ Χριστοῦ ('our great God and Savior Jesus Christ'; D. B. Wallace, 2009; compare 2 Pet 1:1), reinforced by Pastoral usage applying ἐπιφάνεια ('appearing') solely to Christ (2 Tim 1:10; 4:1, 8; 1 Tim 6:14). Second, on the dual-referent split parse ('of the great God and of our Savior Jesus Christ'), τοῦ μεγάλου θεοῦ names God the Father while σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ names Christ, appealing to Pastoral salutations distinguishing God and Christ (Titus 1:4; 3:4-6) at the cost of overriding the single shared article. Third, on the glory-apposition parse (proposed by F. J. A. Hort, discussed by E. Abbot, and adopted by G. D. Fee and P. H. Towner), Ἰησοῦ Χριστοῦ stands in remote apposition to τῆς δόξης (or to the whole genitive phrase headed by δόξης): God the Father remains the single referent of τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν, while Jesus Christ is the Glory who appears ('the appearing of the Glory of our great God and Savior, namely Jesus Christ'). This third parse preserves both the single shared article and Christ as the appearing figure, while facing M. J. Harris's syntactic objection against remote appositional attachment across the intervening genitive chain.",
+    "secondTempleAndManuscriptEvidence": "Title-construction witnesses and final-name variation must be recorded separately, and this dossier restricts individual manuscript citations at 2:13 to witnesses verified directly from the CNTR collation. The title clause τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν is stable without syntactic variation across the directly collated early uncial Pastoral witnesses Codex Sinaiticus (א, 01), Codex Alexandrinus (A, 02), and Codex Ephraemi Rescriptus (C, 04), and stands in the critical edition NA28 (which is an edition rather than a manuscript; P46 and Vaticanus B lack the Pastoral Epistles, and P32 preserves only Titus 1:11-15 and 2:3-8 so is not extant at 2:13). By contrast, the final-name order varies across these collated early uncials: Codex Sinaiticus's first hand (א*, 01) reads Χριστοῦ Ἰησοῦ, whereas Codex Alexandrinus (A, 02) and Codex Ephraemi Rescriptus (C, 04) read Ἰησοῦ Χριστοῦ; later corrector hands and uncollated witnesses are not cited individually here. Hellenistic royal and civic inscriptions (including Ptolemaic and Roman imperial honorifics) frequently combine μέγας θεὸς καὶ σωτήρ under one article for a single ruler or deity, giving the single-referent title construction direct contemporary Greek epigraphic support.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.ER.TITUS2.SHARP_SINGLE_REFERENT",
+      "readingLabel": "Single-article TSKS syntax identifies Jesus Christ as 'our great God and Savior'",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in single article τοῦ binding singular personal non-proper nouns μεγάλου θεοῦ καὶ σωτῆρος in immediate apposition to Ἰησοῦ Χριστοῦ, reinforced by exclusive Christological use of ἐπιφάνεια in the Pastoral Epistles and Hellenistic epigraphic parallels."
+     },
+     {
+      "readingId": "R.ER.TITUS2.DUAL_REFERENT_GLORY",
+      "readingLabel": "Dual-referent split reading separates the great God (Father) from our Savior Jesus Christ",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Draws contextual motivation from Pastoral salutations separating God and Christ (Titus 1:4; 3:4-6), yet remains linguistically constrained because it divides the two titles across a single shared article τοῦ in a personal singular TSKS construction and works against the Pastoral pattern applying ἐπιφάνεια solely to Christ."
+     },
+     {
+      "readingId": "R.ER.TITUS2.CHRIST_AS_GLORY",
+      "readingLabel": "Glory-apposition reading attaches Ἰησοῦ Χριστοῦ remotely to τῆς δόξης while reserving 'great God and Savior' for the Father",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Preserves both the single shared article τοῦ on the Father and Christ as the appearing figure (Hort, Abbot, Fee, Towner), yet remains linguistically constrained because remote apposition of Ἰησοῦ Χριστοῦ back to τῆς δόξης (or the δόξης phrase) across τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν incurs genuine syntactic distance cost (Harris)."
+     }
+    ],
+    "frictionResolutionSummary": "Titus 2:13's stable title clause across directly collated early uncials (with separate final-name order variation between א* Χριστοῦ Ἰησοῦ and A, C Ἰησοῦ Χριστοῦ) favors the single-referent TSKS reading, while both the dual-referent split reading and the glory-apposition reading (Hort, Fee, Towner) remain open as linguistically constrained rivals for Stage 2 comparison.",
+    "formalWitnessTheorem": "DDF.Hinges.CreatorVsCommissionedAgentHinge.exact_discriminating_evidence",
+    "witnessModuleName": "DDF.Hinges.CreatorVsCommissionedAgentHinge",
+    "witnessTypeSignature": "∀ {ι : Type u_1} (I : DDF.Hinges.CreatorVsCommissionedAgentHinge.Inquiry ι) (K : DDF.Hinges.CreatorVsCommissionedAgentHinge.CodeLengths) (D : DDF.Hinges.CreatorVsCommissionedAgentHinge.Dossier ι), DDF.Hinges.CreatorVsCommissionedAgentHinge.SharedEvidence I → Iff (Real.instLT.lt (One.toOfNat1.ofNat 1) (DDF.Hinges.CreatorVsCommissionedAgentHinge.creatorOdds I K D)) (Real.instLT.lt (instHPow.hPow (instOfNatAtLeastTwo.ofNat 2) K.extraBits) (DDF.Hinges.CreatorVsCommissionedAgentHinge.prerogativeBF I D))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.TITUS.2.13",
+     "kind": "Scripture",
+     "title": "Titus 2:13: Appearing of the Glory of Our Great God and Savior Jesus Christ",
+     "sourceDigest": "3adb40e56e1bc99594f0a71d1b1124dc6ec81a972cd59532109f8cc9f4c1c5e4",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 (critical edition); CNTR-collated early uncials Codex Sinaiticus (01), Codex Alexandrinus (02), and Codex Ephraemi Rescriptus (04)",
+       "variantNote": "Title construction τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν is stable across the CNTR-collated early Pastoral uncials (03 and P46 lack Titus; P32 covers only 1:11-15 and 2:3-8). Final-name word order varies separately: Sinaiticus first hand (01*) reads Χριστοῦ Ἰησοῦ, while A (02) and C (04) read Ἰησοῦ Χριστοῦ (printed by NA28). Syntactic debate spans three parses: single-referent TSKS (Jesus Christ), dual-referent split (Father and Christ), and glory-apposition (Father as God and Savior, Christ as the appearing Glory).",
+       "stability": "Stable title clause across collated early uncials (01, 02, 04) with minor final-name order variation (01* vs. A, C); three grammatical parses debated"
+      }
+     ],
+     "blocks": "grc/17-titus.tlr|TIT 2:13",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.ER.TITUS2.SHARP_SINGLE_REFERENT",
+     "sourceId": "SRC.NT.TITUS.2.13",
+     "label": "Single-referent Granville Sharp reading: our great God and Savior Jesus Christ",
+     "originalBasis": "Single article τοῦ governing singular personal non-proper nouns μεγάλου θεοῦ καὶ σωτῆρος, reinforced by ἐπιφάνεια being used in the Pastorals solely of Christ",
+     "formalParameterTag": "christology.epiphany.single_referent_god_and_savior",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.TITUS2.DUAL_REFERENT_GLORY",
+     "sourceId": "SRC.NT.TITUS.2.13",
+     "label": "Dual-referent reading: glory of the great God manifested in our Savior Jesus Christ",
+     "originalBasis": "Separating τοῦ μεγάλου θεοῦ (the Father) from σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ in light of Pastoral usage distinguishing God and Christ (e.g. Titus 1:4)",
+     "formalParameterTag": "christology.epiphany.dual_referent_father_and_savior",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.TITUS2.CHRIST_AS_GLORY",
+     "sourceId": "SRC.NT.TITUS.2.13",
+     "label": "Glory-apposition reading: appearing of the Glory (namely Jesus Christ) of our great God and Savior (the Father)",
+     "originalBasis": "Remote apposition of Ἰησοῦ Χριστοῦ to τῆς δόξης (or to the genitive phrase headed by δόξης), keeping τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν as a single-article title for the Father while making Christ the appearing Glory (Hort, Abbot, Fee, Towner)",
+     "formalParameterTag": "christology.epiphany.christ_as_appearing_glory_of_father",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9f3a0f1131a68b0aaf5904664590d52771f1a5b66f69c0aa579eb74b259c8c41"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Single-article TSKS syntax identifies Jesus Christ as 'our great God and Savior'",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9f3a0f1131a68b0aaf5904664590d52771f1a5b66f69c0aa579eb74b259c8c41"
+  },
+  {
+   "id": "Review2",
+   "description": "Test subject to the recorded constraint. Dual-referent split reading separates the great God (Father) from our Savior Jesus Christ",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9f3a0f1131a68b0aaf5904664590d52771f1a5b66f69c0aa579eb74b259c8c41"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. Glory-apposition reading attaches Ἰησοῦ Χριστοῦ remotely to τῆς δόξης while reserving 'great God and Savior' for the Father",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9f3a0f1131a68b0aaf5904664590d52771f1a5b66f69c0aa579eb74b259c8c41"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9f3a0f1131a68b0aaf5904664590d52771f1a5b66f69c0aa579eb74b259c8c41"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9f3a0f1131a68b0aaf5904664590d52771f1a5b66f69c0aa579eb74b259c8c41"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9f3a0f1131a68b0aaf5904664590d52771f1a5b66f69c0aa579eb74b259c8c41"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9f3a0f1131a68b0aaf5904664590d52771f1a5b66f69c0aa579eb74b259c8c41"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9f3a0f1131a68b0aaf5904664590d52771f1a5b66f69c0aa579eb74b259c8c41"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9f3a0f1131a68b0aaf5904664590d52771f1a5b66f69c0aa579eb74b259c8c41"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9f3a0f1131a68b0aaf5904664590d52771f1a5b66f69c0aa579eb74b259c8c41"
+  }
+ ]
+}

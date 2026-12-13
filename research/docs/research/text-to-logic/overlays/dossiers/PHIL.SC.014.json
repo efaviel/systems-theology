@@ -1,0 +1,903 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.014",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.014",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "1b486805cb8b2e542062a8cba6cab86c0d9d21346bed6095da9b751e6ebe8612"
+    },
+    "text": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον",
+    "status": "extant",
+    "editionRef": "PHIL.SC.014 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.014",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "03748788f54d32d2a7615eff7ab43d0a67ec425fbeee5a0da010c51b3efb4939"
+    },
+    "text": "Sinaiticus (א), Alexandrinus (A), Vaticanus (B), and Ephraemi (C) unanimously preserve 1 John 2:2. For 1 John 4:7-21, א, A, and B transmit the full pericope (C breaks off after 1 John 4:2), and third-century papyrus P9 (P.Oxy. 402) preserves vv. 11-12 and 14-17, directly witnessing ὁ θεὸς ἀγάπη ἐστίν in v. 16. At 4:10, B and NA28 print perfect ἠγαπήκαμεν while א, A, and the Majority text read aorist ἠγαπήσαμεν; at 4:19 א and B omit an explicit object after ἀγαπῶμεν, whereas A supplies τὸν θεόν and the Majority adds αὐτόν. In the LXX, ἱλασμός translates Hebrew סְלִיחָה (‘forgiveness’, Ps 129:4 LXX / MT 130:4; Dan 9:9) and כִּפֻּרִים / חַטָּאת (‘atonement / purification offering’, Lev 25:9; Num 5:8; Ezek 44:27; cf. 2 Macc 3:33), anchoring a strong cleansing-and-reconciliation sense alongside classical Greco-Roman propitiatory usage.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.014 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "1JN 2:2",
+     "startToken": "62002002001",
+     "endToken": "62002002001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.1JOHN.2.2, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "1JN 4:7",
+     "startToken": "62004007001",
+     "endToken": "62004007001",
+     "sourceHash": "96f029a2429d37f0f1d1b668f5d88b59862785dcd17805b1e0508c7222191e26"
+    },
+    "text": "ἀγαπητός",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.1JOHN.4.7-21, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.ALEXANDRINUS",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "4eaf6031dc1bd2c3c10aa90ef71cf92d7389a55f1296811d911cf04e5e71f0b2"
+    },
+    "text": "Codex Alexandrinus, the longer ending of Mark",
+    "status": "extant",
+    "editionRef": "SRC.HISX.ALEXANDRINUS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.014",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "733d35040ad755feff07df917e088b248ac9689d395a922a387de0221a8ce116"
+    },
+    "text": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Ruled Out\nGreek ὁ θεὸς ἀγάπη ἐστίν in 1 John 4:8, 16 is grammatically convertible to ‘love is God’, reducing God to an impersonal quality\nArticular ὁ θεός is the definite subject and anarthrous ἀγάπη is a qualitative, non-convertible predicate nominative. Verses 9-10 immediately attribute personal agency to ὁ θεός (‘he loved us and sent his Son’).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.014 verdict 1, R.PHIL.SC014.R1, SRC.NT.CR.1JOHN.4.7-21"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.014",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "989b3a4408988b741f50d8d1e5f307e58081872e1789a0e34d016b91d2b6544d"
+    },
+    "text": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Admissible\nUniversal atonement provision: Christ's atoning work reaches the entire human world beyond believers\nDirectly matches the emphatic contrast οὐ … μόνον ἀλλὰ καί and 1 John 5:19's use of ὁ κόσμος ὅλος for humanity outside the fellowship, inviting reception without asserting automatic universal salvation.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.014 verdict 2, R.CR.1JOHN2.2.UNIVERSAL_ATONEMENT_SCOPE, SRC.NT.CR.1JOHN.2.2"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.014",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "e1ed845243a0298abcb8f2efca59f0406584f20184f9b7cc38032dd1f2ec2022"
+    },
+    "text": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Constrained\nGlobal-elect reading restricting ὅλου τοῦ κόσμου to believers across all nations beyond the local assembly\nAppeals to John 11:52's scattered children of God, yet strains the immediate antithesis between ἡμῶν (believers) and ὅλου τοῦ κόσμου as well as 1 John 5:19's unambiguous use of the same phrase for the alienated world.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.014 verdict 3, R.CR.1JOHN2.2.DEFINITE_GLOBAL_ELECT, SRC.NT.CR.1JOHN.2.2"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.014",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "bad3256332d7fae71dfd6a8a4b6e5562995764072cc5118aed5bd7a0233e9ca7"
+    },
+    "text": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Admissible\nLexical crux weighing sin-cleansing (expiation) against wrath-averting reconciliation (propitiation) in ἱλασμός\nLXX usage in Lev 25:9, Ps 129:4, and Ezek 44:27 foregrounds forgiveness and sin-purgation, while 1 John 4:10 grounds ἱλασμός in God's own initiating love, excluding pagan appeasement while leaving holy opposition to sin open.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.014 verdict 4, R.CR.1JOHN2.2.EXPIATION_VS_PROPITIATION, SRC.NT.CR.1JOHN.2.2"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.014",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "21a7e424a33edc30294440dbb831fcbeee6b03e1d96b82d9dacaa6f1b6513884"
+    },
+    "text": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Admissible\nGod's loving nature grounds non-coercive communion and falsifies hatred behind religious profession\nSustained by qualitative ὁ θεὸς ἀγάπη ἐστίν, v. 18's expulsion of punitive fear (κόλασις), and v. 20's concrete falsifiability criterion (ψεύστης ἐστίν).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.014 verdict 5, R.CR.1JOHN4.LOVE_ONTOLOGY_NON_COERCIVE, SRC.NT.CR.1JOHN.4.7-21"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.014",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "1f606015f1d1d5779b748e1db46a0e3ac1589f9425a980a58e7f3ae58116ca9c"
+    },
+    "text": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Admissible\nPerfected love expels servile dread specifically as judgment-day confidence for those abiding in God\nAnchored directly in v. 17 (παρρησίαν ἔχωμεν ἐν τῇ ἡμέρᾳ τῆς κρίσεως), preserving final accountability while removing punitive terror for those who abide in love.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.014 verdict 6, R.CR.1JOHN4.COVENANTAL_ASSURANCE_AT_JUDGMENT, SRC.NT.CR.1JOHN.4.7-21"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Articular ὁ θεός is the definite subject and anarthrous ἀγάπη is a qualitative, non-convertible predicate nominative. Verses 9-10 immediately attribute personal agency to ὁ θεός (‘he loved us and sent his Son’).",
+    "citation": "PHIL.SC.014 verdict 1, R.PHIL.SC014.R1, SRC.NT.CR.1JOHN.4.7-21",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον",
+      "senseId": "R.CR.1JOHN2.2.UNIVERSAL_ATONEMENT_SCOPE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly matches the emphatic contrast οὐ … μόνον ἀλλὰ καί and 1 John 5:19's use of ὁ κόσμος ὅλος for humanity outside the fellowship, inviting reception without asserting automatic universal salvation.",
+    "citation": "PHIL.SC.014 verdict 2, R.CR.1JOHN2.2.UNIVERSAL_ATONEMENT_SCOPE, SRC.NT.CR.1JOHN.2.2",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Appeals to John 11:52's scattered children of God, yet strains the immediate antithesis between ἡμῶν (believers) and ὅλου τοῦ κόσμου as well as 1 John 5:19's unambiguous use of the same phrase for the alienated world.",
+    "citation": "PHIL.SC.014 verdict 3, R.CR.1JOHN2.2.DEFINITE_GLOBAL_ELECT, SRC.NT.CR.1JOHN.2.2",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον",
+      "senseId": "R.CR.1JOHN2.2.DEFINITE_GLOBAL_ELECT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Appeals to John 11:52's scattered children of God, yet strains the immediate antithesis between ἡμῶν (believers) and ὅλου τοῦ κόσμου as well as 1 John 5:19's unambiguous use of the same phrase for the alienated world.",
+    "citation": "PHIL.SC.014 verdict 3, R.CR.1JOHN2.2.DEFINITE_GLOBAL_ELECT, SRC.NT.CR.1JOHN.2.2",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον",
+      "senseId": "R.CR.1JOHN2.2.EXPIATION_VS_PROPITIATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "LXX usage in Lev 25:9, Ps 129:4, and Ezek 44:27 foregrounds forgiveness and sin-purgation, while 1 John 4:10 grounds ἱλασμός in God's own initiating love, excluding pagan appeasement while leaving holy opposition to sin open.",
+    "citation": "PHIL.SC.014 verdict 4, R.CR.1JOHN2.2.EXPIATION_VS_PROPITIATION, SRC.NT.CR.1JOHN.2.2",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον",
+      "senseId": "R.CR.1JOHN4.LOVE_ONTOLOGY_NON_COERCIVE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Sustained by qualitative ὁ θεὸς ἀγάπη ἐστίν, v. 18's expulsion of punitive fear (κόλασις), and v. 20's concrete falsifiability criterion (ψεύστης ἐστίν).",
+    "citation": "PHIL.SC.014 verdict 5, R.CR.1JOHN4.LOVE_ONTOLOGY_NON_COERCIVE, SRC.NT.CR.1JOHN.4.7-21",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον",
+      "senseId": "R.CR.1JOHN4.COVENANTAL_ASSURANCE_AT_JUDGMENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Anchored directly in v. 17 (παρρησίαν ἔχωμεν ἐν τῇ ἡμέρᾳ τῆς κρίσεως), preserving final accountability while removing punitive terror for those who abide in love.",
+    "citation": "PHIL.SC.014 verdict 6, R.CR.1JOHN4.COVENANTAL_ASSURANCE_AT_JUDGMENT, SRC.NT.CR.1JOHN.4.7-21",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Sinaiticus (א), Alexandrinus (A), Vaticanus (B), and Ephraemi (C) unanimously preserve 1 John 2:2. For 1 John 4:7-21, א, A, and B transmit the full pericope (C breaks off after 1 John 4:2), and third-century papyrus P9 (P.Oxy. 402) preserves vv. 11-12 and 14-17, directly witnessing ὁ θεὸς ἀγάπη ἐστίν in v. 16. At 4:10, B and NA28 print perfect ἠγαπήκαμεν while א, A, and the Majority text read aorist ἠγαπήσαμεν; at 4:19 א and B omit an explicit object after ἀγαπῶμεν, whereas A supplies τὸν θεόν and the Majority adds αὐτόν. In the LXX, ἱλασμός translates Hebrew סְלִיחָה (‘forgiveness’, Ps 129:4 LXX / MT 130:4; Dan 9:9) and כִּפֻּרִים / חַטָּאת (‘atonement / purification offering’, Lev 25:9; Num 5:8; Ezek 44:27; cf. 2 Macc 3:33), anchoring a strong cleansing-and-reconciliation sense alongside classical Greco-Roman propitiatory usage."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "ἀγαπητός"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Codex Alexandrinus, the longer ending of Mark"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Greek ὁ θεὸς ἀγάπη ἐστίν in 1 John 4:8, 16 is grammatically convertible to ‘love is God’, reducing God to an impersonal quality",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Ruled Out\nGreek ὁ θεὸς ἀγάπη ἐστίν in 1 John 4:8, 16 is grammatically convertible to ‘love is God’, reducing God to an impersonal quality\nArticular ὁ θεός is the definite subject and anarthrous ἀγάπη is a qualitative, non-convertible predicate nominative. Verses 9-10 immediately attribute personal agency to ὁ θεός (‘he loved us and sent his Son’)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Greek ὁ θεὸς ἀγάπη ἐστίν in 1 John 4:8, 16 is grammatically convertible to ‘love is God’, reducing God to an impersonal quality",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Ruled Out\nGreek ὁ θεὸς ἀγάπη ἐστίν in 1 John 4:8, 16 is grammatically convertible to ‘love is God’, reducing God to an impersonal quality\nArticular ὁ θεός is the definite subject and anarthrous ἀγάπη is a qualitative, non-convertible predicate nominative. Verses 9-10 immediately attribute personal agency to ὁ θεός (‘he loved us and sent his Son’)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Universal atonement provision: Christ's atoning work reaches the entire human world beyond believers",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Admissible\nUniversal atonement provision: Christ's atoning work reaches the entire human world beyond believers\nDirectly matches the emphatic contrast οὐ … μόνον ἀλλὰ καί and 1 John 5:19's use of ὁ κόσμος ὅλος for humanity outside the fellowship, inviting reception without asserting automatic universal salvation."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Universal atonement provision: Christ's atoning work reaches the entire human world beyond believers",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Admissible\nUniversal atonement provision: Christ's atoning work reaches the entire human world beyond believers\nDirectly matches the emphatic contrast οὐ … μόνον ἀλλὰ καί and 1 John 5:19's use of ὁ κόσμος ὅλος for humanity outside the fellowship, inviting reception without asserting automatic universal salvation."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. Global-elect reading restricting ὅλου τοῦ κόσμου to believers across all nations beyond the local assembly",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Constrained\nGlobal-elect reading restricting ὅλου τοῦ κόσμου to believers across all nations beyond the local assembly\nAppeals to John 11:52's scattered children of God, yet strains the immediate antithesis between ἡμῶν (believers) and ὅλου τοῦ κόσμου as well as 1 John 5:19's unambiguous use of the same phrase for the alienated world."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. Global-elect reading restricting ὅλου τοῦ κόσμου to believers across all nations beyond the local assembly",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Constrained\nGlobal-elect reading restricting ὅλου τοῦ κόσμου to believers across all nations beyond the local assembly\nAppeals to John 11:52's scattered children of God, yet strains the immediate antithesis between ἡμῶν (believers) and ὅλου τοῦ κόσμου as well as 1 John 5:19's unambiguous use of the same phrase for the alienated world."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Lexical crux weighing sin-cleansing (expiation) against wrath-averting reconciliation (propitiation) in ἱλασμός",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Admissible\nLexical crux weighing sin-cleansing (expiation) against wrath-averting reconciliation (propitiation) in ἱλασμός\nLXX usage in Lev 25:9, Ps 129:4, and Ezek 44:27 foregrounds forgiveness and sin-purgation, while 1 John 4:10 grounds ἱλασμός in God's own initiating love, excluding pagan appeasement while leaving holy opposition to sin open."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Lexical crux weighing sin-cleansing (expiation) against wrath-averting reconciliation (propitiation) in ἱλασμός",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Admissible\nLexical crux weighing sin-cleansing (expiation) against wrath-averting reconciliation (propitiation) in ἱλασμός\nLXX usage in Lev 25:9, Ps 129:4, and Ezek 44:27 foregrounds forgiveness and sin-purgation, while 1 John 4:10 grounds ἱλασμός in God's own initiating love, excluding pagan appeasement while leaving holy opposition to sin open."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. God's loving nature grounds non-coercive communion and falsifies hatred behind religious profession",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Admissible\nGod's loving nature grounds non-coercive communion and falsifies hatred behind religious profession\nSustained by qualitative ὁ θεὸς ἀγάπη ἐστίν, v. 18's expulsion of punitive fear (κόλασις), and v. 20's concrete falsifiability criterion (ψεύστης ἐστίν)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. God's loving nature grounds non-coercive communion and falsifies hatred behind religious profession",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Admissible\nGod's loving nature grounds non-coercive communion and falsifies hatred behind religious profession\nSustained by qualitative ὁ θεὸς ἀγάπη ἐστίν, v. 18's expulsion of punitive fear (κόλασις), and v. 20's concrete falsifiability criterion (ψεύστης ἐστίν)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. Perfected love expels servile dread specifically as judgment-day confidence for those abiding in God",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Admissible\nPerfected love expels servile dread specifically as judgment-day confidence for those abiding in God\nAnchored directly in v. 17 (παρρησίαν ἔχωμεν ἐν τῇ ἡμέρᾳ τῆς κρίσεως), preserving final accountability while removing punitive terror for those who abide in love."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. Perfected love expels servile dread specifically as judgment-day confidence for those abiding in God",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον\nLinguistically Admissible\nPerfected love expels servile dread specifically as judgment-day confidence for those abiding in God\nAnchored directly in v. 17 (παρρησίαν ἔχωμεν ἐν τῇ ἡμέρᾳ τῆς κρίσεως), preserving final accountability while removing punitive terror for those who abide in love."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.014",
+    "hingeOrDomain": "Universal atoning scope, divine love ontology, and non-convertible predication",
+    "title": "1 John 2:2 and 4:7-21: hilasmos for the whole world and non-convertible ho theos agapē estin",
+    "sourceIds": [
+     "SRC.NT.CR.1JOHN.2.2",
+     "SRC.NT.CR.1JOHN.4.7-21",
+     "SRC.HIS.SINAITICUS.VATICANUS",
+     "SRC.HISX.ALEXANDRINUS"
+    ],
+    "language": "Greek",
+    "originalPhrase": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου … ὅτι ὁ θεὸς ἀγάπη ἐστίν … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον",
+    "transliteration": "kai autos hilasmos estin peri tōn hamartiōn hēmōn, ou peri tōn hēmeterōn de monon alla kai peri holou tou kosmou … hoti ho theos agapē estin … hē teleia agapē exō ballei ton phobon",
+    "morphologicalAndSyntacticAnalysis": "In 1 John 2:2 masculine singular ἱλασμός (occurring in the NT only here and 1 John 4:10) names Christ himself as enduring atoning means περὶ τῶν ἁμαρτιῶν ἡμῶν. The correlative construction οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου (‘not for ours only, but also for the whole world’) places exhaustive ὅλου in emphatic predicate position before τοῦ κόσμου; elsewhere in 1 John (5:19, ὁ κόσμος ὅλος ἐν τῷ πονηρῷ κεῖται), the identical phrase denotes the alienated human world outside the believing fellowship. In 1 John 4:8 and 4:16, ὁ θεὸς ἀγάπη ἐστίν pairs articular definite subject ὁ θεός with anarthrous predicate nominative ἀγάπη. In Koine copulative grammar, an articular subject with an anarthrous predicate yields a qualitative, non-convertible assertion (‘God's nature is love’), barring the reversible conversion ‘love is God’. Verse 10 immediately grounds ἱλασμός in God's own prior love (αὐτὸς ἠγάπησεν ἡμᾶς καὶ ἀπέστειλεν τὸν υἱὸν αὐτοῦ ἱλασμόν), excluding any picture of a hostile Father induced to love from outside, while vv. 17-20 link mature love to confidence at judgment and expose loveless profession as a lie (ψεύστης ἐστίν).",
+    "secondTempleAndManuscriptEvidence": "Sinaiticus (א), Alexandrinus (A), Vaticanus (B), and Ephraemi (C) unanimously preserve 1 John 2:2. For 1 John 4:7-21, א, A, and B transmit the full pericope (C breaks off after 1 John 4:2), and third-century papyrus P9 (P.Oxy. 402) preserves vv. 11-12 and 14-17, directly witnessing ὁ θεὸς ἀγάπη ἐστίν in v. 16. At 4:10, B and NA28 print perfect ἠγαπήκαμεν while א, A, and the Majority text read aorist ἠγαπήσαμεν; at 4:19 א and B omit an explicit object after ἀγαπῶμεν, whereas A supplies τὸν θεόν and the Majority adds αὐτόν. In the LXX, ἱλασμός translates Hebrew סְלִיחָה (‘forgiveness’, Ps 129:4 LXX / MT 130:4; Dan 9:9) and כִּפֻּרִים / חַטָּאת (‘atonement / purification offering’, Lev 25:9; Num 5:8; Ezek 44:27; cf. 2 Macc 3:33), anchoring a strong cleansing-and-reconciliation sense alongside classical Greco-Roman propitiatory usage.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.SC014.R1",
+      "readingLabel": "Greek ὁ θεὸς ἀγάπη ἐστίν in 1 John 4:8, 16 is grammatically convertible to ‘love is God’, reducing God to an impersonal quality",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Articular ὁ θεός is the definite subject and anarthrous ἀγάπη is a qualitative, non-convertible predicate nominative. Verses 9-10 immediately attribute personal agency to ὁ θεός (‘he loved us and sent his Son’)."
+     },
+     {
+      "readingId": "R.CR.1JOHN2.2.UNIVERSAL_ATONEMENT_SCOPE",
+      "readingLabel": "Universal atonement provision: Christ's atoning work reaches the entire human world beyond believers",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly matches the emphatic contrast οὐ … μόνον ἀλλὰ καί and 1 John 5:19's use of ὁ κόσμος ὅλος for humanity outside the fellowship, inviting reception without asserting automatic universal salvation."
+     },
+     {
+      "readingId": "R.CR.1JOHN2.2.DEFINITE_GLOBAL_ELECT",
+      "readingLabel": "Global-elect reading restricting ὅλου τοῦ κόσμου to believers across all nations beyond the local assembly",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Appeals to John 11:52's scattered children of God, yet strains the immediate antithesis between ἡμῶν (believers) and ὅλου τοῦ κόσμου as well as 1 John 5:19's unambiguous use of the same phrase for the alienated world."
+     },
+     {
+      "readingId": "R.CR.1JOHN2.2.EXPIATION_VS_PROPITIATION",
+      "readingLabel": "Lexical crux weighing sin-cleansing (expiation) against wrath-averting reconciliation (propitiation) in ἱλασμός",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "LXX usage in Lev 25:9, Ps 129:4, and Ezek 44:27 foregrounds forgiveness and sin-purgation, while 1 John 4:10 grounds ἱλασμός in God's own initiating love, excluding pagan appeasement while leaving holy opposition to sin open."
+     },
+     {
+      "readingId": "R.CR.1JOHN4.LOVE_ONTOLOGY_NON_COERCIVE",
+      "readingLabel": "God's loving nature grounds non-coercive communion and falsifies hatred behind religious profession",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Sustained by qualitative ὁ θεὸς ἀγάπη ἐστίν, v. 18's expulsion of punitive fear (κόλασις), and v. 20's concrete falsifiability criterion (ψεύστης ἐστίν)."
+     },
+     {
+      "readingId": "R.CR.1JOHN4.COVENANTAL_ASSURANCE_AT_JUDGMENT",
+      "readingLabel": "Perfected love expels servile dread specifically as judgment-day confidence for those abiding in God",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Anchored directly in v. 17 (παρρησίαν ἔχωμεν ἐν τῇ ἡμέρᾳ τῆς κρίσεως), preserving final accountability while removing punitive terror for those who abide in love."
+     }
+    ],
+    "frictionResolutionSummary": "First John 2:2 and 4:7-21 root atonement inside God's own loving nature (non-convertible ὁ θεὸς ἀγάπη ἐστίν) rather than arbitrary decree or external placation. The formal Euthyphro resolution proves that under a nature-grounded moral account with necessary aseity, moral verdicts equal the source's fixed nature (neither decree-sensitive nor code-sensitive), stay disjoint from evil, and have the source as their unique independent sustaining ground.",
+    "formalWitnessTheorem": "DDF.Theology.ClassicalAttributesCoherence.euthyphroResolution",
+    "witnessModuleName": "DDF.Theology.ClassicalAttributesCoherence",
+    "witnessTypeSignature": "∀ {W : Type u_1} {Move : Type u_2} {Act : Type u_3} {Entity : Type u_4} (M : DDF.Theology.ClassicalAttributesCoherence.SourceModel W Move Act Entity), DDF.Theology.ClassicalAttributesCoherence.NatureAccount M → DDF.Theology.ClassicalAttributesCoherence.NecessaryAseity M → And (∀ (w : W) (d c : Set Act), Eq (M.morals.verdict w d c) (M.morals.nature M.grounding.actual)) (And (And (Not M.morals.DecreeSensitive) (Not M.morals.CodeSensitive)) (And (∀ (a : Act) (g : Entity), Iff (And (∀ (y : Entity), Not (M.grounding.sustains y g)) (Relation.TransGen M.grounding.sustains g (M.status a))) (Eq g M.source)) (And (∀ (w : W) (d c : Set Act), Disjoint (M.morals.verdict w d c) M.morals.evil) (Exists fun a ↦ ∀ (w : W) (d c : Set Act), Set.instMembership.mem (M.morals.verdict w d c) a))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.CR.1JOHN.2.2",
+     "kind": "Scripture",
+     "title": "1 John 2:2: Atoning Sacrifice Not Only for Ours but for the Whole World",
+     "sourceDigest": "482f7923b6e27a9de300fdbcb7b2b73379cfa2c0db25665fc2bbaf24ae819385",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02) / Codex Ephraemi (04)",
+       "variantNote": "Unanimously attested across 01, 02, 03, 04, and Majority; the contrast οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου is textually undisputed.",
+       "stability": "Very high textual stability; major atonement-scope crux"
+      }
+     ],
+     "blocks": "grc/23-1john.tlr|1JN 2:2",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.CR.1JOHN.4.7-21",
+     "kind": "Scripture",
+     "title": "1 John 4:7-21: God Is Love, Incarnate Sending, and Perfect Love Casting Out Fear",
+     "sourceDigest": "e8452c8193b83497d2f9256360572cd92851340427b99085b1b508a62844808c",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P9 (3rd c.) / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02)",
+       "variantNote": "Codex Ephraemi (04) is lacunose after 1 John 4:2; P9 (P.Oxy. 402) preserves vv. 11-12 and 14-17; in v. 10, NA28 prefers perfect ἠγαπήκαμεν (03) over aorist ἠγαπήσαμεν (01, 02, Majority).",
+       "stability": "Very high stability in vv. 8, 18, and 20"
+      }
+     ],
+     "blocks": "grc/23-1john.tlr|1JN 4:7-21",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.ALEXANDRINUS",
+     "kind": "Historical",
+     "title": "Codex Alexandrinus, the longer ending of Mark",
+     "sourceDigest": "9e227244beaca7d2fd8bd2fa5b6087e8111d7ce37bf958254b6c84f2fdc87060",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.SC014.R1",
+     "sourceId": "SRC.NT.CR.1JOHN.4.7-21",
+     "label": "Greek ὁ θεὸς ἀγάπη ἐστίν in 1 John 4:8, 16 is grammatically convertible to ‘love is God’, reducing God to an impersonal quality",
+     "originalBasis": "Articular ὁ θεός is the definite subject and anarthrous ἀγάπη is a qualitative, non-convertible predicate nominative. Verses 9-10 immediately attribute personal agency to ὁ θεός (‘he loved us and sent his Son’).",
+     "formalParameterTag": "philology.ruled_out.sc014.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.1JOHN2.2.UNIVERSAL_ATONEMENT_SCOPE",
+     "sourceId": "SRC.NT.CR.1JOHN.2.2",
+     "label": "Universal atonement provision: Christ's atoning work reaches the entire human race without exclusion, inviting free reception",
+     "originalBasis": "Explicit expansion οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου extending Christ's atoning work to the whole world",
+     "formalParameterTag": "hinge4.atonement.1john2_universal_scope_conditional_reception",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.1JOHN2.2.DEFINITE_GLOBAL_ELECT",
+     "sourceId": "SRC.NT.CR.1JOHN.2.2",
+     "label": "Global-elect reading: 'whole world' denotes believers across every nation beyond the author's community, preserving definite atonement",
+     "originalBasis": "Reading ὅλου τοῦ κόσμου in parallel with John 11:52 (scattered children of God) rather than universalistic automatic salvation",
+     "formalParameterTag": "hinge4.atonement.1john2_definite_global_elect",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.1JOHN2.2.EXPIATION_VS_PROPITIATION",
+     "sourceId": "SRC.NT.CR.1JOHN.2.2",
+     "label": "Lexical expiation-versus-propitiation crux: debates whether hilasmos centers on sin-cleansing or wrath-averting reconciliation",
+     "originalBasis": "LXX usage of ἱλασμός / ἐξιλάσκομαι (Lev 16 mercy seat cleansing) weighed against classical Greek wrath-placation idioms",
+     "formalParameterTag": "soteriology.atonement.1john2_hilasmos_expiation_propitiation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.1JOHN4.LOVE_ONTOLOGY_NON_COERCIVE",
+     "sourceId": "SRC.NT.CR.1JOHN.4.7-21",
+     "label": "Divine-nature-as-love reading: because God is love, perfected love drives out fear of punishment and exposes claims to love God while hating a brother or sister as lies",
+     "originalBasis": "ὁ θεὸς ἀγάπη ἐστίν, ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον ὅτι ὁ φόβος κόλασιν ἔχει, and hatred exposing the claimant as ψεύστης",
+     "formalParameterTag": "hinge1.love.1john4_non_coercive_love_ontology",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.1JOHN4.COVENANTAL_ASSURANCE_AT_JUDGMENT",
+     "sourceId": "SRC.NT.CR.1JOHN.4.7-21",
+     "label": "Judgment-day assurance reading: perfected love removes punitive dread specifically for believers abiding in Christ",
+     "originalBasis": "Immediate link to 1 John 4:17 (παρρησίαν ἔχωμεν ἐν τῇ ἡμέρᾳ τῆς κρίσεως) distinguishing covenant assurance from abolishing judgment",
+     "formalParameterTag": "hinge4.judgment.1john4_believer_assurance_at_judgment",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Greek ὁ θεὸς ἀγάπη ἐστίν in 1 John 4:8, 16 is grammatically convertible to ‘love is God’, reducing God to an impersonal quality",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Universal atonement provision: Christ's atoning work reaches the entire human world beyond believers",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. Global-elect reading restricting ὅλου τοῦ κόσμου to believers across all nations beyond the local assembly",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Lexical crux weighing sin-cleansing (expiation) against wrath-averting reconciliation (propitiation) in ἱλασμός",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. God's loving nature grounds non-coercive communion and falsifies hatred behind religious profession",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. Perfected love expels servile dread specifically as judgment-day confidence for those abiding in God",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "90060847ac7f9fd5bc5a6e602215f563be43fee0de5044b42d4c27dbfb440fd7"
+  }
+ ]
+}

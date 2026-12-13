@@ -1,0 +1,314 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\conn}{\mathrm{conn}}
+\title{When every minimum causal-deck pair is connected}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+\noindent
+Let \(N_k\) be the least total size of bounded strict orders agreeing on
+the five Wave 18 invariants and all directed induced decks through \(k\),
+yet neither isomorphic nor dual. Require both interiors to be connected
+for \(N_k^\conn\). Connectivity throughout refers to the undirected
+comparability graph. The two bounds count in the total size.
+
+\begin{theorem}\label{thm:eventual}
+For every \(k\ge 35{,}490\),
+\[
+                         N_k=N_k^\conn .
+\]
+In fact, every pair attaining \(N_k\) has both interiors connected.
+\end{theorem}
+
+The threshold is sufficient. The proof combines the explicit size
+estimate of \texttt{Core/Arms.tex} with an interpolation bound proved
+below. The latter works for ordinary undirected graphs as well as for
+strict orders. The idea of counting outside neighbours of copies comes
+from Section 4 of Groenland, Johnston, Scott and Tan,
+\href{https://arxiv.org/pdf/2103.13359\#page=9}{\emph{Reconstruction
+from smaller cards}}. We use a rooted exploration bound and a separate
+interpolation estimate here. All arguments in this note are mathematical
+proofs with finite checks in \texttt{SecondTrial.py}. The earlier Lean
+theorem in \texttt{Gap.lean} gives the all-\(k\) upper bound of one on
+the gap.
+
+\section{Cancelling a genuine common component}
+
+For a strict order \(P\), assign a variable \(X_H\) of weight \(|H|\)
+to each connected type \(H\). Form \(F_P\) by summing over all subsets
+of \(P\) the monomial of connected components of the induced order.
+This polynomial has constant term one. Its terms of weight \(j\) give
+the \(j\)-deck, with multiplicities, and
+\(F_{P\sqcup Q}=F_P F_Q\). Hence a common factor arising from a common
+component cancels from equal profiles through weight \(k\), by comparing
+successive weights.
+
+\begin{lemma}\label{lem:cancel}
+For \(k\ge3\), the interiors of a pair attaining \(N_k\) cannot share
+even one isomorphic connected component.
+\end{lemma}
+
+\begin{proof}
+Removing the two bounds preserves all equalities. For decks, subtract
+cards involving either bound by increasing card size. For degrees, drop
+the two bound entries and subtract one from both coordinates of each
+remaining entry. For intervals, remove the interval between the bounds
+and the two families meeting just one bound, whose sizes are given by
+the recovered interior degrees. Divide the chain polynomial by
+\((1+z)^2\), and subtract \(2z\) from the antichain polynomial.
+Three-point counts follow from the directed three-deck. Each
+calculation can also be performed in reverse.
+
+Suppose the interiors are \(C\sqcup P\) and \(C\sqcup Q\) with
+\(C\) nonempty and connected. Cancel \(F_C\) as above. The nonempty
+chain counts and interval counts are additive over components, as are
+degree multiplicities. The antichain polynomial is multiplicative and
+has constant term one, so it cancels as well. The two residual orders
+\(P,Q\) cannot be isomorphic. If they are also nondual, adjoining the
+two bounds contradicts minimality.
+
+It remains that \(Q\cong P^{\mathrm{op}}\). If \(|C|=1\), the original
+orders were dual. For \(|C|\ge2\), replace the shared component by a
+single least point below the residual order, forming \(1\oplus P\)
+and \(1\oplus Q\). These are connected. Adding the least point preserves
+all equalities by the same one-bound formulas. An isomorphism would
+restrict to one between \(P\) and \(Q\). A duality would imply
+\(1\oplus P\cong P\oplus1\). Since \(P\) is not self-dual it cannot
+be a chain. Repeatedly remove the unique least point of \(P\) until
+there are multiple minimal points. This happens before exhaustion,
+since otherwise the successive least points linearly order \(P\).
+The number of removals increases by one for \(1\oplus P\) and stays
+unchanged for \(P\oplus1\). Thus no duality is possible. Adding both
+global bounds gives a smaller witness, again a contradiction.
+\end{proof}
+
+\section{An exact interpolation bound for small components}
+
+\begin{theorem}\label{thm:component}
+Suppose \(1\le k<m\), \(d=m-k\), and \(D\) is a multiple of six with
+\[
+               D\ge \max\{84,d\},\qquad m\ge 6D .
+\]
+If two \(m\)-point orders have the same directed induced decks through
+\(k\), they have equal component multiplicities for every connected
+type on at most \(D\) points.
+\end{theorem}
+
+\begin{proof}
+Fix a connected type \(H\) on \(h\) points, \(1\le h\le D\).
+For each of the two orders count the induced copies of \(H\) by
+their number \(b\) of external neighbours. Such a neighbour is a point
+outside the copy comparable to at least one point in it. Let
+\(\delta_b\) be the difference of these counts, and \(M=m-h\).
+The desired conclusion is \(\delta_0=0\). For \(0\le j\le k-h=M-d\),
+\[
+                    \sum_{b=0}^{M}\delta_b\binom bj=0.
+\]
+Indeed, count pairs consisting of the copy and \(j\) chosen external
+neighbours inside the \((h+j)\)-deck. Each pair has one union card
+and the property can be tested in that card.
+
+There is a real polynomial \(R\) of degree at most \(d-1\) such that
+\[
+                  \delta_b=(-1)^b\binom Mb R(b)
+                  \qquad(0\le b\le M).
+\]
+To see this, the displayed moment matrix has rank \(M-d+1\) by its
+first \(M-d+1\) columns. Every such polynomial gives a vector in the
+kernel, since the alternating binomial sum of a polynomial of degree
+less than \(M\) is its vanishing \(M\)-th finite difference up to sign.
+Here the polynomial is \(R(b)\binom bj\). Evaluation is injective in
+this degree range, so the resulting \(d\)-dimensional space is the
+entire kernel.
+
+\paragraph{Counting copies by exploration.}
+Fix a total order of the \(m\) vertices for making deterministic choices.
+Start at a designated root of a connected copy and accept it. At each
+step inspect the first untested neighbour of the accepted set. Accept
+it if it belongs to the copy, reject it otherwise, and stop when no
+untested neighbour remains. Connectivity ensures that the process finds
+the whole copy. The rejected vertices are exactly its external neighbours.
+The root and the sequence of \(h-1\) acceptances and \(b\) rejections
+determine the copy. Since it has \(h\) possible roots, each order has
+at most \((m/h)\binom{h+b-1}{b}\) copies with that boundary size.
+Both counts are nonnegative, so the same bound applies to their absolute
+difference. Consequently
+\[
+ |R(b)|\le
+ \frac{m\binom{h+b-1}{b}}{h\binom{m-h}{b}}
+ =\frac{\binom mh}{\binom{m-1}{h+b-1}}=:B(m,h,b).
+\]
+
+\paragraph{Interpolation nodes.}
+For \(j=0,\ldots,D-1\), put \(b_j=D/2+3j\) and \(w=D/6\).
+All \(b_j\) lie in \([1,M]\). For fixed positive \(b\) the bound
+\(B\) decreases with \(m\) and increases with \(h\) whenever the
+arguments are valid. The two successive ratios are
+\[
+ \frac{(m+1)(m+1-h-b)}{m(m+1-h)}
+ \quad\hbox{and}\quad
+ \frac{(h+b)(m-h)}{(h+1)(m-h-b)} ,
+\]
+respectively. Thus, writing \(y=(D+b_j)/(6D)=1/4+j/(2D)\),
+\[
+ |R(b_j)|\le B(6D,D,b_j)
+ = \frac1y\frac{\binom{6D}D}{\binom{6D}{6Dy}}
+ \le 4\frac{\binom{6D}D}{\binom{6D}{6Dy}}.
+\]
+The absolute Lagrange weight at zero for this node is
+\[
+ \prod_{i\ne j}\frac{w+i}{|i-j|}
+ =\frac{w}{w+j}\binom{w+D-1}{D-1}\binom{D-1}j
+ \le \binom{7D/6}D\binom Dj .
+\]
+Interpolation is exact since \(\deg R<D\).
+
+\paragraph{An exponential estimate.}
+The binomial theorem at probabilities \(1/6\) and \(6/7\) gives
+\[
+ \binom{6D}D\le (6^6/5^5)^D,\qquad
+ \binom{7D/6}D\le (7^{7/6}/6)^D.
+\]
+The term at \(6Dy\) is a largest term of the binomial probability
+distribution on \(6D\) trials with success probability \(y\). This follows
+by the ratio of consecutive terms. It has mass at least \(1/(6D+1)\).
+Combining this lower bound with the \(j\)-th term of the expansion of
+\((y^3+(1-y)^3)^D\) gives
+\[
+ \frac{\binom Dj}{\binom{6D}{6Dy}}
+ \le (6D+1)
+ \big[(y^3+(1-y)^3)\{y(1-y)\}^{3/2}\big]^D .
+\]
+The exponents simplify because \(6Dy-3j=3D/2\).
+For \(u=y(1-y)\in[0,1/4]\), the function
+\((1-3u)u^{3/2}\) attains its maximum \(2/(25\sqrt5)\) at \(u=1/5\),
+as differentiation shows. Summing the \(D\) contributions yields
+\[
+ |\delta_0|=|R(0)|\le 4D(6D+1)\rho^D,\qquad
+ \rho^6=\frac{2^6\,6^{30}\,7^7}{5^{45}}<\frac{41}{100}.
+\]
+At \(D=84\) the bound is at most
+\(4\cdot84\cdot505(41/100)^{14}<1\). Each increase of six multiplies
+the bound by at most \((90/84)^2(41/100)<1\).
+The integer \(\delta_0\) must vanish.
+\end{proof}
+
+\paragraph{A consequence independent of the witness construction.}
+Under the hypotheses of Theorem~\ref{thm:component}, any disconnected
+order either has a component of size at most \(d\) or all its components
+have size less than \(k\). In the first case, every mate shares a
+component by the theorem. In the second case there is no connected
+\(k\)-card. Indeed, a component with at least \(k\) vertices contains
+a connected induced \(k\)-vertex subset by pruning a spanning tree.
+Both orders then have all components smaller than \(k\). Recover the
+multiplicity of each connected type in descending order of size by
+subtracting the copies contained in already recovered larger components.
+This determines the whole order. The argument also applies with
+arbitrary undirected graphs in place of comparability graphs when
+the input consists of ordinary induced graph decks.
+
+\section{An explicit threshold}
+
+\begin{proof}[Proof of Theorem~\ref{thm:eventual}]
+Set \(m=N_k-2\), \(d=m-k\). Wave 18 gives \(m\ge k+1\). The
+construction in \texttt{Core/Arms.tex}, with \(t=7\) and
+\(L=\lfloor k/6\rfloor+1\), gives
+\[
+ m\le 1170+7L\le 7k/6+1177 .
+\]
+For \(k\ge35{,}490\),
+\[
+                 m-6d=6k-5m\ge k/6-5\cdot1177\ge30.
+\]
+Take \(D=\max\{84,6\lceil d/6\rceil\}\). Then \(m\ge 6D\), since
+\(m\ge504\) and the rounded multiple is at most \(d+5\).
+A disconnected minimum would now have a common component or be
+reconstructed outright. Lemma~\ref{lem:cancel} excludes the first
+alternative, and nonisomorphism excludes the second.
+\end{proof}
+
+\section{Verdicts on the two initial arguments}
+
+\paragraph{First trial, component cancellation.}
+The unconditional assertion that a disconnected minimum has a common
+component fails already at \(k=3\). Write each strict order by its
+successor masks, with bit \(j\) denoting successor \(j\), numbered
+from zero. The interiors
+\[
+ (24,48,32,0,0,0),\qquad (8,48,48,0,0,0)
+\]
+give minimum bounded pairs of size eight by the Wave 18 floor. Their
+comparability graphs are a path on six vertices and the union of an
+edge and a four-cycle. Their antichain polynomials agree, since
+\[
+ 1+6z+10z^2+4z^3=(1+2z)(1+4z+2z^2).
+\]
+The numbers of comparable pairs by external boundary size \(0,1,2\)
+are respectively \((0,2,3)\) and \((1,0,4)\). Both the zeroth and
+first binomial moments agree, but the component counts differ.
+This example explains why the raw factor argument requires another
+step. The corrected theorem proves eventual equality and leaves a
+finite range to check. The example does not disprove equality of the
+minima, since connected witnesses of size eight also exist.
+
+\paragraph{Second trial, reattaching a maximum.}
+The Wave 14 ten-point pair has interiors
+\[
+ P=(208,96,64,128,128,0,0,0),\qquad
+ Q=(208,160,64,64,128,0,0,0).
+\]
+Both have no global extremum. Their maximal elements \(5,6,7\) have
+indegrees \(1,3,3\). Deleting the uniquely selected point \(5\) yields
+isomorphic cards, with labels \(1,3\) exchanged. In the labels of
+\(P-5\), the two possible attachment ideals are \(\{1\}\) and \(\{3\}\).
+The two points both have indegree zero and outdegree one. The unique
+successor of \(1\) is \(6\), whose strict past is an antichain. The
+unique successor of \(3\) is \(7\), whose strict past contains \(0<4\).
+No automorphism exchanges the ideals.
+
+The valid part of the trial is a numerical recovery formula. Suppose
+a deleted maximum of indegree \(r\) is known. For each degree pair
+\((a,b)\) in its card, in the coordinate order (indegree, outdegree),
+let \(g_{ab}\) count card points and \(u_{ab}\) count those in the
+attachment ideal. If \(f\) is the original joint table, then
+\[
+ f_{ab}-\mathbf{1}_{(a,b)=(r,0)}
+       =g_{ab}-u_{ab}+u_{a,b-1},
+ \qquad u_{a,-1}=0 .
+\]
+Hence the class counts of the ideal are fixed by increasing \(b\).
+If the card automorphism group acts transitively on the ideals with
+these counts, the corresponding attachments are isomorphic. The two
+singleton ideals above violate this transitivity, despite equal full
+five-invariant data after bounding and equal decks through four.
+
+The example is not a pair of ordinary reconstruction mates. Their
+five-, six- and seven-decks have positive multiplicity differences
+summing to \(8,10,6\), respectively. Matching one deletion only matches
+the two orders after that point is removed. Matching further deletions
+\emph{in that common card} gives no matching of the full decks of two
+different reattachments. Minimality therefore cannot be invoked on
+the proposed smaller pair without a new argument using all the other
+cards.
+
+\paragraph{Reproduction.}
+Run \texttt{python -B SecondTrial.py} in this directory. The script
+uses exact integer and rational arithmetic, verifies the two examples,
+tests every polynomial basis vector in two small interpolation cases,
+and checks the constant estimates. It independently generates orders
+through size eight by extending every smaller order by a maximal point
+above each ideal, then retaining one representative per exact directed
+isomorphism type. Every nonempty finite order admits such a deletion.
+Among the 318 six-point types it finds three nondual collision pairs
+through size three, one with a disconnected member. Among the 16,999
+eight-point types it finds 48 nondual collision pairs through size four,
+all connected. The lists of whole-order types are deduplicated, while
+every occurrence of a card contributes to its multiplicity.
+
+\end{document}
+

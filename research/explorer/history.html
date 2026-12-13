@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One history · Systems Theology</title>
+<link rel="stylesheet" href="./history.css">
+<script src="./history.js" defer></script>
+</head>
+<body>
+<header><div class="wrap mast">
+  <a href="./library.html" class="brand"><svg width="32" height="32" viewBox="0 0 44 44" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true"><circle cx="22" cy="22" r="19"/><path d="m22 4 15 18-15 18L7 22Z M22 4v36 M7 22h30"/><circle cx="22" cy="22" r="4.5" fill="currentColor"/></svg>Systems Theology</a>
+  <nav><a href="./library.html">Library</a><a href="../docs/research/theology/divinity.md">Divinity</a><a href="../docs/research/history/README.md">Methods</a><a href="#register">Gaps</a><a href="../build/research/history.csv" download>CSV ↓</a></nav>
+</div></header>
+<main class="wrap">
+  <section class="intro"><div><div class="kicker">Research division &nbsp; / &nbsp; Historical atlas</div>
+  <h1>One history, many witnesses</h1>
+  <p>Follow a physical trace, a reported event or an unresolved question from the early universe to today.</p></div>
+  <div class="metrics" id="metrics" aria-live="polite">Loading the register…</div></section>
+  <section class="axis" aria-label="Timeline">
+    <div class="ticker"><span>Explore by period</span><span>Reading order · intervals vary · narratives can overlap</span></div>
+    <div id="eras"></div>
+    <div class="legend" id="legend"></div>
+  </section>
+  <section class="tools" aria-label="Filters">
+    <input type="search" id="find" aria-label="Search events or passages" placeholder="Search a case, verse or question">
+    <select id="era" aria-label="Period"><option value="">All periods</option></select>
+    <select id="kind" aria-label="Record type"><option value="">All record types</option></select>
+    <select id="book" aria-label="Book"><option value="">All books</option></select>
+    <select id="scope" aria-label="Research gap"><option value="">All coverage</option><option value="overlap">No passage match</option><option value="partial">Partial overlap only</option><option value="full">Full passage match</option><option value="dossier">Matched text, no dossier</option><option value="result">Source, no conclusion</option><option value="linked">Linked to a conclusion</option><option value="cross">Comparison available</option><option value="conflict">Grammar conflict</option><option value="edition">Edition gap</option><option value="sections">Section tests only</option></select>
+    <button id="reset">Clear</button>
+  </section>
+  <div class="bodygrid">
+    <div id="browse"><div class="listhead"><strong id="count" aria-live="polite"></strong><button id="save">Export selection ↓</button></div>
+      <div id="rows" role="navigation" aria-label="Cases in reading order"></div>
+    </div>
+    <article id="case" tabindex="-1" aria-label="Current case"></article>
+  </div>
+  <details class="gaps" id="register"><summary>Inspect gaps across the whole collection</summary>
+    <p id="summary"></p>
+    <h3>Coverage by book</h3>
+    <p>Choose a book to see its cases and records. A full match means one registry source spans every cited interval. Partial matches can still omit key verses. Counts refer to passages, including repeated citations.</p>
+    <div class="tablebox"><table><thead><tr><th>Book</th><th>Cases</th><th>Citations</th><th>Full</th><th>Partial</th><th>Missing</th><th>Records reached</th></tr></thead><tbody id="bookrows"></tbody></table></div>
+    <div class="pair"><div><h3>Unmatched references in the map</h3><div id="unlinked"></div></div>
+    <div><h3>Scripture records outside the map</h3><div id="outside"></div></div></div>
+  </details>
+  <footer>Ranges indicate textual overlap. Each claim still needs its own argument. &nbsp; <a href="../docs/research/history/mysteries.md">Cross-cultural investigations ↗</a> &nbsp; <a href="../build/research/history.json" download>Full data ↓</a></footer>
+</main>
+</body></html>

@@ -1,0 +1,422 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.015",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.015",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "131a3ab7de40378a5d9f87d563343db39fb58b356cd96f7dec1d7817a26468d9"
+    },
+    "text": "περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατὴρ μόνος",
+    "status": "extant",
+    "editionRef": "PHIL.CG.015 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.015",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "b0b8403e92e5fafb604b23ad0754ca27a6db27c5be3cfbcac67e7893d10a49e3"
+    },
+    "text": "Unlike Mark 13:32 (where οὐδὲ ὁ υἱός is virtually uncontested), Matthew 24:36 displays a celebrated textual variant: Sinaiticus (א*, corrected out by א^2), Vaticanus (B), Codex Bezae (D), Θ, f^13, and Old Latin witnesses retain οὐδὲ ὁ υἱός, whereas the Byzantine majority (including W, L, and later correctors) omits the clause. Both NA28 and Metzger's Textual Commentary judge inclusion original as the harder reading (lectio difficilior) liable to orthodox doctrinal smoothing (explicitly noted by Jerome, Comm. Matt. 24:36, and Ambrose, De Fide 5.16.193). Notably, even if οὐδὲ ὁ υἱός were omitted, the uncontested qualifier εἰ μὴ ὁ πατὴρ μόνος ('except the Father alone') still isolates the Father.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.015 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MAT 24:36",
+     "startToken": "40024036002",
+     "endToken": "40024036002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.SYN.MATT.24.36, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.015",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "5ffdfe37ace4ae482438eb017615b388d2b11611ad09614edbf1d926967fa260"
+    },
+    "text": "περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατὴρ μόνος\nLinguistically Constrained\nReal incarnate epistemic limitation qualified by a two-natures distinction\nThe plain Greek syntax predicates genuine non-knowledge (οἶδεν) of ὁ υἱός (εἰ μὴ ὁ πατὴρ μόνος) without stating a two-natures partition in the clause itself; qualifying the predication by nature respects the lectio difficilior text while adding an interpretive distinction beyond the local sentence.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.015 verdict 1, R.SYN.MATT.24.36.KENOSIS, SRC.NT.SYN.MATT.24.36"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.015",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "638e84b3a6049d22df814e6fb89d7375618b2975cbc15ea3bec9fb2f58a75c29"
+    },
+    "text": "περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατὴρ μόνος\nLinguistically Admissible\nKnowledge reserved to the Father alone directly reflects commissioned-agent dependence\nDirectly grounded in οὐδὲ ὁ υἱός and the emphatic exclusive adjective μόνος attached to ὁ πατήρ, matching the surface syntax of the clause without additional qualification.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.015 verdict 2, R.SYN.MATT.24.36.AGENT, SRC.NT.SYN.MATT.24.36"
+   }
+  ],
+  "tags": [
+   {
+    "id": "Q1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. The plain Greek syntax predicates genuine non-knowledge (οἶδεν) of ὁ υἱός (εἰ μὴ ὁ πατὴρ μόνος) without stating a two-natures partition in the clause itself; qualifying the predication by nature respects the lectio difficilior text while adding an interpretive distinction beyond the local sentence.",
+    "citation": "PHIL.CG.015 verdict 1, R.SYN.MATT.24.36.KENOSIS, SRC.NT.SYN.MATT.24.36",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατὴρ μόνος",
+      "senseId": "R.SYN.MATT.24.36.KENOSIS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The plain Greek syntax predicates genuine non-knowledge (οἶδεν) of ὁ υἱός (εἰ μὴ ὁ πατὴρ μόνος) without stating a two-natures partition in the clause itself; qualifying the predication by nature respects the lectio difficilior text while adding an interpretive distinction beyond the local sentence.",
+    "citation": "PHIL.CG.015 verdict 1, R.SYN.MATT.24.36.KENOSIS, SRC.NT.SYN.MATT.24.36",
+    "requires": [
+     "Q1"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατὴρ μόνος",
+      "senseId": "R.SYN.MATT.24.36.AGENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in οὐδὲ ὁ υἱός and the emphatic exclusive adjective μόνος attached to ὁ πατήρ, matching the surface syntax of the clause without additional qualification.",
+    "citation": "PHIL.CG.015 verdict 2, R.SYN.MATT.24.36.AGENT, SRC.NT.SYN.MATT.24.36",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατὴρ μόνος"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Unlike Mark 13:32 (where οὐδὲ ὁ υἱός is virtually uncontested), Matthew 24:36 displays a celebrated textual variant: Sinaiticus (א*, corrected out by א^2), Vaticanus (B), Codex Bezae (D), Θ, f^13, and Old Latin witnesses retain οὐδὲ ὁ υἱός, whereas the Byzantine majority (including W, L, and later correctors) omits the clause. Both NA28 and Metzger's Textual Commentary judge inclusion original as the harder reading (lectio difficilior) liable to orthodox doctrinal smoothing (explicitly noted by Jerome, Comm. Matt. 24:36, and Ambrose, De Fide 5.16.193). Notably, even if οὐδὲ ὁ υἱός were omitted, the uncontested qualifier εἰ μὴ ὁ πατὴρ μόνος ('except the Father alone') still isolates the Father."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Constrained. Real incarnate epistemic limitation qualified by a two-natures distinction",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατὴρ μόνος\nLinguistically Constrained\nReal incarnate epistemic limitation qualified by a two-natures distinction\nThe plain Greek syntax predicates genuine non-knowledge (οἶδεν) of ὁ υἱός (εἰ μὴ ὁ πατὴρ μόνος) without stating a two-natures partition in the clause itself; qualifying the predication by nature respects the lectio difficilior text while adding an interpretive distinction beyond the local sentence."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test subject to the recorded constraint. Real incarnate epistemic limitation qualified by a two-natures distinction",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατὴρ μόνος\nLinguistically Constrained\nReal incarnate epistemic limitation qualified by a two-natures distinction\nThe plain Greek syntax predicates genuine non-knowledge (οἶδεν) of ὁ υἱός (εἰ μὴ ὁ πατὴρ μόνος) without stating a two-natures partition in the clause itself; qualifying the predication by nature respects the lectio difficilior text while adding an interpretive distinction beyond the local sentence."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατὴρ μόνος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Knowledge reserved to the Father alone directly reflects commissioned-agent dependence",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατὴρ μόνος\nLinguistically Admissible\nKnowledge reserved to the Father alone directly reflects commissioned-agent dependence\nDirectly grounded in οὐδὲ ὁ υἱός and the emphatic exclusive adjective μόνος attached to ὁ πατήρ, matching the surface syntax of the clause without additional qualification."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Knowledge reserved to the Father alone directly reflects commissioned-agent dependence",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατὴρ μόνος\nLinguistically Admissible\nKnowledge reserved to the Father alone directly reflects commissioned-agent dependence\nDirectly grounded in οὐδὲ ὁ υἱός and the emphatic exclusive adjective μόνος attached to ὁ πατήρ, matching the surface syntax of the clause without additional qualification."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατὴρ μόνος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.015",
+    "hingeOrDomain": "Hinge 3, epistemic limitation of the Son and synoptic textual criticism",
+    "title": "The Father alone knows the day and hour (oude ho huios) in Matthew 24:36",
+    "sourceIds": [
+     "SRC.NT.SYN.MATT.24.36"
+    ],
+    "language": "Greek",
+    "originalPhrase": "περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατὴρ μόνος",
+    "transliteration": "peri de tēs hēmeras ekeinēs kai hōras oudeis oiden, oude hoi angeloi tōn ouranōn oude ho huios, ei mē ho patēr monos",
+    "morphologicalAndSyntacticAnalysis": "Matthew 24:36 parallels Mark 13:32 with the added adjective μόνος ('alone') qualifying ὁ πατήρ: the single perfect-with-present-sense predicate οἶδεν governs οὐδείς, the angels of heaven, and (in the earliest Alexandrian and Western text) οὐδὲ ὁ υἱός ('nor the Son'), reserving knowledge of the day and hour to the Father alone (εἰ μὴ ὁ πατὴρ μόνος). As in Mark 13:32, the syntax denotes genuine non-knowledge rather than mere refusal to disclose, requiring a Creator model to invoke incarnational kenotic/two-natures qualification while supplying direct epistemic-asymmetry evidence for a commissioned-agent model.",
+    "secondTempleAndManuscriptEvidence": "Unlike Mark 13:32 (where οὐδὲ ὁ υἱός is virtually uncontested), Matthew 24:36 displays a celebrated textual variant: Sinaiticus (א*, corrected out by א^2), Vaticanus (B), Codex Bezae (D), Θ, f^13, and Old Latin witnesses retain οὐδὲ ὁ υἱός, whereas the Byzantine majority (including W, L, and later correctors) omits the clause. Both NA28 and Metzger's Textual Commentary judge inclusion original as the harder reading (lectio difficilior) liable to orthodox doctrinal smoothing (explicitly noted by Jerome, Comm. Matt. 24:36, and Ambrose, De Fide 5.16.193). Notably, even if οὐδὲ ὁ υἱός were omitted, the uncontested qualifier εἰ μὴ ὁ πατὴρ μόνος ('except the Father alone') still isolates the Father.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SYN.MATT.24.36.KENOSIS",
+      "readingLabel": "Real incarnate epistemic limitation qualified by a two-natures distinction",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "The plain Greek syntax predicates genuine non-knowledge (οἶδεν) of ὁ υἱός (εἰ μὴ ὁ πατὴρ μόνος) without stating a two-natures partition in the clause itself; qualifying the predication by nature respects the lectio difficilior text while adding an interpretive distinction beyond the local sentence."
+     },
+     {
+      "readingId": "R.SYN.MATT.24.36.AGENT",
+      "readingLabel": "Knowledge reserved to the Father alone directly reflects commissioned-agent dependence",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in οὐδὲ ὁ υἱός and the emphatic exclusive adjective μόνος attached to ὁ πατήρ, matching the surface syntax of the clause without additional qualification."
+     }
+    ],
+    "frictionResolutionSummary": "Matthew 24:36 reinforces Mark 13:32 with emphatic μόνος and an instructive manuscript history where scribes softened the harder reading. At Stage 1, the direct agent-dependence reading is linguistically admissible while the two-natures kenotic qualification remains open as linguistically constrained for Stage 2 comparison.",
+    "formalWitnessTheorem": "DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Frame.qualified_predications",
+    "witnessModuleName": "DDF.Theology.IncarnationTwoNaturesLogicalConsistency",
+    "witnessTypeSignature": "∀ {Person : Type u_1} {Nature : Type u_2} (m : DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Frame Person Nature) {p : Person}, m.Realizes p → And (And (m.HasVia p m.divine DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Omniscient) (m.HasVia p m.human fun x ↦ Not (DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Omniscient x))) (And (And (m.HasVia p m.divine DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Immortal) (m.HasVia p m.human fun x ↦ Not (DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Immortal x))) (And (m.HasVia p m.human DDF.Theology.IncarnationTwoNaturesLogicalConsistency.FiniteGrowth) (And (m.HasVia p m.human DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Mortal) (m.HasVia p m.human DDF.Theology.IncarnationTwoNaturesLogicalConsistency.EmbodiedSuffering))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.SYN.MATT.24.36",
+     "kind": "Scripture",
+     "title": "Matthew 24:36 (Knowledge of the day and hour)",
+     "sourceDigest": "0de8ddc3f06b6337408fb5378dcb8540779dc4ce84df8be1a0379ad94fcf31e9",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Vaticanus (03) / Sinaiticus (01, first hand)",
+       "variantNote": "The printed text and these witnesses include the Son in the series of those lacking knowledge of the time. Many other Greek copies omit the Son clause in Matthew.",
+       "stability": "The Matthean reading must be specified before drawing a Christological inference."
+      }
+     ],
+     "blocks": "grc/01-matthew.tlr|MAT 24:36",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SYN.MATT.24.36.KENOSIS",
+     "sourceId": "SRC.NT.SYN.MATT.24.36",
+     "label": "Kenotic limitation in the incarnate mission",
+     "originalBasis": "The Son shares ignorance of a specified time while the Father alone knows it. A self-revelation reading treats this as a real limitation accepted in the incarnate mission.",
+     "formalParameterTag": "hinge3.selfRevelation.kenoticLimitation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SYN.MATT.24.36.AGENT",
+     "sourceId": "SRC.NT.SYN.MATT.24.36",
+     "label": "Knowledge reserved to the one who commissions",
+     "originalBasis": "The exception singles out the Father even after naming the Son. A commissioned-agent reading takes that exception as evidence of the envoy's dependence on the sender.",
+     "formalParameterTag": "hinge3.commissionedAgent.reservedKnowledge",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "da82083857879b20a724a770111c67ad219da96defaf514f3dc5a02b4f55d26c"
+  },
+  {
+   "id": "Review1",
+   "description": "Test subject to the recorded constraint. Real incarnate epistemic limitation qualified by a two-natures distinction",
+   "selected": [
+    "Q1",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "da82083857879b20a724a770111c67ad219da96defaf514f3dc5a02b4f55d26c"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Knowledge reserved to the Father alone directly reflects commissioned-agent dependence",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "da82083857879b20a724a770111c67ad219da96defaf514f3dc5a02b4f55d26c"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "Q1",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "da82083857879b20a724a770111c67ad219da96defaf514f3dc5a02b4f55d26c"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "Q1",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "da82083857879b20a724a770111c67ad219da96defaf514f3dc5a02b4f55d26c"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "da82083857879b20a724a770111c67ad219da96defaf514f3dc5a02b4f55d26c"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "Q1",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "da82083857879b20a724a770111c67ad219da96defaf514f3dc5a02b4f55d26c"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "Q1",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "da82083857879b20a724a770111c67ad219da96defaf514f3dc5a02b4f55d26c"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "Q1",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "da82083857879b20a724a770111c67ad219da96defaf514f3dc5a02b4f55d26c"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "Q1",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "da82083857879b20a724a770111c67ad219da96defaf514f3dc5a02b4f55d26c"
+  }
+ ]
+}

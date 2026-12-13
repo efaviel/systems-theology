@@ -1,0 +1,942 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.013",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.013",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "9ce595690f86d2d345af5ac24eed518a1db580ec291a93b3e63fb9659712fe12"
+    },
+    "text": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.013 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.013",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "e9d0fdb468a22ecf82126a28f56eefff9b03893492db6184c6d2d20f3eb96ebe"
+    },
+    "text": "At Eph 5:22, the two earliest Alexandrian witnesses P46 (c. 200 CE) and Codex Vaticanus (B, 03) completely omit any verb, corroborated by Clement of Alexandria (Strom. 4.8.64), Origen (via Jerome), and Jerome (Comm. Eph., expressly stating Greek codices lack the verb). Later manuscripts smooth the abrupt ellipsis (especially useful for lectionaries beginning at v. 22): Codex Sinaiticus (א, 01) and Codex Alexandrinus (A, 02) supply third-person imperative ὑποτασσέσθωσαν ('let them submit'), while Codex Claromontanus (D, 06) and Byzantine witnesses supply second-person ὑποτάσσεσθε. (The bound P46 and Sinaiticus/Vaticanus records sample Phil 2 and Mark 16; these readings come from those codices at Ephesians 5 and Galatians 3.) At Gal 3:28, P46, א, A, Bᶜ, C, and NA28 attest masculine εἷς over neuter ἕν (B*, D*, 1739). Against Aristotelian household manuals (Politics 1.1253b-1260b) addressing solely the paterfamilias, Ephesians directly addresses wives, children, and enslaved persons as moral subjects and bans threats.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.013 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "GAL 3:28",
+     "startToken": "48003028001",
+     "endToken": "48003028001",
+     "sourceHash": "5fd43bb9cf4d2af811090963f419007b0d091d14e5ba7df4fd9eea07731d7ef8"
+    },
+    "text": "οὐ",
+    "status": "extant",
+    "editionRef": "SRC.NT.GAL.3.28, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "EPH 5:21",
+     "startToken": "49005021001",
+     "endToken": "49005021001",
+     "sourceHash": "9baa0c569625d636c6f51848ecbb9c3fc377c2ebe8cca949bc5ad103ea4a6009"
+    },
+    "text": "ὑποτάσσω",
+    "status": "extant",
+    "editionRef": "SRC.NT.EPH.5.21-6.9, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "PHM 1:8",
+     "startToken": "57001008001",
+     "endToken": "57001008001",
+     "sourceHash": "3b5c3e180d0dddc73dd119957e67661bf17114781e80dde72ccbd73a6b29e506"
+    },
+    "text": "διό",
+    "status": "extant",
+    "editionRef": "SRC.NT.PAUL.PHLM.8-21, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.P46",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "d762255f585b5b37d0899665501335fa6101bb03c9f200e7a2e52f8d38017a3a"
+    },
+    "text": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.P46 registered title"
+   },
+   {
+    "id": "S4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S4",
+     "endToken": "S4",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.013",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "b8b29c843d75d5a48fff7419a62c952f540dc317528fd9468b800be8f0ba19ee"
+    },
+    "text": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Ruled Out\nEphesians 5:22 contains an independent imperative verb in the earliest manuscripts (P46, B) detached from v. 21\nBoth P46 and B (followed by NA28, Clement, and Jerome) omit any verb in 5:22, binding the clause syntactically to mutual ὑποτασσόμενοι ἀλλήλοις in 5:21; explicit imperatives in א, A, and D are secondary scribal smoothings.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.013 verdict 1, R.PHIL.ECE013.R1, SRC.NT.EPH.5.21-6.9"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.013",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "082abecb4dc303c4a116fe4fcace45cd8f260a986e0a01596dff84081101421e"
+    },
+    "text": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Ruled Out\nEphesians 5:21-6:9 authorizes husbands, fathers, or masters to use threats or coercive control to enforce submission\nHusbands are commanded Christ-like self-giving (5:25), fathers are barred from provoking children (μὴ παροργίζετε, 6:4), and masters are explicitly ordered to abandon threats (ἀνιέντες τὴν ἀπειλήν, 6:9) under an impartial Lord.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.013 verdict 2, R.PHIL.ECE013.R2, SRC.NT.EPH.5.21-6.9"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.013",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "474901452e42ade826f1c497fd24339e352df8ef1748862e9166fdd30a870b88"
+    },
+    "text": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Admissible\nGalatians 3:28 abolishes ethnic, class, and sex-based status hierarchies in Christ\nDirectly grounded in triple οὐκ ἔνι, the Gen 1:27 echo ἄρσεν καὶ θῆλυ, and masculine corporate unity πάντες ... εἷς ἐστε ἐν Χριστῷ Ἰησοῦ.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.013 verdict 3, R.ER.GAL3.EQUAL_COVENANT_STANDING, SRC.NT.GAL.3.28"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.013",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "e48585d05fa180f77cd6d6a48e408aa0034032ef39f46b4020d7a4c2ab75fab7"
+    },
+    "text": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Admissible\nEqual baptismal heirship before God coexists with differentiated household or ecclesial roles\nSustained by the immediate baptismal and Abrahamic-heirship frame (3:26-29), which establishes equal covenant standing without specifying every functional distinction.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.013 verdict 4, R.ER.GAL3.SOTERIOLOGICAL_ROLE_DISTINCTION, SRC.NT.GAL.3.28"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.013",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "af911595f148b0bed76afcc7a5ef8fc3a79f60ce51864511eb29329d5df64a3c"
+    },
+    "text": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Admissible\nMutual reverence subverts ancient patriarchal domination and renounces coercive threats\nDirectly grounded in P46/B's verbless dependence of 5:22 on ὑποτασσόμενοι ἀλλήλοις, cruciform love (5:25), non-provocation (6:4), and renouncing threats (6:9).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.013 verdict 5, R.ER.EPH5.RECIPROCAL_SUBVERSION, SRC.NT.EPH.5.21-6.9"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.013",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "5c626020d1b8d28aabffc372132d8901860c7fd642177a32127c894969b599bd"
+    },
+    "text": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Admissible\nOrdered asymmetric household pairings strictly bounded by sacrificial love and heavenly accountability\nSupported by directional household pairings and the headship analogy in 5:23-24 while strictly barring harshness, intimidation, or partiality.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.013 verdict 6, R.ER.EPH5.ORDERED_ASYMMETRY, SRC.NT.EPH.5.21-6.9"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Both P46 and B (followed by NA28, Clement, and Jerome) omit any verb in 5:22, binding the clause syntactically to mutual ὑποτασσόμενοι ἀλλήλοις in 5:21; explicit imperatives in א, A, and D are secondary scribal smoothings.",
+    "citation": "PHIL.ECE.013 verdict 1, R.PHIL.ECE013.R1, SRC.NT.EPH.5.21-6.9",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Husbands are commanded Christ-like self-giving (5:25), fathers are barred from provoking children (μὴ παροργίζετε, 6:4), and masters are explicitly ordered to abandon threats (ἀνιέντες τὴν ἀπειλήν, 6:9) under an impartial Lord.",
+    "citation": "PHIL.ECE.013 verdict 2, R.PHIL.ECE013.R2, SRC.NT.EPH.5.21-6.9",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν",
+      "senseId": "R.ER.GAL3.EQUAL_COVENANT_STANDING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in triple οὐκ ἔνι, the Gen 1:27 echo ἄρσεν καὶ θῆλυ, and masculine corporate unity πάντες ... εἷς ἐστε ἐν Χριστῷ Ἰησοῦ.",
+    "citation": "PHIL.ECE.013 verdict 3, R.ER.GAL3.EQUAL_COVENANT_STANDING, SRC.NT.GAL.3.28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν",
+      "senseId": "R.ER.GAL3.SOTERIOLOGICAL_ROLE_DISTINCTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Sustained by the immediate baptismal and Abrahamic-heirship frame (3:26-29), which establishes equal covenant standing without specifying every functional distinction.",
+    "citation": "PHIL.ECE.013 verdict 4, R.ER.GAL3.SOTERIOLOGICAL_ROLE_DISTINCTION, SRC.NT.GAL.3.28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν",
+      "senseId": "R.ER.EPH5.RECIPROCAL_SUBVERSION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in P46/B's verbless dependence of 5:22 on ὑποτασσόμενοι ἀλλήλοις, cruciform love (5:25), non-provocation (6:4), and renouncing threats (6:9).",
+    "citation": "PHIL.ECE.013 verdict 5, R.ER.EPH5.RECIPROCAL_SUBVERSION, SRC.NT.EPH.5.21-6.9",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν",
+      "senseId": "R.ER.EPH5.ORDERED_ASYMMETRY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Supported by directional household pairings and the headship analogy in 5:23-24 while strictly barring harshness, intimidation, or partiality.",
+    "citation": "PHIL.ECE.013 verdict 6, R.ER.EPH5.ORDERED_ASYMMETRY, SRC.NT.EPH.5.21-6.9",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At Eph 5:22, the two earliest Alexandrian witnesses P46 (c. 200 CE) and Codex Vaticanus (B, 03) completely omit any verb, corroborated by Clement of Alexandria (Strom. 4.8.64), Origen (via Jerome), and Jerome (Comm. Eph., expressly stating Greek codices lack the verb). Later manuscripts smooth the abrupt ellipsis (especially useful for lectionaries beginning at v. 22): Codex Sinaiticus (א, 01) and Codex Alexandrinus (A, 02) supply third-person imperative ὑποτασσέσθωσαν ('let them submit'), while Codex Claromontanus (D, 06) and Byzantine witnesses supply second-person ὑποτάσσεσθε. (The bound P46 and Sinaiticus/Vaticanus records sample Phil 2 and Mark 16; these readings come from those codices at Ephesians 5 and Galatians 3.) At Gal 3:28, P46, א, A, Bᶜ, C, and NA28 attest masculine εἷς over neuter ἕν (B*, D*, 1739). Against Aristotelian household manuals (Politics 1.1253b-1260b) addressing solely the paterfamilias, Ephesians directly addresses wives, children, and enslaved persons as moral subjects and bans threats."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "οὐ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "ὑποτάσσω"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "διό"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)"
+      ]
+     },
+     {
+      "site": "S4",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Ephesians 5:22 contains an independent imperative verb in the earliest manuscripts (P46, B) detached from v. 21",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Ruled Out\nEphesians 5:22 contains an independent imperative verb in the earliest manuscripts (P46, B) detached from v. 21\nBoth P46 and B (followed by NA28, Clement, and Jerome) omit any verb in 5:22, binding the clause syntactically to mutual ὑποτασσόμενοι ἀλλήλοις in 5:21; explicit imperatives in א, A, and D are secondary scribal smoothings."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Ephesians 5:22 contains an independent imperative verb in the earliest manuscripts (P46, B) detached from v. 21",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Ruled Out\nEphesians 5:22 contains an independent imperative verb in the earliest manuscripts (P46, B) detached from v. 21\nBoth P46 and B (followed by NA28, Clement, and Jerome) omit any verb in 5:22, binding the clause syntactically to mutual ὑποτασσόμενοι ἀλλήλοις in 5:21; explicit imperatives in א, A, and D are secondary scribal smoothings."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. Ephesians 5:21-6:9 authorizes husbands, fathers, or masters to use threats or coercive control to enforce submission",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Ruled Out\nEphesians 5:21-6:9 authorizes husbands, fathers, or masters to use threats or coercive control to enforce submission\nHusbands are commanded Christ-like self-giving (5:25), fathers are barred from provoking children (μὴ παροργίζετε, 6:4), and masters are explicitly ordered to abandon threats (ἀνιέντες τὴν ἀπειλήν, 6:9) under an impartial Lord."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of Ephesians 5:21-6:9 authorizes husbands, fathers, or masters to use threats or coercive control to enforce submission",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Ruled Out\nEphesians 5:21-6:9 authorizes husbands, fathers, or masters to use threats or coercive control to enforce submission\nHusbands are commanded Christ-like self-giving (5:25), fathers are barred from provoking children (μὴ παροργίζετε, 6:4), and masters are explicitly ordered to abandon threats (ἀνιέντες τὴν ἀπειλήν, 6:9) under an impartial Lord."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Galatians 3:28 abolishes ethnic, class, and sex-based status hierarchies in Christ",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Admissible\nGalatians 3:28 abolishes ethnic, class, and sex-based status hierarchies in Christ\nDirectly grounded in triple οὐκ ἔνι, the Gen 1:27 echo ἄρσεν καὶ θῆλυ, and masculine corporate unity πάντες ... εἷς ἐστε ἐν Χριστῷ Ἰησοῦ."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Galatians 3:28 abolishes ethnic, class, and sex-based status hierarchies in Christ",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Admissible\nGalatians 3:28 abolishes ethnic, class, and sex-based status hierarchies in Christ\nDirectly grounded in triple οὐκ ἔνι, the Gen 1:27 echo ἄρσεν καὶ θῆλυ, and masculine corporate unity πάντες ... εἷς ἐστε ἐν Χριστῷ Ἰησοῦ."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Equal baptismal heirship before God coexists with differentiated household or ecclesial roles",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Admissible\nEqual baptismal heirship before God coexists with differentiated household or ecclesial roles\nSustained by the immediate baptismal and Abrahamic-heirship frame (3:26-29), which establishes equal covenant standing without specifying every functional distinction."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Equal baptismal heirship before God coexists with differentiated household or ecclesial roles",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Admissible\nEqual baptismal heirship before God coexists with differentiated household or ecclesial roles\nSustained by the immediate baptismal and Abrahamic-heirship frame (3:26-29), which establishes equal covenant standing without specifying every functional distinction."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Mutual reverence subverts ancient patriarchal domination and renounces coercive threats",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Admissible\nMutual reverence subverts ancient patriarchal domination and renounces coercive threats\nDirectly grounded in P46/B's verbless dependence of 5:22 on ὑποτασσόμενοι ἀλλήλοις, cruciform love (5:25), non-provocation (6:4), and renouncing threats (6:9)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Mutual reverence subverts ancient patriarchal domination and renounces coercive threats",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Admissible\nMutual reverence subverts ancient patriarchal domination and renounces coercive threats\nDirectly grounded in P46/B's verbless dependence of 5:22 on ὑποτασσόμενοι ἀλλήλοις, cruciform love (5:25), non-provocation (6:4), and renouncing threats (6:9)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. Ordered asymmetric household pairings strictly bounded by sacrificial love and heavenly accountability",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Admissible\nOrdered asymmetric household pairings strictly bounded by sacrificial love and heavenly accountability\nSupported by directional household pairings and the headship analogy in 5:23-24 while strictly barring harshness, intimidation, or partiality."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. Ordered asymmetric household pairings strictly bounded by sacrificial love and heavenly accountability",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν\nLinguistically Admissible\nOrdered asymmetric household pairings strictly bounded by sacrificial love and heavenly accountability\nSupported by directional household pairings and the headship analogy in 5:23-24 while strictly barring harshness, intimidation, or partiality."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.013",
+    "hingeOrDomain": "Baptismal equal standing, verbless Ephesians 5:22, and anti-coercive household ethics",
+    "title": "Mutual submission governing verbless Ephesians 5:22 (P46, B) and Galatians 3:28 (ouk eni arsen kai thely)",
+    "sourceIds": [
+     "SRC.NT.GAL.3.28",
+     "SRC.NT.EPH.5.21-6.9",
+     "SRC.NT.PAUL.PHLM.8-21",
+     "SRC.HIS.P46",
+     "SRC.HIS.SINAITICUS.VATICANUS"
+    ],
+    "language": "Greek",
+    "originalPhrase": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ / ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ ... ἀνιέντες τὴν ἀπειλήν",
+    "transliteration": "ouk eni Ioudaios oude Hellēn, ouk eni doulos oude eleutheros, ouk eni arsen kai thēly; pantes gar hymeis heis este en Christōi Iēsou / hypotassomenoi allēlois en phobōi Christou, hai gynaikes tois idiois andrasin hōs tōi kyriōi ... anientes tēn apeilēn",
+    "morphologicalAndSyntacticAnalysis": "In Gal 3:28 the contracted existential verb οὐκ ἔνι ('there is not / there holds no status privilege') negates three pairs in baptismal union, concluding with masculine singular εἷς ('one corporate person', πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ). Notably, Paul changes the conjunction in the third pair from οὐδέ ('neither ... nor') to καί (ἄρσεν καὶ θῆλυ, 'male and female'), quoting LXX Gen 1:27 verbatim to establish equal Abrahamic heirship (3:29) across sex, ethnicity, and legal class without erasing embodied creation. In Eph 5:21 the present middle/passive participle ὑποτασσόμενοι with reciprocal pronoun ἀλλήλοις ('submitting to one another in reverence for Christ', completing the Spirit-filling chain from 5:18) heads the household code. In the earliest Greek text of Eph 5:22 (P46, B, NA28), verse 22 has NO verb at all: αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ borrows its entire verbal force from v. 21's mutual participle ὑποτασσόμενοι. Across 5:25-6:9 every dominant Greco-Roman paterfamilias prerogative is sharply bounded: husbands are commanded cruciform self-giving (ἑαυτὸν παρέδωκεν ὑπὲρ αὐτῆς, never told to coerce wives), fathers are forbidden provocation (μὴ παροργίζετε τὰ τέκνα ὑμῶν, 6:4), and masters are commanded reciprocal care and explicit renunciation of intimidation (ἀνιέντες τὴν ἀπειλήν, 'giving up threats') before an impartial heavenly Lord (προσωπολημψία οὐκ ἔστιν παρ᾽ αὐτῷ, 6:9; cf. Phlm 14-16).",
+    "secondTempleAndManuscriptEvidence": "At Eph 5:22, the two earliest Alexandrian witnesses P46 (c. 200 CE) and Codex Vaticanus (B, 03) completely omit any verb, corroborated by Clement of Alexandria (Strom. 4.8.64), Origen (via Jerome), and Jerome (Comm. Eph., expressly stating Greek codices lack the verb). Later manuscripts smooth the abrupt ellipsis (especially useful for lectionaries beginning at v. 22): Codex Sinaiticus (א, 01) and Codex Alexandrinus (A, 02) supply third-person imperative ὑποτασσέσθωσαν ('let them submit'), while Codex Claromontanus (D, 06) and Byzantine witnesses supply second-person ὑποτάσσεσθε. (The bound P46 and Sinaiticus/Vaticanus records sample Phil 2 and Mark 16; these readings come from those codices at Ephesians 5 and Galatians 3.) At Gal 3:28, P46, א, A, Bᶜ, C, and NA28 attest masculine εἷς over neuter ἕν (B*, D*, 1739). Against Aristotelian household manuals (Politics 1.1253b-1260b) addressing solely the paterfamilias, Ephesians directly addresses wives, children, and enslaved persons as moral subjects and bans threats.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.ECE013.R1",
+      "readingLabel": "Ephesians 5:22 contains an independent imperative verb in the earliest manuscripts (P46, B) detached from v. 21",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Both P46 and B (followed by NA28, Clement, and Jerome) omit any verb in 5:22, binding the clause syntactically to mutual ὑποτασσόμενοι ἀλλήλοις in 5:21; explicit imperatives in א, A, and D are secondary scribal smoothings."
+     },
+     {
+      "readingId": "R.PHIL.ECE013.R2",
+      "readingLabel": "Ephesians 5:21-6:9 authorizes husbands, fathers, or masters to use threats or coercive control to enforce submission",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Husbands are commanded Christ-like self-giving (5:25), fathers are barred from provoking children (μὴ παροργίζετε, 6:4), and masters are explicitly ordered to abandon threats (ἀνιέντες τὴν ἀπειλήν, 6:9) under an impartial Lord."
+     },
+     {
+      "readingId": "R.ER.GAL3.EQUAL_COVENANT_STANDING",
+      "readingLabel": "Galatians 3:28 abolishes ethnic, class, and sex-based status hierarchies in Christ",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in triple οὐκ ἔνι, the Gen 1:27 echo ἄρσεν καὶ θῆλυ, and masculine corporate unity πάντες ... εἷς ἐστε ἐν Χριστῷ Ἰησοῦ."
+     },
+     {
+      "readingId": "R.ER.GAL3.SOTERIOLOGICAL_ROLE_DISTINCTION",
+      "readingLabel": "Equal baptismal heirship before God coexists with differentiated household or ecclesial roles",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Sustained by the immediate baptismal and Abrahamic-heirship frame (3:26-29), which establishes equal covenant standing without specifying every functional distinction."
+     },
+     {
+      "readingId": "R.ER.EPH5.RECIPROCAL_SUBVERSION",
+      "readingLabel": "Mutual reverence subverts ancient patriarchal domination and renounces coercive threats",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in P46/B's verbless dependence of 5:22 on ὑποτασσόμενοι ἀλλήλοις, cruciform love (5:25), non-provocation (6:4), and renouncing threats (6:9)."
+     },
+     {
+      "readingId": "R.ER.EPH5.ORDERED_ASYMMETRY",
+      "readingLabel": "Ordered asymmetric household pairings strictly bounded by sacrificial love and heavenly accountability",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Supported by directional household pairings and the headship analogy in 5:23-24 while strictly barring harshness, intimidation, or partiality."
+     }
+    ],
+    "frictionResolutionSummary": "Earliest manuscript syntax (P46, B) links Eph 5:22 directly to mutual ὑποτασσόμενοι ἀλλήλοις and Eph 6:9 explicitly bans threats (ἀνιέντες τὴν ἀπειλήν), ruling out coercive domination while leaving egalitarian versus sacrificially bounded asymmetric household roles open. The formal duress theorem proves that coercion (threat, reprisal, or exploited control) affecting even one party voids any binding agreement regardless of outward assent.",
+    "formalWitnessTheorem": "DDF.LawAndEthics.ContractConsentCoercionAndDuress.duress_voids_agreement",
+    "witnessModuleName": "DDF.LawAndEthics.ContractConsentCoercionAndDuress",
+    "witnessTypeSignature": "∀ {Fact : Type u_1} {Exit : Type u_2} {Resource : Type u_3} {Party : Type u_4} {parties : Set Party} {decisions : Party → DDF.LawAndEthics.ContractConsentCoercionAndDuress.Decision Fact Exit Resource}, (Exists fun p ↦ And (Set.instMembership.mem parties p) (DDF.LawAndEthics.ContractConsentCoercionAndDuress.Duress (decisions p))) → Not (DDF.LawAndEthics.ContractConsentCoercionAndDuress.BindingAgreement parties decisions)",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.GAL.3.28",
+     "kind": "Scripture",
+     "title": "Galatians 3:28: No Jew or Greek, Slave or Free, Male and Female in Christ",
+     "sourceDigest": "e442c243d35a75065680cfc0958b69404bce84b4a08989abfe17f680a69bef09",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02)",
+       "variantNote": "Masculine εἷς ('one [person]', P46, 01, 02, 03^c, 04, NA28) is strongly preferred over neuter ἓν (03*, 06*, 1739); notice the deliberate shift from οὐδὲ in the first two pairs to καὶ in ἄρσεν καὶ θῆλυ (Gen 1:27).",
+       "stability": "High stability; minor gender variant εἷς/ἓν"
+      }
+     ],
+     "blocks": "grc/09-galatians.tlr|GAL 3:28",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.EPH.5.21-6.9",
+     "kind": "Scripture",
+     "title": "Ephesians 5:21-6:9: Mutual Reverence, Non-Provocation of Children, and Impartial Mastery",
+     "sourceDigest": "209d8157021e697ce7cac3078beae78fbc516070d7595e1177a55c75497a2869",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02)",
+       "variantNote": "In 5:22, the verb is omitted in P46 and 03 (relying directly on v. 21's participle ὑποτασσόμενοι), whereas 01, 02, 06 supply ὑποτασσέσθωσαν or ὑποτάσσεσθε; 5:21, 5:25, 6:4, and 6:9 are highly stable across P46, 01, 02, 03.",
+       "stability": "Notable syntactic verb omission at 5:22 in P46 and 03; otherwise high stability"
+      }
+     ],
+     "blocks": "grc/10-ephesians.tlr|EPH 5:21-33,6:1-9",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.PAUL.PHLM.8-21",
+     "kind": "Scripture",
+     "title": "A voluntary good and the welcome of Onesimus",
+     "sourceDigest": "a06230e9fd863c4cec546da9885e3693d8475661da1f499937f07451242f7ced",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Quoted from 1:14, 1:16, 1:17. Verse 16 uses ὡς in the first description of status. Verse 17 makes Paul himself the point of comparison for the welcome requested.",
+       "stability": "NA28 main text"
+      },
+      {
+       "editionOrManuscript": "Alexandrinus (02)",
+       "variantNote": "At vv. 14, 16 and 17 the manuscript preserves the appeal to what is voluntary, the designation beloved brother and the comparison to Paul himself.",
+       "stability": "Agreement on the three expressions"
+      }
+     ],
+     "blocks": "grc/18-philemon.tlr|PHM 1:8-21",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.P46",
+     "kind": "Historical",
+     "title": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+     "sourceDigest": "06155c33ea9f051cbbf0f4efd1acc976a2dee486d6fbfb4429d981d82a04544b",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.ECE013.R1",
+     "sourceId": "SRC.NT.EPH.5.21-6.9",
+     "label": "Ephesians 5:22 contains an independent imperative verb in the earliest manuscripts (P46, B) detached from v. 21",
+     "originalBasis": "Both P46 and B (followed by NA28, Clement, and Jerome) omit any verb in 5:22, binding the clause syntactically to mutual ὑποτασσόμενοι ἀλλήλοις in 5:21; explicit imperatives in א, A, and D are secondary scribal smoothings.",
+     "formalParameterTag": "philology.ruled_out.ece013.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE013.R2",
+     "sourceId": "SRC.NT.EPH.5.21-6.9",
+     "label": "Ephesians 5:21-6:9 authorizes husbands, fathers, or masters to use threats or coercive control to enforce submission",
+     "originalBasis": "Husbands are commanded Christ-like self-giving (5:25), fathers are barred from provoking children (μὴ παροργίζετε, 6:4), and masters are explicitly ordered to abandon threats (ἀνιέντες τὴν ἀπειλήν, 6:9) under an impartial Lord.",
+     "formalParameterTag": "philology.ruled_out.ece013.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.GAL3.EQUAL_COVENANT_STANDING",
+     "sourceId": "SRC.NT.GAL.3.28",
+     "label": "Abolition of ethnic, class, and gender status hierarchies within the body of Christ",
+     "originalBasis": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην ... δοῦλος οὐδὲ ἐλεύθερος ... ἄρσεν καὶ θῆλυ· πάντες εἷς ἐστε ἐν Χριστῷ",
+     "formalParameterTag": "ethics.equality.full_covenantal_and_social_standing",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.GAL3.SOTERIOLOGICAL_ROLE_DISTINCTION",
+     "sourceId": "SRC.NT.GAL.3.28",
+     "label": "Equal salvific access before God compatible with differentiated household or ecclesial roles",
+     "originalBasis": "Immediate baptismal and Abraham-heirship context (Gal 3:26-29) addresses justification standing rather than erasing functional distinctions",
+     "formalParameterTag": "ethics.equality.equal_worth_with_differentiated_roles",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.EPH5.RECIPROCAL_SUBVERSION",
+     "sourceId": "SRC.NT.EPH.5.21-6.9",
+     "label": "Mutual submission in reverence for Christ transforming ancient household domination and renouncing parental provocation and masterly threats",
+     "originalBasis": "Governing participle ὑποτασσόμενοι ἀλλήλοις (5:21), self-giving love (5:25), μὴ παροργίζετε children (6:4), and ἀνιέντες τὴν ἀπειλήν under an impartial Lord (6:9)",
+     "formalParameterTag": "safeguarding.households.reciprocal_subversion_of_domination",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.EPH5.ORDERED_ASYMMETRY",
+     "sourceId": "SRC.NT.EPH.5.21-6.9",
+     "label": "Ordered asymmetric household roles strictly bounded by sacrificial love and heavenly accountability",
+     "originalBasis": "Directional household pairings retaining ordered headship while prohibiting harshness, provocation, or partiality",
+     "formalParameterTag": "safeguarding.households.ordered_asymmetry_bounded_by_love",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T01_APOSTOLIC_EARLY_CHURCH",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.P46"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Ephesians 5:22 contains an independent imperative verb in the earliest manuscripts (P46, B) detached from v. 21",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of Ephesians 5:21-6:9 authorizes husbands, fathers, or masters to use threats or coercive control to enforce submission",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Galatians 3:28 abolishes ethnic, class, and sex-based status hierarchies in Christ",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Equal baptismal heirship before God coexists with differentiated household or ecclesial roles",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Mutual reverence subverts ancient patriarchal domination and renounces coercive threats",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. Ordered asymmetric household pairings strictly bounded by sacrificial love and heavenly accountability",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c7b611b2f887587e218b47a9fc5ffad8f63ec1ae4f24fdbb713544c0e6dded42"
+  }
+ ]
+}

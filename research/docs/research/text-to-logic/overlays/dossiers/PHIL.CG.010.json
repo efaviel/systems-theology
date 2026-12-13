@@ -1,0 +1,541 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.010",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.010",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "ac6c7d4fdcf469e37ed3e5adc9ccf4207cceb6113c707d8828cf8179b322919f"
+    },
+    "text": "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας",
+    "status": "extant",
+    "editionRef": "PHIL.CG.010 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.010",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "e013af8242be453cc64a2f6c6147380927247e9c61c8187a17a85d532c08ed35"
+    },
+    "text": "Before κατὰ σάρκα, P46 reads ὁ, C reads τά, and A and B read τό. The participial construction that follows still admits different attachments. NA28 prints a comma after σάρκα. Metzger, A Textual Commentary on the Greek New Testament, at Romans 9:5, reports a point after σάρκα in A, B, C and L, from first hands or later correctors. Ancient pointing is sporadic and a point can mark a pause of varying strength. These marks are evidence about readers' phrasing. They do not transmit a uniform authorial sentence boundary.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.010 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 9:5",
+     "startToken": "45009005001",
+     "endToken": "45009005001",
+     "sourceHash": "95114679c3f3d68ab6490db15fbc4100cc4c3e5df6442bd1e586368bcb9fb461"
+    },
+    "text": "ὅς",
+    "status": "extant",
+    "editionRef": "SRC.NT.ROM.9.5, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.010",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "538cf2e5f2b4b736e4f4fd90b549b83f2e4d4b26c23581c2b22448e61b97f744"
+    },
+    "text": "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας\nLinguistically Constrained\nChrist is called God over all, blessed forever\nContinuing with the nearest nominative gives the smoothest attachment and explains the position of εὐλογητός. The predication depends on carrying that subject across the possible pause after σάρκα.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.010 verdict 1, R.ER.ROM9.CHRIST_AS_GOD, SRC.NT.ROM.9.5"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.010",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "f19a714ebb9f9864e408219d16e269895c645b0396b249e85c4c5040b05e1f05"
+    },
+    "text": "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας\nLinguistically Constrained\nAn independent blessing of God the Father after σάρκα\nAn asyndetic blessing can conclude the catalogue of Israel's privileges with a new subject. Its delayed εὐλογητός is less typical of an independent Pauline blessing, and the reader must infer the shift away from Christ.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.010 verdict 2, R.ER.ROM9.FATHER_DOXOLOGY, SRC.NT.ROM.9.5"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.010",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "11b9b4649ab4e5969f29a606fdceaf575db61e227e06440f923fd6fa05fc696f"
+    },
+    "text": "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας\nLinguistically Constrained\nChrist is over all, followed by a separate blessing of God\nA break after πάντων keeps ὁ ὤν with Christ and starts a nominal sentence at θεός. This requires a different boundary and a blessing which again places εὐλογητός after its subject.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.010 verdict 3, R.ER.ROM9.SPLIT_ACCLAMATION, SRC.NT.ROM.9.5"
+   }
+  ],
+  "tags": [
+   {
+    "id": "Q1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Continuing with the nearest nominative gives the smoothest attachment and explains the position of εὐλογητός. The predication depends on carrying that subject across the possible pause after σάρκα.",
+    "citation": "PHIL.CG.010 verdict 1, R.ER.ROM9.CHRIST_AS_GOD, SRC.NT.ROM.9.5",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας",
+      "senseId": "R.ER.ROM9.CHRIST_AS_GOD"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Continuing with the nearest nominative gives the smoothest attachment and explains the position of εὐλογητός. The predication depends on carrying that subject across the possible pause after σάρκα.",
+    "citation": "PHIL.CG.010 verdict 1, R.ER.ROM9.CHRIST_AS_GOD, SRC.NT.ROM.9.5",
+    "requires": [
+     "Q1"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. An asyndetic blessing can conclude the catalogue of Israel's privileges with a new subject. Its delayed εὐλογητός is less typical of an independent Pauline blessing, and the reader must infer the shift away from Christ.",
+    "citation": "PHIL.CG.010 verdict 2, R.ER.ROM9.FATHER_DOXOLOGY, SRC.NT.ROM.9.5",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας",
+      "senseId": "R.ER.ROM9.FATHER_DOXOLOGY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "An asyndetic blessing can conclude the catalogue of Israel's privileges with a new subject. Its delayed εὐλογητός is less typical of an independent Pauline blessing, and the reader must infer the shift away from Christ.",
+    "citation": "PHIL.CG.010 verdict 2, R.ER.ROM9.FATHER_DOXOLOGY, SRC.NT.ROM.9.5",
+    "requires": [
+     "Q2"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. A break after πάντων keeps ὁ ὤν with Christ and starts a nominal sentence at θεός. This requires a different boundary and a blessing which again places εὐλογητός after its subject.",
+    "citation": "PHIL.CG.010 verdict 3, R.ER.ROM9.SPLIT_ACCLAMATION, SRC.NT.ROM.9.5",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας",
+      "senseId": "R.ER.ROM9.SPLIT_ACCLAMATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "A break after πάντων keeps ὁ ὤν with Christ and starts a nominal sentence at θεός. This requires a different boundary and a blessing which again places εὐλογητός after its subject.",
+    "citation": "PHIL.CG.010 verdict 3, R.ER.ROM9.SPLIT_ACCLAMATION, SRC.NT.ROM.9.5",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Before κατὰ σάρκα, P46 reads ὁ, C reads τά, and A and B read τό. The participial construction that follows still admits different attachments. NA28 prints a comma after σάρκα. Metzger, A Textual Commentary on the Greek New Testament, at Romans 9:5, reports a point after σάρκα in A, B, C and L, from first hands or later correctors. Ancient pointing is sporadic and a point can mark a pause of varying strength. These marks are evidence about readers' phrasing. They do not transmit a uniform authorial sentence boundary."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "ὅς"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Constrained. Christ is called God over all, blessed forever",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας\nLinguistically Constrained\nChrist is called God over all, blessed forever\nContinuing with the nearest nominative gives the smoothest attachment and explains the position of εὐλογητός. The predication depends on carrying that subject across the possible pause after σάρκα."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test subject to the recorded constraint. Christ is called God over all, blessed forever",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας\nLinguistically Constrained\nChrist is called God over all, blessed forever\nContinuing with the nearest nominative gives the smoothest attachment and explains the position of εὐλογητός. The predication depends on carrying that subject across the possible pause after σάρκα."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Constrained. An independent blessing of God the Father after σάρκα",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας\nLinguistically Constrained\nAn independent blessing of God the Father after σάρκα\nAn asyndetic blessing can conclude the catalogue of Israel's privileges with a new subject. Its delayed εὐλογητός is less typical of an independent Pauline blessing, and the reader must infer the shift away from Christ."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test subject to the recorded constraint. An independent blessing of God the Father after σάρκα",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας\nLinguistically Constrained\nAn independent blessing of God the Father after σάρκα\nAn asyndetic blessing can conclude the catalogue of Israel's privileges with a new subject. Its delayed εὐλογητός is less typical of an independent Pauline blessing, and the reader must infer the shift away from Christ."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. Christ is over all, followed by a separate blessing of God",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας\nLinguistically Constrained\nChrist is over all, followed by a separate blessing of God\nA break after πάντων keeps ὁ ὤν with Christ and starts a nominal sentence at θεός. This requires a different boundary and a blessing which again places εὐλογητός after its subject."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. Christ is over all, followed by a separate blessing of God",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας\nLinguistically Constrained\nChrist is over all, followed by a separate blessing of God\nA break after πάντων keeps ὁ ὤν with Christ and starts a nominal sentence at θεός. This requires a different boundary and a blessing which again places εὐλογητός after its subject."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.010",
+    "hingeOrDomain": "Hinge 3, divine designation and doxology",
+    "title": "Romans 9:5 and the attachment of the blessing",
+    "sourceIds": [
+     "SRC.NT.ROM.9.5"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας",
+    "transliteration": "ho ōn epi pantōn theos eulogētos eis tous aiōnas",
+    "morphologicalAndSyntacticAnalysis": "The preceding nominative ὁ Χριστός is qualified by τὸ κατὰ σάρκα, marking descent from Israel. The articular masculine singular participle ὁ ὤν can continue in apposition to Χριστός. With a full stop after σάρκα it can instead introduce a fresh subject. Word order favors continuation. In 2 Corinthians 1:3 a free-standing blessing begins Εὐλογητὸς ὁ θεός, whereas Romans 1:25 and 2 Corinthians 11:31 place εὐλογητός later in attached clauses. These are usage parallels for attachment. The position of the adjective by itself does not identify the person blessed.",
+    "secondTempleAndManuscriptEvidence": "Before κατὰ σάρκα, P46 reads ὁ, C reads τά, and A and B read τό. The participial construction that follows still admits different attachments. NA28 prints a comma after σάρκα. Metzger, A Textual Commentary on the Greek New Testament, at Romans 9:5, reports a point after σάρκα in A, B, C and L, from first hands or later correctors. Ancient pointing is sporadic and a point can mark a pause of varying strength. These marks are evidence about readers' phrasing. They do not transmit a uniform authorial sentence boundary.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.ER.ROM9.CHRIST_AS_GOD",
+      "readingLabel": "Christ is called God over all, blessed forever",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Continuing with the nearest nominative gives the smoothest attachment and explains the position of εὐλογητός. The predication depends on carrying that subject across the possible pause after σάρκα."
+     },
+     {
+      "readingId": "R.ER.ROM9.FATHER_DOXOLOGY",
+      "readingLabel": "An independent blessing of God the Father after σάρκα",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "An asyndetic blessing can conclude the catalogue of Israel's privileges with a new subject. Its delayed εὐλογητός is less typical of an independent Pauline blessing, and the reader must infer the shift away from Christ."
+     },
+     {
+      "readingId": "R.ER.ROM9.SPLIT_ACCLAMATION",
+      "readingLabel": "Christ is over all, followed by a separate blessing of God",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "A break after πάντων keeps ὁ ὤν with Christ and starts a nominal sentence at θεός. This requires a different boundary and a blessing which again places εὐλογητός after its subject."
+     }
+    ],
+    "frictionResolutionSummary": "The syntax favors referring θεός to Christ. The two other attachments use the same words, and the preference is weaker than an unambiguous divine address. Its evidential force in Hinge 3 depends on how the reading bears on the competing identifications.",
+    "formalWitnessTheorem": "DDF.Hinges.CreatorVsCommissionedAgentHinge.exact_discriminating_evidence",
+    "witnessModuleName": "DDF.Hinges.CreatorVsCommissionedAgentHinge",
+    "witnessTypeSignature": "∀ {ι : Type u_1} (I : DDF.Hinges.CreatorVsCommissionedAgentHinge.Inquiry ι) (K : DDF.Hinges.CreatorVsCommissionedAgentHinge.CodeLengths) (D : DDF.Hinges.CreatorVsCommissionedAgentHinge.Dossier ι), DDF.Hinges.CreatorVsCommissionedAgentHinge.SharedEvidence I → Iff (Real.instLT.lt (One.toOfNat1.ofNat 1) (DDF.Hinges.CreatorVsCommissionedAgentHinge.creatorOdds I K D)) (Real.instLT.lt (instHPow.hPow (instOfNatAtLeastTwo.ofNat 2) K.extraBits) (DDF.Hinges.CreatorVsCommissionedAgentHinge.prerogativeBF I D))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.ROM.9.5",
+     "kind": "Scripture",
+     "title": "Romans 9:5: Christ According to the Flesh and the Contested Doxology",
+     "sourceDigest": "4a34dba327f46ddda51bb885179fd03058425af2092e2c01c41f9227393ea536",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02)",
+       "variantNote": "P46 reads ὁ κατὰ σάρκα, C reads τὰ κατὰ σάρκα, and A and B read τὸ κατὰ σάρκα. The following participial construction still admits competing punctuation and attachment.",
+       "stability": "The article varies before κατὰ σάρκα. The attachment of the blessing remains disputed."
+      },
+      {
+       "editionOrManuscript": "NA28 / UBS5 Punctuation Apparatus",
+       "variantNote": "Three punctuation schemes divide after σάρκα: comma (applying θεός directly to Christ), full stop before ὁ ὢν (independent doxology to God the Father), or full stop after πάντων (Christ is over all; blessed be God).",
+       "stability": "Contested editorial punctuation"
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 9:5",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.ER.ROM9.CHRIST_AS_GOD",
+     "sourceId": "SRC.NT.ROM.9.5",
+     "label": "Direct Christological predication: Christ according to the flesh, who is over all, God blessed forever",
+     "originalBasis": "Comma after σάρκα; τὸ κατὰ σάρκα anticipates a balancing divine clause, and Pauline doxologies place εὐλογητός first when beginning an independent sentence",
+     "formalParameterTag": "christology.doxology.rom9_5_christ_as_god",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.ROM9.FATHER_DOXOLOGY",
+     "sourceId": "SRC.NT.ROM.9.5",
+     "label": "Independent benediction to God the Father concluding Israel's covenant privileges",
+     "originalBasis": "Full stop after σάρκα: 'God who is over all be blessed forever', aligning with Paul's usual reservation of θεός for the Father",
+     "formalParameterTag": "christology.doxology.rom9_5_father_doxology",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.ROM9.SPLIT_ACCLAMATION",
+     "sourceId": "SRC.NT.ROM.9.5",
+     "label": "Split-sentence reading: Christ is over all; blessed forever be God",
+     "originalBasis": "Comma after σάρκα and full stop after πάντων, applying sovereign headship ὁ ὢν ἐπὶ πάντων to Christ while directing θεὸς εὐλογητός to the Father",
+     "formalParameterTag": "christology.doxology.rom9_5_split_lordship_and_blessing",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e874941ac24658abba7ee922dfc9f0ca9c6197b3f04253a86e90c5336437271a"
+  },
+  {
+   "id": "Review1",
+   "description": "Test subject to the recorded constraint. Christ is called God over all, blessed forever",
+   "selected": [
+    "Q1",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e874941ac24658abba7ee922dfc9f0ca9c6197b3f04253a86e90c5336437271a"
+  },
+  {
+   "id": "Review2",
+   "description": "Test subject to the recorded constraint. An independent blessing of God the Father after σάρκα",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e874941ac24658abba7ee922dfc9f0ca9c6197b3f04253a86e90c5336437271a"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. Christ is over all, followed by a separate blessing of God",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e874941ac24658abba7ee922dfc9f0ca9c6197b3f04253a86e90c5336437271a"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e874941ac24658abba7ee922dfc9f0ca9c6197b3f04253a86e90c5336437271a"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e874941ac24658abba7ee922dfc9f0ca9c6197b3f04253a86e90c5336437271a"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e874941ac24658abba7ee922dfc9f0ca9c6197b3f04253a86e90c5336437271a"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e874941ac24658abba7ee922dfc9f0ca9c6197b3f04253a86e90c5336437271a"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e874941ac24658abba7ee922dfc9f0ca9c6197b3f04253a86e90c5336437271a"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e874941ac24658abba7ee922dfc9f0ca9c6197b3f04253a86e90c5336437271a"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e874941ac24658abba7ee922dfc9f0ca9c6197b3f04253a86e90c5336437271a"
+  }
+ ]
+}

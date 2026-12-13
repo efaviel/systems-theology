@@ -1,0 +1,1030 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.015",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.015",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "28f4115848e5730423dda03bc55da29200f8635a1a358cecf76b35e9b538b3f8"
+    },
+    "text": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ",
+    "status": "extant",
+    "editionRef": "PHIL.SC.015 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.015",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "16cd4681c3448fdab35284d634087ef2579343d5a882e78cb42945f6fe7878a5"
+    },
+    "text": "Witness coverage must be checked verse by verse: Codex Ephraemi (C / 04) is extant at Rom 11:26 and 11:29 (supporting πᾶς Ἰσραήλ and ἀμεταμέλητα alongside Sinaiticus א, Alexandrinus A, Vaticanus B, and Claromontanus D), but C is LACUNOSE at Rom 11:32 and cannot be cited there. At the first quantifier in Rom 11:32, א (01), A (02), B (03), and corrector D² read masculine plural τοὺς πάντας (printed in critical edition NA28), whereas first hand D* (06*) reads neuter plural τὰ πάντα ('all things') and P46 is reported videtur (P46 vid) for τὰ πάντα (likely echoing Gal 3:22 or v. 36's τὰ πάντα), widening the scope toward cosmic universality while keeping the symmetry between consignment and mercy intact. In vv. 26-27 Paul conflates LXX Isa 59:20-21 (reading ἐκ Σιων as in Ps 13:7 LXX rather than LXX Isa's ἕνεκεν Σιων) with Isa 27:9. In Second-Temple and rabbinic Hebrew idiom, כָּל־יִשְׂרָאֵל (‘all Israel’, e.g. 1 Sam 7:5; 1 Kgs 12:1; m. Sanhedrin 10:1) denotes Israel as a corporate whole without lexically requiring exceptionless individual automaticity.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.015 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 11:25",
+     "startToken": "45011025002",
+     "endToken": "45011025002",
+     "sourceHash": "c51475aa7fc253ea0eb059083fbad7321e9460839455f5059957920fe79ceafa"
+    },
+    "text": "γάρ",
+    "status": "extant",
+    "editionRef": "SRC.NT.ROM.11.25-36, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "GEN 12:1",
+     "startToken": "010120010011",
+     "endToken": "010120010011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.GEN.12.1-3, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.P46",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "d762255f585b5b37d0899665501335fa6101bb03c9f200e7a2e52f8d38017a3a"
+    },
+    "text": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.P46 registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.015",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "d4427c9ed3ba5a307806f4931907bc0a31fa1208af443e5821b0ffa45054ee2a"
+    },
+    "text": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Ruled Out\nRomans 11:25-29 teaches that God has permanently revoked his covenant promises to ethnic Israel and replaced Israel with Gentiles\nVerse 25 restricts Israel's hardening to ἀπὸ μέρους (‘in part’) and ἄχρι οὗ (‘until’), v. 28 calls them beloved on account of the patriarchs, and fronted ἀμεταμέλητα in v. 29 explicitly declares God's gifts and calling irrevocable.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.015 verdict 1, R.PHIL.SC015.R1, SRC.NT.ROM.11.25-36"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.015",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "4337ac0645463500e398c3baf84ea08f04229d1d8ce7a09d16f9c71bc8e6dc87"
+    },
+    "text": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Ruled Out\nGreek καὶ οὕτως in Romans 11:26 is a purely chronological adverb meaning ‘and only afterwards’ (τότε)\nοὕτως is a modal adverb of manner (‘in this way, thus’), tying Israel's restoration to the reciprocal Gentile-and-Israel mercy sequence of vv. 11-25 even while the preceding ἄχρι οὗ clause supplies temporal progression.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.015 verdict 2, R.PHIL.SC015.R2, SRC.NT.ROM.11.25-36"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.015",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "1ad74614668ed899849137ae7395df0dacb94e6158277b235bc59408a87e920e"
+    },
+    "text": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Admissible\nFuture corporate ethnic Israel reading: irrevocable covenant fidelity secures ethnic Israel's restoration alongside the fullness of the Gentiles\nDirectly sustained by the immediate ethnic reference of Ἰσραήλ in 11:25 and 11:28, the bounded hardening of v. 25, fronted ἀμεταμέλητα (v. 29), and the two-group corporate antecedent of τοὺς πάντας in vv. 30-32.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.015 verdict 3, R.ER.ROM11.COVENANTAL_ISRAEL_MERCY, SRC.NT.ROM.11.25-36"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.015",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "aca32ae62c69e5e5944b604f5c045eb77408b919aee9a111a66baa69b0fa498b"
+    },
+    "text": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Admissible\nHistorical Jewish remnant reading: 'all Israel' designates the full diachronic sum of believing Jewish elect across history\nGrounded in Paul's explicit remnant category (λεῖμμα κατ᾽ ἐκλογὴν χάριτος, 11:5), modal καὶ οὕτως ('in this way'), and the ongoing partial-hardening contrast between the elect and the rest in 11:7, without denying Israel's ethnic covenant continuity.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.015 verdict 4, R.ER.ROM11.JEWISH_REMNANT_ISRAEL, SRC.NT.ROM.11.25-36"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.015",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "c0a1b6001a1a7b5cec6cce43e22e1143f9383272e38b45868a5e5aeb74c886c3"
+    },
+    "text": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Constrained\nJewish-Gentile church reading: 'all Israel' designates the combined believing community of Jews and Gentiles grafted into one olive tree\nAppeals to 9:6 ('not all from Israel are Israel') and the single olive-tree metaphor of 11:17-24, yet remains linguistically constrained because Ἰσραήλ in 11:25 (seven words earlier) and 11:28 explicitly contrasts ethnic Israel with τὰ ἔθνη.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.015 verdict 5, R.ER.ROM11.JEWISH_GENTILE_CHURCH_ISRAEL, SRC.NT.ROM.11.25-36"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.015",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "3e17b1f1663aabbcf6b1cba4973d27605bb752e71b52daa9169ccb3890bdb53f"
+    },
+    "text": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Admissible\nUnbounded universal mercy reading taking symmetrical τοὺς πάντας … ἵνα τοὺς πάντας ἐλεήσῃ distributively across all humanity\nSupported by the exact repetition of τοὺς πάντας across both halves of v. 32, the first-quantifier neuter variant τὰ πάντα in D* and P46 vid, and the climactic εἰς αὐτὸν τὰ πάντα of v. 36, while noting that ἵνα expresses purpose and v. 23 keeps unbelief conditional.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.015 verdict 6, R.ER.ROM11.UNIVERSAL_MERCY_TRAJECTORY, SRC.NT.ROM.11.25-36"
+   },
+   {
+    "id": "decision7",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.015",
+     "startToken": "decision7",
+     "endToken": "decision7",
+     "sourceHash": "0d2c2f64e227385363516f1c2eaea443a38e5eda355202567f026c3e24846cf6"
+    },
+    "text": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Constrained\nRomans 11:32's ἵνα clause alone establishes as an indicative report that no individual ever remains outside mercy\nἵνα plus aorist subjunctive ἐλεήσῃ states God's universal merciful purpose, and τοὺς πάντας resumes Jews and Gentiles from vv. 30-31. Inferring exceptionless individual realization adds a theological premise harmonizing or overriding the conditional warning of 11:22-23.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.015 verdict 7, PHIL.SC.015.local.7, SRC.NT.ROM.11.25-36, SRC.OT.GEN.12.1-3, SRC.HIS.P46, SRC.HIS.SINAITICUS.VATICANUS"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Verse 25 restricts Israel's hardening to ἀπὸ μέρους (‘in part’) and ἄχρι οὗ (‘until’), v. 28 calls them beloved on account of the patriarchs, and fronted ἀμεταμέλητα in v. 29 explicitly declares God's gifts and calling irrevocable.",
+    "citation": "PHIL.SC.015 verdict 1, R.PHIL.SC015.R1, SRC.NT.ROM.11.25-36",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. οὕτως is a modal adverb of manner (‘in this way, thus’), tying Israel's restoration to the reciprocal Gentile-and-Israel mercy sequence of vv. 11-25 even while the preceding ἄχρι οὗ clause supplies temporal progression.",
+    "citation": "PHIL.SC.015 verdict 2, R.PHIL.SC015.R2, SRC.NT.ROM.11.25-36",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ",
+      "senseId": "R.ER.ROM11.COVENANTAL_ISRAEL_MERCY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by the immediate ethnic reference of Ἰσραήλ in 11:25 and 11:28, the bounded hardening of v. 25, fronted ἀμεταμέλητα (v. 29), and the two-group corporate antecedent of τοὺς πάντας in vv. 30-32.",
+    "citation": "PHIL.SC.015 verdict 3, R.ER.ROM11.COVENANTAL_ISRAEL_MERCY, SRC.NT.ROM.11.25-36",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ",
+      "senseId": "R.ER.ROM11.JEWISH_REMNANT_ISRAEL"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Grounded in Paul's explicit remnant category (λεῖμμα κατ᾽ ἐκλογὴν χάριτος, 11:5), modal καὶ οὕτως ('in this way'), and the ongoing partial-hardening contrast between the elect and the rest in 11:7, without denying Israel's ethnic covenant continuity.",
+    "citation": "PHIL.SC.015 verdict 4, R.ER.ROM11.JEWISH_REMNANT_ISRAEL, SRC.NT.ROM.11.25-36",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Appeals to 9:6 ('not all from Israel are Israel') and the single olive-tree metaphor of 11:17-24, yet remains linguistically constrained because Ἰσραήλ in 11:25 (seven words earlier) and 11:28 explicitly contrasts ethnic Israel with τὰ ἔθνη.",
+    "citation": "PHIL.SC.015 verdict 5, R.ER.ROM11.JEWISH_GENTILE_CHURCH_ISRAEL, SRC.NT.ROM.11.25-36",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ",
+      "senseId": "R.ER.ROM11.JEWISH_GENTILE_CHURCH_ISRAEL"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Appeals to 9:6 ('not all from Israel are Israel') and the single olive-tree metaphor of 11:17-24, yet remains linguistically constrained because Ἰσραήλ in 11:25 (seven words earlier) and 11:28 explicitly contrasts ethnic Israel with τὰ ἔθνη.",
+    "citation": "PHIL.SC.015 verdict 5, R.ER.ROM11.JEWISH_GENTILE_CHURCH_ISRAEL, SRC.NT.ROM.11.25-36",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ",
+      "senseId": "R.ER.ROM11.UNIVERSAL_MERCY_TRAJECTORY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Supported by the exact repetition of τοὺς πάντας across both halves of v. 32, the first-quantifier neuter variant τὰ πάντα in D* and P46 vid, and the climactic εἰς αὐτὸν τὰ πάντα of v. 36, while noting that ἵνα expresses purpose and v. 23 keeps unbelief conditional.",
+    "citation": "PHIL.SC.015 verdict 6, R.ER.ROM11.UNIVERSAL_MERCY_TRAJECTORY, SRC.NT.ROM.11.25-36",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q7",
+    "action": {
+     "selectWitness": {
+      "site": "decision7",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. ἵνα plus aorist subjunctive ἐλεήσῃ states God's universal merciful purpose, and τοὺς πάντας resumes Jews and Gentiles from vv. 30-31. Inferring exceptionless individual realization adds a theological premise harmonizing or overriding the conditional warning of 11:22-23.",
+    "citation": "PHIL.SC.015 verdict 7, PHIL.SC.015.local.7, SRC.NT.ROM.11.25-36, SRC.OT.GEN.12.1-3, SRC.HIS.P46, SRC.HIS.SINAITICUS.VATICANUS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R7",
+    "action": {
+     "selectSense": {
+      "site": "decision7",
+      "lemmaName": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ",
+      "senseId": "PHIL.SC.015.local.7"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "ἵνα plus aorist subjunctive ἐλεήσῃ states God's universal merciful purpose, and τοὺς πάντας resumes Jews and Gentiles from vv. 30-31. Inferring exceptionless individual realization adds a theological premise harmonizing or overriding the conditional warning of 11:22-23.",
+    "citation": "PHIL.SC.015 verdict 7, PHIL.SC.015.local.7, SRC.NT.ROM.11.25-36, SRC.OT.GEN.12.1-3, SRC.HIS.P46, SRC.HIS.SINAITICUS.VATICANUS",
+    "requires": [
+     "Q7"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Witness coverage must be checked verse by verse: Codex Ephraemi (C / 04) is extant at Rom 11:26 and 11:29 (supporting πᾶς Ἰσραήλ and ἀμεταμέλητα alongside Sinaiticus א, Alexandrinus A, Vaticanus B, and Claromontanus D), but C is LACUNOSE at Rom 11:32 and cannot be cited there. At the first quantifier in Rom 11:32, א (01), A (02), B (03), and corrector D² read masculine plural τοὺς πάντας (printed in critical edition NA28), whereas first hand D* (06*) reads neuter plural τὰ πάντα ('all things') and P46 is reported videtur (P46 vid) for τὰ πάντα (likely echoing Gal 3:22 or v. 36's τὰ πάντα), widening the scope toward cosmic universality while keeping the symmetry between consignment and mercy intact. In vv. 26-27 Paul conflates LXX Isa 59:20-21 (reading ἐκ Σιων as in Ps 13:7 LXX rather than LXX Isa's ἕνεκεν Σιων) with Isa 27:9. In Second-Temple and rabbinic Hebrew idiom, כָּל־יִשְׂרָאֵל (‘all Israel’, e.g. 1 Sam 7:5; 1 Kgs 12:1; m. Sanhedrin 10:1) denotes Israel as a corporate whole without lexically requiring exceptionless individual automaticity."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "γάρ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Romans 11:25-29 teaches that God has permanently revoked his covenant promises to ethnic Israel and replaced Israel with Gentiles",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Ruled Out\nRomans 11:25-29 teaches that God has permanently revoked his covenant promises to ethnic Israel and replaced Israel with Gentiles\nVerse 25 restricts Israel's hardening to ἀπὸ μέρους (‘in part’) and ἄχρι οὗ (‘until’), v. 28 calls them beloved on account of the patriarchs, and fronted ἀμεταμέλητα in v. 29 explicitly declares God's gifts and calling irrevocable."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Romans 11:25-29 teaches that God has permanently revoked his covenant promises to ethnic Israel and replaced Israel with Gentiles",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Ruled Out\nRomans 11:25-29 teaches that God has permanently revoked his covenant promises to ethnic Israel and replaced Israel with Gentiles\nVerse 25 restricts Israel's hardening to ἀπὸ μέρους (‘in part’) and ἄχρι οὗ (‘until’), v. 28 calls them beloved on account of the patriarchs, and fronted ἀμεταμέλητα in v. 29 explicitly declares God's gifts and calling irrevocable."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. Greek καὶ οὕτως in Romans 11:26 is a purely chronological adverb meaning ‘and only afterwards’ (τότε)",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Ruled Out\nGreek καὶ οὕτως in Romans 11:26 is a purely chronological adverb meaning ‘and only afterwards’ (τότε)\nοὕτως is a modal adverb of manner (‘in this way, thus’), tying Israel's restoration to the reciprocal Gentile-and-Israel mercy sequence of vv. 11-25 even while the preceding ἄχρι οὗ clause supplies temporal progression."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of Greek καὶ οὕτως in Romans 11:26 is a purely chronological adverb meaning ‘and only afterwards’ (τότε)",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Ruled Out\nGreek καὶ οὕτως in Romans 11:26 is a purely chronological adverb meaning ‘and only afterwards’ (τότε)\nοὕτως is a modal adverb of manner (‘in this way, thus’), tying Israel's restoration to the reciprocal Gentile-and-Israel mercy sequence of vv. 11-25 even while the preceding ἄχρι οὗ clause supplies temporal progression."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Future corporate ethnic Israel reading: irrevocable covenant fidelity secures ethnic Israel's restoration alongside the fullness of the Gentiles",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Admissible\nFuture corporate ethnic Israel reading: irrevocable covenant fidelity secures ethnic Israel's restoration alongside the fullness of the Gentiles\nDirectly sustained by the immediate ethnic reference of Ἰσραήλ in 11:25 and 11:28, the bounded hardening of v. 25, fronted ἀμεταμέλητα (v. 29), and the two-group corporate antecedent of τοὺς πάντας in vv. 30-32."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Future corporate ethnic Israel reading: irrevocable covenant fidelity secures ethnic Israel's restoration alongside the fullness of the Gentiles",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Admissible\nFuture corporate ethnic Israel reading: irrevocable covenant fidelity secures ethnic Israel's restoration alongside the fullness of the Gentiles\nDirectly sustained by the immediate ethnic reference of Ἰσραήλ in 11:25 and 11:28, the bounded hardening of v. 25, fronted ἀμεταμέλητα (v. 29), and the two-group corporate antecedent of τοὺς πάντας in vv. 30-32."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Historical Jewish remnant reading: 'all Israel' designates the full diachronic sum of believing Jewish elect across history",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Admissible\nHistorical Jewish remnant reading: 'all Israel' designates the full diachronic sum of believing Jewish elect across history\nGrounded in Paul's explicit remnant category (λεῖμμα κατ᾽ ἐκλογὴν χάριτος, 11:5), modal καὶ οὕτως ('in this way'), and the ongoing partial-hardening contrast between the elect and the rest in 11:7, without denying Israel's ethnic covenant continuity."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Historical Jewish remnant reading: 'all Israel' designates the full diachronic sum of believing Jewish elect across history",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Admissible\nHistorical Jewish remnant reading: 'all Israel' designates the full diachronic sum of believing Jewish elect across history\nGrounded in Paul's explicit remnant category (λεῖμμα κατ᾽ ἐκλογὴν χάριτος, 11:5), modal καὶ οὕτως ('in this way'), and the ongoing partial-hardening contrast between the elect and the rest in 11:7, without denying Israel's ethnic covenant continuity."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. Jewish-Gentile church reading: 'all Israel' designates the combined believing community of Jews and Gentiles grafted into one olive tree",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Constrained\nJewish-Gentile church reading: 'all Israel' designates the combined believing community of Jews and Gentiles grafted into one olive tree\nAppeals to 9:6 ('not all from Israel are Israel') and the single olive-tree metaphor of 11:17-24, yet remains linguistically constrained because Ἰσραήλ in 11:25 (seven words earlier) and 11:28 explicitly contrasts ethnic Israel with τὰ ἔθνη."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. Jewish-Gentile church reading: 'all Israel' designates the combined believing community of Jews and Gentiles grafted into one olive tree",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Constrained\nJewish-Gentile church reading: 'all Israel' designates the combined believing community of Jews and Gentiles grafted into one olive tree\nAppeals to 9:6 ('not all from Israel are Israel') and the single olive-tree metaphor of 11:17-24, yet remains linguistically constrained because Ἰσραήλ in 11:25 (seven words earlier) and 11:28 explicitly contrasts ethnic Israel with τὰ ἔθνη."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. Unbounded universal mercy reading taking symmetrical τοὺς πάντας … ἵνα τοὺς πάντας ἐλεήσῃ distributively across all humanity",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Admissible\nUnbounded universal mercy reading taking symmetrical τοὺς πάντας … ἵνα τοὺς πάντας ἐλεήσῃ distributively across all humanity\nSupported by the exact repetition of τοὺς πάντας across both halves of v. 32, the first-quantifier neuter variant τὰ πάντα in D* and P46 vid, and the climactic εἰς αὐτὸν τὰ πάντα of v. 36, while noting that ἵνα expresses purpose and v. 23 keeps unbelief conditional."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. Unbounded universal mercy reading taking symmetrical τοὺς πάντας … ἵνα τοὺς πάντας ἐλεήσῃ distributively across all humanity",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Admissible\nUnbounded universal mercy reading taking symmetrical τοὺς πάντας … ἵνα τοὺς πάντας ἐλεήσῃ distributively across all humanity\nSupported by the exact repetition of τοὺς πάντας across both halves of v. 32, the first-quantifier neuter variant τὰ πάντα in D* and P46 vid, and the climactic εἰς αὐτὸν τὰ πάντα of v. 36, while noting that ἵνα expresses purpose and v. 23 keeps unbelief conditional."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record7",
+    "label": "Recorded as Linguistically Constrained. Romans 11:32's ἵνα clause alone establishes as an indicative report that no individual ever remains outside mercy",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Constrained\nRomans 11:32's ἵνα clause alone establishes as an indicative report that no individual ever remains outside mercy\nἵνα plus aorist subjunctive ἐλεήσῃ states God's universal merciful purpose, and τοὺς πάντας resumes Jews and Gentiles from vv. 30-31. Inferring exceptionless individual realization adds a theological premise harmonizing or overriding the conditional warning of 11:22-23."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply7",
+    "label": "Test subject to the recorded constraint. Romans 11:32's ἵνα clause alone establishes as an indicative report that no individual ever remains outside mercy",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ\nLinguistically Constrained\nRomans 11:32's ἵνα clause alone establishes as an indicative report that no individual ever remains outside mercy\nἵνα plus aorist subjunctive ἐλεήσῃ states God's universal merciful purpose, and τοὺς πάντας resumes Jews and Gentiles from vv. 30-31. Inferring exceptionless individual realization adds a theological premise harmonizing or overriding the conditional warning of 11:22-23."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R7"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.015",
+    "hingeOrDomain": "Irrevocable covenant fidelity to Israel, Gentile incorporation, and universal mercy",
+    "title": "Romans 11:25-36: pas Israēl, ametamelēta, and synekleisen tous pantas ... hina tous pantas eleēsēi",
+    "sourceIds": [
+     "SRC.NT.ROM.11.25-36",
+     "SRC.OT.GEN.12.1-3",
+     "SRC.HIS.P46",
+     "SRC.HIS.SINAITICUS.VATICANUS"
+    ],
+    "language": "Greek",
+    "originalPhrase": "πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται … ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ",
+    "transliteration": "pōrōsis apo merous tōi Israēl gegonen achri hou to plērōma tōn ethnōn eiselthēi, kai houtōs pas Israēl sōthēsetai … ametamelēta gar ta charismata kai hē klēsis tou theou … synekleisen gar ho theos tous pantas eis apeitheian, hina tous pantas eleēsēi",
+    "morphologicalAndSyntacticAnalysis": "Four Greek features control the climax of Rom 9-11. First, in v. 25 πώρωσις (‘hardening, callousness’) is explicitly bounded in both extent (ἀπὸ μέρους, ‘in part’) and duration (ἄχρι οὗ plus aorist subjunctive εἰσέλθῃ, ‘until the fullness of the Gentiles comes in’). Second, in v. 26 καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται uses the modal adverb οὕτως ('in this way, thus', not purely chronological τότε, though the preceding ἄχρι οὗ clause lends the manner temporal progression). Scholarship distinguishes three competing referents for πᾶς Ἰσραήλ in 11:26: (a) future corporate restoration of ethnic Israel (matching the immediate ethnic contrast between Ἰσραήλ and τὰ ἔθνη in v. 25 seven words earlier and v. 28's patriarchal belovedness); (b) the diachronic historical Jewish remnant (linking πᾶς Ἰσραήλ to the elect remnant of 11:5 across generations); and (c) an expanded Jewish-Gentile church reading (appealing to 9:6's distinction 'not all from Israel are Israel' and the olive-tree engrafting of 11:17-24, though strained against the ethnic contrast in 11:25 and 11:28). Third, fronted predicate adjective ἀμεταμέλητα ('irrevocable, without regret', NT only here and 2 Cor 7:10) in v. 29 governs both τὰ χαρίσματα and ἡ κλῆσις τοῦ θεοῦ, anchoring covenant fidelity in God's oath to the patriarchs (v. 28). Fourth, in v. 32 συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν, ἵνα τοὺς πάντας ἐλεήσῃ repeats articular masculine plural τοὺς πάντας identically in both clauses in critical edition NA28, summarizing the two corporate groups (Jews and Gentiles) just paired in vv. 30-31 while expressing divine merciful purpose via ἵνα plus aorist subjunctive ἐλεήσῃ.",
+    "secondTempleAndManuscriptEvidence": "Witness coverage must be checked verse by verse: Codex Ephraemi (C / 04) is extant at Rom 11:26 and 11:29 (supporting πᾶς Ἰσραήλ and ἀμεταμέλητα alongside Sinaiticus א, Alexandrinus A, Vaticanus B, and Claromontanus D), but C is LACUNOSE at Rom 11:32 and cannot be cited there. At the first quantifier in Rom 11:32, א (01), A (02), B (03), and corrector D² read masculine plural τοὺς πάντας (printed in critical edition NA28), whereas first hand D* (06*) reads neuter plural τὰ πάντα ('all things') and P46 is reported videtur (P46 vid) for τὰ πάντα (likely echoing Gal 3:22 or v. 36's τὰ πάντα), widening the scope toward cosmic universality while keeping the symmetry between consignment and mercy intact. In vv. 26-27 Paul conflates LXX Isa 59:20-21 (reading ἐκ Σιων as in Ps 13:7 LXX rather than LXX Isa's ἕνεκεν Σιων) with Isa 27:9. In Second-Temple and rabbinic Hebrew idiom, כָּל־יִשְׂרָאֵל (‘all Israel’, e.g. 1 Sam 7:5; 1 Kgs 12:1; m. Sanhedrin 10:1) denotes Israel as a corporate whole without lexically requiring exceptionless individual automaticity.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.SC015.R1",
+      "readingLabel": "Romans 11:25-29 teaches that God has permanently revoked his covenant promises to ethnic Israel and replaced Israel with Gentiles",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Verse 25 restricts Israel's hardening to ἀπὸ μέρους (‘in part’) and ἄχρι οὗ (‘until’), v. 28 calls them beloved on account of the patriarchs, and fronted ἀμεταμέλητα in v. 29 explicitly declares God's gifts and calling irrevocable."
+     },
+     {
+      "readingId": "R.PHIL.SC015.R2",
+      "readingLabel": "Greek καὶ οὕτως in Romans 11:26 is a purely chronological adverb meaning ‘and only afterwards’ (τότε)",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "οὕτως is a modal adverb of manner (‘in this way, thus’), tying Israel's restoration to the reciprocal Gentile-and-Israel mercy sequence of vv. 11-25 even while the preceding ἄχρι οὗ clause supplies temporal progression."
+     },
+     {
+      "readingId": "R.ER.ROM11.COVENANTAL_ISRAEL_MERCY",
+      "readingLabel": "Future corporate ethnic Israel reading: irrevocable covenant fidelity secures ethnic Israel's restoration alongside the fullness of the Gentiles",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by the immediate ethnic reference of Ἰσραήλ in 11:25 and 11:28, the bounded hardening of v. 25, fronted ἀμεταμέλητα (v. 29), and the two-group corporate antecedent of τοὺς πάντας in vv. 30-32."
+     },
+     {
+      "readingId": "R.ER.ROM11.JEWISH_REMNANT_ISRAEL",
+      "readingLabel": "Historical Jewish remnant reading: 'all Israel' designates the full diachronic sum of believing Jewish elect across history",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Grounded in Paul's explicit remnant category (λεῖμμα κατ᾽ ἐκλογὴν χάριτος, 11:5), modal καὶ οὕτως ('in this way'), and the ongoing partial-hardening contrast between the elect and the rest in 11:7, without denying Israel's ethnic covenant continuity."
+     },
+     {
+      "readingId": "R.ER.ROM11.JEWISH_GENTILE_CHURCH_ISRAEL",
+      "readingLabel": "Jewish-Gentile church reading: 'all Israel' designates the combined believing community of Jews and Gentiles grafted into one olive tree",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Appeals to 9:6 ('not all from Israel are Israel') and the single olive-tree metaphor of 11:17-24, yet remains linguistically constrained because Ἰσραήλ in 11:25 (seven words earlier) and 11:28 explicitly contrasts ethnic Israel with τὰ ἔθνη."
+     },
+     {
+      "readingId": "R.ER.ROM11.UNIVERSAL_MERCY_TRAJECTORY",
+      "readingLabel": "Unbounded universal mercy reading taking symmetrical τοὺς πάντας … ἵνα τοὺς πάντας ἐλεήσῃ distributively across all humanity",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Supported by the exact repetition of τοὺς πάντας across both halves of v. 32, the first-quantifier neuter variant τὰ πάντα in D* and P46 vid, and the climactic εἰς αὐτὸν τὰ πάντα of v. 36, while noting that ἵνα expresses purpose and v. 23 keeps unbelief conditional."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Romans 11:32's ἵνα clause alone establishes as an indicative report that no individual ever remains outside mercy",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "ἵνα plus aorist subjunctive ἐλεήσῃ states God's universal merciful purpose, and τοὺς πάντας resumes Jews and Gentiles from vv. 30-31. Inferring exceptionless individual realization adds a theological premise harmonizing or overriding the conditional warning of 11:22-23."
+     }
+    ],
+    "frictionResolutionSummary": "Romans 11:25-36 rules out supersessionist revocation of God's calling to Israel (ἀμεταμέλητα) while holding Gentile incorporation and Israel's restoration together under one merciful purpose. The formal covenant theorem proves that incorporating the nations into a shared covenant preserves every promise owed to Israel unchanged while genuinely extending shared gifts to the nations.",
+    "formalWitnessTheorem": "DDF.CovenantAndCanon.incorporation_preserves_every_israel_promise",
+    "witnessModuleName": "DDF.CovenantAndCanon",
+    "witnessTypeSignature": "∀ {P : Type} (before : DDF.CovenantAndCanon.Covenant P) (shared : P → Prop), And ((before.incorporate shared).member DDF.CovenantAndCanon.People.nations) (And (∀ (p : P), Iff ((before.incorporate shared).owes DDF.CovenantAndCanon.People.israel p) (before.owes DDF.CovenantAndCanon.People.israel p)) (∀ (p : P), shared p → (before.incorporate shared).owes DDF.CovenantAndCanon.People.nations p))",
+    "witnessAxiomProfile": "pure"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.ROM.11.25-36",
+     "kind": "Scripture",
+     "title": "Romans 11:25-36: Partial Hardening, All Israel, Mercy to All, and Doxology",
+     "sourceDigest": "1fbe08d7a80db71c8d6cd2dbaa41a7b6e1c2522ac7949b3b9b3a13f4e0e9b320",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 (critical edition); P46 vid (c. 200 CE) / Codex Sinaiticus (01) / Codex Alexandrinus (02) / Codex Vaticanus (03) / Codex Claromontanus (06)",
+       "variantNote": "Codex Ephraemi (04 / C) is lacunose at Rom 11:32. At the first quantifier in v. 32, 01, 02, 03, and D² read masculine plural τοὺς πάντας ('all [Jews and Gentiles]', printed in NA28), whereas D* (06*) and P46 (reported videtur) read neuter plural τὰ πάντα ('all things'); v. 36 is stable.",
+       "stability": "High stability overall; first-quantifier variant τὰ πάντα in D* and P46 vid at v. 32"
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 11:25-36",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.GEN.12.1-3",
+     "kind": "Scripture",
+     "title": "Genesis 12:1-3 (Abram and the families of the ground)",
+     "sourceDigest": "95770305ba79a0e236fd023e804a8ae2612283c7c0bd5b967980e34319ca8146",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Genesis 12:3. Abram is the singular addressee. The families become the plural subject of the final Niphal, with Abram marked by the preposition bə.",
+       "stability": "The extent of the beneficiaries is clear. The voice of the blessing verb affects Abram's precise role."
+      },
+      {
+       "editionOrManuscript": "LXX, Genesis 12:3",
+       "variantNote": "A future passive of eneulogeō presents the families as recipients of blessing in Abram.",
+       "stability": "The Greek supports the passive construal of the result promised in Hebrew."
+      }
+     ],
+     "blocks": "hbo/01-Gen.tlr|GEN 12:1-3",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.P46",
+     "kind": "Historical",
+     "title": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+     "sourceDigest": "06155c33ea9f051cbbf0f4efd1acc976a2dee486d6fbfb4429d981d82a04544b",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.SC015.R1",
+     "sourceId": "SRC.NT.ROM.11.25-36",
+     "label": "Romans 11:25-29 teaches that God has permanently revoked his covenant promises to ethnic Israel and replaced Israel with Gentiles",
+     "originalBasis": "Verse 25 restricts Israel's hardening to ἀπὸ μέρους (‘in part’) and ἄχρι οὗ (‘until’), v. 28 calls them beloved on account of the patriarchs, and fronted ἀμεταμέλητα in v. 29 explicitly declares God's gifts and calling irrevocable.",
+     "formalParameterTag": "philology.ruled_out.sc015.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.SC015.R2",
+     "sourceId": "SRC.NT.ROM.11.25-36",
+     "label": "Greek καὶ οὕτως in Romans 11:26 is a purely chronological adverb meaning ‘and only afterwards’ (τότε)",
+     "originalBasis": "οὕτως is a modal adverb of manner (‘in this way, thus’), tying Israel's restoration to the reciprocal Gentile-and-Israel mercy sequence of vv. 11-25 even while the preceding ἄχρι οὗ clause supplies temporal progression.",
+     "formalParameterTag": "philology.ruled_out.sc015.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.ROM11.COVENANTAL_ISRAEL_MERCY",
+     "sourceId": "SRC.NT.ROM.11.25-36",
+     "label": "Irrevocable covenant fidelity securing corporate restoration of ethnic Israel alongside Gentiles",
+     "originalBasis": "πώρωσις ἀπὸ μέρους ... ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται",
+     "formalParameterTag": "finality.covenant.corporate_israel_and_gentile_mercy",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.ROM11.JEWISH_REMNANT_ISRAEL",
+     "sourceId": "SRC.NT.ROM.11.25-36",
+     "label": "Historical Jewish remnant reading: 'all Israel' denotes the full diachronic sum of believing Jewish elect across history",
+     "originalBasis": "Linking πᾶς Ἰσραήλ in 11:26 back to the gracious remnant of 11:5 (λεῖμμα κατ᾽ ἐκλογὴν χάριτος) and the ongoing partial-hardening pattern",
+     "formalParameterTag": "finality.covenant.rom11_diachronic_jewish_remnant",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.ROM11.JEWISH_GENTILE_CHURCH_ISRAEL",
+     "sourceId": "SRC.NT.ROM.11.25-36",
+     "label": "Expanded-Israel reading: 'all Israel' denotes the combined Jewish and Gentile believing community grafted into one olive tree",
+     "originalBasis": "Synthesizing 9:6 ('not all who are from Israel are Israel') and the olive-tree engrafting of 11:17-24, though working against the ethnic contrast of 11:25 and 11:28",
+     "formalParameterTag": "finality.covenant.rom11_jewish_gentile_church",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.ROM11.UNIVERSAL_MERCY_TRAJECTORY",
+     "sourceId": "SRC.NT.ROM.11.25-36",
+     "label": "Unbounded universal mercy reading: every person consigned to disobedience becomes recipient of mercy",
+     "originalBasis": "Exact symmetry of τοὺς πάντας ... ἵνα τοὺς πάντας ἐλεήσῃ (v. 32) culminating in εἰς αὐτὸν τὰ πάντα (v. 36)",
+     "formalParameterTag": "finality.scope.rom11_universal_mercy_symmetry",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T01_APOSTOLIC_EARLY_CHURCH",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.P46"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Romans 11:25-29 teaches that God has permanently revoked his covenant promises to ethnic Israel and replaced Israel with Gentiles",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of Greek καὶ οὕτως in Romans 11:26 is a purely chronological adverb meaning ‘and only afterwards’ (τότε)",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Future corporate ethnic Israel reading: irrevocable covenant fidelity secures ethnic Israel's restoration alongside the fullness of the Gentiles",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Historical Jewish remnant reading: 'all Israel' designates the full diachronic sum of believing Jewish elect across history",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. Jewish-Gentile church reading: 'all Israel' designates the combined believing community of Jews and Gentiles grafted into one olive tree",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. Unbounded universal mercy reading taking symmetrical τοὺς πάντας … ἵνα τοὺς πάντας ἐλεήσῃ distributively across all humanity",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "Review7",
+   "description": "Test subject to the recorded constraint. Romans 11:32's ἵνα clause alone establishes as an indicative report that no individual ever remains outside mercy",
+   "selected": [
+    "Q7",
+    "R7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "947ca60c1758a9544abce3ba8545bfb259372d7f1ceb8003838f7dc5e39c9c68"
+  }
+ ]
+}

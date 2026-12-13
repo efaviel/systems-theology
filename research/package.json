@@ -1,0 +1,14 @@
+{
+  "name": "systems-theology-explorer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "explorer": "python -B tools/research/library.py serve",
+    "test": "node explorer/test-library.mjs && node explorer/test-panels.mjs && node explorer/test-aseity.mjs && node explorer/test-history.mjs",
+    "compile:kernel": "cd formal/ddf-lean && lake exe ddf_compile",
+    "verify:research": "pwsh -NoProfile -File tools/research/verify.ps1"
+  },
+  "devDependencies": {
+    "playwright-core": "1.61.1"
+  }
+}

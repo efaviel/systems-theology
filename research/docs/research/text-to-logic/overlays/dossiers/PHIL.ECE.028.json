@@ -1,0 +1,671 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.028",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.028",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "6f6778c49a8d152d960b09a8e28ddea3f72cde6005add39ebd4c127fafbbb85f"
+    },
+    "text": "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.028 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.028",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "2b1be543e2695cf19c3028aff94b5fa0b87a6469817f59877989c2317939ff9f"
+    },
+    "text": "At Acts 9:1-19, P45 (extant at vv. 1-6, 16-19), Sinaiticus (א, 01), Alexandrinus (A, 02), Vaticanus (B, 03), and Laudianus (E, 08) all omit the later Textus Receptus expansion in vv. 5-6 ('hard for you to kick against the goads', imported from Acts 26:14 via Latin traditions; Bezae D is lacunose across Acts 8:29-10:14). Comparison across Acts 9:7 and 22:9 shows known narrative variation on what Paul's companions heard, while Gal 1:13-17 independently corroborates Paul's prior persecution and Damascus reversal. At Gal 1:6-17, P46 (c. 200 CE), א, A, and B preserve the curse and itinerary solidly, with NA28 bracketing minor expansions [Χριστοῦ] (v. 6, omitted by P46), [ὑμῖν] (v. 8), and [ὁ θεὸς] (v. 15, omitted by P46 and B). At 1 Thess 1:2-10, P46 is fragmentary in 1 Thess 1 but preserves 1:9-10 alongside א, A, and B; NA28 brackets [τῶν] before νεκρῶν in v. 10 (included by P46, א, A, C; omitted by B, D).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.028 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ACT 9:1",
+     "startToken": "44009001002",
+     "endToken": "44009001002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.JA.ACTS.9.1-19, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "GAL 1:6",
+     "startToken": "48001006001",
+     "endToken": "48001006001",
+     "sourceHash": "834a732db75e75b10d40722bc47ffdfab0e6f37e29415d814a7e807d33565f78"
+    },
+    "text": "θαυμάζω",
+    "status": "extant",
+    "editionRef": "SRC.SE8.GAL.1.6-17, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "1TH 1:2",
+     "startToken": "52001002001",
+     "endToken": "52001002001",
+     "sourceHash": "2ca0e5e5d778a2df9c2757e2893240761eab7326661abdd10af203bcf57f0687"
+    },
+    "text": "εὐχαριστέω",
+    "status": "extant",
+    "editionRef": "SRC.SE8.1THESS.1.2-10, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.028",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "a7370a4e6757d1ca5943e9259e0a13dfc5e0d3973b46e7228b514b70474419a0"
+    },
+    "text": "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν\nLinguistically Admissible\nConversion of a zealous persecutor provides an asymmetric historical datum alongside Christ's personal identification with persecuted believers\nDirectly grounded in ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις and σκεῦος ἐκλογῆς in P45, א, A, B, and E (without the TR goads harmonization), independently corroborated in outline by Paul's first-person testimony in Gal 1:13-17.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.028 verdict 1, R.JA.ACTS9.HOSTILE_WITNESS_CONVERSION, SRC.NT.JA.ACTS.9.1-19"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.028",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "c7de1f0b0d9ff04b3fb4a0ca2fb62a9aa2db75ce42254d7b925c6e6576f35aa3"
+    },
+    "text": "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν\nLinguistically Admissible\nPaul grounds his message in divine revelation and an independent post-call timeline\nDirectly reflects ἀνάθεμα ἔστω (1:8), οὐ προσανεθέμην σαρκὶ καὶ αἵματι (1:16), and the Arabia-Damascus sequence (1:17-18) attested across P46, א, A, and B.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.028 verdict 2, R.SE8.GAL1.APOSTOLIC_TIMELINE, SRC.SE8.GAL.1.6-17"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.028",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "2155c5af491bccab420c1032e062817cf87f02fe536e2d8a3d35b200581d8536"
+    },
+    "text": "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν\nLinguistically Admissible\nThe earliest surviving letter already attests turning from idols, resurrection, and expectation of Jesus from heaven\nDirectly anchored in 1:3 and 1:9-10 (ἐπεστρέψατε ... ἀπὸ τῶν εἰδώλων, ἀναμένειν τὸν υἱὸν αὐτοῦ ... ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν) preserved in P46, א, A, and B within a c. 50-51 CE letter.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.028 verdict 3, R.SE8.1THESS1.EARLY_KERYGMA, SRC.SE8.1THESS.1.2-10"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.028",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "66bc1d30d8cb227f9c80ff912b302346083d73d6ba65bc589d1611e9dfde7e60"
+    },
+    "text": "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν\nLinguistically Constrained\nActs 9:23-26 and Galatians 1:17-18 narrate an identical uncompacted chronological sequence without literary compression\nActs 9 omits Paul's sojourn in Arabia and compresses his Damascus stay into 'many days' before Jerusalem, whereas Gal 1:17-18 explicitly inserts Arabia and a three-year interval, requiring recognition of narrative compression in Acts rather than flat chronological identity.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.028 verdict 4, PHIL.ECE.028.local.4, SRC.NT.JA.ACTS.9.1-19, SRC.SE8.GAL.1.6-17, SRC.SE8.1THESS.1.2-10"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν",
+      "senseId": "R.JA.ACTS9.HOSTILE_WITNESS_CONVERSION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις and σκεῦος ἐκλογῆς in P45, א, A, B, and E (without the TR goads harmonization), independently corroborated in outline by Paul's first-person testimony in Gal 1:13-17.",
+    "citation": "PHIL.ECE.028 verdict 1, R.JA.ACTS9.HOSTILE_WITNESS_CONVERSION, SRC.NT.JA.ACTS.9.1-19",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν",
+      "senseId": "R.SE8.GAL1.APOSTOLIC_TIMELINE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly reflects ἀνάθεμα ἔστω (1:8), οὐ προσανεθέμην σαρκὶ καὶ αἵματι (1:16), and the Arabia-Damascus sequence (1:17-18) attested across P46, א, A, and B.",
+    "citation": "PHIL.ECE.028 verdict 2, R.SE8.GAL1.APOSTOLIC_TIMELINE, SRC.SE8.GAL.1.6-17",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν",
+      "senseId": "R.SE8.1THESS1.EARLY_KERYGMA"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly anchored in 1:3 and 1:9-10 (ἐπεστρέψατε ... ἀπὸ τῶν εἰδώλων, ἀναμένειν τὸν υἱὸν αὐτοῦ ... ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν) preserved in P46, א, A, and B within a c. 50-51 CE letter.",
+    "citation": "PHIL.ECE.028 verdict 3, R.SE8.1THESS1.EARLY_KERYGMA, SRC.SE8.1THESS.1.2-10",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Acts 9 omits Paul's sojourn in Arabia and compresses his Damascus stay into 'many days' before Jerusalem, whereas Gal 1:17-18 explicitly inserts Arabia and a three-year interval, requiring recognition of narrative compression in Acts rather than flat chronological identity.",
+    "citation": "PHIL.ECE.028 verdict 4, PHIL.ECE.028.local.4, SRC.NT.JA.ACTS.9.1-19, SRC.SE8.GAL.1.6-17, SRC.SE8.1THESS.1.2-10",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν",
+      "senseId": "PHIL.ECE.028.local.4"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Acts 9 omits Paul's sojourn in Arabia and compresses his Damascus stay into 'many days' before Jerusalem, whereas Gal 1:17-18 explicitly inserts Arabia and a three-year interval, requiring recognition of narrative compression in Acts rather than flat chronological identity.",
+    "citation": "PHIL.ECE.028 verdict 4, PHIL.ECE.028.local.4, SRC.NT.JA.ACTS.9.1-19, SRC.SE8.GAL.1.6-17, SRC.SE8.1THESS.1.2-10",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At Acts 9:1-19, P45 (extant at vv. 1-6, 16-19), Sinaiticus (א, 01), Alexandrinus (A, 02), Vaticanus (B, 03), and Laudianus (E, 08) all omit the later Textus Receptus expansion in vv. 5-6 ('hard for you to kick against the goads', imported from Acts 26:14 via Latin traditions; Bezae D is lacunose across Acts 8:29-10:14). Comparison across Acts 9:7 and 22:9 shows known narrative variation on what Paul's companions heard, while Gal 1:13-17 independently corroborates Paul's prior persecution and Damascus reversal. At Gal 1:6-17, P46 (c. 200 CE), א, A, and B preserve the curse and itinerary solidly, with NA28 bracketing minor expansions [Χριστοῦ] (v. 6, omitted by P46), [ὑμῖν] (v. 8), and [ὁ θεὸς] (v. 15, omitted by P46 and B). At 1 Thess 1:2-10, P46 is fragmentary in 1 Thess 1 but preserves 1:9-10 alongside א, A, and B; NA28 brackets [τῶν] before νεκρῶν in v. 10 (included by P46, א, A, C; omitted by B, D)."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "θαυμάζω"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "εὐχαριστέω"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Conversion of a zealous persecutor provides an asymmetric historical datum alongside Christ's personal identification with persecuted believers",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν\nLinguistically Admissible\nConversion of a zealous persecutor provides an asymmetric historical datum alongside Christ's personal identification with persecuted believers\nDirectly grounded in ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις and σκεῦος ἐκλογῆς in P45, א, A, B, and E (without the TR goads harmonization), independently corroborated in outline by Paul's first-person testimony in Gal 1:13-17."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Conversion of a zealous persecutor provides an asymmetric historical datum alongside Christ's personal identification with persecuted believers",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν\nLinguistically Admissible\nConversion of a zealous persecutor provides an asymmetric historical datum alongside Christ's personal identification with persecuted believers\nDirectly grounded in ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις and σκεῦος ἐκλογῆς in P45, א, A, B, and E (without the TR goads harmonization), independently corroborated in outline by Paul's first-person testimony in Gal 1:13-17."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Paul grounds his message in divine revelation and an independent post-call timeline",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν\nLinguistically Admissible\nPaul grounds his message in divine revelation and an independent post-call timeline\nDirectly reflects ἀνάθεμα ἔστω (1:8), οὐ προσανεθέμην σαρκὶ καὶ αἵματι (1:16), and the Arabia-Damascus sequence (1:17-18) attested across P46, א, A, and B."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Paul grounds his message in divine revelation and an independent post-call timeline",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν\nLinguistically Admissible\nPaul grounds his message in divine revelation and an independent post-call timeline\nDirectly reflects ἀνάθεμα ἔστω (1:8), οὐ προσανεθέμην σαρκὶ καὶ αἵματι (1:16), and the Arabia-Damascus sequence (1:17-18) attested across P46, א, A, and B."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. The earliest surviving letter already attests turning from idols, resurrection, and expectation of Jesus from heaven",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν\nLinguistically Admissible\nThe earliest surviving letter already attests turning from idols, resurrection, and expectation of Jesus from heaven\nDirectly anchored in 1:3 and 1:9-10 (ἐπεστρέψατε ... ἀπὸ τῶν εἰδώλων, ἀναμένειν τὸν υἱὸν αὐτοῦ ... ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν) preserved in P46, א, A, and B within a c. 50-51 CE letter."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. The earliest surviving letter already attests turning from idols, resurrection, and expectation of Jesus from heaven",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν\nLinguistically Admissible\nThe earliest surviving letter already attests turning from idols, resurrection, and expectation of Jesus from heaven\nDirectly anchored in 1:3 and 1:9-10 (ἐπεστρέψατε ... ἀπὸ τῶν εἰδώλων, ἀναμένειν τὸν υἱὸν αὐτοῦ ... ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν) preserved in P46, א, A, and B within a c. 50-51 CE letter."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. Acts 9:23-26 and Galatians 1:17-18 narrate an identical uncompacted chronological sequence without literary compression",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν\nLinguistically Constrained\nActs 9:23-26 and Galatians 1:17-18 narrate an identical uncompacted chronological sequence without literary compression\nActs 9 omits Paul's sojourn in Arabia and compresses his Damascus stay into 'many days' before Jerusalem, whereas Gal 1:17-18 explicitly inserts Arabia and a three-year interval, requiring recognition of narrative compression in Acts rather than flat chronological identity."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. Acts 9:23-26 and Galatians 1:17-18 narrate an identical uncompacted chronological sequence without literary compression",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν\nLinguistically Constrained\nActs 9:23-26 and Galatians 1:17-18 narrate an identical uncompacted chronological sequence without literary compression\nActs 9 omits Paul's sojourn in Arabia and compresses his Damascus stay into 'many days' before Jerusalem, whereas Gal 1:17-18 explicitly inserts Arabia and a three-year interval, requiring recognition of narrative compression in Acts rather than flat chronological identity."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.028",
+    "hingeOrDomain": "Hostile-witness conversion, independent Pauline timeline, and c. 50-51 CE earliest kerygma",
+    "title": "Damascus conversion (Acts 9:1-19), independent apostolic timeline (Galatians 1:6-17), and c. 50 CE kerygma (1 Thessalonians 1:2-10)",
+    "sourceIds": [
+     "SRC.NT.JA.ACTS.9.1-19",
+     "SRC.SE8.GAL.1.6-17",
+     "SRC.SE8.1THESS.1.2-10"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις … σκεῦος ἐκλογῆς ἐστίν μοι οὗτος / ἀνάθεμα ἔστω … οὐ προσανεθέμην σαρκὶ καὶ αἵματι … ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν / ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων … ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν",
+    "transliteration": "egō eimi Iēsous hon sy diōkeis … skeuos eklogēs estin moi houtos / anathema estō … ou prosanethemēn sarki kai haimati … apēlthon eis Arabian kai palin hypestrepsa eis Damaskon / epestrepsate pros ton theon apo tōn eidōlōn … anamenein ton huion autou ek tōn ouranōn, hon ēgeiren ek [tōn] nekrōn",
+    "morphologicalAndSyntacticAnalysis": "In Acts 9:4-5, 15 the voice identifies persecution of disciples directly with Jesus himself via present active indicative διώκεις ('I am Jesus whom you are persecuting') and designates Saul σκεῦος ἐκλογῆς ('a vessel of choice', genitive of quality) with articular purpose infinitive τοῦ βαστάσαι τὸ ὄνομά μου ('to carry my name' before nations, kings, and Israel). In Gal 1:6-17 Paul writes in the first person, using present middle μετατίθεσθε ('you are quickly deserting') and covenantal curse formula ἀνάθεμα ἔστω even against himself or an angel (v. 8). In vv. 15-17, echoing prophetic-call language from Jer 1:5 and Isa 49:1, Paul uses aorist middle οὐ προσανεθέμην σαρκὶ καὶ αἵματι ('I did not consult flesh and blood') and anchors his independent post-call itinerary with two aorists: ἀπῆλθον εἰς Ἀραβίαν καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν ('I went away into Arabia and returned again to Damascus') before visiting Jerusalem three years later (1:18). In 1 Thess 1:2-10, dated c. 50-51 CE as the earliest surviving New Testament writing, aorist active ἐπεστρέψατε ('you turned to God from idols') governs two complementary present infinitives: δουλεύειν θεῷ ζῶντι καὶ ἀληθινῷ ('to serve a living and true God') and NT hapax ἀναμένειν ('to wait expectantly for his Son from heaven, whom he raised from the dead', aorist ἤγειρεν), documenting resurrection and high messianic expectation within two decades of the crucifixion.",
+    "secondTempleAndManuscriptEvidence": "At Acts 9:1-19, P45 (extant at vv. 1-6, 16-19), Sinaiticus (א, 01), Alexandrinus (A, 02), Vaticanus (B, 03), and Laudianus (E, 08) all omit the later Textus Receptus expansion in vv. 5-6 ('hard for you to kick against the goads', imported from Acts 26:14 via Latin traditions; Bezae D is lacunose across Acts 8:29-10:14). Comparison across Acts 9:7 and 22:9 shows known narrative variation on what Paul's companions heard, while Gal 1:13-17 independently corroborates Paul's prior persecution and Damascus reversal. At Gal 1:6-17, P46 (c. 200 CE), א, A, and B preserve the curse and itinerary solidly, with NA28 bracketing minor expansions [Χριστοῦ] (v. 6, omitted by P46), [ὑμῖν] (v. 8), and [ὁ θεὸς] (v. 15, omitted by P46 and B). At 1 Thess 1:2-10, P46 is fragmentary in 1 Thess 1 but preserves 1:9-10 alongside א, A, and B; NA28 brackets [τῶν] before νεκρῶν in v. 10 (included by P46, א, A, C; omitted by B, D).",
+    "readingVerdicts": [
+     {
+      "readingId": "R.JA.ACTS9.HOSTILE_WITNESS_CONVERSION",
+      "readingLabel": "Conversion of a zealous persecutor provides an asymmetric historical datum alongside Christ's personal identification with persecuted believers",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις and σκεῦος ἐκλογῆς in P45, א, A, B, and E (without the TR goads harmonization), independently corroborated in outline by Paul's first-person testimony in Gal 1:13-17."
+     },
+     {
+      "readingId": "R.SE8.GAL1.APOSTOLIC_TIMELINE",
+      "readingLabel": "Paul grounds his message in divine revelation and an independent post-call timeline",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly reflects ἀνάθεμα ἔστω (1:8), οὐ προσανεθέμην σαρκὶ καὶ αἵματι (1:16), and the Arabia-Damascus sequence (1:17-18) attested across P46, א, A, and B."
+     },
+     {
+      "readingId": "R.SE8.1THESS1.EARLY_KERYGMA",
+      "readingLabel": "The earliest surviving letter already attests turning from idols, resurrection, and expectation of Jesus from heaven",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly anchored in 1:3 and 1:9-10 (ἐπεστρέψατε ... ἀπὸ τῶν εἰδώλων, ἀναμένειν τὸν υἱὸν αὐτοῦ ... ὃν ἤγειρεν ἐκ [τῶν] νεκρῶν) preserved in P46, א, A, and B within a c. 50-51 CE letter."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Acts 9:23-26 and Galatians 1:17-18 narrate an identical uncompacted chronological sequence without literary compression",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Acts 9 omits Paul's sojourn in Arabia and compresses his Damascus stay into 'many days' before Jerusalem, whereas Gal 1:17-18 explicitly inserts Arabia and a three-year interval, requiring recognition of narrative compression in Acts rather than flat chronological identity."
+     }
+    ],
+    "frictionResolutionSummary": "Acts 9, Galatians 1, and c. 50-51 CE 1 Thessalonians 1 exhibit independent narrative and epistolary lines converging on Paul's hostile-persecutor reversal and early resurrection proclamation without flattening genuine chronological compression between Acts 9 and Gal 1. The formal testimony theorem separates a single echoed group claim from genuinely independent interviews whenever more than one independent witness reports.",
+    "formalWitnessTheorem": "DDF.History.HistoricalInferenceAndBayesianTestimony.group_claim_vs_interviews",
+    "witnessModuleName": "DDF.History.HistoricalInferenceAndBayesianTestimony",
+    "witnessTypeSignature": "∀ (p : unitInterval.Elem), Real.instLT.lt (instHDiv.hDiv (One.toOfNat1.ofNat 1) (instOfNatAtLeastTwo.ofNat 2)) p.val → ∀ (hp : Real.instLT.lt p.val (One.toOfNat1.ofNat 1)) {k : Nat}, instLTNat.lt ((instOfNatNat 0).ofNat 0) k → Exists fun support ↦ And (Eq (DDF.History.HistoricalInferenceAndBayesianTestimony.protocolFactor DDF.History.HistoricalInferenceAndBayesianTestimony.literaryLaw p k support) (instHDiv.hDiv p.val (instHSub.hSub (One.toOfNat1.ofNat 1) p.val))) (Iff (Real.instLT.lt (DDF.History.HistoricalInferenceAndBayesianTestimony.protocolFactor DDF.History.HistoricalInferenceAndBayesianTestimony.literaryLaw p k support) (DDF.History.HistoricalInferenceAndBayesianTestimony.protocolFactor DDF.History.HistoricalInferenceAndBayesianTestimony.interviewLaw p k ⋯)) (instLTNat.lt ((instOfNatNat 1).ofNat 1) k))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.JA.ACTS.9.1-19",
+     "kind": "Scripture",
+     "title": "Acts 9:1-19: Damascus Road Encounter and Conversion of a Hostile Persecutor",
+     "sourceDigest": "4788ae8d3dc92b46802411ca32de93edad0557102588b116ee0de5ec38af1df1",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P45 (vv. 1-6, 16-19) / Sinaiticus (01) / Vaticanus (03) / Alexandrinus (02)",
+       "variantNote": "All early Greek witnesses omit the Textus Receptus expansion in vv. 5-6 ('hard for you to kick against the goads' imported from Acts 26:14 and Latin versions); Bezae (05) is lacunose across Acts 8:29-10:14.",
+       "stability": "High stability in Alexandrian text; later harmonizations from Acts 22 and 26 easily isolated"
+      },
+      {
+       "editionOrManuscript": "Laudianus (08)",
+       "variantNote": "Laudianus corroborates the Greek text without the goads interpolation, preserving the direct Christological identification ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις.",
+       "stability": "High stability"
+      }
+     ],
+     "blocks": "grc/05-acts.tlr|ACT 9:1-19",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE8.GAL.1.6-17",
+     "kind": "Scripture",
+     "title": "Galatians 1:6-17: Desertion to another gospel, curse on alteration, and Paul's call to the nations",
+     "sourceDigest": "22eb35ee9f196c48ac1254cc90971037a9628e833e3c9b8464f013de8f7373c7",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 / Sinaiticus (01) / Alexandrinus (02) / Vaticanus (03)",
+       "variantNote": "Quoted from 1:6-8, 1:15-17. NA28 brackets [Χριστοῦ] in v. 6 (omitted by P46, 010, 012), [ὑμῖν] in v. 8, and [ὁ θεὸς] in v. 15 (omitted by P46 and 03); none alters the argument's grammar or timeline.",
+       "stability": "High structural stability; minor bracketed expansions in NA28"
+      }
+     ],
+     "blocks": "grc/09-galatians.tlr|GAL 1:6-17",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE8.1THESS.1.2-10",
+     "kind": "Scripture",
+     "title": "1 Thessalonians 1:2-10: Work of faith, labor of love, endurance of hope, and turning from idols",
+     "sourceDigest": "8b4e32d53a90e4f7d1d03ed5c52eda39665766f23fae4c63219c235b2095ac3c",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Sinaiticus (01) / Alexandrinus (02) / Vaticanus (03)",
+       "variantNote": "Quoted from 1:3, 1:9-10. P46 is fragmentary in 1 Thessalonians 1 but preserves 1:9-10; NA28 brackets [τῶν] before νεκρῶν in v. 10 (included by P46, 01, 02, 04; omitted by 03, 06).",
+       "stability": "High stability across early papyrus and uncial witnesses (letter dated c. 50-51 CE)"
+      }
+     ],
+     "blocks": "grc/13-1thessalonians.tlr|1TH 1:2-10",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.JA.ACTS9.HOSTILE_WITNESS_CONVERSION",
+     "sourceId": "SRC.NT.JA.ACTS.9.1-19",
+     "label": "Conversion of a zealous persecutor provides an asymmetric historical datum alongside Christ's personal identification with persecuted believers",
+     "originalBasis": "ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις paired with transformation into σκεῦος ἐκλογῆς before nations, kings, and Israel",
+     "formalParameterTag": "history.testimony.hostile_persecutor_conversion_datum",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE8.GAL1.APOSTOLIC_TIMELINE",
+     "sourceId": "SRC.SE8.GAL.1.6-17",
+     "label": "Paul grounds his message in divine revelation and an independent post-call timeline",
+     "originalBasis": "Paul places even himself or an angel under ἀνάθεμα for altering the message (v. 8), states he did not consult flesh and blood (οὐ προσανεθέμην, v. 16), and records going to Arabia and Damascus before visiting Jerusalem (1:17-18).",
+     "formalParameterTag": "history.paul.gal1_independent_revelation_timeline",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE8.1THESS1.EARLY_KERYGMA",
+     "sourceId": "SRC.SE8.1THESS.1.2-10",
+     "label": "The earliest surviving letter already attests turning from idols, resurrection, and expectation of Jesus from heaven",
+     "originalBasis": "Written c. 50-51 CE, 1:3 pairs work of faith, labor of love, and endurance of hope, and 1:9-10 summarizes the founding proclamation as turning from idols to serve the living God and waiting for the risen Son.",
+     "formalParameterTag": "history.early_christianity.1thess1_c50_kerygma",
+     "isContested": false
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "675697ed860172be9f18d2725e4ac4ff4e3b7ffef9130f1a6a0f22119633fcd9"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Conversion of a zealous persecutor provides an asymmetric historical datum alongside Christ's personal identification with persecuted believers",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "675697ed860172be9f18d2725e4ac4ff4e3b7ffef9130f1a6a0f22119633fcd9"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Paul grounds his message in divine revelation and an independent post-call timeline",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "675697ed860172be9f18d2725e4ac4ff4e3b7ffef9130f1a6a0f22119633fcd9"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. The earliest surviving letter already attests turning from idols, resurrection, and expectation of Jesus from heaven",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "675697ed860172be9f18d2725e4ac4ff4e3b7ffef9130f1a6a0f22119633fcd9"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. Acts 9:23-26 and Galatians 1:17-18 narrate an identical uncompacted chronological sequence without literary compression",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "675697ed860172be9f18d2725e4ac4ff4e3b7ffef9130f1a6a0f22119633fcd9"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "675697ed860172be9f18d2725e4ac4ff4e3b7ffef9130f1a6a0f22119633fcd9"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "675697ed860172be9f18d2725e4ac4ff4e3b7ffef9130f1a6a0f22119633fcd9"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "675697ed860172be9f18d2725e4ac4ff4e3b7ffef9130f1a6a0f22119633fcd9"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "675697ed860172be9f18d2725e4ac4ff4e3b7ffef9130f1a6a0f22119633fcd9"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "675697ed860172be9f18d2725e4ac4ff4e3b7ffef9130f1a6a0f22119633fcd9"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "675697ed860172be9f18d2725e4ac4ff4e3b7ffef9130f1a6a0f22119633fcd9"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "675697ed860172be9f18d2725e4ac4ff4e3b7ffef9130f1a6a0f22119633fcd9"
+  }
+ ]
+}

@@ -1,0 +1,1283 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.FS.004",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.004",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "9bd6da9b15712370af6fd242de62fc5cb09774e4d50c0379d466b0c88bc16afe"
+    },
+    "text": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος",
+    "status": "extant",
+    "editionRef": "PHIL.FS.004 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.004",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "263168e789143e523144b24e116506f4f86628677561ac5466aa5e0886135469"
+    },
+    "text": "In Isa 66:24, 1QIsaᵃ (col. LIV, lines 17-18) preserves the description of the corpses, and the LXX names bodily remains, τὰ κῶλα. Judith 16:17 reuses the worms and fire and adds felt weeping. Rev 14:9-11 explicitly threatens the beast's worshippers with torment and no rest day or night. The ages formula qualifies the rising smoke of their torment. In Rev 20:10 the devil, beast and false prophet undergo unending torment. At 20:12 A has ἐνώπιον τοῦ θρόνου and mentions another book being opened. א has ἐπὶ τοῦ θρόνου and retains the reference to life in a shorter sequence without that opening clause. Verses 14-15 consign Death, Hades and those absent from the book of life to the lake called the second death. In 1 Cor 15:44 A, P46, א, B and C support εἰ ἔστιν. At 15:49 NA28 and B have future φορέσομεν, P46, A and C hortatory φορέσωμεν. At 15:51 B says not all sleep and all are changed, C says all sleep and not all are changed, and P46 has a negative in both clauses. The scope of transformation depends on the reading.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.004 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MAT 10:28",
+     "startToken": "40010028001",
+     "endToken": "40010028001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.MATT.10.28, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ISA 66:22",
+     "startToken": "230660220011",
+     "endToken": "230660220011",
+     "sourceHash": "142e1d483ccd567b40b6a23bb50059e228847f64266c575303cb728c0fb582e0"
+    },
+    "text": "כִּי",
+    "status": "extant",
+    "editionRef": "SRC.OT.WP.ISA.66.22-24, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "MAL 3:19",
+     "startToken": "390030190011",
+     "endToken": "390030190011",
+     "sourceHash": "142e1d483ccd567b40b6a23bb50059e228847f64266c575303cb728c0fb582e0"
+    },
+    "text": "כִּי",
+    "status": "extant",
+    "editionRef": "SRC.OT.MAL.4.1-3, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "REV 14:9",
+     "startToken": "66014009001",
+     "endToken": "66014009001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.REV.14.9-11, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S4B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "REV 20:10",
+     "startToken": "66020010001",
+     "endToken": "66020010001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.REV.20.10-15, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S5B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "1CO 15:35",
+     "startToken": "46015035001",
+     "endToken": "46015035001",
+     "sourceHash": "dde7d437df57c64967a34a026cc8cc949061cc2caca49b7d8c1c4463e80b62ab"
+    },
+    "text": "ἀλλά",
+    "status": "extant",
+    "editionRef": "SRC.NT.1COR.15.35-54, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.PREM.H4.VOLUNTARY_SEAL_POLICY",
+     "startToken": "S6",
+     "endToken": "S6",
+     "sourceHash": "205e026901ef15543c4e692b2cc56b273314c1c88953ecd65edecd1ce30f6598"
+    },
+    "text": "Hinge 4: Voluntary-Only Seal Assessment Policy for Terminal Cessation",
+    "status": "extant",
+    "editionRef": "SRC.PREM.H4.VOLUNTARY_SEAL_POLICY registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.004",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "04653fb8bd182ed6da37531bdc59f6ef17f3ab5aeeddb0e82990383d82f3e47a"
+    },
+    "text": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Constrained\nAn intrinsically persisting human life can undergo irreversible divine ruin\nBoth ψυχή and body can be destroyed. The lost sheep in Matt 10:6 and 18:12 illustrate a sense of ἀπόλλυμι compatible with persistence. First Timothy 6:16 predicates immortality uniquely of God. An account of intrinsic persistence through ruin requires further argument.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.004 verdict 1, R.GA.MATT10.28.RUIN_WITHOUT_EXTINCTION, SRC.NT.MATT.10.28"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.004",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "c24a08f81ddc00bd8d72b701903d4a3ea5302028aa8977a9b99f91a41f2bfec2"
+    },
+    "text": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Admissible\nDivine power to destroy both soul and body in Gehenna denotes real conditional cessation of life\nPairs transitive aorist ἀπολέσαι over both ψυχή and σῶμα with conditional immortality witnesses (1 Tim 6:16; 1 Cor 15:53; Mal 4:1-3), directly sustaining voluntary/conditional cessation as an admissible reading.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.004 verdict 2, R.GA.MATT10.28.ONTOLOGICAL_DESTRUCTION, SRC.NT.MATT.10.28"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.004",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "802931268165ced3e82a67d46cda929c42fd027139556d724f6c6bca137414f0"
+    },
+    "text": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Ruled Out\nThe warning exempts ψυχή from the divine ability named by ἀπολέσαι\nThe one infinitive takes the coordinated objects ψυχήν and σῶμα. The stated power reaches both, whether destruction is understood as ruin or loss of life.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.004 verdict 3, R.PHIL.FS004.R1, SRC.NT.MATT.10.28"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.004",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "7ce9023b1f438a06699109b0e502fdee2693545d90bf003a4bfb715e4034709f"
+    },
+    "text": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Ruled Out\nIsaiah's word for the objects on view literally denotes conscious, tormented souls\nThe Hebrew construct names corpses. The possessive suffix on their worm identifies whose bodies are in view and assigns sensation to no one.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.004 verdict 4, R.PHIL.FS004.R2, SRC.OT.WP.ISA.66.22-24"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.004",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "50e9ab658e8d3ac69c8b1e383e4c1092e346b09930f7cf733435a63a2efef4f0"
+    },
+    "text": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Admissible\nThe warning establishes power over the whole person\nThe participle of ability warrants the imperative to fear. It leaves the actual fate of particular people open.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.004 verdict 5, R.GA.MATT10.28.WARNING_CAPABILITY, SRC.NT.MATT.10.28"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.004",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "82cbb5a157c8e7d7cd97e3baaba8e5c27fcc1e2c908f46b23c49265de664519c"
+    },
+    "text": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Admissible\nSecond death signifies final loss of life\nDeath names the fate, and the corpses, stubble, and ashes supply concrete precedents for irreversible destruction.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.004 verdict 6, R.ER.REV20.SECOND_DEATH_EXTINCTION, SRC.NT.REV.20.10-15"
+   },
+   {
+    "id": "decision7",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.004",
+     "startToken": "decision7",
+     "endToken": "decision7",
+     "sourceHash": "649f7ab314f0aed05f55f7dfd9b6ebddcc11677e32b6e12a2c34eca4ccc762f7"
+    },
+    "text": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Constrained\nGod sustains human beings to share the unending penalty of the devil\nRev 14:9-11 describes the human worshippers' experience and the enduring smoke. Rev 20:10 assigns unending torment to three figures. Extending that duration and experience to every person in 20:15 requires another inference.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.004 verdict 7, R.ER.REV20.ECT_SHARED_FATE, SRC.NT.REV.20.10-15"
+   },
+   {
+    "id": "decision8",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.004",
+     "startToken": "decision8",
+     "endToken": "decision8",
+     "sourceHash": "d2c9a14c766c4512d7d712da2b157c6b4af51b8d39857b3c9697a29fea88d452"
+    },
+    "text": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Constrained\nThe lake consumes evil and its human subjects eventually return\nDeath and Hades are personified, so a figurative reading is available. No verb here describes purification or a person's departure from the lake.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.004 verdict 8, R.ER.REV20.REFINING_CRUCIBLE, SRC.NT.REV.20.10-15"
+   }
+  ],
+  "tags": [
+   {
+    "id": "Q1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Both ψυχή and body can be destroyed. The lost sheep in Matt 10:6 and 18:12 illustrate a sense of ἀπόλλυμι compatible with persistence. First Timothy 6:16 predicates immortality uniquely of God. An account of intrinsic persistence through ruin requires further argument.",
+    "citation": "PHIL.FS.004 verdict 1, R.GA.MATT10.28.RUIN_WITHOUT_EXTINCTION, SRC.NT.MATT.10.28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος",
+      "senseId": "R.GA.MATT10.28.RUIN_WITHOUT_EXTINCTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Both ψυχή and body can be destroyed. The lost sheep in Matt 10:6 and 18:12 illustrate a sense of ἀπόλλυμι compatible with persistence. First Timothy 6:16 predicates immortality uniquely of God. An account of intrinsic persistence through ruin requires further argument.",
+    "citation": "PHIL.FS.004 verdict 1, R.GA.MATT10.28.RUIN_WITHOUT_EXTINCTION, SRC.NT.MATT.10.28",
+    "requires": [
+     "Q1"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος",
+      "senseId": "R.GA.MATT10.28.ONTOLOGICAL_DESTRUCTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Pairs transitive aorist ἀπολέσαι over both ψυχή and σῶμα with conditional immortality witnesses (1 Tim 6:16; 1 Cor 15:53; Mal 4:1-3), directly sustaining voluntary/conditional cessation as an admissible reading.",
+    "citation": "PHIL.FS.004 verdict 2, R.GA.MATT10.28.ONTOLOGICAL_DESTRUCTION, SRC.NT.MATT.10.28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The one infinitive takes the coordinated objects ψυχήν and σῶμα. The stated power reaches both, whether destruction is understood as ruin or loss of life.",
+    "citation": "PHIL.FS.004 verdict 3, R.PHIL.FS004.R1, SRC.NT.MATT.10.28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The Hebrew construct names corpses. The possessive suffix on their worm identifies whose bodies are in view and assigns sensation to no one.",
+    "citation": "PHIL.FS.004 verdict 4, R.PHIL.FS004.R2, SRC.OT.WP.ISA.66.22-24",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος",
+      "senseId": "R.GA.MATT10.28.WARNING_CAPABILITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The participle of ability warrants the imperative to fear. It leaves the actual fate of particular people open.",
+    "citation": "PHIL.FS.004 verdict 5, R.GA.MATT10.28.WARNING_CAPABILITY, SRC.NT.MATT.10.28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος",
+      "senseId": "R.ER.REV20.SECOND_DEATH_EXTINCTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Death names the fate, and the corpses, stubble, and ashes supply concrete precedents for irreversible destruction.",
+    "citation": "PHIL.FS.004 verdict 6, R.ER.REV20.SECOND_DEATH_EXTINCTION, SRC.NT.REV.20.10-15",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q7",
+    "action": {
+     "selectWitness": {
+      "site": "decision7",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Rev 14:9-11 describes the human worshippers' experience and the enduring smoke. Rev 20:10 assigns unending torment to three figures. Extending that duration and experience to every person in 20:15 requires another inference.",
+    "citation": "PHIL.FS.004 verdict 7, R.ER.REV20.ECT_SHARED_FATE, SRC.NT.REV.20.10-15",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R7",
+    "action": {
+     "selectSense": {
+      "site": "decision7",
+      "lemmaName": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος",
+      "senseId": "R.ER.REV20.ECT_SHARED_FATE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Rev 14:9-11 describes the human worshippers' experience and the enduring smoke. Rev 20:10 assigns unending torment to three figures. Extending that duration and experience to every person in 20:15 requires another inference.",
+    "citation": "PHIL.FS.004 verdict 7, R.ER.REV20.ECT_SHARED_FATE, SRC.NT.REV.20.10-15",
+    "requires": [
+     "Q7"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q8",
+    "action": {
+     "selectWitness": {
+      "site": "decision8",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Death and Hades are personified, so a figurative reading is available. No verb here describes purification or a person's departure from the lake.",
+    "citation": "PHIL.FS.004 verdict 8, R.ER.REV20.REFINING_CRUCIBLE, SRC.NT.REV.20.10-15",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R8",
+    "action": {
+     "selectSense": {
+      "site": "decision8",
+      "lemmaName": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος",
+      "senseId": "R.ER.REV20.REFINING_CRUCIBLE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Death and Hades are personified, so a figurative reading is available. No verb here describes purification or a person's departure from the lake.",
+    "citation": "PHIL.FS.004 verdict 8, R.ER.REV20.REFINING_CRUCIBLE, SRC.NT.REV.20.10-15",
+    "requires": [
+     "Q8"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "In Isa 66:24, 1QIsaᵃ (col. LIV, lines 17-18) preserves the description of the corpses, and the LXX names bodily remains, τὰ κῶλα. Judith 16:17 reuses the worms and fire and adds felt weeping. Rev 14:9-11 explicitly threatens the beast's worshippers with torment and no rest day or night. The ages formula qualifies the rising smoke of their torment. In Rev 20:10 the devil, beast and false prophet undergo unending torment. At 20:12 A has ἐνώπιον τοῦ θρόνου and mentions another book being opened. א has ἐπὶ τοῦ θρόνου and retains the reference to life in a shorter sequence without that opening clause. Verses 14-15 consign Death, Hades and those absent from the book of life to the lake called the second death. In 1 Cor 15:44 A, P46, א, B and C support εἰ ἔστιν. At 15:49 NA28 and B have future φορέσομεν, P46, A and C hortatory φορέσωμεν. At 15:51 B says not all sleep and all are changed, C says all sleep and not all are changed, and P46 has a negative in both clauses. The scope of transformation depends on the reading."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "כִּי"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "כִּי"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     },
+     {
+      "site": "S4B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     },
+     {
+      "site": "S5B0",
+      "status": "extant",
+      "contains": [
+       "ἀλλά"
+      ]
+     },
+     {
+      "site": "S6",
+      "status": "extant",
+      "contains": [
+       "Hinge 4: Voluntary-Only Seal Assessment Policy for Terminal Cessation"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Constrained. An intrinsically persisting human life can undergo irreversible divine ruin",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Constrained\nAn intrinsically persisting human life can undergo irreversible divine ruin\nBoth ψυχή and body can be destroyed. The lost sheep in Matt 10:6 and 18:12 illustrate a sense of ἀπόλλυμι compatible with persistence. First Timothy 6:16 predicates immortality uniquely of God. An account of intrinsic persistence through ruin requires further argument."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test subject to the recorded constraint. An intrinsically persisting human life can undergo irreversible divine ruin",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Constrained\nAn intrinsically persisting human life can undergo irreversible divine ruin\nBoth ψυχή and body can be destroyed. The lost sheep in Matt 10:6 and 18:12 illustrate a sense of ἀπόλλυμι compatible with persistence. First Timothy 6:16 predicates immortality uniquely of God. An account of intrinsic persistence through ruin requires further argument."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Divine power to destroy both soul and body in Gehenna denotes real conditional cessation of life",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Admissible\nDivine power to destroy both soul and body in Gehenna denotes real conditional cessation of life\nPairs transitive aorist ἀπολέσαι over both ψυχή and σῶμα with conditional immortality witnesses (1 Tim 6:16; 1 Cor 15:53; Mal 4:1-3), directly sustaining voluntary/conditional cessation as an admissible reading."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Divine power to destroy both soul and body in Gehenna denotes real conditional cessation of life",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Admissible\nDivine power to destroy both soul and body in Gehenna denotes real conditional cessation of life\nPairs transitive aorist ἀπολέσαι over both ψυχή and σῶμα with conditional immortality witnesses (1 Tim 6:16; 1 Cor 15:53; Mal 4:1-3), directly sustaining voluntary/conditional cessation as an admissible reading."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Ruled Out. The warning exempts ψυχή from the divine ability named by ἀπολέσαι",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Ruled Out\nThe warning exempts ψυχή from the divine ability named by ἀπολέσαι\nThe one infinitive takes the coordinated objects ψυχήν and σῶμα. The stated power reaches both, whether destruction is understood as ruin or loss of life."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Apply exclusion of The warning exempts ψυχή from the divine ability named by ἀπολέσαι",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Ruled Out\nThe warning exempts ψυχή from the divine ability named by ἀπολέσαι\nThe one infinitive takes the coordinated objects ψυχήν and σῶμα. The stated power reaches both, whether destruction is understood as ruin or loss of life."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Ruled Out. Isaiah's word for the objects on view literally denotes conscious, tormented souls",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Ruled Out\nIsaiah's word for the objects on view literally denotes conscious, tormented souls\nThe Hebrew construct names corpses. The possessive suffix on their worm identifies whose bodies are in view and assigns sensation to no one."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Apply exclusion of Isaiah's word for the objects on view literally denotes conscious, tormented souls",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Ruled Out\nIsaiah's word for the objects on view literally denotes conscious, tormented souls\nThe Hebrew construct names corpses. The possessive suffix on their worm identifies whose bodies are in view and assigns sensation to no one."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. The warning establishes power over the whole person",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Admissible\nThe warning establishes power over the whole person\nThe participle of ability warrants the imperative to fear. It leaves the actual fate of particular people open."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. The warning establishes power over the whole person",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Admissible\nThe warning establishes power over the whole person\nThe participle of ability warrants the imperative to fear. It leaves the actual fate of particular people open."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. Second death signifies final loss of life",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Admissible\nSecond death signifies final loss of life\nDeath names the fate, and the corpses, stubble, and ashes supply concrete precedents for irreversible destruction."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. Second death signifies final loss of life",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Admissible\nSecond death signifies final loss of life\nDeath names the fate, and the corpses, stubble, and ashes supply concrete precedents for irreversible destruction."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record7",
+    "label": "Recorded as Linguistically Constrained. God sustains human beings to share the unending penalty of the devil",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Constrained\nGod sustains human beings to share the unending penalty of the devil\nRev 14:9-11 describes the human worshippers' experience and the enduring smoke. Rev 20:10 assigns unending torment to three figures. Extending that duration and experience to every person in 20:15 requires another inference."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply7",
+    "label": "Test subject to the recorded constraint. God sustains human beings to share the unending penalty of the devil",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Constrained\nGod sustains human beings to share the unending penalty of the devil\nRev 14:9-11 describes the human worshippers' experience and the enduring smoke. Rev 20:10 assigns unending torment to three figures. Extending that duration and experience to every person in 20:15 requires another inference."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R7"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record8",
+    "label": "Recorded as Linguistically Constrained. The lake consumes evil and its human subjects eventually return",
+    "evidence": [
+     {
+      "site": "decision8",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Constrained\nThe lake consumes evil and its human subjects eventually return\nDeath and Hades are personified, so a figurative reading is available. No verb here describes purification or a person's departure from the lake."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply8",
+    "label": "Test subject to the recorded constraint. The lake consumes evil and its human subjects eventually return",
+    "evidence": [
+     {
+      "site": "decision8",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος\nLinguistically Constrained\nThe lake consumes evil and its human subjects eventually return\nDeath and Hades are personified, so a figurative reading is available. No verb here describes purification or a person's departure from the lake."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R8"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.FS.004",
+    "hingeOrDomain": "Hinge 4, mortality and the grounds of final judgment",
+    "title": "The whole person, the corpses, and the second death",
+    "sourceIds": [
+     "SRC.NT.MATT.10.28",
+     "SRC.OT.WP.ISA.66.22-24",
+     "SRC.OT.MAL.4.1-3",
+     "SRC.NT.REV.14.9-11",
+     "SRC.NT.REV.20.10-15",
+     "SRC.NT.1COR.15.35-54",
+     "SRC.PREM.H4.VOLUNTARY_SEAL_POLICY"
+    ],
+    "language": "Greek",
+    "originalPhrase": "καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ / פִגְרֵי / שֹׁרֶשׁ וְעָנָף / ὁ θάνατος ὁ δεύτερος",
+    "transliteration": "kai psychēn kai sōma apolesai en geennē / pigrê / šōreš wəʿānāp̄ / ho thanatos ho deuteros",
+    "morphologicalAndSyntacticAnalysis": "Matt 10:28 contrasts the limits of human killers with the capacity of the one to be feared. Both accusatives depend on ἀπολέσαι, the aorist active infinitive governed by δυνάμενον. ψυχή is within the scope of divine destruction. ἀπόλλυμι can also describe ruin or loss (the lost sheep in Matt 10:6). In Isa 66:24 פִגְרֵי is the plural construct of פֶּגֶר, a corpse. People see the dead rebels. The worm and the fire are the subjects of the enduring activity. Mal 4:1 (MT 3:19) leaves the wicked neither root nor branch. In 1 Tim 6:16 God alone possesses immortality, ὁ μόνος ἔχων ἀθανασίαν. In 1 Cor 15:53 the mortal puts it on.",
+    "secondTempleAndManuscriptEvidence": "In Isa 66:24, 1QIsaᵃ (col. LIV, lines 17-18) preserves the description of the corpses, and the LXX names bodily remains, τὰ κῶλα. Judith 16:17 reuses the worms and fire and adds felt weeping. Rev 14:9-11 explicitly threatens the beast's worshippers with torment and no rest day or night. The ages formula qualifies the rising smoke of their torment. In Rev 20:10 the devil, beast and false prophet undergo unending torment. At 20:12 A has ἐνώπιον τοῦ θρόνου and mentions another book being opened. א has ἐπὶ τοῦ θρόνου and retains the reference to life in a shorter sequence without that opening clause. Verses 14-15 consign Death, Hades and those absent from the book of life to the lake called the second death. In 1 Cor 15:44 A, P46, א, B and C support εἰ ἔστιν. At 15:49 NA28 and B have future φορέσομεν, P46, A and C hortatory φορέσωμεν. At 15:51 B says not all sleep and all are changed, C says all sleep and not all are changed, and P46 has a negative in both clauses. The scope of transformation depends on the reading.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.GA.MATT10.28.RUIN_WITHOUT_EXTINCTION",
+      "readingLabel": "An intrinsically persisting human life can undergo irreversible divine ruin",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Both ψυχή and body can be destroyed. The lost sheep in Matt 10:6 and 18:12 illustrate a sense of ἀπόλλυμι compatible with persistence. First Timothy 6:16 predicates immortality uniquely of God. An account of intrinsic persistence through ruin requires further argument."
+     },
+     {
+      "readingId": "R.GA.MATT10.28.ONTOLOGICAL_DESTRUCTION",
+      "readingLabel": "Divine power to destroy both soul and body in Gehenna denotes real conditional cessation of life",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Pairs transitive aorist ἀπολέσαι over both ψυχή and σῶμα with conditional immortality witnesses (1 Tim 6:16; 1 Cor 15:53; Mal 4:1-3), directly sustaining voluntary/conditional cessation as an admissible reading."
+     },
+     {
+      "readingId": "R.PHIL.FS004.R1",
+      "readingLabel": "The warning exempts ψυχή from the divine ability named by ἀπολέσαι",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The one infinitive takes the coordinated objects ψυχήν and σῶμα. The stated power reaches both, whether destruction is understood as ruin or loss of life."
+     },
+     {
+      "readingId": "R.PHIL.FS004.R2",
+      "readingLabel": "Isaiah's word for the objects on view literally denotes conscious, tormented souls",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The Hebrew construct names corpses. The possessive suffix on their worm identifies whose bodies are in view and assigns sensation to no one."
+     },
+     {
+      "readingId": "R.GA.MATT10.28.WARNING_CAPABILITY",
+      "readingLabel": "The warning establishes power over the whole person",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The participle of ability warrants the imperative to fear. It leaves the actual fate of particular people open."
+     },
+     {
+      "readingId": "R.ER.REV20.SECOND_DEATH_EXTINCTION",
+      "readingLabel": "Second death signifies final loss of life",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Death names the fate, and the corpses, stubble, and ashes supply concrete precedents for irreversible destruction."
+     },
+     {
+      "readingId": "R.ER.REV20.ECT_SHARED_FATE",
+      "readingLabel": "God sustains human beings to share the unending penalty of the devil",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Rev 14:9-11 describes the human worshippers' experience and the enduring smoke. Rev 20:10 assigns unending torment to three figures. Extending that duration and experience to every person in 20:15 requires another inference."
+     },
+     {
+      "readingId": "R.ER.REV20.REFINING_CRUCIBLE",
+      "readingLabel": "The lake consumes evil and its human subjects eventually return",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Death and Hades are personified, so a figurative reading is available. No verb here describes purification or a person's departure from the lake."
+     }
+    ],
+    "frictionResolutionSummary": "Matthew's warning establishes ability. Annihilation and irreversible ruin of a persisting person are both possible senses of destruction. Under the model's policy honoring only voluntary seals, cessation requires a qualified seal. Eventual willing return and perpetual experienced punishment likewise depend on further premises.",
+    "formalWitnessTheorem": "DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.cessation_iff_voluntary_seal",
+    "witnessModuleName": "DDF.Hinges.FreeRefusalVsRestorativeGraceHinge",
+    "witnessTypeSignature": "∀ {P : Type u_1} {w : DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.World P} (assess : (p : P) → (t : Nat) → DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.SealAssessment (w.life p) t), DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.HonorsOnlyVoluntarySeals w assess → Iff (DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.ConditionalCessation w) (Exists fun p ↦ Exists fun t ↦ DDF.Hinges.FreeRefusalVsRestorativeGraceHinge.UnCoercedCompetentSealAt (w.life p) t (assess p t))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.MATT.10.28",
+     "kind": "Scripture",
+     "title": "Matthew 10:28 (The power to destroy soul and body)",
+     "sourceDigest": "ab6a9bfabb6d30dd8268271793f2cba1cfcf334354c2d5577f8b50b7994b6b1a",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Matthew 10:28 first speaks of human killers and then places both soul and body before the infinitive of destroying in Gehenna.",
+       "stability": "The second clause uses a verb of capacity."
+      },
+      {
+       "editionOrManuscript": "Vaticanus (B)",
+       "variantNote": "The codex has both accusative objects followed by ἀπολέσαι and the location Gehenna.",
+       "stability": "The modal construction and its two objects are attested."
+      }
+     ],
+     "blocks": "grc/01-matthew.tlr|MAT 10:28",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.WP.ISA.66.22-24",
+     "kind": "Scripture",
+     "title": "Isaiah 66:22-24 (Enduring new creation and corpses in abhorrence)",
+     "sourceDigest": "ec5f0cc399ef83ceb75c21d38d0a4b3dc148dbc05bebdd8f7a6568be966247b7",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Isaiah 66:22-24. Closes the book of Isaiah by contrasting the enduring new heavens and earth (Isaiah 66:22-23) with worshippers viewing the corpses (pigrê) of rebels outside Jerusalem.",
+       "stability": "Both the word corpses and the negated verbs of dying worm and quenching fire are explicit; their implication for post-mortem consciousness is sharply contested."
+      },
+      {
+       "editionOrManuscript": "1QIsa^a and LXX, Isaiah 66:24",
+       "variantNote": "1QIsa^a agrees with MT on pigrê (corpses) and dērāʾôn (abhorrence); LXX translates pigrê as ta kōla (limbs/carcasses) and dērāʾôn as eis horasin (a spectacle).",
+       "stability": "Ancient witnesses uniformly identify dead bodies as the visual object."
+      }
+     ],
+     "blocks": "hbo/23-Isa.tlr|ISA 66:22-24",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.MAL.4.1-3",
+     "kind": "Scripture",
+     "title": "Malachi 4:1-3 (The day that leaves neither root nor branch)",
+     "sourceDigest": "93e04a96a1d90d2d1ae7d516a97336d0c6022e2d00e51cc4062ed2c98ed02fe2",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Malachi 3:19. English Malachi 4:1-3 corresponds to MT Malachi 3:19-21. The arrogant are pictured as stubble, with root and branch gone, and the wicked become ashes underfoot.",
+       "stability": "The images of consumption here and of refining Levi in Malachi 3:2-3 have different stated objects."
+      }
+     ],
+     "blocks": "hbo/39-Mal.tlr|MAL 3:19-21",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.REV.14.9-11",
+     "kind": "Scripture",
+     "title": "Revelation 14:9-11: Unmixed Wrath and Smoke of Torment Rising Forever and Ever",
+     "sourceDigest": "75acb13706dbf91a39ebe506a175d900da482ccfa74c1866964b03b9b38e7518",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P47 (late 3rd c.) / Codex Sinaiticus (01) / Codex Alexandrinus (02) / Codex Ephraemi (04)",
+       "variantNote": "P47 (covering Rev 9:10-17:2) aligns closely with 01 and 02; minor variants include omission of ἁγίων in 02 (retained by P47, 01, 04, NA28) and articular εἰς τοὺς αἰῶνας τῶν αἰώνων in P47 vs anarthrous in 01, 02, 04, NA28.",
+       "stability": "High stability across P47 and major Revelation uncials"
+      }
+     ],
+     "blocks": "grc/27-revelation.tlr|REV 14:9-11",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.REV.20.10-15",
+     "kind": "Scripture",
+     "title": "Revelation 20:10-15: Lake of Fire, Great White Throne, and the Second Death",
+     "sourceDigest": "ab32561841b55fe0540436f8aab437057d8f66286f5502b6546fc1a96dd24835",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Codex Alexandrinus (02) / Codex Sinaiticus (01) / Codex 046",
+       "variantNote": "In v. 12, A reads ἐνώπιον τοῦ θρόνου and describes another book being opened, the book of life. א reads ἐπὶ τοῦ θρόνου and refers to life in a shorter sequence that lacks the separate opening of another book. In v. 14, א and A include the explanatory phrase ἡ λίμνη τοῦ πυρός.",
+       "stability": "A and א differ on the position of the dead and the sequence of opened books."
+      }
+     ],
+     "blocks": "grc/27-revelation.tlr|REV 20:10-15",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.1COR.15.35-54",
+     "kind": "Scripture",
+     "title": "1 Corinthians 15:35-54: Seed Analogy, Somatic Continuity, and Incorruptibility",
+     "sourceDigest": "74979e749ce2e522e7a2567029a8c452d651f97690e11d3da76dc8b12d2b99d3",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03)",
+       "variantNote": "In v. 44, A, P46, א, B and C support the conditional εἰ ἔστιν. In v. 49, NA28 prints the future φορέσομεν with B. P46, A and C have the hortatory subjunctive φορέσωμεν. In v. 51, B says that not all will sleep and all will be changed. C says that all will sleep and not all will be changed. P46 places a negative in both clauses.",
+       "stability": "The wording in v. 49 distinguishes a prediction from an exhortation. The placement of the negatives in v. 51 affects the scope of both futures."
+      }
+     ],
+     "blocks": "grc/07-1corinthians.tlr|1CO 15:35-54",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.PREM.H4.VOLUNTARY_SEAL_POLICY",
+     "kind": "FormalPremise",
+     "title": "Hinge 4: Voluntary-Only Seal Assessment Policy for Terminal Cessation",
+     "sourceDigest": "1edbf9f5f67609732f07fb6b15fb96c9c174490722d30af3928670d8ba52b4ed",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.GA.MATT10.28.RUIN_WITHOUT_EXTINCTION",
+     "sourceId": "SRC.NT.MATT.10.28",
+     "label": "Destruction can mean the ruin of a person who continues to exist",
+     "originalBasis": "Ἀπόλλυμι can describe a loss or ruin whose subject persists, as with the lost sheep in Matthew 10:6. Applying that range to Gehenna makes destruction comprehensive without determining extinction.",
+     "formalParameterTag": "finality.judgment.enduring_ruin",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MATT10.28.ONTOLOGICAL_DESTRUCTION",
+     "sourceId": "SRC.NT.MATT.10.28",
+     "label": "God can bring the whole person to an end",
+     "originalBasis": "Both ψυχή and σῶμα are objects of ἀπολέσαι. The contrast with persecutors who can kill only the body supports reading the greater destruction as actual loss of personal existence.",
+     "formalParameterTag": "finality.judgment.conditional_cessation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.FS004.R1",
+     "sourceId": "SRC.NT.MATT.10.28",
+     "label": "The warning exempts ψυχή from the divine ability named by ἀπολέσαι",
+     "originalBasis": "The one infinitive takes the coordinated objects ψυχήν and σῶμα. The stated power reaches both, whether destruction is understood as ruin or loss of life.",
+     "formalParameterTag": "philology.ruled_out.fs004.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.FS004.R2",
+     "sourceId": "SRC.OT.WP.ISA.66.22-24",
+     "label": "Isaiah's word for the objects on view literally denotes conscious, tormented souls",
+     "originalBasis": "The Hebrew construct names corpses. The possessive suffix on their worm identifies whose bodies are in view and assigns sensation to no one.",
+     "formalParameterTag": "philology.ruled_out.fs004.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MATT10.28.WARNING_CAPABILITY",
+     "sourceId": "SRC.NT.MATT.10.28",
+     "label": "The warning establishes capacity and directs fear",
+     "originalBasis": "The governing participle δυνάμενον says what the one feared can do. The exhortation supplies a reason for courage under persecution while leaving open whether that capacity is exercised on any particular person.",
+     "formalParameterTag": "finality.warning.capacity_only",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.REV20.SECOND_DEATH_EXTINCTION",
+     "sourceId": "SRC.NT.REV.20.10-15",
+     "label": "Conditionalist second-death reading: demonic triad receives v. 10 torment while vv. 14-15 define the lake as final death and extinction",
+     "originalBasis": "Plural βασανισθήσονται in v. 10 has devil, beast, and false prophet as subject, whereas vv. 14-15 explicitly define the lake as ὁ θάνατος ὁ δεύτερος destroying Death and Hades themselves",
+     "formalParameterTag": "finality.judgment.rev20_second_death_extinction",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.REV20.ECT_SHARED_FATE",
+     "sourceId": "SRC.NT.REV.20.10-15",
+     "label": "Eternal conscious torment reading extending v. 10's endless torment to all cast into the lake of fire in v. 15",
+     "originalBasis": "Same destination (λίμνη τοῦ πυρός) in v. 10 (βασανισθήσονται ... εἰς τοὺς αἰῶνας τῶν αἰώνων) and v. 15 inferred to entail the same unending conscious state",
+     "formalParameterTag": "finality.judgment.rev20_ect_shared_lake_of_fire",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.REV20.REFINING_CRUCIBLE",
+     "sourceId": "SRC.NT.REV.20.10-15",
+     "label": "Purgative-crucible reading: fire and sulfur symbolize divine purification destroying evil so excluded nations later enter",
+     "originalBasis": "Symbolic nature of casting abstract Death and Hades into fire, linked to divine sulfur (θεῖον) purification and the subsequent open gates of Rev 21:24-25",
+     "formalParameterTag": "finality.judgment.rev20_purgative_refining_crucible",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T09_CONDITIONAL_IMMORTALITY",
+     "verdict": "honest_open_hinge",
+     "sharedSources": [
+      "SRC.NT.MATT.10.28"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "Review1",
+   "description": "Test subject to the recorded constraint. An intrinsically persisting human life can undergo irreversible divine ruin",
+   "selected": [
+    "Q1",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Divine power to destroy both soul and body in Gehenna denotes real conditional cessation of life",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "Review3",
+   "description": "Apply exclusion of The warning exempts ψυχή from the divine ability named by ἀπολέσαι",
+   "selected": [
+    "V3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "Review4",
+   "description": "Apply exclusion of Isaiah's word for the objects on view literally denotes conscious, tormented souls",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. The warning establishes power over the whole person",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. Second death signifies final loss of life",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "Review7",
+   "description": "Test subject to the recorded constraint. God sustains human beings to share the unending penalty of the devil",
+   "selected": [
+    "Q7",
+    "R7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "Review8",
+   "description": "Test subject to the recorded constraint. The lake consumes evil and its human subjects eventually return",
+   "selected": [
+    "Q8",
+    "R8"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V3",
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V3",
+    "V4",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V3",
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V3",
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V3",
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V3",
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V3",
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "716bace69cd42e54502a87141a793f990790f8db0ec93fb4e23a512b098ee9f4"
+  }
+ ]
+}

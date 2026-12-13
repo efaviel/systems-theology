@@ -1,0 +1,851 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.024",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.024",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "3c6683387dbe88d06f76a5beb26ad55f3721d89bb04210a15bc200c4ae825f37"
+    },
+    "text": "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד",
+    "status": "extant",
+    "editionRef": "PHIL.SC.024 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.024",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "e5b0c7350b5c2227690c259ba489a38027e944b2c6600f521857b0a03dadb7dc"
+    },
+    "text": "Pre-Samaritan Qumran scroll 4QpaleoExodᵐ (4Q22) and the Samaritan Pentateuch expand Exod 18:25 by harmonizing it directly with Moses' parallel recollection in Deut 1:9-18, confirming how early scribes read the two judicial charters together. At Deut 1:16-17, MT, SP, 4QDeutʰ (4Q35), and Old Greek (οὐκ ἐπιγνώσῃ πρόσωπον ἐν κρίσει) agree closely on impartial hearing for small, great, and resident alien. At 2 Chr 19:5-11, MT and LXX (2 Paralipomenon 19:5-11, Codices Vaticanus and Alexandrinus) agree on all three negated vices (ἀδικία οὐδὲ θαυμάσαι πρόσωπον οὐδὲ λαβεῖν δῶρα) and on the dual institutional heads in 19:11.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.024 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "EXO 18:13",
+     "startToken": "020180130011",
+     "endToken": "020180130011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE1.EXOD.18.13-27, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "DEU 1:16",
+     "startToken": "050010160011",
+     "endToken": "050010160011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE1.DEUT.1.16-17, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "2CH 19:6",
+     "startToken": "140190060011",
+     "endToken": "140190060011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.CC.2CHR.19.6-7, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "2CH 19:5",
+     "startToken": "140190050011",
+     "endToken": "140190050011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE2.2CHR.19.5-11, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.LENINGRADENSIS",
+     "startToken": "S4",
+     "endToken": "S4",
+     "sourceHash": "28b3e7d8ab13a4d389bba70810aaa5af48656ba904554cb1deb8353d02d2965b"
+    },
+    "text": "Leningrad Codex, the pointed opening of Genesis",
+    "status": "extant",
+    "editionRef": "SRC.HISX.LENINGRADENSIS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.024",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "30f1914821d64321bcad7b6a832253c57f0e89424c77dea4b7bc3a1c259c99a7"
+    },
+    "text": "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Admissible\nMoses adopts a Midianite priest's counsel to appoint vetted tiered judges\nDirectly sustained by MT Exod 18:18-26 attributing tiered delegation and the four moral qualifications (v. 21) to Jethro's advice accepted by Moses.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.024 verdict 1, R.SE1.EXOD.18.13-27.DISTRIBUTED_GOVERNANCE, SRC.SE1.EXOD.18.13-27"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.024",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "2821890ea3536bd207999d2758d55c1b91e35b9adb0663bc5bd143bf87478e50"
+    },
+    "text": "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Admissible\nJudges must hear small, great, and resident alien without partiality or fear\nDirectly follows וּבֵין גֵּרוֹ, לֹא־תַכִּירוּ פָנִים, כַּקָּטֹן כַּגָּדֹל, and לֹא תָגוּרוּ מִפְּנֵי־אִישׁ grounded in כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא (MT, SP, 4Q35, LXX).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.024 verdict 2, R.SE1.DEUT.1.16-17.IMPARTIAL_JUDICIAL_CHARTER, SRC.SE1.DEUT.1.16-17"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.024",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "179a9e1769481fc2b6d1c9abc757de0a5065839a875fe0386b420b1744ba78c5"
+    },
+    "text": "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Admissible\nJudges answer to YHWH rather than human patrons and must refuse injustice, favoritism, and bribes\nDirectly sustained by the antithesis לֹא לְאָדָם … כִּי לַיהוָה (19:6) and the three negated nouns עַוְלָה, מַשֹּׂא פָנִים, and hapax מִקַּח־שֹׁחַד in 19:7.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.024 verdict 3, R.CC.2CHR19.IMPARTIAL_JUDICIAL_INDEPENDENCE, SRC.CC.2CHR.19.6-7"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.024",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "fd6d75f5204f32121ea970def2587cbb28d331adcc53e3f683e38a3c2e2c6906"
+    },
+    "text": "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Admissible\nJehoshaphat bars injustice, partiality, and bribes and divides religious and royal cases\nDirectly sustained by the pairing of 19:6-7's anti-bribery charter with 19:11's explicit assignment of YHWH's matters to chief priest Amariah and royal matters to Zebadiah, preserved in both MT and LXX.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.024 verdict 4, R.SE2.2CHR.19.5-11.IMPARTIAL_JUDICIARY_AND_SEPARATION, SRC.SE2.2CHR.19.5-11"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.024",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "316f0a2fd841e0f454a8c73088fa0303e1b0aa56f67925c92802dbb7e99d4f5f"
+    },
+    "text": "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Constrained\nReducing 2 Chronicles 19:5-11 solely to royal centralization overriding judicial independence\nJehoshaphat appoints local judges and a Jerusalem appellate bench, yet v. 6 explicitly subordinates every judge to YHWH rather than human patrons and v. 11 partitions priestly and royal jurisdiction rather than merging them.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.024 verdict 5, PHIL.SC.024.local.5, SRC.SE1.EXOD.18.13-27, SRC.SE1.DEUT.1.16-17, SRC.CC.2CHR.19.6-7, SRC.SE2.2CHR.19.5-11, SRC.HISX.LENINGRADENSIS"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד",
+      "senseId": "R.SE1.EXOD.18.13-27.DISTRIBUTED_GOVERNANCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by MT Exod 18:18-26 attributing tiered delegation and the four moral qualifications (v. 21) to Jethro's advice accepted by Moses.",
+    "citation": "PHIL.SC.024 verdict 1, R.SE1.EXOD.18.13-27.DISTRIBUTED_GOVERNANCE, SRC.SE1.EXOD.18.13-27",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד",
+      "senseId": "R.SE1.DEUT.1.16-17.IMPARTIAL_JUDICIAL_CHARTER"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly follows וּבֵין גֵּרוֹ, לֹא־תַכִּירוּ פָנִים, כַּקָּטֹן כַּגָּדֹל, and לֹא תָגוּרוּ מִפְּנֵי־אִישׁ grounded in כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא (MT, SP, 4Q35, LXX).",
+    "citation": "PHIL.SC.024 verdict 2, R.SE1.DEUT.1.16-17.IMPARTIAL_JUDICIAL_CHARTER, SRC.SE1.DEUT.1.16-17",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד",
+      "senseId": "R.CC.2CHR19.IMPARTIAL_JUDICIAL_INDEPENDENCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by the antithesis לֹא לְאָדָם … כִּי לַיהוָה (19:6) and the three negated nouns עַוְלָה, מַשֹּׂא פָנִים, and hapax מִקַּח־שֹׁחַד in 19:7.",
+    "citation": "PHIL.SC.024 verdict 3, R.CC.2CHR19.IMPARTIAL_JUDICIAL_INDEPENDENCE, SRC.CC.2CHR.19.6-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד",
+      "senseId": "R.SE2.2CHR.19.5-11.IMPARTIAL_JUDICIARY_AND_SEPARATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by the pairing of 19:6-7's anti-bribery charter with 19:11's explicit assignment of YHWH's matters to chief priest Amariah and royal matters to Zebadiah, preserved in both MT and LXX.",
+    "citation": "PHIL.SC.024 verdict 4, R.SE2.2CHR.19.5-11.IMPARTIAL_JUDICIARY_AND_SEPARATION, SRC.SE2.2CHR.19.5-11",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Jehoshaphat appoints local judges and a Jerusalem appellate bench, yet v. 6 explicitly subordinates every judge to YHWH rather than human patrons and v. 11 partitions priestly and royal jurisdiction rather than merging them.",
+    "citation": "PHIL.SC.024 verdict 5, PHIL.SC.024.local.5, SRC.SE1.EXOD.18.13-27, SRC.SE1.DEUT.1.16-17, SRC.CC.2CHR.19.6-7, SRC.SE2.2CHR.19.5-11, SRC.HISX.LENINGRADENSIS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד",
+      "senseId": "PHIL.SC.024.local.5"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Jehoshaphat appoints local judges and a Jerusalem appellate bench, yet v. 6 explicitly subordinates every judge to YHWH rather than human patrons and v. 11 partitions priestly and royal jurisdiction rather than merging them.",
+    "citation": "PHIL.SC.024 verdict 5, PHIL.SC.024.local.5, SRC.SE1.EXOD.18.13-27, SRC.SE1.DEUT.1.16-17, SRC.CC.2CHR.19.6-7, SRC.SE2.2CHR.19.5-11, SRC.HISX.LENINGRADENSIS",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Pre-Samaritan Qumran scroll 4QpaleoExodᵐ (4Q22) and the Samaritan Pentateuch expand Exod 18:25 by harmonizing it directly with Moses' parallel recollection in Deut 1:9-18, confirming how early scribes read the two judicial charters together. At Deut 1:16-17, MT, SP, 4QDeutʰ (4Q35), and Old Greek (οὐκ ἐπιγνώσῃ πρόσωπον ἐν κρίσει) agree closely on impartial hearing for small, great, and resident alien. At 2 Chr 19:5-11, MT and LXX (2 Paralipomenon 19:5-11, Codices Vaticanus and Alexandrinus) agree on all three negated vices (ἀδικία οὐδὲ θαυμάσαι πρόσωπον οὐδὲ λαβεῖν δῶρα) and on the dual institutional heads in 19:11."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S4",
+      "status": "extant",
+      "contains": [
+       "Leningrad Codex, the pointed opening of Genesis"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Moses adopts a Midianite priest's counsel to appoint vetted tiered judges",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Admissible\nMoses adopts a Midianite priest's counsel to appoint vetted tiered judges\nDirectly sustained by MT Exod 18:18-26 attributing tiered delegation and the four moral qualifications (v. 21) to Jethro's advice accepted by Moses."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Moses adopts a Midianite priest's counsel to appoint vetted tiered judges",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Admissible\nMoses adopts a Midianite priest's counsel to appoint vetted tiered judges\nDirectly sustained by MT Exod 18:18-26 attributing tiered delegation and the four moral qualifications (v. 21) to Jethro's advice accepted by Moses."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Judges must hear small, great, and resident alien without partiality or fear",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Admissible\nJudges must hear small, great, and resident alien without partiality or fear\nDirectly follows וּבֵין גֵּרוֹ, לֹא־תַכִּירוּ פָנִים, כַּקָּטֹן כַּגָּדֹל, and לֹא תָגוּרוּ מִפְּנֵי־אִישׁ grounded in כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא (MT, SP, 4Q35, LXX)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Judges must hear small, great, and resident alien without partiality or fear",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Admissible\nJudges must hear small, great, and resident alien without partiality or fear\nDirectly follows וּבֵין גֵּרוֹ, לֹא־תַכִּירוּ פָנִים, כַּקָּטֹן כַּגָּדֹל, and לֹא תָגוּרוּ מִפְּנֵי־אִישׁ grounded in כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא (MT, SP, 4Q35, LXX)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Judges answer to YHWH rather than human patrons and must refuse injustice, favoritism, and bribes",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Admissible\nJudges answer to YHWH rather than human patrons and must refuse injustice, favoritism, and bribes\nDirectly sustained by the antithesis לֹא לְאָדָם … כִּי לַיהוָה (19:6) and the three negated nouns עַוְלָה, מַשֹּׂא פָנִים, and hapax מִקַּח־שֹׁחַד in 19:7."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Judges answer to YHWH rather than human patrons and must refuse injustice, favoritism, and bribes",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Admissible\nJudges answer to YHWH rather than human patrons and must refuse injustice, favoritism, and bribes\nDirectly sustained by the antithesis לֹא לְאָדָם … כִּי לַיהוָה (19:6) and the three negated nouns עַוְלָה, מַשֹּׂא פָנִים, and hapax מִקַּח־שֹׁחַד in 19:7."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Jehoshaphat bars injustice, partiality, and bribes and divides religious and royal cases",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Admissible\nJehoshaphat bars injustice, partiality, and bribes and divides religious and royal cases\nDirectly sustained by the pairing of 19:6-7's anti-bribery charter with 19:11's explicit assignment of YHWH's matters to chief priest Amariah and royal matters to Zebadiah, preserved in both MT and LXX."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Jehoshaphat bars injustice, partiality, and bribes and divides religious and royal cases",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Admissible\nJehoshaphat bars injustice, partiality, and bribes and divides religious and royal cases\nDirectly sustained by the pairing of 19:6-7's anti-bribery charter with 19:11's explicit assignment of YHWH's matters to chief priest Amariah and royal matters to Zebadiah, preserved in both MT and LXX."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. Reducing 2 Chronicles 19:5-11 solely to royal centralization overriding judicial independence",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Constrained\nReducing 2 Chronicles 19:5-11 solely to royal centralization overriding judicial independence\nJehoshaphat appoints local judges and a Jerusalem appellate bench, yet v. 6 explicitly subordinates every judge to YHWH rather than human patrons and v. 11 partitions priestly and royal jurisdiction rather than merging them."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. Reducing 2 Chronicles 19:5-11 solely to royal centralization overriding judicial independence",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד\nLinguistically Constrained\nReducing 2 Chronicles 19:5-11 solely to royal centralization overriding judicial independence\nJehoshaphat appoints local judges and a Jerusalem appellate bench, yet v. 6 explicitly subordinates every judge to YHWH rather than human patrons and v. 11 partitions priestly and royal jurisdiction rather than merging them."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.024",
+    "hingeOrDomain": "Tiered judicial delegation, fearless impartiality, anti-bribery norms, and jurisdictional separation",
+    "title": "Exodus 18:13-27, Deuteronomy 1:16-17, and 2 Chronicles 19:5-11: vetted judges, lōʾ-takkīrū pānīm, and separated royal-priestly jurisdiction",
+    "sourceIds": [
+     "SRC.SE1.EXOD.18.13-27",
+     "SRC.SE1.DEUT.1.16-17",
+     "SRC.CC.2CHR.19.6-7",
+     "SRC.SE2.2CHR.19.5-11",
+     "SRC.HISX.LENINGRADENSIS"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע / לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט … כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא / כִּי לֹא לְאָדָם תִּשְׁפְּטוּ כִּי לַיהוָה … כִּי־אֵין עִם־יְהוָה אֱלֹהֵינוּ עַוְלָה וּמַשֹּׂא פָנִים וּמִקַּח־שֹׁחַד",
+    "transliteration": "ʾanšē-ḥayil yirʾē ʾĕlōhīm ʾanšē ʾĕmet śōnəʾē bāṣaʿ / lōʾ-takkīrū pānīm bammišpāṭ … kī hammišpāṭ lēʾlōhīm hūʾ / kī lōʾ ləʾādām tišpəṭū kī laYHWH … kī-ʾēn ʿim-YHWH ʾĕlōhēnū ʿawlāh ūmaśśōʾ pānīm ūmiqqaḥ-šōḥad",
+    "morphologicalAndSyntacticAnalysis": "Three linked judicial charters trace a unified Hebrew constitutional idiom across Exodus, Deuteronomy, and Chronicles. In Exod 18:18 Jethro, priest of Midian, uses Qal infinitive absolute plus imperfect נָבֹל תִּבֹּל (‘you will surely wear out’) to warn against centralized single-judge bottlenecks, advising tiered delegation over thousands, hundreds, fifties, and tens defined by four construct qualifications in 18:21: אַנְשֵׁי־חַיִל (‘capable men’), יִרְאֵי אֱלֹהִים (‘God-fearers’), אַנְשֵׁי אֱמֶת (‘trustworthy men’), and שֹׂנְאֵי בָצַע (‘haters of dishonest gain’). In Deut 1:16-17 Moses recalls his charge to hear disputes including the resident alien (וּבֵין גֵּרוֹ), banning favoritism via Hiphil idiom לֹא־תַכִּירוּ פָנִים (‘do not recognize faces’), equating ranks (כַּקָּטֹן כַּגָּדֹל), forbidding court intimidation via Qal imperfect of גּוּר II (לֹא תָגוּרוּ מִפְּנֵי־אִישׁ, ‘do not dread any person’), and grounding the bench in כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא (‘for judgment belongs to God’). In 2 Chr 19:5-11 Jehoshaphat intensifies that charter by contrasting לֹא לְאָדָם תִּשְׁפְּטוּ with כִּי לַיהוָה (19:6) and nominalizing Deut 10:17 and 16:19 under existential negation אֵין עִם־יְהוָה: עַוְלָה (‘injustice’), construct מַשֹּׂא פָנִים (‘lifting of faces’), and hapax construct מִקַּח־שֹׁחַד (‘taking of a bribe’, 19:7), before separating Jerusalem appellate oversight in 19:11 between chief priest Amariah (דְּבַר־יְהוָה) and governor Zebadiah (דְּבַר־הַמֶּלֶךְ).",
+    "secondTempleAndManuscriptEvidence": "Pre-Samaritan Qumran scroll 4QpaleoExodᵐ (4Q22) and the Samaritan Pentateuch expand Exod 18:25 by harmonizing it directly with Moses' parallel recollection in Deut 1:9-18, confirming how early scribes read the two judicial charters together. At Deut 1:16-17, MT, SP, 4QDeutʰ (4Q35), and Old Greek (οὐκ ἐπιγνώσῃ πρόσωπον ἐν κρίσει) agree closely on impartial hearing for small, great, and resident alien. At 2 Chr 19:5-11, MT and LXX (2 Paralipomenon 19:5-11, Codices Vaticanus and Alexandrinus) agree on all three negated vices (ἀδικία οὐδὲ θαυμάσαι πρόσωπον οὐδὲ λαβεῖν δῶρα) and on the dual institutional heads in 19:11.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SE1.EXOD.18.13-27.DISTRIBUTED_GOVERNANCE",
+      "readingLabel": "Moses adopts a Midianite priest's counsel to appoint vetted tiered judges",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by MT Exod 18:18-26 attributing tiered delegation and the four moral qualifications (v. 21) to Jethro's advice accepted by Moses."
+     },
+     {
+      "readingId": "R.SE1.DEUT.1.16-17.IMPARTIAL_JUDICIAL_CHARTER",
+      "readingLabel": "Judges must hear small, great, and resident alien without partiality or fear",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly follows וּבֵין גֵּרוֹ, לֹא־תַכִּירוּ פָנִים, כַּקָּטֹן כַּגָּדֹל, and לֹא תָגוּרוּ מִפְּנֵי־אִישׁ grounded in כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא (MT, SP, 4Q35, LXX)."
+     },
+     {
+      "readingId": "R.CC.2CHR19.IMPARTIAL_JUDICIAL_INDEPENDENCE",
+      "readingLabel": "Judges answer to YHWH rather than human patrons and must refuse injustice, favoritism, and bribes",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by the antithesis לֹא לְאָדָם … כִּי לַיהוָה (19:6) and the three negated nouns עַוְלָה, מַשֹּׂא פָנִים, and hapax מִקַּח־שֹׁחַד in 19:7."
+     },
+     {
+      "readingId": "R.SE2.2CHR.19.5-11.IMPARTIAL_JUDICIARY_AND_SEPARATION",
+      "readingLabel": "Jehoshaphat bars injustice, partiality, and bribes and divides religious and royal cases",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by the pairing of 19:6-7's anti-bribery charter with 19:11's explicit assignment of YHWH's matters to chief priest Amariah and royal matters to Zebadiah, preserved in both MT and LXX."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Reducing 2 Chronicles 19:5-11 solely to royal centralization overriding judicial independence",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Jehoshaphat appoints local judges and a Jerusalem appellate bench, yet v. 6 explicitly subordinates every judge to YHWH rather than human patrons and v. 11 partitions priestly and royal jurisdiction rather than merging them."
+     }
+    ],
+    "frictionResolutionSummary": "Exodus 18, Deuteronomy 1, and 2 Chronicles 19 establish distributed vetting, resident-alien equality, anti-intimidation, anti-bribery, and separated jurisdictions so judges do not merely echo human patrons. In the formal conflicted-review theorem, an implicated reviewer who copies the original ruling pointwise reproduces its original errors, whereas an independent review breaks that conflict.",
+    "formalWitnessTheorem": "DDF.LawAndEthics.DueProcessFairHearingAndRecusal.conflicted_review_comparison",
+    "witnessModuleName": "DDF.LawAndEthics.DueProcessFairHearingAndRecusal",
+    "witnessTypeSignature": "∀ {Ω : Type u_1} [inst : MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure μ] {Actor : Type u_2} {Record : Type u_3} {h : DDF.LawAndEthics.DueProcessFairHearingAndRecusal.Hearing Actor Record} {ruling : Actor → Ω → Bool} {appellate : Ω → Bool}, DDF.LawAndEthics.DueProcessFairHearingAndRecusal.RubberStamp h ruling appellate → ∀ (warranted alternative : Ω → Bool), ProbabilityTheory.IndepSet (DDF.LawAndEthics.DueProcessFairHearingAndRecusal.errors warranted (ruling h.adjudicator)) (DDF.LawAndEthics.DueProcessFairHearingAndRecusal.errors warranted alternative) μ → MeasurableSet (DDF.LawAndEthics.DueProcessFairHearingAndRecusal.errors warranted (ruling h.adjudicator)) → MeasurableSet (DDF.LawAndEthics.DueProcessFairHearingAndRecusal.errors warranted alternative) → have initial := DDF.LawAndEthics.DueProcessFairHearingAndRecusal.errors warranted (ruling h.adjudicator); have copied := DDF.LawAndEthics.DueProcessFairHearingAndRecusal.errors warranted appellate; have other := DDF.LawAndEthics.DueProcessFairHearingAndRecusal.errors warranted alternative; And (Not (DDF.LawAndEthics.DueProcessFairHearingAndRecusal.FairHearing h)) (And (Eq (μ.real (Set.instMin.min initial copied)) (μ.real initial)) (And (Eq (instHSub.hSub (μ.real (Set.instMin.min initial copied)) (μ.real (Set.instMin.min initial other))) (instHMul.hMul (μ.real initial) (instHSub.hSub (One.toOfNat1.ofNat 1) (μ.real other)))) (Iff (Real.instLT.lt (μ.real (Set.instMin.min initial other)) (μ.real (Set.instMin.min initial copied))) (And (Real.instLT.lt (Zero.toOfNat0.ofNat 0) (μ.real initial)) (Real.instLT.lt (μ.real other) (One.toOfNat1.ofNat 1))))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.SE1.EXOD.18.13-27",
+     "kind": "Scripture",
+     "title": "Jethro advises Moses to appoint tiered judges",
+     "sourceDigest": "960a191b0a6a7865d728b82254d27a26812e9d31ab4c02768f6a29e08fcb2f0d",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS / WLC 4.20)",
+       "variantNote": "Exodus 18:18, Exodus 18:21. MT attributes the tiered court structure directly to Jethro, priest of Midian, whose advice Moses accepts.",
+       "stability": "Stable in the Leningrad Masoretic tradition."
+      },
+      {
+       "editionOrManuscript": "Samaritan Pentateuch and 4QpaleoExodᵐ (4Q22), Exodus 18:25",
+       "variantNote": "SP and 4Q22 harmonize Exodus 18 with Moses' parallel recollection in Deuteronomy 1:9-18 by inserting material from Deuteronomy.",
+       "stability": "Harmonizing expansion attested in pre-Samaritan Qumran tradition."
+      }
+     ],
+     "blocks": "hbo/02-Exo.tlr|EXO 18:13-27",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE1.DEUT.1.16-17",
+     "kind": "Scripture",
+     "title": "Moses' charge to judges for fearless and impartial hearing",
+     "sourceDigest": "b21a41ea2cf22bacdc434045d5724db7518658028a293b937fafc20a807b47e0",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS / WLC 4.20)",
+       "variantNote": "Deuteronomy 1:16-17. MT pairs hearing cases involving a resident alien (gērō) and small and great alike with the closing clause 'for judgment belongs to God'.",
+       "stability": "Stable in the Leningrad Masoretic tradition."
+      },
+      {
+       "editionOrManuscript": "Septuagint (Old Greek) and 4QDeutʰ (4Q35), Deuteronomy 1:16-17",
+       "variantNote": "LXX translates lōʾ-takkīrū pānīm as οὐκ ἐπιγνώσῃ πρόσωπον ἐν κρίσει; 4Q35 preserves early Qumran text of Deuteronomy 1.",
+       "stability": "Stable across MT, SP, DSS, and LXX."
+      }
+     ],
+     "blocks": "hbo/05-Deu.tlr|DEU 1:16-17",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.CC.2CHR.19.6-7",
+     "kind": "Scripture",
+     "title": "2 Chronicles 19:6-7 (Jehoshaphat charges Judah's judges to judge for YHWH without injustice, partiality, or bribes)",
+     "sourceDigest": "09a84b0063f43b44c4103d877d02282bcda9f51e87c2a6c3e62bd91ad763215b",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "2 Chronicles 19:6-7. Quoted from vv. 6 and 7b. Echoes Deuteronomy 10:17 (lōʾ-yiśśāʾ pānîm wəlōʾ yiqqaḥ šōḥad) and Deuteronomy 16:19 in nominalized construct form.",
+       "stability": "Consonantal and vocalized text are stable."
+      },
+      {
+       "editionOrManuscript": "LXX (2 Paralipomenon 19:6-7, Codices Vaticanus and Alexandrinus)",
+       "variantNote": "Renders the three negated nouns as adikia oude thaumasai prosōpon oude labein dōra ('neither injustice nor admiring a face nor taking gifts').",
+       "stability": "Early Greek witness agreeing on all three prohibitions."
+      }
+     ],
+     "blocks": "hbo/14-2Ch.tlr|2CH 19:6-7",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE2.2CHR.19.5-11",
+     "kind": "Scripture",
+     "title": "Jehoshaphat's charge to the judges of Judah and Jerusalem",
+     "sourceDigest": "a8d1e28bacaed1efa9800a6fd44ffc196b1cebe875a9034e6a4fcf80c44728ee",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Hebrew excerpts follow 2 Chronicles 19:6, 2 Chronicles 19:7. Jehoshaphat appoints judges in the fortified cities of Judah and a court in Jerusalem, setting chief priest Amariah over matters of YHWH and Zebadiah over all the king's matters (19:11).",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      },
+      {
+       "editionOrManuscript": "Septuagint (Old Greek, 2 Paralipomenon 19:5-11)",
+       "variantNote": "Old Greek preserves both the three negated vices in 19:7 and the two separate heads named in 19:11.",
+       "stability": "The judicial charge and officer assignments match across Hebrew and Greek."
+      }
+     ],
+     "blocks": "hbo/14-2Ch.tlr|2CH 19:5-11",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HISX.LENINGRADENSIS",
+     "kind": "Historical",
+     "title": "Leningrad Codex, the pointed opening of Genesis",
+     "sourceDigest": "7ce6044b79582b841bf18e69f91d9bcb965b5afde711d517340efa7b8d794771",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SE1.EXOD.18.13-27.DISTRIBUTED_GOVERNANCE",
+     "sourceId": "SRC.SE1.EXOD.18.13-27",
+     "label": "Moses adopts a Midianite priest's counsel to appoint vetted tiered judges",
+     "originalBasis": "When Jethro, priest of Midian, warns that judging alone will wear out both Moses and the people (nābōl tibbōl, 18:18), Moses follows his advice to appoint tiered leaders over thousands, hundreds, fifties, and tens who are capable, fear God, are trustworthy (ʾanšē ʾĕmet), and hate unjust gain (śōnəʾē bāṣaʿ, 18:21).",
+     "formalParameterTag": "governance.tieredJudicialDelegation",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE1.DEUT.1.16-17.IMPARTIAL_JUDICIAL_CHARTER",
+     "sourceId": "SRC.SE1.DEUT.1.16-17",
+     "label": "Judges must hear small, great, and resident alien without partiality or fear",
+     "originalBasis": "Moses charges the judges to hear disputes between kin and resident alien (gērō), show no partiality (lōʾ-takkīrū pānīm), hear small and great alike (kaqqāṭōn kaggādōl), and dread no person (lōʾ tāgūrū mippənē-ʾīš), giving the reason kī hammišpāṭ lēʾlōhīm hūʾ ('for judgment belongs to God').",
+     "formalParameterTag": "justice.impartialJudicialCharter",
+     "isContested": false
+    },
+    {
+     "readingId": "R.CC.2CHR19.IMPARTIAL_JUDICIAL_INDEPENDENCE",
+     "sourceId": "SRC.CC.2CHR.19.6-7",
+     "label": "Judges answer to YHWH rather than human patrons and must refuse injustice, favoritism, and bribes",
+     "originalBasis": "Jehoshaphat contrasts lōʾ ləʾādām tišpəṭû ('not for a human do you judge') with kî laYHWH ('but for YHWH'), then grounds the charge in a causal kî clause stating that with YHWH there is no ʿawlâ ('injustice'), maśśōʾ pānîm ('lifting of faces'), or miqqaḥ-šōḥad ('taking of a bribe'). The syntax places judicial verdicts under divine accountability rather than human favor.",
+     "formalParameterTag": "justice.2chr19.impartial_anti_bribery_judiciary",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SE2.2CHR.19.5-11.IMPARTIAL_JUDICIARY_AND_SEPARATION",
+     "sourceId": "SRC.SE2.2CHR.19.5-11",
+     "label": "Jehoshaphat bars injustice, partiality, and bribes and divides religious and royal cases",
+     "originalBasis": "Echoing Deuteronomy 10:17, 19:6-7 grounds judging for YHWH in the absence of injustice (ʿawlāh), partiality (maśśōʾ pānīm), and bribes (šōḥad) in God, while 19:11 assigns YHWH's matters to the chief priest and the king's matters to a royal governor.",
+     "formalParameterTag": "justice.impartialCourtsAndJurisdictionSeparation",
+     "isContested": false
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "60314bdc4c1841a55f6ed92bf090d3547b7405fee19f219667a9f77f37dd4083"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Moses adopts a Midianite priest's counsel to appoint vetted tiered judges",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "60314bdc4c1841a55f6ed92bf090d3547b7405fee19f219667a9f77f37dd4083"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Judges must hear small, great, and resident alien without partiality or fear",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "60314bdc4c1841a55f6ed92bf090d3547b7405fee19f219667a9f77f37dd4083"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Judges answer to YHWH rather than human patrons and must refuse injustice, favoritism, and bribes",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "60314bdc4c1841a55f6ed92bf090d3547b7405fee19f219667a9f77f37dd4083"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Jehoshaphat bars injustice, partiality, and bribes and divides religious and royal cases",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "60314bdc4c1841a55f6ed92bf090d3547b7405fee19f219667a9f77f37dd4083"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. Reducing 2 Chronicles 19:5-11 solely to royal centralization overriding judicial independence",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "60314bdc4c1841a55f6ed92bf090d3547b7405fee19f219667a9f77f37dd4083"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "60314bdc4c1841a55f6ed92bf090d3547b7405fee19f219667a9f77f37dd4083"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "60314bdc4c1841a55f6ed92bf090d3547b7405fee19f219667a9f77f37dd4083"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "60314bdc4c1841a55f6ed92bf090d3547b7405fee19f219667a9f77f37dd4083"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "60314bdc4c1841a55f6ed92bf090d3547b7405fee19f219667a9f77f37dd4083"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "60314bdc4c1841a55f6ed92bf090d3547b7405fee19f219667a9f77f37dd4083"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "60314bdc4c1841a55f6ed92bf090d3547b7405fee19f219667a9f77f37dd4083"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "60314bdc4c1841a55f6ed92bf090d3547b7405fee19f219667a9f77f37dd4083"
+  }
+ ]
+}

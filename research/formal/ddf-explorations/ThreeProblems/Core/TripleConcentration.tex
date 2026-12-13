@@ -1,0 +1,215 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\G}{\mathcal G}
+\newcommand{\F}{\mathcal F}
+\newcommand{\B}{\mathcal B}
+\newcommand{\T}{\mathcal T}
+\newcommand{\U}{\mathcal U}
+\title{High triple multiplicity in dense non-FC four-families}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+For a family of distinct four-sets \(\G\) on \(n\) points put
+\(d(T)=|\{g\in\G:T\subseteq g\}|\). Write \(\G_{\le L}\) for the
+blocks all of whose triples have multiplicity at most \(L\) in
+the original family. Define
+\[
+ q_m=\min\left\{\left\lfloor\frac{m-1}{3}\right\rfloor,
+        \left\lceil\log_{8/7}(4m)\right\rceil-1\right\},\qquad
+ Q_n=\sum_{m=4}^n q_m.
+\]
+\begin{theorem}
+Every non-FC four-family has a collection of at most \(48Q_n\) triples
+such that every block contains a member of the collection. There is a
+second collection of at most \(24Q_n\) triples missed by at most \(96Q_n\)
+blocks. In particular
+\[
+ |\G_{\le L}|\le Q_n\min(48L,24L+96).
+\]
+For \(|\G|\ge\alpha n^2\), \(Q_n>0\), some triple occurs in at least
+\(\alpha n^2/(24Q_n)-4\) blocks.
+\end{theorem}
+
+Thus for every fixed \(\alpha>0\), a non-FC family of density
+\(|\G|/n^2\ge\alpha\) has a triple of multiplicity
+\(\Omega_\alpha(n/\log n)\). More strongly, if \(L=o(n/\log n)\), then
+all but \(o(n^2)\) of its blocks contain a triple of multiplicity greater
+than \(L\). This restricts where a sharp quadratic extremizer can occur.
+
+\section*{A vertex whose link has a small matching}
+
+For completeness, here is the probability argument supplying the vertex.
+A stable test is a union-closed family \(\B\) on the original ground
+set which is closed under union with each generator in \(\G\).
+In the Poonen criterion, uniform weights suffice if the average size in
+every nonempty stable test is at least \(n/2\).
+
+Let \(\F=2^{[n]}\setminus\B\), \(\U=\uparrow\B\) and
+\(S=\F\cap\U\), so \(\U=\B\sqcup S\).
+For each \(x\), choose \(r_x\) four-sets through \(x\) with pairwise
+disjoint three-element remainders. The event \(E_x\) that a uniformly
+random subset contains none of these remainders is decreasing and has
+probability \((7/8)^{r_x}\). Every \(A\in S\) belongs to some \(E_x\).
+In fact, the nonempty family of members of \(\B\) contained in \(A\)
+has a union \(V\in\B\) strictly contained in \(A\). Take \(x\in A\setminus V\).
+If any selected remainder is contained in \(A\), adjoining its generator
+to \(V\) gives a member of \(\B\) inside \(A\) containing \(x\), a
+contradiction. The Harris inequality for an increasing and a decreasing
+event therefore gives
+\[
+       |S|\le|\U|\sum_x(7/8)^{r_x}.
+\]
+
+Orient cube edges from a set to its immediate subsets. Let \(D\) count
+edges from \(\F\) down into \(\B\), and let \(b\) be the undirected
+edge boundary of \(\F\). Two different immediate subsets of \(A\)
+have union \(A\), so a hole \(A\in\F\) has at most one downward
+exit. Each such hole is in \(S\). Exact cancellation of edges internal
+to \(\F\) gives
+\[
+   \sum_{A\in\F}(2|A|-n)=2D-b,\qquad D\le |S|.
+\]
+The cube edge isoperimetric inequality gives
+\[
+ b\ge\min\{2|\F|,2^{n-1},2|\B|\}.
+\]
+Indeed for the smaller side of size \(u\) it gives
+\(b\ge u\log_2(2^n/u)\); use \(u\le2^n/4\) directly and use concavity
+on \([2^n/4,2^n/2]\) otherwise. Empty sides satisfy the inequality
+directly.
+
+If \(\sum_x(7/8)^{r_x}\le1/4\), then \(3|S|\le|\B|\), so each of
+the three terms in the minimum is at least \(2D\). The middle term
+uses \(4D\le|\F|+|\B|=2^n\). It follows that the signed sum on \(\F\)
+is nonpositive. The full cube has signed sum zero, so the test \(\B\)
+has nonnegative signed sum. Uniform weights force FC. Consequently in a
+non-FC family on \(m\) vertices, some vertex has a link matching number
+at most \(q_m\).
+
+\section*{Assigning triples to blocks}
+
+Deleting a vertex and its incident blocks preserves non-FC. An FC
+subfamily on the smaller ground set would already force an abundant
+point in every extension of the original family. At each deletion
+choose a vertex \(x\) as in the preceding section. A maximal matching
+of its three-set link has at most \(q_m\) members. Their union is a set
+\(Y_x\) of at most \(3q_m\) points meeting every link triple. Thus every
+block first met at \(x\) contains a pair \(\{x,y\}\) with \(y\in Y_x\).
+
+The complementary graph for each such pair has matching number at most
+eight, by the nine-petal pair-sunflower forcing theorem. The endpoints of
+a maximal matching, at most sixteen, meet every graph edge. The triples
+\(\{x,y,z\}\) formed with these endpoints give the exact cover with
+at most \(48Q_n\) members. The stronger local result
+\texttt{FCDesign.CliqueCenters.thirty\_two} gives eight choices
+of \(z\) with at most 32 uncovered blocks for each pair. Counting all
+chosen pairs gives the second cover.
+
+Finally let a cover have \(b\) triples and \(e\) exceptional blocks.
+Each nonexceptional member of \(\G_{\le L}\) contains a chosen triple
+which occurs in at most \(L\) blocks. The union bound gives
+\(|\G_{\le L}|\le bL+e\). Taking both covers proves the theorem.
+Applying the second cover to \(\G\) itself proves the multiplicity
+claim.
+
+\section*{Linear multiplicity and counting}
+
+An independent promotion result in \texttt{FCAsym/HeavyTriples.txt}
+sharpens the conclusion. Let \(\mathcal H\) consist of all triples of
+multiplicity at least \(1029\). In a non-FC family it excludes both a
+one-point sunflower with four disjoint two-point petals and a two-point
+sunflower with four singleton petals. The proof constructs positive row
+scores with explicit margins for both triple patterns. If each of their
+triples has sufficiently many singleton extensions, the stable-test
+inequalities for the four-sets overcome every possible missing union
+with a triple. The note gives the injections counting those missing
+unions and the thresholds \(1029\) and \(735\), respectively.
+
+For each \(x\), the graph link of \(x\) in \(\mathcal H\) has maximum
+degree three and matching number at most three. The degree-capture
+bound in \texttt{FCAsym/Quadratic.lean} bounds its edges by twelve.
+Thus \(|\mathcal H|\le4n\). The first theorem, with \(L=1028\),
+leaves at most \(24(1028+4)Q_n\) blocks outside all these stars. For
+a nonempty family, writing \(D_3=\max_{|T|=3}d(T)\), we obtain
+\[
+ |\G|\le 4nD_3+24768Q_n.
+\]
+Consequently \(|\G|\ge\alpha n^2\) implies
+\(D_3\ge(\alpha/4)n-O(\log n)\). Some single triple occurs with
+a positive fraction of the entire ground set as its fourth point.
+
+The number of labelled non-FC four-families is
+\(\exp(\Theta(n^2))\). Indeed the heavy cores can be selected in
+\(\exp(O(n\log n))\) ways. They provide at most \(4n^2\) possible
+blocks. Choosing the \(O(n\log n)\) exceptional blocks among all
+four-sets costs an additional \(\exp(O(n\log^2 n))\) possibilities.
+For the lower bound, all subfamilies of the known quadratic-size
+non-FC construction are themselves non-FC.
+
+\section*{Many disjoint triples with a common supply of fourth points}
+
+At the larger fixed cutoff \(M=301056\), one obtains maximum heavy
+point degree three and at most \(n\) heavy triples. To see this, choose
+four different heavy triples through a point \(x\). Their complementary
+pairs are a simple four-edge graph. There are eleven isomorphism types.
+For the matching use the analytic robust certificate above. For the
+other ten, an integer flow certificate gives
+\(Q_w(\B)\ge\sum_E X_E(\B)\) for every stable test on their support;
+the largest support has eight points and the largest total weight is
+twenty. The finite-defect estimate and the independent certificate replay
+are in \texttt{FCAsym/HeavyTriples.txt} and \texttt{FCAsym/RobustAudit.py}.
+They give the common cutoff \(49\cdot2^8(4+20)=301056\).
+Summing the point degrees gives the asserted bound on the number of
+heavy triples.
+
+Write \(E_n=24(M+3)Q_n\). At most \(E_n\) blocks avoid these heavy
+triples, by the first theorem. Thus \( |\G|\le nD_3+E_n\).
+Let \(s_d\) be the number of heavy triples of multiplicity strictly
+greater than \(d\). For \(d<n\),
+\[
+ |\G|\le E_n+nd+s_d(n-d).
+\]
+Indeed, count extensions through each heavy triple independently.
+There are at most \(n\) extensions per triple. For
+\(|\G|\ge\alpha n^2\) and \(d=\lfloor\beta n\rfloor\) with
+\(0<\beta<\alpha\), this gives
+\[
+ s_d\ge \frac{\alpha-\beta}{1-\beta}\,n-O(\log n).
+\]
+The additive rounding contributes only \(O(1)\). A greedy matching
+contains at least \(s_d/7\) of these triples: each selected triple
+can meet at most six others, since each of its three points is in at
+most two further heavy triples.
+
+In fact, fix any positive integer \(p\). For sufficiently large \(n\),
+some \(p\) pairwise disjoint triples have a common set of
+\(\Omega_{\alpha,\beta,p}(n)\) distinct fourth points. To prove this,
+take a matching of \(h\ge s_d/7\) triples from the preceding count.
+Its incidence graph with their satellites has at least \(\beta nh\)
+edges. At least \(\beta n/(2-\beta)\) satellites therefore meet at
+least \(\beta h/2\) matching triples. For large \(n\), each such
+satellite contributes at least
+\(\binom{\lfloor\beta h/2\rfloor}{p}\) choices of \(p\) matched triples.
+Divide the sum by \(\binom hp\). The quotient is at least a positive
+constant times \(n\). Every common satellite belongs to none of the
+\(p\) selected triples. Thus every positive-density non-FC family
+contains complete rectangular arrays of extensions, with any fixed
+number of disjoint source triples and linearly many common targets.
+
+The finite filter, cover and incidence inequalities have Lean proofs in
+\texttt{Core/TripleConcentration.lean} and \texttt{Core/Density.lean}.
+The kernel theorems \texttt{Core/LinearTriples.lean} and
+\texttt{Core/DenseMatching.lean} derive linear multiplicity and a linear
+number of disjoint source triples from the original non-FC hypothesis
+at threshold 1029. The higher-cutoff estimates above improve their constants.
+The Boolean boundary, Harris inequality, hole-cover estimate and logarithmic
+matching criterion have separate kernel proofs under \texttt{FCAsym}
+and \texttt{FCStructure}. The robust finite certificates and their full
+assembly into the strongest density conclusions have an exact external
+replay and the mathematical arguments above.
+\end{document}

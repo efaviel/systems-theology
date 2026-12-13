@@ -1,0 +1,459 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\T}{\mathsf T}
+\newcommand{\K}{\mathcal K}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\E}{\mathcal E}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\pospart}[1]{\max\{#1,0\}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\allowdisplaybreaks
+\title{A single-bit ascent criterion for threshold codes\\with a long initial run}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-3em}
+
+\section{Statement and choice of bits}
+
+A threshold code on $N+1$ vertices starts here with $0$ and ends with
+$1$. Positions are numbered from $0$. A one at position $p$ joins all
+$p$ earlier vertices. Write $\K$ for random-walk Kemeny's constant and set
+\[
+ \T(r)=\frac{r(r+1)}2,\qquad
+ R=\#\{\text{ones}\},\qquad S=\sum_{\text{ones }p}p,\qquad D=S-\T(R).
+\]
+Thus $S$ is the edge count. The excess $D$ counts the pairs consisting of a
+zero in a positive position and a later one. In particular, $D\ge0$.
+Suppose positions $1,\ldots,a$ are ones and $x=a+1$ is a zero. Let
+$q=R-a$ count the ones after this first gap.
+
+\begin{theorem}\label{th:main}
+Suppose $a\ge1$, $q\ge2$, $R\ge9$, $R\ge3q$, and $4D^2>R^3$.
+At least one of the following moves strictly increases $\K$. The choices are to
+turn the zero at $x$ into a one, or to turn a nonfinal one after $x$ into
+a zero. The number of intervening runs is arbitrary.
+\end{theorem}
+
+For $R\ge900$ we can choose one deletion candidate and test it against
+the insertion at $x$. Its rank among the $q$ ones following $x$ is $h+1$,
+where
+\[
+ h=
+ \begin{cases}
+ 0,& D\ge qR,\\
+ \max\left\{0,\left\lfloor\frac{7q^2}{2D}-\frac12\right\rfloor\right\},&
+ D<qR .
+ \end{cases}
+\]
+The finite calculation in Section~\ref{sec:finite} gives the choices for
+smaller $R$. The assumption $4D^2>R^3$ is explicit. Its justification
+for a putative local maximum is a separate part of the argument.
+
+\section{Canceling the unknown suffix}
+
+The comparison uses the zero-position formula proved in
+\texttt{KLocal/ZeroPositions.lean}. For a zero at a positive position
+$z$, let $P$ be the sum of the preceding one positions and $r$ the
+number of remaining ones. Put $y=z+r$ and
+\[
+ \Z(S,P,r,y)=\frac{2\{PS-(P-\T(r))^2\}}{r y(y+1)}.
+\]
+The graph formula is
+\begin{equation}\label{eq:zero}
+ S\left(\K-N+\frac12-\frac{2}{N+1}\right)
+   =-\frac{R(R+3)}4+\sum_{\text{positive zeros}}\Z(S,P,r,y).
+\end{equation}
+
+Choose an integer $0\le 2h\le q-2$ and let $j$ be the $(h+1)$st
+one following $x$. There are $K=q-h\ge2$ ones remaining at $j$, including
+this one. Thus deleting it preserves connectivity. Write
+\[
+ Q=R+1,\qquad G=\#\{\text{positive zeros before }j\},\qquad
+ H=Q+G=j+K .
+\]
+Let $P_j$ denote the sum of the one positions before $j$. The coordinates
+$y$ at the zeros before $j$ are exactly $Q,Q+1,\ldots,H-1$. Moving past
+a one preserves this coordinate, whereas moving past a zero increases it.
+
+Let $\Delta_+$ and $\Delta_-$ be the changes in $\K$ on insertion at $x$
+and deletion at $j$, respectively. We will prove strict positivity of
+\[
+ W=\frac{j(S+x)}{x}\Delta_++(S-j)\Delta_- .
+\]
+Both weights are positive. For each preceding zero put
+\begin{align*}
+ F(S,j;P,r,y)={}&\Z(S-j,P,r-1,y-1)-\Z(S,P,r,y)\\
+ &+\frac{2j(S-P+2\T(r))}{r y(y+1)},\\
+ X(S)={}&\frac32+
+ \frac{Q+q+1+(S-\T(R))(Q-q+1)/q}{Q(Q+1)}.
+\end{align*}
+Then
+\begin{equation}\label{eq:pair}
+ W=\frac Q2+\Z(S-j,P_j,K-1,H-1)
+     +\sum_{y=Q}^{H-1}F(S,j;P,r,y)-jX(S).
+\end{equation}
+Indeed the two changes of half-volume are $x$ and $-j$. At a zero after
+$j$ the changes of its preceding sum are also $x$ and $-j$, and
+$\Z(S+s,P+s,r,y)$ is affine in $s$. Hence these zeros cancel in
+\eqref{eq:pair}. For $x<z<j$ the insertion has that same affine effect,
+whereas deletion reduces $r,y$ by one. This gives $F$. The deleted bit
+becomes the new zero at $j$. At $x$ the insertion removes the zero,
+so the correction to the affine formula there is
+\[
+ -\frac{j}{x}\left(\Z(S,\T(a),q,Q)
+ +\frac{2x(S-\T(a)+2\T(q))}{qQ(Q+1)}\right).
+\]
+Combining this with the two changes of $-R(R+3)/4$ gives $Q/2-jX(S)$.
+The full identity is also proved by \texttt{segment\_pair}
+in \texttt{KLocal/Pair.lean}.
+
+\section{What can be charged to each preceding zero?}
+
+Hold fixed the prefix through position $j$. The minimum possible volume
+$S_0$ has its last $K$ ones at $j,j+1,\ldots,H-1$. If $M_y$ denotes
+the sum of zero positions with coordinates strictly less than $y$, then
+\[
+ S_0=\T(H-1)-M_H,\qquad P_j=\T(j-1)-M_H,\qquad
+ KG\le S_0-\T(R)\le qG .
+\]
+The last assertion counts the remaining ones at those $G$ zeros.
+For $Q\le y\le H$, put
+\[
+ E_y=\T(y-1)-\T(Q-1)-M_y,\quad
+ C=\frac{j(Q-q+1)}{qQ(Q+1)},\quad
+ A_y=\frac{(y-Q)H}{2y}+\frac{(2y+K)M_y}{y(y-1)}
+                   +\frac{CH E_y}{y}.
+\]
+Here $E_y$ is the sum of the remaining-one counts at the preceding
+zeros. For a zero at $z=y-r$, define its charge
+\[
+ L_y=\frac{QH}{2y(y+1)}+\frac{(2y+2+K)z}{y(y+1)}
+ -\frac{2(y+K+1)M_y}{y(y-1)(y+1)}+\frac{CQHr}{y(y+1)} .
+\]
+From $M_{y+1}=M_y+z$ and $E_{y+1}=E_y+r$, subtraction gives
+\[
+ L_y-(A_{y+1}-A_y)=\frac{CH(E_y-r(y-Q))}{y(y+1)}\ge0.
+\]
+The inequality holds because all earlier ranks are at least $r$. Also
+$A_Q=0$. Substituting $P_j,S_0$ into the target term gives
+\[
+ \frac Q2+\Z(S_0-j,P_j,K-1,H-1)+A_H
+ =j\left(\frac32-\frac{K}{H(H-1)}\right)+C(S_0-\T(R)).
+\]
+These calculations are the telescoping identities in
+\texttt{KContinuum/PackedBound.lean}. By \eqref{eq:pair}, at $S_0$ we
+have
+\begin{equation}\label{eq:packed}
+ W(S_0)\ge \sum_{y=Q}^{H-1}\big(F(S_0,j;P,r,y)-L_y\big)-B,\qquad
+ B=\frac{jK}{H(H-1)}+\frac{(Q+q+1)j}{Q(Q+1)} .
+\end{equation}
+
+\begin{lemma}\label{lem:local}
+Set $c=y-Q$ and $e=H-1-y$. For every zero in the sum,
+\begin{equation}\label{eq:local}
+ y(y+1)(F(S_0,j;P,r,y)-L_y)
+ \ \ge\ \frac{Q(5e-c)}2 -\frac{(Q-4q)Hh}{q}
+                      -\frac{Qyh(e+1)}{q(q-1)} .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Each of the $q-r$ ones after the initial run and before this zero has
+at most $c$ preceding extra zeros. Moreover each of the next $e$ zeros
+has at least $K$ later ones. Therefore
+\[
+ \T(Q-r-1)\le P\le\T(Q-r-1)+c(q-r),\qquad
+ S_0\ge P+r(y-r)+\T(r)+Ke .
+\]
+The coefficient of $S$ in $F$ is the positive quantity
+\[
+ 2P\left(\frac1{(r-1)(y-1)y}-\frac1{ry(y+1)}\right)
+   +\frac{2j}{ry(y+1)} .
+\]
+Substitute the displayed lower bound for $S_0$, and use
+$M_y=\T(y-r-1)-P$. The resulting inequality is affine in $P$,
+because the quadratic terms cancel in $PS-(P-\T(r))^2$ and its
+shifted counterpart. It suffices to check the two endpoints for $P$.
+
+The exact expansion is supplied in \texttt{LargeHead.py} as
+\texttt{check\_correction}. For clarity, its six nonnegative variables are
+\[
+ k=K-2-h,\quad u=r-K,\quad w=q-r,\quad v=Q-3q-1,\quad c,\quad e .
+\]
+Recover $h=u+w$, $K=k+h+2$, $r=K+u$, $q=r+w$, $Q=3q+1+v$,
+$y=Q+c$, and $H=y+1+e$. Multiply the difference between the two
+sides of \eqref{eq:local} by
+$q^2(q-1)(Q+1)r(r-1)(y-1)>0$. At each endpoint the expansion has
+2,683 nonzero rational coefficients, all positive. This certifies the
+inequality for every assignment of the six variables.
+\end{proof}
+
+The weights $1/(y(y+1))$ decrease with $c$ and sum to $G/(QH)$.
+Pairing $c$ with $G-1-c$ shows that the weighted mean of $c$ is at most
+$(G-1)/2$. Thus the weighted mean of $(5e-c)/2$ is at least $G-1$.
+For the last term use $Q/(y+1)\le1$ and
+$\sum(e+1)=G(G+1)/2$. Summing \eqref{eq:local} in \eqref{eq:packed}
+now gives
+\begin{equation}\label{eq:budget}
+ W(S_0)\ge\frac{G(G-1)}H-\left(1-\frac{4q}Q\right)\frac{hG}q
+            -\frac{hG(G+1)}{2q(q-1)}-B .
+\end{equation}
+
+\section{The additional suffix excess}
+
+The coefficient of $S$ in \eqref{eq:pair} is independent of $S$.
+For the deletion term use $P_j\ge\T(R-K)$. For each of the preceding
+zeros use $P\ge\T(R-q)$ and $r\le q$. These replacements give a lower
+bound because the bracket in the proof of Lemma~\ref{lem:local} equals
+\[
+ \frac1{r(r-1)(y-1)y}+\frac2{r(y-1)y(y+1)},
+\]
+which decreases in $r$. Summing the resulting reciprocal differences
+gives the following lower bound for the coefficient of $S$
+\begin{align}
+ \Lambda={}&\frac{(Q-K-1)(Q-K)}{(K-1)(H-1)H}
+        +\frac{2jG}{qQH}-\frac{j(Q-q+1)}{qQ(Q+1)}\notag\\
+ &+(Q-q-1)(Q-q)\left(\frac G{(q-1)(Q-1)(H-1)}-\frac G{qQH}\right)
+ \ \ge\ \frac{Q(2h+2G+1)}{4q^2H}.\label{eq:slope}
+\end{align}
+For the last inequality the routine \texttt{check\_slope} sets
+$K=k+h+2$, $q=K+h$, $Q=3q+1+v$ and $G=g+1$ for nonnegative
+$k,h,v,g$. Clearing denominators with the positive factor
+$4q^2 H(K-1)(H-1)HqQ(q-1)(Q-1)(Q+1)$ leaves 798 nonzero rational
+coefficients, all positive.
+
+Since $S-S_0\ge\pospart{D-qG}$, we can add
+$\Lambda\pospart{D-qG}$ to the right side of \eqref{eq:budget} to bound
+$W(S)$. We call this the \emph{fine bound}. For a simpler bound, observe
+that $j\le H-1$, $Q\le H$ and $j+K=H$, so
+\[
+ B\le \frac K H+\frac{4j}{3Q}\le\frac{4H}{3Q}.
+\]
+Also $4q/Q\ge3q/R$. Combining these facts with \eqref{eq:slope},
+for any lower bound $d\le D$ we obtain
+\begin{equation}\label{eq:coarse}
+ \begin{split}
+ W(S)\ge f(G,d)={}&\frac{G(G-1)}H-\left(1-\frac{3q}R\right)\frac{hG}{q}
+ -\frac{hG(G+1)}{2q(q-1)}-\frac{4H}{3Q}\\
+ &+\frac{Q(h+G+1/2)}{2Hq^2}\pospart{d-qG}.
+ \end{split}
+\end{equation}
+
+\section{Reduction to three endpoints}\label{sec:endpoints}
+
+For fixed $R,q,h$, set
+\[
+ A=\left(1-\frac{3q}R\right)\frac hq,\quad
+ B_0=\frac h{2q(q-1)},\quad C_0=\frac4{3Q},\quad
+ M=\frac Q{2q^2},\quad u=h+\frac12 .
+\]
+All are nonnegative, $Mq>1$, and $H=Q+G$.
+On $1\le G\le d/q$, multiplication of \eqref{eq:coarse} by $H$
+gives
+\begin{align*}
+ H f(G,d)={}&G(G-1)-A G(Q+G)-B_0 G(G+1)(Q+G)\\
+             &-C_0(Q+G)^2+M(G+u)(d-qG).
+\end{align*}
+This cubic is concave there. Its cubic coefficient is $-B_0$ and its
+quadratic coefficient is $1-A-B_0(Q+1)-C_0-Mq<0$.
+For $G\ge d/q$, multiply instead by $H/G^2$ to get
+\begin{equation}\label{eq:right}
+ \frac H{G^2} f(G,d)=1-\frac1G-A\left(1+\frac QG\right)
+ -B_0(Q+G)\left(1+\frac1G\right)-C_0\left(1+\frac QG\right)^2.
+\end{equation}
+This is a sum of an affine function and nonpositive multiples of
+$1/G$ and $1/G^2$. It too is concave for $G>0$, and when $h=0$ it is
+increasing. Positivity of both endpoints of each relevant interval
+therefore suffices. The scaling factors agree in sign at the junction.
+
+First try the deletion rank $h=0$. If $D\ge qR$, take $d=qR$.
+At $G=1$ the left formula divided by $Q$ is
+\[
+ \frac{3(R-1)}{4q}-\frac43(1+1/Q)^2
+ \ \ge\ \frac94\cdot\frac89-\frac43\left(\frac{11}{10}\right)^2>0.
+\]
+At $G=R$ the left formula is
+$R(R-1)-4(2R+1)^2/(3Q)>0$, since $4(2R+1)^2/(3Q)<16(R+1)/3$
+and $R\ge9$. The increasing right formula covers the rest.
+Consequently we can assume $D<qR$. Every later choice of rank then has
+\begin{equation}\label{eq:gmax}
+ KG\le D<qR,\qquad G<2R .
+\end{equation}
+
+\section{The unbounded range}\label{sec:large}
+
+Suppose $R\ge900$ and $D<qR$. Write $t=2D/R$, $m=q/R\le1/3$
+and $d=D=Rt/2$. Then $t^2>R$ by hypothesis, so $t\ge30$.
+In particular $1<G_0=d/q<2R$. Choose
+\[
+ h=\max\left\{0,\left\lfloor 7q^2/(Rt)-1/2\right\rfloor\right\}.
+\]
+Then
+\[
+ h+\frac32\ge\frac{7q^2}{Rt},\qquad
+ 0\le h\le\frac{7q^2}{Rt},\qquad
+ \frac hq\le\frac{7}{3t}\le\frac7{90}.
+\]
+If $h>0$ then $q^2\ge Rt/7$, so in particular $q\ge32$ and
+$2h\le q-2$. For $h=0$ this last inequality follows from $q\ge2$.
+We can use $q/(q-1)\le32/31$ in any upper estimate proportional to $h$,
+since for $h=0$ the term vanishes.
+
+\paragraph{Left endpoint $G=1$.}
+Use $q/(Rt)\le1/90$ and both $h/q$ and $h/(q(q-1))$ at most $7/90$.
+The left expression divided by $Q$ is bounded below by
+\[
+ \frac72\left(\frac12-\frac1{90}\right)
+ -\frac43\left(\frac{902}{901}\right)^2
+ -\frac{14}{90}\frac{902}{901}>0.
+\]
+
+\paragraph{Right endpoint $G=2R$.}
+Here $H/G\le3/2+1/1800$, $H/(Rt)\le(3+1/900)/30$, and
+$B_0\le (7/2)(32/31)/(Rt)$. Thus \eqref{eq:right} is at least
+\begin{align*}
+ 1-\frac1{1800}
+ &-\frac7{90}\left(\frac32+\frac1{1800}\right)
+ -\frac72\frac{32}{31}\frac{3+1/900}{30}\left(1+\frac1{1800}\right)\\
+ &-\frac4{3\cdot901}\left(\frac32+\frac1{1800}\right)^2>0.
+\end{align*}
+
+\paragraph{Junction $G=G_0$.}
+Set $U=H/G_0=1+2mQ/t$. Since $1/G_0=2m/t\le1/45$, the right
+expression equals
+\[
+ 1-\frac{2m}t-AU-B_0H(1+2m/t)-C_0U^2 .
+\]
+Using $A\le 7m(1-3m)/t$, $m(1-3m)\le1/12$ and $Q/t^2\le Q/R$
+gives
+\begin{align*}
+ AU+C_0U^2
+ &\le \frac QR\left(14m^2(1-3m)+\frac{16m^2}3\right)
+          +\frac7{12t}+\frac{16}{9t}+\frac4{3Q}.
+\end{align*}
+To bound the cubic, put $m_* =58/189$. Direct expansion gives
+\[
+ \frac{58}9 m_*^2-\left(\frac{58}3m^2-42m^3\right)
+   =(m-m_*)^2\left(42m+\frac{58}9\right)\ge0,\qquad
+ \frac{58}9 m_*^2<\frac23 .
+\]
+When $h>0$ we also have $H/(Rt)=Q/(Rt)+1/(2q)\le901/27000+1/64$.
+Thus the lower bound at the junction is at least
+\begin{align*}
+ 1-\frac1{45}
+ &-\frac{901}{900}\frac23-\frac7{360}-\frac{16}{270}
+   -\frac4{2703}\\
+ &-\frac72\frac{32}{31}\left(\frac{901}{27000}+\frac1{64}\right)
+                    \left(1+\frac1{45}\right)>0.
+\end{align*}
+The three endpoint tests and \eqref{eq:gmax} establish Theorem~\ref{th:main}
+for every $R\ge900$.
+
+\section{The finite range and replay}\label{sec:finite}
+
+For $9\le R<900$ use the integer lower bound
+$d=\lfloor\sqrt{\lfloor R^3/4\rfloor}\rfloor+1$ on $D$.
+The script \texttt{LargeHead.py} checks all $133{,}650$ pairs of
+integers $R,q$ in this range with $2\le q\le R/3$. It uses exact
+integer arithmetic, rational arithmetic, and polynomial expansion
+over the rationals. No bound on $N$ or on the number of runs is used.
+
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+First applicable test & Pairs\\
+\midrule
+The lower bound $d$ already reaches $qR$ & 7,645\\
+Three endpoints of \eqref{eq:coarse} & 124,973\\
+The fine bound at every possible integer $G$ & 1,019\\
+Exact comparison at the first one or two ranks & 13\\
+\midrule
+Total & 133,650\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The routine \texttt{coarse\_positive} clears the positive denominator
+of $Hf$ for rational $G$. The fine test keeps the original $B$,
+$\Lambda$ and $1-4q/Q$ and checks the whole interval
+$1\le G\le\lfloor(qR-1)/K\rfloor$. In both tests a single successful
+rank suffices for the pair $(R,q)$.
+
+For the remaining pairs, let $b$ be the length of the first gap.
+By \eqref{eq:gmax}, $1\le b<R$. At $h=0$ the exact comparison
+\eqref{eq:pair} has one block of $b$ zeros. It is increasing in $D$ by
+\eqref{eq:slope}, so the script first tests $D=\max(d,qb)$. If this is
+insufficient, the script checks that $q\ge4$ and tries $h=1$.
+Now the first $b$ zeros have rank $q$, and the next $G-b$ zeros have
+rank $q-1$. Hence
+\[
+ b\le G\le\left\lfloor\frac{qR-1-b}{q-1}\right\rfloor,\qquad
+ D\ge\max\{d,b+(q-1)G\}.
+\]
+Both exact comparisons are evaluated at this last lower bound for
+each $b,G$. Within a block the preceding sum and rank stay constant,
+and reciprocal differences telescope. The two endpoints of a block
+therefore suffice to compute its contribution, as implemented in
+\texttt{direct\_pair}. At least one of the comparisons is positive
+in every case. The 13 pairs checked this way are
+\[
+ \begin{gathered}
+ (9,3),(12,4),(13,4),(15,5),(18,6),(21,7),(22,7),\\
+ (24,8),(25,8),(26,8),(27,9),(28,9),(29,9).
+ \end{gathered}
+\]
+This completes the proof. \hfill$\square$
+
+\paragraph{Verification scope.}
+The theorem \texttt{long\_head\_single\_bit\_ascent} in
+\texttt{KProof/LongAscent.lean} proves the graph-level conclusion for
+$R\ge900$. It uses the local polynomial inequalities from
+\texttt{KContinuum/LongVerified.lean} and \texttt{KLocal/LongPoly.lean}.
+
+The command \verb|python -B LargeHead.py --finite| checks the finite
+range using only the Python standard library. Omitting the option adds
+a separate symbolic verification of the polynomial coefficients using
+SymPy. These Python calculations are independent of Lean's kernel.
+
+\section*{Alternative finite certificate using quartics}
+
+Here is a way to check an entire interval of $G$ with five integer signs.
+In the fine bound replace $\pospart{D-qG}$ by $w(d-qG)$, where
+$w=1$ up to $\lfloor d/q\rfloor$ and $w=0$ thereafter.
+This gives a lower bound by \eqref{eq:slope}. Denote it by $F_w(G)$.
+Define
+\[
+ P_w(G)=2q(q-1)Q(Q+1)R(K-1)H(H-1)\,F_w(G).
+\]
+All the factors outside $F_w$ are positive. Clearing denominators shows
+that $P_w$ is a polynomial of degree at most four, with integer
+coefficients for integer parameters. Its coefficients are given in
+\texttt{KDelta/Quartic.lean}. The theorem \texttt{row\_sign} in
+\texttt{KProof/QuarticIdentity.lean} proves the sign implication.
+
+For a polynomial $P=P_w$ and an interval $[x,y]$ with $x<y$, expand
+\[
+ (1+s)^4 P\left(\frac{x+sy}{1+s}\right)=
+ b_0+b_1s+b_2s^2+b_3s^3+b_4s^4.
+\]
+If all five $b_i$ are positive then $P$ is positive throughout $[x,y]$.
+Indeed for $x\le G<y$ substitute $s=(G-x)/(y-G)\ge0$.
+The remaining endpoint has $P(y)=b_4$. For a singleton one only
+needs the value there. The endpoint coefficients are $P(x),P(y)$.
+The other three are the two ordered evaluations of \texttt{mixed}
+and one evaluation of \texttt{middle} in the same quartic module.
+The identity is formalized in \texttt{KLocal/Bernstein.lean}.
+This alternative avoids looping over every integer $G$ when these
+five signs hold on each of the two intervals.
+
+\end{document}
+

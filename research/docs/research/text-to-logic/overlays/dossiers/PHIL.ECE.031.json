@@ -1,0 +1,671 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.031",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.031",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "df6958a79869a54e1dc389ad1f96edc85a7456023d8898581f05378b7eedad29"
+    },
+    "text": "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.031 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.031",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "899f175eca491f8b9bd7a86cdab555cfc6465ad6ece395c2a0be6860e03c185f"
+    },
+    "text": "At Rev 4:8-11, Sinaiticus (א, 01), Alexandrinus (A, 02), and Codex 046 transmit Rev 4 (Codex Vaticanus B and Codex Ephraemi C lack Rev 4); in 4:11 א, A, 1611, and 2053 attest imperfect ἦσαν (NA28) over Majority present εἰσίν, while causal διὰ τὸ θέλημά σου is unanimous. At Heb 2:9-18, P46 (c. 200 CE), א, A, B, C, and Claromontanus (D, 06) solidly attest χάριτι θεοῦ ('by the grace of God') in v. 9 and the complete solidarity sequence of vv. 14-18; a well-known minority variant χωρὶς θεοῦ ('apart from God') in v. 9 appears in 0243, 1739*, and several patristic citations (Origen, Ambrose, Jerome, Theodore of Mopsuestia). At Rev 6:9-11, Alexandrinus (A, principal uncial for Revelation), Sinaiticus (א), and Ephraemi (C) solidly attest the fifth-seal lament, future middle ἀναπαύσονται, and Koine spelling ἀποκτέννεσθαι (A and א read passive πληρωθῶσιν in NA28 over C's active πληρώσωσιν; Vaticanus B lacks Revelation and P47 begins at 9:10).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.031 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "REV 4:8",
+     "startToken": "66004008001",
+     "endToken": "66004008001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.REV.4.8-11, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "HEB 2:9",
+     "startToken": "58002009002",
+     "endToken": "58002009002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.HEB.2.9-18, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "REV 6:9",
+     "startToken": "66006009001",
+     "endToken": "66006009001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.SE8.REV.6.9-11, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.031",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "9d32ff3fce6c47dd7e413154b153651cf50c65f99b4a29c6fcf441424cd7b5e8"
+    },
+    "text": "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν\nLinguistically Admissible\nAll things exist and were created by the sovereign will of the Lord God Almighty\nDirectly grounded in σὺ ἔκτισας τὰ πάντα and unanimous causal διὰ τὸ θέλημά σου governing ἦσαν καὶ ἐκτίσθησαν across א, A, and 046.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.031 verdict 1, R.CR.REV4.VOLITIONAL_CREATION_CONTINGENCY, SRC.NT.CR.REV.4.8-11"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.031",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "97a81dfec7508f018bd4aa1b08e5b461fa97ad0f8d168020b10215fe568a72f7"
+    },
+    "text": "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν\nLinguistically Admissible\nIncarnational solidarity in mortal blood and testing to break death's terror and aid sufferers\nDirectly sustained by παραπλησίως μετέσχεν (2:14), καταργήσῃ and ἀπαλλάξῃ (2:14-15), and πέπονθεν αὐτὸς πειρασθείς ... τοῖς πειραζομένοις βοηθῆσαι (2:18) across P46, א, A, B, C, and D.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.031 verdict 2, R.CR.HEB2.INCARNATIONAL_SOLIDARITY_HORRORS, SRC.NT.CR.HEB.2.9-18"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.031",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "478847d1bf807e5a93e0177a4d7b38b731e07b746f975e12c4213f7e4fa25508"
+    },
+    "text": "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν\nLinguistically Admissible\nThe slaughtered witnesses' cry echoes lament psalms and leaves judgment to the sovereign Lord's timing\nDirectly tracks Ἕως πότε, ὁ δεσπότης ... οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν and the restorative pause ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν across A, א, and C.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.031 verdict 3, R.SE8.REV6.DEFERRED_DIVINE_VINDICATION, SRC.SE8.REV.6.9-11"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.031",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "bd7f8d3186cb2fac14ea416fc7daf423ee0de1d5b92cc7a4bc5a8d9ff1e9fa0d"
+    },
+    "text": "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν\nLinguistically Constrained\nMinority reading χωρὶς θεοῦ ('apart from God', 0243, 1739*, Origen) replaces χάριτι θεοῦ as the secure original text of Hebrews 2:9\nDespite notable patristic currency in Origen and 1739*, χωρὶς θεοῦ lacks support in P46 and every primary fourth- and fifth-century uncial (א, A, B, C, D), leaving χάριτι θεοῦ the strongly attested critical reading.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.031 verdict 4, PHIL.ECE.031.local.4, SRC.NT.CR.REV.4.8-11, SRC.NT.CR.HEB.2.9-18, SRC.SE8.REV.6.9-11"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν",
+      "senseId": "R.CR.REV4.VOLITIONAL_CREATION_CONTINGENCY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in σὺ ἔκτισας τὰ πάντα and unanimous causal διὰ τὸ θέλημά σου governing ἦσαν καὶ ἐκτίσθησαν across א, A, and 046.",
+    "citation": "PHIL.ECE.031 verdict 1, R.CR.REV4.VOLITIONAL_CREATION_CONTINGENCY, SRC.NT.CR.REV.4.8-11",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν",
+      "senseId": "R.CR.HEB2.INCARNATIONAL_SOLIDARITY_HORRORS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by παραπλησίως μετέσχεν (2:14), καταργήσῃ and ἀπαλλάξῃ (2:14-15), and πέπονθεν αὐτὸς πειρασθείς ... τοῖς πειραζομένοις βοηθῆσαι (2:18) across P46, א, A, B, C, and D.",
+    "citation": "PHIL.ECE.031 verdict 2, R.CR.HEB2.INCARNATIONAL_SOLIDARITY_HORRORS, SRC.NT.CR.HEB.2.9-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν",
+      "senseId": "R.SE8.REV6.DEFERRED_DIVINE_VINDICATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly tracks Ἕως πότε, ὁ δεσπότης ... οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν and the restorative pause ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν across A, א, and C.",
+    "citation": "PHIL.ECE.031 verdict 3, R.SE8.REV6.DEFERRED_DIVINE_VINDICATION, SRC.SE8.REV.6.9-11",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Despite notable patristic currency in Origen and 1739*, χωρὶς θεοῦ lacks support in P46 and every primary fourth- and fifth-century uncial (א, A, B, C, D), leaving χάριτι θεοῦ the strongly attested critical reading.",
+    "citation": "PHIL.ECE.031 verdict 4, PHIL.ECE.031.local.4, SRC.NT.CR.REV.4.8-11, SRC.NT.CR.HEB.2.9-18, SRC.SE8.REV.6.9-11",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν",
+      "senseId": "PHIL.ECE.031.local.4"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Despite notable patristic currency in Origen and 1739*, χωρὶς θεοῦ lacks support in P46 and every primary fourth- and fifth-century uncial (א, A, B, C, D), leaving χάριτι θεοῦ the strongly attested critical reading.",
+    "citation": "PHIL.ECE.031 verdict 4, PHIL.ECE.031.local.4, SRC.NT.CR.REV.4.8-11, SRC.NT.CR.HEB.2.9-18, SRC.SE8.REV.6.9-11",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At Rev 4:8-11, Sinaiticus (א, 01), Alexandrinus (A, 02), and Codex 046 transmit Rev 4 (Codex Vaticanus B and Codex Ephraemi C lack Rev 4); in 4:11 א, A, 1611, and 2053 attest imperfect ἦσαν (NA28) over Majority present εἰσίν, while causal διὰ τὸ θέλημά σου is unanimous. At Heb 2:9-18, P46 (c. 200 CE), א, A, B, C, and Claromontanus (D, 06) solidly attest χάριτι θεοῦ ('by the grace of God') in v. 9 and the complete solidarity sequence of vv. 14-18; a well-known minority variant χωρὶς θεοῦ ('apart from God') in v. 9 appears in 0243, 1739*, and several patristic citations (Origen, Ambrose, Jerome, Theodore of Mopsuestia). At Rev 6:9-11, Alexandrinus (A, principal uncial for Revelation), Sinaiticus (א), and Ephraemi (C) solidly attest the fifth-seal lament, future middle ἀναπαύσονται, and Koine spelling ἀποκτέννεσθαι (A and א read passive πληρωθῶσιν in NA28 over C's active πληρώσωσιν; Vaticanus B lacks Revelation and P47 begins at 9:10)."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. All things exist and were created by the sovereign will of the Lord God Almighty",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν\nLinguistically Admissible\nAll things exist and were created by the sovereign will of the Lord God Almighty\nDirectly grounded in σὺ ἔκτισας τὰ πάντα and unanimous causal διὰ τὸ θέλημά σου governing ἦσαν καὶ ἐκτίσθησαν across א, A, and 046."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. All things exist and were created by the sovereign will of the Lord God Almighty",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν\nLinguistically Admissible\nAll things exist and were created by the sovereign will of the Lord God Almighty\nDirectly grounded in σὺ ἔκτισας τὰ πάντα and unanimous causal διὰ τὸ θέλημά σου governing ἦσαν καὶ ἐκτίσθησαν across א, A, and 046."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Incarnational solidarity in mortal blood and testing to break death's terror and aid sufferers",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν\nLinguistically Admissible\nIncarnational solidarity in mortal blood and testing to break death's terror and aid sufferers\nDirectly sustained by παραπλησίως μετέσχεν (2:14), καταργήσῃ and ἀπαλλάξῃ (2:14-15), and πέπονθεν αὐτὸς πειρασθείς ... τοῖς πειραζομένοις βοηθῆσαι (2:18) across P46, א, A, B, C, and D."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Incarnational solidarity in mortal blood and testing to break death's terror and aid sufferers",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν\nLinguistically Admissible\nIncarnational solidarity in mortal blood and testing to break death's terror and aid sufferers\nDirectly sustained by παραπλησίως μετέσχεν (2:14), καταργήσῃ and ἀπαλλάξῃ (2:14-15), and πέπονθεν αὐτὸς πειρασθείς ... τοῖς πειραζομένοις βοηθῆσαι (2:18) across P46, א, A, B, C, and D."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. The slaughtered witnesses' cry echoes lament psalms and leaves judgment to the sovereign Lord's timing",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν\nLinguistically Admissible\nThe slaughtered witnesses' cry echoes lament psalms and leaves judgment to the sovereign Lord's timing\nDirectly tracks Ἕως πότε, ὁ δεσπότης ... οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν and the restorative pause ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν across A, א, and C."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. The slaughtered witnesses' cry echoes lament psalms and leaves judgment to the sovereign Lord's timing",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν\nLinguistically Admissible\nThe slaughtered witnesses' cry echoes lament psalms and leaves judgment to the sovereign Lord's timing\nDirectly tracks Ἕως πότε, ὁ δεσπότης ... οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν and the restorative pause ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν across A, א, and C."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. Minority reading χωρὶς θεοῦ ('apart from God', 0243, 1739*, Origen) replaces χάριτι θεοῦ as the secure original text of Hebrews 2:9",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν\nLinguistically Constrained\nMinority reading χωρὶς θεοῦ ('apart from God', 0243, 1739*, Origen) replaces χάριτι θεοῦ as the secure original text of Hebrews 2:9\nDespite notable patristic currency in Origen and 1739*, χωρὶς θεοῦ lacks support in P46 and every primary fourth- and fifth-century uncial (א, A, B, C, D), leaving χάριτι θεοῦ the strongly attested critical reading."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. Minority reading χωρὶς θεοῦ ('apart from God', 0243, 1739*, Origen) replaces χάριτι θεοῦ as the secure original text of Hebrews 2:9",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν\nLinguistically Constrained\nMinority reading χωρὶς θεοῦ ('apart from God', 0243, 1739*, Origen) replaces χάριτι θεοῦ as the secure original text of Hebrews 2:9\nDespite notable patristic currency in Origen and 1739*, χωρὶς θεοῦ lacks support in P46 and every primary fourth- and fifth-century uncial (א, A, B, C, D), leaving χάριτι θεοῦ the strongly attested critical reading."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.031",
+    "hingeOrDomain": "Volitional creation contingency, incarnational solidarity in suffering, and deferred divine vindication",
+    "title": "Creation by sovereign will (Rev 4:8-11), mortal solidarity (Heb 2:9-18), and the fifth-seal lament (Rev 6:9-11)",
+    "sourceIds": [
+     "SRC.NT.CR.REV.4.8-11",
+     "SRC.NT.CR.HEB.2.9-18",
+     "SRC.SE8.REV.6.9-11"
+    ],
+    "language": "Greek",
+    "originalPhrase": "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν / παραπλησίως μετέσχεν τῶν αὐτῶν ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι / Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ... ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν",
+    "transliteration": "sy ektisas ta panta kai dia to thelēma sou ēsan kai ektisthēsan / paraplēsiōs meteschen tōn autōn ... en hōi gar peponthen autos peirastheis, dynatai tois peirazomenois boēthēsai / Heōs pote, ho despotēs ho hagios kai alēthinos, ou krineis kai ekdikeis to haima hēmōn ... hina anapausontai eti chronon mikron",
+    "morphologicalAndSyntacticAnalysis": "In Rev 4:8-11 the Trisagion acclaims κύριος ὁ θεὸς ὁ παντοκράτωρ ('Lord God Almighty') and grounds universal creation directly in deliberate personal agency: aorist active σὺ ἔκτισας τὰ πάντα followed by causal διά with accusative τὸ θέλημά σου ('because of / by your will'), governing imperfect ἦσαν ('they existed') and aorist passive ἐκτίσθησαν ('and were created'), rejecting blind necessity or eternal self-existence of created things. In Heb 2:9-18 Jesus tastes death for everyone (ὑπὲρ παντὸς γεύσηται θανάτου, v. 9) by genuinely sharing human mortality: while the children have shared (perfect κεκοινώνηκεν) blood and flesh, Jesus likewise partook (adverb παραπλησίως + aorist μετέσχεν) of the same in order to nullify (καταργήσῃ) the one holding death's power and release (ἀπαλλάξῃ) those enslaved by fear of death (vv. 14-15). Verse 18 seals this incarnational solidarity with perfect active πέπονθεν and aorist passive participle πειρασθείς: 'because he himself has suffered when tested, he is able to run to the aid (βοηθῆσαι) of those being tested.' In Rev 6:9-11 the souls of witnesses violently slain (perfect passive participle ἐσφαγμένων, echoing the slain Lamb of 5:6) cry from beneath the altar with the lament-psalm question Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ('how long, holy and true Sovereign, until you judge and vindicate our blood?', echoing Gen 4:10 and LXX Ps 78:5, 10). Rather than licensing human vigilante reprisal, v. 11 gives white robes and instructs them ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν ('to rest yet a little time') until the number of fellow slain servants is complete.",
+    "secondTempleAndManuscriptEvidence": "At Rev 4:8-11, Sinaiticus (א, 01), Alexandrinus (A, 02), and Codex 046 transmit Rev 4 (Codex Vaticanus B and Codex Ephraemi C lack Rev 4); in 4:11 א, A, 1611, and 2053 attest imperfect ἦσαν (NA28) over Majority present εἰσίν, while causal διὰ τὸ θέλημά σου is unanimous. At Heb 2:9-18, P46 (c. 200 CE), א, A, B, C, and Claromontanus (D, 06) solidly attest χάριτι θεοῦ ('by the grace of God') in v. 9 and the complete solidarity sequence of vv. 14-18; a well-known minority variant χωρὶς θεοῦ ('apart from God') in v. 9 appears in 0243, 1739*, and several patristic citations (Origen, Ambrose, Jerome, Theodore of Mopsuestia). At Rev 6:9-11, Alexandrinus (A, principal uncial for Revelation), Sinaiticus (א), and Ephraemi (C) solidly attest the fifth-seal lament, future middle ἀναπαύσονται, and Koine spelling ἀποκτέννεσθαι (A and א read passive πληρωθῶσιν in NA28 over C's active πληρώσωσιν; Vaticanus B lacks Revelation and P47 begins at 9:10).",
+    "readingVerdicts": [
+     {
+      "readingId": "R.CR.REV4.VOLITIONAL_CREATION_CONTINGENCY",
+      "readingLabel": "All things exist and were created by the sovereign will of the Lord God Almighty",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in σὺ ἔκτισας τὰ πάντα and unanimous causal διὰ τὸ θέλημά σου governing ἦσαν καὶ ἐκτίσθησαν across א, A, and 046."
+     },
+     {
+      "readingId": "R.CR.HEB2.INCARNATIONAL_SOLIDARITY_HORRORS",
+      "readingLabel": "Incarnational solidarity in mortal blood and testing to break death's terror and aid sufferers",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by παραπλησίως μετέσχεν (2:14), καταργήσῃ and ἀπαλλάξῃ (2:14-15), and πέπονθεν αὐτὸς πειρασθείς ... τοῖς πειραζομένοις βοηθῆσαι (2:18) across P46, א, A, B, C, and D."
+     },
+     {
+      "readingId": "R.SE8.REV6.DEFERRED_DIVINE_VINDICATION",
+      "readingLabel": "The slaughtered witnesses' cry echoes lament psalms and leaves judgment to the sovereign Lord's timing",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly tracks Ἕως πότε, ὁ δεσπότης ... οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν and the restorative pause ἵνα ἀναπαύσονται ἔτι χρόνον μικρόν across A, א, and C."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Minority reading χωρὶς θεοῦ ('apart from God', 0243, 1739*, Origen) replaces χάριτι θεοῦ as the secure original text of Hebrews 2:9",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Despite notable patristic currency in Origen and 1739*, χωρὶς θεοῦ lacks support in P46 and every primary fourth- and fifth-century uncial (א, A, B, C, D), leaving χάριτι θεοῦ the strongly attested critical reading."
+     }
+    ],
+    "frictionResolutionSummary": "Revelation 4 grounds all contingent existence in God's deliberate personal will, Hebrews 2 joins sovereign power to incarnational participation in mortal suffering and testing, and Revelation 6 entrusts martyred blood to divine vindication rather than human retaliation. In the formal attributes theorem, whenever a faithful divine will is anchored in a pure and stable moral nature, omnibenevolence follows rigorously across every accessible world.",
+    "formalWitnessTheorem": "DDF.Theology.ClassicalAttributesCoherence.benevolence_of_faithful_will",
+    "witnessModuleName": "DDF.Theology.ClassicalAttributesCoherence",
+    "witnessTypeSignature": "∀ {W : Type u_1} {Move : Type u_2} {Act : Type u_3} {Entity : Type u_4} (M : DDF.Theology.ClassicalAttributesCoherence.SourceModel W Move Act Entity), DDF.Theology.ClassicalAttributesCoherence.NatureAccount M → M.morals.FaithfulWill → M.morals.Omnibenevolent",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.CR.REV.4.8-11",
+     "kind": "Scripture",
+     "title": "Revelation 4:8-11: Trisagion and Creation Existing by the Sovereign Will of God",
+     "sourceDigest": "ac59610fdd4f7ab6a7132f418b71f5b68b44cdfd69cdba1df8fb43011bc7a7f1",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Codex Alexandrinus (02) / Codex Sinaiticus (01) / Codex 046",
+       "variantNote": "03 and 04 lack Rev 4; in v. 11, NA28 prints ἦσαν ('they existed', 01, 02, 1611, 2053) over Majority εἰσίν ('they are'), while διὰ τὸ θέλημά σου is unanimous.",
+       "stability": "High stability in primary uncials 01 and 02"
+      }
+     ],
+     "blocks": "grc/27-revelation.tlr|REV 4:8-11",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.CR.HEB.2.9-18",
+     "kind": "Scripture",
+     "title": "Hebrews 2:9-18: Incarnational Solidarity, Tasting Death for All, and Aiding the Tested",
+     "sourceDigest": "c4daecd07a328bac94953412ecdfb3d45aa8bba4e7a7ddd6eb27aa1abb2ef7fe",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02)",
+       "variantNote": "In v. 9, NA28 prints χάριτι θεοῦ ('by the grace of God', attested by P46, 01, 02, 03, 04, 06), while a famous minority variant χωρὶς θεοῦ ('apart from God') appears in 0243, 1739*, Origen, Ambrose, and the Syriac Peshitta.",
+       "stability": "High stability in vv. 14-18; major christological variant in v. 9"
+      },
+      {
+       "editionOrManuscript": "P13 (P.Oxy. 657, 3rd c.) / Codex Ephraemi (04) / Codex Claromontanus (06)",
+       "variantNote": "P13 begins at Heb 2:14 and corroborates αἵματος καὶ σαρκός (blood before flesh, reverse of common idiom) and the liberation clause in vv. 14-18.",
+       "stability": "Strong early papyrus and uncial support"
+      }
+     ],
+     "blocks": "grc/19-hebrews.tlr|HEB 2:9-18",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE8.REV.6.9-11",
+     "kind": "Scripture",
+     "title": "Revelation 6:9-11: Fifth seal: souls of the slaughtered beneath the altar crying how long",
+     "sourceDigest": "4bca36cb176da8c682a247f192fdd514424ea02b94b1b72602e46ac0746c6cce",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Alexandrinus (02) / Sinaiticus (01) / Ephraemi (04)",
+       "variantNote": "Quoted from 6:9-11. Codex Vaticanus (03) lacks Revelation and P47 begins at 9:10. Alexandrinus (02, primary uncial for Revelation), Sinaiticus (01), and Ephraemi (04) solidly attest the fifth-seal lament, future ἀναπαύσονται, and Koine spelling ἀποκτέννεσθαι; 01 and 02 read passive πληρωθῶσιν (NA28) over 04 active πληρώσωσιν.",
+       "stability": "High stability across the principal uncial witnesses of Revelation"
+      }
+     ],
+     "blocks": "grc/27-revelation.tlr|REV 6:9-11",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.CR.REV4.VOLITIONAL_CREATION_CONTINGENCY",
+     "sourceId": "SRC.NT.CR.REV.4.8-11",
+     "label": "All things exist and were created by the sovereign will of the Lord God Almighty",
+     "originalBasis": "σὺ ἔκτισας τὰ πάντα καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν",
+     "formalParameterTag": "hinge1.creation.rev4_volitional_personal_contingency",
+     "isContested": false
+    },
+    {
+     "readingId": "R.CR.HEB2.INCARNATIONAL_SOLIDARITY_HORRORS",
+     "sourceId": "SRC.NT.CR.HEB.2.9-18",
+     "label": "Incarnational solidarity in mortal blood and testing to break death's terror and aid sufferers",
+     "originalBasis": "παραπλησίως μετέσχεν αἵματος καὶ σαρκός ... ἐν ᾧ γὰρ πέπονθεν αὐτὸς πειρασθείς, δύναται τοῖς πειραζομένοις βοηθῆσαι",
+     "formalParameterTag": "hinge2.solidarity.incarnational_suffering_participation",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE8.REV6.DEFERRED_DIVINE_VINDICATION",
+     "sourceId": "SRC.SE8.REV.6.9-11",
+     "label": "The slaughtered witnesses' cry echoes lament psalms and leaves judgment to the sovereign Lord's timing",
+     "originalBasis": "The question Ἕως πότε, ὁ δεσπότης ... οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν (v. 10) echoes Genesis 4:10 and Psalm 79:5, 10, addressing God as judge rather than calling for human retaliation, and v. 11 tells them to rest (ἀναπαύσονται) until the number of slain fellow servants is complete.",
+     "formalParameterTag": "theodicy.justice.rev6_deferred_divine_vindication",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9840041dd676341965c5b0d189a93de03d379e920875ed5fa52b6c399520af37"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. All things exist and were created by the sovereign will of the Lord God Almighty",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9840041dd676341965c5b0d189a93de03d379e920875ed5fa52b6c399520af37"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Incarnational solidarity in mortal blood and testing to break death's terror and aid sufferers",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9840041dd676341965c5b0d189a93de03d379e920875ed5fa52b6c399520af37"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. The slaughtered witnesses' cry echoes lament psalms and leaves judgment to the sovereign Lord's timing",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9840041dd676341965c5b0d189a93de03d379e920875ed5fa52b6c399520af37"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. Minority reading χωρὶς θεοῦ ('apart from God', 0243, 1739*, Origen) replaces χάριτι θεοῦ as the secure original text of Hebrews 2:9",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9840041dd676341965c5b0d189a93de03d379e920875ed5fa52b6c399520af37"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9840041dd676341965c5b0d189a93de03d379e920875ed5fa52b6c399520af37"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9840041dd676341965c5b0d189a93de03d379e920875ed5fa52b6c399520af37"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9840041dd676341965c5b0d189a93de03d379e920875ed5fa52b6c399520af37"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9840041dd676341965c5b0d189a93de03d379e920875ed5fa52b6c399520af37"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9840041dd676341965c5b0d189a93de03d379e920875ed5fa52b6c399520af37"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9840041dd676341965c5b0d189a93de03d379e920875ed5fa52b6c399520af37"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "9840041dd676341965c5b0d189a93de03d379e920875ed5fa52b6c399520af37"
+  }
+ ]
+}

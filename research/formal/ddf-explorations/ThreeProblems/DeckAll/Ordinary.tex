@@ -1,0 +1,204 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,hyperref}
+\title{The lower endpoint for causal decks and ordinary poset reconstruction}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+Write \(N_k\) for the least common size of two bounded strict orders that
+agree on chain counts, interval abundances, antichain counts, the full
+ordered degree profile, all three-point counts and all directed induced
+decks through size \(k\), and are neither isomorphic nor dual. Both
+bounds count as points. For \(N_k^{\mathrm{conn}}\) also require that
+both interiors be connected. Wave 18 gives
+\(\max\{8,k+3\}\le N_k\le N_k^{\mathrm{conn}}\) and supplies witnesses
+for every \(k\).
+
+\section{How much would a stronger lower bound prove?}
+\label{sec:ordinary-reconstruction}
+
+Let \(D_j(P)\) be the multiset of induced \(j\)-point orders of a finite
+strict poset \(P\), up to order isomorphism. For \(m\geq 4\), call
+\(P,Q\) \emph{reconstruction mates} if each has \(m\) points,
+\(D_{m-1}(P)=D_{m-1}(Q)\), and \(P\) and \(Q\) are nonisomorphic.
+Dual mates are allowed in this definition. All references to connectedness
+use the undirected comparability graph, equivalently the undirected Hasse
+diagram. Each deletion restricts the full order relation.
+
+\paragraph{The lower endpoint.}
+For every \(k\geq 3\) the following statements are equivalent.
+\begin{enumerate}
+\item \(N_k=k+3\).
+\item \(N_k^{\mathrm{conn}}=k+3\).
+\item Some two reconstruction mates on \(k+1\) points are not dual.
+\end{enumerate}
+Moreover, \emph{any} reconstruction mates on \(k+1\) points, including
+dual mates, imply \(N_k^{\mathrm{conn}}\leq k+4\).
+In particular a uniform lower bound \(N_k^{\mathrm{conn}}\geq k+4\)
+would prove ordinary reconstruction up to duality. A uniform bound
+\(N_k^{\mathrm{conn}}\geq k+5\) would prove ordinary reconstruction
+without that qualification. The latter implication is one-way.
+
+\paragraph{Recovering the smaller decks.}
+For any \(j<m\) and any \(j\)-point type \(T\), sum its multiplicities in
+the cards of \(D_{m-1}(P)\). Every copy in \(P\) is counted \(m-j\) times,
+so the deck determines all proper decks. This argument counts occurrences
+with multiplicity, just as the permutation of full adjacency matrices in
+\texttt{SameDeck} does.
+
+Let \(b(P)=1\oplus P\oplus 1\), with \(\oplus\) denoting ordinal sum.
+Every card of \(b(P)\) consists of an interior card and a choice of which
+of the two bounds to include. Thus
+\[
+ D_j(b(P)) =
+ D_j(P)+L D_{j-1}(P)+U D_{j-1}(P)+LU D_{j-2}(P).
+\]
+Here \(L\) and \(U\) adjoin a least or greatest point to each card,
+respectively. Addition is multiset sum and a negative index denotes the
+empty multiset. This identity works in both directions for a sequence
+of decks through \(k\). To recover \(D_j(P)\), subtract the three terms
+involving earlier decks, starting with \(D_0(P)\). The same reasoning
+applies with just one new bound. Isomorphisms and order reversals of the
+bounded orders restrict to their interiors.
+
+\paragraph{The five invariants follow from the ordinary deck.}
+We give the details because the joint degree profile and the largest
+intervals require more than just counting small cards. Write
+\(a(x)=|\{y:y<x\}|\) and \(b(x)=|\{y:x<y\}|\). If \(p_i\) counts points
+of indegree \(i\), then the total number of indegree-\(i\) points in all
+the vertex-deleted cards is
+\[
+ T_i=(m-1-i)p_i+(i+1)p_{i+1}, \qquad 0\le i\le m-2.
+\]
+Indeed a fixed point is lost once, loses one predecessor on deleting a
+predecessor, and otherwise keeps its indegree. The last equation gives
+\(T_{m-2}=p_{m-2}+(m-1)p_{m-1}\).
+At most two points have indegree \(m-2\), since only the last two positions
+in a linear extension can accommodate them. As \(m-1>2\), division with
+remainder determines \(p_{m-1}\) and \(p_{m-2}\). Descending substitution
+gives all the other \(p_i\). The dual argument recovers the outdegree
+histogram.
+
+For \(0\le i<m\), a point comparable to every other point and having
+exactly \(i\) predecessors exists if and only if
+\[
+ \sum_{j<i}p_j=i,\qquad p_i=1.
+\]
+Necessity follows from strict increase of indegree along the order.
+For sufficiency, let \(x\) be the unique point of indegree \(i\).
+Its predecessors exhaust the points of smaller indegree. Every minimal
+point of the complement of the principal ideal of \(x\) has all its
+predecessors in that ideal and has more than \(i\) of them, hence lies
+above \(x\). Finiteness puts the entire complement above \(x\).
+
+Now let \(f_{ab}\) count points with \(a\) predecessors and \(b\)
+successors. The criterion determines the entire boundary \(a+b=m-1\),
+where the entries are zero or one. For \(a+b\le m-2\), summing the
+corresponding entries of all deletion cards gives
+\[
+ T_{ab}=(m-1-a-b)f_{ab}+(a+1)f_{a+1,b}+(b+1)f_{a,b+1}.
+\]
+This recovers \(f\) by descending \(a+b\). Reversing the two coordinates
+gives exactly the convention in \texttt{degreeProfile}.
+
+For the number \(I_t\) of ordered comparable pairs with \(t\) points
+strictly between them, \(I_{m-2}\) is one precisely when there are both
+a least and a greatest point. The two degree histograms decide this.
+Summing over deletion cards again gives
+\[
+ T'_t=(m-2-t)I_t+(t+1)I_{t+1},\qquad 0\le t\le m-3.
+\]
+Deleting either endpoint loses that pair. Deleting an interior point
+of the interval reduces its size by one. Descending substitution now
+recovers the full interval histogram.
+
+All proper chain and antichain counts come directly from the proper
+decks, and the two-point deck decides whether the whole order is a chain
+or an antichain. Each chain contributes precisely one strictly increasing
+word. The three-point counts are direct as well.
+
+Adding a least point leaves the old intervals unchanged and adds one
+interval of size \(a(x)\) ending at each old point \(x\). It changes each
+\((a,b)\) to \((a+1,b)\) and contributes \((0,m)\). It adds the old
+\((j-1)\)-chain count to the \(j\)-chain count for \(j\ge1\), and adds
+one singleton antichain. The order-dual formulas hold for a greatest
+point. Thus equality survives any sequence of these extensions, with
+the three-point counts supplied by the extended decks.
+
+\paragraph{Why connectedness and duality behave differently.}
+Every pair of reconstruction mates consists of connected orders.
+A connected order has at least two connected deletion cards, obtained by
+deleting leaves of a spanning tree of its comparability graph.
+A disconnected order on at least three points has at most one such card.
+If both orders are disconnected, every component is proper. For each
+connected type, in decreasing order of size, subtract the copies lying
+inside the already recovered larger components from its induced copy
+count. A connected copy lies in one component, so the remainder is the
+number of components of that type. This reconstructs the disconnected
+order.
+
+Neither mate can have a greatest point or a least point. Each property
+is recognized by the degree histograms. When a greatest point is present
+in both orders, the one-bound subtraction above recovers the full
+\((m-1)\)-deck of each order with that greatest point removed. This is a
+single card giving the entire remaining order. The least-point argument
+is dual.
+
+\paragraph{Proof of the lower-endpoint statement.}
+A bounded witness of size \(k+3\) has interior size \(k+1\). Subtracting
+bounds gives equal one-deletion decks on those interiors. A corresponding
+isomorphism or duality would extend across the bounds, so the interiors
+are nondual reconstruction mates. Conversely, for any nondual mates the
+orders \(b(P),b(Q)\) have all the required equalities, their interiors are
+connected, and their size is \(k+3\). The universal lower bound
+\(k+3\) makes these witnesses minimal. For dual mates, first replace
+\(P,Q\) by \(1\oplus P,1\oplus Q\). Both now have a minimum and neither
+has a maximum, so a reversal is impossible. Removing the unique minimum
+would restrict any isomorphism to one between the original mates.
+The subsequent addition of both bounds gives a connected witness of
+size \(k+4\). This proves all assertions.
+
+\paragraph{Finite consequences and scope of the evidence.}
+Brendan D. McKay, \emph{Reconstruction of small graphs and digraphs},
+Australasian Journal of Combinatorics 83 (2022), 448--457, Section 5,
+p.~455, reports exhaustive uniqueness even for the reduced deletion
+decks of posets on 4 through 13 points. Equal multisets necessarily give
+equal reduced decks. Consequently
+\[
+ \max\{8,k+4\}\leq N_k\leq N_k^{\mathrm{conn}}\qquad (3\leq k\leq12).
+\]
+This finite improvement uses McKay's published computation, which is
+independent of the local Lean checks. The article is available at
+\url{https://ajc.maths.uq.edu.au/pdf/83/ajc_v83_p448.pdf}.
+Patrizio Cintioli's preprint \emph{Reconstruction of Finite Posets of
+Width Three}, \href{https://arxiv.org/abs/2610.12690}{arXiv:2610.12690}, concerns width at most three and the
+one-deletion deck. It would exclude such narrow interiors at the lower
+endpoint. Neither result gives a reconstruction theorem for arbitrary
+width and arbitrary larger interiors.
+
+\paragraph{Uniform gap.}
+The proof in \texttt{DeckAll/Gap.lean} gives \(0\leq N_k^{\mathrm{conn}}-N_k\leq1\)
+for every \(k\). If either interior of a minimal witness is disconnected,
+adjoin a fresh global minimum to both bounded orders. Each old minimum
+becomes the least point of the new interior. The disconnected old
+interior had no greatest point, so at least one new interior still lacks
+a greatest point. This excludes reversal. Removing the fresh minimum
+excludes isomorphism. The formulas above prove preservation of the data
+for \(k\ge3\), and the known eight-event minima handle smaller \(k\).
+
+\paragraph{Verification scope.}
+The theorem \texttt{connected\_gap\_at\_most\_one} in
+\texttt{DeckAll/Gap.lean} refers directly to the Wave 14 and Wave 18
+definitions. The file \texttt{DeckAll/Ordinary.lean} uses an equivalent
+description of a matched one-deletion deck. A bijection of deleted points
+matches cards, and each bijection of the surviving vertices extends to a
+bijection of the whole carrier by sending the deleted point to its mate.
+The Lean results recover the joint degree profile and interval histogram
+from these data. The reduction to the two minima and the finite
+consequence of McKay's computation are mathematical arguments in this
+note.
+
+\end{document}
+

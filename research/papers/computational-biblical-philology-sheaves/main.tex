@@ -1,0 +1,838 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\IfFileExists{../../shared/fonts/FreeSerif.otf}{
+  \setmainfont{FreeSerif.otf}[Path=../../shared/fonts/,BoldFont=FreeSerifBold.otf,ItalicFont=FreeSerifItalic.otf,BoldItalicFont=FreeSerifBoldItalic.otf]
+}{\IfFontExistsTF{FreeSerif}{\setmainfont{FreeSerif}}{\setmainfont{Libertinus Serif}}}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable,array,enumitem}
+\usepackage{tikz}
+\usepackage[unicode,hidelinks]{hyperref}
+\urlstyle{tt}
+\hypersetup{pdftitle={Formal Non-Interference in Biblical Philology. Editorial Decisions, Morphological Counts and a Tree Test for Jeremiah},pdfauthor={Elijah Faviel},pdfsubject={Computational biblical philology and algebraic stemmatology}}
+\setlength{\emergencystretch}{1.4em}
+\raggedbottom
+\renewcommand{\topfraction}{.94}
+\renewcommand{\textfraction}{.06}
+\renewcommand{\floatpagefraction}{.86}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem*{definition}{Definition}
+\newtheorem*{example}{Example}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\key}[1]{\textsf{#1}}
+\ExplSyntaxOn
+\NewDocumentCommand{\codeid}{m}
+  {\group_begin:\ttfamily\str_map_inline:nn{#1}{##1\allowbreak}\group_end:}
+\ExplSyntaxOff
+\newcommand{\idx}[3]{\ref{r:#1}&\key{#2}&\codeid{#3}\\}
+\newcommand{\modrow}[2]{\key{#1}&\codeid{#2}\\}
+\setlist{nosep}
+\title{\LARGE Formal Non-Interference in Biblical Philology\\[.4em]\large Editorial Decisions, Morphological Counts and a Tree Test for Jeremiah}
+\author{Elijah Faviel\\[2pt]\normalsize Systems Theology Research Division}
+\date{\normalsize Working paper, December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A Hebrew fragment of Jeremiah agrees with the Greek against the Masoretic Text on two identifying phrases. It agrees with the Masoretic Text on the presence of a relative word. Does that pattern exclude a single-parent tree? If each proposed innovation arose once and persisted, six of sixteen directions for four selected contrasts fit a tree. From the stated baseline, reversing the relative is the only single-row change that works. Counting the two phrases as one editorial decision produces a tie. Withholding the relative because of translation uncertainty removes the initial conflict. We apply the same question about changes of input to reading dossiers, a propositional corpus and morphological counts. Downstream scores cannot alter a fixed linguistic status. Deleting any subset of 53 encoded passages can release a forced conclusion but cannot reverse it. Across 444,339 word records, a specified verb-form ratio is 6.88 and ranges from 6.73 to 7.24 under single-book deletions. A separate cellular sheaf calculation identifies exactly which extra constraints yield a nonzero obstruction. Lean checks the indexed formal claims on encoded inputs. The choice of textual counterparts and the proposed directions of change remain matters for philological assessment.
+\end{abstract}
+\begin{center}\begin{minipage}{.91\linewidth}\small
+\textit{2020 Mathematics Subject Classification.} 68T50, 55N30.\\
+\textit{arXiv subject classes.} cs.CL, math.CO.\\
+\textit{Keywords.} Computational philology, biblical textual criticism, morphological annotation, stemmatology, cellular sheaves, formal verification.
+\end{minipage}\end{center}
+
+\section{Which changes of evidence preserve a reading?}
+
+In Jer 43:6 the Masoretic Text names Nebuzaradan and gives his title. A surviving sequence in 4Q72a goes straight from his name to the next expression. The Greek also lacks the title. That agreement groups the scroll with the Greek if the shorter wording is a shared innovation. Three verses later, an explicit relative word groups the two Hebrew texts if its presence is a shared innovation. A rooted tree cannot give a single leaf two such overlapping groups. How much of this conflict survives if an editor changes one judgement? \cite{jeralignment,tov,lange}
+
+The answer depends on the judgement. An editor can reverse the assumed direction of a change while retaining the transcription. Another editor can accept the Greek wording yet decline to infer the presence or absence of a relative in its Hebrew source. Section~\ref{sec:jer} works through both alternatives. It gives the smallest sets of decisions that make the conflict disappear. The two equally close revisions under one plausible counting rule point to different trees.
+
+We approach other philological decisions by specifying which inputs may change and which output we expect to survive. The four cases in Table~\ref{t:questions} use different kinds of evidence. In the first two, the formal question is whether an implication still holds. In the third it concerns a ratio of annotations. In the fourth it concerns the existence of a tree. Readers primarily interested in textual transmission can go directly to Section~\ref{sec:jer}. Its evidence and test are self-contained.
+
+\begin{table}[htb]\centering\small
+\caption{What an editor can change and what must be checked again.}\label{t:questions}
+\begin{tabular}{@{}p{.18\linewidth}p{.34\linewidth}p{.40\linewidth}@{}}
+\toprule
+Evidence&Change under inspection&Consequence\\\midrule
+Reading dossier&Revise the interpretive score&Linguistic status stays fixed. The preferred reading can change.\\[3pt]
+Passage formulas&Delete selected premises&An entailment can lose its last witness.\\[3pt]
+Tagged editions&Omit one book at a time&The ratio changes within calculable limits.\\[3pt]
+Jeremiah&Reverse a row or withhold a comparison&Compatibility can change without a single change to the transcription.\\
+\bottomrule\end{tabular}
+\end{table}
+
+The analyses of lexical identity and literary dependence explain why the choice of unit matters. A Greek lemma can collapse two Hebrew expressions. Shared four-word types and retentions at corresponding Markan positions answer different questions about textual agreement. The final two mathematical sections isolate the extra assumptions needed to speak of a cohomological obstruction or a probability of agreement. The underlying tools have well-established antecedents in compositional semantics, perfect phylogeny and cellular sheaves \cite{montague,gusfield,hansenghrist}. Our contribution lies in the cases, their explicit coding and the checks readers can repeat.
+
+\section{Dossiers and the two-stage interface}
+\begin{definition}[Status and authorization]
+A dossier records the linguistic assessment of a proposed reading. Let $R$ be the set of reading identifiers. The Stage~1 lookup $O$ assigns one of four statuses to each identifier. Their ranks in increasing order are excluded ($0$), unreviewed ($1$), linguistically constrained ($2$), and linguistically admissible ($3$). Write
+\[
+ A_O=\{r:O(r)\ne\text{excluded}\},\quad
+ I_O(S)=S\cap A_O,\quad U_O(T)=T\cup A_O^{c}.
+\]
+Here $A_O$ is the set escaping an explicit veto. Authorization for Stage~2 requires rank at least $2$.
+\end{definition}
+An unreviewed reading survives the first filter and fails the second. A list of readings that escaped a veto can therefore overstate the amount of editorial review. For example, take one unreviewed reading and two admissible readings. Both admissible readings qualify for comparison. Exchanging their scores can change the winner, yet the unreviewed reading remains outside that comparison.
+
+\begin{theorem}[Adjunction and interior]\label{r:adj}
+For all $S,T\subseteq R$, $I_O(S)\subseteq T$ if and only if $S\subseteq U_O(T)$. The operation $I_O$ is monotone, deflationary and idempotent.
+\end{theorem}
+\begin{proof}
+Suppose $S\cap A_O\subseteq T$ and take $r\in S$. If $r\in A_O$, the hypothesis gives $r\in T$. Otherwise $r\in A_O^c$. Either alternative places $r$ in $U_O(T)$. Conversely, if $S\subseteq T\cup A_O^c$, any member of $S\cap A_O$ must lie in $T$, since membership in $A_O$ rules out the second alternative. This proves the adjunction in the inclusion order. If $S\subseteq S'$, membership in $S\cap A_O$ implies membership in $S'\cap A_O$. Projection onto the first condition gives $S\cap A_O\subseteq S$. Finally, intersecting twice imposes the same membership condition in $A_O$ twice, hence $I_O(I_O(S))=I_O(S)$.
+\end{proof}
+
+The executable interface takes a catalogue, a dossier identifier, a reading identifier, an integer score, and a Boolean conflict flag. Empty identifiers and missing dossiers yield “unreviewed.” With a matching dossier, either a standing veto or an exclusion anywhere in the supplied catalogue yields “excluded.” The next test is registration of the identifier, with an unregistered reading returned as unreviewed. The remaining case uses the oracle on the matching dossiers. The resulting record stores the score and the flag in separate fields. A downstream theological synthesis is one possible source of these fields. Its inputs do not enter the lookup.
+
+\begin{proposition}[Priority of linguistic rank]\label{r:pref}
+A higher linguistic rank wins the pairwise comparison regardless of score. For two linguistically admissible readings with unequal scores, the higher score wins.
+\end{proposition}
+\begin{proof}
+The comparison first tests whether the first rank exceeds the second, then whether it is smaller. Unequal ranks therefore determine both ordered comparisons before either score is read. At equal ranks the procedure requires rank at least $2$ and a strictly greater score. Two admissible readings have rank $3$, so the comparison reduces to the strict integer inequality, which fails in the reverse direction.
+\end{proof}
+
+\begin{theorem}[Stage~1 non-interference]\label{r:iso}
+For every catalogue and pair of identifiers, arbitrary changes of score and conflict flag leave the authorization record's Stage~1 status invariant. For every finite candidate list, replacing each candidate's score and flag by any function of that candidate preserves, in both directions, the outcome that no reading is authorized.
+\end{theorem}
+\begin{proof}
+Project the authorization record onto its status field. Every test in the preceding lookup takes only the catalogue and the identifiers as arguments. Thus the two projections reduce to the same expression. For the list assertion, filter candidates by rank at least $2$. The empty list of survivors gives the stated outcome. If there is a survivor, the evaluator considers the candidates of highest surviving rank and returns tension, underdetermination, or within-tier alignment. None of those branches returns absence of authorization. Thus the outcome in question is equivalent to emptiness of the rank filter. A change of the two downstream fields preserves each candidate's rank. Every survivor has its corresponding restaged survivor, and every restaged survivor came from an original candidate. Emptiness is equivalent in the two lists.
+\end{proof}
+
+\begin{example}[A dossier with an actual exclusion]
+In \texttt{PHIL.CG.011} a proposed reading of Mark 13:32 takes the knowledge verb as a statement about withholding disclosure. The dossier records the grammatical judgement that this substitutes a predicate of permission or announcement for the knowledge predicate in the series. It assigns the reading \texttt{R.PHIL.CG011.R1} rank $0$. A scholar may dispute the analysis by revising the dossier. The invariance theorem identifies which input must then change.
+\end{example}
+
+\begin{proposition}[A policy that rewrites status]\label{r:leak}
+Suppose a policy $\theta$ may assign the status of each reading directly. Approval means within-tier alignment of the singleton candidate with that status, score zero and conflict flag false. Every approval under every policy escapes the exclusions of $O$ if and only if $O$ excludes nothing. On the dossier in the example, this condition fails. The registered singleton fails authorization for every score and flag.
+\end{proposition}
+\begin{proof}
+Given an identifier $r$, choose the policy assigning admissible to $r$ and excluded to every other identifier. The singleton for $r$ has one authorized, conflict-free top candidate, the unique score maximizer. It is approved. If every approval escapes exclusion, this shows $O(r)\ne\text{excluded}$ for arbitrary $r$. The converse follows from that pointwise inequality. In the example the catalogue contains the adverse row for the specified identifier. The catalogue oracle and the matched authorization lookup both find its exclusion. Rank $0$ fails the threshold even on a singleton. Theorem~\ref{r:iso} extends this computation to every score and flag. The self-approving policy therefore violates the oracle on this identifier.
+\end{proof}
+
+
+\section{Deleting passages from the encoded corpus}
+A second kind of revision removes evidence itself. To test its effect we use a list of 53 passage records with distinct source identifiers. Each record carries a parsed clause, an activation test and a formula. We use the strict-scoped activation mode and an empty list of branch selections. Thus a disjunction offered by the source can remain a disjunction. The unit of deletion is one encoded passage. These 53 records constitute a different sample from the 810 anchors considered in Section~\ref{sec:morph}.
+
+For a retained set $K$, let $F_K$ consist of the formulas of the active retained passages together with the applicable compatibility and bridge constraints. A constraint from the fixed list enters if one of its atoms occurs in an active passage formula. In particular, a filter can remove the last occurrence that activated a constraint. Formulas are evaluated by Boolean valuations of the semantic atoms. A satisfiable list forces an occurring atom true (respectively false) when all its models assign it that value. An occurring atom is open if models of both polarities exist. An absent atom in a satisfiable list is unconstrained.
+
+\begin{theorem}[Deletion and non-reversal]\label{r:del}
+Over all $2^{53}$ choices of retained passage identifiers, $F_K$ is satisfiable. A polarity forced on the full corpus cannot be forced in the opposite direction on $K$. An open atom remains open or becomes unconstrained. An unconstrained atom remains unconstrained.
+\end{theorem}
+\begin{proof}
+Write $F$ for the full compiled list. Every active passage retained in $K$ was active in the original list and compiles to the same formula. If a compatibility constraint enters $F_K$, some atom of that constraint occurs in an active retained formula. The same formula witnesses its activation in $F$. Thus every member of $F_K$ belongs to $F$. Any model of $F$ satisfies $F_K$.
+
+For existence on this particular corpus, the base valuation assigns true to the eight positive invariants of the full table. Among the five open coordinates it takes the first branch for the Deuteronomy and Corinthians choices and the third for the finality choice. It sets the two forced-negative coordinates false and the absent coordinate true. Substitution gives true on all active formulas and all five compatibility or bridge constraints (the finite check used below). This one valuation works for every $K$.
+
+If $F$ forces true, its model just exhibited is a true model of $F_K$. Hence $F_K$ cannot force false. Interchange the two values for the other implication. If $F$ assigns open status, both a true model and a false model survive deletion. The atom therefore remains open whenever it occurs and is otherwise unconstrained. Finally, absence in $F$ implies absence in its sublist and satisfiability has already been shown. The distinct identifiers admit independent keep-or-delete choices, giving the stated lattice size.
+\end{proof}
+
+\begin{definition}[Witness clause]
+For a fixed positive atom $a$, the syntactic test $W_a$ accepts the literal $a$. It accepts a conjunction if it accepts either constituent and a disjunction if it accepts both. For this positive test it rejects negative literals and all remaining forms. Apply the test to the compiled formula of a single strict-active passage. Call an accepted passage a witness for $a$.
+\end{definition}
+
+\begin{theorem}[Exact survival for a full-corpus positive invariant]\label{r:surv}
+Fix an atom $a$ whose full strict status is forced true. On the strict-active corpus rows, $W_a(c)$ holds exactly when every model of the individual clause $c$ makes $a$ true. The subcorpus $K$ forces $a$ true if and only if it retains at least one such witness.
+\end{theorem}
+\begin{proof}
+For the forward implication on a clause, induct on its formula. The literal case is evaluation of $a$ itself. A model of a conjunction satisfies both constituents, so a witness in either suffices. A model of a disjunction satisfies at least one constituent, and both have to pass the test. The remaining forms do not pass.
+
+For the reverse implication we need a property of this corpus. Let $B$ be the base valuation of Theorem~\ref{r:del}. For each positive invariant $a$ let $B_a$ be $B$ with just $a$ set false. The finite certificate checks (i) $B(a)=1$, (ii) $B_a$ satisfies the fixed compatibility list, and (iii) for each active clause $c$, either $W_a(c)$ or $B_a(c)=1$. These are evaluations of the displayed recursion and of propositional connectives. Table~\ref{t:flip} prints the active formulas so that the finite checks can be repeated by substitution. In particular a clause failing $W_a$ has a countermodel with $a$ false. This proves the reverse implication on a clause.
+
+A retained witness is a member of $F_K$. Every model of that list makes $a$ true by the first paragraph, the witness contains $a$, and $B$ supplies a model. Conversely, suppose every witness has been deleted. The remaining active clauses are all true in $B_a$ by (iii). The active compatibility constraints are a sublist of those satisfied in (ii). Then $B_a$ models $F_K$ and makes $a$ false, contradicting forced truth. This proves necessity even if several clauses can express the same requirement.
+\end{proof}
+
+\begin{table}[htbp]
+\centering\small
+\caption{The 46 active formulas in source order, with repeated formulas retained. The positive atoms $a,\ldots,h$ in order encode origin, self-existence, human image, universal love and justice, prohibition of slave trading and abduction, impartial witness and accountability, present innocent suffering, and bodily resurrection.}\label{t:flip}
+\begin{tabular}{r l @{\qquad\qquad} r l}
+\toprule Row&Formula&Row&Formula\\\midrule
+1&$a\lor a$&24&$f$\\
+2&$c\lor c$&25&$a$\\
+3&$c$&26&$c\lor c$\\
+4&$b\lor b$&27&$a$\\
+5&$f$&28&$g$\\
+6&$d_0\lor\neg d_0$&29&$a\land g$\\
+7&$\neg n$&30&$h$\\
+8&$g$&31&$b\lor\top$\\
+9&$f$&32&$d$\\
+10&$h$&33&$d$\\
+11&$d$&34&$\neg n$\\
+12&$y\lor x\lor z$&35&$h\lor h$\\
+13&$d$&36&$a\land b$\\
+14&$x\lor y\lor z$&37&$g\land h$\\
+15&$m\lor\neg m$&38&$m\lor\neg m$\\
+16&$g$&39&$h$\\
+17&$z\lor x\lor y$&40&$x\lor y\lor z$\\
+18&$(h\land z)\lor(h\land y)\lor(h\land x)$&41&$z\lor\top\lor\top$\\
+19&$m\lor\neg m$&42&$m\lor\neg m$\\
+20&$e$&43&$d\land f$\\
+21&$x\lor y\lor z$&44&$c$\\
+22&$e\lor\top$&45&$x\lor y\lor z$\\
+23&$d$&46&$e\land\neg p$\\
+\bottomrule\end{tabular}
+\end{table}
+
+In Table~\ref{t:flip}, $n,p$ are strict present retribution and universal permission for chattel slavery. $d_0,m$ are the council and mediator coordinates. The three finality alternatives are $x,y,z$ in the order torment, destruction, restoration. The absent atom concerns extradition. The base assignment sets $a,\ldots,h,d_0,m,z$ and the absent atom true, and $n,p,x,y$ false. The five compatibility formulas are $g\to\neg n$, the three pairwise exclusions among $x,y,z$, and $e\to\neg p$. Substitution makes every displayed row true. Flipping any one of $a,\ldots,h$ preserves the five compatibility formulas. Reading down the table, the numbers of rows falsified by those eight flips are respectively $5,2,4,6,2,4,5,6$. In each column of this eight-flip test the falsified rows are precisely those accepted by $W_a$ for the atom being flipped. For instance, row 22 contains $e$ but survives its flip because the other disjunct is true. Row 46 fails that flip. This supplies the finite verification used in both proofs.
+
+For example, the two witnesses for $e$ are rows 20 and 46. Removing either alone leaves the other. Removing both leaves row 22, where $e$ is one of two alternatives. The base valuation and its $e$-flip then exhibit both possible values. This example also marks the limit of Theorem~\ref{r:surv}. In an arbitrary propositional corpus, $a\lor b$ and $\neg b$ can force $a$ jointly although neither clause alone forces it. The simultaneous countermodel for the non-witnesses does the essential work here.
+
+\section{Lexical identity, translation and quantifier position}
+Psalm 110:1 distinguishes the divine name from the Hebrew expression for “my lord.” Greek Ps 109:1 uses two forms of the same lemma, \emph{kyrios}. A query for the lemma retrieves both. A query for the Hebrew expression behind a given occurrence needs a way to keep them apart. The following criterion states precisely which distinctions a vocabulary must preserve for a specified family of questions \cite{oshb,lxx}.
+
+Let $S$ be a source vocabulary, $V$ a target vocabulary, and $\sigma(C,s)$ the truth value of a source entry $s$ in context $C$. A target interpretation $\tau$ is faithful for $g:S\to V$ when
+\[
+     \tau(C,g(s))\ \longleftrightarrow\ \sigma(C,s)
+     \qquad\text{for every }C,s.
+\]
+Put $s\sim s'$ if every context gives the same truth value to both. This is an equivalence relation by reflexivity, symmetry and transitivity of logical equivalence. It depends on the choice of contextual questions.
+
+\begin{theorem}[Factorization and lexical capacity]\label{r:quot}
+A fixed $g$ admits a faithful interpretation exactly when $g(s)=g(s')$ implies $s\sim s'$. For finite $S,V$, a faithful pair $(g,\tau)$ exists exactly when $|S/{\sim}|\le |V|$.
+\end{theorem}
+\begin{proof}
+Under faithfulness, equal target values receive the same value of $\tau(C,-)$ for every $C$. Conversely set
+\[
+  \tau(C,v)\ \longleftrightarrow\
+       \exists s'\,[g(s')=v\ \land\ \sigma(C,s')].
+\]
+At $v=g(s)$, truth of $\sigma(C,s)$ supplies its own witness. In the other direction, a witness $s'$ has the same code as $s$ and is thus contextually equivalent to $s$. This proves faithfulness.
+
+For the lower bound choose one representative from each equivalence class and send the class to its representative's code. If two images agree, their representatives are contextually equivalent, so the classes coincide. This is an injection into $V$. For sufficiency, embed the finite quotient into $V$ and compose the quotient map with that embedding. Equal codes now imply equality of classes, and the first part constructs $\tau$. If $S$ is empty, the unique empty function and an everywhere-false interpretation satisfy the requirement vacuously.
+\end{proof}
+
+\begin{corollary}[The two-to-one merge]\label{r:merge}
+On the Boolean source and Boolean contexts, let $\sigma(C,s)$ mean $C=s$. There are two contextual classes. No map to a one-entry vocabulary has a faithful target interpretation.
+\end{corollary}
+\begin{proof}
+Context $C=s$ distinguishes $s$ from the other Boolean. Both classes are therefore singletons. A one-element set cannot contain an injection from their two-element quotient. Apply Theorem~\ref{r:quot}.
+\end{proof}
+
+In the Psalm 110:1 illustration, label the two source entries \emph{YHWH} and \emph{ʾadoni}, and the one target headword \emph{kyrios}. The recorded Greek distinguishes nominative and dative surface forms and includes a possessive. The corollary concerns a decoder whose only lexical input is the common headword, applied at a fixed contextual question. Syntax, inflection and contextual disambiguation are additional inputs. The pertinent evidence for this example is the Psalm and Mark record in Table~\ref{t:ledger}. The formal two-element example itself consists of Booleans and a singleton.
+
+\begin{proposition}[Polarity of coarsening]\label{r:pol}
+Fix a world of the formal semantics, a binary verb relation $V(x,y)$, and noun extensions $A\subseteq P$ for “astronomer” and “person.” Write $E(X,Y)$ for the subject-wide reading of “every $X$ verbs some $Y$.” Then
+\[
+ E(P,P)\Longrightarrow E(A,P),\qquad
+ E(P,A)\Longrightarrow E(P,P).
+\]
+Both converse implications fail in two-element models.
+\end{proposition}
+\begin{proof}
+The subject-wide reading is $\forall x\,[X(x)\to\exists y\,(Y(y)\land V(x,y))]$. Under $E(P,P)$ a subject in $A$ lies in $P$, so the same witness serves in $E(A,P)$. Under $E(P,A)$ each subject in $P$ has a witness in $A$. Inclusion carries that witness into $P$, proving $E(P,P)$.
+
+In both countermodels let $P=\{0,1\}$ and $A=\{1\}$. First define $V(x,y)$ by $x=1$. The only astronomer has an object, while the person $0$ has none. Thus $E(A,P)$ holds and $E(P,P)$ fails. In the second model let $V(x,y)$ mean $y=0$. Every subject has object $0$, while no subject has an astronomer object. Thus $E(P,P)$ holds and $E(P,A)$ fails. These are the two verb interpretations in the formal strictness witnesses.
+\end{proof}
+
+A broadened noun in the universal restrictor increases the range of subjects to be checked. Broadening an existential object increases the permitted witnesses. A lemma normalization that replaces a hyponym by its hypernym therefore requires its syntactic position to determine even the direction of entailment in this fragment. The model follows the compositional treatment of scope associated with Montague. \cite{montague}
+
+
+\section{Whole-canon morphology and the Greek comparison}\label{sec:morph}
+The WLC 4.20 data give Hebrew and Aramaic word records, and MorphGNT gives morphologically tagged Greek tokens. “Whole canon” below denotes their specified 39-book and 27-book lists. An edition's versification, its tokenization and its decision to print a reading in the main text all enter the denominator. Counting the same passage through another edition constitutes a new measurement. \cite{oshb,morphgnt}
+
+The implementation counts every OSHB \texttt{w} element under a verse, including nested elements, and every parsed MorphGNT row. An OSHB morphology string beginning with \texttt{A} enters the Aramaic column. Other strings enter the Hebrew column. These are word records in the specified files. Editorial alternatives and token boundaries can change that unit.
+
+For each OSHB verb component the third character supplies the conjugation. Codes \texttt{w}, \texttt{p}, \texttt{q}, \texttt{i} contribute to the aggregate $I$ and code \texttt{v} to the imperative count $D$. The corresponding Greek moods are indicative and imperative. The Hebrew and Aramaic forms grouped into $I$ have different grammatical functions. The label “indicative/narrative” below names this aggregate.
+
+The detector for $P$ counts adjacent records within a verse. In OSHB it requires a Strong's identifier in $\{3808,408,3809,409\}$ followed by an imperfect or jussive. In Greek it requires the lemma \emph{mē} followed by an imperative or an aorist subjunctive. Thus a Hebrew imperfect can contribute to $I$ and $P$, and a Greek imperative to $D$ and $P$. Other negative sequences can be missed, and the presence of negation alone need not make a prohibition. The ratio $I/(D+P)$ compares annotation counts. It cannot estimate the share of speech acts that are commands.
+
+\begin{proposition}[Edition census and form ratio]\label{r:morph}
+The 66 book records contain 31,140 verses and 444,339 tokens, including 301,837 Hebrew, 4,948 Aramaic and 137,554 Greek tokens. Genesis, Ezra, Jeremiah and Daniel are the four book records with positive Aramaic counts. The indicative/narrative count is 66,314, against 5,951 imperatives and 3,693 prohibition detections. Their ratio is approximately $6.88:1$.
+\end{proposition}
+\begin{proof}
+Sum each field of Appendix~\ref{app:books} down its column. The two source lists have lengths 39 and 27 and yield respectively 23,213 and 7,927 verses, 306,785 and 137,554 tokens. The four positive entries in the Aramaic column sum to $2+1{,}229+15+3{,}702=4{,}948$. Removing them from the Hebrew-Aramaic total leaves 301,837. Addition of the two verse and token subtotals gives the asserted totals. The indicative/narrative subtotals are $50{,}725+15{,}589$, the imperative subtotals $4{,}333+1{,}618$, and the prohibition subtotals $3{,}338+355$. Thus the denominator is $9{,}644$. Its sixfold multiple is $57{,}864<66{,}314$, and $66{,}314/9{,}644$ rounds to $6.88$.
+\end{proof}
+
+\subsection{Sensitivity to the book list}
+The pooled ratio weights books by $D+P$. From the subtotals alone the Hebrew and Aramaic ratio is $50{,}725/7{,}671=6.61$ to two decimals, and the Greek NT ratio is $15{,}589/1{,}973=7.90$. To see whether a single book determines the pooled result, compute
+\[
+     r_{-b}=\frac{66{,}314-I_b}{9{,}644-D_b-P_b}
+\]
+for every book $b$ in Appendix~\ref{app:books}. The smallest value comes from dropping John, $63{,}784/9{,}472\simeq 6.73$. The largest comes from dropping Psalms, $62{,}745/8{,}672\simeq 7.24$. This calculation from the printed rows holds the tagging rules fixed. Changing the detector would require the underlying word sequences.
+
+A second register gives references, called anchors, used in the project. One anchor may span multiple verses. The matching procedure counts a reference as resolved when it retrieves at least one verse, then records whether any retrieved verse has a detection. A partial match can therefore contribute to the totals.
+
+\begin{proposition}[Coverage of registered anchors]\label{r:anchor}
+The anchor register reports 810 entries, spanning 66 books and 7,152 distinct verses of the 31,140. The register reports 809 primary-treebank resolutions and classifies one unmatched anchor as a variant omitted from the SBLGNT main text. Among the resolved anchors, 554 have an imperative or prohibition and 255 have neither.
+\end{proposition}
+\begin{proof}
+Read the total, book count, and distinct-verse fields of the cross-audit record as $(810,66,7152)$, with total treebank verses $31140$. Its two resolution fields are $(809,1)$, which sum to $810$. Its two form-presence fields are $(554,255)$, which sum to $809$. These are the two partition identities. The distinct-verse field counts each covered verse once even when anchor spans overlap.
+\end{proof}
+
+\begin{proposition}[Audience number and imperative forms in the letters]\label{r:ep}
+Across the 21 letters, second-person plural imperatives exceed twice the second-person singular imperative count and exceed $70\%$ of their combined count. Present imperatives exceed $70\%$ of the recorded imperative forms and exceed $2.5$ times the Aorist count.
+\end{proposition}
+\begin{proof}
+For person and number the counts are $319$ plural and $117$ singular. We have $319>234$ and $10(319)=3190>3052=7(319+117)$. For the form comparison there are $404$ Present, $158$ Aorist and $2$ Perfect. Hence $10(404)=4040>3948=7(404+158+2)$ and $2(404)=808>790=5(158)$. The two percentages round to $73.2\%$ and $71.6\%$ respectively. The numerator in the first percentage counts second-person imperative tokens by number, while the second classifies forms irrespective of person.
+\end{proof}
+
+The addressees matter for the first measurement because a letter to a congregation supplies opportunities for plural address. In the second measurement, the grammatical annotation “Present” records the form. Assigning habitual force to every occurrence would require an additional analysis of the verbs in context. The numerical inequalities survive disagreement about that analysis.
+
+\subsection{Book alignment and versification}
+The LXX bridge aligns 39 MT book names with a primary Greek stream from Rahlfs 1935. It splits Second Esdras between Ezra and Nehemiah, takes Psalms 1--150, uses Old Greek Daniel, and chooses the A column where Joshua and Judges have parallel columns. These conventions explain why Greek dataset nodes, aligned book rows and verses are three different units. They also identify the edition for the counts below. \cite{lxx}
+
+\begin{proposition}[The aligned primary stream]\label{r:align}
+In the 39 matched rows, MT has 23,213 verses and 306,785 tokens. Greek has 22,960 verses and 479,737 tokens. The signed verse difference is $-253$. On the truncated scale of Greek tokens per thousand MT tokens, Jeremiah is the unique minimum at 1,317, and Esther the unique maximum at 1,911. The complete Greek dataset contains 623,693 tokens.
+\end{proposition}
+\begin{proof}
+Match the MT rows of Appendix~\ref{app:books} to their Greek columns by name, once per book. Summing the two verse columns gives $22{,}960-23{,}213=-253$. The sums of the token columns give the two stated totals. For each book $b$ evaluate $\lfloor 1000G_b/M_b\rfloor$, where $G_b$ and $M_b$ are the Greek and MT token counts. Cross-multiplication in the Jeremiah row gives $1317M_b\le1000G_b<1318M_b$, and every other row satisfies $1318M_b\le1000G_b$. The Esther row satisfies $1911M_b\le1000G_b<1912M_b$ and each other row satisfies $1000G_b<1911M_b$. Finally the token reconciliation is
+\[
+ 479{,}737+126{,}840+116+17{,}000=623{,}693 .
+\]
+The added terms count the additional book/recension records, Psalm 151, and the Joshua/Judges parallel B columns, respectively.
+\end{proof}
+
+Jeremiah illustrates the difference between verse and token comparisons. The matched row has 1,364 MT verses and 1,298 Greek verses, a difference of $-66$. Daniel gives $+49$ under the specified alignment. The Greek-to-Hebrew token ratio uses two tokenization systems, so even its minimum exceeds one. An edition can have fewer numbered verses and more running word tokens in translation. A claim about the literary extent of a Hebrew Vorlage consequently needs evidence at the aligned loci. \cite{tov,jeralignment}
+
+\subsection{An apparatus with named witnesses}
+There are two related ledgers. One has eight interpretive records with a field requiring witness declaration. Another has twelve records with original-language excerpts, lemma inventories and optional NT references. Table~\ref{t:ledger} prints the latter's counts. The eight-entry ledger also covers Habakkuk 2:4, with a narrower NT reference than the corresponding twelve-entry row.
+
+\begin{proposition}[Witness declarations and checked excerpts]\label{r:ledger}
+The eight interpretive identifiers are distinct, and each record marks both an effect on downstream sense and a requirement to declare the witness. The excerpt ledger contains twelve distinct identifiers, nine with NT references and three without. For Isaiah 7:14 and Matthew 1:23 the stored excerpts contain opposite diagnostic inflections of the naming verb and share thirteen normalized lemma types.
+\end{proposition}
+\begin{proof}
+The eight records have prefixes 01 through 08 in order. In both Boolean columns the entries in order are $(1,1,1,1,1,1,1,1)$. For the excerpt ledger the prefixes run from 01 through 12. Rows 01, 02 and 05 have empty NT entries, leaving nine with references. This checks the cardinalities and distinctness.
+
+For row 04 the required common surface words are \textit{γαστρὶ}, \textit{ἕξει} and \textit{παρθένος}. In Isaiah the naming form is \textit{καλέσεις}, with \textit{καλέσουσιν} absent. In Matthew the reverse holds. Splitting each stored excerpt at spaces tests whole words. Applying the specified lemma normalization, removing duplicates and retaining members of the LXX list that occur in the NT list gives
+\[
+\begin{gathered}
+\text{αὐτός,\quad γαστήρ,\quad καί,\quad καλέω,\quad παρθένος,\quad τίκτω,\quad υἱός,}\\
+\text{ἐν,\quad ἔχω,\quad Ἐμμανουήλ,\quad ἰδού,\quad ὁ,\quad ὄνομα.}
+\end{gathered}
+\]
+These are thirteen different types. The passage-specific annotation assigns \textit{ἕξει} to verbal \textit{ἔχω}. The common lemma \textit{καλέω} coexists with distinct second-person singular and third-person plural forms in the excerpts.
+\end{proof}
+
+\begin{table}[htbp]\centering\small
+\caption{Excerpt ledger. The three token columns count the registered passages in their respective editions. Shared counts distinct normalized Greek lemmas. The three NT references in row 08 are Romans 1:17, Galatians 3:11 and Hebrews 10:38. Psalm and Joel references use MT numbering.}\label{t:ledger}
+\begin{tabular}{@{}lllrrrr@{}}\toprule
+ID&MT locus&NT comparison&MT&LXX&NT&Shared\\\midrule
+01&Deut 32:8&&12&16&0&0\\
+02&Ps 22:17&&9&14&0&0\\
+03&Ps 40:7&Heb 10:5&11&15&15&8\\
+04&Isa 7:14&Matt 1:23&15&22&22&13\\
+05&Isa 53:11&&12&24&0&0\\
+06&Jer 31:32&Heb 8:9&22&35&34&21\\
+07&Amos 9:11--12&Acts 15:16--17&30&53&43&23\\
+08&Hab 2:4&Rom/Gal/Heb&9&16&51&14\\
+09&Exod 3:14&Rev 1:8&15&23&21&6\\
+10&Isa 45:23&Phil 2:10--11&16&27&25&9\\
+11&Ps 110:1&Mark 12:36&12&23&27&14\\
+12&Joel 3:1--5&Acts 2:17--21&67&113&108&48\\
+\bottomrule\end{tabular}
+\end{table}
+
+The Greek inventories in this ledger contain even articles and conjunctions. Their intersection measures lexical overlap under the registered normalization. The NT reference in the Exodus/Revelation row, for instance, concerns a proposed echo. A shared article alone would make the intersection nonempty. Distinguishing a quotation from an allusion or independent use requires attention to the sequence and context of the words. The Qumran or manuscript field carries an editorial witness note. The excerpt predicates certify properties of the stored MT and Greek material and the presence of the note. Identifying a damaged scroll reading remains an editorial act.
+
+
+\section{Lexical windows and literary dependence}
+\subsection{What is counted in the scrolls and the Apostolic Fathers}
+The scroll corpus in the measurement register comprises 500,995 word nodes. For the lexical query an eligible target lies outside the biblical flag, has at least one surviving sign and has an unambiguous target lexeme. The window extends at most six word positions in each direction within the same scroll. The central target is excluded from its own neighborhood. Neighboring words may contain reconstructed signs. The target count is the number of eligible occurrences. Each contributes at most one hit, however many qualifying neighbors it has. \cite{dss}
+
+The Greek analysis normalizes surface words by folding case and final sigma and removing diacritics. A four-gram type is a distinct ordered sequence of four normalized words. For comparisons between pairs of works the numerator sums sizes of intersections of type inventories, and the denominator sums sizes of the smaller inventories. For comparison against the SBLGNT, the source works' inventory sizes supply the denominator. The positive comparison traditionally associated with the Two Ways material uses the full \emph{Didache} and \emph{Barnabas}. The seven Ignatian letters supply internal pairs and an aggregate for the cross-group comparison. \cite{fathers,morphgnt}
+
+\begin{proposition}[Restricted lexical absences and separation of four-gram rates]\label{r:corpus}
+In the registered nonbiblical scroll query, \emph{malʾāk} occurs in the specified window of zero of 53 eligible \emph{bārāʾ} and zero of 94 eligible \emph{ʿābad} targets. The 15-work Apostolic Fathers corpus has 63,220 normalized tokens. Write $E$ for the cross-group rate excluding the Two Ways pair, $I$ for the within-Ignatius rate, $J$ for Ignatius against the SBLGNT, $T$ for the \emph{Didache}--\emph{Barnabas} pair, and $F$ for all 15 works against the SBLGNT. Then
+\[
+ 20E<T,\qquad E<I<J<T,\qquad E<F<0.02 .
+\]
+\end{proposition}
+\begin{proof}
+For the two scroll target labels the registered pairs (near, eligible) are $(0,53)$ and $(0,94)$. Each denominator is positive, so division gives exactly zero. The corpus total field counts all word nodes, including nodes outside the eligible subset.
+
+For the Greek comparisons the five pairs of fields give
+\[
+ E=\frac{82}{35{,}239},\quad I=\frac{73}{9{,}872},\quad
+ J=\frac{85}{7{,}708},\quad T=\frac{133}{2{,}136},\quad
+ F=\frac{1{,}099}{61{,}777}.
+\]
+The point estimates are tied to source records by identifier and measurement label. In the cache check, each row has a matching entry in the source's measurement list with the same lower, point and upper values. Source identifiers are distinct, so lookup by that identifier retrieves this same source. The corpus and denominator fields above are the corresponding singleton estimates.
+
+All five denominators are positive. For $20E<T$ the cross-products are $3{,}503{,}040<4{,}686{,}787$. The three successive comparisons use
+\[
+ 82(9872)<73(35239),\quad 73(7708)<85(9872),\quad
+ 85(2136)<133(7708).
+\]
+Finally $82(61777)<1099(35239)$ and $100(1099)=109900<123554=2(61777)$. Dividing by the respective positive products proves the inequalities.
+\end{proof}
+
+These measurements answer two distinct descriptive questions. The scroll query concerns lexical proximity to particular eligible targets. Extending the window or changing the treatment of reconstructed targets changes the sample. The Greek comparison shows that the procedure distinguishes a pair with shared literary material from the registered aggregate excluding that pair. An overlap rate of $1099/61777$ measures the share of four-word types. Identifying the contributing passages or estimating a probability of literary dependence requires further evidence.
+
+\subsection{A published Markan alignment}
+Abakuks transcribed Farmer's word agreements through Mark 16:8 as two binary series. Each aligned Markan position receives one Matthew retention bit and one Luke retention bit. Table~\ref{t:mark} reproduces the observed counts in Abakuks's Table~1, with the margins. Abakuks treated the positions as an ordered series and explicitly discussed the problem with a test that treats the words as independent observations. We use the published table to illustrate the difference between measured association and an explanation by copying \cite{abakuks,farmer}.
+
+\begin{table}[htbp]\centering
+\caption{Retention of a Markan word in Farmer's alignment, as tabulated by Abakuks.}\label{t:mark}
+\begin{tabular}{lrrr}\toprule
+&Luke absent&Luke retained&Total\\\midrule
+Matthew absent&5,243&1,119&6,362\\
+Matthew retained&2,778&1,938&4,716\\\midrule
+Total&8,021&3,057&11,078\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{proposition}[Failure of factorization on the Markan table]\label{r:syn}
+For a uniformly selected position of this alignment, let $M,L$ denote retention by Matthew and Luke. On this Mark-conditioned empirical distribution,
+\[
+ \Pr(M,L)-\Pr(M)\Pr(L)=\frac{1763088}{30680521},\qquad
+ \mathrm{OR}=\frac{1693489}{518097}>3 .
+\]
+Here $\Pr(M,L)$ denotes joint retention. The odds ratio is approximately $3.27$.
+\end{proposition}
+\begin{proof}
+Let $p_{ij}$ be the cell count in row $i$, column $j$, divided by $N=11078$. Their sum is one. Expand
+\[
+ p_{11}-(p_{10}+p_{11})(p_{01}+p_{11})
+     =p_{11}p_{00}-p_{10}p_{01}.
+\]
+With the common denominator $N^2$, the numerator is $1938(5243)-2778(1119)=10{,}160{,}934-3{,}108{,}582$. Reduction gives the first fraction, which is positive. Thus the equality required by independence fails. Both off-diagonal cells are positive. The ratio of the same two cross-products reduces to $1693489/518097$, whose numerator exceeds $3(518097)$. This proves the odds-ratio claim.
+\end{proof}
+
+Conditioning here fixes the population of aligned Markan words. The equality being tested is a property of that aggregated binary table. An analysis conditioning further on pericope, direct speech, or preceding retentions would involve other distributions. The sign of the observed association alone cannot determine whether one evangelist used the other. This distinction matters when a numerical dependence measure is used to motivate a copying model. \cite{abakuks}
+
+\section{Crossing supports and the Jeremiah collation}\label{sec:jer}
+Suppose an editor has decided which occurrences represent the same feature. A second decision assigns its \emph{polarity}, the state counted as the innovation. The support of that state is the set of labels at which it occurs. We ask whether all the supports can arise by uninterrupted inheritance from a single origin for each innovation. Our use of “error” follows the terminology of the formal model and entails no judgement about the quality of a reading.
+\begin{definition}[Stemma and inherited marker]
+A transmission graph has a natural-number rank strictly increasing on every copying edge. Reachability includes paths of length zero. A stemma is rooted, reaches every vertex from its root and has at most one immediate parent at each vertex. A conjunctive error has an origin that carries it, passes along each outgoing edge of every carrier, and is traceable from any other carrier to an immediate parent carrying it. For a finite set of sampled labels with a map to vertices, the clade of $v$ consists of labels whose vertices are reachable from $v$.
+\end{definition}
+
+These are specific hypotheses on how a character is transmitted. A translation can recast a relative phrase and a scribe can supply an expected title. An editor who codes either phenomenon as a single inherited innovation has supplied an empirically contestable premise. Perfect phylogeny provides the corresponding mathematical setting for binary characters with a unique origin. \cite{gusfield}
+
+\begin{lemma}[Laminarity of inherited supports]\label{r:lam}
+For a stemma with conjunctive errors, any two positive marker supports with nonempty intersection are nested. The catalogue obtained by adjoining the full sample and the singleton labels is laminar.
+\end{lemma}
+\begin{proof}
+A descendant of the origin carries the error by induction on its path from the origin. Conversely, start at a carrier. Unless it is the origin, tracing supplies a carrier parent. Each backward step strictly decreases the natural rank. Induction therefore gives a path from the origin to the parent, and appending the last edge reaches the original carrier. Hence positive support equals the clade of the marker origin.
+
+Suppose $a,b$ both reach a vertex $w$. If either is $w$, the two are comparable. Otherwise choose the final edges on the two paths. They have the same endpoint and therefore the same parent, by the one-parent axiom. Induction on the rank of that parent makes $a,b$ comparable there, proving comparability for $w$. Now choose a sampled vertex in the intersection of two clades. The two origins are comparable as ancestors of that vertex. Concatenating paths gives inclusion of the descendant clade in the ancestor clade. A singleton meeting a support is contained in it, and the full sample contains every support. This proves the catalogue assertion.
+\end{proof}
+
+\subsection{Two characters, one fragment}
+Table~\ref{t:jer} draws on Naaijer's digital alignment \cite{jeralignment}. Column $M$ is the Masoretic Text in the ETCBC Hebrew Bible database, $D$ is the transcription of the Hebrew scroll 4QJer$^{\mathrm d}$ (4Q72a), and $G$ is Rahlfs's Greek text. These labels stand for two editorial representations and one fragment transcribed in the alignment. A claim about the Hebrew source behind $G$ requires an inference from the translation. Tov relates the fragment to the shorter edition. Lange gives it an intermediate place in a history of reworking \cite{tov,lange}. We use the displayed readings, without a new transcription or an assumption about the priority of either edition.
+
+At MT Jer 43:6 (Greek 50:6), $M$ has Nebuzaradan's title \emph{rab-ṭabbāḥîm}. In $D$ his name is immediately followed by \emph{ʾet} before Gedaliah, with no intervening lacuna. The Greek follows the name with \emph{μετά} and Gedaliah. At MT 43:9 (Greek 50:9), the scroll's bracketed restoration ends before the relative \emph{ʾăšer}. Both Hebrew texts have the relative before \emph{bəpetaḥ}. The Greek uses prepositional expressions including \emph{ἐν πύλῃ}, without a corresponding explicit relative.
+
+\begin{table}[htbp]\centering\small
+\caption{The observed features and the initial assignment of innovation. Each triple is in the order $M,D,G$. A 1 in the observation column means an explicit expression. A 1 in the last column means the proposed innovation. The first test uses $T,R$ and the second uses all four rows.}\label{t:jer}
+\begin{tabular}{@{}llcccl@{}}\toprule
+ & Expression & MT / Greek & Observed & New state & Support bits\\\midrule
+$T$&Title of Nebuzaradan&43:6 / 50:6&100&Absent&011\\
+$R$&Explicit relative&43:9 / 50:9&110&Present&110\\\midrule
+$S$&Son of Shaphan&43:6 / 50:6&100&Absent&011\\
+$H$&House of Pharaoh&43:9 / 50:9&101&Absent&010\\
+\bottomrule\end{tabular}\end{table}
+
+A resolved marked stemma represents the nonempty supports by clades, with the full sample at the root and singleton tips. In the small trees below, each proper internal group is marked by a character and distinct vertices represent distinct clades. When deleting a tip we discard any marker left with empty support.
+
+\begin{theorem}[Jeremiah, conditional on polarity]\label{r:jer}
+No single-parent stemma with conjunctive errors realizes rows $T,R$ of Table~\ref{t:jer}. A two-exemplar network realizes all six cells. With at least one tip retained, deletion admits a resolved marked stemma exactly when at least one tip is deleted. Complementing either one of the two rows instead admits a resolved marked stemma on all three tips.
+\end{theorem}
+\begin{proof}
+Write $M,D,G$ for the three columns. The supports $\{D,G\}$ and $\{M,D\}$ have shared member $D$ and exclusive members $G$ and $M$. Neither contains the other. Lemma~\ref{r:lam} excludes the stipulated tree.
+
+For the network, let a source supply two exemplars. Place the loss of the title on the first and the introduction of the relative on the second. Let $G$ receive the first exemplar, $M$ the second, and $D$ both. Mark each copy positive for an innovation supplied to it. The recipients of the two innovations are exactly the two displayed supports. Only $D$ receives two exemplar edges in this construction.
+
+For deletion, a crossing needs one shared label and one label in each of the two exclusive regions. In this sample every such triple uses all three labels. Deleting any label therefore hits every crossing, whereas the empty deletion misses the displayed triple. More directly, after deleting $D$ the two supports are disjoint singletons. Deleting $M$ or $G$ leaves a singleton and the full remaining pair. Each is realized on the tree of its distinct nonempty clusters ordered by containment, with the full pair above its singleton tips. If a second tip is deleted, the restricted table drops any marker that has lost its entire positive support. The single remaining tip is then the root. These trees have the required represented clades, distinguished edges and marked internal positions.
+
+Finally, complementing the omission row gives $\{M\}\subset\{M,D\}$. Complementing the relative row gives $\{G\}\subset\{D,G\}$. In each case keep the full sample as root, the two-element clade beneath it and the singleton leaves, placing each positive marker at its clade. This realizes the recoded table and satisfies the same resolution and marking conditions.
+\end{proof}
+
+In the example each one-tip deletion has the same cost. The minimum repair size therefore supplies no basis for singling out a manuscript or identifying a historical copyist. More substantially, changing the hypothesized direction of either change removes the incompatibility while retaining all the witnesses. The network realizes the stated coding. Choosing between histories still turns on the philology of the two loci.
+
+\subsection{Which repair survives a longer collation?}
+
+The remaining rows in Table~\ref{t:jer} use two further sequences of adjacent surviving words \cite{jeralignment}. In verse 6 the genealogy in $M$ continues after Ahikam with “son of Shaphan.” The scroll instead has the conjunction and object marker before Jeremiah immediately after Ahikam. In Greek Jeremiah follows Ahikam with a conjunction as well. In verse 9 the scroll moves directly from the entrance to the place name Tahpanhes. Both $M$ and $G$ identify the house of Pharaoh there. Thus the absence of the final generation in the genealogy groups $D$ with $G$, while the absence of the house singles out $D$.
+
+\begin{theorem}[Sensitivity to the direction of change]\label{r:sensitivity}
+Of the sixteen ways to orient the four rows, exactly six have laminar support. Starting with the displayed states, reversing the relative alone repairs the table. Reversing the title alone leaves an obstruction.
+\end{theorem}
+\begin{proof}
+For three tips every nonconstant binary row can be oriented as a singleton or its complementary pair. Singleton supports cause no crossing. Two distinct pairs always cross. Thus if $n_1,n_2,n_3$ count rows with each possible pair, the number of compatible orientations is
+\[
+                 1+\sum_{i=1}^3(2^{n_i}-1).
+\]
+Either all supports are singletons, or we choose one pair and any nonempty subset of its rows. Each choice is realized by taking that pair as the only proper internal clade, with an arbitrary resolution if all supports are singletons. Here the pair counts are $2,1,1$. With the title reversed, the other omission at 43:6 still crosses the relative. With the relative reversed only the pair $\{D,G\}$ remains. The formal enumeration numbers the rows in table order, with the first row as the low bit. The accepted masks are $2,3,5,6,7,15$.
+\end{proof}
+
+The six assignments count decisions, with no probability attached. Only two sets of reversals are minimal under inclusion, namely $\{R\}$ and $\{T,S\}$. To see this directly, the initial conflicts are $T$ against $R$ and $S$ against $R$. Keeping $R$ requires both $T$ and $S$ to change. Reversing $R$ suffices by itself. The corresponding trees differ in the group containing the scroll (Figure~\ref{fig:two}).
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.65pt,every node/.style={font=\small}]
+\foreach \shift/\rev/\a/\b/\c/\inner/\solo/\leftmark/\rightmark in
+{0/{Reverse the relative}/M/D/G/{T,S}/{}/{H}/{R},
+6.5/{Reverse both identifying phrases}/G/M/D/{R}/{}/{T,S}/{H}}{
+\begin{scope}[xshift=\shift cm]
+\node[font=\small\bfseries] at (0,2.95) {\rev};
+\draw (0,2.35) -| (-1.6,0.24) (0,2.35) -| (0.8,1.32);
+\draw (0,0.24) |- (0.8,1.32) -| (1.6,0.24);
+\fill (0,2.35) circle (1.8pt);
+\fill (0.8,1.32) circle (1.8pt);
+\node[right] at (.8,1.85) {$\inner$};
+\node[right] at (0,.76) {$\leftmark$};
+\node[right] at (1.6,.76) {$\rightmark$};
+\node at (-1.6,0) {$\a$};
+\node at (0,0) {$\b$};
+\node at (1.6,0) {$\c$};
+\end{scope}}
+\end{tikzpicture}
+\caption{Two minimal revisions of the initial directions. Each letter beside a branch marks the origin of the corresponding state in Table~\ref{t:jer} after the specified reversal. The left tree groups the scroll with the Greek. The right groups it with the Masoretic Text.}\label{fig:two}
+\end{figure}
+
+\subsection{The cost of a decision and the uncertainty of a score}
+With strictly positive costs $w_T,w_R,w_S,w_H$ per reversal, the minimum total cost is $\min\{w_R,w_T+w_S\}$. Every compatible assignment contains one of the two minimal revisions. Adding any further reversal strictly increases its cost. With one unit per row the first tree is closer. If both identifying phrases in verse 6 arose through a common editorial practice, we might instead require $T$ and $S$ to move together. Exactly four of the eight permitted assignments survive, with codes $2,5,7,15$. Giving their joint reversal a cost of one unit ties the two trees.
+
+There is also an alternative to assigning any polarity to the Greek relative. A translator could render a Hebrew relative clause by a prepositional phrase. An editor interested in the underlying Hebrew may leave that one source reading unknown. If the source lacked the relative, the original six assignments work. If it contained the relative, $R$ becomes constant and imposes no grouping. The baseline already fits a tree. Dropping $R$ entirely leaves pair counts $2,1,0$, hence five compatible directions out of eight by the same formula. Keeping its now immaterial bit doubles that number to ten out of sixteen. All six original successes are among the ten. Thus six codes work under both completions, and ten work under at least one. A missing source reading and a reversal of direction answer distinct questions.
+
+The first two markers also suggest a precise test for extending the sample. Their observed patterns are $01,11,10$. A stream with $00$ would retain the title and lack the relative. All four patterns together would force an intersection and both exclusive parts in every orientation. Conversely, if any pattern is absent, complement rows to make the missing pattern $11$ and the supports become disjoint. This is the binary four-gamete test \cite{gusfield}. It specifies what to seek in a further collation. It supplies no evidence that such a witness exists.
+
+\section{The cellular sheaf of a crossing pattern}
+A sheaf attaches a space to each vertex and edge and specifies how a vertex value is read at an incident edge. Agreement is a linear condition when the stalks are vector spaces and the restrictions are linear. The example here has a one-dimensional rational stalk at every vertex and edge. Hansen and Ghrist develop the general spectral theory of cellular sheaves. We need only the two-term complex and its standard dot product. \cite{hansenghrist}
+
+\begin{definition}[Coboundary and obstruction class]
+For finite vertex and edge sets $V,E$, let $s,t:E\to V$ give the endpoints and $u_e,v_e\in\Q$ the source and target restriction weights. Define
+\[
+  C^0=\Q^V,\quad C^1=\Q^E,\qquad
+  (\delta x)_e=v_e x_{t(e)}-u_e x_{s(e)}.
+\]
+The global sections form $H^0=\ker\delta$. The obstruction space is $H^1=C^1/\im\delta$. A prescribed edge vector $y$ has class $[y]=0$ exactly when some vertex assignment satisfies $\delta x=y$. The Laplacian on vertices is $L=\delta^{\mathsf T}\delta$.
+\end{definition}
+
+\begin{lemma}[Euler identity and harmonic sections]\label{r:euler}
+For this scalar sheaf,
+\[
+ \dim H^0 + \dim\im\delta=|V|,\qquad
+ \dim H^0-\dim H^1=|V|-|E|,\qquad \ker L=H^0 .
+\]
+In particular $H^1$ has dimension zero exactly when $\delta$ is surjective.
+\end{lemma}
+\begin{proof}
+Choose a basis of $\ker\delta$ and extend it to a basis of $\Q^V$. Expansion in the extended basis shows that the images of the additional vectors span $\im\delta$. Any dependence among them would put a nontrivial linear combination of the additional vectors back in the kernel. This proves the first identity. Extending a basis of the image to one of $\Q^E$ gives $\dim H^1=|E|-\dim\im\delta$. Subtraction yields the second identity. With the coordinate dot products,
+\[
+  \langle x,Lx\rangle=\langle\delta x,\delta x\rangle
+                       =\sum_{e\in E}(\delta x)_e^2.
+\]
+If $Lx=0$, every summand in this nonnegative rational sum vanishes. Thus $\delta x=0$. Conversely $\delta x=0$ implies $Lx=0$ by composition. Finally, the quotient has dimension zero exactly when the image is all of $C^1$, which is surjectivity.
+\end{proof}
+
+\begin{theorem}[Crossing minor and fourth-edge class]\label{r:cross}
+In the registered crossing sheaf the first three edges impose the three pair sums on three vertices. A fourth edge imposes $x_1-x_0$. The integer incidence minor has determinant $-2$ and the integer system for right-hand side $(1,0,0)^{\mathsf T}$ on the first three rows has no solution. Over $\Q$, $H^0=0$, $\dim H^1=1$, and the fourth unit cochain has nonzero class. The comparison sheaf on the untwisted three-vertex path has $\dim H^0=1$ and $\dim H^1=0$.
+\end{theorem}
+\begin{proof}
+Number the vertices $0,1,2$. The target weight is $1$ on every edge. The source weight is $-1$ on each sum edge and $1$ on the fourth edge from $0$ to $1$. Thus the full matrix and its top minor are
+\[
+ \delta=\begin{pmatrix}
+ 1&1&0\\1&0&1\\0&1&1\\-1&1&0
+ \end{pmatrix},\qquad
+ A=\begin{pmatrix}1&1&0\\1&0&1\\0&1&1\end{pmatrix}.
+\]
+Expansion in the first row gives $\det A=1(0-1)-1(1-0)=-2$. For $Ax=(1,0,0)^{\mathsf T}$ the second and third equations imply $x_0=x_1=-x_2$. Substitution in the first gives $2x_0=1$, impossible in $\Z$. This is the parity obstruction also obtained by applying the adjugate to the integer system.
+
+Over $\Q$ the same determinant is nonzero. Any vector annulled by $\delta$ is annulled by $A$, hence is zero. Consequently $\dim\im\delta=3$ and $\dim H^1=4-3=1$. To test the specific class of $(0,0,0,1)^{\mathsf T}$, the second and third rows would require $x_0=x_1$, while the fourth requires $x_1-x_0=1$. The equations are inconsistent, so this class is nonzero.
+
+On the untwisted path the equations are successive differences $x_1-x_0$ and $x_2-x_1$. The kernel consists exactly of constant triples, of dimension one. Given any target $(a,b)$, the triple $(0,a,a+b)$ maps to it. Thus the quotient on the path vanishes.
+\end{proof}
+
+\subsection{What the Jeremiah table contributes to the comparison}
+With the column order $M,D,G$ from Table~\ref{t:jer}, the first two support rows have supports $\{1,2\}$ and $\{0,1\}$. These are two of the three pair supports used in $A$. The matrix also uses $\{0,2\}$ and the full coboundary uses the difference across $0,1$. Reversing $H$ in the extended table yields the pair $\{0,2\}$ as a binary pattern. Even then the apparatus supplies no restriction weights and no difference equation. The two kinds of row serve different purposes. A binary support records where an editor scored a reading, while an edge row prescribes the linear combination of stalk values used in a gluing equation.
+
+Thus Theorem~\ref{r:jer} is a result on the scored fragment and its comparison streams. Theorem~\ref{r:cross} is a result on an explicitly augmented, weighted graph. A comparison between them can identify the shared pair pattern exactly. Attributing the one-dimensional $H^1$ to 4Q72a itself would require an additional construction justified from its apparatus. Even within the graph calculation the determinant has two roles with different coefficient fields. It obstructs a specified integer lifting problem on three rows. Over the rationals those same three rows have full rank, so the fourth coordinate is essential to the nonzero quotient.
+
+The incidence minor used in the sheaf proof comes through a module whose source credits the PaperLib contributors for the incidence arguments (including \texttt{SignPartitionTU}) and the associated Apache-2.0 adaptations. That upstream module also credits Guillaume Baud and the Left to Solve contributors for a separate graph construction. The determinant evaluation above is elementary. The application in the sheaf formalization consists of matching the rows to its restriction maps and identifying the obstructed cochain. \cite{incidence}
+
+\section{Repeated copying and the weight of agreement}
+The binary alignment in Table~\ref{t:mark} measures a dependence present in one recorded population. Two illustrative transmission models ask how much of an initial difference survives copying and how much evidence repeated agreement can supply at specified parameter values. Here the parameters are hypotheses. No copying rates for the Jeremiah fragment are estimated. Iterated learning and convergence to a prior have an established probabilistic treatment in Griffiths and Kalish. The formal dynamics below use explicit scalar affine updates. \cite{griffiths}
+
+\begin{proposition}[Unanchored transmission]\label{r:drift}
+Let $P,x\in\mathbb R$ and let $u_0=x$, $u_{n+1}=(1-\alpha)u_n+\alpha P$. Then
+\[
+ u_n=P+(1-\alpha)^n(x-P).
+\]
+For $0<\alpha\le1$, the sequence converges to $P$.
+\end{proposition}
+\begin{proof}
+Subtract $P$ from the recurrence to obtain $u_{n+1}-P=(1-\alpha)(u_n-P)$. Induction from $u_0-P=x-P$ gives the formula at every depth, including zero. For $0<\alpha\le1$ the multiplier lies in $[0,1)$, so its powers tend to zero. The absolute initial displacement is multiplied by the same nonnegative power.
+\end{proof}
+
+\begin{theorem}[Distinguishability with a persistent anchor]\label{r:floor}
+Let $v_0(x)=x$ and
+\[
+  v_{n+1}(x)=(1-\alpha-\beta)v_n(x)+\alpha P+\beta x .
+\]
+For $\alpha+\beta\ne0$ and real $h,r$,
+\[
+  v_n(h)-v_n(r)=
+  \left(\frac{\beta}{\alpha+\beta}
+        +\frac{\alpha}{\alpha+\beta}(1-\alpha-\beta)^n\right)(h-r).
+\]
+For $\alpha\ge0$, $\beta>0$ and $\alpha+\beta\le1$ this gives the uniform floor
+\[
+ |v_n(h)-v_n(r)|\ \ge\ \frac{\beta}{\alpha+\beta}\,|h-r| .
+\]
+\end{theorem}
+\begin{proof}
+Put $s=\alpha+\beta$ and $q=1-s$. The fixed point associated to initial exemplar $x$ solves $s v=\alpha P+\beta x$, hence $v_*(x)=(\alpha P+\beta x)/s$. Subtract its fixed-point equation at each step. The residual satisfies $v_{n+1}(x)-v_*(x)=q(v_n(x)-v_*(x))$, whence $v_n(x)=v_*(x)+q^n(x-v_*(x))$. The fixed-point difference for $h,r$ is $\beta(h-r)/s$, and the difference of their initial residuals equals $\alpha(h-r)/s$. Adding the two contributions proves the identity. Under the hypotheses for the floor, $s>0$, $q\ge0$ and $\alpha/s\ge0$. The coefficient thus has absolute value at least $\beta/s$. Multiplication by $|h-r|$ proves the bound.
+\end{proof}
+
+For instance, take $\alpha=1/4$ and $\beta=1/8$. The fraction of the initial contrast after $n$ steps is $1/3+(2/3)(5/8)^n$. Its limit is one third. Without the anchor, the same $\alpha$ gives the fraction $(3/4)^n$, tending to zero. The common prior in this theorem is $P$. Each chain has repeated access to its \emph{own} original exemplar, $h$ or $r$. The parameter $\beta$ measures that access. The positive floor is a fraction of the initial contrast and is positive for distinct exemplars. It cannot be inferred from the number of copying steps alone.
+
+\begin{theorem}[Shared-source unanimity ceiling]\label{r:cap}
+Define $R_n(c,p)=cp+(1-c)p^n$. Suppose $0<c\le1$, $0\le t\le1$, $f>0$, and $n\ge1$. Then
+\[
+   \frac{R_n(c,t)}{R_n(c,f)}\le\frac{t}{cf}.
+\]
+For $t>0$ the excess binary log likelihood ratio above the single-witness value $\log_2(t/f)$ is at most $\log_2(1/c)$.
+\end{theorem}
+\begin{proof}
+For $0\le t\le1$ and $n\ge1$, $t^n\le t$. Since $1-c\ge0$, the numerator is at most $ct+(1-c)t=t$. The denominator is at least $cf>0$ because the remaining summand is nonnegative. These two inequalities give the quotient bound. For positive $t$ the numerator is positive as well. Apply the increasing base-two logarithm and expand $\log_2(t/(cf))=\log_2(t/f)+\log_2(1/c)$. Subtract the one-witness term to obtain the stated increment.
+\end{proof}
+
+In the probability interpretation we also require $f\le1$. The parameters $t$ and $f$ are the conditional probabilities of an affirmative report under rival hypotheses. With weight $c$ all reports reflect one common draw and with weight $1-c$ the draws are independent. The term $cf$ in the denominator persists at every depth of replication of the report. This mixture calculation concerns the evidential weight of unanimity among witnesses. The preceding recurrence concerns retention across successive generations within a line. They quantify separate effects even when a textual history involves both.
+
+
+\section{What the Lean proofs check}\label{sec:verification}
+The formal development uses Lean 4.36.0 and the matching Mathlib release, pinned to
+\begin{center}\ttfamily fc4f59e577feb1a4956671bc04ac18aaaf8cd842\end{center}
+Lean's elaborator constructs proof terms, which the kernel checks against their declared types. The axiom dependencies of all 48 indexed declarations lie in the set \texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}. Some use a proper subset. The index records the dependencies of completed proofs. These checks concern the indexed statements and their formal premises. The axiom check also inspects the proofs on which the indexed declarations depend. \cite{lean,mathlib}
+
+The linguistic isolation audit in module \key{G} additionally checks the Stage~1 philology modules for dependencies on designated downstream namespaces. This is a check on the formal environment. The lookup and restaging identities give the distinct mathematical guarantee in Theorem~\ref{r:iso}. Historical assessment of a dossier entry remains the editor's responsibility. Similarly, the corpus lemmas evaluate generated Lean records. Parsing the electronic editions, deciding what an apparatus entry means and normalizing strings before registration lie on the input side of that boundary.
+
+The source fingerprint of the 15 indexed modules, in the order of Table~\ref{t:modules}, is
+\begin{center}\small\ttfamily 511e9baa8415f7be57a8a5c5cca15b0fca09cf1ce90ad31ffa223ed4dd7fd9c8\end{center}
+It is the SHA-256 digest of one entry per module, each consisting of its import path and the hexadecimal SHA-256 digest of its UTF-8 source on successive LF-terminated lines. Source line endings are normalized to LF. This identifies the source used for the paper even in a working checkout.
+
+\subsection{Reproducing the checks}
+From the repository root change to \path{formal/ddf-lean}. With the pinned Lean toolchain and dependencies available, run \texttt{lake build} followed by an exact module name in Table~\ref{t:modules}. Two examples build the morphology and transmission modules.
+\begin{verbatim}
+lake build DDF.Kernel.TreebankMorphologyBridge
+lake build DDF.History.CanonFormationAndTextualTransmission
+\end{verbatim}
+\par\noindent\begin{minipage}{\linewidth}
+The following PowerShell loop builds every indexed module from the same working directory.
+\begin{verbatim}
+$paper = "../../papers/computational-biblical-philology-sheaves"
+$meta = Get-Content "$paper/metadata.json" -Raw | ConvertFrom-Json
+foreach ($m in $meta.leanModules) {
+    lake build $m
+    if ($LASTEXITCODE -ne 0) { throw "Build failed for $m" }
+}
+\end{verbatim}
+\end{minipage}\par\medskip
+For the axioms of an individual result, import its module in a Lean file and issue \texttt{\#print axioms} followed by the qualified declaration name. For instance, after importing \key{A}, the command is
+\begin{verbatim}
+#print axioms DDF.Kernel.PhilologyLattice.admissibleRestrict_interior
+\end{verbatim}
+The data-handling code for the generated morphology and Greek alignment tables is in \path{tools/ingest_bible_treebanks.py} and \path{tools/ingest_lxx_qumran.py} in the project. The epistolary and multi-corpus counts use \path{tools/mine_blind_canon_candidates.py} and \path{tools/ingest_multistudy_primary_corpora.py}. These scripts document how the measurement was made. The ratios after deleting one book, the positive-cost comparison, the linked decisions and the two completions of the Greek score are deductions in this paper outside the Lean index. The supplement \path{jeremiah.py} checks the last three calculations independently of Lean.
+
+\subsection{Verification index}
+Each module key below denotes an exact import path. Replace dots by directory separators and append \texttt{.lean} to locate its source beneath \path{formal/ddf-lean}. The key and declaration columns in Table~\ref{t:index} identify each result. For the five namespace exceptions in Table~\ref{t:namespaces}, prepend that namespace to the declaration column. For all other keys prepend the import path. The unit of counting is a distinct indexed declaration. Several numbered statements use a specified conjunct or field of a broader theorem. In particular, \key{J} gives the epistolary inequalities, \key{L} the Synoptic table conjuncts, \key{M} the Jeremiah obstruction field, and \key{H} the crossing-sheaf conjunct. Each proof addresses the indicated component.
+
+{\small
+\begin{longtable}{@{}l p{.90\linewidth}@{}}
+\caption{Import paths for the verification index.}\label{t:modules}\\
+\toprule Key & Lean module\\\midrule\endfirsthead
+\toprule Key & Lean module (continued)\\\midrule\endhead
+\bottomrule\endfoot
+\modrow{A}{DDF.Kernel.PhilologyLattice}
+\modrow{B}{DDF.Kernel.TwoStageHermeneuticsAndTensions}
+\modrow{C}{DDF.Kernel.TreebankMorphologyBridge}
+\modrow{D}{DDF.Kernel.LxxQumranMorphologyBridge}
+\modrow{E}{DDF.Kernel.TemporalCovenantAndDivergence}
+\modrow{F}{DDF.Kernel.MultiStudyMetaCalibration}
+\modrow{G}{DDF.UnifiedReality.HingesAndCalibration.PhilologyLatticeAndTranslation}
+\modrow{H}{DDF.UnifiedReality.CombinatoricsAndGraphs.SheafCohomologyBraessBorelCantelliAndSpeedLimit}
+\modrow{I}{DDF.History.CanonFormationAndTextualTransmission}
+\modrow{J}{DDF.Kernel.BlindDiscoveryPremises}
+\modrow{K}{DDF.Kernel.ExpandedTextualCorpusSynthesis}
+\modrow{L}{DDF.UnifiedReality.HingesAndCalibration.EmpiricalRealDataCrossLayer}
+\modrow{M}{DDF.History.SecondTempleJudaismMonotheismAndApocalypticContext}
+\modrow{N}{DDF.FrontierDiscovery.TopologicalSegregationAndIteratedLearningBottleneck}
+\modrow{O}{DDF.UnifiedReality.JusticeAndInstitutions.AnchoredTransmissionGatedCommittee}
+\end{longtable}
+\begin{table}[!htb]\centering\small
+\caption{Declaration namespaces that differ from the import path.}\label{t:namespaces}
+\begin{tabular}{@{}l p{.90\linewidth}@{}}
+\toprule Key & Namespace\\\midrule
+\modrow{B}{DDF.Kernel.TwoStageHermeneutics}
+\modrow{C}{DDF.Kernel.TreebankMorphology}
+\modrow{D}{DDF.Kernel.LxxQumranMorphology}
+\modrow{E}{DDF.Kernel.TemporalCovenant}
+\modrow{J}{DDF.Kernel.BlindDiscovery}
+\bottomrule
+\end{tabular}\end{table}
+
+\begin{longtable}{@{}l l p{.79\linewidth}@{}}
+\caption{Verification index of numbered results.}\label{t:index}\\
+\toprule Result & Module & Declaration within namespace\\\midrule\endfirsthead
+\toprule Result & Module & Declaration within namespace (continued)\\\midrule\endhead
+\bottomrule\endfoot
+\idx{adj}{A}{philology_galois_connection}
+\idx{adj}{A}{admissibleRestrict_interior}
+\idx{pref}{B}{metaphysics_cannot_override_stronger_philology}
+\idx{pref}{B}{within_same_tier_whole_reality_guides}
+\idx{iso}{G}{stage1_status_ignores_stage2}
+\idx{iso}{G}{computeHermeneuticOutcome_eq_blocked_iff}
+\idx{iso}{G}{blocked_is_stage2_invariant}
+\idx{leak}{G}{leaky_stage1_respects_grammar_iff_nothing_ruled_out}
+\idx{leak}{G}{leaky_stage1_fails_christology_dossier_oracle}
+\idx{del}{K}{expandedCorpus_exact_counts_and_unique_ids}
+\idx{del}{G}{compileCorpusFormulas_filter_subset}
+\idx{del}{G}{subcorpus_all_sat}
+\idx{del}{G}{subcorpus_never_reverses}
+\idx{surv}{G}{forced_survives_iff_witness_survives}
+\idx{surv}{G}{clauseForcesLit_iff_semantic_forcing}
+\idx{quot}{G}{faithful_translation_iff_kernel_refines_contexts}
+\idx{quot}{G}{faithful_translation_exists_iff_card_quotient_le}
+\idx{merge}{G}{two_to_one_lexical_merge_obstruction}
+\idx{pol}{G}{coarsening_flips_with_position}
+\idx{pol}{G}{coarsening_position_converses_strict}
+\idx{morph}{C}{treebank_covers_all_66_canonical_books}
+\idx{morph}{C}{treebank_indicative_strictly_exceeds_imperative}
+\idx{morph}{C}{treebank_aramaic_sections_exact}
+\idx{anchor}{C}{ddf810_treebank_cross_audit_verified}
+\idx{ep}{J}{blind_discovery_quantitative_bounds}
+\idx{align}{D}{lxx39_complete_coverage}
+\idx{align}{D}{lxx_qumran_bridge_master_summary}
+\idx{ledger}{D}{lxx_divergences_mechanically_attested}
+\idx{ledger}{D}{div04_isa714_excerpts_checked}
+\idx{ledger}{E}{textualTraditionDivergences_force_witness_declaration}
+\idx{corpus}{F}{hinge3_multiTradition_primary_corpus_bracket}
+\idx{corpus}{F}{multiStudy_cached_bounds_eq_live}
+\idx{syn}{L}{abakuks2012_synoptic_conditional_dependence_and_manski}
+\idx{lam}{I}{ConjunctiveError.carries_iff}
+\idx{lam}{I}{Stemma.comparable}
+\idx{lam}{I}{laminar_of_stemma}
+\idx{jer}{M}{qumran_lxx_pluriformity_and_anchor_recovery}
+\idx{jer}{M}{repolarization_resolves}
+\idx{sensitivity}{M}{six_orientations}
+\idx{sensitivity}{M}{orientation_count}
+\idx{euler}{H}{CellularSheaf.sheaf_rank_nullity_and_harmonic_ker}
+\idx{cross}{H}{three_domain_sheaf_obstruction_unification}
+\idx{drift}{N}{unanchoredChain_closed_form}
+\idx{drift}{N}{unanchoredChain_tendsto_prior}
+\idx{floor}{O}{anchored_contrast}
+\idx{floor}{O}{anchored_contrast_floor}
+\idx{cap}{O}{concordance_evidence_ceiling}
+\idx{cap}{O}{concordance_bonus_bits}
+\end{longtable}}
+
+\section{Conclusion}
+The decisive question at the entrance to Pharaoh's house is whether the Greek syntax licenses a judgement about the Hebrew relative. With the Greek source score withheld, the shorter readings in verse 6 and the absence of the house in the scroll fit a tree without changing any direction. With that score supplied, an editor who treats the two identifying phrases as one decision has two equally close trees. Each tree makes a different prediction about which readings belong on the same ancestral branch.
+
+The practical consequence for an apparatus is to record the surviving words, the comparison across languages and the inferred direction of change separately. The same discipline applies to a corpus. A reader should be able to tell which results follow from a fixed linguistic dossier, which depend on a particular retained clause, and which would need to be measured again if the annotation rules changed. The calculations make each of these questions testable on the stated inputs.
+
+\section*{Data and code availability}
+The Jeremiah observations and the initial coding are in Table~\ref{t:jer}. The source alignment is available from Naaijer \cite{jeralignment}. Run \texttt{python jeremiah.py} with Python 3.10 or later in the paper directory to list all sixteen orientations, their conflicts and the alternative codings. The program checks compatibility a second way by directly trying each resolved tree. It needs only the standard library.
+
+The active formulas, base assignment, excerpt counts, Markan table and book counts are printed above or in Appendix~\ref{app:books}. The proof index identifies the corresponding declarations in the research project. Running its full Lean checks requires access to that project and the pinned dependencies. The public working paper and its TeX source alone do not supply the full Lean environment.
+
+\section*{Acknowledgements and AI disclosure}
+The author thanks the editors and maintainers of the digital corpora, the authors of the published alignments, the Lean and Mathlib communities and the contributors credited in the adapted incidence development. AI assistance was used for proof search and formalization. OpenAI Codex (including GPT-6.3 Astra in this study) assisted with source comparison, the supplementary program, numerical checks, manuscript revision and the diagram. The author is responsible for reviewing the analysis and the interpretation of the textual records. Kernel checking applies to the statements identified in the verification index.
+
+\appendix
+\section{Book-level arithmetic for the edition comparison}\label{app:books}
+Each row reproduces the counts needed for Propositions~\ref{r:morph} and~\ref{r:align}. In the WLC or SBLGNT columns, \emph{Aram.} counts Aramaic tokens and the three grammatical columns count indicative/narrative forms ($I$), imperatives ($D$), and detected prohibitions ($P$). The last two columns give the verses and tokens of the aligned Rahlfs primary stream. Blank cells delimit its 39-book domain. The Greek NT has its own count of Greek tokens in the first token column. These tables make it possible to recompute the proportions, including the effect of any single book, from the published paper.
+{\small
+\begin{longtable}{@{}lrrrrrrrr@{}}
+\caption{Edition census with primary Greek comparanda.}\label{t:books}\\
+\toprule &\multicolumn{6}{c}{WLC 4.20 or MorphGNT SBLGNT}&\multicolumn{2}{c}{Rahlfs}\\
+\cmidrule(lr){2-7}\cmidrule(l){8-9}
+Book&Verses&Tokens&Aram.&$I$&$D$&$P$&Verses&Tokens\\\midrule\endfirsthead
+\toprule &\multicolumn{6}{c}{WLC 4.20 or MorphGNT SBLGNT}&\multicolumn{2}{c}{Rahlfs}\\
+\cmidrule(lr){2-7}\cmidrule(l){8-9}
+Book&Verses&Tokens&Aram.&$I$&$D$&$P$&Verses&Tokens\\\midrule\endhead
+\bottomrule\endfoot
+Genesis&1,533&20,629&2&3,748&300&117&1,531&32,566\\
+Exodus&1,213&16,726&0&2,727&196&180&1,163&24,816\\
+Leviticus&859&11,955&0&1,983&41&262&859&19,082\\
+Numbers&1,289&16,422&0&2,243&137&116&1,287&25,059\\
+Deuteronomy&959&14,320&0&2,402&110&298&959&22,990\\
+Joshua&658&10,083&0&1,396&110&50&643&14,896\\
+Judges&618&9,905&0&1,909&137&46&618&15,591\\
+Ruth&85&1,306&0&296&25&19&85&2,072\\
+1 Samuel&811&13,335&0&2,548&209&82&772&20,131\\
+2 Samuel&695&11,130&0&1,985&136&60&695&17,927\\
+1 Kings&817&13,186&0&2,185&166&81&756&20,803\\
+2 Kings&719&12,354&0&2,223&184&75&719&18,853\\
+1 Chronicles&943&10,790&0&988&71&16&930&16,244\\
+2 Chronicles&822&13,354&0&1,919&93&60&821&21,353\\
+Ezra&280&3,791&1,229&327&17&9&280&5,586\\
+Nehemiah&405&5,336&0&620&29&28&392&7,676\\
+Esther&167&3,057&0&377&12&15&164&5,843\\
+Job&1,070&8,399&0&2,024&119&196&1,069&13,561\\
+Psalms&2,527&19,657&0&3,569&706&266&2,526&34,848\\
+Proverbs&915&6,984&0&987&140&170&891&11,164\\
+Ecclesiastes&222&2,999&0&405&29&57&222&4,546\\
+Song of Songs&117&1,255&0&158&35&7&117&2,025\\
+Isaiah&1,291&16,988&0&3,257&358&276&1,289&27,075\\
+Jeremiah&1,364&21,976&15&3,466&404&350&1,298&28,948\\
+Lamentations&154&1,564&0&360&30&16&151&2,391\\
+Ezekiel&1,273&18,866&0&3,098&228&212&1,267&29,658\\
+Daniel&357&6,035&3,702&930&52&45&406&10,781\\
+Hosea&197&2,386&0&523&34&47&197&3,941\\
+Joel&73&958&0&157&45&11&73&1,580\\
+Amos&146&2,045&0&350&43&48&146&3,210\\
+Obadiah&21&292&0&48&1&11&21&472\\
+Jonah&48&688&0&141&13&7&48&1,090\\
+Micah&105&1,400&0&254&26&25&105&2,368\\
+Nahum&47&562&0&98&16&7&47&937\\
+Habakkuk&56&672&0&134&12&12&56&1,105\\
+Zephaniah&53&769&0&119&11&17&53&1,223\\
+Haggai&38&601&0&67&14&1&38&947\\
+Zechariah&211&3,134&0&543&38&33&211&4,963\\
+Malachi&55&876&0&161&6&10&55&1,416\\
+\midrule \textit{OT subtotal}&23,213&306,785&4,948&50,725&4,333&3,338&22,960&479,737\\\midrule
+Matthew&1,068&18,329&0&2,245&285&63&&\\
+Mark&673&11,286&0&1,519&148&35&&\\
+Luke&1,149&19,446&0&2,443&284&63&&\\
+John&866&15,438&0&2,530&126&46&&\\
+Acts&1,002&18,412&0&1,972&123&20&&\\
+Romans&430&7,055&0&662&61&12&&\\
+1 Corinthians&437&6,812&0&772&99&21&&\\
+2 Corinthians&256&4,473&0&405&22&5&&\\
+Galatians&149&2,226&0&244&21&2&&\\
+Ephesians&155&2,416&0&121&41&8&&\\
+Philippians&104&1,626&0&117&25&0&&\\
+Colossians&95&1,580&0&95&30&4&&\\
+1 Thessalonians&89&1,473&0&96&20&4&&\\
+2 Thessalonians&47&820&0&49&7&2&&\\
+1 Timothy&113&1,591&0&114&43&5&&\\
+2 Timothy&83&1,235&0&105&33&0&&\\
+Titus&46&659&0&31&14&0&&\\
+Philemon&25&334&0&24&4&0&&\\
+Hebrews&303&4,935&0&418&28&13&&\\
+James&108&1,739&0&181&55&9&&\\
+1 Peter&105&1,678&0&88&35&4&&\\
+2 Peter&61&1,098&0&78&7&2&&\\
+1 John&105&2,137&0&309&9&4&&\\
+2 John&13&245&0&22&3&3&&\\
+3 John&15&219&0&29&2&1&&\\
+Jude&25&459&0&30&5&0&&\\
+Revelation&405&9,833&0&890&88&29&&\\
+\midrule \textit{NT subtotal}&7,927&137,554&0&15,589&1,618&355&&\\
+\end{longtable}}
+
+\begin{thebibliography}{99}
+\bibitem{abakuks} A. Abakuks. The Synoptic Problem: On Matthew's and Luke's use of Mark. \emph{Journal of the Royal Statistical Society, Series A} 175 (2012), 959--975. \href{https://doi.org/10.1111/j.1467-985X.2011.01026.x}{doi:10.1111/j.1467-985X.2011.01026.x}.
+\bibitem{lxx} CenterBLC. \emph{Rahlfs' LXX edition from 1935 with new features developed by the CBLC}. Text-Fabric Greek dataset, derived through CATSS and Eliran Wong. \url{https://github.com/CenterBLC/LXX}.
+\bibitem{lean} L. de Moura and S. Ullrich. The Lean 4 theorem prover and programming language. In \emph{Automated Deduction, CADE 28}, 2021. \href{https://doi.org/10.1007/978-3-030-79876-5_37}{Springer}.
+\bibitem{dss} Eep Talstra Centre for Bible and Computer. \emph{Dead Sea Scrolls in Text-Fabric}, based on the transcriptions of M. G. Abegg Jr., J. E. Bowley and E. M. Cook. Data version 2.0.5 used in the measurement register. \url{https://github.com/ETCBC/dss}.
+\bibitem{farmer} W. R. Farmer. \emph{Synopticon: The Verbal Agreement between the Greek Texts of Matthew, Mark and Luke Contextually Exhibited}. Cambridge University Press, 1969.
+\bibitem{griffiths} T. L. Griffiths and M. L. Kalish. Language evolution by iterated learning with Bayesian agents. \emph{Cognitive Science} 31 (2007), 441--480. \href{https://doi.org/10.1080/15326900701326576}{doi:10.1080/15326900701326576}.
+\bibitem{gusfield} D. Gusfield. Efficient algorithms for inferring evolutionary trees. \emph{Networks} 21 (1991), 19--28. \href{https://doi.org/10.1002/net.3230210104}{doi:10.1002/net.3230210104}.
+\bibitem{hansenghrist} J. Hansen and R. Ghrist. Toward a spectral theory of cellular sheaves. \emph{Journal of Applied and Computational Topology} 3 (2019), 315--358. \href{https://doi.org/10.1007/s41468-019-00038-7}{doi:10.1007/s41468-019-00038-7}.
+\bibitem{mathlib} The mathlib Community. The Lean mathematical library. In \emph{Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs}, 2020. \href{https://doi.org/10.1145/3372885.3373824}{doi:10.1145/3372885.3373824}.
+\bibitem{montague} R. Montague. The proper treatment of quantification in ordinary English. In \emph{Approaches to Natural Language}, 1973. \href{https://www.cs.rhul.ac.uk/~zhaohui/montague73.pdf}{Author's text, reprinted}.
+\bibitem{lange} A. Lange. Jeremiah in the Dead Sea Scrolls: The textual history of Jeremiah in light of the Qumran library. In R. A. Clements, R. E. Fuller, A. Lange and P. D. Mandel (eds), \emph{The Textual History of the Bible from the Dead Sea Scrolls to the Biblical Manuscripts of the Vienna Papyrus Collection}. Brill, 2023, pp.~43--154, sect.~2.4. \href{https://brill.com/downloadpdf/book/9789004511705/front-1.xml}{Chapter abstract, p.~xxiv}.
+\bibitem{jeralignment} M. Naaijer. \emph{The short edition of Jeremiah at Qumran}. Digital comparison of 4QJer$^{\mathrm b}$ and 4QJer$^{\mathrm d}$ with MT and the Old Greek. See the 4Q72a display, Jer 43:6, 9 (Greek 50:6, 9). \url{https://martijnnaaijer.github.io/mt_dss_jeremiah/} (accessed 13 December 2026).
+\bibitem{oshb} Open Scriptures Hebrew Bible. \emph{Morphologically tagged Hebrew Bible}. Westminster Leningrad Codex 4.20, OSIS word records and morphological annotations. \url{https://github.com/openscriptures/morphhb}.
+\bibitem{incidence} Systems Theology Research Division. \emph{RamanujanHalfCutExpanderRoutingAndHallLenses}, Lean source in the DDF repository, copyright and adaptation notice at the head of the module, and declaration \texttt{crossing\_minor}. Incidence arguments adapted from the PaperLib contributors under Apache-2.0. \href{https://github.com/efaviel/systems-theology/blob/main/research/formal/ddf-lean/DDF/UnifiedReality/CombinatoricsAndGraphs/RamanujanHalfCutExpanderRoutingAndHallLenses.lean}{Source module and attribution}.
+\bibitem{morphgnt} J. K. Tauber. \emph{MorphGNT: SBLGNT Edition Version 6.12}. Zenodo, 2017. \href{https://doi.org/10.5281/zenodo.376200}{doi:10.5281/zenodo.376200}.
+\bibitem{fathers} J. Tauber and S. Macdonald. \emph{Open Apostolic Fathers}. Version 1.0, corrected Lake text. Zenodo, 2019. \href{https://doi.org/10.5281/zenodo.2555673}{doi:10.5281/zenodo.2555673}.
+\bibitem{tov} E. Tov. The literary history of the book of Jeremiah in the light of its textual history. In \emph{The Greek and Hebrew Bible: Collected Essays on the Septuagint}. Brill, 1999, chap.~24, pp.~363--384. \href{https://cris.huji.ac.il/en/publications/the-literary-history-of-the-book-of-jeremiah-in-the-light-of-its-/}{Bibliographic record for the earlier version and reprint}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,838 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.011",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.011",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "3323ce2c263712d7204192e1795c37a429087b7265dd19d9537dc3a448c835d6"
+    },
+    "text": "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.011 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.011",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "c55b3c0634967f5dd05dc23668de1a92ab3d89cc168d59d65523d6283abfac46"
+    },
+    "text": "Luke 23:34a presents one of the most evenly contested textual cruxes in the New Testament: P75 (late second to early third century), Codex Vaticanus (B), Codex Bezae first hand (D*), Codex Washingtonianus (W), Θ, 070, Sinaitic Syriac (syˢ), and Sahidic Coptic omit the prayer and move straight to dividing the garments. Conversely, Codex Sinaiticus original hand (א*, later marked by a corrector and subsequently restored), Codex Alexandrinus (A), Codex Ephraemi (C), D², L, Ψ, f¹, f¹³, Old Latin, Vulgate, Peshitta, and very early patristic witnesses (Irenaeus Adv. Haer. 3.18.5; Hegesippus in Eusebius HE 2.23.16; Tatian's Diatessaron; Origen) include it. (The bound P66.P75, Sinaiticus/Vaticanus, and Bezae records sample John 1, Mark 16, and Luke 6; these Luke 23 readings come from those codices at Luke 23.) Both deliberate anti-Jewish excision and early assimilation to Acts 7:60 remain live explanations. At Luke 23:43, P75 lacks punctuation, Codex Regius (L) adds ὅτι before σήμερον, Old Syriac Curetonian (syᶜ) adds 'that' after 'today', and fifth-century Hesychius of Jerusalem reports interpreters forcing a pause after σήμερον.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.011 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "LUK 23:34",
+     "startToken": "42023034002",
+     "endToken": "42023034002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.SYN.LUKE.23.34-43, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.P66.P75",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "0faceac37465cfa79ea37cff4d15eb205518a39146b7b00c85b976e46007993b"
+    },
+    "text": "Bodmer Papyri P66 and P75 (Early Extensive Gospel Codices)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.P66.P75 registered title"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.BEZAE",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "9311a7e231024f0d5c75b876fc97abf919801fd994e2913949fc06463561155d"
+    },
+    "text": "Codex Bezae, the Sabbath worker",
+    "status": "extant",
+    "editionRef": "SRC.HISX.BEZAE registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.011",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "73e25291f643dda133b58a69f3fa86c02f7c4ddd9568649768237ac2e0b50007"
+    },
+    "text": "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Ruled Out\nLuke 23:34a is unanimously attested across all earliest Greek manuscripts without textual doubt\nP75, B, D*, W, Θ, and syˢ all omit 23:34a, which is why NA28 prints the saying in double square brackets despite early attestation in א*, A, C, and second-century Fathers.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.011 verdict 1, R.PHIL.ECE011.R1, SRC.NT.SYN.LUKE.23.34-43"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.011",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "5a2b9a11aebd9735f3280198a3c8a415f7e78c94ec5e93a248b206edee83aaf6"
+    },
+    "text": "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Ruled Out\nUnpunctuated Greek scriptio continua in Luke 23:43 grammatically forbids attaching σήμερον to ἔσῃ\nConnecting σήμερον to μετ᾽ ἐμοῦ ἔσῃ is the most natural Koine parse, matching all other Gospel ἀμήν λέγω formulas and Luke's thematic present-realization σήμερον.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.011 verdict 2, R.PHIL.ECE011.R2, SRC.NT.SYN.LUKE.23.34-43"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.011",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "d3ca9a6a89d96b53a2b72dc244d9117f583d8bca455dd4cfd09f000779c186ec"
+    },
+    "text": "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Constrained\nThe transmitted prayer models intercession for ignorant perpetrators, contingent on textual adjudication\nClosely coheres with Lukan theology (Acts 3:17; 7:60) and enjoys early patristic and א*/A/C witness, yet remains text-critically contested due to omission in P75, B, D*, and W.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.011 verdict 3, R.SYN.LUKE.23.34-43.PRAYER, SRC.NT.SYN.LUKE.23.34-43"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.011",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "370ae2b6d8ef151fa21525fe8f386ac972f2f8885b469ad47f27e769c5b684e9"
+    },
+    "text": "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Admissible\nThe promise assures companionship with Jesus in paradise on the day of death\nBest fits Gospel ἀμήν syntax, Lukan σήμερον usage, and the contrast with v. 42's 'when you come', while moving from promised company to a specific dualist metaphysics requires an additional ontological premise.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.011 verdict 4, R.SYN.LUKE.23.34-43.TODAY, SRC.NT.SYN.LUKE.23.34-43"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.011",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "ff27faae1936610a93529856432d869fb1f553911300c29b914de9fde2a75e57"
+    },
+    "text": "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Constrained\nAttaching σήμερον to λέγω dates the solemn declaration while deferring paradise to resurrection\nGrammatically conceivable in unpunctuated scriptio continua and reflected in Curetonian Syriac (syᶜ) and ancient discussion noted by Hesychius, yet strained against Gospel ἀμήν λέγω idiom and Luke's consistent use of σήμερον.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.011 verdict 5, R.SYN.LUKE.23.34-43.DEFERRED, SRC.NT.SYN.LUKE.23.34-43"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. P75, B, D*, W, Θ, and syˢ all omit 23:34a, which is why NA28 prints the saying in double square brackets despite early attestation in א*, A, C, and second-century Fathers.",
+    "citation": "PHIL.ECE.011 verdict 1, R.PHIL.ECE011.R1, SRC.NT.SYN.LUKE.23.34-43",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Connecting σήμερον to μετ᾽ ἐμοῦ ἔσῃ is the most natural Koine parse, matching all other Gospel ἀμήν λέγω formulas and Luke's thematic present-realization σήμερον.",
+    "citation": "PHIL.ECE.011 verdict 2, R.PHIL.ECE011.R2, SRC.NT.SYN.LUKE.23.34-43",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Closely coheres with Lukan theology (Acts 3:17; 7:60) and enjoys early patristic and א*/A/C witness, yet remains text-critically contested due to omission in P75, B, D*, and W.",
+    "citation": "PHIL.ECE.011 verdict 3, R.SYN.LUKE.23.34-43.PRAYER, SRC.NT.SYN.LUKE.23.34-43",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ",
+      "senseId": "R.SYN.LUKE.23.34-43.PRAYER"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Closely coheres with Lukan theology (Acts 3:17; 7:60) and enjoys early patristic and א*/A/C witness, yet remains text-critically contested due to omission in P75, B, D*, and W.",
+    "citation": "PHIL.ECE.011 verdict 3, R.SYN.LUKE.23.34-43.PRAYER, SRC.NT.SYN.LUKE.23.34-43",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ",
+      "senseId": "R.SYN.LUKE.23.34-43.TODAY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Best fits Gospel ἀμήν syntax, Lukan σήμερον usage, and the contrast with v. 42's 'when you come', while moving from promised company to a specific dualist metaphysics requires an additional ontological premise.",
+    "citation": "PHIL.ECE.011 verdict 4, R.SYN.LUKE.23.34-43.TODAY, SRC.NT.SYN.LUKE.23.34-43",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Grammatically conceivable in unpunctuated scriptio continua and reflected in Curetonian Syriac (syᶜ) and ancient discussion noted by Hesychius, yet strained against Gospel ἀμήν λέγω idiom and Luke's consistent use of σήμερον.",
+    "citation": "PHIL.ECE.011 verdict 5, R.SYN.LUKE.23.34-43.DEFERRED, SRC.NT.SYN.LUKE.23.34-43",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ",
+      "senseId": "R.SYN.LUKE.23.34-43.DEFERRED"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Grammatically conceivable in unpunctuated scriptio continua and reflected in Curetonian Syriac (syᶜ) and ancient discussion noted by Hesychius, yet strained against Gospel ἀμήν λέγω idiom and Luke's consistent use of σήμερον.",
+    "citation": "PHIL.ECE.011 verdict 5, R.SYN.LUKE.23.34-43.DEFERRED, SRC.NT.SYN.LUKE.23.34-43",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Luke 23:34a presents one of the most evenly contested textual cruxes in the New Testament: P75 (late second to early third century), Codex Vaticanus (B), Codex Bezae first hand (D*), Codex Washingtonianus (W), Θ, 070, Sinaitic Syriac (syˢ), and Sahidic Coptic omit the prayer and move straight to dividing the garments. Conversely, Codex Sinaiticus original hand (א*, later marked by a corrector and subsequently restored), Codex Alexandrinus (A), Codex Ephraemi (C), D², L, Ψ, f¹, f¹³, Old Latin, Vulgate, Peshitta, and very early patristic witnesses (Irenaeus Adv. Haer. 3.18.5; Hegesippus in Eusebius HE 2.23.16; Tatian's Diatessaron; Origen) include it. (The bound P66.P75, Sinaiticus/Vaticanus, and Bezae records sample John 1, Mark 16, and Luke 6; these Luke 23 readings come from those codices at Luke 23.) Both deliberate anti-Jewish excision and early assimilation to Acts 7:60 remain live explanations. At Luke 23:43, P75 lacks punctuation, Codex Regius (L) adds ὅτι before σήμερον, Old Syriac Curetonian (syᶜ) adds 'that' after 'today', and fifth-century Hesychius of Jerusalem reports interpreters forcing a pause after σήμερον."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Bodmer Papyri P66 and P75 (Early Extensive Gospel Codices)"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Codex Bezae, the Sabbath worker"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Luke 23:34a is unanimously attested across all earliest Greek manuscripts without textual doubt",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Ruled Out\nLuke 23:34a is unanimously attested across all earliest Greek manuscripts without textual doubt\nP75, B, D*, W, Θ, and syˢ all omit 23:34a, which is why NA28 prints the saying in double square brackets despite early attestation in א*, A, C, and second-century Fathers."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Luke 23:34a is unanimously attested across all earliest Greek manuscripts without textual doubt",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Ruled Out\nLuke 23:34a is unanimously attested across all earliest Greek manuscripts without textual doubt\nP75, B, D*, W, Θ, and syˢ all omit 23:34a, which is why NA28 prints the saying in double square brackets despite early attestation in א*, A, C, and second-century Fathers."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. Unpunctuated Greek scriptio continua in Luke 23:43 grammatically forbids attaching σήμερον to ἔσῃ",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Ruled Out\nUnpunctuated Greek scriptio continua in Luke 23:43 grammatically forbids attaching σήμερον to ἔσῃ\nConnecting σήμερον to μετ᾽ ἐμοῦ ἔσῃ is the most natural Koine parse, matching all other Gospel ἀμήν λέγω formulas and Luke's thematic present-realization σήμερον."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of Unpunctuated Greek scriptio continua in Luke 23:43 grammatically forbids attaching σήμερον to ἔσῃ",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Ruled Out\nUnpunctuated Greek scriptio continua in Luke 23:43 grammatically forbids attaching σήμερον to ἔσῃ\nConnecting σήμερον to μετ᾽ ἐμοῦ ἔσῃ is the most natural Koine parse, matching all other Gospel ἀμήν λέγω formulas and Luke's thematic present-realization σήμερον."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. The transmitted prayer models intercession for ignorant perpetrators, contingent on textual adjudication",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Constrained\nThe transmitted prayer models intercession for ignorant perpetrators, contingent on textual adjudication\nClosely coheres with Lukan theology (Acts 3:17; 7:60) and enjoys early patristic and א*/A/C witness, yet remains text-critically contested due to omission in P75, B, D*, and W."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. The transmitted prayer models intercession for ignorant perpetrators, contingent on textual adjudication",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Constrained\nThe transmitted prayer models intercession for ignorant perpetrators, contingent on textual adjudication\nClosely coheres with Lukan theology (Acts 3:17; 7:60) and enjoys early patristic and א*/A/C witness, yet remains text-critically contested due to omission in P75, B, D*, and W."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. The promise assures companionship with Jesus in paradise on the day of death",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Admissible\nThe promise assures companionship with Jesus in paradise on the day of death\nBest fits Gospel ἀμήν syntax, Lukan σήμερον usage, and the contrast with v. 42's 'when you come', while moving from promised company to a specific dualist metaphysics requires an additional ontological premise."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. The promise assures companionship with Jesus in paradise on the day of death",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Admissible\nThe promise assures companionship with Jesus in paradise on the day of death\nBest fits Gospel ἀμήν syntax, Lukan σήμερον usage, and the contrast with v. 42's 'when you come', while moving from promised company to a specific dualist metaphysics requires an additional ontological premise."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. Attaching σήμερον to λέγω dates the solemn declaration while deferring paradise to resurrection",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Constrained\nAttaching σήμερον to λέγω dates the solemn declaration while deferring paradise to resurrection\nGrammatically conceivable in unpunctuated scriptio continua and reflected in Curetonian Syriac (syᶜ) and ancient discussion noted by Hesychius, yet strained against Gospel ἀμήν λέγω idiom and Luke's consistent use of σήμερον."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. Attaching σήμερον to λέγω dates the solemn declaration while deferring paradise to resurrection",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ\nLinguistically Constrained\nAttaching σήμερον to λέγω dates the solemn declaration while deferring paradise to resurrection\nGrammatically conceivable in unpunctuated scriptio continua and reflected in Curetonian Syriac (syᶜ) and ancient discussion noted by Hesychius, yet strained against Gospel ἀμήν λέγω idiom and Luke's consistent use of σήμερον."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.011",
+    "hingeOrDomain": "Textual criticism of Luke 23:34a and punctuation of semeron in Luke 23:43",
+    "title": "The disputed forgiveness prayer (Luke 23:34a) and comma placement on semeron (Luke 23:43)",
+    "sourceIds": [
+     "SRC.NT.SYN.LUKE.23.34-43",
+     "SRC.HIS.P66.P75",
+     "SRC.HIS.SINAITICUS.VATICANUS",
+     "SRC.HISX.BEZAE"
+    ],
+    "language": "Greek",
+    "originalPhrase": "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν.⟧ ... ἀμήν σοι λέγω, σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ",
+    "transliteration": "⟦ho de Iēsous elegen: pater, aphes autois, ou gar oidasin ti poiousin.⟧ ... amēn soi legō, sēmeron met' emou esēi en tōi paradeisōi",
+    "morphologicalAndSyntacticAnalysis": "In Luke 23:34a (enclosed in double square brackets in NA28), imperfect ἔλεγεν ('was saying') introduces vocative πάτερ, aorist active imperative ἄφες αὐτοῖς ('forgive/release them'), and causal οὐ γὰρ οἴδασιν τί ποιοῦσιν ('for they do not know what they are doing'), closely paralleling Lukan ignorance-and-pardon themes in Acts 3:17 and 7:60. In Luke 23:43 the early Greek text runs in scriptio continua without punctuation or conjunction ὅτι: ἀμήν σοι λέγω σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ (P75, B order σοι λέγω; א, Majority order λέγω σοι). Attaching temporal adverb σήμερον ('today') to future middle indicative ἔσῃ ('you will be') matches every other Gospel occurrence of the ἀμήν [σοι/ὑμῖν] λέγω formula (none of which modifies λέγω with a temporal adverb), aligns with Luke's recurring soteriological motif of σήμερον (Luke 2:11; 4:21; 5:26; 19:5,9), and directly answers the criminal's temporal plea ὅταν ἔλθῃς ('when you come', v. 42). Attaching σήμερον to λέγω ('I tell you today') echoes Hebrew covenant solemnity formulas (e.g., Deut 30:18; Zech 9:12), though without Gospel parallels in ἀμήν sayings. παράδεισος (Persian loanword via LXX Gen 2:8; cf. 2 Cor 12:4; Rev 2:7) names blessed company without specifying a full metaphysics of the intermediate state.",
+    "secondTempleAndManuscriptEvidence": "Luke 23:34a presents one of the most evenly contested textual cruxes in the New Testament: P75 (late second to early third century), Codex Vaticanus (B), Codex Bezae first hand (D*), Codex Washingtonianus (W), Θ, 070, Sinaitic Syriac (syˢ), and Sahidic Coptic omit the prayer and move straight to dividing the garments. Conversely, Codex Sinaiticus original hand (א*, later marked by a corrector and subsequently restored), Codex Alexandrinus (A), Codex Ephraemi (C), D², L, Ψ, f¹, f¹³, Old Latin, Vulgate, Peshitta, and very early patristic witnesses (Irenaeus Adv. Haer. 3.18.5; Hegesippus in Eusebius HE 2.23.16; Tatian's Diatessaron; Origen) include it. (The bound P66.P75, Sinaiticus/Vaticanus, and Bezae records sample John 1, Mark 16, and Luke 6; these Luke 23 readings come from those codices at Luke 23.) Both deliberate anti-Jewish excision and early assimilation to Acts 7:60 remain live explanations. At Luke 23:43, P75 lacks punctuation, Codex Regius (L) adds ὅτι before σήμερον, Old Syriac Curetonian (syᶜ) adds 'that' after 'today', and fifth-century Hesychius of Jerusalem reports interpreters forcing a pause after σήμερον.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.ECE011.R1",
+      "readingLabel": "Luke 23:34a is unanimously attested across all earliest Greek manuscripts without textual doubt",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "P75, B, D*, W, Θ, and syˢ all omit 23:34a, which is why NA28 prints the saying in double square brackets despite early attestation in א*, A, C, and second-century Fathers."
+     },
+     {
+      "readingId": "R.PHIL.ECE011.R2",
+      "readingLabel": "Unpunctuated Greek scriptio continua in Luke 23:43 grammatically forbids attaching σήμερον to ἔσῃ",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Connecting σήμερον to μετ᾽ ἐμοῦ ἔσῃ is the most natural Koine parse, matching all other Gospel ἀμήν λέγω formulas and Luke's thematic present-realization σήμερον."
+     },
+     {
+      "readingId": "R.SYN.LUKE.23.34-43.PRAYER",
+      "readingLabel": "The transmitted prayer models intercession for ignorant perpetrators, contingent on textual adjudication",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Closely coheres with Lukan theology (Acts 3:17; 7:60) and enjoys early patristic and א*/A/C witness, yet remains text-critically contested due to omission in P75, B, D*, and W."
+     },
+     {
+      "readingId": "R.SYN.LUKE.23.34-43.TODAY",
+      "readingLabel": "The promise assures companionship with Jesus in paradise on the day of death",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Best fits Gospel ἀμήν syntax, Lukan σήμερον usage, and the contrast with v. 42's 'when you come', while moving from promised company to a specific dualist metaphysics requires an additional ontological premise."
+     },
+     {
+      "readingId": "R.SYN.LUKE.23.34-43.DEFERRED",
+      "readingLabel": "Attaching σήμερον to λέγω dates the solemn declaration while deferring paradise to resurrection",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Grammatically conceivable in unpunctuated scriptio continua and reflected in Curetonian Syriac (syᶜ) and ancient discussion noted by Hesychius, yet strained against Gospel ἀμήν λέγω idiom and Luke's consistent use of σήμερον."
+     }
+    ],
+    "frictionResolutionSummary": "Textual evidence leaves Luke 23:34a genuinely contested while Greek idiom strongly favors linking σήμερον in 23:43 to ἔσῃ without by itself dictating a metaphysical theory of mind and body across death. The formal mind-brain theorem proves that ordinary physically realized embodied consciousness coexists consistently with a nonphysical conscious intermediate interval unless an additional type-identity premise is assumed.",
+    "formalWitnessTheorem": "DDF.IdentityAndFinality.MindBrainModel.ordinary_realization_does_not_decide_the_interval",
+    "witnessModuleName": "DDF.IdentityAndFinality",
+    "witnessTypeSignature": "Exists fun M ↦ And (M.Occurs M.conscious Bool.false) (And (M.PhysicallyRealized Bool.false) (And (Not (M.intermediate Bool.false)) M.NonphysicalConsciousInterval))",
+    "witnessAxiomProfile": "pure"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.SYN.LUKE.23.34-43",
+     "kind": "Scripture",
+     "title": "Luke 23:34-43 (A disputed prayer and the promise of paradise)",
+     "sourceDigest": "77a86bcd6c3844b4f21e04850d4f78450e8135fc2ac0371c486c013404fe2656",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Double brackets enclose the prayer in 23:34a. At 23:43 the editors punctuate before the adverb today, attaching it to the promise.",
+       "stability": "The variant in 23:34a and the punctuation in 23:43 are distinct issues."
+      },
+      {
+       "editionOrManuscript": "P75 / Vaticanus (03)",
+       "variantNote": "Both go directly to dividing the garments in 23:34 and both transmit the promise of paradise in 23:43.",
+       "stability": "The absence of the prayer in these witnesses does not extend to the promise."
+      },
+      {
+       "editionOrManuscript": "Sinaiticus (01, first hand)",
+       "variantNote": "The first hand includes the prayer asking the Father to forgive. The prayer therefore has early Greek attestation alongside the early evidence for its omission.",
+       "stability": "Divided early evidence at 23:34a."
+      }
+     ],
+     "blocks": "grc/03-luke.tlr|LUK 23:34-43",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.P66.P75",
+     "kind": "Historical",
+     "title": "Bodmer Papyri P66 and P75 (Early Extensive Gospel Codices)",
+     "sourceDigest": "4809373a1fad53b1fdc7e4fd6f777cbe30bb62873f327df21f062b3f9b095117",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.BEZAE",
+     "kind": "Historical",
+     "title": "Codex Bezae, the Sabbath worker",
+     "sourceDigest": "297847731a8616581d312a3e980701f0d7f2c6022bfda51de17c90c6619b70b1",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.ECE011.R1",
+     "sourceId": "SRC.NT.SYN.LUKE.23.34-43",
+     "label": "Luke 23:34a is unanimously attested across all earliest Greek manuscripts without textual doubt",
+     "originalBasis": "P75, B, D*, W, Θ, and syˢ all omit 23:34a, which is why NA28 prints the saying in double square brackets despite early attestation in א*, A, C, and second-century Fathers.",
+     "formalParameterTag": "philology.ruled_out.ece011.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE011.R2",
+     "sourceId": "SRC.NT.SYN.LUKE.23.34-43",
+     "label": "Unpunctuated Greek scriptio continua in Luke 23:43 grammatically forbids attaching σήμερον to ἔσῃ",
+     "originalBasis": "Connecting σήμερον to μετ᾽ ἐμοῦ ἔσῃ is the most natural Koine parse, matching all other Gospel ἀμήν λέγω formulas and Luke's thematic present-realization σήμερον.",
+     "formalParameterTag": "philology.ruled_out.ece011.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SYN.LUKE.23.34-43.PRAYER",
+     "sourceId": "SRC.NT.SYN.LUKE.23.34-43",
+     "label": "The transmitted prayer models intercession for perpetrators",
+     "originalBasis": "Where 23:34a is present, Jesus petitions the Father and cites the perpetrators' ignorance. Its use as evidence for Lukan theology depends on the adopted text.",
+     "formalParameterTag": "forgiveness.intercessionConditionalOnText",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SYN.LUKE.23.34-43.TODAY",
+     "sourceId": "SRC.NT.SYN.LUKE.23.34-43",
+     "label": "The promise concerns companionship on the day of death",
+     "originalBasis": "With the punctuation printed in NA28, today modifies being with Jesus in paradise. This supports a conscious intermediate state before the general resurrection, an inference from personal presence in the promise.",
+     "formalParameterTag": "afterlife.immediateCommunion",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SYN.LUKE.23.34-43.DEFERRED",
+     "sourceId": "SRC.NT.SYN.LUKE.23.34-43",
+     "label": "The time of speaking can be emphasized",
+     "originalBasis": "Attaching today to the solemn declaration dates the promise while leaving fulfillment open to a future resurrection. This minority reading requires a different punctuation of the same Greek words.",
+     "formalParameterTag": "afterlife.deferredFulfillment",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T01_APOSTOLIC_EARLY_CHURCH",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.P66.P75"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e155b7d2f28860c9820dac65aa1cf876aa6949812da04f18679a6eee00c418db"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Luke 23:34a is unanimously attested across all earliest Greek manuscripts without textual doubt",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e155b7d2f28860c9820dac65aa1cf876aa6949812da04f18679a6eee00c418db"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of Unpunctuated Greek scriptio continua in Luke 23:43 grammatically forbids attaching σήμερον to ἔσῃ",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e155b7d2f28860c9820dac65aa1cf876aa6949812da04f18679a6eee00c418db"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. The transmitted prayer models intercession for ignorant perpetrators, contingent on textual adjudication",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e155b7d2f28860c9820dac65aa1cf876aa6949812da04f18679a6eee00c418db"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. The promise assures companionship with Jesus in paradise on the day of death",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e155b7d2f28860c9820dac65aa1cf876aa6949812da04f18679a6eee00c418db"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. Attaching σήμερον to λέγω dates the solemn declaration while deferring paradise to resurrection",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e155b7d2f28860c9820dac65aa1cf876aa6949812da04f18679a6eee00c418db"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e155b7d2f28860c9820dac65aa1cf876aa6949812da04f18679a6eee00c418db"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e155b7d2f28860c9820dac65aa1cf876aa6949812da04f18679a6eee00c418db"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e155b7d2f28860c9820dac65aa1cf876aa6949812da04f18679a6eee00c418db"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e155b7d2f28860c9820dac65aa1cf876aa6949812da04f18679a6eee00c418db"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e155b7d2f28860c9820dac65aa1cf876aa6949812da04f18679a6eee00c418db"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e155b7d2f28860c9820dac65aa1cf876aa6949812da04f18679a6eee00c418db"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "e155b7d2f28860c9820dac65aa1cf876aa6949812da04f18679a6eee00c418db"
+  }
+ ]
+}

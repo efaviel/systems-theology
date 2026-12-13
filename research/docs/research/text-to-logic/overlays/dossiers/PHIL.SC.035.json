@@ -1,0 +1,686 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.035",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.035",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "8c5134f6394e7247fe74a07bfbeffcacb6d00d4d4179cfe64cb5c52fd701313b"
+    },
+    "text": "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν",
+    "status": "extant",
+    "editionRef": "PHIL.SC.035 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.035",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "c206abef336dfc7f093b2f3fed1eaa6ed6cd89ac30cd62e8797605dd77522bc1"
+    },
+    "text": "P4 and P75 reach Luke 4:2 in these runs and resume at 4:29 and 4:34 respectively. Neither decides 4:4. The shorter answer ends with ὁ ἄνθρωπος. Compare the expanded answer and Matthew 4:4. Irenaeus AH V.21.1-3 develops recapitulation, a further step beyond direct citation. P46 begins within Rom 5:17. It cannot decide 5:12. In Sinaiticus 5:18 distinguish first-hand ἀνθρώπου from cancellation by dots. The Adam and Christ contrast of 5:14-19 stands independently of that decision.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.035 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "LUK 4:1",
+     "startToken": "42004001002",
+     "endToken": "42004001002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.LUKE.4.1-13, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MAT 4:1",
+     "startToken": "40004001001",
+     "endToken": "40004001001",
+     "sourceHash": "b9fba93e3a2691e1c95eed62215a0d76dfdb778bbc432fd64de843ea7390beb5"
+    },
+    "text": "τότε",
+    "status": "extant",
+    "editionRef": "SRC.NT.SYN.MATT.4.1-11, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 5:12",
+     "startToken": "45005012001",
+     "endToken": "45005012001",
+     "sourceHash": "73776daa34b9063cbf8bdc791af8f05ba520663c6bad8d5950ffe49b4762a40c"
+    },
+    "text": "διά",
+    "status": "extant",
+    "editionRef": "SRC.NT.ROM.5.12-21, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 5:18",
+     "startToken": "45005018001",
+     "endToken": "45005018001",
+     "sourceHash": "047e7f487c66cd658d79f93a76dfb6028e08ee1cc1f82fbb5cec056ad858e433"
+    },
+    "text": "ἄρα",
+    "status": "extant",
+    "editionRef": "SRC.NT.ROM.5.18-19, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S4B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 7:7",
+     "startToken": "45007007002",
+     "endToken": "45007007002",
+     "sourceHash": "9a4590724ecec27e1477fb954624fc9d27b7368066cc6b5393d8bf1c9731cbad"
+    },
+    "text": "οὖν",
+    "status": "extant",
+    "editionRef": "SRC.NT.ROM.7.7-13, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.IRENAEUS.ADVHAER.CH4",
+     "startToken": "S5",
+     "endToken": "S5",
+     "sourceHash": "29fe471f038c74044b4d14e625d45b0a450b1db840404b5fa30979386353c99e"
+    },
+    "text": "Irenaeus on Eve, the tree of life and recapitulation",
+    "status": "extant",
+    "editionRef": "SRC.HIS.IRENAEUS.ADVHAER.CH4 registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.035",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "fc7f8702e3789e4ab1a1cfc85b81e046664219141a3f7ef34aa0855472e3a57b"
+    },
+    "text": "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν\nLinguistically Admissible\nCausal relation\nThe clause can supply the reason for the spread of death.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.035 verdict 1, R.ER.ROM5.CAUSAL_EPH_HO, SRC.NT.ROM.5.12-21"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.035",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "7a41e3cfe85cd639a02d5194d4e12bcb91cb4dbfad08652ecfd6d1cc3c67bd98"
+    },
+    "text": "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν\nLinguistically Admissible\nConsecutive relation\nA result relation is also attested for this construction.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.035 verdict 2, R.ER.ROM5.CONSECUTIVE_EPH_HO, SRC.NT.ROM.5.12-21"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.035",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "9160fc8bf635b7c4e8ead07944af65841e47c704d656e07e6068935092f4bd76"
+    },
+    "text": "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν\nLinguistically Constrained\nA uniform recovery rate follows from Paul's comparison\nNeither the parallel clauses nor the temporal expressions specify a stepwise hazard.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.035 verdict 3, PHIL.SC.035.local.3, SRC.NT.LUKE.4.1-13, SRC.NT.SYN.MATT.4.1-11, SRC.NT.ROM.5.12-21, SRC.NT.ROM.5.18-19, SRC.NT.ROM.7.7-13, SRC.HIS.IRENAEUS.ADVHAER.CH4"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν",
+      "senseId": "R.ER.ROM5.CAUSAL_EPH_HO"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The clause can supply the reason for the spread of death.",
+    "citation": "PHIL.SC.035 verdict 1, R.ER.ROM5.CAUSAL_EPH_HO, SRC.NT.ROM.5.12-21",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν",
+      "senseId": "R.ER.ROM5.CONSECUTIVE_EPH_HO"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "A result relation is also attested for this construction.",
+    "citation": "PHIL.SC.035 verdict 2, R.ER.ROM5.CONSECUTIVE_EPH_HO, SRC.NT.ROM.5.12-21",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Neither the parallel clauses nor the temporal expressions specify a stepwise hazard.",
+    "citation": "PHIL.SC.035 verdict 3, PHIL.SC.035.local.3, SRC.NT.LUKE.4.1-13, SRC.NT.SYN.MATT.4.1-11, SRC.NT.ROM.5.12-21, SRC.NT.ROM.5.18-19, SRC.NT.ROM.7.7-13, SRC.HIS.IRENAEUS.ADVHAER.CH4",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν",
+      "senseId": "PHIL.SC.035.local.3"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Neither the parallel clauses nor the temporal expressions specify a stepwise hazard.",
+    "citation": "PHIL.SC.035 verdict 3, PHIL.SC.035.local.3, SRC.NT.LUKE.4.1-13, SRC.NT.SYN.MATT.4.1-11, SRC.NT.ROM.5.12-21, SRC.NT.ROM.5.18-19, SRC.NT.ROM.7.7-13, SRC.HIS.IRENAEUS.ADVHAER.CH4",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "P4 and P75 reach Luke 4:2 in these runs and resume at 4:29 and 4:34 respectively. Neither decides 4:4. The shorter answer ends with ὁ ἄνθρωπος. Compare the expanded answer and Matthew 4:4. Irenaeus AH V.21.1-3 develops recapitulation, a further step beyond direct citation. P46 begins within Rom 5:17. It cannot decide 5:12. In Sinaiticus 5:18 distinguish first-hand ἀνθρώπου from cancellation by dots. The Adam and Christ contrast of 5:14-19 stands independently of that decision."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "τότε"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "διά"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "ἄρα"
+      ]
+     },
+     {
+      "site": "S4B0",
+      "status": "extant",
+      "contains": [
+       "οὖν"
+      ]
+     },
+     {
+      "site": "S5",
+      "status": "extant",
+      "contains": [
+       "Irenaeus on Eve, the tree of life and recapitulation"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Causal relation",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν\nLinguistically Admissible\nCausal relation\nThe clause can supply the reason for the spread of death."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Causal relation",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν\nLinguistically Admissible\nCausal relation\nThe clause can supply the reason for the spread of death."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Consecutive relation",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν\nLinguistically Admissible\nConsecutive relation\nA result relation is also attested for this construction."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Consecutive relation",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν\nLinguistically Admissible\nConsecutive relation\nA result relation is also attested for this construction."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. A uniform recovery rate follows from Paul's comparison",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν\nLinguistically Constrained\nA uniform recovery rate follows from Paul's comparison\nNeither the parallel clauses nor the temporal expressions specify a stepwise hazard."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. A uniform recovery rate follows from Paul's comparison",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν\nLinguistically Constrained\nA uniform recovery rate follows from Paul's comparison\nNeither the parallel clauses nor the temporal expressions specify a stepwise hazard."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.035",
+    "hingeOrDomain": "Citation, testing and representative action",
+    "title": "Luke 4:1-13, Matthew 4:1-11 and Romans 5:10-21 and 7:7-13",
+    "sourceIds": [
+     "SRC.NT.LUKE.4.1-13",
+     "SRC.NT.SYN.MATT.4.1-11",
+     "SRC.NT.ROM.5.12-21",
+     "SRC.NT.ROM.5.18-19",
+     "SRC.NT.ROM.7.7-13",
+     "SRC.HIS.IRENAEUS.ADVHAER.CH4"
+    ],
+    "language": "Greek",
+    "originalPhrase": "εἰ υἱὸς εἶ … γέγραπται … καὶ ὅτι … εἴρηται … οὐκ ἐκπειράσεις … ἐφ’ ᾧ … ἀφορμήν",
+    "transliteration": "ei huios ei … gegraptai … kai hoti … eirētai … ouk ekpeiraseis … eph’ hō … aphormēn",
+    "morphologicalAndSyntacticAnalysis": "A condition with εἰ and indicative frames the challenge to sonship without settling the challenger's belief. Matthew ends on the mountain and Luke at the temple. Perfect passives γέγραπται and εἴρηται frame continuing authority. The coordinated καὶ ὅτι retains Ps 91:12 within the citation begun in 4:10. The second singular future with οὐκ in the reply carries prohibitive force from Deut 6:16. Compare Deut 8:3 and 6:13. Luke 9:16, 22:28-30 and 23:35-39 revisit provision, rule and the demand for self-rescue. These are narrative comparisons. Rom 5:10 contrasts reconciliation through death with salvation in life. The balanced elliptical phrases of 5:18 have zero unread tokens in TextLogic. Rom 7:7-12 makes sin the agent taking an opportunity through the commandment, which remains holy.",
+    "secondTempleAndManuscriptEvidence": "P4 and P75 reach Luke 4:2 in these runs and resume at 4:29 and 4:34 respectively. Neither decides 4:4. The shorter answer ends with ὁ ἄνθρωπος. Compare the expanded answer and Matthew 4:4. Irenaeus AH V.21.1-3 develops recapitulation, a further step beyond direct citation. P46 begins within Rom 5:17. It cannot decide 5:12. In Sinaiticus 5:18 distinguish first-hand ἀνθρώπου from cancellation by dots. The Adam and Christ contrast of 5:14-19 stands independently of that decision.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.ER.ROM5.CAUSAL_EPH_HO",
+      "readingLabel": "Causal relation",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The clause can supply the reason for the spread of death."
+     },
+     {
+      "readingId": "R.ER.ROM5.CONSECUTIVE_EPH_HO",
+      "readingLabel": "Consecutive relation",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "A result relation is also attested for this construction."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "A uniform recovery rate follows from Paul's comparison",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Neither the parallel clauses nor the temporal expressions specify a stepwise hazard."
+     }
+    ],
+    "frictionResolutionSummary": "Direct citations, typological extension, the representative contrast and models of recovery each have separate evidential requirements.",
+    "formalWitnessTheorem": "DDF.Kernel.TextLogicBridge.paul_independent",
+    "witnessModuleName": "DDF.Kernel.TextLogic.Consequences",
+    "witnessTypeSignature": "And (TextLogic.Overlay.ProfileInvariant DDF.Kernel.TextLogicBridge.adam_christ.p DDF.Kernel.TextLogicBridge.adam_christ.gs) (∀ (switches : List String), DDF.Kernel.TextLogicBridge.TextHolds DDF.Kernel.TextLogicBridge.adam_christ ({ ids := DDF.Kernel.TextLogicBridge.adam_christ.tags, problem := DDF.Kernel.TextLogicBridge.adam_christ.p }.project switches))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.LUKE.4.1-13",
+     "kind": "Scripture",
+     "title": "Luke 4:1-13 (The tested Son in the wilderness)",
+     "sourceDigest": "64981ff5b3dc8c12a7e1569d60b3a5c735bd2ca9b3330c91d185bd58bccf1a56",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / SBLGNT / Sinaiticus (01) / Vaticanus (03)",
+       "variantNote": "The shorter early text in v. 4 ends with ὁ ἄνθρωπος. The longer continuation about every word of God resembles Deut 8:3 and Matt 4:4.",
+       "stability": "P4 and P75 both break off at Luke 4:2 in this unit. Neither can decide the reading at 4:4."
+      }
+     ],
+     "blocks": "grc/03-luke.tlr|LUK 4:1-13",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.SYN.MATT.4.1-11",
+     "kind": "Scripture",
+     "title": "Matthew 4:1-11 (Testing God in the wilderness)",
+     "sourceDigest": "2429f62f66b5be5ed82234fb4e9253194f0cea40fe3c93e75c2934c1658728f0",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Vaticanus (03)",
+       "variantNote": "At 4:7 B retains the quotation formula and the negative future in the reply to the tempter's appeal to the psalm.",
+       "stability": "The two parts of the reply are attested together."
+      }
+     ],
+     "blocks": "grc/01-matthew.tlr|MAT 4:1-11",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.ROM.5.12-21",
+     "kind": "Scripture",
+     "title": "Romans 5:12-21 (Sin, death and the reign of grace)",
+     "sourceDigest": "c7aaee2ac3d688d3804bcafc0a7297ca8d2533fd262b708f8c3541d956df3e04",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Sinaiticus (01) / Vaticanus (03)",
+       "variantNote": "Read v. 12 against the reign of death in vv. 13-14, the contrasts of vv. 15-17, the resumed comparison in vv. 18-19 and the law and grace in vv. 20-21.",
+       "stability": "In 01 at 5:18 the first ἑνός is followed by a cancelled ἀνθρώπου. Distinguish the first inscription from the surviving corrected clause."
+      },
+      {
+       "editionOrManuscript": "P46",
+       "variantNote": "The extant Romans text begins at 5:17. It does not witness v. 12 or its ἐφ’ ᾧ.",
+       "stability": "Local damage also limits the comparison in vv. 17-21."
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 5:12-21",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.ROM.5.18-19",
+     "kind": "Scripture",
+     "title": "Romans 5:18-19: Universal-Form Parallel of Trespass and Righteousness",
+     "sourceDigest": "65b32f83d6131b0c4eff217607e76a551a646a81af7623910330279f8ce8156f",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02) / Codex Claromontanus (06)",
+       "variantNote": "P46 preserves both vv. 18 and 19, with local damage. In v. 18, א has a cancelled ἀνθρώπου after the first ἑνός in the trespass clause. The corrected reading omits it.",
+       "stability": "Both sides of the Adam comparison survive in P46."
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 5:18-19",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.ROM.7.7-13",
+     "kind": "Scripture",
+     "title": "Romans 7:7-13 (Sin exploits a holy command)",
+     "sourceDigest": "4a7b49bad735a135f50af344d2ba5b04de82dd15c827ca463130adccc247a924",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Sinaiticus (01) / Vaticanus (03)",
+       "variantNote": "P46 has a gap here between 6:14 and 8:15. Compare the prohibition of coveting in Exod 20:17 and Deut 5:21.",
+       "stability": "Verses 8 and 11 repeat the opportunity motif. Verse 12 calls the command holy and v. 13 makes sin the agent of death."
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 7:7-13",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.IRENAEUS.ADVHAER.CH4",
+     "kind": "Historical",
+     "title": "Irenaeus on Eve, the tree of life and recapitulation",
+     "sourceDigest": "794a2c16838b70380363fb44765a9572c049f7ba29b2ab1bd2789dedbebae51f",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.ER.ROM5.CAUSAL_EPH_HO",
+     "sourceId": "SRC.NT.ROM.5.12-21",
+     "label": "Causal conjunction parse of Rom 5:12: death spread to all people because all sinned",
+     "originalBasis": "Neuter dative conjunction ἐφ᾽ ᾧ ('because, inasmuch as', matching 2 Cor 5:4 and Phil 3:12, 4:10) linking universal mortality to universal personal sinning",
+     "formalParameterTag": "soteriology.rom5_12.causal_eph_ho",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.ROM5.CONSECUTIVE_EPH_HO",
+     "sourceId": "SRC.NT.ROM.5.12-21",
+     "label": "Consecutive conjunction parse of Rom 5:12: death spread to all people with the result that all sinned",
+     "originalBasis": "Consecutive nuance of ἐφ᾽ ᾧ argued from Hellenistic usage (Fitzmyer, NTS 39, 1993), expressing downstream consequence under Adam's trespass and death's reign",
+     "formalParameterTag": "soteriology.rom5_12.consecutive_eph_ho",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T04_PATRISTIC_UNIVERSALISM",
+     "verdict": "honest_open_hinge",
+     "sharedSources": [
+      "SRC.NT.ROM.5.18-19"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6719069f465517e74835956412ef1ffd20786d9b1b21221bfbbb6d7c9a364ff7"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Causal relation",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6719069f465517e74835956412ef1ffd20786d9b1b21221bfbbb6d7c9a364ff7"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Consecutive relation",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6719069f465517e74835956412ef1ffd20786d9b1b21221bfbbb6d7c9a364ff7"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. A uniform recovery rate follows from Paul's comparison",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6719069f465517e74835956412ef1ffd20786d9b1b21221bfbbb6d7c9a364ff7"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6719069f465517e74835956412ef1ffd20786d9b1b21221bfbbb6d7c9a364ff7"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6719069f465517e74835956412ef1ffd20786d9b1b21221bfbbb6d7c9a364ff7"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6719069f465517e74835956412ef1ffd20786d9b1b21221bfbbb6d7c9a364ff7"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6719069f465517e74835956412ef1ffd20786d9b1b21221bfbbb6d7c9a364ff7"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6719069f465517e74835956412ef1ffd20786d9b1b21221bfbbb6d7c9a364ff7"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6719069f465517e74835956412ef1ffd20786d9b1b21221bfbbb6d7c9a364ff7"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6719069f465517e74835956412ef1ffd20786d9b1b21221bfbbb6d7c9a364ff7"
+  }
+ ]
+}

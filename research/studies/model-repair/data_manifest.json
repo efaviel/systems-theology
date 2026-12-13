@@ -1,0 +1,347 @@
+{
+  "recipe": {
+    "association": "circle-horizontal and triangle-vertical 95%; opposite groups 5%",
+    "background": "horizontal/vertical low-contrast stripes; novel test uses 30/60 degree diagonal stripes",
+    "epochs": 80,
+    "final_seeds": {
+      "balanced": 20261102,
+      "matched": 20261105,
+      "novel": 20261104,
+      "preserving": 20261101,
+      "reversed": 20261103
+    },
+    "foreground": "filled circle or filled equilateral triangle; random position, radius, rotation, brightness; no clipping",
+    "group_dro_eta": 0.25,
+    "groups": [
+      "circle_horizontal",
+      "circle_vertical",
+      "triangle_horizontal",
+      "triangle_vertical"
+    ],
+    "head_epochs": 80,
+    "image_size": 64,
+    "learning_rate": 0.005,
+    "model": "two-layer NumPy MLP: 1024 -> 48 ReLU -> 2 logits",
+    "model_input_size": 32,
+    "raw_data_storage": "none; arrays generated in memory and hashed",
+    "repair_seed": 20261020,
+    "seeds": [
+      20261010,
+      20261011,
+      20261012
+    ],
+    "shape_isolation_threshold": 0.6,
+    "train_seed": 20261010,
+    "tuning_seed": 20261030,
+    "weight_decay": 0.0001
+  },
+  "recipe_sha256": "c6a9aeaeb782637bb08e1a4db35bf1f854174d9dca1753eee325577e0d11b370",
+  "schema": "ddf-repair-feasibility-v1",
+  "splits": {
+    "balanced": {
+      "condition": "balanced",
+      "description": "held-out 4-group balanced condition; 2,000 samples total",
+      "foreground_ids_sha256": "55f385cf2332d9056aaed6f496e7bebd2df52c6a9547ce2144b309432d4b0290",
+      "groups_sha256": "d4dafbe41e4e13ce663119d6477e5a94d32e62095a0e6934a7be1ba8118f5f88",
+      "images_dtype": "float32",
+      "images_sha256": "1aec4d2b69b7c40761bcace3bb72f4cf5d1b1b6249212d70f3c694014836aad1",
+      "images_shape": [
+        2000,
+        64,
+        64
+      ],
+      "labels_sha256": "967545c2e7b9598431f48b105e403c6ba9ff123d34bc8c1c8cb23259364adbbf",
+      "labels_shape": [
+        2000
+      ],
+      "render_seconds": 0.4361920999999711,
+      "semantic_validity": {
+        "clipped_shapes": 0,
+        "group_counts": {
+          "0": 500,
+          "1": 500,
+          "2": 500,
+          "3": 500
+        },
+        "label_counts": {
+          "0": 1000,
+          "1": 1000
+        },
+        "max_foreground_pixels": 708,
+        "metadata_sha256": "8e3384ecd6263f8ad607727db6fdcd208518405f1436cce7daaaa63248667ed5",
+        "min_foreground_pixels": 153,
+        "n": 2000,
+        "threshold_mismatch_pixels": 0,
+        "unique_foreground_ids": 2000
+      },
+      "storage": "generated deterministically in memory; no raw dataset file"
+    },
+    "matched": {
+      "condition": "matched",
+      "description": "Matched foreground with both background orientations",
+      "foreground_ids_sha256": "d103b4767f453d36183fd7271445669a16b9d553610716568c77ccdcf8816397",
+      "groups_sha256": "ad79de1f38c9bd633bd8ee23117416f0688231f933fbd893d09a5c064d611adf",
+      "images_dtype": "float32",
+      "images_sha256": "5b3b640c1ec6f2e69d718da2d23b13fc800f391828a8ce8baff00f04c1479218",
+      "images_shape": [
+        2000,
+        64,
+        64
+      ],
+      "labels_sha256": "57761914ca1fc19959830dd2c47a2d7d12f2e0058d98b8202f52b0f176a12539",
+      "labels_shape": [
+        2000
+      ],
+      "render_seconds": 0.5103604999994786,
+      "semantic_validity": {
+        "clipped_shapes": 0,
+        "foreground_pairs": 1000,
+        "group_counts": {
+          "0": 500,
+          "1": 500,
+          "2": 500,
+          "3": 500
+        },
+        "label_counts": {
+          "0": 1000,
+          "1": 1000
+        },
+        "max_foreground_pixels": 710,
+        "metadata_sha256": "a8b7b0b63cb90ee0a95d0212b70a26651499e49d7b6152f74e9afd1364109fa6",
+        "min_foreground_pixels": 153,
+        "n": 2000,
+        "threshold_mismatch_pixels": 0,
+        "unique_foreground_ids": 1000
+      },
+      "storage": "generated deterministically in memory; no raw dataset file"
+    },
+    "novel": {
+      "condition": "novel",
+      "description": "held-out diagonal stripe styles and balanced shape/style groups; 2,000 samples total",
+      "foreground_ids_sha256": "55f385cf2332d9056aaed6f496e7bebd2df52c6a9547ce2144b309432d4b0290",
+      "groups_sha256": "31ba2330877596df3255ce5e51c604a4eac7bc996b1345245c231cccda303e9d",
+      "images_dtype": "float32",
+      "images_sha256": "46a685958f6fff0a0145efb3ebd63ac04a7b7baf1820d81d5044a2a8414969cd",
+      "images_shape": [
+        2000,
+        64,
+        64
+      ],
+      "labels_sha256": "fe51e880d3246b1b25d01a502c823477bb37c78c05e4ec3ca7b933f9ba05f026",
+      "labels_shape": [
+        2000
+      ],
+      "render_seconds": 0.44498829999974987,
+      "semantic_validity": {
+        "clipped_shapes": 0,
+        "group_counts": {
+          "0": 500,
+          "1": 500,
+          "2": 500,
+          "3": 500
+        },
+        "label_counts": {
+          "0": 1000,
+          "1": 1000
+        },
+        "max_foreground_pixels": 709,
+        "metadata_sha256": "633742691715b8645004dfe1dde9902d141077bed08064bf7f71f96eed294a3c",
+        "min_foreground_pixels": 155,
+        "n": 2000,
+        "threshold_mismatch_pixels": 0,
+        "unique_foreground_ids": 2000
+      },
+      "storage": "generated deterministically in memory; no raw dataset file"
+    },
+    "preserving": {
+      "condition": "preserving",
+      "description": "held-out original 95/5 association; 2,000 samples total",
+      "foreground_ids_sha256": "55f385cf2332d9056aaed6f496e7bebd2df52c6a9547ce2144b309432d4b0290",
+      "groups_sha256": "d071902566d06a3c0a2957941dd4a14e50ee60accf32fe3033f779a651402bbf",
+      "images_dtype": "float32",
+      "images_sha256": "758c7dd3ba2dfb8035fa1cfa724652f7eac2be7a47a4c67df1afb0acd84d3458",
+      "images_shape": [
+        2000,
+        64,
+        64
+      ],
+      "labels_sha256": "727d5b50ea4b4ac16f44a59bfccb9279b70da593468391b724ec83ef954f4c19",
+      "labels_shape": [
+        2000
+      ],
+      "render_seconds": 0.43393120000018826,
+      "semantic_validity": {
+        "clipped_shapes": 0,
+        "group_counts": {
+          "0": 950,
+          "1": 50,
+          "2": 50,
+          "3": 950
+        },
+        "label_counts": {
+          "0": 1000,
+          "1": 1000
+        },
+        "max_foreground_pixels": 708,
+        "metadata_sha256": "98af7c12fe494bddf99329a6aa90e60ae7cc33cfbdaec51ca78907de2dd3176d",
+        "min_foreground_pixels": 154,
+        "n": 2000,
+        "threshold_mismatch_pixels": 0,
+        "unique_foreground_ids": 2000
+      },
+      "storage": "generated deterministically in memory; no raw dataset file"
+    },
+    "repair": {
+      "condition": "balanced",
+      "description": "balanced fresh repair data; 600 samples total",
+      "foreground_ids_sha256": "c6f1a209e5af3dc3be5de07aa2e684c160f501ac00abb1f5d679e842afc16685",
+      "groups_sha256": "4c66630122d0b0ebe7a02758dae8d0908ac29d60f060f14902074bbe7b3d75eb",
+      "images_dtype": "float32",
+      "images_sha256": "7310df5e7c5ed2d34674cf098795c2de0d0b128e420024780e3d3dfd0dc7b0df",
+      "images_shape": [
+        600,
+        64,
+        64
+      ],
+      "labels_sha256": "acf6d1de33c15667ada977840b77a55dda49ad5aeb1c2b6036199fd4602b741d",
+      "labels_shape": [
+        600
+      ],
+      "render_seconds": 0.12993740000001708,
+      "semantic_validity": {
+        "clipped_shapes": 0,
+        "group_counts": {
+          "0": 150,
+          "1": 150,
+          "2": 150,
+          "3": 150
+        },
+        "label_counts": {
+          "0": 300,
+          "1": 300
+        },
+        "max_foreground_pixels": 708,
+        "metadata_sha256": "3991e16c5e2e41a0d9100f97910dcfffde287d9831adb0582ddf6d05c391ca06",
+        "min_foreground_pixels": 154,
+        "n": 600,
+        "threshold_mismatch_pixels": 0,
+        "unique_foreground_ids": 600
+      },
+      "storage": "generated deterministically in memory; no raw dataset file"
+    },
+    "reversed": {
+      "condition": "reversed",
+      "description": "held-out reversed 5/95 association; 2,000 samples total",
+      "foreground_ids_sha256": "55f385cf2332d9056aaed6f496e7bebd2df52c6a9547ce2144b309432d4b0290",
+      "groups_sha256": "bf1abc04ded358fb21f60c90133e705b1ddf8856af960eae880a80f7b11cec26",
+      "images_dtype": "float32",
+      "images_sha256": "3da15ade6fc4e4ac7c79472b0c42da301f9d113d7f8bb6ae85eb67ac27063d86",
+      "images_shape": [
+        2000,
+        64,
+        64
+      ],
+      "labels_sha256": "65cb90f8258ccfb52c3cd8a6de6d8e471f99792483ea43ff4ac175ebed22fdbf",
+      "labels_shape": [
+        2000
+      ],
+      "render_seconds": 0.43156790000011824,
+      "semantic_validity": {
+        "clipped_shapes": 0,
+        "group_counts": {
+          "0": 50,
+          "1": 950,
+          "2": 950,
+          "3": 50
+        },
+        "label_counts": {
+          "0": 1000,
+          "1": 1000
+        },
+        "max_foreground_pixels": 708,
+        "metadata_sha256": "1943d49d688a66f4940b1ed2f20f9e7b18493ce9d47a1b6087206bbed2f6587a",
+        "min_foreground_pixels": 156,
+        "n": 2000,
+        "threshold_mismatch_pixels": 0,
+        "unique_foreground_ids": 2000
+      },
+      "storage": "generated deterministically in memory; no raw dataset file"
+    },
+    "train": {
+      "condition": "preserving",
+      "description": "95/5 stripe association; 2,400 samples total",
+      "foreground_ids_sha256": "5a2e465108ce9d179f9439bbd1baea21c9128a297d922f3a34f828fe80062151",
+      "groups_sha256": "f71e3bf3cb21d9027f59bd022679203219b9f6df50e12a24ad4a2960b0f3c670",
+      "images_dtype": "float32",
+      "images_sha256": "5bdd44b2fcb14d9b64a09841732528ebab56e641c135c54981e53c1aaffbb588",
+      "images_shape": [
+        2400,
+        64,
+        64
+      ],
+      "labels_sha256": "642870241acc955a8df16a1b6541d475002eac9b69ed9931ae5a73f666dc5496",
+      "labels_shape": [
+        2400
+      ],
+      "render_seconds": 0.5313807000002271,
+      "semantic_validity": {
+        "clipped_shapes": 0,
+        "group_counts": {
+          "0": 1140,
+          "1": 60,
+          "2": 60,
+          "3": 1140
+        },
+        "label_counts": {
+          "0": 1200,
+          "1": 1200
+        },
+        "max_foreground_pixels": 709,
+        "metadata_sha256": "bfcf20d9ace0502d8e0b02056509821284f19eeae35ed34a0f6f93a8a3251a33",
+        "min_foreground_pixels": 150,
+        "n": 2400,
+        "threshold_mismatch_pixels": 0,
+        "unique_foreground_ids": 2400
+      },
+      "storage": "generated deterministically in memory; no raw dataset file"
+    },
+    "tuning": {
+      "condition": "balanced",
+      "description": "balanced held-out tuning data; 400 samples total",
+      "foreground_ids_sha256": "4d1a187c7ef4e27616b805e78acaf13ef5d14885ae2e3cb572dd1969e7cd6c2d",
+      "groups_sha256": "1679bb293b3d337a15995cc2f034d2ef2ef1590521b751495a3d4da94350bccf",
+      "images_dtype": "float32",
+      "images_sha256": "f3388e8f43e7be40e7623ce2da856d67370f43592b0bdc2b8c1836ead8e1b7be",
+      "images_shape": [
+        400,
+        64,
+        64
+      ],
+      "labels_sha256": "7f8c883be627fa1093240b69f3340303215ac06c4b044c76afa0af8cc3d779d1",
+      "labels_shape": [
+        400
+      ],
+      "render_seconds": 0.08649940000032075,
+      "semantic_validity": {
+        "clipped_shapes": 0,
+        "group_counts": {
+          "0": 100,
+          "1": 100,
+          "2": 100,
+          "3": 100
+        },
+        "label_counts": {
+          "0": 200,
+          "1": 200
+        },
+        "max_foreground_pixels": 706,
+        "metadata_sha256": "ed7f345ee790be2ba847bb5b15ddb25f94758c08b3847c2c51f33566056b20dc",
+        "min_foreground_pixels": 152,
+        "n": 400,
+        "threshold_mismatch_pixels": 0,
+        "unique_foreground_ids": 400
+      },
+      "storage": "generated deterministically in memory; no raw dataset file"
+    }
+  }
+}

@@ -1,0 +1,286 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.025",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.025",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "e72f299664f28ef2f04133f3c1c7040cdfa8e2badac1ff10c847a9f29d5e809a"
+    },
+    "text": "Ἐγώ εἰμι τὸ ἄλφα καὶ τὸ ὦ, λέγει κύριος ὁ θεός ... ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος, καὶ ὁ ζῶν, καὶ ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν αἰώνων καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου",
+    "status": "extant",
+    "editionRef": "PHIL.CG.025 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.025",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "d71d23627489cb98de4dc34d5d6b5daff970b4f69927bb993d89089a5718dde0"
+    },
+    "text": "Sinaiticus (א, 01), Alexandrinus (A, 02), Codex Ephraemi Rescriptus (C, 04, which IS extant across Rev 1:2-3:19), and uncial 046 solidly attest both v. 8 and vv. 17-18. Additionally, P98 (P.IFAO inv. 237b, late 2nd/early 3rd c.) preserves fragmentary lines of Rev 1:13-20, confirming early circulation of the opening Rev 1 vision even where parts of v. 17 sit in lacunae. In v. 8, NA28 retains λέγει κύριος ὁ θεός (א, A, C, 046) without the secondary assimilation ἀρχὴ καὶ τέλος from Rev 21:6; in v. 18, NA28 omits closing ἀμήν (א, A, C) and places θανάτου before ᾅδου (א, A, C, 1611).",
+    "status": "extant",
+    "editionRef": "PHIL.CG.025 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "REV 1:8",
+     "startToken": "66001008001",
+     "endToken": "66001008001",
+     "sourceHash": "94bdb8407ee2e9f66219f1033fe89ea4bbcf214056c32d2c6401a9d6d0dc4f6c"
+    },
+    "text": "ἐγώ",
+    "status": "extant",
+    "editionRef": "SRC.NT.REV.1.8-18, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.025",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "03e878cece696a4c3baa3d93f961cea7afdc899c9b384cb96ff4016758b4c592"
+    },
+    "text": "Ἐγώ εἰμι τὸ ἄλφα καὶ τὸ ὦ, λέγει κύριος ὁ θεός ... ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος, καὶ ὁ ζῶν, καὶ ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν αἰώνων καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου\nLinguistically Admissible\nRisen Christ claims YHWH's Isaianic First-and-Last title and sovereign keys over Death and Hades\nDirectly grounded in parallel ἐγώ εἰμι declarations in vv. 8 and 17, direct transfer of Isaiah 44:6 / 48:12's ὁ πρῶτος καὶ ὁ ἔσχατος alongside Daniel 7:9 imagery, and sovereign possession of τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου (v. 18).",
+    "status": "extant",
+    "editionRef": "PHIL.CG.025 verdict 1, R.ER.REV1.SHARED_FIRST_AND_LAST, SRC.NT.REV.1.8-18"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "Ἐγώ εἰμι τὸ ἄλφα καὶ τὸ ὦ, λέγει κύριος ὁ θεός ... ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος, καὶ ὁ ζῶν, καὶ ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν αἰώνων καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου",
+      "senseId": "R.ER.REV1.SHARED_FIRST_AND_LAST"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in parallel ἐγώ εἰμι declarations in vv. 8 and 17, direct transfer of Isaiah 44:6 / 48:12's ὁ πρῶτος καὶ ὁ ἔσχατος alongside Daniel 7:9 imagery, and sovereign possession of τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου (v. 18).",
+    "citation": "PHIL.CG.025 verdict 1, R.ER.REV1.SHARED_FIRST_AND_LAST, SRC.NT.REV.1.8-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἐγώ εἰμι τὸ ἄλφα καὶ τὸ ὦ, λέγει κύριος ὁ θεός ... ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος, καὶ ὁ ζῶν, καὶ ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν αἰώνων καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Sinaiticus (א, 01), Alexandrinus (A, 02), Codex Ephraemi Rescriptus (C, 04, which IS extant across Rev 1:2-3:19), and uncial 046 solidly attest both v. 8 and vv. 17-18. Additionally, P98 (P.IFAO inv. 237b, late 2nd/early 3rd c.) preserves fragmentary lines of Rev 1:13-20, confirming early circulation of the opening Rev 1 vision even where parts of v. 17 sit in lacunae. In v. 8, NA28 retains λέγει κύριος ὁ θεός (א, A, C, 046) without the secondary assimilation ἀρχὴ καὶ τέλος from Rev 21:6; in v. 18, NA28 omits closing ἀμήν (א, A, C) and places θανάτου before ᾅδου (א, A, C, 1611)."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "ἐγώ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Risen Christ claims YHWH's Isaianic First-and-Last title and sovereign keys over Death and Hades",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "Ἐγώ εἰμι τὸ ἄλφα καὶ τὸ ὦ, λέγει κύριος ὁ θεός ... ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος, καὶ ὁ ζῶν, καὶ ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν αἰώνων καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου\nLinguistically Admissible\nRisen Christ claims YHWH's Isaianic First-and-Last title and sovereign keys over Death and Hades\nDirectly grounded in parallel ἐγώ εἰμι declarations in vv. 8 and 17, direct transfer of Isaiah 44:6 / 48:12's ὁ πρῶτος καὶ ὁ ἔσχατος alongside Daniel 7:9 imagery, and sovereign possession of τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου (v. 18)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Risen Christ claims YHWH's Isaianic First-and-Last title and sovereign keys over Death and Hades",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "Ἐγώ εἰμι τὸ ἄλφα καὶ τὸ ὦ, λέγει κύριος ὁ θεός ... ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος, καὶ ὁ ζῶν, καὶ ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν αἰώνων καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου\nLinguistically Admissible\nRisen Christ claims YHWH's Isaianic First-and-Last title and sovereign keys over Death and Hades\nDirectly grounded in parallel ἐγώ εἰμι declarations in vv. 8 and 17, direct transfer of Isaiah 44:6 / 48:12's ὁ πρῶτος καὶ ὁ ἔσχατος alongside Daniel 7:9 imagery, and sovereign possession of τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου (v. 18)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "Ἐγώ εἰμι τὸ ἄλφα καὶ τὸ ὦ, λέγει κύριος ὁ θεός ... ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος, καὶ ὁ ζῶν, καὶ ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν αἰώνων καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.025",
+    "hingeOrDomain": "Hinge 3, transfer of YHWH's Isaianic First-and-Last title and sovereign keys",
+    "title": "Alpha and Omega, First and Last, and keys of Death and Hades in Revelation 1:8-18",
+    "sourceIds": [
+     "SRC.NT.REV.1.8-18"
+    ],
+    "language": "Greek",
+    "originalPhrase": "Ἐγώ εἰμι τὸ ἄλφα καὶ τὸ ὦ, λέγει κύριος ὁ θεός ... ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος, καὶ ὁ ζῶν, καὶ ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν αἰώνων καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου",
+    "transliteration": "Egō eimi to alpha kai to ō, legei kyrios ho theos ... egō eimi ho prōtos kai ho eschatos, kai ho zōn, kai egenomēn nekros kai idou zōn eimi eis tous aiōnas tōn aiōnōn kai echō tas kleis tou thanatou kai tou hadou",
+    "morphologicalAndSyntacticAnalysis": "Revelation 1 pairs two emphatic ἐγώ εἰμι self-declarations across its opening vision. In v. 8, κύριος ὁ θεός ... ὁ παντοκράτωρ declares Ἐγώ εἰμι τὸ ἄλφα καὶ τὸ ὦ. In vv. 17-18, the 'one like a son of man' (v. 13, blending Daniel 7:13 with the Ancient of Days' white hair from Daniel 7:9 in v. 14) speaks the exact monotheistic Isaianic self-designation of YHWH: ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος, καὶ ὁ ζῶν ('I am the First and the Last, and the Living One', rendering Hebrew אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן of Isa 44:6 and 48:12, later combined explicitly with τὸ ἄλφα καὶ τὸ ὦ for the coming Christ in Rev 22:13). Immediately after the divine title ὁ ζῶν, the aorist middle indicative καὶ ἐγενόμην νεκρός ('and I became dead') joins historical human death to eternal divine life (ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν αἰώνων) and sole jurisdiction over Death and Hades (ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου; compare Deut 32:39; 1 Sam 2:6; Wis 16:13).",
+    "secondTempleAndManuscriptEvidence": "Sinaiticus (א, 01), Alexandrinus (A, 02), Codex Ephraemi Rescriptus (C, 04, which IS extant across Rev 1:2-3:19), and uncial 046 solidly attest both v. 8 and vv. 17-18. Additionally, P98 (P.IFAO inv. 237b, late 2nd/early 3rd c.) preserves fragmentary lines of Rev 1:13-20, confirming early circulation of the opening Rev 1 vision even where parts of v. 17 sit in lacunae. In v. 8, NA28 retains λέγει κύριος ὁ θεός (א, A, C, 046) without the secondary assimilation ἀρχὴ καὶ τέλος from Rev 21:6; in v. 18, NA28 omits closing ἀμήν (א, A, C) and places θανάτου before ᾅδου (א, A, C, 1611).",
+    "readingVerdicts": [
+     {
+      "readingId": "R.ER.REV1.SHARED_FIRST_AND_LAST",
+      "readingLabel": "Risen Christ claims YHWH's Isaianic First-and-Last title and sovereign keys over Death and Hades",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in parallel ἐγώ εἰμι declarations in vv. 8 and 17, direct transfer of Isaiah 44:6 / 48:12's ὁ πρῶτος καὶ ὁ ἔσχατος alongside Daniel 7:9 imagery, and sovereign possession of τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου (v. 18)."
+     }
+    ],
+    "frictionResolutionSummary": "Revelation 1:8-18 explicitly transfers Isaiah's exclusive First-and-Last title and power over Death to the slain-and-living Christ, directly grounding the shared-title reading at Stage 1 while retaining real historical death (ἐγενόμην νεκρός) within the same utterance.",
+    "formalWitnessTheorem": "DDF.Hinges.CreatorVsCommissionedAgentHinge.exact_discriminating_evidence",
+    "witnessModuleName": "DDF.Hinges.CreatorVsCommissionedAgentHinge",
+    "witnessTypeSignature": "∀ {ι : Type u_1} (I : DDF.Hinges.CreatorVsCommissionedAgentHinge.Inquiry ι) (K : DDF.Hinges.CreatorVsCommissionedAgentHinge.CodeLengths) (D : DDF.Hinges.CreatorVsCommissionedAgentHinge.Dossier ι), DDF.Hinges.CreatorVsCommissionedAgentHinge.SharedEvidence I → Iff (Real.instLT.lt (One.toOfNat1.ofNat 1) (DDF.Hinges.CreatorVsCommissionedAgentHinge.creatorOdds I K D)) (Real.instLT.lt (instHPow.hPow (instOfNatAtLeastTwo.ofNat 2) K.extraBits) (DDF.Hinges.CreatorVsCommissionedAgentHinge.prerogativeBF I D))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.REV.1.8-18",
+     "kind": "Scripture",
+     "title": "Revelation 1:8-18: Alpha and Omega, Son of Man, and the Keys of Death and Hades",
+     "sourceDigest": "ef064f0963012e73acc0ce168b5a15f932ccdf7597efb4b479e7348a539c2d82",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Codex Alexandrinus (02) / Codex Sinaiticus (01) / Codex Ephraemi (04)",
+       "variantNote": "In v. 8, NA28 retains ὁ θεός (01, 02, 04) and omits ἀρχὴ καὶ τέλος (later assimilation to Rev 21:6); in v. 18, NA28 omits ἀμήν after αἰώνων and places θανάτου before ᾅδου (01, 02, 04, 1611).",
+       "stability": "High stability in earliest Revelation uncials"
+      }
+     ],
+     "blocks": "grc/27-revelation.tlr|REV 1:8-18",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.ER.REV1.SHARED_FIRST_AND_LAST",
+     "sourceId": "SRC.NT.REV.1.8-18",
+     "label": "Risen Christ bears Isaiah's uniquely divine First-and-Last title and sovereign keys over Death",
+     "originalBasis": "Parallel self-declarations τὸ ἄλφα καὶ τὸ ὦ (v. 8, Almighty) and ὁ πρῶτος καὶ ὁ ἔσχατος (v. 17, slain and living Christ holding τὰς κλεῖς)",
+     "formalParameterTag": "christology.prerogatives.shared_alpha_first_last",
+     "isContested": false
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "af0081c393779a46e5a9462ff5b3965ad0df18b2dd9ab8109e53af47893ba487"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Risen Christ claims YHWH's Isaianic First-and-Last title and sovereign keys over Death and Hades",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "af0081c393779a46e5a9462ff5b3965ad0df18b2dd9ab8109e53af47893ba487"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "af0081c393779a46e5a9462ff5b3965ad0df18b2dd9ab8109e53af47893ba487"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "af0081c393779a46e5a9462ff5b3965ad0df18b2dd9ab8109e53af47893ba487"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "af0081c393779a46e5a9462ff5b3965ad0df18b2dd9ab8109e53af47893ba487"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "af0081c393779a46e5a9462ff5b3965ad0df18b2dd9ab8109e53af47893ba487"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "af0081c393779a46e5a9462ff5b3965ad0df18b2dd9ab8109e53af47893ba487"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "af0081c393779a46e5a9462ff5b3965ad0df18b2dd9ab8109e53af47893ba487"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "af0081c393779a46e5a9462ff5b3965ad0df18b2dd9ab8109e53af47893ba487"
+  }
+ ]
+}

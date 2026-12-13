@@ -1,0 +1,833 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.004",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.004",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "3795a43aae6323f0e609daa81f60cfec001cee9a607368e9f6010a16200f50dc"
+    },
+    "text": "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא",
+    "status": "extant",
+    "editionRef": "PHIL.SC.004 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.004",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "f70afbeae56423f5aa8aef7f687fa9c0e2ac9271682d14187bcdb6041b076149"
+    },
+    "text": "The Great Isaiah Scroll 1QIsaᵃ (col. XLIV, line 23) explicitly preserves מעמל נפשו יראה אור וישבע (‘out of the anguish of his soul he shall see light and be satisfied’), corroborated by 1QIsaᵇ (1Q8), 4QIsaᵈ (4Q58), and LXX Isaiah 53:11 (δεῖξαι αὐτῷ φῶς, ‘to show him light’). Across the core burden-bearing clauses (אשם, יסבול, נשא), 1QIsaᵃ and 1QIsaᵇ show high consonantal stability with MT alongside fuller Qumran plene orthography. Earlier in the book Isa 41:8, 44:1, and 49:3 explicitly call Israel ‘my servant’ (עַבְדִּי), anchoring the corporate-Israel or faithful-remnant reading (also attested in Origen, Contra Celsum 1.55). Conversely, Targum Jonathan on Isa 52:13 explicitly names the servant ‘my servant the Messiah’ (עַבְדִּי מְשִׁיחָא) while reassigning the suffering lines of Isaiah 53 away from him, whereas Mark 10:45, Acts 8:32-35, and 1 Pet 2:22-25 apply both the representative suffering and post-suffering vindication directly to Jesus.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.004 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ISA 53:3",
+     "startToken": "230530030011",
+     "endToken": "230530030011",
+     "sourceHash": "d8959a2885f32dd7b105bc34d7d0d0c23d4834ea8ff496bb6c5b0c4404747af7"
+    },
+    "text": "בָּזָה",
+    "status": "extant",
+    "editionRef": "SRC.OT.ISA.53.3-12, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.DSS.1QISAA",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "1db0288f291f43fccbfa9a39439700215809f6d919499071c1e7e718d0d6ac73"
+    },
+    "text": "Great Isaiah Scroll (1QIsa-a, Qumran Cave 1, Isaiah 40:3 and 53:11)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.DSS.1QISAA registered title"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "LEV 16:1",
+     "startToken": "030160010011",
+     "endToken": "030160010011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.LEV.16.1-34, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B1",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "LEV 17:11",
+     "startToken": "030170110011",
+     "endToken": "030170110011",
+     "sourceHash": "142e1d483ccd567b40b6a23bb50059e228847f64266c575303cb728c0fb582e0"
+    },
+    "text": "כִּי",
+    "status": "extant",
+    "editionRef": "SRC.OT.TH.LEV.16.1-34, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MRK 10:45",
+     "startToken": "41010045002",
+     "endToken": "41010045002",
+     "sourceHash": "c51475aa7fc253ea0eb059083fbad7321e9460839455f5059957920fe79ceafa"
+    },
+    "text": "γάρ",
+    "status": "extant",
+    "editionRef": "SRC.NT.MARK.10.45, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.004",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "3dabee616ef59929091a7c8ccdadb91aa9cfdb045fffa6cde2e0530e798f0343"
+    },
+    "text": "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Ruled Out\nIsaiah 53:10-12 terminates in permanent defeat with no vindication or post-suffering life for the servant\nBoth MT and 1QIsaᵃ explicitly declare that after his life is made an ʾāšām the servant will see offspring and prolong days (v. 10), see [light] and be satisfied (v. 11), and share a portion with the many (v. 12).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.004 verdict 1, R.PHIL.SC004.R1, SRC.OT.ISA.53.3-12"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.004",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "19bc6d2e190e8b9a7717da92121b18b99f388659ee56f3fb5a2adc7a3f005eeb"
+    },
+    "text": "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Ruled Out\nHebrew ʾāšām (v. 10) and emphatic הוּא with sābal/nāśāʾ (vv. 11-12) express only private sympathy without representative burden-bearing\nאָשָׁם is the technical priestly reparation offering, and the repeated pronoun contrast between our offenses and emphatic הוּא carrying the iniquities of the many encodes genuine representative burden-bearing.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.004 verdict 2, R.PHIL.SC004.R2, SRC.OT.ISA.53.3-12"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.004",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "a14873a477e5330afe4d57d4962a63514ae1c16f9a5dc71c262d3e96cce6e236"
+    },
+    "text": "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Admissible\nThe speakers reappraise the despised servant and link their peace and healing to his representative suffering\nDirectly sustained by the first-person plural confession contrasting our wounds and transgressions with the servant's representative endurance across vv. 4-6 and the divine verdict of vv. 11-12.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.004 verdict 3, R.OT.ISA.53.3-12.BURDEN_BEARING, SRC.OT.ISA.53.3-12"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.004",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "3d6a3ad0b564cb504664124f10c609fbf70abbc9d3adf7eecc71ffa43ec98620"
+    },
+    "text": "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Admissible\nPersonified Israel or a faithful remnant within Israel stands behind the singular servant portrait\nSupported by Isa 41:8, 44:1, and 49:3 calling Israel ‘my servant’ and the potentially plural suffix לָמוֹ in v. 8, though challenged by the servant's innocence in v. 9 and his distinction from ‘my people’ (עַמִּי) in v. 8.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.004 verdict 4, R.OT.ISA.53.3-12.CORPORATE_SERVANT, SRC.OT.ISA.53.3-12"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.004",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "75ffac14ea6003800b859808c6c2da54634685096e7eac84bd71b10395f9ddac"
+    },
+    "text": "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Admissible\nAn individual messianic servant suffers representatively for the many and is vindicated\nSustained by the singular personal career (rejection, trial, burial, intercession, post-anguish light), the distinction from עַמִּי in v. 8, and early messianic reception; identifying this figure specifically with Jesus requires historical and canonical identification beyond the oracle.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.004 verdict 5, R.OT.ISA.53.3-12.MESSIANIC_SERVANT, SRC.OT.ISA.53.3-12"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Both MT and 1QIsaᵃ explicitly declare that after his life is made an ʾāšām the servant will see offspring and prolong days (v. 10), see [light] and be satisfied (v. 11), and share a portion with the many (v. 12).",
+    "citation": "PHIL.SC.004 verdict 1, R.PHIL.SC004.R1, SRC.OT.ISA.53.3-12",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. אָשָׁם is the technical priestly reparation offering, and the repeated pronoun contrast between our offenses and emphatic הוּא carrying the iniquities of the many encodes genuine representative burden-bearing.",
+    "citation": "PHIL.SC.004 verdict 2, R.PHIL.SC004.R2, SRC.OT.ISA.53.3-12",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא",
+      "senseId": "R.OT.ISA.53.3-12.BURDEN_BEARING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by the first-person plural confession contrasting our wounds and transgressions with the servant's representative endurance across vv. 4-6 and the divine verdict of vv. 11-12.",
+    "citation": "PHIL.SC.004 verdict 3, R.OT.ISA.53.3-12.BURDEN_BEARING, SRC.OT.ISA.53.3-12",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא",
+      "senseId": "R.OT.ISA.53.3-12.CORPORATE_SERVANT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Supported by Isa 41:8, 44:1, and 49:3 calling Israel ‘my servant’ and the potentially plural suffix לָמוֹ in v. 8, though challenged by the servant's innocence in v. 9 and his distinction from ‘my people’ (עַמִּי) in v. 8.",
+    "citation": "PHIL.SC.004 verdict 4, R.OT.ISA.53.3-12.CORPORATE_SERVANT, SRC.OT.ISA.53.3-12",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא",
+      "senseId": "R.OT.ISA.53.3-12.MESSIANIC_SERVANT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Sustained by the singular personal career (rejection, trial, burial, intercession, post-anguish light), the distinction from עַמִּי in v. 8, and early messianic reception; identifying this figure specifically with Jesus requires historical and canonical identification beyond the oracle.",
+    "citation": "PHIL.SC.004 verdict 5, R.OT.ISA.53.3-12.MESSIANIC_SERVANT, SRC.OT.ISA.53.3-12",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "The Great Isaiah Scroll 1QIsaᵃ (col. XLIV, line 23) explicitly preserves מעמל נפשו יראה אור וישבע (‘out of the anguish of his soul he shall see light and be satisfied’), corroborated by 1QIsaᵇ (1Q8), 4QIsaᵈ (4Q58), and LXX Isaiah 53:11 (δεῖξαι αὐτῷ φῶς, ‘to show him light’). Across the core burden-bearing clauses (אשם, יסבול, נשא), 1QIsaᵃ and 1QIsaᵇ show high consonantal stability with MT alongside fuller Qumran plene orthography. Earlier in the book Isa 41:8, 44:1, and 49:3 explicitly call Israel ‘my servant’ (עַבְדִּי), anchoring the corporate-Israel or faithful-remnant reading (also attested in Origen, Contra Celsum 1.55). Conversely, Targum Jonathan on Isa 52:13 explicitly names the servant ‘my servant the Messiah’ (עַבְדִּי מְשִׁיחָא) while reassigning the suffering lines of Isaiah 53 away from him, whereas Mark 10:45, Acts 8:32-35, and 1 Pet 2:22-25 apply both the representative suffering and post-suffering vindication directly to Jesus."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "בָּזָה"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Great Isaiah Scroll (1QIsa-a, Qumran Cave 1, Isaiah 40:3 and 53:11)"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S2B1",
+      "status": "extant",
+      "contains": [
+       "כִּי"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "γάρ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Isaiah 53:10-12 terminates in permanent defeat with no vindication or post-suffering life for the servant",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Ruled Out\nIsaiah 53:10-12 terminates in permanent defeat with no vindication or post-suffering life for the servant\nBoth MT and 1QIsaᵃ explicitly declare that after his life is made an ʾāšām the servant will see offspring and prolong days (v. 10), see [light] and be satisfied (v. 11), and share a portion with the many (v. 12)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Isaiah 53:10-12 terminates in permanent defeat with no vindication or post-suffering life for the servant",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Ruled Out\nIsaiah 53:10-12 terminates in permanent defeat with no vindication or post-suffering life for the servant\nBoth MT and 1QIsaᵃ explicitly declare that after his life is made an ʾāšām the servant will see offspring and prolong days (v. 10), see [light] and be satisfied (v. 11), and share a portion with the many (v. 12)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. Hebrew ʾāšām (v. 10) and emphatic הוּא with sābal/nāśāʾ (vv. 11-12) express only private sympathy without representative burden-bearing",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Ruled Out\nHebrew ʾāšām (v. 10) and emphatic הוּא with sābal/nāśāʾ (vv. 11-12) express only private sympathy without representative burden-bearing\nאָשָׁם is the technical priestly reparation offering, and the repeated pronoun contrast between our offenses and emphatic הוּא carrying the iniquities of the many encodes genuine representative burden-bearing."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of Hebrew ʾāšām (v. 10) and emphatic הוּא with sābal/nāśāʾ (vv. 11-12) express only private sympathy without representative burden-bearing",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Ruled Out\nHebrew ʾāšām (v. 10) and emphatic הוּא with sābal/nāśāʾ (vv. 11-12) express only private sympathy without representative burden-bearing\nאָשָׁם is the technical priestly reparation offering, and the repeated pronoun contrast between our offenses and emphatic הוּא carrying the iniquities of the many encodes genuine representative burden-bearing."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. The speakers reappraise the despised servant and link their peace and healing to his representative suffering",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Admissible\nThe speakers reappraise the despised servant and link their peace and healing to his representative suffering\nDirectly sustained by the first-person plural confession contrasting our wounds and transgressions with the servant's representative endurance across vv. 4-6 and the divine verdict of vv. 11-12."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. The speakers reappraise the despised servant and link their peace and healing to his representative suffering",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Admissible\nThe speakers reappraise the despised servant and link their peace and healing to his representative suffering\nDirectly sustained by the first-person plural confession contrasting our wounds and transgressions with the servant's representative endurance across vv. 4-6 and the divine verdict of vv. 11-12."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Personified Israel or a faithful remnant within Israel stands behind the singular servant portrait",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Admissible\nPersonified Israel or a faithful remnant within Israel stands behind the singular servant portrait\nSupported by Isa 41:8, 44:1, and 49:3 calling Israel ‘my servant’ and the potentially plural suffix לָמוֹ in v. 8, though challenged by the servant's innocence in v. 9 and his distinction from ‘my people’ (עַמִּי) in v. 8."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Personified Israel or a faithful remnant within Israel stands behind the singular servant portrait",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Admissible\nPersonified Israel or a faithful remnant within Israel stands behind the singular servant portrait\nSupported by Isa 41:8, 44:1, and 49:3 calling Israel ‘my servant’ and the potentially plural suffix לָמוֹ in v. 8, though challenged by the servant's innocence in v. 9 and his distinction from ‘my people’ (עַמִּי) in v. 8."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. An individual messianic servant suffers representatively for the many and is vindicated",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Admissible\nAn individual messianic servant suffers representatively for the many and is vindicated\nSustained by the singular personal career (rejection, trial, burial, intercession, post-anguish light), the distinction from עַמִּי in v. 8, and early messianic reception; identifying this figure specifically with Jesus requires historical and canonical identification beyond the oracle."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. An individual messianic servant suffers representatively for the many and is vindicated",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא\nLinguistically Admissible\nAn individual messianic servant suffers representatively for the many and is vindicated\nSustained by the singular personal career (rejection, trial, burial, intercession, post-anguish light), the distinction from עַמִּי in v. 8, and early messianic reception; identifying this figure specifically with Jesus requires historical and canonical identification beyond the oracle."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.004",
+    "hingeOrDomain": "Representative burden-bearing, cultic reparation, and servant identity",
+    "title": "Isaiah 53:3-12: ʾāšām, burden-bearing verbs, servant identity, and 1QIsaᵃ ʾôr in v. 11",
+    "sourceIds": [
+     "SRC.OT.ISA.53.3-12",
+     "SRC.HIS.DSS.1QISAA",
+     "SRC.OT.TH.LEV.16.1-34",
+     "SRC.NT.MARK.10.45"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ … אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ … מֵעֲמַל נַפְשׁוֹ יִרְאֶה [אוֹר] יִשְׂבָּע … וַעֲוֺנֹתָם הוּא יִסְבֹּל … וְהוּא חֵטְא־רַבִּים נָשָׂא",
+    "transliteration": "waYHWH hipgîaʿ bô ʾēt ʿăwōn kullānû … ʾim-tāśîm ʾāšām napšô … mēʿămal napšô yirʾeh [ʾôr] yiśbāʿ … waʿăwōnōtām hûʾ yisbōl … wəhûʾ ḥēṭʾ-rabbîm nāśāʾ",
+    "morphologicalAndSyntacticAnalysis": "Four lexical anchors govern the fourth Servant Song (52:13-53:12). In v. 6 הִפְגִּיעַ (Hiphil perfect 3ms of פָּגַע, ‘cause to strike/light upon’) assigns YHWH as subject causing עֲוֺן כֻּלָּנוּ (‘the iniquity of all of us’) to fall upon the servant (בּוֹ), whereas in v. 12 the same Hiphil root (יַפְגִּיעַ with לְ) describes the servant interceding for transgressors. In v. 10 אָשָׁם (ʾāšām, masc. sg.) invokes the Levitical reparation/guilt offering (Lev 5-7); the verb תָּשִׂים admits either 2ms parsing (‘when you [YHWH] make his life an ʾāšām’) or 3fs parsing with feminine נַפְשׁוֹ as subject (‘when his soul/life makes itself an ʾāšām’). In vv. 4, 11, and 12 the paired verbs סָבַל (‘carry a heavy load’, יִסְבֹּל) and נָשָׂא (‘lift, bear, carry away’, נָשָׂא) place the independent pronoun הוּא (‘he’) in emphatic contrast with the offences of the רַבִּים (‘many’). In v. 8 the poetic suffix on לָמוֹ can read plural (‘to them’) or poetic singular (‘to him’, cf. Isa 44:15). In v. 11 MT reads יִרְאֶה יִשְׂבָּע without an expressed object for seeing, whereas Qumran and LXX supply אוֹר (‘light’).",
+    "secondTempleAndManuscriptEvidence": "The Great Isaiah Scroll 1QIsaᵃ (col. XLIV, line 23) explicitly preserves מעמל נפשו יראה אור וישבע (‘out of the anguish of his soul he shall see light and be satisfied’), corroborated by 1QIsaᵇ (1Q8), 4QIsaᵈ (4Q58), and LXX Isaiah 53:11 (δεῖξαι αὐτῷ φῶς, ‘to show him light’). Across the core burden-bearing clauses (אשם, יסבול, נשא), 1QIsaᵃ and 1QIsaᵇ show high consonantal stability with MT alongside fuller Qumran plene orthography. Earlier in the book Isa 41:8, 44:1, and 49:3 explicitly call Israel ‘my servant’ (עַבְדִּי), anchoring the corporate-Israel or faithful-remnant reading (also attested in Origen, Contra Celsum 1.55). Conversely, Targum Jonathan on Isa 52:13 explicitly names the servant ‘my servant the Messiah’ (עַבְדִּי מְשִׁיחָא) while reassigning the suffering lines of Isaiah 53 away from him, whereas Mark 10:45, Acts 8:32-35, and 1 Pet 2:22-25 apply both the representative suffering and post-suffering vindication directly to Jesus.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.SC004.R1",
+      "readingLabel": "Isaiah 53:10-12 terminates in permanent defeat with no vindication or post-suffering life for the servant",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Both MT and 1QIsaᵃ explicitly declare that after his life is made an ʾāšām the servant will see offspring and prolong days (v. 10), see [light] and be satisfied (v. 11), and share a portion with the many (v. 12)."
+     },
+     {
+      "readingId": "R.PHIL.SC004.R2",
+      "readingLabel": "Hebrew ʾāšām (v. 10) and emphatic הוּא with sābal/nāśāʾ (vv. 11-12) express only private sympathy without representative burden-bearing",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "אָשָׁם is the technical priestly reparation offering, and the repeated pronoun contrast between our offenses and emphatic הוּא carrying the iniquities of the many encodes genuine representative burden-bearing."
+     },
+     {
+      "readingId": "R.OT.ISA.53.3-12.BURDEN_BEARING",
+      "readingLabel": "The speakers reappraise the despised servant and link their peace and healing to his representative suffering",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by the first-person plural confession contrasting our wounds and transgressions with the servant's representative endurance across vv. 4-6 and the divine verdict of vv. 11-12."
+     },
+     {
+      "readingId": "R.OT.ISA.53.3-12.CORPORATE_SERVANT",
+      "readingLabel": "Personified Israel or a faithful remnant within Israel stands behind the singular servant portrait",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Supported by Isa 41:8, 44:1, and 49:3 calling Israel ‘my servant’ and the potentially plural suffix לָמוֹ in v. 8, though challenged by the servant's innocence in v. 9 and his distinction from ‘my people’ (עַמִּי) in v. 8."
+     },
+     {
+      "readingId": "R.OT.ISA.53.3-12.MESSIANIC_SERVANT",
+      "readingLabel": "An individual messianic servant suffers representatively for the many and is vindicated",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Sustained by the singular personal career (rejection, trial, burial, intercession, post-anguish light), the distinction from עַמִּי in v. 8, and early messianic reception; identifying this figure specifically with Jesus requires historical and canonical identification beyond the oracle."
+     }
+    ],
+    "frictionResolutionSummary": "Isaiah 53 joins cultic reparation (ʾāšām), burden-bearing (sābal, nāśāʾ), healing (נִרְפָּא־לָנוּ), intercession (יַפְגִּיעַ), and restored peace (שְׁלוֹמֵנוּ), resisting collapse into a single dimension. In the formal atonement taxonomy, all four wounds (bondage, alienation, guilt, and covenant fracture) are documented in one realizable incident state, and a complete repair in the specified plan language requires addressing all four coordinates.",
+    "formalWitnessTheorem": "DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.integrated_synthesis_minimal",
+    "witnessModuleName": "DDF.Theology.AtonementModelsComparativeTaxonomy",
+    "witnessTypeSignature": "And (∀ (w : DDF.Theology.AtonementModelsComparativeTaxonomy.Wound), DDF.Theology.AtonementModelsComparativeTaxonomy.Documents DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.injured w) (And (DDF.Theology.AtonementModelsComparativeTaxonomy.Complete (DDF.Theology.AtonementModelsComparativeTaxonomy.course DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.remedies DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.injured DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.synthesis)) (And (Eq DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.synthesis.length ((instOfNatNat 4).ofNat 4)) (And (∀ (plan : List DDF.Theology.AtonementModelsComparativeTaxonomy.Wound), DDF.Theology.AtonementModelsComparativeTaxonomy.Complete (DDF.Theology.AtonementModelsComparativeTaxonomy.course DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.remedies DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.injured plan) → instLENat.le DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.synthesis.length plan.length) (And (DDF.Theology.AtonementModelsComparativeTaxonomy.RealizableRecord DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.dossier DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.injured) (DDF.Theology.AtonementModelsComparativeTaxonomy.RealizableRecord DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.dossier (DDF.Theology.AtonementModelsComparativeTaxonomy.course DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.remedies DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.injured DDF.Theology.AtonementModelsComparativeTaxonomy.Incident.synthesis))))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.ISA.53.3-12",
+     "kind": "Scripture",
+     "title": "Isaiah 53:3-12 (The suffering servant and what he sees)",
+     "sourceDigest": "951e5e1710826fc98b4282aca4ba054b40c80f172d901714238da020070c1021",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Isaiah 53:11. The verb see is followed directly by be satisfied. Earlier clauses describe rejection, wounding and burial, and the closing lines describe bearing the wrongs of many.",
+       "stability": "The shorter MT wording leaves open what the servant sees."
+      },
+      {
+       "editionOrManuscript": "1QIsa^a, Isaiah 53:11 (DJD XXXII)",
+       "variantNote": "The Great Isaiah Scroll reads אור, light, after the verb see and joins the following verb with waw.",
+       "stability": "The scroll supplies an explicit object for the servant's seeing. The identity of the servant remains an interpretive question."
+      }
+     ],
+     "blocks": "hbo/23-Isa.tlr|ISA 53:3-12",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.DSS.1QISAA",
+     "kind": "Historical",
+     "title": "Great Isaiah Scroll (1QIsa-a, Qumran Cave 1, Isaiah 40:3 and 53:11)",
+     "sourceDigest": "df23dc8d3804ce3d6517c96f765899abaa83c1e7edae5404420f4c4d9e8980f8",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.OT.TH.LEV.16.1-34",
+     "kind": "Scripture",
+     "title": "Annual purgation and the gift of blood at the altar",
+     "sourceDigest": "0d241ab0fc6470090250fff482f2e6d4cbc62366ea92b400d0f89e8fd44eb905",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS base), WLC 4.20",
+       "variantNote": "Primary locus: Leviticus 17:11. The Hebrew excerpts follow Leviticus 16:30, Leviticus 17:11. Both clauses use Piel forms of kpr. The annual rite also names cleansing, sanctuary rites and the dispatch of the live goat.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      }
+     ],
+     "blocks": "hbo/03-Lev.tlr|LEV 16:1-34;hbo/03-Lev.tlr|LEV 17:11",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.MARK.10.45",
+     "kind": "Scripture",
+     "title": "Mark 10:45 (The Son of Man gives his life)",
+     "sourceDigest": "9f41ce092c8ce00b083dc4ce6305fbcd99d2ae71310ec68a6196b1e91c901876",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "The ransom phrase ends a saying that first describes the Son of Man's coming to serve. No recipient of a payment is named.",
+       "stability": "Both service and exchange language are present."
+      },
+      {
+       "editionOrManuscript": "Vaticanus (B)",
+       "variantNote": "The codex preserves the ransom noun followed by ἀντί and the genitive plural.",
+       "stability": "The construction for the many is attested."
+      }
+     ],
+     "blocks": "grc/02-mark.tlr|MRK 10:45",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.SC004.R1",
+     "sourceId": "SRC.OT.ISA.53.3-12",
+     "label": "Isaiah 53:10-12 terminates in permanent defeat with no vindication or post-suffering life for the servant",
+     "originalBasis": "Both MT and 1QIsaᵃ explicitly declare that after his life is made an ʾāšām the servant will see offspring and prolong days (v. 10), see [light] and be satisfied (v. 11), and share a portion with the many (v. 12).",
+     "formalParameterTag": "philology.ruled_out.sc004.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.SC004.R2",
+     "sourceId": "SRC.OT.ISA.53.3-12",
+     "label": "Hebrew ʾāšām (v. 10) and emphatic הוּא with sābal/nāśāʾ (vv. 11-12) express only private sympathy without representative burden-bearing",
+     "originalBasis": "אָשָׁם is the technical priestly reparation offering, and the repeated pronoun contrast between our offenses and emphatic הוּא carrying the iniquities of the many encodes genuine representative burden-bearing.",
+     "formalParameterTag": "philology.ruled_out.sc004.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OT.ISA.53.3-12.BURDEN_BEARING",
+     "sourceId": "SRC.OT.ISA.53.3-12",
+     "label": "The speakers connect their own welfare with the servant's suffering",
+     "originalBasis": "The shift between our offenses and his wounds in Isaiah 53:5 returns in Isaiah 53:11-12 as the servant bears the wrongs of many. The speakers reappraise someone whom they had despised.",
+     "formalParameterTag": "suffering.servant.representative_burden",
+     "isContested": false
+    },
+    {
+     "readingId": "R.OT.ISA.53.3-12.CORPORATE_SERVANT",
+     "sourceId": "SRC.OT.ISA.53.3-12",
+     "label": "A personified Israel or faithful remnant suffers before other peoples",
+     "originalBasis": "Isaiah 49:3 explicitly calls Israel servant. Reading the singular sufferer against that collective designation and the nations of Isaiah 52:15 lets a people or its faithful members stand behind the poetic individual.",
+     "formalParameterTag": "servant.identity.corporate_israel",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OT.ISA.53.3-12.MESSIANIC_SERVANT",
+     "sourceId": "SRC.OT.ISA.53.3-12",
+     "label": "An individual messianic servant bears the wrongs of others",
+     "originalBasis": "The speaker distinguishes the one called my servant from the many in Isaiah 53:11-12. An individual reading follows his rejection, burial and vindication as one career. Christian reception identifies that figure with Jesus in Acts 8:32-35.",
+     "formalParameterTag": "servant.identity.individual_messianic",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "339bbd453d119459f454a3c2c0f014cca61f19b9a48b040572bbe900ec042497"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Isaiah 53:10-12 terminates in permanent defeat with no vindication or post-suffering life for the servant",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "339bbd453d119459f454a3c2c0f014cca61f19b9a48b040572bbe900ec042497"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of Hebrew ʾāšām (v. 10) and emphatic הוּא with sābal/nāśāʾ (vv. 11-12) express only private sympathy without representative burden-bearing",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "339bbd453d119459f454a3c2c0f014cca61f19b9a48b040572bbe900ec042497"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. The speakers reappraise the despised servant and link their peace and healing to his representative suffering",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "339bbd453d119459f454a3c2c0f014cca61f19b9a48b040572bbe900ec042497"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Personified Israel or a faithful remnant within Israel stands behind the singular servant portrait",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "339bbd453d119459f454a3c2c0f014cca61f19b9a48b040572bbe900ec042497"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. An individual messianic servant suffers representatively for the many and is vindicated",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "339bbd453d119459f454a3c2c0f014cca61f19b9a48b040572bbe900ec042497"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "339bbd453d119459f454a3c2c0f014cca61f19b9a48b040572bbe900ec042497"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "339bbd453d119459f454a3c2c0f014cca61f19b9a48b040572bbe900ec042497"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "339bbd453d119459f454a3c2c0f014cca61f19b9a48b040572bbe900ec042497"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "339bbd453d119459f454a3c2c0f014cca61f19b9a48b040572bbe900ec042497"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "339bbd453d119459f454a3c2c0f014cca61f19b9a48b040572bbe900ec042497"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "339bbd453d119459f454a3c2c0f014cca61f19b9a48b040572bbe900ec042497"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "339bbd453d119459f454a3c2c0f014cca61f19b9a48b040572bbe900ec042497"
+  }
+ ]
+}

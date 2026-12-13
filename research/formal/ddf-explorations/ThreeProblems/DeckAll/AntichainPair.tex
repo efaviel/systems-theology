@@ -1,0 +1,445 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\title{Reconstructing two incomparable middle points}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+A middle point is a vertex with a strict predecessor and a strict successor.
+Write \(a(v),b(v)\) for the numbers of such predecessors and successors,
+respectively. A directed \(k\)-deck counts the isomorphism types of all
+induced \(k\)-vertex suborders. Double counting determines each smaller
+deck when the ambient size is known. If the order has size below \(k\),
+we use its full deck of that size.
+
+\begin{theorem}\label{thm:finite}
+Every order on at most fifteen points with precisely two incomparable
+middle points is determined up to directed isomorphism by its joint
+degree table and its directed nine-deck. At sizes fourteen and fifteen
+the active part of this class contains \(3\,782\,217\,095\) and
+\(83\,101\,414\,862\) directed isomorphism types, respectively.
+\end{theorem}
+A competitor can have arbitrary structure. The joint table fixes the
+number of middle points, while the absence of a four-chain forces
+the two middle points to be incomparable. Conversely, comparable
+middle points extend to a four-chain. The two-point bounded extension
+reduces to the interior deck and interior degree table by the usual
+cancellation of the two global bounds. In particular the theorem
+excludes this entire class for both nine-card minimality questions.
+Together with the height-two census, the one-middle theorem in
+\texttt{Nine.tex}, and the comparable pair in \texttt{ChainPair.tex},
+it forces at least three middle points in any admissible pair on
+fourteen or fifteen interior points.
+
+Remove all isolates, whose multiplicity is visible in the joint
+table. Adding a specified number of isolates has an inverse on the
+deck data, in increasing card size, by classifying cards according
+to how many added isolates they contain. Let \(L,U\) be the lower
+and upper extremal ranks of the active order, of sizes \(r,u\).
+Deleting the middle points \(z_1,z_2\) leaves an active bipartite
+order \(H\) on \(L\sqcup U\), since every active extremal point has
+an opposite extremal point comparable to it. Write
+\[
+ A_i=\{x:x<z_i\},\qquad B_i=\{y:z_i<y\},
+ \qquad a_i=|A_i|,\quad b_i=|B_i|.
+\]
+Each \(A_i\times B_i\) is a complete nonempty rectangle of \(H\).
+Conversely, \emph{any} unordered pair of complete nonempty rectangles,
+with repetition permitted, gives a valid order with exactly these two
+incomparable middle points. These descriptions agree precisely under
+an automorphism of \(H\) and a common permutation of the two labels.
+
+\section{Recoverable marked data}
+
+For a rank-preserving rooted bipartite pattern \(F\) on \(s\) vertices,
+let \(F_H(x)\) count its embeddings in \(H\) at root \(x\).
+Require each position to belong to an edge, with the lone root also
+permitted. Either choose required comparisons only, or additionally
+prescribe noncomparisons. All the following statements extend to
+linear combinations of such functions and to homomorphisms after
+grouping maps by vertex coincidences. Use \(M_i(F)\) for the sum
+over \(A_i\) when the root is lower and over \(B_i\) when it is upper.
+
+\begin{lemma}\label{lem:marked}
+The following data are recoverable from the joint degree table and
+directed \(k\)-deck, whenever the indicated size bound is met.
+\begin{enumerate}
+\item For distinct profiles \((a_i,b_i)\), each labelled \(M_i(F)\)
+is known for \(s+4\le k\).
+\item For equal profiles, the sum \(M_1(F)+M_2(F)\) is known for
+\(s+3\le k\). The mixed product sum
+\(\sum_iM_i(F)M_i(G)\), allowing the roots to be on opposite ranks,
+is known for \(|F|+|G|+3\le k\).
+\item In every case the rooted sums on \(A_1\cap A_2\) and
+\(B_1\cap B_2\) are known for \(s+4\le k\). The same holds for
+the two unions.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Every weighted embedding sum used here is a deck statistic when
+the number of prescribed positions plus the degree of its polynomial
+weight is at most \(k\). Expand each \(a(v)\) or \(b(v)\) as a
+count of single comparison witnesses, group their coincidences,
+and sum over the possible induced orders on the resulting images.
+
+For a lower root \(x\) adjoin a distinct vertex \(z>x\). Use the
+weight \(b(z)\) to select a middle point. For distinct profiles,
+an affine function of one of \(a(z),b(z)\) has prescribed values
+\(1/b_i\) at \(z_i\) and zero at the other middle point \(z_j\).
+Multiplying by \(b(z)\) thus selects \(z_i\) exactly. For an
+embedding with that selected point, the correction
+\[
+ 1-\sum_{\text{lower positions }v}\frac{a(v)}{a_j}
+   -\sum_{\text{upper positions }v}\frac{b(v)}{b_j}
+\]
+is its indicator of having all old positions in \(H\). Any old
+position occurring on the incorrect ambient rank must be the
+single remaining middle point, as each position has a comparison
+in its prescribed direction. For the singleton pattern the root
+already has its comparison to \(z\). This costs one further witness.
+The total size is \(s+1+2+1=s+4\). An upper root uses \(z<x\)
+and interchanges predecessors and successors.
+
+If the profiles coincide, \(b(z)/b_1\) selects the two middle
+points together and the denominator of the correction is now
+independent of the selected point. This saves one witness. For a
+product of two marks attach both roots to the same \(z\) in their
+specified directions. Classify the identifications between positions
+of the two patterns in advance, identifying only positions of the
+same prescribed old rank. Both markings use the correction once
+per distinct old position. The same selector and correction prove
+the second assertion.
+
+For an intersection on the lower rank, adjoin two ordered distinct
+successors \(z,w\) of the root. The weight
+\(b(z)b(w)/(2b_1b_2)\) counts each desired marked embedding once.
+When this weight is nonzero, both middle points are occupied, so
+the remaining old positions are automatically in \(H\). Duality
+gives upper intersections. Add the two individual counts and
+subtract their intersection to obtain the union.
+\end{proof}
+
+For coincident profiles the full unordered pair of vectors
+\((M_i(F))_F\) over both ranks is known whenever \(|F|\le
+\lfloor(k-3)/2\rfloor\). Encode such a vector by a linear function
+injective on its finite range. The first two power sums are supplied
+by Lemma~\ref{lem:marked} and determine the two encoded values.
+In particular, at \(k=9\) this supplies the aligned lower and upper
+marked sums on three-vertex patterns. If the two vectors of marked
+degree sums
+\[
+ (\sum_{x\in A_i}d_H(x),\ \sum_{y\in B_i}d_H(y))
+\]
+differ, use an affine function of their separating coordinate as
+an indicator. Its nonconstant part comes from a two-vertex pattern.
+The product formula then separates each \(M_i(F)\) for \(|F|\le4\).
+
+\begin{corollary}
+Suppose \(k\ge5\), the directed base \(H\) is determined, and on
+each rank the marked sums of the rooted functions through
+\(\lfloor(k-3)/2\rfloor\) vertices distinguish all subsets up to
+permutations within true twin classes. Then the whole order
+reconstructs, with no restriction on its size.
+\end{corollary}
+\begin{proof}
+The individual marked sets and their intersections have determined
+multiplicities in each twin class. These three counts give the four
+membership counts for two subsets. The permutations of distinct twin
+classes act independently.
+\end{proof}
+
+For the finite check \(r+u\le13\), any marked subset observable
+through four-vertex rooted functions has determined counts at each
+individual base degree. Indeed the zeroth through third moments of
+its degrees are known from stars. If the rank size is at most seven,
+the two sides of the symmetric difference of competing subsets
+with the same cardinality each contain at most three points.
+Newton's identities applied to their first three powers force the
+same degree multiset on these sides. If the opposite rank size
+is at most four, interpolate on the possible positive degrees.
+The sole remaining rank split has size eight opposite five.
+A difference of degree counts annihilating the four moments is
+an integer multiple of \((1,-4,6,-4,1)\). Its absolute mass
+would be at least sixteen, whereas the symmetric difference has
+size at most eight.
+
+\section{The base and cross-base check}
+
+For completeness \(H\) has known \((k-3)\)-deck. On each nonisolated
+position of a connected height-two pattern, the indicator of being
+middle is a polynomial of degree at most two in its lower degree
+at a source or its upper degree at a sink. It takes value zero
+at zero and one at the relevant positive middle values.
+For two source positions their joint indicator is the product of
+their two lower degrees divided by \(a_1a_2\), with the dual
+formula for two sinks. On a mixed source \(x\) and sink \(y\),
+the product \(a(x)b(y)\) has possible nonzero values
+\(a_1b_2,a_2b_1\). If they differ, either \(a(x)\) or \(b(y)\)
+distinguishes the assignments, so an affine factor normalizes
+both values to one. At most two middle points can occur.
+Inclusion and exclusion therefore supplies the avoidance count
+at a cost of three witnesses. Connected induced counts determine
+all induced counts by multiplying component counts. Overlaps use
+fewer points and a cross-comparison at full size reduces the
+number of connected components, so induction on these two
+parameters suffices. The
+one-point count is the known size of \(H\).
+
+Here the six-deck and the known rank sizes fix the complete base
+degree distributions. The zero through fifth degree moments on each
+rank come from directed stars. Use the first five powers if the
+rank contains at most five vertices, or interpolate through the
+sixth possible positive degree if the opposite side has size at
+most six. In the remaining case the degree count difference on
+six vertices opposite seven is a multiple of the alternating
+sixth binomial coefficient vector. Its positive mass would be
+at least 32.
+
+The exact six-deck enumeration in \texttt{MiddleBases.cpp} gives
+the following different directed base pairs, up to simultaneous
+reversal. In size twelve there are four at \(5+7\) and 104 at
+\(6+6\). In size thirteen there are 45 at \(5+8\) and 1,564
+at \(6+7\). Every other rank split of interest gives zero.
+The stream groups equal row-degree multisets. A checksum uses
+the already determined opposite degree multiset and rooted
+patterns contained in six vertices. All ties are checked by the
+complete six-card histogram.
+
+For each listed pair \texttt{AntichainPairCross.cpp} enumerates
+all unordered rectangle pairs in both bases, including repeated
+rectangles. Compare their ambient degree tables and the directed
+tree statistic \(\sum_x f_4(x)^2\) from \texttt{Nine.tex}. Each
+\(f_j\) counts a linear combination of directed rooted trees with
+at most \(j\) additional vertices. Remaining pairs are compared
+by a function of the joint degrees in each nine-card.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+base size&base pairs&rectangle pairs placed&terminal comparisons&ties\\
+\midrule
+12&108&1\,943\,834&60&0\\
+13&1\,609&62\,977\,803&6\,711&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+All 6,771 terminal comparisons were independently separated by
+integer histograms, including cards missing both middle points.
+Every possible competitor now has the same directed base.
+
+\section{Exact search for two rectangles on one base}
+
+A true twin class consists of vertices in one rank with identical
+opposite neighbourhoods. Fix an order in each class. The normalized
+form for an \emph{ordered} pair \(S,T\) of marked subsets puts
+\(S\cap T,S-T,T-S\), and their complement consecutively.
+The two subsets and their intersection determine its three cut positions.
+Enumerate all nonempty rectangles and identify scalar subsets with
+the same twin-class multiplicities by taking prefixes.
+
+Write \(d=d_H\), \(Lh(x)=\sum_{y\sim x}h(y)\), and \(c_{xy}
+=|N(x)\cap N(y)|\). The native checker uses three levels of
+marked sums. Its three-vertex function is a fixed linear combination
+of \(1,d,d^2,Ld\). Its four- and five-vertex functions use
+\[
+  v_2=37d^2+43Ld,\qquad v_3=97d v_2+59Lv_2 .
+\]
+The four-vertex function combines \(v_2,v_3,\sum_{y\ne x}c_{xy}^2\).
+The five-vertex function combines \(v_2^2,dv_3,Lv_3\) with the
+pair terms \(c_{xy}^2,c_{xy}^3,c_{xy}^2d(x),c_{xy}^2d(y)\).
+The sums run over same-rank \(y\). A common neighbour already fixes
+the second root's rank. The last two levels also include a fixed
+weight for each marked vertex according to its base degree. All
+functions respect their stated vertex budgets.
+
+Order the two rectangles by their middle profiles when distinct.
+Use five-vertex functions on their individual subsets. If the
+profiles coincide but the two marked degree-sum pairs differ,
+order by these pairs and use four-vertex functions. Otherwise
+use the unordered pair of aligned three-vertex data and order
+by these data whenever distinct. In every case use the five-vertex
+data on the intersections and unions. If the individual rectangle
+data and intersection data all specify unique normalized choices,
+the three cut positions in every twin class are fixed and these
+markings need no further comparison. The coarse function in each
+case may have accidental equalities. Every such equality retains
+the corresponding candidates.
+
+Another comparison statistic uses two distinct anchors, a lower
+old vertex \(x\) and an upper old vertex \(y\). For an opposite-rank
+edge \(x<y\) let \(p(x,y)\) be the following polynomial.
+\[
+ 311+41d(x)+59d(y)+73d(x)d(y)
+   +83d(x)^2d(y)+101d(x)d(y)^2 .
+\]
+Sum this polynomial on edges from \(A_i\) to \(B_j\), weighted by
+\(b_i a_j\), for ordered \(i\ne j\). To see this statistic in the
+nine-deck, prescribe distinct \(x<z,\ w<y,\ x<y\) and weight by
+\(b(z)a(w)\). A nonzero contribution requires the two middle points
+at \(z,w\). All old degree witnesses exclude those two selected
+points, giving the degrees inside \(H\). There are four positions,
+two selector witnesses, and at most three degree witnesses. In
+particular the directional factors \(b_i a_j\) apply even when the
+two middle profiles differ.
+
+To quotient the surviving candidates, enumerate all permutations
+of the lower rank preserving its rooted scores, degrees, and the
+multiset of the transformed column neighbourhoods. Precisely these
+extend to base automorphisms. Take increasing bijections inside
+the permuted true twin classes on both sides, since the pairs in
+each class are already normalized. Choose the lexicographically
+least first rectangle and then the least second rectangle under its
+stabilizer. If all the ordering data for the two labels tie, compare
+with the reversed pair after renormalizing the twin classes.
+Only lexicographically minimal representatives are retained.
+
+Compare representatives in equal data buckets by the directed tree
+statistic above, a two-root statistic, and finally the joint degree
+tables in nine-cards. The two-root statistic sums over ordered
+distinct roots \(x,y\). Put \(l(x)=67a(x)+113b(x)\).
+Its first factor \(f\) is a
+linear combination of \(1,l(x),l(y)\) and the numbers of common
+predecessors, common successors and points strictly between \(x,y\)
+in that direction. Put \(g=53 f^2\) plus fixed multiples of the
+sums of \(l(v)\) on those three witness classes. The summand is
+\(fg^3\) times a fixed coefficient depending on the relation between
+the roots. This uses at most two roots plus seven additional vertices.
+Computations modulo \(2^{64}\) compare observable functions. Unequal
+codes certify a distinction. Equality triggers the next test.
+
+The active cases with \(r\le2\) or \(u\le2\) follow from the
+nonmaximal anchor argument of \texttt{ChainPair.tex}. For reference,
+take the induced order on all \(h=r+2\) nonmaximal vertices. Weight
+each embedding of that order by the product of the upper degrees
+of its \(\nu\) local maximal vertices. Only copies on all the true
+nonmaximal vertices survive, with constant positive weight.
+The remaining maximal vertices are characterized by their predecessor
+ideals. Orbit sums through degree \(9-h-\nu\) of the ideal
+multiplicity vector are obtained by adjoining that many maximal
+vertices to the selected copy. With \(r=1\) the anchor has
+\(\nu=2\) and automorphism group of order two. With \(r=2\),
+if both rows lie below a middle point then \(\nu=2\) and the group
+is a subgroup of \(C_2\times C_2\). Its invariants are generated
+through degree three, by diagonalizing the commuting involutions.
+An invariant monomial factors into trivial characters, two equal
+characters, or triples of the three nontrivial characters.
+If one row is neutral in the anchor, then \(\nu=3\) and the group
+has order two. Degree two suffices for this group by the two power
+sums of a separating linear encoding.
+
+For the remaining ranks, the canonical binary matrix stream produces
+one representative per rank-preserving isomorphism type. The last
+comparisons have the independent integer check below. The displayed
+numbers count directed bases and candidate rectangle-pair comparisons.
+\begin{center}\small
+\begin{tabular}{rrrrr}
+\toprule
+\(r\)&\(u\)&bases&terminal comparisons&ties\\
+\midrule
+3&9&930&0&0\\
+4&8&15\,274&476&0\\
+5&7&102\,089&6\,401&0\\
+6&6&200\,082&15\,233&0\\
+3&10&1\,470&0&0\\
+4&9&38\,000&1\,516&0\\
+5&8&461\,272&47\,308&0\\
+6&7&1\,781\,941&237\,259&0\\
+\midrule
+&&2\,601\,058&308\,193&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two rank orders are interchanged by simultaneous duality, so
+the listed splits also cover their reversals. For a smaller active
+order of size \(s\le13\), append the same disjoint height-two
+star of size \(15-s\ge2\). This preserves equality of the directed
+decks by the subset product and augments both joint tables by the same
+degrees. The added component cancels from any isomorphism by uniqueness
+of the multiset of connected components. This extends the result to
+all sizes asserted in Theorem~\ref{thm:finite}.
+
+\section{Independent checks and size of the class}
+
+The replay program \texttt{AntichainPairReplay.cpp} uses the row
+masks and the two marked rectangles as its only input for each
+order. On each nine-card sum over its vertices the weight
+\((1+7i+11j+13ij+17i^2+19j^2)^3\bmod251\) for joint degrees \(i,j\).
+Compare the integer frequency tables. Cards retaining no middle
+points come from the base, retaining one are obtained by adjoining
+that point to eight base vertices, and retaining both by adjoining
+both points to seven base vertices. When a base vertex belongs to
+both marked sets its degree gains two in the last case. If the
+integer histograms tie, compare the full multisets of the sorted
+nine-card joint degree tables. The integer histograms separated
+every one of the 314,964 terminal comparisons across the two
+searches. A separate small audit checked the
+one- and two-anchor wedge selectors on 393 active orders, including
+16,424 wedge embeddings and 352 tests of mixed products.
+
+For an independent Burnside count, colour each row and column
+by its membership subset \(0,1,2,3\) of the two central labels.
+Both labels must occur on each rank. A block between two colours
+is forced complete when their subsets intersect and is otherwise
+free. First retain the two labels. Choose a cycle partition in each
+colour class on each rank. A row cycle of length \(p\) and a column
+cycle of length \(q\) contribute \(\gcd(p,q)\) free cell cycles
+if their block is free. If their total is \(e\), the number of
+fixed incidence matrices is \(2^e\). Weight this number by
+\(\prod_{\lambda}1/z_\lambda\), where \(z_\lambda=\prod_i
+i^{m_i}m_i!\) for multiplicities \(m_i\) in \(\lambda\).
+Summing the class sizes and cycle partitions gives the number
+\(U(r,u)\) of labelled-middle isomorphism types, allowing isolated
+rows and columns.
+
+To count types fixed under swapping the two middle labels, the two
+singleton colour classes must have the same size on each rank.
+A permutation implementing the swap is arbitrary on classes \(0,3\)
+and alternates between the singleton colour classes. Its square on
+one singleton class is a uniform permutation there. A cycle of
+length \(p\) in this square gives an alternating cycle of length
+\(2p\) in the transporter. The Burnside weight uses the partition
+of the square on this one singleton class and the two ordinary
+partitions on \(0,3\). If either cycle lies in colour zero all cells
+are free. Two alternating cycles yield \(\gcd(2p,2q)/2\) free
+cycles, precisely those with opposite singleton colours. All other
+cycle pairs consist entirely of forced edges. The average \(V(r,u)\)
+of the resulting \(2^e\) counts ordered-middle isomorphism types
+fixed by the swap. Indeed for an orbit preserved by the swap,
+summing the numbers of fixed matrices over its transporters and
+dividing by the order of the colour-preserving group gives one.
+Every other orbit contributes zero.
+
+The number with unordered middle labels is \(G(r,u)=(U+V)/2\).
+Only colour zero can be isolated. Deleting one isolated row or
+column whenever it exists, and applying inclusion and exclusion,
+gives the exact active count
+\[
+ G(r,u)-G(r-1,u)-G(r,u-1)+G(r-1,u-1).
+\]
+Summing over ordered rank sizes proves the class sizes in the
+theorem. Direct enumeration of all matrices and markings agreed in
+seven small rank splits, including all 1,223 active orders at
+\(3+3\). As a separate check on the native symmetry reductions,
+disable all early exits from observable equality and count every
+complete marking orbit. At rank splits \(2+3,3+3,3+4,4+4,4+5\)
+the respective counts were 149, 1,223, 6,938, 69,595, and 543,870,
+each equal to the independent Burnside count.
+
+\paragraph{Reproduction.}
+Use a native C++20 compiler at optimization level three.
+Run \texttt{MiddleBases} with arguments \(6,12\) and \(6,13\),
+saving the two logs. Run \texttt{AntichainPairCross} on those
+logs with a final \texttt{trace} argument. For each rank pair
+in the table run \texttt{AntichainPairCensus} with the two rank
+sizes and \texttt{trace}. Save the outputs in \texttt{.build}
+as \texttt{antifinal-}\(r\)\texttt{-}\(u\)\texttt{.log}.
+Run \texttt{AntichainPairReplay} on the cross-base trace and on
+the fixed-base traces. Run \texttt{AntichainPairAudit.py} for
+the two Burnside counts and the small direct checks, and use
+\texttt{--logs} to check all base totals independently.
+Run \texttt{AntichainPairCensus} on a small rank split with
+the final argument \texttt{audit} to count every marking orbit.
+\end{document}

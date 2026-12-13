@@ -1,0 +1,407 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.022",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.022",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "a03122be7f07f27cb041acaf415ddfea19563757fa4bd7556b5e0f230db7e9eb"
+    },
+    "text": "ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου",
+    "status": "extant",
+    "editionRef": "PHIL.CG.022 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.022",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "cb713d094fe066765db81b86eef6c8d7fb4d5d7427732d23df25e5a695f7995f"
+    },
+    "text": "Sinaiticus (א), Alexandrinus (A), Vaticanus (B), Washingtonianus (W), and NA28 unanimously attest ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου (note that P75 ends in John 15 and is not extant for John 20, while P66 preserves only fragmentary leaves in John 20). Beyond LXX Psalm 34:23, contemporary Roman imperial usage attested in Suetonius (Domitian 13.2, Dominus et Deus noster) underscores the sovereign religious weight carried by pairing 'Lord' and 'God' in late first-century Mediterranean discourse.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.022 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JHN 20:28",
+     "startToken": "43020028001",
+     "endToken": "43020028001",
+     "sourceHash": "eb2e9e1d03625ffd2b1c4a289b20689e30405177769208b466be0ac93d09c836"
+    },
+    "text": "ἀποκρίνομαι",
+    "status": "extant",
+    "editionRef": "SRC.NT.JOHN.20.28, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.022",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "52ef5763667632a5c40136e5921be2fa36c2e94e95dd9b55a5100c0e9264af65"
+    },
+    "text": "ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου\nLinguistically Admissible\nThomas directly confesses the risen Jesus as his Lord and his God\nDirectly grounded in speech-addressee dative εἶπεν αὐτῷ governing both articular nominatives of address (ὁ κύριός μου καὶ ὁ θεός μου), unrebuked in v. 29 and forming an inclusio with John 1:1 and 1:18.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.022 verdict 1, R.GA.JOHN20.28.DIVINE_ADDRESS, SRC.NT.JOHN.20.28"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.022",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "064f3bf03284f43c1abd763e4a1bb74449e585c88cbb2805c2892ff71ee35f43"
+    },
+    "text": "ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου\nLinguistically Constrained\nThomas applies ὁ θεός μου to Jesus as the representative bearer of the Father's presence\nDraws genuine intra-Gospel motivation from John 14:9 and Jesus calling the Father θεόν μου in 20:17, yet remains linguistically constrained because v. 28 itself addresses ὁ θεός μου directly to Jesus (αὐτῷ) without stating a representative-title qualification.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.022 verdict 2, R.GA.JOHN20.28.REPRESENTATIVE_TITLE, SRC.NT.JOHN.20.28"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου",
+      "senseId": "R.GA.JOHN20.28.DIVINE_ADDRESS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in speech-addressee dative εἶπεν αὐτῷ governing both articular nominatives of address (ὁ κύριός μου καὶ ὁ θεός μου), unrebuked in v. 29 and forming an inclusio with John 1:1 and 1:18.",
+    "citation": "PHIL.CG.022 verdict 1, R.GA.JOHN20.28.DIVINE_ADDRESS, SRC.NT.JOHN.20.28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Draws genuine intra-Gospel motivation from John 14:9 and Jesus calling the Father θεόν μου in 20:17, yet remains linguistically constrained because v. 28 itself addresses ὁ θεός μου directly to Jesus (αὐτῷ) without stating a representative-title qualification.",
+    "citation": "PHIL.CG.022 verdict 2, R.GA.JOHN20.28.REPRESENTATIVE_TITLE, SRC.NT.JOHN.20.28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου",
+      "senseId": "R.GA.JOHN20.28.REPRESENTATIVE_TITLE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Draws genuine intra-Gospel motivation from John 14:9 and Jesus calling the Father θεόν μου in 20:17, yet remains linguistically constrained because v. 28 itself addresses ὁ θεός μου directly to Jesus (αὐτῷ) without stating a representative-title qualification.",
+    "citation": "PHIL.CG.022 verdict 2, R.GA.JOHN20.28.REPRESENTATIVE_TITLE, SRC.NT.JOHN.20.28",
+    "requires": [
+     "Q2"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Sinaiticus (א), Alexandrinus (A), Vaticanus (B), Washingtonianus (W), and NA28 unanimously attest ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου (note that P75 ends in John 15 and is not extant for John 20, while P66 preserves only fragmentary leaves in John 20). Beyond LXX Psalm 34:23, contemporary Roman imperial usage attested in Suetonius (Domitian 13.2, Dominus et Deus noster) underscores the sovereign religious weight carried by pairing 'Lord' and 'God' in late first-century Mediterranean discourse."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "ἀποκρίνομαι"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Thomas directly confesses the risen Jesus as his Lord and his God",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου\nLinguistically Admissible\nThomas directly confesses the risen Jesus as his Lord and his God\nDirectly grounded in speech-addressee dative εἶπεν αὐτῷ governing both articular nominatives of address (ὁ κύριός μου καὶ ὁ θεός μου), unrebuked in v. 29 and forming an inclusio with John 1:1 and 1:18."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Thomas directly confesses the risen Jesus as his Lord and his God",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου\nLinguistically Admissible\nThomas directly confesses the risen Jesus as his Lord and his God\nDirectly grounded in speech-addressee dative εἶπεν αὐτῷ governing both articular nominatives of address (ὁ κύριός μου καὶ ὁ θεός μου), unrebuked in v. 29 and forming an inclusio with John 1:1 and 1:18."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Constrained. Thomas applies ὁ θεός μου to Jesus as the representative bearer of the Father's presence",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου\nLinguistically Constrained\nThomas applies ὁ θεός μου to Jesus as the representative bearer of the Father's presence\nDraws genuine intra-Gospel motivation from John 14:9 and Jesus calling the Father θεόν μου in 20:17, yet remains linguistically constrained because v. 28 itself addresses ὁ θεός μου directly to Jesus (αὐτῷ) without stating a representative-title qualification."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test subject to the recorded constraint. Thomas applies ὁ θεός μου to Jesus as the representative bearer of the Father's presence",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου\nLinguistically Constrained\nThomas applies ὁ θεός μου to Jesus as the representative bearer of the Father's presence\nDraws genuine intra-Gospel motivation from John 14:9 and Jesus calling the Father θεόν μου in 20:17, yet remains linguistically constrained because v. 28 itself addresses ὁ θεός μου directly to Jesus (αὐτῷ) without stating a representative-title qualification."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.022",
+    "hingeOrDomain": "Hinge 3, direct vocative divine address to the risen Jesus",
+    "title": "Thomas's direct confession (ho kyrios mou kai ho theos mou) in John 20:28",
+    "sourceIds": [
+     "SRC.NT.JOHN.20.28"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου",
+    "transliteration": "apekrithē Thōmas kai eipen autōi: ho kyrios mou kai ho theos mou",
+    "morphologicalAndSyntacticAnalysis": "The narrative introduction ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ ('Thomas answered and said to him') explicitly binds the utterance via dative αὐτῷ to the risen Jesus standing before Thomas, blocking attempts to divert the exclamation away from Jesus as an undirected oath. Both ὁ κύριός μου and ὁ θεός μου are articular nominatives functioning as direct vocative address, each carrying its own definite article and possessive pronoun μου coordinated by καί (matching LXX covenant prayer idiom in Ps 34:23 / MT 35:23, ὁ θεός μου καὶ ὁ κύριός μου). In the Gospel's structure, v. 28 forms an inclusio with θεὸς ἦν ὁ λόγος (1:1) and μονογενὴς θεός (1:18), and Jesus accepts Thomas's confession without rebuke in v. 29. Interpreting ὁ θεός μου as a representative title for the unique bearer of the Father's presence draws contextual support from John 14:9 and Jesus' own phrase θεόν μου καὶ θεὸν ὑμῶν in 20:17, yet adds a representational qualification not expressed inside v. 28 itself.",
+    "secondTempleAndManuscriptEvidence": "Sinaiticus (א), Alexandrinus (A), Vaticanus (B), Washingtonianus (W), and NA28 unanimously attest ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· ὁ κύριός μου καὶ ὁ θεός μου (note that P75 ends in John 15 and is not extant for John 20, while P66 preserves only fragmentary leaves in John 20). Beyond LXX Psalm 34:23, contemporary Roman imperial usage attested in Suetonius (Domitian 13.2, Dominus et Deus noster) underscores the sovereign religious weight carried by pairing 'Lord' and 'God' in late first-century Mediterranean discourse.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.GA.JOHN20.28.DIVINE_ADDRESS",
+      "readingLabel": "Thomas directly confesses the risen Jesus as his Lord and his God",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in speech-addressee dative εἶπεν αὐτῷ governing both articular nominatives of address (ὁ κύριός μου καὶ ὁ θεός μου), unrebuked in v. 29 and forming an inclusio with John 1:1 and 1:18."
+     },
+     {
+      "readingId": "R.GA.JOHN20.28.REPRESENTATIVE_TITLE",
+      "readingLabel": "Thomas applies ὁ θεός μου to Jesus as the representative bearer of the Father's presence",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Draws genuine intra-Gospel motivation from John 14:9 and Jesus calling the Father θεόν μου in 20:17, yet remains linguistically constrained because v. 28 itself addresses ὁ θεός μου directly to Jesus (αὐτῷ) without stating a representative-title qualification."
+     }
+    ],
+    "frictionResolutionSummary": "John 20:28 supplies the Fourth Gospel's clearest direct vocative address of θεός to Jesus. The direct divine-address reading is admissible at Stage 1, while the representative-title reading remains open as linguistically constrained for Stage 2 comparison.",
+    "formalWitnessTheorem": "DDF.Hinges.CreatorVsCommissionedAgentHinge.exact_discriminating_evidence",
+    "witnessModuleName": "DDF.Hinges.CreatorVsCommissionedAgentHinge",
+    "witnessTypeSignature": "∀ {ι : Type u_1} (I : DDF.Hinges.CreatorVsCommissionedAgentHinge.Inquiry ι) (K : DDF.Hinges.CreatorVsCommissionedAgentHinge.CodeLengths) (D : DDF.Hinges.CreatorVsCommissionedAgentHinge.Dossier ι), DDF.Hinges.CreatorVsCommissionedAgentHinge.SharedEvidence I → Iff (Real.instLT.lt (One.toOfNat1.ofNat 1) (DDF.Hinges.CreatorVsCommissionedAgentHinge.creatorOdds I K D)) (Real.instLT.lt (instHPow.hPow (instOfNatAtLeastTwo.ofNat 2) K.extraBits) (DDF.Hinges.CreatorVsCommissionedAgentHinge.prerogativeBF I D))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.JOHN.20.28",
+     "kind": "Scripture",
+     "title": "John 20:28 (Thomas addresses the risen Jesus)",
+     "sourceDigest": "c34154994e73f26a42e3c6c383f6be6bdbbf502352981ec6d4c4ebb0033dd9da",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "The speech introduction says that Thomas answered and spoke to him. The two titles follow in a single utterance.",
+       "stability": "The narrative identifies the person addressed."
+      },
+      {
+       "editionOrManuscript": "Vaticanus (B)",
+       "variantNote": "The codex has both titles, each with an article and the first-person possessive.",
+       "stability": "The two-part address is attested."
+      }
+     ],
+     "blocks": "grc/04-john.tlr|JHN 20:28",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.GA.JOHN20.28.DIVINE_ADDRESS",
+     "sourceId": "SRC.NT.JOHN.20.28",
+     "label": "Thomas calls the risen Jesus his God",
+     "originalBasis": "Thomas speaks to Jesus, and both possessives belong to that address. Read beside θεός in John 1:1, the confession identifies the risen one with the divine identity announced in the prologue.",
+     "formalParameterTag": "christology.identity.creator_self_revelation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.JOHN20.28.REPRESENTATIVE_TITLE",
+     "sourceId": "SRC.NT.JOHN.20.28",
+     "label": "Thomas addresses the one in whom God is encountered",
+     "originalBasis": "This reading grants that both titles address Jesus. It takes θεός as honoring the unique bearer of the Father's presence, appealing to the seeing language of John 14:9 and Jesus' own reference to his God in John 20:17.",
+     "formalParameterTag": "christology.identity.commissioned_agent",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8b1c55bc8b3942d1f884d3830e70701e9d29ffb60680374e4d8e1699dc7c6dd5"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Thomas directly confesses the risen Jesus as his Lord and his God",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8b1c55bc8b3942d1f884d3830e70701e9d29ffb60680374e4d8e1699dc7c6dd5"
+  },
+  {
+   "id": "Review2",
+   "description": "Test subject to the recorded constraint. Thomas applies ὁ θεός μου to Jesus as the representative bearer of the Father's presence",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8b1c55bc8b3942d1f884d3830e70701e9d29ffb60680374e4d8e1699dc7c6dd5"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8b1c55bc8b3942d1f884d3830e70701e9d29ffb60680374e4d8e1699dc7c6dd5"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8b1c55bc8b3942d1f884d3830e70701e9d29ffb60680374e4d8e1699dc7c6dd5"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8b1c55bc8b3942d1f884d3830e70701e9d29ffb60680374e4d8e1699dc7c6dd5"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8b1c55bc8b3942d1f884d3830e70701e9d29ffb60680374e4d8e1699dc7c6dd5"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8b1c55bc8b3942d1f884d3830e70701e9d29ffb60680374e4d8e1699dc7c6dd5"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8b1c55bc8b3942d1f884d3830e70701e9d29ffb60680374e4d8e1699dc7c6dd5"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8b1c55bc8b3942d1f884d3830e70701e9d29ffb60680374e4d8e1699dc7c6dd5"
+  }
+ ]
+}

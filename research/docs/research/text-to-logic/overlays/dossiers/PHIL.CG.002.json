@@ -1,0 +1,533 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.002",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.002",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "65391e1554c2d047dc205fb5c89208e71fbe32df1d1fae624a425bf31ab1c6d8"
+    },
+    "text": "אֶהְיֶה אֲשֶׁר אֶהְיֶה",
+    "status": "extant",
+    "editionRef": "PHIL.CG.002 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.002",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "c4d64fc9dc8d4f3bb39d4d0789c3af365b61a13c8bdb7045da8c195919b770e7"
+    },
+    "text": "LXX Exodus 3:12 promises ἔσομαι μετὰ σοῦ. At 3:14 ἐγώ εἰμι ὁ ὤν introduces a masculine singular, substantival present participle, ‘the one who is’. The translator repeats it as the subject of ἀπέσταλκέν με, ‘has sent me’. The present participle leaves timeless immutability an open philosophical question. Philo, Life of Moses 1.75, develops the language of being in his retelling of this very commission.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.002 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "EXO 3:14",
+     "startToken": "020030140011",
+     "endToken": "020030140011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.EXOD.3.14, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.002",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "77e235d8b16665ee9d61eb50f809b9b0b8a680dd4c3e97b2986f0fb5ef344899"
+    },
+    "text": "אֶהְיֶה אֲשֶׁר אֶהְיֶה\nLinguistically Admissible\nA pledge of faithful presence\nThe first-person promise of 3:12 gives the repeated yiqtol a prospective reference. Moses can recognize the speaker's identity in the promised rescue.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.002 verdict 1, R.OT.EXOD.3.14.PRESENCE, SRC.OT.EXOD.3.14"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.002",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "66807ab112f35715a3244ca4fbbeccbedfc903bf87ae374bdf1c05d536b3155e"
+    },
+    "text": "אֶהְיֶה אֲשֶׁר אֶהְיֶה\nLinguistically Constrained\nThe speaker exists of himself\nThe Greek name makes an ontological reading natural. Moving from ‘the one who is’ to existence independent of every cause adds a metaphysical premise.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.002 verdict 2, R.OT.EXOD.3.14.ASEITY, SRC.OT.EXOD.3.14"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.002",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "0f16fac5abfbd89b6aeae28a36bc13b775a582104cb9c487fc91f6e2de0ae9ac"
+    },
+    "text": "אֶהְיֶה אֲשֶׁר אֶהְיֶה\nLinguistically Constrained\nAn impersonal principle alone accounts for the name and commission\nThis requires personification across the whole exchange. In both languages a speaker addresses Moses, promises accompaniment and sends him to others.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.002 verdict 3, PHIL.CG.002.local.3, SRC.OT.EXOD.3.14"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "אֶהְיֶה אֲשֶׁר אֶהְיֶה",
+      "senseId": "R.OT.EXOD.3.14.PRESENCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The first-person promise of 3:12 gives the repeated yiqtol a prospective reference. Moses can recognize the speaker's identity in the promised rescue.",
+    "citation": "PHIL.CG.002 verdict 1, R.OT.EXOD.3.14.PRESENCE, SRC.OT.EXOD.3.14",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. The Greek name makes an ontological reading natural. Moving from ‘the one who is’ to existence independent of every cause adds a metaphysical premise.",
+    "citation": "PHIL.CG.002 verdict 2, R.OT.EXOD.3.14.ASEITY, SRC.OT.EXOD.3.14",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "אֶהְיֶה אֲשֶׁר אֶהְיֶה",
+      "senseId": "R.OT.EXOD.3.14.ASEITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The Greek name makes an ontological reading natural. Moving from ‘the one who is’ to existence independent of every cause adds a metaphysical premise.",
+    "citation": "PHIL.CG.002 verdict 2, R.OT.EXOD.3.14.ASEITY, SRC.OT.EXOD.3.14",
+    "requires": [
+     "Q2"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. This requires personification across the whole exchange. In both languages a speaker addresses Moses, promises accompaniment and sends him to others.",
+    "citation": "PHIL.CG.002 verdict 3, PHIL.CG.002.local.3, SRC.OT.EXOD.3.14",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "אֶהְיֶה אֲשֶׁר אֶהְיֶה",
+      "senseId": "PHIL.CG.002.local.3"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "This requires personification across the whole exchange. In both languages a speaker addresses Moses, promises accompaniment and sends him to others.",
+    "citation": "PHIL.CG.002 verdict 3, PHIL.CG.002.local.3, SRC.OT.EXOD.3.14",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אֶהְיֶה אֲשֶׁר אֶהְיֶה"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "LXX Exodus 3:12 promises ἔσομαι μετὰ σοῦ. At 3:14 ἐγώ εἰμι ὁ ὤν introduces a masculine singular, substantival present participle, ‘the one who is’. The translator repeats it as the subject of ἀπέσταλκέν με, ‘has sent me’. The present participle leaves timeless immutability an open philosophical question. Philo, Life of Moses 1.75, develops the language of being in his retelling of this very commission."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. A pledge of faithful presence",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "אֶהְיֶה אֲשֶׁר אֶהְיֶה\nLinguistically Admissible\nA pledge of faithful presence\nThe first-person promise of 3:12 gives the repeated yiqtol a prospective reference. Moses can recognize the speaker's identity in the promised rescue."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. A pledge of faithful presence",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "אֶהְיֶה אֲשֶׁר אֶהְיֶה\nLinguistically Admissible\nA pledge of faithful presence\nThe first-person promise of 3:12 gives the repeated yiqtol a prospective reference. Moses can recognize the speaker's identity in the promised rescue."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אֶהְיֶה אֲשֶׁר אֶהְיֶה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Constrained. The speaker exists of himself",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "אֶהְיֶה אֲשֶׁר אֶהְיֶה\nLinguistically Constrained\nThe speaker exists of himself\nThe Greek name makes an ontological reading natural. Moving from ‘the one who is’ to existence independent of every cause adds a metaphysical premise."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test subject to the recorded constraint. The speaker exists of himself",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "אֶהְיֶה אֲשֶׁר אֶהְיֶה\nLinguistically Constrained\nThe speaker exists of himself\nThe Greek name makes an ontological reading natural. Moving from ‘the one who is’ to existence independent of every cause adds a metaphysical premise."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אֶהְיֶה אֲשֶׁר אֶהְיֶה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. An impersonal principle alone accounts for the name and commission",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "אֶהְיֶה אֲשֶׁר אֶהְיֶה\nLinguistically Constrained\nAn impersonal principle alone accounts for the name and commission\nThis requires personification across the whole exchange. In both languages a speaker addresses Moses, promises accompaniment and sends him to others."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. An impersonal principle alone accounts for the name and commission",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "אֶהְיֶה אֲשֶׁר אֶהְיֶה\nLinguistically Constrained\nAn impersonal principle alone accounts for the name and commission\nThis requires personification across the whole exchange. In both languages a speaker addresses Moses, promises accompaniment and sends him to others."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "אֶהְיֶה אֲשֶׁר אֶהְיֶה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.002",
+    "hingeOrDomain": "Hinge 1, personal fidelity and impersonal selection",
+    "title": "Exodus 3:14 in the commission of Moses",
+    "sourceIds": [
+     "SRC.OT.EXOD.3.14"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "אֶהְיֶה אֲשֶׁר אֶהְיֶה",
+    "transliteration": "ʾehyeh ʾăšer ʾehyeh",
+    "morphologicalAndSyntacticAnalysis": "Both occurrences of אֶהְיֶה are Qal yiqtol, first common singular, of היה. אֲשֶׁר links the repeated forms. The imperfect allows a prospective ‘I will be’ and, in self-description, ‘I am’. The same form with עִמָּךְ in 3:12 pledges presence with Moses. In 3:14 the quoted first person becomes the sender's self-designation. Verse 15 names YHWH as the God of the ancestors. These shifts distinguish the speaker's self-naming from what Moses tells Israel.",
+    "secondTempleAndManuscriptEvidence": "LXX Exodus 3:12 promises ἔσομαι μετὰ σοῦ. At 3:14 ἐγώ εἰμι ὁ ὤν introduces a masculine singular, substantival present participle, ‘the one who is’. The translator repeats it as the subject of ἀπέσταλκέν με, ‘has sent me’. The present participle leaves timeless immutability an open philosophical question. Philo, Life of Moses 1.75, develops the language of being in his retelling of this very commission.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.OT.EXOD.3.14.PRESENCE",
+      "readingLabel": "A pledge of faithful presence",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The first-person promise of 3:12 gives the repeated yiqtol a prospective reference. Moses can recognize the speaker's identity in the promised rescue."
+     },
+     {
+      "readingId": "R.OT.EXOD.3.14.ASEITY",
+      "readingLabel": "The speaker exists of himself",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "The Greek name makes an ontological reading natural. Moving from ‘the one who is’ to existence independent of every cause adds a metaphysical premise."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "An impersonal principle alone accounts for the name and commission",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "This requires personification across the whole exchange. In both languages a speaker addresses Moses, promises accompaniment and sends him to others."
+     }
+    ],
+    "frictionResolutionSummary": "A self-existent speaker can give a personal pledge. Hinge 1 turns on who undertakes it. The formal witness shows why selecting the same history and preserving the same utterance record can leave authorship of the pledge undecided.",
+    "formalWitnessTheorem": "DDF.Hinges.PersonalFidelityVsAxiarchicSelectorHinge.Example.source_promise_not_determined_by_selected_record",
+    "witnessModuleName": "DDF.Hinges.PersonalFidelityVsAxiarchicSelectorHinge",
+    "witnessTypeSignature": "Not (Exists fun test ↦ ∀ (w : DDF.Rivals.AxiarchicImpersonalism.Repair.Outcome) (d : DDF.Hinges.PersonalFidelityVsAxiarchicSelectorHinge.Dialogue Bool Bool Bool), DDF.Rivals.AxiarchicImpersonalism.AxiarchicPrinciple DDF.Hinges.PersonalFidelityVsAxiarchicSelectorHinge.Example.fixedPast DDF.Hinges.PersonalFidelityVsAxiarchicSelectorHinge.Example.value w → Iff (test (DDF.Hinges.PersonalFidelityVsAxiarchicSelectorHinge.Example.path w) d.uttered) (d.Promised Bool.false Option.none Bool.false))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.EXOD.3.14",
+     "kind": "Scripture",
+     "title": "Exodus 3:14 (The name given to Moses)",
+     "sourceDigest": "9e2a912ed460c240c6b08d2649c802685e2959dbd9466fbdb574895766bc5cb7",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Exodus 3:14. The first-person form also occurs in the promise of accompaniment in Exodus 3:12 and stands alone as the sender's designation in Exodus 3:14.",
+       "stability": "The verbal repetition is explicit. Selecting an English tense requires interpretation."
+      },
+      {
+       "editionOrManuscript": "LXX, Exodus 3:14",
+       "variantNote": "The translator uses egō eimi ho ōn, then ho ōn as the sender's designation. The articular participle gives the name a different grammatical shape.",
+       "stability": "The Greek witnesses an early construal of the Hebrew verb."
+      }
+     ],
+     "blocks": "hbo/02-Exo.tlr|EXO 3:14",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.OT.EXOD.3.14.PRESENCE",
+     "sourceId": "SRC.OT.EXOD.3.14",
+     "label": "The divine name as a pledge of faithful presence",
+     "originalBasis": "The first-person אֶהְיֶה recalls the promise to be with Moses in Exodus 3:12. Repeating that form in the naming scene makes God's identity recognizable in the coming rescue of the people.",
+     "formalParameterTag": "divine_identity.name.covenant_presence",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OT.EXOD.3.14.ASEITY",
+     "sourceId": "SRC.OT.EXOD.3.14",
+     "label": "The divine name as a disclosure of self-existence",
+     "originalBasis": "The two occurrences of אֶהְיֶה identify the speaker solely by reference to himself. Read with the LXX participle ho ōn (the one who is), this phrasing supports a reading of independent existence that depends on no other cause.",
+     "formalParameterTag": "divine_identity.name.self_existence",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "554c7fabc1f4c04743607773e8c2ff9bb284aa6ed0214d75cc4e12f64ef42aea"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. A pledge of faithful presence",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "554c7fabc1f4c04743607773e8c2ff9bb284aa6ed0214d75cc4e12f64ef42aea"
+  },
+  {
+   "id": "Review2",
+   "description": "Test subject to the recorded constraint. The speaker exists of himself",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "554c7fabc1f4c04743607773e8c2ff9bb284aa6ed0214d75cc4e12f64ef42aea"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. An impersonal principle alone accounts for the name and commission",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "554c7fabc1f4c04743607773e8c2ff9bb284aa6ed0214d75cc4e12f64ef42aea"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "554c7fabc1f4c04743607773e8c2ff9bb284aa6ed0214d75cc4e12f64ef42aea"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "554c7fabc1f4c04743607773e8c2ff9bb284aa6ed0214d75cc4e12f64ef42aea"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "554c7fabc1f4c04743607773e8c2ff9bb284aa6ed0214d75cc4e12f64ef42aea"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "554c7fabc1f4c04743607773e8c2ff9bb284aa6ed0214d75cc4e12f64ef42aea"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "554c7fabc1f4c04743607773e8c2ff9bb284aa6ed0214d75cc4e12f64ef42aea"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "554c7fabc1f4c04743607773e8c2ff9bb284aa6ed0214d75cc4e12f64ef42aea"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "554c7fabc1f4c04743607773e8c2ff9bb284aa6ed0214d75cc4e12f64ef42aea"
+  }
+ ]
+}

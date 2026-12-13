@@ -1,0 +1,1503 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.FS.005",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.005",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "fb52a66edc3727830b6208ed73fac9758bb2b89ba70b777ef8df3abe3f046e05"
+    },
+    "text": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα",
+    "status": "extant",
+    "editionRef": "PHIL.FS.005 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.005",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "e3bc8797447852d8d59dff728ea3a4ebd43e0c15549cbb2e3eac35f3af02e7d9"
+    },
+    "text": "P46 preserves Rom 5:18-19 with local damage. At 5:18 א has ἀνθρώπου written then cancelled after the first ἑνός. At 1 Cor 15:24 A reads present-stem παραδιδῷ for handing over the kingdom. Paul brings the enemies of Ps 109:1 LXX (MT 110:1) together with the ‘all things’ of Ps 8:7 LXX and excepts the one who subjects them in 1 Cor 15:27. In Acts 3:21 the genitive plural ὧν can refer by attraction to the things promised or refer to the times of restoration. The prophets' announcement of ‘these days’ in 3:24 supports the latter. Col 1:20 pairs earth and heaven in peace through the cross. P46 lacks 1:15, reads ὅτι πάντα δι᾽ αὐτοῦ in 1:16 and retains the second δι᾽ αὐτοῦ after the cross in its corrected 1:20. Col 1:23 addresses hearers conditionally, and 2:15 depicts disarmed powers.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.005 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 5:12",
+     "startToken": "45005012001",
+     "endToken": "45005012001",
+     "sourceHash": "73776daa34b9063cbf8bdc791af8f05ba520663c6bad8d5950ffe49b4762a40c"
+    },
+    "text": "διά",
+    "status": "extant",
+    "editionRef": "SRC.NT.ROM.5.12-21, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 5:18",
+     "startToken": "45005018001",
+     "endToken": "45005018001",
+     "sourceHash": "047e7f487c66cd658d79f93a76dfb6028e08ee1cc1f82fbb5cec056ad858e433"
+    },
+    "text": "ἄρα",
+    "status": "extant",
+    "editionRef": "SRC.NT.ROM.5.18-19, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "1CO 15:12",
+     "startToken": "46015012002",
+     "endToken": "46015012002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.1COR.15.12-28, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ACT 3:21",
+     "startToken": "44003021002",
+     "endToken": "44003021002",
+     "sourceHash": "0215b11c55234ba067266e2adc028705f35682e62c7dc18f5c7d899bdb8eb323"
+    },
+    "text": "δέω",
+    "status": "extant",
+    "editionRef": "SRC.NT.ACTS.3.21, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S4B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "COL 1:15",
+     "startToken": "51001015001",
+     "endToken": "51001015001",
+     "sourceHash": "95114679c3f3d68ab6490db15fbc4100cc4c3e5df6442bd1e586368bcb9fb461"
+    },
+    "text": "ὅς",
+    "status": "extant",
+    "editionRef": "SRC.NT.COL.1.15-20, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.005",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "5f650e5677100d2d09560ca2d82ceaf3b4b417ff0a2d8548bf3de7c987b0d138"
+    },
+    "text": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nThe two heads act for the same humanity\nThe repeated prepositional phrase has the same wording and the future in v. 19 describes an effective outcome. Extending that effect to each person requires a scope judgment. No recovery rate follows.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.005 verdict 1, R.ER.ROM5.UNIVERSAL_SYMMETRY, SRC.NT.ROM.5.18-19"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.005",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "562ad54d32bf8fe3a58226b7860d99761c8c2607281ef23236d87637c68b3c69"
+    },
+    "text": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nThe recipients in 5:17 receive by faith\nReading λαμβάνοντες alongside 5:1 connects reception with faith. Whether anyone finally refuses and what then follows are separate questions.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.005 verdict 2, R.ER.ROM5.FAITH_RECEPTION, SRC.NT.ROM.5.18-19"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.005",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "340fcdcc05d4c1e700773930102e17555bd10a89109be9d1df02e09b1e6c4f7d"
+    },
+    "text": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Constrained\nProvision reaches all and is realized in those who receive\nThose receiving the gift appear in 5:17. Applying that qualification to 5:18 is possible. Verse 19 says that people will be constituted righteous and uses no verb of offering.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.005 verdict 3, R.ER.ROM5.PROVISIONAL_OFFER, SRC.NT.ROM.5.18-19"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.005",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "a3577a5459dd60feea0f29df0a9e872ed0b051d6c5e4b1894ebf936004b5b3d8"
+    },
+    "text": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nThe two occurrences of πάντες can embrace the same humanity in death and vivification\nPaul balances all who die in Adam with all who will be made alive in Christ. The future passive ζῳοποιηθήσονται predicates life of the second group. The parallel allows both groups the same extent.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.005 verdict 4, PHIL.FS.005.local.4, SRC.NT.ROM.5.12-21, SRC.NT.ROM.5.18-19, SRC.NT.1COR.15.12-28, SRC.NT.ACTS.3.21, SRC.NT.COL.1.15-20"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.005",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "c17a506fd398462da086c2ff448a9950cfc6f9cd2fd18d6d3596415424bc0742"
+    },
+    "text": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Constrained\nUniversal vivification and subjection point toward universal free reconciliation\nThe abolition of death and ‘God all in all’ give the argument cosmic scope. Resurrection allows distinct subsequent judgments. A conclusion about the free assent of each person needs more than vivification or subjection.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.005 verdict 5, R.ER.1COR15.UNIVERSAL_VIVIFICATION, SRC.NT.1COR.15.12-28"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.005",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "04b21514b7535fee6ec6413cef4ca247937692c2346f6524f02a527e71a8498f"
+    },
+    "text": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nThose made alive are all who belong to Christ\nThe phrase in Christ can delimit the second πάντες and v. 23 names his people. This reading must still explain the abolition of death and the comprehensive language of v. 28.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.005 verdict 6, R.ER.1COR15.TAGMA_RESTRICTED, SRC.NT.1COR.15.12-28"
+   },
+   {
+    "id": "decision7",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.005",
+     "startToken": "decision7",
+     "endToken": "decision7",
+     "sourceHash": "8f1e3ac71a22087398ee5e847cdffc4ccc401f201aa92a9317e32ecd25b2e953"
+    },
+    "text": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Ruled Out\nThe verb of subjection itself guarantees the willing conversion of every enemy\nUnderfoot imagery applies even to death, an enemy to be abolished. Subordination expresses an order of authority. The disposition of a personal subject needs its own evidence.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.005 verdict 7, R.PHIL.FS005.R1, SRC.NT.1COR.15.12-28"
+   },
+   {
+    "id": "decision8",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.005",
+     "startToken": "decision8",
+     "endToken": "decision8",
+     "sourceHash": "1abf5062c8cdaab9c9e7478efa0c58e85365187ebe425d7b73ed810ccea9f760"
+    },
+    "text": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nProphetic restoration accompanies a genuine summons to turn\nWhether ὧν identifies the things promised or the times announced, Acts 3:19 calls the hearers to turn and 3:23 warns those who refuse to listen.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.005 verdict 8, R.GA.ACTS3.21.NON_COERCIVE_UNIVERSAL_OFFER, SRC.NT.ACTS.3.21"
+   },
+   {
+    "id": "decision9",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.005",
+     "startToken": "decision9",
+     "endToken": "decision9",
+     "sourceHash": "7006444de5293bcce30f90f548dd582822170af026e6a689b8920b3d5fcd1622"
+    },
+    "text": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Constrained\nThe promised restoration includes the eventual willing return of every person\nἀποκατάστασις names restoration and πάντων gives it breadth. Neither possible antecedent of ὧν specifies the eventual willing response of every individual.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.005 verdict 9, R.GA.ACTS3.21.UNIVERSAL_RESTORATION, SRC.NT.ACTS.3.21"
+   },
+   {
+    "id": "decision10",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.005",
+     "startToken": "decision10",
+     "endToken": "decision10",
+     "sourceHash": "4fe7b454bb45500bf851a718826e7fa90f621918f18c223950787f345fb6fa61"
+    },
+    "text": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nReconciliation embraces all creation\nThe object τὰ πάντα in 1:20 recalls what was created in 1:16. The earth and heaven pair gives the peace made through the cross cosmic scope.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.005 verdict 10, R.ER.COL1.COSMIC_RESTORATION, SRC.NT.COL.1.15-20"
+   },
+   {
+    "id": "decision11",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.005",
+     "startToken": "decision11",
+     "endToken": "decision11",
+     "sourceHash": "fa2b10dabab79cfc99d5013bbd645e441b7eac600a7df441a0d0d875ddda82ea"
+    },
+    "text": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nCosmic peace includes the pacification of hostile powers\nThe defeated powers in 2:15 give a sense in which an entire order can be reconciled while the personal response of each enemy remains a further question.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.005 verdict 11, R.ER.COL1.PACIFICATION_ORDER, SRC.NT.COL.1.15-20"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα",
+      "senseId": "R.ER.ROM5.UNIVERSAL_SYMMETRY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The repeated prepositional phrase has the same wording and the future in v. 19 describes an effective outcome. Extending that effect to each person requires a scope judgment. No recovery rate follows.",
+    "citation": "PHIL.FS.005 verdict 1, R.ER.ROM5.UNIVERSAL_SYMMETRY, SRC.NT.ROM.5.18-19",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα",
+      "senseId": "R.ER.ROM5.FAITH_RECEPTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Reading λαμβάνοντες alongside 5:1 connects reception with faith. Whether anyone finally refuses and what then follows are separate questions.",
+    "citation": "PHIL.FS.005 verdict 2, R.ER.ROM5.FAITH_RECEPTION, SRC.NT.ROM.5.18-19",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Those receiving the gift appear in 5:17. Applying that qualification to 5:18 is possible. Verse 19 says that people will be constituted righteous and uses no verb of offering.",
+    "citation": "PHIL.FS.005 verdict 3, R.ER.ROM5.PROVISIONAL_OFFER, SRC.NT.ROM.5.18-19",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα",
+      "senseId": "R.ER.ROM5.PROVISIONAL_OFFER"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Those receiving the gift appear in 5:17. Applying that qualification to 5:18 is possible. Verse 19 says that people will be constituted righteous and uses no verb of offering.",
+    "citation": "PHIL.FS.005 verdict 3, R.ER.ROM5.PROVISIONAL_OFFER, SRC.NT.ROM.5.18-19",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα",
+      "senseId": "PHIL.FS.005.local.4"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Paul balances all who die in Adam with all who will be made alive in Christ. The future passive ζῳοποιηθήσονται predicates life of the second group. The parallel allows both groups the same extent.",
+    "citation": "PHIL.FS.005 verdict 4, PHIL.FS.005.local.4, SRC.NT.ROM.5.12-21, SRC.NT.ROM.5.18-19, SRC.NT.1COR.15.12-28, SRC.NT.ACTS.3.21, SRC.NT.COL.1.15-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. The abolition of death and ‘God all in all’ give the argument cosmic scope. Resurrection allows distinct subsequent judgments. A conclusion about the free assent of each person needs more than vivification or subjection.",
+    "citation": "PHIL.FS.005 verdict 5, R.ER.1COR15.UNIVERSAL_VIVIFICATION, SRC.NT.1COR.15.12-28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα",
+      "senseId": "R.ER.1COR15.UNIVERSAL_VIVIFICATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The abolition of death and ‘God all in all’ give the argument cosmic scope. Resurrection allows distinct subsequent judgments. A conclusion about the free assent of each person needs more than vivification or subjection.",
+    "citation": "PHIL.FS.005 verdict 5, R.ER.1COR15.UNIVERSAL_VIVIFICATION, SRC.NT.1COR.15.12-28",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα",
+      "senseId": "R.ER.1COR15.TAGMA_RESTRICTED"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The phrase in Christ can delimit the second πάντες and v. 23 names his people. This reading must still explain the abolition of death and the comprehensive language of v. 28.",
+    "citation": "PHIL.FS.005 verdict 6, R.ER.1COR15.TAGMA_RESTRICTED, SRC.NT.1COR.15.12-28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V7",
+    "action": {
+     "selectWitness": {
+      "site": "decision7",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Underfoot imagery applies even to death, an enemy to be abolished. Subordination expresses an order of authority. The disposition of a personal subject needs its own evidence.",
+    "citation": "PHIL.FS.005 verdict 7, R.PHIL.FS005.R1, SRC.NT.1COR.15.12-28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R8",
+    "action": {
+     "selectSense": {
+      "site": "decision8",
+      "lemmaName": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα",
+      "senseId": "R.GA.ACTS3.21.NON_COERCIVE_UNIVERSAL_OFFER"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Whether ὧν identifies the things promised or the times announced, Acts 3:19 calls the hearers to turn and 3:23 warns those who refuse to listen.",
+    "citation": "PHIL.FS.005 verdict 8, R.GA.ACTS3.21.NON_COERCIVE_UNIVERSAL_OFFER, SRC.NT.ACTS.3.21",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q9",
+    "action": {
+     "selectWitness": {
+      "site": "decision9",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. ἀποκατάστασις names restoration and πάντων gives it breadth. Neither possible antecedent of ὧν specifies the eventual willing response of every individual.",
+    "citation": "PHIL.FS.005 verdict 9, R.GA.ACTS3.21.UNIVERSAL_RESTORATION, SRC.NT.ACTS.3.21",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R9",
+    "action": {
+     "selectSense": {
+      "site": "decision9",
+      "lemmaName": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα",
+      "senseId": "R.GA.ACTS3.21.UNIVERSAL_RESTORATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "ἀποκατάστασις names restoration and πάντων gives it breadth. Neither possible antecedent of ὧν specifies the eventual willing response of every individual.",
+    "citation": "PHIL.FS.005 verdict 9, R.GA.ACTS3.21.UNIVERSAL_RESTORATION, SRC.NT.ACTS.3.21",
+    "requires": [
+     "Q9"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R10",
+    "action": {
+     "selectSense": {
+      "site": "decision10",
+      "lemmaName": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα",
+      "senseId": "R.ER.COL1.COSMIC_RESTORATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The object τὰ πάντα in 1:20 recalls what was created in 1:16. The earth and heaven pair gives the peace made through the cross cosmic scope.",
+    "citation": "PHIL.FS.005 verdict 10, R.ER.COL1.COSMIC_RESTORATION, SRC.NT.COL.1.15-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R11",
+    "action": {
+     "selectSense": {
+      "site": "decision11",
+      "lemmaName": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα",
+      "senseId": "R.ER.COL1.PACIFICATION_ORDER"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The defeated powers in 2:15 give a sense in which an entire order can be reconciled while the personal response of each enemy remains a further question.",
+    "citation": "PHIL.FS.005 verdict 11, R.ER.COL1.PACIFICATION_ORDER, SRC.NT.COL.1.15-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "P46 preserves Rom 5:18-19 with local damage. At 5:18 א has ἀνθρώπου written then cancelled after the first ἑνός. At 1 Cor 15:24 A reads present-stem παραδιδῷ for handing over the kingdom. Paul brings the enemies of Ps 109:1 LXX (MT 110:1) together with the ‘all things’ of Ps 8:7 LXX and excepts the one who subjects them in 1 Cor 15:27. In Acts 3:21 the genitive plural ὧν can refer by attraction to the things promised or refer to the times of restoration. The prophets' announcement of ‘these days’ in 3:24 supports the latter. Col 1:20 pairs earth and heaven in peace through the cross. P46 lacks 1:15, reads ὅτι πάντα δι᾽ αὐτοῦ in 1:16 and retains the second δι᾽ αὐτοῦ after the cross in its corrected 1:20. Col 1:23 addresses hearers conditionally, and 2:15 depicts disarmed powers."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "διά"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "ἄρα"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "δέω"
+      ]
+     },
+     {
+      "site": "S4B0",
+      "status": "extant",
+      "contains": [
+       "ὅς"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. The two heads act for the same humanity",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nThe two heads act for the same humanity\nThe repeated prepositional phrase has the same wording and the future in v. 19 describes an effective outcome. Extending that effect to each person requires a scope judgment. No recovery rate follows."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. The two heads act for the same humanity",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nThe two heads act for the same humanity\nThe repeated prepositional phrase has the same wording and the future in v. 19 describes an effective outcome. Extending that effect to each person requires a scope judgment. No recovery rate follows."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. The recipients in 5:17 receive by faith",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nThe recipients in 5:17 receive by faith\nReading λαμβάνοντες alongside 5:1 connects reception with faith. Whether anyone finally refuses and what then follows are separate questions."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. The recipients in 5:17 receive by faith",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nThe recipients in 5:17 receive by faith\nReading λαμβάνοντες alongside 5:1 connects reception with faith. Whether anyone finally refuses and what then follows are separate questions."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. Provision reaches all and is realized in those who receive",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Constrained\nProvision reaches all and is realized in those who receive\nThose receiving the gift appear in 5:17. Applying that qualification to 5:18 is possible. Verse 19 says that people will be constituted righteous and uses no verb of offering."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. Provision reaches all and is realized in those who receive",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Constrained\nProvision reaches all and is realized in those who receive\nThose receiving the gift appear in 5:17. Applying that qualification to 5:18 is possible. Verse 19 says that people will be constituted righteous and uses no verb of offering."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. The two occurrences of πάντες can embrace the same humanity in death and vivification",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nThe two occurrences of πάντες can embrace the same humanity in death and vivification\nPaul balances all who die in Adam with all who will be made alive in Christ. The future passive ζῳοποιηθήσονται predicates life of the second group. The parallel allows both groups the same extent."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. The two occurrences of πάντες can embrace the same humanity in death and vivification",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nThe two occurrences of πάντες can embrace the same humanity in death and vivification\nPaul balances all who die in Adam with all who will be made alive in Christ. The future passive ζῳοποιηθήσονται predicates life of the second group. The parallel allows both groups the same extent."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. Universal vivification and subjection point toward universal free reconciliation",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Constrained\nUniversal vivification and subjection point toward universal free reconciliation\nThe abolition of death and ‘God all in all’ give the argument cosmic scope. Resurrection allows distinct subsequent judgments. A conclusion about the free assent of each person needs more than vivification or subjection."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. Universal vivification and subjection point toward universal free reconciliation",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Constrained\nUniversal vivification and subjection point toward universal free reconciliation\nThe abolition of death and ‘God all in all’ give the argument cosmic scope. Resurrection allows distinct subsequent judgments. A conclusion about the free assent of each person needs more than vivification or subjection."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. Those made alive are all who belong to Christ",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nThose made alive are all who belong to Christ\nThe phrase in Christ can delimit the second πάντες and v. 23 names his people. This reading must still explain the abolition of death and the comprehensive language of v. 28."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. Those made alive are all who belong to Christ",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nThose made alive are all who belong to Christ\nThe phrase in Christ can delimit the second πάντες and v. 23 names his people. This reading must still explain the abolition of death and the comprehensive language of v. 28."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record7",
+    "label": "Recorded as Linguistically Ruled Out. The verb of subjection itself guarantees the willing conversion of every enemy",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Ruled Out\nThe verb of subjection itself guarantees the willing conversion of every enemy\nUnderfoot imagery applies even to death, an enemy to be abolished. Subordination expresses an order of authority. The disposition of a personal subject needs its own evidence."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply7",
+    "label": "Apply exclusion of The verb of subjection itself guarantees the willing conversion of every enemy",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Ruled Out\nThe verb of subjection itself guarantees the willing conversion of every enemy\nUnderfoot imagery applies even to death, an enemy to be abolished. Subordination expresses an order of authority. The disposition of a personal subject needs its own evidence."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V7"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record8",
+    "label": "Recorded as Linguistically Admissible. Prophetic restoration accompanies a genuine summons to turn",
+    "evidence": [
+     {
+      "site": "decision8",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nProphetic restoration accompanies a genuine summons to turn\nWhether ὧν identifies the things promised or the times announced, Acts 3:19 calls the hearers to turn and 3:23 warns those who refuse to listen."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply8",
+    "label": "Test reading. Prophetic restoration accompanies a genuine summons to turn",
+    "evidence": [
+     {
+      "site": "decision8",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nProphetic restoration accompanies a genuine summons to turn\nWhether ὧν identifies the things promised or the times announced, Acts 3:19 calls the hearers to turn and 3:23 warns those who refuse to listen."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R8"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record9",
+    "label": "Recorded as Linguistically Constrained. The promised restoration includes the eventual willing return of every person",
+    "evidence": [
+     {
+      "site": "decision9",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Constrained\nThe promised restoration includes the eventual willing return of every person\nἀποκατάστασις names restoration and πάντων gives it breadth. Neither possible antecedent of ὧν specifies the eventual willing response of every individual."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply9",
+    "label": "Test subject to the recorded constraint. The promised restoration includes the eventual willing return of every person",
+    "evidence": [
+     {
+      "site": "decision9",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Constrained\nThe promised restoration includes the eventual willing return of every person\nἀποκατάστασις names restoration and πάντων gives it breadth. Neither possible antecedent of ὧν specifies the eventual willing response of every individual."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R9"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record10",
+    "label": "Recorded as Linguistically Admissible. Reconciliation embraces all creation",
+    "evidence": [
+     {
+      "site": "decision10",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nReconciliation embraces all creation\nThe object τὰ πάντα in 1:20 recalls what was created in 1:16. The earth and heaven pair gives the peace made through the cross cosmic scope."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply10",
+    "label": "Test reading. Reconciliation embraces all creation",
+    "evidence": [
+     {
+      "site": "decision10",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nReconciliation embraces all creation\nThe object τὰ πάντα in 1:20 recalls what was created in 1:16. The earth and heaven pair gives the peace made through the cross cosmic scope."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R10"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record11",
+    "label": "Recorded as Linguistically Admissible. Cosmic peace includes the pacification of hostile powers",
+    "evidence": [
+     {
+      "site": "decision11",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nCosmic peace includes the pacification of hostile powers\nThe defeated powers in 2:15 give a sense in which an entire order can be reconciled while the personal response of each enemy remains a further question."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply11",
+    "label": "Test reading. Cosmic peace includes the pacification of hostile powers",
+    "evidence": [
+     {
+      "site": "decision11",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα\nLinguistically Admissible\nCosmic peace includes the pacification of hostile powers\nThe defeated powers in 2:15 give a sense in which an entire order can be reconciled while the personal response of each enemy remains a further question."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R11"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.FS.005",
+    "hingeOrDomain": "Hinge 4, the scope and manner of reconciliation",
+    "title": "All in Adam, all in Christ, and all things under his feet",
+    "sourceIds": [
+     "SRC.NT.ROM.5.12-21",
+     "SRC.NT.ROM.5.18-19",
+     "SRC.NT.1COR.15.12-28",
+     "SRC.NT.ACTS.3.21",
+     "SRC.NT.COL.1.15-20"
+    ],
+    "language": "Greek",
+    "originalPhrase": "εἰς πάντας ἀνθρώπους / πάντες ζῳοποιηθήσονται / πάντα ἐν πᾶσιν / ἀποκαταστάσεως πάντων / ἀποκαταλλάξαι τὰ πάντα",
+    "transliteration": "eis pantas anthrōpous / pantes zōopoiēthēsontai / panta en pasin / apokatastaseōs pantōn / apokatallaxai ta panta",
+    "morphologicalAndSyntacticAnalysis": "Rom 5:18 repeats εἰς πάντας ἀνθρώπους in two verbless clauses. Verse 19 repeats οἱ πολλοί and balances an aorist passive, were constituted sinners, with a future passive, will be constituted righteous. In 1 Cor 15:22 each πάντες stands within an Adam or Christ phrase. Verse 23 specifies an order and names those who belong to Christ. In vv. 25-28 enemies, death, and the Son all figure in the account of subjection. The Son's own subjection makes voluntary subjection intelligible. The verb ὑποτάσσω leaves the mode of each enemy's submission open.",
+    "secondTempleAndManuscriptEvidence": "P46 preserves Rom 5:18-19 with local damage. At 5:18 א has ἀνθρώπου written then cancelled after the first ἑνός. At 1 Cor 15:24 A reads present-stem παραδιδῷ for handing over the kingdom. Paul brings the enemies of Ps 109:1 LXX (MT 110:1) together with the ‘all things’ of Ps 8:7 LXX and excepts the one who subjects them in 1 Cor 15:27. In Acts 3:21 the genitive plural ὧν can refer by attraction to the things promised or refer to the times of restoration. The prophets' announcement of ‘these days’ in 3:24 supports the latter. Col 1:20 pairs earth and heaven in peace through the cross. P46 lacks 1:15, reads ὅτι πάντα δι᾽ αὐτοῦ in 1:16 and retains the second δι᾽ αὐτοῦ after the cross in its corrected 1:20. Col 1:23 addresses hearers conditionally, and 2:15 depicts disarmed powers.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.ER.ROM5.UNIVERSAL_SYMMETRY",
+      "readingLabel": "The two heads act for the same humanity",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The repeated prepositional phrase has the same wording and the future in v. 19 describes an effective outcome. Extending that effect to each person requires a scope judgment. No recovery rate follows."
+     },
+     {
+      "readingId": "R.ER.ROM5.FAITH_RECEPTION",
+      "readingLabel": "The recipients in 5:17 receive by faith",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Reading λαμβάνοντες alongside 5:1 connects reception with faith. Whether anyone finally refuses and what then follows are separate questions."
+     },
+     {
+      "readingId": "R.ER.ROM5.PROVISIONAL_OFFER",
+      "readingLabel": "Provision reaches all and is realized in those who receive",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Those receiving the gift appear in 5:17. Applying that qualification to 5:18 is possible. Verse 19 says that people will be constituted righteous and uses no verb of offering."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "The two occurrences of πάντες can embrace the same humanity in death and vivification",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Paul balances all who die in Adam with all who will be made alive in Christ. The future passive ζῳοποιηθήσονται predicates life of the second group. The parallel allows both groups the same extent."
+     },
+     {
+      "readingId": "R.ER.1COR15.UNIVERSAL_VIVIFICATION",
+      "readingLabel": "Universal vivification and subjection point toward universal free reconciliation",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "The abolition of death and ‘God all in all’ give the argument cosmic scope. Resurrection allows distinct subsequent judgments. A conclusion about the free assent of each person needs more than vivification or subjection."
+     },
+     {
+      "readingId": "R.ER.1COR15.TAGMA_RESTRICTED",
+      "readingLabel": "Those made alive are all who belong to Christ",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The phrase in Christ can delimit the second πάντες and v. 23 names his people. This reading must still explain the abolition of death and the comprehensive language of v. 28."
+     },
+     {
+      "readingId": "R.PHIL.FS005.R1",
+      "readingLabel": "The verb of subjection itself guarantees the willing conversion of every enemy",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Underfoot imagery applies even to death, an enemy to be abolished. Subordination expresses an order of authority. The disposition of a personal subject needs its own evidence."
+     },
+     {
+      "readingId": "R.GA.ACTS3.21.NON_COERCIVE_UNIVERSAL_OFFER",
+      "readingLabel": "Prophetic restoration accompanies a genuine summons to turn",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Whether ὧν identifies the things promised or the times announced, Acts 3:19 calls the hearers to turn and 3:23 warns those who refuse to listen."
+     },
+     {
+      "readingId": "R.GA.ACTS3.21.UNIVERSAL_RESTORATION",
+      "readingLabel": "The promised restoration includes the eventual willing return of every person",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "ἀποκατάστασις names restoration and πάντων gives it breadth. Neither possible antecedent of ὧν specifies the eventual willing response of every individual."
+     },
+     {
+      "readingId": "R.ER.COL1.COSMIC_RESTORATION",
+      "readingLabel": "Reconciliation embraces all creation",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The object τὰ πάντα in 1:20 recalls what was created in 1:16. The earth and heaven pair gives the peace made through the cross cosmic scope."
+     },
+     {
+      "readingId": "R.ER.COL1.PACIFICATION_ORDER",
+      "readingLabel": "Cosmic peace includes the pacification of hostile powers",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The defeated powers in 2:15 give a sense in which an entire order can be reconciled while the personal response of each enemy remains a further question."
+     }
+    ],
+    "frictionResolutionSummary": "The parallel clauses support a common human scope for vivification. The formal result requires the background conditions for each will, the exclusion of final clear-eyed refusal, welcome, and noncoercion to conclude universal free reconciliation.",
+    "formalWitnessTheorem": "DDF.Rivals.UniversalReconciliationSteelman.universal_free_reconciliation",
+    "witnessModuleName": "DDF.Rivals.UniversalReconciliationSteelman",
+    "witnessTypeSignature": "∀ {p : DDF.Rivals.UniversalReconciliationSteelman.Reception} {Creature : Type u_1} (life : Creature → DDF.Rivals.UniversalReconciliationSteelman.FiniteRationalWill), (∀ (c : Creature), DDF.Rivals.UniversalReconciliationSteelman.Background (life c)) → (∀ (c : Creature), DDF.Rivals.UniversalReconciliationSteelman.NoClearEyedFinalChoiceOfEvil (life c)) → DDF.Rivals.UniversalReconciliationSteelman.WelcomesConsent p → DDF.Rivals.UniversalReconciliationSteelman.NonCoercion p → ∀ (c : Creature), DDF.Rivals.UniversalReconciliationSteelman.FreelyReconciled (life c) p",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.ROM.5.12-21",
+     "kind": "Scripture",
+     "title": "Romans 5:12-21 (Sin, death and the reign of grace)",
+     "sourceDigest": "c7aaee2ac3d688d3804bcafc0a7297ca8d2533fd262b708f8c3541d956df3e04",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Sinaiticus (01) / Vaticanus (03)",
+       "variantNote": "Read v. 12 against the reign of death in vv. 13-14, the contrasts of vv. 15-17, the resumed comparison in vv. 18-19 and the law and grace in vv. 20-21.",
+       "stability": "In 01 at 5:18 the first ἑνός is followed by a cancelled ἀνθρώπου. Distinguish the first inscription from the surviving corrected clause."
+      },
+      {
+       "editionOrManuscript": "P46",
+       "variantNote": "The extant Romans text begins at 5:17. It does not witness v. 12 or its ἐφ’ ᾧ.",
+       "stability": "Local damage also limits the comparison in vv. 17-21."
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 5:12-21",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.ROM.5.18-19",
+     "kind": "Scripture",
+     "title": "Romans 5:18-19: Universal-Form Parallel of Trespass and Righteousness",
+     "sourceDigest": "65b32f83d6131b0c4eff217607e76a551a646a81af7623910330279f8ce8156f",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02) / Codex Claromontanus (06)",
+       "variantNote": "P46 preserves both vv. 18 and 19, with local damage. In v. 18, א has a cancelled ἀνθρώπου after the first ἑνός in the trespass clause. The corrected reading omits it.",
+       "stability": "Both sides of the Adam comparison survive in P46."
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 5:18-19",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.1COR.15.12-28",
+     "kind": "Scripture",
+     "title": "1 Corinthians 15:12-28: Christ's Resurrection as the Basis of Faith, Adam-Christ, and Subjection of All",
+     "sourceDigest": "7c63fc5b74c7f4b0c1e65ff4e863b0dc185aa8a31caa268f02bcd0d331d9a5eb",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03)",
+       "variantNote": "In v. 24, A, א and corrected P46 read present-stem παραδιδῷ, as printed in NA28. The aorist variant is παραδῷ. In the closing clause of v. 28, A and B omit τὰ before πάντα ἐν πᾶσιν, while א includes it. NA28 brackets the article.",
+       "stability": "High stability; minor bracketed article in v. 28"
+      }
+     ],
+     "blocks": "grc/07-1corinthians.tlr|1CO 15:12-28",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.ACTS.3.21",
+     "kind": "Scripture",
+     "title": "Acts 3:21 (The times of restoration)",
+     "sourceDigest": "ea7631fa9609237297b658329b4596567d162faaf396100cdb1323826fd79f21",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "The restoration phrase is followed by a relative clause about what God spoke through the prophets. The wider speech also calls the audience to turn back.",
+       "stability": "The totalizing expression and its prophetic qualification belong together."
+      },
+      {
+       "editionOrManuscript": "Vaticanus (B)",
+       "variantNote": "The codex preserves the plural times, restoration, πάντων and the following relative pronoun.",
+       "stability": "The words at issue in delimiting restoration are attested."
+      }
+     ],
+     "blocks": "grc/05-acts.tlr|ACT 3:21",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.COL.1.15-20",
+     "kind": "Scripture",
+     "title": "Colossians 1:15-20: Image of the Invisible God, Firstborn, and Cosmic Reconciliation",
+     "sourceDigest": "c14cbfdc4a1aabd1020e9bd61793e69efc37c03e7c2d58602688964576680586",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03)",
+       "variantNote": "P46 lacks v. 15 at the break between leaves. In the second creation clause of v. 16 it reads ὅτι πάντα δι᾽ αὐτοῦ. In v. 20 its corrected text includes the second δι᾽ αὐτοῦ after the cross. A also includes the phrase, B omits it, and NA28 brackets it.",
+       "stability": "The firstborn title falls in a lacuna in P46. The repeated phrase in v. 20 varies across witnesses."
+      }
+     ],
+     "blocks": "grc/12-colossians.tlr|COL 1:15-20",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.ER.ROM5.UNIVERSAL_SYMMETRY",
+     "sourceId": "SRC.NT.ROM.5.18-19",
+     "label": "The two all-humanity clauses have symmetrical scope",
+     "originalBasis": "Exact repetition of εἰς πάντας ἀνθρώπους (v. 18) and οἱ πολλοί (v. 19) supports scope parity. Actual final participation of each person requires a further theological premise and supplies no quantitative rate",
+     "formalParameterTag": "finality.scope.rom5_universal_symmetry",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.ROM5.FAITH_RECEPTION",
+     "sourceId": "SRC.NT.ROM.5.18-19",
+     "label": "Read justification in light of reception by faith",
+     "originalBasis": "Verse 17 names those receiving the gift. Identifying reception with faith draws on 5:1. A permanent refusal or its outcome would require further premises.",
+     "formalParameterTag": "finality.scope.rom5_faith_reception",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.ROM5.PROVISIONAL_OFFER",
+     "sourceId": "SRC.NT.ROM.5.18-19",
+     "label": "Universal objective provision of justification toward all humanity, actualized conditionally through faith",
+     "originalBasis": "Preposition εἰς ('toward/for all people') denotes universal scope of Christ's righteous provision without forcing non-consenting wills",
+     "formalParameterTag": "finality.scope.rom5_universal_provision_conditional_reception",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.1COR15.UNIVERSAL_VIVIFICATION",
+     "sourceId": "SRC.NT.1COR.15.12-28",
+     "label": "Universal reconciliation trajectory culminating in all humans made alive and God all in all",
+     "originalBasis": "Symmetrical πάντες in v. 22 (ἐν τῷ Ἀδὰμ ... ἐν τῷ Χριστῷ πάντες ζῳοποιηθήσονται) coupled with abolition of death and ὁ θεὸς πάντα ἐν πᾶσιν (v. 28)",
+     "formalParameterTag": "finality.scope.1cor15_universal_vivification",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.1COR15.TAGMA_RESTRICTED",
+     "sourceId": "SRC.NT.1COR.15.12-28",
+     "label": "Order-bounded resurrection restricting life in Christ to those who belong to Christ",
+     "originalBasis": "v. 23 defines the harvested order specifically as ἀπαρχὴ Χριστός, ἔπειτα οἱ τοῦ Χριστοῦ, while hostile powers are subjugated rather than saved",
+     "formalParameterTag": "finality.scope.1cor15_believers_only_order",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.FS005.R1",
+     "sourceId": "SRC.NT.1COR.15.12-28",
+     "label": "The verb of subjection itself guarantees the willing conversion of every enemy",
+     "originalBasis": "Underfoot imagery applies even to death, an enemy to be abolished. Subordination expresses an order of authority. The disposition of a personal subject needs its own evidence.",
+     "formalParameterTag": "philology.ruled_out.fs005.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.ACTS3.21.NON_COERCIVE_UNIVERSAL_OFFER",
+     "sourceId": "SRC.NT.ACTS.3.21",
+     "label": "Restoration fulfills the prophets' promises with a genuine call to repent",
+     "originalBasis": "The relative ὧν connects the scope of restoration to what God announced. Acts 3:19 calls the hearers to turn, and Acts 3:23 warns those who refuse to listen. Renewing the promised order can allow a universally extended invitation whose reception remains open.",
+     "formalParameterTag": "finality.scope.non_coercive_universal_offer",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.ACTS3.21.UNIVERSAL_RESTORATION",
+     "sourceId": "SRC.NT.ACTS.3.21",
+     "label": "The promised restoration ultimately includes every person",
+     "originalBasis": "The genitive πάντων gives restoration a potentially comprehensive scope. Reading the prophetic promises as encompassing every creature yields eventual reconciliation, including the eventual willing return of those now resistant.",
+     "formalParameterTag": "finality.scope.universal_restoration",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.COL1.COSMIC_RESTORATION",
+     "sourceId": "SRC.NT.COL.1.15-20",
+     "label": "Universal cosmic reconciliation of all estranged earthly and heavenly creatures",
+     "originalBasis": "δι᾽ αὐτοῦ ἀποκαταλλάξαι τὰ πάντα εἰς αὐτόν, εἰρηνοποιήσας ... εἴτε τὰ ἐπὶ τῆς γῆς εἴτε τὰ ἐν τοῖς οὐρανοῖς",
+     "formalParameterTag": "finality.scope.col1_universal_cosmic_reconciliation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.COL1.PACIFICATION_ORDER",
+     "sourceId": "SRC.NT.COL.1.15-20",
+     "label": "Cosmic pacification and ordered subjection without universal individual salvation",
+     "originalBasis": "Reading ἀποκαταλλάξαι τὰ πάντα alongside Col 2:15 (disarming hostile powers) and Col 1:23 (conditional perseverance in faith)",
+     "formalParameterTag": "finality.scope.col1_pacification_and_believer_reconciliation",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T02_COMMISSIONED_AGENT_ADOPTIONISM",
+     "verdict": "honest_open_hinge",
+     "sharedSources": [
+      "SRC.NT.COL.1.15-20"
+     ]
+    },
+    {
+     "id": "T04_PATRISTIC_UNIVERSALISM",
+     "verdict": "honest_open_hinge",
+     "sharedSources": [
+      "SRC.NT.1COR.15.12-28",
+      "SRC.NT.ROM.5.18-19"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. The two heads act for the same humanity",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. The recipients in 5:17 receive by faith",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. Provision reaches all and is realized in those who receive",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. The two occurrences of πάντες can embrace the same humanity in death and vivification",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. Universal vivification and subjection point toward universal free reconciliation",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. Those made alive are all who belong to Christ",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "Review7",
+   "description": "Apply exclusion of The verb of subjection itself guarantees the willing conversion of every enemy",
+   "selected": [
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "Review8",
+   "description": "Test reading. Prophetic restoration accompanies a genuine summons to turn",
+   "selected": [
+    "R8"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "Review9",
+   "description": "Test subject to the recorded constraint. The promised restoration includes the eventual willing return of every person",
+   "selected": [
+    "Q9",
+    "R9"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "Review10",
+   "description": "Test reading. Reconciliation embraces all creation",
+   "selected": [
+    "R10"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "Review11",
+   "description": "Test reading. Cosmic peace includes the pacification of hostile powers",
+   "selected": [
+    "R11"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8fff3b7ecc5dd3db05c5abe92a0f46881708aadf460bc0f334351b408afe90f7"
+  }
+ ]
+}

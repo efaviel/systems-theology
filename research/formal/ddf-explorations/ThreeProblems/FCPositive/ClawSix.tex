@@ -1,0 +1,69 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\title{Six common satellites for the nine-point claw}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+Let \(V=[9]\), \(H=\{123,145,267,389\}\), and let
+\(w=(2,2,2,1,1,1,1,1,1)\). Write
+\(q(s)=2\sum_{i\in s}w_i-12\) and \(Q(D)=\sum_{s\in D}q(s)\).
+For every \(t\ge6\), the four-uniform family
+\[
+  \{E\cup\{y\}:E\in H,\ y\in[t]\}
+\]
+on \(V\sqcup[t]\) satisfies Poonen's criterion with old weights \(tw_i\)
+and weight \(12\) on each satellite.
+
+The proof uses two finite inequalities. An old stable test \(D\) satisfies
+\(Q(D)\ge0\), by the strictly checked nine-point terminal inequality in
+\texttt{ClawTerminal.lean} and the spanning calculation in
+\texttt{ClawTight.lean}. For old union-closed \(M,D\), suppose both are
+stable under adjoining \(H\), and
+\[
+   m\cup E\in D,\qquad m\cup d\in D
+   \quad(m\in M,\ E\in H,\ d\in D).
+\]
+Then
+\[
+           2(|M|-|D|)\le Q(D).                                      \tag{1}
+\]
+Indeed \(M\) below a new point and \(D\) above it comprise a union-closed
+test stable under the eight generators \(E,E\cup\{*\}\), \(E\in H\).
+Charge \(-2\) to each lower mask and \(2+q(s)\) to each upper mask.
+The exact certificate for nonnegativity has \(1,687\) nodes, \(12,269\)
+integral augmenting paths and \(94,355\) arc references. Running
+\texttt{ClawGap.py} with its \texttt{--fresh} switch regenerates the tree,
+replays every path and emits the signed-transfer Lean source.
+
+For a stable test on \(V\sqcup[t]\), let \(A_U\) be its exact old slice at
+satellite set \(U\). Every nonempty satellite trace has an old stable
+slice. For any such upper slice \(D=A_U\), let \(M\) consist of all old
+\(s\) such that \(s\cup E\in D\) for every \(E\in H\), and \(s\cup d\in D\)
+for every \(d\in D\). Stability and union closure give \(D\subseteq M\).
+The union of two members of \(M\) has the defining properties, by successively
+adjoining them to \(E\) or \(d\). Also \(s\cup E\in D\subseteq M\).
+Thus \(M,D\) satisfy (1), and \(Q(M)\ge0\).
+
+Every old set in any immediate predecessor \(A_{U\setminus\{y\}}\)
+belongs to \(M\). A missing \(s\notin D\) can occur in at most one
+predecessor, since the union of its copies from distinct predecessors
+would put \(s\) in \(D\). Consequently, when \(|U|\ge2\),
+\[
+ \sum_{y\in U}\bigl(|D|-|A_{U\setminus\{y\}}|\bigr)
+       \ge-(|M|-|D|)\ge-Q(D)/2.
+\]
+For a singleton \(U\), put \(A=A_\varnothing\). Since \(A\subseteq M\)
+and \(1-q(s)/12\ge0\), we have
+\[
+  |A|-Q(A)/12\le |M|-Q(M)/12\le |M|.
+\]
+It follows that \(|D|-|A|+Q(A)/12\ge-Q(D)/2\) also on this edge.
+
+For every nonempty \(U\), its old contribution \(tQ(A_U)\) pays
+\(6Q(A_U)\) because \(t\ge6\) and \(Q(A_U)\ge0\). Multiplying the
+two edge bounds by \(12\) and summing therefore pays all satellite
+frequency rows. The \(t\) singleton edges use exactly \(tQ(A_\varnothing)\)
+from the empty slice. This proves the asserted criterion.
+\end{document}

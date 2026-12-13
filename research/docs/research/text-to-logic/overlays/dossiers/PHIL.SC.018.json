@@ -1,0 +1,598 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.018",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.018",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "615979ac7aaf96bfb1c24ba580916a007b0aade25fa48da6687dd57a078e9bb2"
+    },
+    "text": "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר",
+    "status": "extant",
+    "editionRef": "PHIL.SC.018 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.018",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "cccb8722cf4d15726704117932f3a3d8833cda8256e024e75c9f29d7e9a12429"
+    },
+    "text": "The Great Isaiah Scroll 1QIsaᵃ directly witnesses both texts. At Isa 26:19 (Burrows, plate XXI), 1QIsaᵃ reads third-person plural imperfect יקיצו (‘they will wake’) and ירננו where MT has second-person imperatives הָקִיצוּ וְרַנְּנוּ, matching Daniel 12:2's third-person awakening verb (יָקִיצוּ) alongside Daniel 12:2's sole other Hebrew occurrence of דֵּרָאוֹן from Isa 66:24. At Isa 66:24 (1QIsaᵃ col. LIV, lines 17-18), Qumran aligns with MT on פגרי (‘corpses’) and דראון (‘abhorrence’). LXX Isa 66:24 renders פִּגְרֵי as τὰ κῶλα (‘limbs/carcasses’) and דֵרָאוֹן as εἰς ὅρασιν (‘for a spectacle’). In later Second-Temple reception, Judith 16:17 adapts Isa 66:24's worms and fire by adding conscious weeping in pain, marking an explicit interpretive expansion beyond the Hebrew noun פֶּגֶר.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.018 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ISA 26:19",
+     "startToken": "230260190011",
+     "endToken": "230260190011",
+     "sourceHash": "af1cec3c8d20c6e05957424ae53277d59627e772a2756bb3fdd9066d35c7a4e1"
+    },
+    "text": "חָיָה",
+    "status": "extant",
+    "editionRef": "SRC.OT.ISA.26.19, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ISA 66:22",
+     "startToken": "230660220011",
+     "endToken": "230660220011",
+     "sourceHash": "142e1d483ccd567b40b6a23bb50059e228847f64266c575303cb728c0fb582e0"
+    },
+    "text": "כִּי",
+    "status": "extant",
+    "editionRef": "SRC.OT.WP.ISA.66.22-24, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.DSS.1QISAA",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "1db0288f291f43fccbfa9a39439700215809f6d919499071c1e7e718d0d6ac73"
+    },
+    "text": "Great Isaiah Scroll (1QIsa-a, Qumran Cave 1, Isaiah 40:3 and 53:11)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.DSS.1QISAA registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.LENINGRADENSIS",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "28b3e7d8ab13a4d389bba70810aaa5af48656ba904554cb1deb8353d02d2965b"
+    },
+    "text": "Leningrad Codex, the pointed opening of Genesis",
+    "status": "extant",
+    "editionRef": "SRC.HISX.LENINGRADENSIS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.018",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "b852133893d29b85db2163be6d5573b5ab3b6edff486f20a8d04bfb8dca8a744"
+    },
+    "text": "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר\nLinguistically Admissible\nThe address to dead bodies envisages bodily resurrection\nDirectly sustained by the explicit mortuary vocabulary מֵתֶיךָ, נְבֵלָתִי, and שֹׁכְנֵי עָפָר paired with living, rising, and waking (MT imperative הָקִיצוּ; 1QIsaᵃ imperfect יקיצו echoed in Dan 12:2).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.018 verdict 1, R.OT.ISA.26.19.BODILY_RISING, SRC.OT.ISA.26.19"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.018",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "8e841284e9a756ef791d49e4dc3a83f51beb6f84281ddda72912e36746a9723c"
+    },
+    "text": "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר\nLinguistically Admissible\nFinal destruction reading: the undying worm and unquenched fire consume lifeless corpses (פִּגְרֵי), depicting total, irreversible ruin\nDirectly sustained by plural construct בְּפִגְרֵי (lifeless corpses, matched by 1QIsaᵃ and LXX τὰ κῶλα), with maggots and unquenched fire as the sole grammatical subjects of continuing activity over shameful dead remains (דֵרָאוֹן).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.018 verdict 2, R.OTWP.ISA66.CORPSE_CESSATION_FINALITY, SRC.OT.WP.ISA.66.22-24"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.018",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "5f1834bc3df723da4d3e219f4553aef73289c37e8e3c7658e4b6f77684f67c8e"
+    },
+    "text": "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר\nLinguistically Constrained\nReading Isaiah 66:24 in isolation as predicating ongoing conscious torment of the rebels\nפֶּגֶר designates a dead body rather than a sentient sufferer; attaching conscious pain relies on later Second-Temple and apocalyptic reception (such as Judith 16:17 and Mark 9:48) rather than the Hebrew lexicon of Isa 66:24 itself.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.018 verdict 3, PHIL.SC.018.local.3, SRC.OT.ISA.26.19, SRC.OT.WP.ISA.66.22-24, SRC.HIS.DSS.1QISAA, SRC.HISX.LENINGRADENSIS"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר",
+      "senseId": "R.OT.ISA.26.19.BODILY_RISING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by the explicit mortuary vocabulary מֵתֶיךָ, נְבֵלָתִי, and שֹׁכְנֵי עָפָר paired with living, rising, and waking (MT imperative הָקִיצוּ; 1QIsaᵃ imperfect יקיצו echoed in Dan 12:2).",
+    "citation": "PHIL.SC.018 verdict 1, R.OT.ISA.26.19.BODILY_RISING, SRC.OT.ISA.26.19",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר",
+      "senseId": "R.OTWP.ISA66.CORPSE_CESSATION_FINALITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by plural construct בְּפִגְרֵי (lifeless corpses, matched by 1QIsaᵃ and LXX τὰ κῶλα), with maggots and unquenched fire as the sole grammatical subjects of continuing activity over shameful dead remains (דֵרָאוֹן).",
+    "citation": "PHIL.SC.018 verdict 2, R.OTWP.ISA66.CORPSE_CESSATION_FINALITY, SRC.OT.WP.ISA.66.22-24",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. פֶּגֶר designates a dead body rather than a sentient sufferer; attaching conscious pain relies on later Second-Temple and apocalyptic reception (such as Judith 16:17 and Mark 9:48) rather than the Hebrew lexicon of Isa 66:24 itself.",
+    "citation": "PHIL.SC.018 verdict 3, PHIL.SC.018.local.3, SRC.OT.ISA.26.19, SRC.OT.WP.ISA.66.22-24, SRC.HIS.DSS.1QISAA, SRC.HISX.LENINGRADENSIS",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר",
+      "senseId": "PHIL.SC.018.local.3"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "פֶּגֶר designates a dead body rather than a sentient sufferer; attaching conscious pain relies on later Second-Temple and apocalyptic reception (such as Judith 16:17 and Mark 9:48) rather than the Hebrew lexicon of Isa 66:24 itself.",
+    "citation": "PHIL.SC.018 verdict 3, PHIL.SC.018.local.3, SRC.OT.ISA.26.19, SRC.OT.WP.ISA.66.22-24, SRC.HIS.DSS.1QISAA, SRC.HISX.LENINGRADENSIS",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "The Great Isaiah Scroll 1QIsaᵃ directly witnesses both texts. At Isa 26:19 (Burrows, plate XXI), 1QIsaᵃ reads third-person plural imperfect יקיצו (‘they will wake’) and ירננו where MT has second-person imperatives הָקִיצוּ וְרַנְּנוּ, matching Daniel 12:2's third-person awakening verb (יָקִיצוּ) alongside Daniel 12:2's sole other Hebrew occurrence of דֵּרָאוֹן from Isa 66:24. At Isa 66:24 (1QIsaᵃ col. LIV, lines 17-18), Qumran aligns with MT on פגרי (‘corpses’) and דראון (‘abhorrence’). LXX Isa 66:24 renders פִּגְרֵי as τὰ κῶλα (‘limbs/carcasses’) and דֵרָאוֹן as εἰς ὅρασιν (‘for a spectacle’). In later Second-Temple reception, Judith 16:17 adapts Isa 66:24's worms and fire by adding conscious weeping in pain, marking an explicit interpretive expansion beyond the Hebrew noun פֶּגֶר."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "חָיָה"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "כִּי"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Great Isaiah Scroll (1QIsa-a, Qumran Cave 1, Isaiah 40:3 and 53:11)"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Leningrad Codex, the pointed opening of Genesis"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. The address to dead bodies envisages bodily resurrection",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר\nLinguistically Admissible\nThe address to dead bodies envisages bodily resurrection\nDirectly sustained by the explicit mortuary vocabulary מֵתֶיךָ, נְבֵלָתִי, and שֹׁכְנֵי עָפָר paired with living, rising, and waking (MT imperative הָקִיצוּ; 1QIsaᵃ imperfect יקיצו echoed in Dan 12:2)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. The address to dead bodies envisages bodily resurrection",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר\nLinguistically Admissible\nThe address to dead bodies envisages bodily resurrection\nDirectly sustained by the explicit mortuary vocabulary מֵתֶיךָ, נְבֵלָתִי, and שֹׁכְנֵי עָפָר paired with living, rising, and waking (MT imperative הָקִיצוּ; 1QIsaᵃ imperfect יקיצו echoed in Dan 12:2)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Final destruction reading: the undying worm and unquenched fire consume lifeless corpses (פִּגְרֵי), depicting total, irreversible ruin",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר\nLinguistically Admissible\nFinal destruction reading: the undying worm and unquenched fire consume lifeless corpses (פִּגְרֵי), depicting total, irreversible ruin\nDirectly sustained by plural construct בְּפִגְרֵי (lifeless corpses, matched by 1QIsaᵃ and LXX τὰ κῶλα), with maggots and unquenched fire as the sole grammatical subjects of continuing activity over shameful dead remains (דֵרָאוֹן)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Final destruction reading: the undying worm and unquenched fire consume lifeless corpses (פִּגְרֵי), depicting total, irreversible ruin",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר\nLinguistically Admissible\nFinal destruction reading: the undying worm and unquenched fire consume lifeless corpses (פִּגְרֵי), depicting total, irreversible ruin\nDirectly sustained by plural construct בְּפִגְרֵי (lifeless corpses, matched by 1QIsaᵃ and LXX τὰ κῶλα), with maggots and unquenched fire as the sole grammatical subjects of continuing activity over shameful dead remains (דֵרָאוֹן)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. Reading Isaiah 66:24 in isolation as predicating ongoing conscious torment of the rebels",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר\nLinguistically Constrained\nReading Isaiah 66:24 in isolation as predicating ongoing conscious torment of the rebels\nפֶּגֶר designates a dead body rather than a sentient sufferer; attaching conscious pain relies on later Second-Temple and apocalyptic reception (such as Judith 16:17 and Mark 9:48) rather than the Hebrew lexicon of Isa 66:24 itself."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. Reading Isaiah 66:24 in isolation as predicating ongoing conscious torment of the rebels",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר\nLinguistically Constrained\nReading Isaiah 66:24 in isolation as predicating ongoing conscious torment of the rebels\nפֶּגֶר designates a dead body rather than a sentient sufferer; attaching conscious pain relies on later Second-Temple and apocalyptic reception (such as Judith 16:17 and Mark 9:48) rather than the Hebrew lexicon of Isa 66:24 itself."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.018",
+    "hingeOrDomain": "Isaiah's corpse vocabulary, awakening dust-dwellers, and final ruin of rebel corpses",
+    "title": "Isaiah 26:19 and 66:22-24: nəbēlâ and šōkənê ʿāpār versus pigrê hāʾănāšîm and dērāʾôn",
+    "sourceIds": [
+     "SRC.OT.ISA.26.19",
+     "SRC.OT.WP.ISA.66.22-24",
+     "SRC.HIS.DSS.1QISAA",
+     "SRC.HISX.LENINGRADENSIS"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר / וְיָצְאוּ וְרָאוּ בְּפִגְרֵי הָאֲנָשִׁים הַפֹּשְׁעִים בִּי כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר",
+    "transliteration": "yiḥyû mēteykā nəbēlātî yəqûmûn hāqîṣû wərannənû šōkənê ʿāpār / wəyāṣəʾû wərāʾû bəpigrê hāʾănāšîm happōšəʿîm bî kî tôlaʿtām lōʾ tāmût wəʾiššām lōʾ tikbeh wəhāyû dērāʾôn ləkol-bāśār",
+    "morphologicalAndSyntacticAnalysis": "Two Isaianic passages employ explicit Hebrew corpse vocabulary at opposite eschatological poles. In Isa 26:19 Qal imperfect יִחְיוּ (‘shall live’) governs מֵתֶיךָ (‘your dead’), paralleled by collective feminine singular נְבֵלָתִי (‘my corpse / dead bodies’, with disputed 1cs suffix) governing plural יְקוּמוּן (‘shall rise’), followed by two 2mp imperatives: Hiphil הָקִיצוּ (‘awake!’) and Piel וְרַנְּנוּ (‘and shout for joy!’) addressed directly to the Qal participle construct שֹׁכְנֵי עָפָר (‘dwellers in dust’). Because vv. 17-18 depict national distress as fruitless labor pains, the verse supports both bodily resurrection and communal revival readings. In Isa 66:24, closing the new-creation vision of 66:22-23, the visual object of וְרָאוּ is governed by בְּפִגְרֵי הָאֲנָשִׁים, plural construct of פֶּגֶר (‘lifeless corpse, carcass’). The following causal clause makes feminine תוֹלַעְתָּם (‘their carrion maggot’) and אִשָּׁם (‘their fire’) the grammatical subjects of negated imperfects לֹא תָמוּת and לֹא תִכְבֶּה, depicting unopposed battlefield consumption, while the corpses become דֵרָאוֹן (‘abhorrence’, a rare noun occurring in the Hebrew Bible only here and in Dan 12:2).",
+    "secondTempleAndManuscriptEvidence": "The Great Isaiah Scroll 1QIsaᵃ directly witnesses both texts. At Isa 26:19 (Burrows, plate XXI), 1QIsaᵃ reads third-person plural imperfect יקיצו (‘they will wake’) and ירננו where MT has second-person imperatives הָקִיצוּ וְרַנְּנוּ, matching Daniel 12:2's third-person awakening verb (יָקִיצוּ) alongside Daniel 12:2's sole other Hebrew occurrence of דֵּרָאוֹן from Isa 66:24. At Isa 66:24 (1QIsaᵃ col. LIV, lines 17-18), Qumran aligns with MT on פגרי (‘corpses’) and דראון (‘abhorrence’). LXX Isa 66:24 renders פִּגְרֵי as τὰ κῶλα (‘limbs/carcasses’) and דֵרָאוֹן as εἰς ὅρασιν (‘for a spectacle’). In later Second-Temple reception, Judith 16:17 adapts Isa 66:24's worms and fire by adding conscious weeping in pain, marking an explicit interpretive expansion beyond the Hebrew noun פֶּגֶר.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.OT.ISA.26.19.BODILY_RISING",
+      "readingLabel": "The address to dead bodies envisages bodily resurrection",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by the explicit mortuary vocabulary מֵתֶיךָ, נְבֵלָתִי, and שֹׁכְנֵי עָפָר paired with living, rising, and waking (MT imperative הָקִיצוּ; 1QIsaᵃ imperfect יקיצו echoed in Dan 12:2)."
+     },
+     {
+      "readingId": "R.OTWP.ISA66.CORPSE_CESSATION_FINALITY",
+      "readingLabel": "Final destruction reading: the undying worm and unquenched fire consume lifeless corpses (פִּגְרֵי), depicting total, irreversible ruin",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by plural construct בְּפִגְרֵי (lifeless corpses, matched by 1QIsaᵃ and LXX τὰ κῶλα), with maggots and unquenched fire as the sole grammatical subjects of continuing activity over shameful dead remains (דֵרָאוֹן)."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Reading Isaiah 66:24 in isolation as predicating ongoing conscious torment of the rebels",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "פֶּגֶר designates a dead body rather than a sentient sufferer; attaching conscious pain relies on later Second-Temple and apocalyptic reception (such as Judith 16:17 and Mark 9:48) rather than the Hebrew lexicon of Isa 66:24 itself."
+     }
+    ],
+    "frictionResolutionSummary": "Isaiah 26:19 and 66:24 anchor Daniel 12:2's twin vocabulary of awakening from dust and abhorrence, distinguishing rising dead bodies from lifeless rebel corpses consumed by unopposed maggot and fire. In the formal conditional-immortality model, permanent loss follows decisive refusal while leaving open whether any agent actually refuses decisively.",
+    "formalWitnessTheorem": "DDF.Rivals.ConditionalImmortalitySteelman.permanent_loss_iff",
+    "witnessModuleName": "DDF.Rivals.ConditionalImmortalitySteelman",
+    "witnessTypeSignature": "∀ {P : Type u_1} (f : DDF.Rivals.ConditionalImmortalitySteelman.Facts P) (w : DDF.Rivals.ConditionalImmortalitySteelman.History P) (p : P), Iff (DDF.Rivals.ConditionalImmortalitySteelman.PermanentLoss f DDF.Rivals.ConditionalImmortalitySteelman.conditional w p) (Eq (w p).decisive DDF.Rivals.ConditionalImmortalitySteelman.Reply.refuse)",
+    "witnessAxiomProfile": "propext/Quot"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.ISA.26.19",
+     "kind": "Scripture",
+     "title": "Isaiah 26:19 (A summons to dwellers in dust)",
+     "sourceDigest": "b855b989b0eddc565979bde172f549b35cac40bfdf7098b98da4296c4897294d",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Isaiah 26:19. The plural commands follow words for the dead living and bodies rising. The summons explicitly addresses those who dwell in the dust.",
+       "stability": "MT addresses the dust-dwellers directly even though the form of the preceding noun for corpse is disputed."
+      },
+      {
+       "editionOrManuscript": "1QIsa^a, Isaiah 26:19 (Burrows, plate XXI)",
+       "variantNote": "The scroll reads יקיצו, they will wake, where MT has the imperative הָקִיצוּ, wake up. Daniel 12:2 uses the same third-person verb as the scroll.",
+       "stability": "Both witnesses picture awakening. The scroll states what the dwellers in dust will do."
+      }
+     ],
+     "blocks": "hbo/23-Isa.tlr|ISA 26:19",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.WP.ISA.66.22-24",
+     "kind": "Scripture",
+     "title": "Isaiah 66:22-24 (Enduring new creation and corpses in abhorrence)",
+     "sourceDigest": "ec5f0cc399ef83ceb75c21d38d0a4b3dc148dbc05bebdd8f7a6568be966247b7",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Isaiah 66:22-24. Closes the book of Isaiah by contrasting the enduring new heavens and earth (Isaiah 66:22-23) with worshippers viewing the corpses (pigrê) of rebels outside Jerusalem.",
+       "stability": "Both the word corpses and the negated verbs of dying worm and quenching fire are explicit; their implication for post-mortem consciousness is sharply contested."
+      },
+      {
+       "editionOrManuscript": "1QIsa^a and LXX, Isaiah 66:24",
+       "variantNote": "1QIsa^a agrees with MT on pigrê (corpses) and dērāʾôn (abhorrence); LXX translates pigrê as ta kōla (limbs/carcasses) and dērāʾôn as eis horasin (a spectacle).",
+       "stability": "Ancient witnesses uniformly identify dead bodies as the visual object."
+      }
+     ],
+     "blocks": "hbo/23-Isa.tlr|ISA 66:22-24",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.DSS.1QISAA",
+     "kind": "Historical",
+     "title": "Great Isaiah Scroll (1QIsa-a, Qumran Cave 1, Isaiah 40:3 and 53:11)",
+     "sourceDigest": "df23dc8d3804ce3d6517c96f765899abaa83c1e7edae5404420f4c4d9e8980f8",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.LENINGRADENSIS",
+     "kind": "Historical",
+     "title": "Leningrad Codex, the pointed opening of Genesis",
+     "sourceDigest": "7ce6044b79582b841bf18e69f91d9bcb965b5afde711d517340efa7b8d794771",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.OT.ISA.26.19.BODILY_RISING",
+     "sourceId": "SRC.OT.ISA.26.19",
+     "label": "The address to dead bodies envisages bodily resurrection",
+     "originalBasis": "The dead live, corpses rise, and those who dwell in dust receive a direct summons to awaken. Taking these expressions at their bodily sense makes renewed life for the dead the substance of the promise.",
+     "formalParameterTag": "resurrection.isaiah.bodily_rising",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTWP.ISA66.CORPSE_CESSATION_FINALITY",
+     "sourceId": "SRC.OT.WP.ISA.66.22-24",
+     "label": "Final destruction reading: the undying worm and unquenched fire consume lifeless corpses (פִּגְרֵי), depicting total, irreversible ruin",
+     "originalBasis": "Explicit object בְּפִגְרֵי הָאֲנָשִׁים ('dead bodies/corpses') paired with unopposed fire and carrion maggots evoking shameful battlefield consumption rather than conscious agony",
+     "formalParameterTag": "finality.isa66.corpse_consumption_and_cessation",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7d2ee39d3385f404de48146fddd133d93dc5d8cac74e8341dfc1d4b1230df6e6"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. The address to dead bodies envisages bodily resurrection",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7d2ee39d3385f404de48146fddd133d93dc5d8cac74e8341dfc1d4b1230df6e6"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Final destruction reading: the undying worm and unquenched fire consume lifeless corpses (פִּגְרֵי), depicting total, irreversible ruin",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7d2ee39d3385f404de48146fddd133d93dc5d8cac74e8341dfc1d4b1230df6e6"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. Reading Isaiah 66:24 in isolation as predicating ongoing conscious torment of the rebels",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7d2ee39d3385f404de48146fddd133d93dc5d8cac74e8341dfc1d4b1230df6e6"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7d2ee39d3385f404de48146fddd133d93dc5d8cac74e8341dfc1d4b1230df6e6"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7d2ee39d3385f404de48146fddd133d93dc5d8cac74e8341dfc1d4b1230df6e6"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7d2ee39d3385f404de48146fddd133d93dc5d8cac74e8341dfc1d4b1230df6e6"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7d2ee39d3385f404de48146fddd133d93dc5d8cac74e8341dfc1d4b1230df6e6"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7d2ee39d3385f404de48146fddd133d93dc5d8cac74e8341dfc1d4b1230df6e6"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7d2ee39d3385f404de48146fddd133d93dc5d8cac74e8341dfc1d4b1230df6e6"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7d2ee39d3385f404de48146fddd133d93dc5d8cac74e8341dfc1d4b1230df6e6"
+  }
+ ]
+}

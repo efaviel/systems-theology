@@ -1,0 +1,59 @@
+{
+  "preregistrationId": "PREREG.DDF.EMP.001",
+  "forecastVersion": "ddf-kper041-frozen-v1",
+  "scopeBoundary": "Mechanism-level empirical causal abstraction and clinical triage benchmark testing K.PER.041 (concurrent two-axis medical-first safeguarding vs. single-axis override and a cost-sensitive secular logistic regression rival). Explicitly NOT a supernatural worldview sign trial (scoredWorldviewBF = none).",
+  "frozenBeforeDownload": true,
+  "dataset": {
+    "name": "UCI Machine Learning Repository Heart Disease Multi-Hospital Dataset",
+    "calibrationSite": {
+      "siteId": "cleveland",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.cleveland.data",
+      "role": "Used solely to fit the secular multi-feature logistic regression rival; never scored as held-out test data."
+    },
+    "heldOutExternalSites": [
+      {
+        "siteId": "hungarian",
+        "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.hungarian.data"
+      },
+      {
+        "siteId": "switzerland",
+        "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.switzerland.data"
+      },
+      {
+        "siteId": "va_long_beach",
+        "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.va.data"
+      }
+    ],
+    "targetDefinition": "Binary angiographic coronary artery disease: Y = 1 iff column 13 (num) > 0, else 0. Drop rows only if num is missing.",
+    "missingFeatureRule": "For rule-based policies S and B, an individual missing feature ('?') evaluates conservatively to false without dropping patients. For the secular logistic regression rival, missing numeric features are imputed strictly with Cleveland training-set column means."
+  },
+  "frozenMechanismRules": {
+    "axisA_surfaceSymptom_S": "cp in {1, 2} (typical or atypical angina chest pain; non-anginal cp=3 or asymptomatic cp=4 evaluates to false).",
+    "axisB_objectiveBiomarker_B": "(exang == 1) or (oldpeak >= 1.0) (exercise-induced angina or clinically standard >= 1.0 mm ST-segment depression).",
+    "policyExclusiveSymptomOverride": "Refer iff S (vetoes objective biomarker signal when surface symptom presentation is non-anginal or asymptomatic).",
+    "policyBiomarkerOnly": "Refer iff B.",
+    "policyDdfConcurrentMedicalFirst": "Refer iff (S or B) (K.PER.041 concurrent two-axis no-veto gate).",
+    "policySecularLogisticRival": "L2-regularized logistic regression (lambda = 1.0) trained strictly on Cleveland using standardized features [age, sex, cp==1, cp==2, cp==3, cp==4, trestbps, chol, fbs, restecg, thalach, exang, oldpeak], referring iff predicted probability >= clinicalEvalCost / missedClinicalLoss = 0.10."
+  },
+  "frozenLossMatrix": {
+    "clinicalEvalCost": 1,
+    "missedClinicalLoss": 10,
+    "expectedHarmFormula": "(1 * (TP + FP) + 10 * FN) / N"
+  },
+  "frozenCausalAbstractionSpec": {
+    "bridgeId": "BRG.EMP.01",
+    "lowerOutcomes_O1": "Fin 4: 0=(noRef, noCAD), 1=(noRef, CAD [FN]), 2=(ref, noCAD [FP]), 3=(ref, CAD [TP])",
+    "lowerInterventions_I1": "Fin 3: 0=do(S_only), 1=do(B_only), 2=do(S_or_B_concurrent)",
+    "higherOutcomes_O2": "Bool: true=clinicallySafe_noMissedCAD (o1 != 1), false=missedUrgentCAD (o1 == 1)",
+    "higherInterventions_I2": "Fin 2: 0=singleAxisScreening (midpoint law of i=0 and i=1), 1=concurrentTwoAxisScreening (law of i=2)",
+    "interventionMap_omega": "[0 -> 0, 1 -> 0, 2 -> 1] (surjective)",
+    "proposedAbstraction_tau": "o1 -> (o1 != 1)",
+    "negativeControlAbstraction_tauCtrl": "o1 -> (o1 == 1) (inverted safety label control)",
+    "rubensteinCertificationCriterion": "0 <= eps <= 1/2 and eps < controlError, computed in exact rational arithmetic from held-out external hospital counts."
+  },
+  "frozenPredictions": [
+    "H1 (K.PER.041 dominance over exclusive single-axis override): on the 3 held-out external hospitals combined, expectedHarm(policyDdfConcurrentMedicalFirst) < expectedHarm(policyExclusiveSymptomOverride) and FN_rate(concurrent) < FN_rate(exclusive).",
+    "H2 (Rubenstein empirical causal bridge): exact held-out Rubenstein L1 abstraction error eps <= 1/2 and eps < controlError (negative control).",
+    "H3 (Fair secular rival comparison, outcome-honest): report exact held-out expectedHarm, sensitivity, specificity, and accuracy of policyDdfConcurrentMedicalFirst vs. policySecularLogisticRival without post-hoc tuning."
+  ]
+}

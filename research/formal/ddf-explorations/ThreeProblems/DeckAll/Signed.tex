@@ -1,0 +1,482 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\title{Detecting components from a one-sided boundary count}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+Let \(N_k\) be the least total size of bounded finite strict orders
+which are neither isomorphic nor dual and agree on all five Wave 18
+invariants and all directed induced decks through \(k\).
+Let \(N_k^{\rm conn}\) require both interiors to have connected
+comparability graphs. The total size includes two bounding points.
+We prove two results about possible disconnected minimizers.
+\begin{theorem}\label{main}
+For every \(k\ge357\), every pair attaining \(N_k\) has connected
+interiors. In particular \(N_k=N_k^{\rm conn}\).
+For every \(k\ge147\), a pair attaining \(N_k\) with interiors of
+height at most two implies \(N_k=N_k^{\rm conn}\).
+\end{theorem}
+The first assertion uses an exact finite arithmetic certificate. The
+second can produce a different pair of the same size. We also give
+tests for disconnectedness for arbitrary \(k\). The arguments leave
+the general equality and individual values below the cutoffs open,
+apart from cases covered by earlier computations.
+
+\section{A one-sided moment test}
+
+The removal of the two bounds preserves equality of all the data in
+both directions. The common-component cancellation lemma of
+\texttt{SecondTrial.tex} shows that two interiors attaining \(N_k\)
+share no isomorphic component, for \(k\ge3\). In particular a
+disconnected minimum has no isolates, by its given degree profile.
+If the interior size \(m\) is smaller than \(2k\), both interiors must
+have a component larger than \(k\). Otherwise an order whose components
+have size at most \(k\) has at most one connected \(k\)-subset,
+whereas a larger component has at least two by successively pruning
+leaves of a spanning tree. If both largest components have size at
+most \(k\), recover all component multiplicities by subtracting the
+occurrences inside larger components, in descending order of size.
+
+Suppose \(P\) is the disconnected side and \(H\) is a component smaller
+than its largest. Write
+\[
+ h=|H|,\quad s=m-\max_C|C|,\quad B=m-s-h,\quad d=m-k .
+\]
+Here \(2\le h\le s\le d-1\). Padding both interiors with the same
+number of isolated vertices preserves the decks and leaves all
+nontrivial component counts untouched. This permits use of a common
+upper size \(m\) in the following test, including a smaller common
+card size \(k\) if desired. The \(s\) used after padding includes
+the new isolates.
+
+For each \(b\), let \(P_b,Q_b\) count the induced copies of \(H\)
+having precisely \(b\) outside vertices comparable with at least one
+of their points, and write \(\delta_b=P_b-Q_b\). The equal decks
+give
+\begin{equation}\label{mom}
+ \sum_b \delta_b\,p(b)=0\qquad(\deg p\le k-h).
+\end{equation}
+For the binomial basis of degree \(j\) this counts a copy together with
+\(j\) of its outside neighbours. Deterministic exploration of a connected
+copy from each of its \(h\) roots, recording the \(h-1\) acceptances and
+\(b\) rejections, gives
+\begin{equation}\label{explore}
+  |\delta_b|\le\frac mh\binom{h+b-1}{b}.
+\end{equation}
+The total order used to select the first unexamined neighbour can be
+fixed separately on each host. Connectivity discovers every point of
+the copy, and the record and root determine the copy.
+
+Every copy on the disconnected side lies within one component, so
+\(P_b=0\) for \(b>B\). In particular \(\delta_b\le0\) there. For
+distinct positive integers \(J\subseteq[1,B]\) with
+\[
+            D=|J|\ge d-s+1
+\]
+form the polynomial
+\[
+      p(b)=\prod_{i\in[1,B]\setminus J}(1-b/i).
+\]
+If the degree is even, multiply by \(1-b/(B+1)\). The new degree
+is at most \(B-D+1\le k-h\). We have \(p(0)=1\),
+\(p(b)=0\) on \([1,B]\setminus J\), and \(p(b)\le0\) at all
+integers \(b>B\). For \(j\in J\),
+\begin{equation}\label{node}
+ |p(j)|\le
+ \binom Bj^{-1}\prod_{i\in J,\ i\ne j}\frac{i}{|j-i|}.
+\end{equation}
+This follows by multiplying over all the integers from 1 to \(B\)
+other than \(j\), then deleting the other missing factors.
+Since both \(\delta_b\) and \(p(b)\) are nonpositive above \(B\),
+\eqref{mom} bounds the positive integer
+\(\delta_0=P_0\) by
+\begin{equation}\label{mass}
+ \delta_0\le \frac mh
+ \sum_{j\in J}\frac{\binom{h+j-1}{j}}{\binom Bj}
+                       \prod_{i\in J,\ i\ne j}\frac{i}{|j-i|}.
+\end{equation}
+A value below one proves that the chosen component must be shared.
+The number of required nodes depends on the excess of the
+\emph{largest component} over the card size.
+
+\paragraph{Size bounds used by the certificate.}
+For \(k\ge147\), bound the interior size by
+\[
+ U(k)=\min\left\{
+ \lfloor 3k/2\rfloor+3,\quad
+ 4\lfloor(k-5)/3\rfloor+31,\quad
+ 5\lfloor(k-8)/4\rfloor+66,\quad
+ 8\lfloor k/7\rfloor+233
+ \right\}.
+\]
+The first bound is from \texttt{DeckPaths/Rotor.tex} and
+\texttt{DeckPaths/Parity.tex}. The fourth is from \texttt{Cutoff.tex}.
+Here are the details of the second and third. In the unfolded signed
+face construction of \texttt{DeckParity/VerdictGates.txt}, take \(t=4\)
+or \(5\), keep the positive singletons as ports and add just the full
+face of the instance bit. Attach tails of lengths \(L-1+i\) to port
+\(i\), with \(L\ge2\) and \(0\le i<t\).
+The interior has \(2^{t+1}-3+t(L-2)+\binom t2\) points.
+
+For clarity, every core vertex has degree at least \(t-1\).
+The core is the set of vertices of degree at least three, and its
+connections to tails identify the ports. Distance from the ports gives
+rank, with singleton rank one. Every triple sees precisely its three
+labels at distance two among the positive ports, since the two
+deletion orders give opposite signed singletons. A rank-two vertex
+has \(t-2\) triple parents. Intersecting their supports identifies the
+two labels, and its unique surviving singleton child identifies its
+bit. This works also at \(t=4\), where there are exactly two parents.
+At ranks three through the full rank the child supports and any one
+child's bit recover the vertex. The tails force every label
+individually, so the two instance bits distinguish the cores even
+as uncoloured graphs. The signed deletion rule reverses bit around
+each cube square, so the missing graph is four-cycle-free, including
+its tails. Its two parts each exceed twice its maximum degree. For
+\(t=4\) they already have 12 and 13 points in the core, and the
+maximum degree is four. The same inequalities follow directly for
+\(t=5\). Thus the oriented bipartite complement has connected interior.
+Mixed antichains of its order come from stars of the missing graph.
+The colour sizes and degree multisets are the same in the two
+instances by odd relabeling of the cores and the fixed list of tails.
+This gives all five invariants by the height-two formulas in
+\texttt{DeckParity/VerdictGrid.txt}.
+
+For the deck bijection test the shared tail levels, including the
+ports, and require at least \(t-1\) vertices on each of the \(L\)
+levels. On failure exchange two absent labels in the core and on all
+earlier levels, keeping later vertices fixed. After these tests,
+require \(t-1\) rank-two vertices, and at rank \(r=3,\ldots,t-1\)
+require at least \(\lceil(t-1)/r\rceil\) vertices. A failure at rank
+two leaves two labels unused as singleton endpoints. Exchange those
+labels from rank two upward, fixing the ports. At higher ranks a
+failure gives two labels unused in the selected supports. The signed
+exchange fixes every selected face of that rank and can be used on
+higher ranks alone. Finally require a selected full face. Without
+one the identity works. Choose the first failed test and a
+lexicographically first eligible pair. Each map preserves both choices,
+including the set of used downward endpoints. Every odd relabeling of
+all ranks interchanges the full bits. Restricting it as described
+preserves incidences across its one cut, and applying the same
+rule in the other instance is inverse. Hence the directed decks
+agree for
+\[
+ k<(t-1)L+(t-1)+
+        \sum_{r=3}^{t-1}\left\lceil\frac{t-1}{r}\right\rceil+1 .
+\]
+The two additions to the tail threshold are 5 and 8 at \(t=4,5\).
+The least integer \(L\) meeting the strict inequality gives precisely
+the stated bounds.
+
+\paragraph{Finite certificate.}
+For a block \(K\le k\le K'\), pad to \(m=U(K')<2K\).
+For \(s_0\le s\le s_1\), take \(D=m-K-s_0+1\) and evaluate
+\eqref{mass} at \(h_*=s_1,\ B_*=m-2s_1\). The numerator
+\(\binom{h+j-1}{j}/h\) is nondecreasing in \(h\) for \(j\ge1\),
+since its successive ratio is \((h+j)/(h+1)\).
+The denominator \(\binom Bj\) is nondecreasing in \(B\).
+These substitutions bound every case in the block.
+
+The file \texttt{SignedBlocks.dat} contains 1,245 rectangles covering
+every integer from 357 through 2,212 and every permissible \(s\).
+The last entry in a row selects numerical proposals for the integer
+nodes. \texttt{CheckSigned.py} checks their order, their range and
+every rectangle using integer arithmetic. For each node it rounds
+the corresponding term of \(2^{60}\) times \eqref{mass} upwards,
+then sums. The largest certified numerator is
+\[
+          1152773449051236207 < 2^{60}=1152921504606846976.
+\]
+Consequently each candidate has a common component, contrary to
+minimality. The earlier result of \texttt{Cutoff.tex} covers
+\(k\ge2213\), proving the first claim of Theorem~\ref{main}.
+
+\section{Two ranks and bipartite complementation}
+
+Assume a minimum has height at most two and one interior \(P\) is
+disconnected. Both have no isolates, and each comparison goes from
+a member of the lower rank to a member of the upper rank.
+The joint degree profile fixes both rank sizes. We first recover the
+rank-coloured induced decks through \(k\). In a fixed labelled
+bipartite pattern, count injective embeddings that preserve the
+displayed comparisons, allowing extra ones. The endpoints of every
+displayed comparison must map to the prescribed ranks. Count embeddings
+of the pattern after removing its isolates from the ordinary directed
+decks, then insert the marked isolates by falling factorials of the
+remaining rank sizes. Inclusion and exclusion on the missing cross-rank
+pairs gives induced rank-coloured counts, including patterns with
+isolates. Complementing every cross-rank adjacency therefore preserves
+the directed decks. We denote this bipartite complement by a star.
+
+Let the two rank sizes be \(l,u\). Write \(\delta_L,\Delta_L\) for
+the least and greatest degrees on the lower rank and similarly
+\(\delta_U,\Delta_U\). As \(P\) has at least two nontrivial components,
+no vertex is adjacent to an entire opposite rank. Consequently the
+two complements \(P^*,Q^*\) have no isolates either.
+If a bipartite graph with both ranks occupied in every component
+is disconnected, then
+\[
+        \delta_L+\Delta_L\le u,\qquad\delta_U+\Delta_U\le l.
+\]
+Choose a component containing a lower vertex of maximum degree and
+a different component. The indicated lower degrees are at most the
+two upper part sizes, whose sum is at most \(u\). Use the same argument
+on the other rank. With three or more components both inequalities
+are strict. In the bipartite complement equality reverses the two
+extrema of each rank by subtraction from the opposite rank size.
+Thus, if \(P^*\) or \(Q^*\) is disconnected, both inequalities for
+\(P\) are equalities.
+
+Write the lower rank sizes of the two components of \(P\) as \(p,r\)
+with \(p\le r\), and their upper rank sizes as \(q,s\) with \(q\le s\).
+The equalities imply \(\delta_L=q,\Delta_L=s,\delta_U=p,\Delta_U=r\).
+Indeed, if the maximum degree occurs in the smaller part it is at
+most \(q\) and equality forces both part sizes equal. Otherwise the
+component containing the larger part supplies the upper bound \(s\)
+and the other supplies the upper bound \(q\) on the minimum degree.
+Equality forces both bounds to hold. The two statements on the upper
+rank follow in the same way. Every lower vertex in the component with
+upper size \(q\) has all its \(q\) neighbours, and every upper vertex
+in the component with lower size \(p\) has all its \(p\) neighbours.
+If the small parts occur in different components, or either pair of
+sizes ties, both components are complete bipartite graphs. Otherwise
+the component with small part sizes is \(K_{p,q}\) and \(p<r,q<s\).
+
+A union of complete bipartite components has no induced path on four
+vertices. Conversely a connected noncomplete bipartite component
+contains such a path, by taking the first four vertices on a shortest
+path between two nonadjacent opposite-rank vertices. The four-deck
+therefore recognizes unions of bicliques. With these degree extrema
+and no isolates there must be exactly two such components, since
+one would give universal neighbours and three or more would give
+strict inequalities. Their ranked sizes are fixed by the marginal
+degree lists. If \(q<s\), the number of lower vertices of degree
+\(q\) is precisely the lower part size paired with \(q\). Ties give
+the same isomorphism type. Thus neither \(P\) nor any disconnected
+\(P^*,Q^*\) can have both components complete in a nonisomorphic pair.
+Also \(P^*\) is connected when at least one component of \(P\)
+has a missing internal edge, because that edge joins the two
+cross-component complete bipartite pieces in \(P^*\).
+
+It remains to exclude a disconnected \(Q^*\) with its small parts in
+the same component. Its extrema and part sizes agree with those of
+\(P\), since the extrema already sum to their opposite rank sizes.
+The order \(P\) has a comparison between two minimum-degree endpoints
+in \(K_{p,q}\). In \(Q\), every lower vertex of degree \(q\) belongs
+to the large component of \(Q^*\) and is adjacent in \(Q^*\) to
+its entire upper part of size \(s\). Every upper vertex of degree
+\(p\) likewise belongs to that large component. So \(Q\) has no
+edge between two minimum-degree endpoints.
+
+For each original comparison \(xy\), record the nonnegative integer
+\(\deg x+\deg y-p-q\). Its maximum is at most
+\(m-2(p+q)\le m-4\). Its binomial moments up to \(k-2\) are determined
+by the deck. Indeed the number of external neighbours of the edge is
+\(\deg x+\deg y-2\), since the endpoint neighbourhoods lie in
+opposite ranks. Translation by the known \(2-p-q\) preserves the
+space of polynomials of the given degree. Thus the difference of
+the two degree-sum generating functions has degree \(D\le m-4\),
+a zero of order \(a=k-1\) at 1, and coefficient norm
+at most \(2lu\le m^2/2\). Its constant term would be positive.
+
+The integer-polynomial lemma of \texttt{DeckPaths/NearFull.tex}
+requires \(\|F\|_1^2\ge\binom{D+a}{a}/\binom Da\) for such a nonzero
+polynomial when \(a\le D\). For \(19\le k\le63\) the exact integer
+test in \texttt{CheckSigned.py} excludes this at
+\(m=\lfloor3k/2\rfloor+3\).
+For \(k\ge64\) the same ratio is at least
+\(\exp(a^2/(D+1/2))\ge\exp(k/2)>(2k)^4\).
+The middle inequality follows by substitution and the last holds
+at 64 and has increasing logarithmic margin thereon.
+The smaller degree or norm of any smaller interior preserves this
+contradiction. Hence both complements are connected for every such
+height-two minimum with \(k\ge19\).
+
+The complemented orders are still nonisomorphic and nondual. Their
+directions determine the colours of every nonisolated point, all their
+points are nonisolated, and complementation commutes with swapping ranks.
+Their ranked degree multisets agree. Their interior comparison counts
+agree, and all open intervals are empty. This gives the chain and
+interval profiles, also after adjoining both bounds. The three-point
+counts follow from the decks. Only the full antichain polynomial calls
+for an additional step.
+
+For \(147\le k<265\) the homogeneous-subset estimate in
+\texttt{DeckPaths/NearFull.tex} applies with the improved \(U(k)\)
+above. To recall its finite test, if either side has an antichain
+of size \(k\), let \(t\) be the smaller of the two maximum antichain
+sizes. For the larger size \(z\) we have
+\[
+ \binom zk\le\binom tk\,2^{m-t}.
+\]
+This follows by partitioning the first order into \(t\) chains and
+counting the choices in each occupied chain. The two antichain
+polynomials shifted by substituting \(X=Y-1\) each have coefficient
+norm at most \(3^{m-t}\) by expanding over subsets outside a maximum
+antichain. The difference therefore has norm at most \(2\cdot3^{m-t}\),
+degree at most \(z\) and vanishing order \(k+1\) at 1. For each \(t\),
+\texttt{CheckSigned.py} verifies the integer-polynomial bound exceeds
+this norm at the largest \(z\) allowed by the displayed inequality.
+These tests are monotone in the size bound \(m\) for each fixed \(k,t\).
+If no \(k\)-antichain exists, the ordinary deck already supplies
+the entire polynomial. At \(k\ge265\) the automatic-recovery theorem of
+\texttt{DeckPaths/NearFull.tex} applies directly.
+This gives equal antichain counts for \(P^*,Q^*\), and proves the
+second claim of Theorem~\ref{main}.
+
+\paragraph{Consequence for the ordinary minima.}
+The same arithmetic also extends the main comparison theorem of
+\texttt{DeckPaths/NearFull.tex} to every \(k\ge147\).
+Let \(H_k\) minimize interior size for ordinary nonisomorphic
+\(k\)-deck mates, and let \(R_k,R_k^{\rm conn}\) additionally exclude
+duals, with the latter imposing connectedness. Then
+\[
+ N_k=R_k+2,\qquad N_k^{\rm conn}=R_k^{\rm conn}+2,\qquad
+ H_k+2\le N_k\le N_k^{\rm conn}\le H_k+3 .
+\]
+Indeed the ordinary minima are bounded by \(U(k)\). To apply the
+argument of that note for \(147\le k\le264\), the remaining two
+tests are the interval test with degree \(m-2\), vanishing order
+\(k-1\), and norm \(m(m-1)\), and the joint-degree test with degree
+\((m-1)w\), vanishing order \(k\), and norm \(2m\). Here \(w\) is
+least with \(3\sum_{j=1}^w j\varphi(j)>m-1\), as in that note.
+\texttt{CheckSigned.py} verifies both with integers at \(m=U(k)\).
+The proof there also handles a dual ordinary pair by adjoining a
+least point. These are reductions to ordinary reconstruction minima.
+Their numerical values still require reconstruction information.
+
+\paragraph{What changes in height three.}
+For a general poset one can rotate its minimal elements to the top.
+Keep the two induced orders on the minimal set \(A\) and its
+complement. For \(a\in A\), \(x\notin A\), put \(x<a\) precisely
+when \(x,a\) were incomparable. Transitivity holds, since the
+complement of the old strict upset of \(a\) among the other points
+is a downset. On height-two orders without isolates this operation
+is the order dual of bipartite complementation.
+
+This rotation can change equal decks at height three. The Wave 14
+eight-point interiors in \texttt{SecondTrial.tex} have successor masks
+\[
+ (208,96,64,128,128,0,0,0),\qquad
+ (208,160,64,64,128,0,0,0).
+\]
+They agree in the five profiles and the decks through four. The
+rotation gives
+\[
+ (0,0,0,0,142,13,8,6),\qquad (0,0,0,0,142,13,2,12).
+\]
+A four-card with exactly one comparison
+has multiplicity 18 in the first and 16 in the second. Thus the
+unmarked four-deck does not give a general transformation by this
+rule, even with a single point of positive indegree and outdegree.
+
+\section{All-order exclusions}
+
+\paragraph{Small excess above the ordinary reconstruction endpoint.}
+For \(k\ge4\), if \(N_k\le k+5\), every pair attaining it is connected.
+Here \(m\le k+3<2k\). A disconnected minimum requires a nontrivial
+component of size at most \(m-k-1\), so only \(m=k+3\) remains.
+Then its component outside the large one is exactly a two-point
+chain. By Kostochka, Nahvi, West and Zirlin, the ordinary undirected
+\((m-3)\)-deck determines connectedness whenever \(m\ge7\).
+Forgetting directions gives just this deck, hence the mate is likewise
+disconnected and has the same two-point component. This contradicts
+cancellation. The published theorem is \href{https://arxiv.org/abs/1904.11901}
+{\emph{Degree lists and connectedness are 3-reconstructible for graphs
+with at least seven vertices}}.
+
+\paragraph{Bounded comparability degree.}
+For a connected \(h\)-vertex copy in a graph of maximum degree
+\(\Delta\), its external boundary has size at most
+\(h\Delta-2(h-1)\), by counting incident edges. If
+\(h(\Delta-1)+2\le k\), the ordinary binomial moments of the copy
+determine its entire boundary distribution by triangular inversion.
+The common degree profile permits the same \(\Delta\) on both sides.
+Consequently, for \(\Delta\ge2\), any disconnected minimum with
+\(m<2k\) must satisfy
+\[
+       m\ \ge\ k+2+\left\lfloor\frac{k-2}{\Delta-1}\right\rfloor .
+\]
+When \(\Delta\le2\) this rules out a disconnected minimum throughout
+\(m<2k\). For \(\Delta\le1\) the degree profile fixes the numbers of
+two-point chains and isolated vertices directly.
+
+\paragraph{Recovering the extremal points of components.}
+Fix a connected strict order \(E\) of height two on \(a\) points,
+each of which belongs to a comparison. A copy of \(E\) in the
+ambient order specifies its lower rank \(S\) and upper rank \(T\).
+Use the inclusive upward and downward closures and set
+\[
+       b=\bigl|\,{\uparrow}S\mathbin{\triangle}{\downarrow}T\,\bigr|.
+\]
+Every anchor point belongs to both closures, hence \(b\le m-a\).
+The case \(b=0\) means that the common closure is both an upset and
+a downset. Its connected components are entire ambient components.
+Every vertex of the closure lies above a point of \(S\); the anchors
+are connected, so the common closure is a single component.
+Its minimal and maximal elements are precisely \(S,T\), since those
+are antichains which generate the two closures. Conversely the
+minimal and maximal elements of any nontrivial connected component
+induce such a connected \(E\). For the last assertion, every point
+lies along a chain from a minimum to a maximum. Comparable points
+along a path in the component can be enclosed by one minimum and
+one maximum, which makes the corresponding anchor incidence graph
+connected.
+
+For copies of \(E\) the count by \(b\) is a polynomial of degree
+at most \(D=m-a\) and norm at most \(\binom ma\), since the two
+ranks are intrinsic to a copy. The difference between mates has
+a root of multiplicity at least \(r=k-a+1\) at 1. Indeed each
+binomial moment through \(k-a\) counts an anchor copy and chosen
+points belonging to exactly one of its closures, a condition detected
+inside their joint card. Thus for \(a\le k\) the condition
+\[
+        r>D\quad\hbox{or}\quad
+        \binom{D+r}{r}>4\binom ma^2\binom Dr
+\]
+recovers the entire histogram and, in particular, the number of
+components of each such extremal type.
+
+In a disconnected minimum the total numbers of minima and maxima
+are strictly larger, respectively, than the numbers in each
+component. The known degree profile preserves both totals. Hence
+if even one component satisfies this test, a connected mate is
+impossible. For \(a=2\) the condition is exactly the interval
+polynomial test above and holds for every \(k\ge23\) in the size
+range \(m\le\lfloor3k/2\rfloor+3\). Thus a disconnected minimum
+with any bounded component has a disconnected mate in that range.
+Other examples are all components with at most five extremal points
+at \(k=60,m\le93\), or thirteen at \(k=147,m\le219\).
+The test identifies the extremal type even when the component
+contains arbitrarily many additional points.
+
+\paragraph{An antichain-polynomial obstruction.}
+For a graph \(G\), let \(\beta(G)\) be the least positive real zero
+of its independence polynomial evaluated at \(-x\). For a disjoint
+union it is the minimum of the component values. For a connected
+\(G\), every proper connected induced subgraph \(H\) satisfies
+\(\beta(G)<\beta(H)\) by Lemma 3.6 of P. Csikv\'ari,
+\href{https://doi.org/10.1017/S0963548312000302}
+{\emph{Note on the smallest root of the independence polynomial}}.
+A component \(H\) of \(P\) of size at most \(k\) and with
+\(\beta(H)=\beta(P)\) must thus occur as an entire component in every
+mate. Indeed, the deck embeds it into the mate, whose containing
+component would otherwise have strictly smaller \(\beta\), contradicting
+equality of the full antichain polynomials. In any disconnected minimum
+with \(m<2k\), the unique large component must therefore have strictly
+smaller \(\beta\) than every other component.
+
+\paragraph{Structural checks.}
+In addition to the arithmetic checker, \texttt{AuditComponents.py}
+verifies the extremal-closure criterion in all 405 orders on one
+through six points and the degree-extremum classification in all
+three-by-four and four-by-four bipartite incidence matrices. It also
+checks 228 maps on whole restricted graphs in both short signed-face
+constructions, with two different tail lengths.
+\end{document}

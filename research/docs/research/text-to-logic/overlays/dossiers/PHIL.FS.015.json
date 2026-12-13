@@ -1,0 +1,300 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.FS.015",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.015",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "608085245587fed2eccf4e21e11babecfc1cfcd1b01f60cd175174093f7d0c06"
+    },
+    "text": "ὄχλος πολύς, ὃν ἀριθμῆσαι αὐτὸν οὐδεὶς ἐδύνατο, ἐκ παντὸς ἔθνους καὶ φυλῶν καὶ λαῶν καὶ γλωσσῶν ... καὶ ἐξαλείψει ὁ θεὸς πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν",
+    "status": "extant",
+    "editionRef": "PHIL.FS.015 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.015",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "51966e96a3afd77fdd1a7f62a6ad561c471fc39edbef9a5c461d5dbdb9d9d2db"
+    },
+    "text": "Codices Sinaiticus (א, 01) and Alexandrinus (A, 02), together with uncial 046, early minuscules (including 1006, 1611, and 2329), and critical edition NA28, stably preserve the fourfold multiethnic scope (v. 9) and the final tear-wiping promise (v. 17) echoing Isaiah 25:8 and 49:10 (note that P47 begins at Revelation 9:10 and is not extant in Revelation 7, and Codex Ephraemi C / 04 has only partial coverage in Revelation 7). The combination of sheltering tabernacle presence (σκηνώσει), living-water guidance, and tear-wiping directly reworks Isaianic consolation imagery (Isa 25:8; 49:10; Ezek 37:27) within Second-Temple apocalyptic martyr-consolation diction.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.015 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "REV 7:9",
+     "startToken": "66007009001",
+     "endToken": "66007009001",
+     "sourceHash": "3923536aa12dacb1472cc3bc4006829ac4adf9b44c4593731d994bd7b077d026"
+    },
+    "text": "μετά",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.REV.7.9-17, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.015",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "6978c2590f9cf68bf4eda00206e5a61928f8d789478d1937a31cf1394a3717cc"
+    },
+    "text": "ὄχλος πολύς, ὃν ἀριθμῆσαι αὐτὸν οὐδεὶς ἐδύνατο, ἐκ παντὸς ἔθνους καὶ φυλῶν καὶ λαῶν καὶ γλωσσῶν ... καὶ ἐξαλείψει ὁ θεὸς πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν\nLinguistically Admissible\nMultiethnic sufferers receive promised personal shelter and redress without denying past affliction\nDirectly grounded in universal fourfold provenance (v. 9), explicit past affliction (v. 14), and future active ἐξαλείψει ... πᾶν δάκρυον (v. 17).",
+    "status": "extant",
+    "editionRef": "PHIL.FS.015 verdict 1, R.CR.REV7.MULTIETHNIC_CONSOLATION_AND_REDRESS, SRC.NT.CR.REV.7.9-17"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ὄχλος πολύς, ὃν ἀριθμῆσαι αὐτὸν οὐδεὶς ἐδύνατο, ἐκ παντὸς ἔθνους καὶ φυλῶν καὶ λαῶν καὶ γλωσσῶν ... καὶ ἐξαλείψει ὁ θεὸς πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν",
+      "senseId": "R.CR.REV7.MULTIETHNIC_CONSOLATION_AND_REDRESS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in universal fourfold provenance (v. 9), explicit past affliction (v. 14), and future active ἐξαλείψει ... πᾶν δάκρυον (v. 17).",
+    "citation": "PHIL.FS.015 verdict 1, R.CR.REV7.MULTIETHNIC_CONSOLATION_AND_REDRESS, SRC.NT.CR.REV.7.9-17",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὄχλος πολύς, ὃν ἀριθμῆσαι αὐτὸν οὐδεὶς ἐδύνατο, ἐκ παντὸς ἔθνους καὶ φυλῶν καὶ λαῶν καὶ γλωσσῶν ... καὶ ἐξαλείψει ὁ θεὸς πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Codices Sinaiticus (א, 01) and Alexandrinus (A, 02), together with uncial 046, early minuscules (including 1006, 1611, and 2329), and critical edition NA28, stably preserve the fourfold multiethnic scope (v. 9) and the final tear-wiping promise (v. 17) echoing Isaiah 25:8 and 49:10 (note that P47 begins at Revelation 9:10 and is not extant in Revelation 7, and Codex Ephraemi C / 04 has only partial coverage in Revelation 7). The combination of sheltering tabernacle presence (σκηνώσει), living-water guidance, and tear-wiping directly reworks Isaianic consolation imagery (Isa 25:8; 49:10; Ezek 37:27) within Second-Temple apocalyptic martyr-consolation diction."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "μετά"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Multiethnic sufferers receive promised personal shelter and redress without denying past affliction",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ὄχλος πολύς, ὃν ἀριθμῆσαι αὐτὸν οὐδεὶς ἐδύνατο, ἐκ παντὸς ἔθνους καὶ φυλῶν καὶ λαῶν καὶ γλωσσῶν ... καὶ ἐξαλείψει ὁ θεὸς πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν\nLinguistically Admissible\nMultiethnic sufferers receive promised personal shelter and redress without denying past affliction\nDirectly grounded in universal fourfold provenance (v. 9), explicit past affliction (v. 14), and future active ἐξαλείψει ... πᾶν δάκρυον (v. 17)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Multiethnic sufferers receive promised personal shelter and redress without denying past affliction",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ὄχλος πολύς, ὃν ἀριθμῆσαι αὐτὸν οὐδεὶς ἐδύνατο, ἐκ παντὸς ἔθνους καὶ φυλῶν καὶ λαῶν καὶ γλωσσῶν ... καὶ ἐξαλείψει ὁ θεὸς πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν\nLinguistically Admissible\nMultiethnic sufferers receive promised personal shelter and redress without denying past affliction\nDirectly grounded in universal fourfold provenance (v. 9), explicit past affliction (v. 14), and future active ἐξαλείψει ... πᾶν δάκρυον (v. 17)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὄχλος πολύς, ὃν ἀριθμῆσαι αὐτὸν οὐδεὶς ἐδύνατο, ἐκ παντὸς ἔθνους καὶ φυλῶν καὶ λαῶν καὶ γλωσσῶν ... καὶ ἐξαλείψει ὁ θεὸς πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.FS.015",
+    "hingeOrDomain": "Hinge 2, eschatological consolation, shelter, and wiping away every tear",
+    "title": "Innumerable multiethnic multitude and wiping away every tear in Revelation 7:9-17",
+    "sourceIds": [
+     "SRC.NT.CR.REV.7.9-17"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ὄχλος πολύς, ὃν ἀριθμῆσαι αὐτὸν οὐδεὶς ἐδύνατο, ἐκ παντὸς ἔθνους καὶ φυλῶν καὶ λαῶν καὶ γλωσσῶν ... καὶ ἐξαλείψει ὁ θεὸς πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν",
+    "transliteration": "ochlos polys, hon arithmēsai auton oudeis edynato, ek pantos ethnous kai phylōn kai laōn kai glōssōn ... kai exaleipsei ho theos pan dakryon ek tōn ophthalmon autōn",
+    "morphologicalAndSyntacticAnalysis": "Revelation 7:9-17 depicts an uncountable multiethnic assembly (ἐκ παντὸς ἔθνους καὶ φυλῶν καὶ λαῶν καὶ γλωσσῶν) emerging out of great affliction (ἐκ τῆς θλίψεως τῆς μεγάλης, v. 14). Verses 15-17 combine protective sheltering (σκηνώσει ἐπ᾽ αὐτούς), shepherd guidance to springs of living water, and the Isaianic future promise (Isa 25:8) καὶ ἐξαλείψει ὁ θεὸς πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν ('and God will wipe away every tear from their eyes'). The text promises ultimate particularized consolation and redress without erasing that real affliction preceded it.",
+    "secondTempleAndManuscriptEvidence": "Codices Sinaiticus (א, 01) and Alexandrinus (A, 02), together with uncial 046, early minuscules (including 1006, 1611, and 2329), and critical edition NA28, stably preserve the fourfold multiethnic scope (v. 9) and the final tear-wiping promise (v. 17) echoing Isaiah 25:8 and 49:10 (note that P47 begins at Revelation 9:10 and is not extant in Revelation 7, and Codex Ephraemi C / 04 has only partial coverage in Revelation 7). The combination of sheltering tabernacle presence (σκηνώσει), living-water guidance, and tear-wiping directly reworks Isaianic consolation imagery (Isa 25:8; 49:10; Ezek 37:27) within Second-Temple apocalyptic martyr-consolation diction.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.CR.REV7.MULTIETHNIC_CONSOLATION_AND_REDRESS",
+      "readingLabel": "Multiethnic sufferers receive promised personal shelter and redress without denying past affliction",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in universal fourfold provenance (v. 9), explicit past affliction (v. 14), and future active ἐξαλείψει ... πᾶν δάκρυον (v. 17)."
+     }
+    ],
+    "frictionResolutionSummary": "Revelation 7:9-17 articulates personal multiethnic consolation after real affliction; in Hinge 2, promised future redress remains distinct from explaining away the present likelihood cost of suffering.",
+    "formalWitnessTheorem": "DDF.Hinges.EvidentialHorrorAndHiddennessHinge.resolution_with_arbitrary_adverse_factor",
+    "witnessModuleName": "DDF.Hinges.EvidentialHorrorAndHiddennessHinge",
+    "witnessTypeSignature": "Exists fun e ↦ Exists fun a ↦ And (e.Resolution a DDF.Hinges.EvidentialHorrorAndHiddennessHinge.confidentialityGround ((instOfNatNat 0).ofNat 0) ((instOfNatNat 2).ofNat 2)) (And (Real.instLT.lt (Zero.toOfNat0.ofNat 0) (e.course.loss e.sufferer)) (And (instLTNat.lt ((instOfNatNat 0).ofNat 0) (DDF.Hinges.EvidentialHorrorAndHiddennessHinge.hiddenCost e.path ((instOfNatNat 0).ofNat 0) ((instOfNatNat 2).ofNat 2))) (And (∀ (date : Nat), instLTNat.lt date e.reviewAt → Not (e.ReasonVisibleAt date)) (And (e.ReasonVisibleAt e.reviewAt) (And (Eq (DDF.Hinges.EvidentialHorrorAndHiddennessHinge.DelayInjuryForecast.recordFactor e) (instHDiv.hDiv (One.toOfNat1.ofNat 1) (instOfNatAtLeastTwo.ofNat 2))) (∀ (q : unitInterval.Elem), Real.instLT.lt (Zero.toOfNat0.ofNat 0) q.val → Real.instLT.lt q.val (One.toOfNat1.ofNat 1) → Exists fun d ↦ Exists fun hn ↦ And (Real.instLT.lt d.underG.val (One.toOfNat1.ofNat 1)) (And (Real.instLT.lt d.underN.val d.underG.val) (And (Eq (d.noseeumBF hn) q.val) (∀ (prior : DDF.Foundations.ProbabilityAndBayesianInference.PositiveOdds), And (Eq (DDF.Foundations.ProbabilityAndBayesianInference.PosteriorOdds prior.val (List.cons (DDF.Hinges.EvidentialHorrorAndHiddennessHinge.DelayInjuryForecast.recordFactor e) (List.cons (d.noseeumBF hn) List.nil))) (instHMul.hMul prior.val (instHDiv.hDiv q.val (instOfNatAtLeastTwo.ofNat 2)))) (And (Real.instLT.lt (DDF.Foundations.ProbabilityAndBayesianInference.PosteriorOdds prior.val (List.cons (DDF.Hinges.EvidentialHorrorAndHiddennessHinge.DelayInjuryForecast.recordFactor e) (List.cons (d.noseeumBF hn) List.nil))) (DDF.Foundations.ProbabilityAndBayesianInference.PosteriorOdds prior.val (List.cons (DDF.Hinges.EvidentialHorrorAndHiddennessHinge.DelayInjuryForecast.recordFactor e) List.nil))) (Real.instLT.lt (DDF.Foundations.ProbabilityAndBayesianInference.PosteriorOdds prior.val (List.cons (d.noseeumBF hn) List.nil)) prior.val)))))))))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.CR.REV.7.9-17",
+     "kind": "Scripture",
+     "title": "Revelation 7:9-17: Innumerable Multi-Ethnic Multitude, Shepherding Lamb, and Wiping Every Tear",
+     "sourceDigest": "ae9b8b1c75f570602322ef7bec2580b3661869939e082d743b3660085b029053",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Codex Alexandrinus (02) / Codex Sinaiticus (01) / Codex Ephraemi (04) / Codex 046",
+       "variantNote": "04 is extant for vv. 9-14 and 17; in v. 17, 01, 02, 04, and NA28 read ζωῆς πηγὰς ὑδάτων ('springs of waters of life') over Majority ζώσας πηγὰς ὑδάτων ('living springs of water').",
+       "stability": "Very high stability"
+      }
+     ],
+     "blocks": "grc/27-revelation.tlr|REV 7:9-17",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.CR.REV7.MULTIETHNIC_CONSOLATION_AND_REDRESS",
+     "sourceId": "SRC.NT.CR.REV.7.9-17",
+     "label": "Severe historical affliction receives personal eschatological redress as the slaughtered Lamb shepherds every nation and wipes every tear",
+     "originalBasis": "ἐκ παντὸς ἔθνους ... ἐκ τῆς θλίψεως τῆς μεγάλης ... τὸ ἀρνίον ποιμανεῖ αὐτοὺς ... ἐξαλείψει ὁ θεὸς πᾶν δάκρυον",
+     "formalParameterTag": "hinge2.redress.rev7_multiethnic_consolation_and_shepherding",
+     "isContested": false
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55efac0daf39731d6a0ede474d083e01a30b08f245eeb7ca5ffe77413754eb64"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Multiethnic sufferers receive promised personal shelter and redress without denying past affliction",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55efac0daf39731d6a0ede474d083e01a30b08f245eeb7ca5ffe77413754eb64"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55efac0daf39731d6a0ede474d083e01a30b08f245eeb7ca5ffe77413754eb64"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55efac0daf39731d6a0ede474d083e01a30b08f245eeb7ca5ffe77413754eb64"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55efac0daf39731d6a0ede474d083e01a30b08f245eeb7ca5ffe77413754eb64"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55efac0daf39731d6a0ede474d083e01a30b08f245eeb7ca5ffe77413754eb64"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55efac0daf39731d6a0ede474d083e01a30b08f245eeb7ca5ffe77413754eb64"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55efac0daf39731d6a0ede474d083e01a30b08f245eeb7ca5ffe77413754eb64"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "55efac0daf39731d6a0ede474d083e01a30b08f245eeb7ca5ffe77413754eb64"
+  }
+ ]
+}

@@ -1,0 +1,953 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.014",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.014",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "97dfa1c99d3b959459f20d50a41889fb2e1118d510204291eebe86bedcd2f2f0"
+    },
+    "text": "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.014 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.014",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "4cf182c6f420ed12c800683ea5185ba54158887572bdf60ce36ba654d6acd91b"
+    },
+    "text": "At 1 Pet 5:2 NA28 brackets ἐπισκοποῦντες ('exercising oversight'): it is included by P72 (third-fourth c.), א², A, and the Majority Text, while omitted by א*, B, 33, and Sahidic Coptic. Likewise κατὰ θεόν is included by P72, א, A, and NA28, while omitted by B. The three ethical antitheses, including μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων, are unanimously attested across P72, א, B, A, and the full tradition. At 1 Cor 5:13, P46, א, B, A, C, and D* attest asyndetic ἐξάρατε (whereas Byzantine witnesses prefix καί), and unaccented uncials permit present κρίνει or future κρινεῖ for God's judgment of outsiders without altering the command to remove the offender. Heb 13:17 (πείθεσθε ... ὡς λόγον ἀποδώσοντες) similarly links persuasive leadership to explicit accountability.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.014 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "1PE 5:1",
+     "startToken": "60005001002",
+     "endToken": "60005001002",
+     "sourceHash": "9a4590724ecec27e1477fb954624fc9d27b7368066cc6b5393d8bf1c9731cbad"
+    },
+    "text": "οὖν",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.1PET.5.1-4, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "1CO 5:1",
+     "startToken": "46005001001",
+     "endToken": "46005001001",
+     "sourceHash": "4079166052adf396b99ee17be4ad41626be8116da501d6177dfc7c96753cde26"
+    },
+    "text": "ὅλως",
+    "status": "extant",
+    "editionRef": "SRC.NT.1COR.5.1-13, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MRK 10:42",
+     "startToken": "41010042001",
+     "endToken": "41010042001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.SYN.MARK.10.42-44, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "HEB 13:17",
+     "startToken": "58013017001",
+     "endToken": "58013017001",
+     "sourceHash": "dadd0ce65d19cf02c5b2d4d2e8615727a704dad0c31b64bac35216ba55181432"
+    },
+    "text": "πείθω",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.HEB.13.17, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.P46",
+     "startToken": "S4",
+     "endToken": "S4",
+     "sourceHash": "d762255f585b5b37d0899665501335fa6101bb03c9f200e7a2e52f8d38017a3a"
+    },
+    "text": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.P46 registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.014",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "e29ab6f087375ff28561cc746854ffabc8de5d20b37172b506ccda852c6d1ed4"
+    },
+    "text": "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Ruled Out\n1 Peter 5:2-3 authorizes autocratic, coercive, or profit-driven control by elders over congregations\nAll three unanimous antitheses (μὴ ἀναγκαστῶς, μηδὲ αἰσχροκερδῶς, μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων), the collegial self-title ὁ συμπρεσβύτερος, and Mark 10:42 directly forbid domineering or exploitative rule.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.014 verdict 1, R.PHIL.ECE014.R1, SRC.NT.CR.1PET.5.1-4"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.014",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "5b21e66a4f17f53ebf7ea48bc4a4d33d64c1af0af37479b28194baedc09d2b89"
+    },
+    "text": "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Ruled Out\n1 Corinthians 5:1-13 permits institutional coverup or tolerating unrepentant grave abuse inside the church\nPaul explicitly indicts complacency (πεφυσιωμένοι, οὐ καλὸν τὸ καύχημα ὑμῶν), warns that unchecked abuse leavens the whole body, and commands decisive cleansing and removal (ἐκκαθάρατε, ἐξάρατε).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.014 verdict 2, R.PHIL.ECE014.R2, SRC.NT.1COR.5.1-13"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.014",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "17161b71d82b797969da2af7fc3072e6c109e3aa0304699061f6eb675f91ddd9"
+    },
+    "text": "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Admissible\nAnti-domination governance charter replacing coercive mastery with collegiate example under the Chief Shepherd\nDirectly anchored in ὁ συμπρεσβύτερος, μηδ᾽ ὡς κατακυριεύοντες, τύποι γινόμενοι, and accountability to τοῦ ἀρχιποίμενος (5:4).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.014 verdict 3, R.CR.1PET5.NON_DOMINEERING_ACCOUNTABLE_ELDERS, SRC.NT.CR.1PET.5.1-4"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.014",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "c6bf0ff362a468e62e6643affcad37a54078bcc1115699a7de1c4316068c86cb"
+    },
+    "text": "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Admissible\nStructured institutional oversight exercised willingly, humbly, and without coercion or greed\nSustained by ποιμάνατε, widely attested ἐπισκοποῦντες (P72, A), τῶν κλήρων, and Heb 13:17, provided every exercise of authority stays strictly non-domineering and accountable.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.014 verdict 4, R.CR.1PET5.BENEVOLENT_HIERARCHY_ETHOS, SRC.NT.CR.1PET.5.1-4"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.014",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "07e84aea52f6ff57428240cb93a96a93759bec36c8dbdac641a021e1666e22f7"
+    },
+    "text": "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Admissible\nPublic communal accountability requiring decisive removal of unrepentant grave abuse inside the assembly\nDirectly supported by the imperatives ἐκκαθάρατε (v. 7) and ἐξάρατε (v. 13) and insider responsibility (οὐχὶ τοὺς ἔσω ὑμεῖς κρίνετε, v. 12).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.014 verdict 5, R.ER.1COR5.ANTI_COVERUP_EXCLUSION, SRC.NT.1COR.5.1-13"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.014",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "01dbc2036085871de8b05b322710aeea7b1f142a653e2c61f32f39af8f2003fb"
+    },
+    "text": "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Admissible\nJesus contrasts Gentile domination (katakyrieuousin) directly with leadership defined as service to all\nEmploys the exact verb κατακυριεύω forbidden in 1 Pet 5:3, rooting the Petrine prohibition in Jesus's anti-domination teaching.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.014 verdict 6, R.SYN.MARK.10.42-44.SERVICE, SRC.NT.SYN.MARK.10.42-44"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. All three unanimous antitheses (μὴ ἀναγκαστῶς, μηδὲ αἰσχροκερδῶς, μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων), the collegial self-title ὁ συμπρεσβύτερος, and Mark 10:42 directly forbid domineering or exploitative rule.",
+    "citation": "PHIL.ECE.014 verdict 1, R.PHIL.ECE014.R1, SRC.NT.CR.1PET.5.1-4",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Paul explicitly indicts complacency (πεφυσιωμένοι, οὐ καλὸν τὸ καύχημα ὑμῶν), warns that unchecked abuse leavens the whole body, and commands decisive cleansing and removal (ἐκκαθάρατε, ἐξάρατε).",
+    "citation": "PHIL.ECE.014 verdict 2, R.PHIL.ECE014.R2, SRC.NT.1COR.5.1-13",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν",
+      "senseId": "R.CR.1PET5.NON_DOMINEERING_ACCOUNTABLE_ELDERS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly anchored in ὁ συμπρεσβύτερος, μηδ᾽ ὡς κατακυριεύοντες, τύποι γινόμενοι, and accountability to τοῦ ἀρχιποίμενος (5:4).",
+    "citation": "PHIL.ECE.014 verdict 3, R.CR.1PET5.NON_DOMINEERING_ACCOUNTABLE_ELDERS, SRC.NT.CR.1PET.5.1-4",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν",
+      "senseId": "R.CR.1PET5.BENEVOLENT_HIERARCHY_ETHOS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Sustained by ποιμάνατε, widely attested ἐπισκοποῦντες (P72, A), τῶν κλήρων, and Heb 13:17, provided every exercise of authority stays strictly non-domineering and accountable.",
+    "citation": "PHIL.ECE.014 verdict 4, R.CR.1PET5.BENEVOLENT_HIERARCHY_ETHOS, SRC.NT.CR.1PET.5.1-4",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν",
+      "senseId": "R.ER.1COR5.ANTI_COVERUP_EXCLUSION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly supported by the imperatives ἐκκαθάρατε (v. 7) and ἐξάρατε (v. 13) and insider responsibility (οὐχὶ τοὺς ἔσω ὑμεῖς κρίνετε, v. 12).",
+    "citation": "PHIL.ECE.014 verdict 5, R.ER.1COR5.ANTI_COVERUP_EXCLUSION, SRC.NT.1COR.5.1-13",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν",
+      "senseId": "R.SYN.MARK.10.42-44.SERVICE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Employs the exact verb κατακυριεύω forbidden in 1 Pet 5:3, rooting the Petrine prohibition in Jesus's anti-domination teaching.",
+    "citation": "PHIL.ECE.014 verdict 6, R.SYN.MARK.10.42-44.SERVICE, SRC.NT.SYN.MARK.10.42-44",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At 1 Pet 5:2 NA28 brackets ἐπισκοποῦντες ('exercising oversight'): it is included by P72 (third-fourth c.), א², A, and the Majority Text, while omitted by א*, B, 33, and Sahidic Coptic. Likewise κατὰ θεόν is included by P72, א, A, and NA28, while omitted by B. The three ethical antitheses, including μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων, are unanimously attested across P72, א, B, A, and the full tradition. At 1 Cor 5:13, P46, א, B, A, C, and D* attest asyndetic ἐξάρατε (whereas Byzantine witnesses prefix καί), and unaccented uncials permit present κρίνει or future κρινεῖ for God's judgment of outsiders without altering the command to remove the offender. Heb 13:17 (πείθεσθε ... ὡς λόγον ἀποδώσοντες) similarly links persuasive leadership to explicit accountability."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "οὖν"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "ὅλως"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "πείθω"
+      ]
+     },
+     {
+      "site": "S4",
+      "status": "extant",
+      "contains": [
+       "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. 1 Peter 5:2-3 authorizes autocratic, coercive, or profit-driven control by elders over congregations",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Ruled Out\n1 Peter 5:2-3 authorizes autocratic, coercive, or profit-driven control by elders over congregations\nAll three unanimous antitheses (μὴ ἀναγκαστῶς, μηδὲ αἰσχροκερδῶς, μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων), the collegial self-title ὁ συμπρεσβύτερος, and Mark 10:42 directly forbid domineering or exploitative rule."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of 1 Peter 5:2-3 authorizes autocratic, coercive, or profit-driven control by elders over congregations",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Ruled Out\n1 Peter 5:2-3 authorizes autocratic, coercive, or profit-driven control by elders over congregations\nAll three unanimous antitheses (μὴ ἀναγκαστῶς, μηδὲ αἰσχροκερδῶς, μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων), the collegial self-title ὁ συμπρεσβύτερος, and Mark 10:42 directly forbid domineering or exploitative rule."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. 1 Corinthians 5:1-13 permits institutional coverup or tolerating unrepentant grave abuse inside the church",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Ruled Out\n1 Corinthians 5:1-13 permits institutional coverup or tolerating unrepentant grave abuse inside the church\nPaul explicitly indicts complacency (πεφυσιωμένοι, οὐ καλὸν τὸ καύχημα ὑμῶν), warns that unchecked abuse leavens the whole body, and commands decisive cleansing and removal (ἐκκαθάρατε, ἐξάρατε)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of 1 Corinthians 5:1-13 permits institutional coverup or tolerating unrepentant grave abuse inside the church",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Ruled Out\n1 Corinthians 5:1-13 permits institutional coverup or tolerating unrepentant grave abuse inside the church\nPaul explicitly indicts complacency (πεφυσιωμένοι, οὐ καλὸν τὸ καύχημα ὑμῶν), warns that unchecked abuse leavens the whole body, and commands decisive cleansing and removal (ἐκκαθάρατε, ἐξάρατε)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Anti-domination governance charter replacing coercive mastery with collegiate example under the Chief Shepherd",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Admissible\nAnti-domination governance charter replacing coercive mastery with collegiate example under the Chief Shepherd\nDirectly anchored in ὁ συμπρεσβύτερος, μηδ᾽ ὡς κατακυριεύοντες, τύποι γινόμενοι, and accountability to τοῦ ἀρχιποίμενος (5:4)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Anti-domination governance charter replacing coercive mastery with collegiate example under the Chief Shepherd",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Admissible\nAnti-domination governance charter replacing coercive mastery with collegiate example under the Chief Shepherd\nDirectly anchored in ὁ συμπρεσβύτερος, μηδ᾽ ὡς κατακυριεύοντες, τύποι γινόμενοι, and accountability to τοῦ ἀρχιποίμενος (5:4)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Structured institutional oversight exercised willingly, humbly, and without coercion or greed",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Admissible\nStructured institutional oversight exercised willingly, humbly, and without coercion or greed\nSustained by ποιμάνατε, widely attested ἐπισκοποῦντες (P72, A), τῶν κλήρων, and Heb 13:17, provided every exercise of authority stays strictly non-domineering and accountable."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Structured institutional oversight exercised willingly, humbly, and without coercion or greed",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Admissible\nStructured institutional oversight exercised willingly, humbly, and without coercion or greed\nSustained by ποιμάνατε, widely attested ἐπισκοποῦντες (P72, A), τῶν κλήρων, and Heb 13:17, provided every exercise of authority stays strictly non-domineering and accountable."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Public communal accountability requiring decisive removal of unrepentant grave abuse inside the assembly",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Admissible\nPublic communal accountability requiring decisive removal of unrepentant grave abuse inside the assembly\nDirectly supported by the imperatives ἐκκαθάρατε (v. 7) and ἐξάρατε (v. 13) and insider responsibility (οὐχὶ τοὺς ἔσω ὑμεῖς κρίνετε, v. 12)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Public communal accountability requiring decisive removal of unrepentant grave abuse inside the assembly",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Admissible\nPublic communal accountability requiring decisive removal of unrepentant grave abuse inside the assembly\nDirectly supported by the imperatives ἐκκαθάρατε (v. 7) and ἐξάρατε (v. 13) and insider responsibility (οὐχὶ τοὺς ἔσω ὑμεῖς κρίνετε, v. 12)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. Jesus contrasts Gentile domination (katakyrieuousin) directly with leadership defined as service to all",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Admissible\nJesus contrasts Gentile domination (katakyrieuousin) directly with leadership defined as service to all\nEmploys the exact verb κατακυριεύω forbidden in 1 Pet 5:3, rooting the Petrine prohibition in Jesus's anti-domination teaching."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. Jesus contrasts Gentile domination (katakyrieuousin) directly with leadership defined as service to all",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν\nLinguistically Admissible\nJesus contrasts Gentile domination (katakyrieuousin) directly with leadership defined as service to all\nEmploys the exact verb κατακυριεύω forbidden in 1 Pet 5:3, rooting the Petrine prohibition in Jesus's anti-domination teaching."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.014",
+    "hingeOrDomain": "Collegiate non-domineering leadership and anti-coverup communal accountability",
+    "title": "Fellow-elder non-domination (1 Peter 5:1-4) and anti-coverup communal discipline (1 Corinthians 5:1-13)",
+    "sourceIds": [
+     "SRC.NT.CR.1PET.5.1-4",
+     "SRC.NT.1COR.5.1-13",
+     "SRC.NT.SYN.MARK.10.42-44",
+     "SRC.NT.CR.HEB.13.17",
+     "SRC.HIS.P46"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ὁ συμπρεσβύτερος ... ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ [ἐπισκοποῦντες] μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι / οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν",
+    "transliteration": "ho sympresbyteros ... poimanate to en hymin poimnion tou theou [episkopountes] mē anankastōs alla hekousiōs ... mēd' hōs katakyrieuontes tōn klērōn alla typoi ginomenoi / ouchi mallon epenthēsate ... ekkatharate tēn palaian zymēn ... exarate ton ponēron ex hymōn autōn",
+    "morphologicalAndSyntacticAnalysis": "In 1 Pet 5:1 the author addresses elders (πρεσβυτέρους) not by autocratic title but as ὁ συμπρεσβύτερος (NT hapax, 'fellow-elder / co-presbyter'), using collegial appeal (παρακαλῶ). Verse 2 commands ποιμάνατε (aorist imperative 2pl) 'God's flock among you' (marking divine ownership) under three sharp μή ... ἀλλά antitheses: (1) μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως κατὰ θεόν (not under compulsion, willingly), (2) μηδὲ αἰσχροκερδῶς ἀλλὰ προθύμως (not for shameful financial gain, NT hapax, eagerly), and (3) μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι τοῦ ποιμνίου (not lording it over those allotted to your charge, becoming visible patterns). Intensive compound κατακυριεύω ('domineer/lord it over') echoes Jesus's exact repudiation of Gentile domination in Mark 10:42 (κατακυριεύουσιν αὐτῶν). Notably, τῶν κλήρων (genitive plural of κλῆρος, 'allotted heritages', cf. LXX Deut 9:29) designates the congregation, not a ruling clerical caste. Pairing 1 Pet 5 with 1 Cor 5:1-13 clarifies that anti-domination never excuses coverup: Paul rebukes boastful complacency (πεφυσιωμένοι ἐστέ, 'puffed up'; οὐχὶ μᾶλλον ἐπενθήσατε, 'did you not rather mourn?') over grave sexual wrongdoing illegal even under Roman law (Gaius Inst. 1.63), warns of spreading corruption (μικρὰ ζύμη), distinguishes insiders (τοὺς ἔσω) from outsiders, and closes with LXX Deut 17:7's decisive expulsion imperative ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν.",
+    "secondTempleAndManuscriptEvidence": "At 1 Pet 5:2 NA28 brackets ἐπισκοποῦντες ('exercising oversight'): it is included by P72 (third-fourth c.), א², A, and the Majority Text, while omitted by א*, B, 33, and Sahidic Coptic. Likewise κατὰ θεόν is included by P72, א, A, and NA28, while omitted by B. The three ethical antitheses, including μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων, are unanimously attested across P72, א, B, A, and the full tradition. At 1 Cor 5:13, P46, א, B, A, C, and D* attest asyndetic ἐξάρατε (whereas Byzantine witnesses prefix καί), and unaccented uncials permit present κρίνει or future κρινεῖ for God's judgment of outsiders without altering the command to remove the offender. Heb 13:17 (πείθεσθε ... ὡς λόγον ἀποδώσοντες) similarly links persuasive leadership to explicit accountability.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.ECE014.R1",
+      "readingLabel": "1 Peter 5:2-3 authorizes autocratic, coercive, or profit-driven control by elders over congregations",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "All three unanimous antitheses (μὴ ἀναγκαστῶς, μηδὲ αἰσχροκερδῶς, μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων), the collegial self-title ὁ συμπρεσβύτερος, and Mark 10:42 directly forbid domineering or exploitative rule."
+     },
+     {
+      "readingId": "R.PHIL.ECE014.R2",
+      "readingLabel": "1 Corinthians 5:1-13 permits institutional coverup or tolerating unrepentant grave abuse inside the church",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Paul explicitly indicts complacency (πεφυσιωμένοι, οὐ καλὸν τὸ καύχημα ὑμῶν), warns that unchecked abuse leavens the whole body, and commands decisive cleansing and removal (ἐκκαθάρατε, ἐξάρατε)."
+     },
+     {
+      "readingId": "R.CR.1PET5.NON_DOMINEERING_ACCOUNTABLE_ELDERS",
+      "readingLabel": "Anti-domination governance charter replacing coercive mastery with collegiate example under the Chief Shepherd",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly anchored in ὁ συμπρεσβύτερος, μηδ᾽ ὡς κατακυριεύοντες, τύποι γινόμενοι, and accountability to τοῦ ἀρχιποίμενος (5:4)."
+     },
+     {
+      "readingId": "R.CR.1PET5.BENEVOLENT_HIERARCHY_ETHOS",
+      "readingLabel": "Structured institutional oversight exercised willingly, humbly, and without coercion or greed",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Sustained by ποιμάνατε, widely attested ἐπισκοποῦντες (P72, A), τῶν κλήρων, and Heb 13:17, provided every exercise of authority stays strictly non-domineering and accountable."
+     },
+     {
+      "readingId": "R.ER.1COR5.ANTI_COVERUP_EXCLUSION",
+      "readingLabel": "Public communal accountability requiring decisive removal of unrepentant grave abuse inside the assembly",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly supported by the imperatives ἐκκαθάρατε (v. 7) and ἐξάρατε (v. 13) and insider responsibility (οὐχὶ τοὺς ἔσω ὑμεῖς κρίνετε, v. 12)."
+     },
+     {
+      "readingId": "R.SYN.MARK.10.42-44.SERVICE",
+      "readingLabel": "Jesus contrasts Gentile domination (katakyrieuousin) directly with leadership defined as service to all",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Employs the exact verb κατακυριεύω forbidden in 1 Pet 5:3, rooting the Petrine prohibition in Jesus's anti-domination teaching."
+     }
+    ],
+    "frictionResolutionSummary": "1 Peter 5:1-4 forbids coercive or profit-seeking mastery while 1 Corinthians 5:1-13 forbids complacent coverup of grave abuse inside the community. The formal structural-capture theorem proves that an institutional charter breaks capture if and only if all four safeguards hold jointly (preserved primary records, retaliation-protected filing, non-suppressible review, and civil dispatch).",
+    "formalWitnessTheorem": "DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.breaksCapture_iff_four_safeguards",
+    "witnessModuleName": "DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture",
+    "witnessTypeSignature": "∀ (p : DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.Charter), Iff p.BreaksCapture p.FourSafeguards",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.CR.1PET.5.1-4",
+     "kind": "Scripture",
+     "title": "1 Peter 5:1-4: Fellow-Elder Shepherding Willingly, Without Greed or Domination",
+     "sourceDigest": "4e16ca7dcfce9202d5b678178e22117e4be7093c1fa2e1ab7b4dab08e29392b4",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P72 (3rd-4th c.) / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02)",
+       "variantNote": "In v. 2, NA28 brackets ἐπισκοποῦντες (present in P72, 01^2, 02, Majority; omitted by 01*, 03) and retains κατὰ θεόν (P72, 01, 02, vs omission in 03); the three ethical antitheses in vv. 2-3 are unanimous.",
+       "stability": "High stability in ethical prohibitions; minor participial bracket in v. 2"
+      }
+     ],
+     "blocks": "grc/21-1peter.tlr|1PE 5:1-4",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.1COR.5.1-13",
+     "kind": "Scripture",
+     "title": "1 Corinthians 5:1-13: Congregational Judgment and Expulsion of Grave Immorality",
+     "sourceDigest": "d452cfed07e702b586d5aae16de78930d30949ce62e5a0f2953c8a1e2a72f79e",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03)",
+       "variantNote": "In v. 13, future κρινεῖ vs present κρίνει differs only by accent; imperative ἐξάρατε (P46, 01, 02, 03, NA28) is preferred over καὶ ἐξαρεῖτε (Majority).",
+       "stability": "Very high stability"
+      }
+     ],
+     "blocks": "grc/07-1corinthians.tlr|1CO 5:1-13",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.SYN.MARK.10.42-44",
+     "kind": "Scripture",
+     "title": "Mark 10:42-44 (Power among the nations and service to all)",
+     "sourceDigest": "6f2cbb663f06b65632669c0cba8653af35e742882d8bb1aa9144590aaf3e8e8c",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Vaticanus (03)",
+       "variantNote": "B preserves the rulers' domination in 10:42. The slave saying in 10:44 culminates the instruction before the Son of Man saying in 10:45.",
+       "stability": "The anchor covers the disciples' instruction within Mark 10:42-45."
+      }
+     ],
+     "blocks": "grc/02-mark.tlr|MRK 10:42-44",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.CR.HEB.13.17",
+     "kind": "Scripture",
+     "title": "Hebrews 13:17: Heeding Watchful Leaders Who Must Give an Account",
+     "sourceDigest": "153e5192641d3fa8d9befe00b883732d53f838be1a0be6b408d3ddde1a49fc79",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Alexandrinus (02) / Codex Ephraemi (04) / Codex Claromontanus (06)",
+       "variantNote": "Unanimously attested across P46, 01, 02, 04, and 06 (03 lacunose); note choice of πείθεσθε ('be persuaded/trust') paired with ὑπείκετε ('yield').",
+       "stability": "Very high stability"
+      }
+     ],
+     "blocks": "grc/19-hebrews.tlr|HEB 13:17",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.P46",
+     "kind": "Historical",
+     "title": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+     "sourceDigest": "06155c33ea9f051cbbf0f4efd1acc976a2dee486d6fbfb4429d981d82a04544b",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.ECE014.R1",
+     "sourceId": "SRC.NT.CR.1PET.5.1-4",
+     "label": "1 Peter 5:2-3 authorizes autocratic, coercive, or profit-driven control by elders over congregations",
+     "originalBasis": "All three unanimous antitheses (μὴ ἀναγκαστῶς, μηδὲ αἰσχροκερδῶς, μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων), the collegial self-title ὁ συμπρεσβύτερος, and Mark 10:42 directly forbid domineering or exploitative rule.",
+     "formalParameterTag": "philology.ruled_out.ece014.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE014.R2",
+     "sourceId": "SRC.NT.1COR.5.1-13",
+     "label": "1 Corinthians 5:1-13 permits institutional coverup or tolerating unrepentant grave abuse inside the church",
+     "originalBasis": "Paul explicitly indicts complacency (πεφυσιωμένοι, οὐ καλὸν τὸ καύχημα ὑμῶν), warns that unchecked abuse leavens the whole body, and commands decisive cleansing and removal (ἐκκαθάρατε, ἐξάρατε).",
+     "formalParameterTag": "philology.ruled_out.ece014.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.1PET5.NON_DOMINEERING_ACCOUNTABLE_ELDERS",
+     "sourceId": "SRC.NT.CR.1PET.5.1-4",
+     "label": "Non-domineering eldership reading: forbids shepherding under compulsion, for shameful gain, or by lording it over the flock, calling elders to lead by example",
+     "originalBasis": "Peter writes as ὁ συμπρεσβύτερος forbidding μὴ ἀναγκαστῶς, μηδὲ αἰσχροκερδῶς, and μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων",
+     "formalParameterTag": "safeguarding.ecclesial.1pet5_non_domineering_accountable_elders",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.1PET5.BENEVOLENT_HIERARCHY_ETHOS",
+     "sourceId": "SRC.NT.CR.1PET.5.1-4",
+     "label": "Benevolent-hierarchy reading: preserves formal jurisdictional oversight over allotted congregations while reforming pastoral character",
+     "originalBasis": "Retaining ἐπισκοποῦντες and τῶν κλήρων ('allotted portions') as recognized oversight exercised willingly and humbly",
+     "formalParameterTag": "ecclesiology.governance.1pet5_benevolent_hierarchical_ethos",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.1COR5.ANTI_COVERUP_EXCLUSION",
+     "sourceId": "SRC.NT.1COR.5.1-13",
+     "label": "Congregational grief and decisive expulsion of unrepentant grave immorality rather than complacent boasting",
+     "originalBasis": "οὐχὶ μᾶλλον ἐπενθήσατε ... ἐκκαθάρατε τὴν παλαιὰν ζύμην ... ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν",
+     "formalParameterTag": "safeguarding.ecclesial.anti_coverup_boundary_enforcement",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SYN.MARK.10.42-44.SERVICE",
+     "sourceId": "SRC.NT.SYN.MARK.10.42-44",
+     "label": "Precedence creates an obligation of service to all",
+     "originalBasis": "The verb for domination characterizes the rulers of the nations. The predicate slave of all assigns the aspirant to first place a different relation to everyone. Verse 45 supplies Jesus' own example.",
+     "formalParameterTag": "leadership.serviceToAll",
+     "isContested": false
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T01_APOSTOLIC_EARLY_CHURCH",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.P46"
+     ]
+    },
+    {
+     "id": "T12_HIGH_CONTROL_INSTITUTIONAL_IMMUNITY",
+     "verdict": "formally_refuted",
+     "sharedSources": [
+      "SRC.NT.CR.1PET.5.1-4"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of 1 Peter 5:2-3 authorizes autocratic, coercive, or profit-driven control by elders over congregations",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of 1 Corinthians 5:1-13 permits institutional coverup or tolerating unrepentant grave abuse inside the church",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Anti-domination governance charter replacing coercive mastery with collegiate example under the Chief Shepherd",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Structured institutional oversight exercised willingly, humbly, and without coercion or greed",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Public communal accountability requiring decisive removal of unrepentant grave abuse inside the assembly",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. Jesus contrasts Gentile domination (katakyrieuousin) directly with leadership defined as service to all",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fdacda684b978bde5c71f75833b25cd909ddec55d28beec5cfcb801b6031b21e"
+  }
+ ]
+}

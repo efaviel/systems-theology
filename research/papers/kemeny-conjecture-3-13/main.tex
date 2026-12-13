@@ -1,0 +1,1297 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\IfFileExists{../../shared/fonts/FreeSerif.otf}
+  {\setmainfont{FreeSerif}[Path=../../shared/fonts/,Extension=.otf,
+     UprightFont=FreeSerif,ItalicFont=FreeSerifItalic,BoldFont=FreeSerifBold,
+     BoldItalicFont=FreeSerifBoldItalic]}
+  {\IfFontExistsTF{FreeSerif}{\setmainfont{FreeSerif}}{}}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable,array,enumitem}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{accent}{RGB}{0,80,94}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Local ascent for Kemeny's constant on threshold graphs},pdfauthor={Elijah Faviel}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem*{definition}{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\PA}{\mathrm{PA}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\T}{\mathsf{T}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\idxname}[1]{\path{#1}}
+\newcommand{\modkey}[2]{\textsf{#1}&\idxname{#2}\\}
+\newcommand{\verifyrow}[3]{\ref{#1}&\textsf{#2}&\idxname{#3}\\}
+\setlist{nosep}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{1.5em}
+\allowdisplaybreaks[2]
+\title{Local ascent for Kemeny's constant on threshold graphs\\[4pt]
+\large One additional move suffices from every connected creation code}
+\author{Elijah Faviel\\[2pt]\small Systems Theology Research Division}
+\date{\normalsize Working paper, December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the simple random walk on the threshold graph with creation code \(00101\), flipping any single interior bit decreases Kemeny's constant. Swapping the first one with the preceding zero increases the constant by \(1/8\). We prove that adjoining this one candidate to the single-bit moves suffices to maximize Kemeny's constant over connected threshold graphs of every order \(n\ge4\). The swap is available whenever it preserves the boundary bits. Every maximal sequence of strictly improving moves ends at a global maximizer, regardless of the choices along the way. Prefix and suffix sums evaluate all candidate gains in \(O(n)\) rational operations per step. The proof pairs two possible moves so that their dependence on the remaining suffix cancels. We give a Lean verification of the ascent theorem and a creation-code proof of the known pineapple classification. We also determine how rounding the optimal clique size affects the maximum. The scaled residual has limiting law \(U(1-U)\) for \(U\) uniform on \([0,1]\). Through order \(N\), the uniform distance between the empirical and limiting distribution functions is \(cN^{-1/4}+O(N^{-1/2})\), where we determine \(c\) exactly and obtain \(c\approx3.18321\).
+\end{abstract}
+\begin{small}
+\noindent\textit{2020 Mathematics Subject Classification.} 05C81, 05C50, 60J10.\\
+\textit{Keywords.} Kemeny's constant, threshold graph, pineapple graph, graph Laplacian, hitting time, extremal graph theory.
+\end{small}
+
+\section{From local improvement to a global maximum}
+
+On a connected graph, choose a target vertex with probability proportional to its degree. Start at any vertex and at each step move to a uniformly chosen neighbor. The expected time to reach the target is \emph{Kemeny's constant}, with time zero if the walk starts at its target. This expectation is independent of the starting vertex. We ask which local changes to a threshold graph suffice to maximize it.
+
+A \emph{creation code} \(c=b_0\cdots b_{n-1}\) builds a threshold graph in the order \(0,\ldots,n-1\). A zero adds a vertex adjacent to none of its predecessors and a one adds a vertex adjacent to all of them. We set \(b_0=0\) because the first vertex has no predecessors. For \(n\ge2\), connectedness is equivalent to \(b_{n-1}=1\). Write \(K(c)\) for the resulting constant and \(K_{\max}(n)\) for its maximum over these normalized connected codes.
+
+\begin{theorem}[Local ascent]\label{th:move}
+Fix \(n\ge4\). At any normalized connected code allow the following moves.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item Flip any bit \(b_i\) with \(1\le i\le n-2\).
+\item If \(c=0^p1s\) with \(p\ge2\) and \(s\) nonempty, replace it by \(0^{p-1}10s\).
+\end{enumerate}
+A code has no strictly improving move if and only if its value is \(K_{\max}(n)\). Every maximal strictly improving walk ends at a global maximizer. In particular, if all flips fail at a suboptimal code, the swap is legal and strictly improves it.
+\end{theorem}
+
+\begin{example}[A strict local maximum under flips]\label{ex:five}
+On five vertices, \(00101\) has \(K=85/24\). Flipping positions \(1,2,3\) gives values \(7/2,7/2,49/15\), respectively. The swap gives \(01001\), a triangle with two leaves at the same vertex. Its value \(11/3\) is the global maximum by Theorem~\ref{th:selector}. Figure~\ref{fig:trap} shows the entire choice at \(00101\).
+\end{example}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,
+  vertex/.style={circle,draw,fill=white,inner sep=0pt,minimum size=5.6mm,font=\footnotesize},
+  edge/.style={line width=.7pt},
+  change/.style={line width=1.25pt,color=accent},
+  score/.style={font=\small,align=center}]
+\foreach \a/\dx in {L/0,R/8.1}{
+  \begin{scope}[xshift=\dx cm]
+    \node[vertex] (\a0) at (-1.2,1) {0};
+    \node[vertex] (\a1) at (-1.2,-1) {1};
+    \node[vertex] (\a2) at (-.45,0) {2};
+    \node[vertex] (\a3) at (1.5,0) {3};
+    \node[vertex] (\a4) at (.5,0) {4};
+    \draw[edge] (\a4)--(\a0) (\a4)--(\a1) (\a4)--(\a2) (\a4)--(\a3);
+  \end{scope}
+}
+\draw[change,dashed] (L0)--(L2)--(L1);
+\draw[change] (R0)--(R1);
+\node[score] at (.05,1.72) {\(\mathtt{00101}\quad K=85/24\)};
+\node[score] at (8.15,1.72) {\(\mathtt{01001}\quad K=11/3\)};
+\draw[-{Stealth[length=2.5mm]},change] (2.1,0)--(6.35,0)
+ node[midway,above=3pt,text=black]{Swap positions \(1\) and \(2\)}
+ node[midway,below=3pt,text=black]{\(\Delta K=+1/8\)};
+\draw[black!40] (-1.65,-1.58)--(9.85,-1.58);
+\foreach \x/\i/\c/\d in {.05/1/01101/{-1/24},4.1/2/00001/{-1/24},8.15/3/00111/{-11/40}}{
+  \node[score] at (\x,-2.19) {Flip \(\i\) to get \(\mathtt{\c}\)\\[2pt]\(\Delta K=\d\)};
+}
+\end{tikzpicture}
+\caption{The swap removes the two dashed edges and joins \(0\) to \(1\). Vertex \(4\) stays adjacent to every other vertex. Each of the three flips starts from the graph on the left.}
+\label{fig:trap}
+\end{figure}
+
+For a direct check, the degrees of \(00101\) are \(2,2,3,1,4\). From vertex \(4\), the mean times to hit \(0,1,2,3,4\), respectively, are
+\[
+  \frac{21}4,\quad\frac{21}4,\quad\frac72,\quad 11,\quad0 .
+\]
+They follow by conditioning on the first step as in Proposition~\ref{pr:iso}. Taking the degree-weighted mean gives \(85/24\). The same calculation or \eqref{eq:breen} gives the other four values.
+
+The swap itself can lose. In an example of He \cite{flip}, \(00100001\) has value \(247/36\) and the swap to \(01000001\) loses \(1/144\). Here the flip at position \(1\) gives \(01100001\), with value \(139/20\) and gain \(4/45\). Thus the signs of the two changes reverse between the five- and eight-vertex examples. The proof of Theorem~\ref{th:move} combines their gains with positive weights.
+
+\subsection*{Relation to the extremal problem}
+
+Write \(\PA(n,q)\) for a clique of size \(q\) with \(n-q\) leaves incident to one common clique vertex. We call this a proper pineapple when \(3\le q\le n-1\). Its code is \(0\,1^{q-2}0^{n-q}1\). Breen, Kim, Low Fung, Mann, Parfeni and Tedesco expressed Kemeny's constant in terms of a creation code, conjectured that a pineapple maximizes it, and evaluated the constant on this family \cite[Theorem 3.8, Conjecture 3.13 and Lemma 3.14]{breen}.
+
+Two public manuscripts give the global classification. The November manuscript \cite{chen} determines the sole tie at \(n=21\), the sharp rounding threshold \(247\) and the constant term of the maximum. He \cite[Theorem 1]{he} uses grounded Laplacians and obtains an exact adjacent-value test. Our creation-code proof in Sections~\ref{sec:tel}--\ref{sec:select} supports the formal verification and supplies the comparisons used for ascent.
+
+The two questions here concern the route to the maximum and the effect of rounding on its value. Proposition~\ref{pr:scan} evaluates an entire neighborhood in \(O(n)\) rational operations. The proof of Theorem~\ref{th:move} in Section~\ref{sec:haar} reduces the choice of a move to the case of a code beginning in \(01\). Section~\ref{sec:ascent} proves the single-bit assertion in that class. A polynomial bound on the number of improving steps remains open in this analysis.
+
+For the second question put \(x=\sqrt{2(n-1)}\). The first term sensitive to rounding in \(K_{\max}(n)\) has size \(1/x\). After scaling, it depends principally on the fractional part of \(x\) through the parabola \(u(1-u)\). Theorem~\ref{th:law} identifies the limiting distribution. Theorem~\ref{th:profile} determines the leading error throughout the distribution, including the region near \(1/4\) where the parabola has zero derivative.
+
+\section{Random walks in degree-centered Haar coordinates}\label{sec:haar}
+
+Let \(c=(b_0,\ldots,b_{n-1})\), \(n\ge2\), with \(b_{n-1}=1\). Distinct \(u,v\) are adjacent exactly when \(b_{\max(u,v)}=1\). Thus changing \(b_0\) leaves every adjacency unchanged. The vertex \(n-1\) is universal, and every degree is positive. Write \(A\) for adjacency, \(d_u\) for the degree, \(D=\operatorname{diag}(d_u)\), and \(V=\sum_u d_u\). In particular,
+\[
+ d_u=u b_u+\sum_{v>u}b_v,\qquad V=2\sum_{j=1}^{n-1}j b_j .
+\]
+Each term \(j b_j\) counts precisely the edges formed at step \(j\). Put \(\pi_u=d_u/V\), \(P=D^{-1}A\), \(W=\one\pi^\top\), and \(F=I-P+W\). Symmetry of \(A\) gives \(\pi^\top P=\pi^\top\). Row sums give \(P\one=\one\). We work in \(\Q\), including when the walk is periodic.
+
+\begin{lemma}[The ordinary Laplacian modes]\label{le:haar}
+For \(1\le i<n\), let \(h_i\) take value \(1\) on \(u<i\), value \(-i\) at \(i\), and zero afterwards. Write \(Q_i=i(i+1)\), \(k_i=\sum_{j\ge i}b_j\) and \(z_i=i b_i+k_i\). Then \((D-A)h_i=z_i h_i\). The vectors \(h_i\) are pairwise orthogonal, have squared norms \(Q_i\), and have coordinate sum zero.
+\end{lemma}
+\begin{proof}
+At \(u<i\), only the edge to \(i\) and edges to vertices later than \(i\) can contribute to \(\sum_{v\sim u}(h_i(u)-h_i(v))\). Their total is \((i+1)b_i+\sum_{v>i}b_v=z_i\). At \(u=i\) the \(i\) earlier vertices each contribute \(-(i+1)b_i\), and each later neighbor contributes \(-i\). At \(u>i\) the vertex sees all or none of the support. The sum on that support is \(i-i=0\). This proves the eigenvector equation. The squared norm is \(i+i^2\). When \(i<j\), \(h_j\) is constant on the support of \(h_i\), which proves orthogonality. The final one guarantees \(z_i>0\).
+\end{proof}
+
+\begin{theorem}[Fundamental inverse and creation-code formula]\label{th:inverse}
+Put \(w_i=d^\top h_i\), \(\mu_i=w_i/V\), and \(t_i=h_i-\mu_i\one\). Define \(U_{\cdot0}=\one\), \(R_{0\cdot}=\pi^\top\), and, for positive indices,
+\[
+ U_{\cdot i}=t_i,\qquad R_{i\cdot}=t_i^\top D/(Q_i z_i).
+\]
+Then \(F^{-1}=UR\). In the zero-based notation above, Theorem 3.8 of \cite{breen} is
+\begin{equation}\label{eq:breen}
+ K(c)=\tr(F^{-1})-1
+ = n-1+\sum_{i=1}^{n-1}
+ \left(\frac{w_i(V-w_i)}{V Q_i z_i}-\frac{b_i}{z_i}\right),
+ \qquad w_i=2\sum_{j<i}j b_j-i(i-1)b_i .
+\end{equation}
+\end{theorem}
+\begin{proof}
+The degree-weighted sum of \(t_i\) vanishes. Hence \(F\one=\one\) and \(Ft_i=z_iD^{-1}h_i\) by Lemma~\ref{le:haar}. Multiply these columns on the left by \(R\). The zeroth row gives \(1\) against the constant column, and zero against each positive column because \(\pi^\top D^{-1}h_i=\one^\top h_i/V=0\). Each positive row annihilates the constant column. In the remaining square the entry in row \(i\), column \(j\) is
+\[
+ \frac{z_j}{Q_i z_i}\,t_i^\top h_j
+ =\frac{z_j}{Q_i z_i}\,h_i^\top h_j=\delta_{ij}.
+\]
+Thus \(RFU=I\). For square matrices over a field all three factors are invertible, whence \(UR=F^{-1}\).
+
+To take the trace, cyclically interchange the two factors. The zeroth diagonal entry of \(RU\) is one. For \(i>0\), the numerator of \((RU)_{ii}\) is
+\[
+ \sum_u d_u t_i(u)^2
+ =\sum_u d_u h_i(u)^2-w_i^2/V
+ =Q_i d_i+w_i-w_i^2/V .
+\]
+The last equality uses \(\sum_{u<i}d_u=w_i+i d_i\). Also \(d_i=z_i-b_i\). Finally, summing the degrees of the first \(i\) vertices counts twice the edges internal to that prefix and counts \(i\sum_{j\ge i}b_j\) edges to its complement. Subtracting \(i d_i\) gives the asserted value of \(w_i\). Substitution in the trace proves \eqref{eq:breen}.
+\end{proof}
+
+\begin{proposition}[Hitting times and relabeling]\label{pr:iso}
+Write \(Z=F^{-1}\). For each target \(v\), the unique solution of
+\(M_{vv}=0\), \(M_{uv}=1+\sum_kP_{uk}M_{kv}\) for \(u\ne v\), is
+\[
+ M_{uv}=(Z_{vv}-Z_{uv})/\pi_v .
+\]
+For every initial vertex \(u\), \(\sum_v\pi_v M_{uv}=K(c)\). Graph isomorphisms preserve the volume and the trace definition of \(K\).
+\end{proposition}
+\begin{proof}
+Since \(WF=W\) and \(F\one=\one\), multiplication by \(Z\) gives \(WZ=W\) and \(Z\one=\one\). Consequently \((I-P)Z=I-W\). Column \(v\), divided by \(-\pi_v\) and shifted by the constant \(Z_{vv}/\pi_v\), gives the stated recurrence off \(v\) and zero at \(v\). For uniqueness, the difference \(f\) between any two solutions vanishes at \(v\), with \((I-P)f\) supported at \(v\). Multiplication by \(\pi^\top\) and positivity of \(\pi_v\) force this remaining coordinate to vanish as well. Thus \(Ff=Wf\). Since \(Wf\) is constant and \(Z\one=\one\), \(f=ZWf\) is constant. Its boundary value makes it zero. The first-step equations give the usual mean first-hit times on a finite connected graph. Summing the displayed formula against \(\pi_v\) gives \(\tr Z-\sum_v Z_{uv}=\tr Z-1\). Finally an isomorphism permutes the degrees and simultaneously reindexes both coordinates of \(A,P,W,F\) and the inverse. This preserves total degree and trace.
+\end{proof}
+
+\subsection{Evaluating a full neighborhood}
+
+\begin{proposition}[Linear cost per step]\label{pr:scan}
+All gains for the moves in Theorem~\ref{th:move} can be evaluated using \(O(n)\) rational operations and \(O(n)\) stored rational numbers.
+\end{proposition}
+\begin{proof}
+Multiply the \(j\)-th correction in \eqref{eq:breen} by the volume \(V\) and write
+\[
+ T_j=\frac{w_j(V-w_j)-VQ_j b_j}{Q_jz_j}.
+\]
+All \(w_j,z_j\) are available in two passes, using the prefix sums of \(j b_j\) and suffix counts of ones. For a flip at \(i\), put \(\epsilon=1-2b_i\), \(h=2i\epsilon\) and \(V'=V+h\). We can sum the edited terms on either side of \(i\) separately.
+
+For \(j<i\), only \(V,z_j\) change, to \(V',z_j+\epsilon\). Hence the edited prefix contributes
+\[
+ V'\sum_{j<i}\frac{w_j-Q_jb_j}{Q_j(z_j+\epsilon)}
+ -\sum_{j<i}\frac{w_j^2}{Q_j(z_j+\epsilon)} .
+\]
+Here and below the sums start at \(j=1\). Store both prefix sums for both signs. When \(\epsilon=-1\), stop the sums before the first \(z_j=1\). Every needed prefix ends earlier, since the deleted one and the terminal one both follow each \(j<i\).
+
+For \(j>i\), \(w_j\) increases by \(h\) and \(V-w_j\) stays fixed. Thus the suffix contributes
+\[
+ \sum_{j>i}T_j+h\sum_{j>i}\frac{V-w_j-Q_jb_j}{Q_jz_j}.
+\]
+Store these two suffix sums too. At \(i\) evaluate the single edited term using
+\[
+ (b_i',w_i',z_i')=(b_i+\epsilon,\ w_i-i(i-1)\epsilon,\ z_i+(i+1)\epsilon).
+\]
+Adding the three contributions, dividing by \(V'\) and adding \(n-1\) gives the edited value in constant arithmetic cost per flip. One fresh evaluation covers the possible swap. This count treats each rational operation as one step. The bit lengths of the operands can grow with \(n\).
+\end{proof}
+
+\subsection{Why one extra candidate suffices}
+
+\begin{proof}[Proof of Theorem~\ref{th:move}]
+For a word beginning in \(01\), Corollary~\ref{co:greedy} gives an improving flip at a position at least two whenever the word is suboptimal. The star, with only a terminal one, improves by flipping bit \(1\) to give a triangle with leaves (Proposition~\ref{th:short}).
+
+It remains to consider \(0^p1s\) with \(p\ge2\) and \(s\) ending in one. Write \(R\ge2\) for the number of ones and \(V\) for the volume. Let \(A,B\) denote the respective gains under
+\[
+ 0^p1s\longmapsto 0^{p-1}10s,\qquad
+ 0^p1s\longmapsto 0^{p-1}11s .
+\]
+The changes in volume are \(h_A=-2\) and \(h_B=2(p-1)\). At each \(j>p\) the edited term \(T'_j\) in Proposition~\ref{pr:scan} has the form \(T_j+hL_j\), with the same slope \(L_j\) for the two edits. Its contribution to the change in \(K\) is therefore
+\[
+ \frac{T_j+hL_j}{V+h}-\frac{T_j}V
+   =\frac{h}{V+h}\left(L_j-\frac{T_j}V\right).
+\]
+Weighting \(A\) by \((p-1)/(V+h_B)\) and \(B\) by \(1/(V+h_A)\) cancels every such term. All indices before \(p-1\) contribute zero. Substituting the bits at \(p-1,p\) in \eqref{eq:breen} leaves
+\[
+ \frac{p-1}{V+2(p-1)}A+\frac{B}{V-2}
+ =\frac{(p-1)\{2(p-1)V+R(8-5p)+R^2(p-4)-4(p-1)^2\}}
+ {(V-2)(V+2(p-1))(R-1)(p+R-1)(p+R)} .
+\]
+The ones occupy positions at least \(p,\ldots,p+R-1\), giving \(V\ge2pR+R(R-1)\). Thus the braces are at least
+\[
+ (3p-6)R^2+(4p^2-11p+10)R-4(p-1)^2 .
+\]
+For \(p\ge2\) this increases with \(R\ge2\) and at two equals \(4p^2-2p-8>0\). Both weights are positive, so at least one candidate improves.
+
+A global maximizer admits no strict improvement. Conversely, the preceding cases give a strict move from every suboptimal word. There are \(2^{n-2}\) normalized connected words, and a strictly improving walk never revisits a word. Thus every maximal walk ends at the maximum. If all flips fail below the maximum, only the uniquely specified swap can supply the improvement.
+\end{proof}
+
+\section{Pineapples and the positions of the ones}\label{sec:tel}
+
+\begin{theorem}[Breen et al.'s Conjecture 3.13]\label{th:global}
+At each order \(n\ge4\), every connected threshold graph outside the proper pineapple family has strictly smaller Kemeny constant than some proper pineapple of the same order. The global maximum is attained, and every maximizer is isomorphic to a proper pineapple.
+\end{theorem}
+
+\begin{proof}
+In a creation order the final vertex is dominating, since otherwise it is isolated. Choose the first bit to be zero. If the code has at least six runs, Theorem~\ref{th:elim} supplies a strictly better code of the same order with at most four runs. Proposition~\ref{th:short} supplies a strictly improving path from each two-run or four-run code outside the proper pineapple family to a proper pineapple. The code begins with zero and ends with one, so its run count is positive and even. These cases exhaust the possibilities. There are finitely many such words and a proper pineapple exists already for \(r=2\). Thus a maximizing word exists and must be a proper pineapple. The adjacency description in Section~\ref{sec:select} identifies its graph. Relabeling preserves \(K\) by Proposition~\ref{pr:iso}.
+\end{proof}
+
+A run is a maximal block of equal bits. To eliminate runs we first rewrite the objective as a sum over the ones. The key comparison in Section~\ref{sec:shift} uses the objective multiplied by the edge count. The edge count varies affinely along the comparison, so strict improvement survives division.
+
+Use the normalized head \(b_0=0\). List the positions of ones as \(p_1<\cdots<p_R=n-1\). Put \(S=\sum_h p_h=V/2\). Let \(\T(u)=u(u+1)/2\). The excess of a suffix of \(k\) positions beginning with \(j\), with position sum \(s\), is
+\[
+ E=s-kj-\T(k-1).
+\]
+It is nonnegative because the \(\ell\)-th position in the suffix is at least \(j+\ell-1\). In particular this excess is unchanged on passing the first one when the next position is also a one. This observation will allow us to sum a whole run in one operation.
+
+\begin{theorem}[Whole-code telescoping]\label{th:tel}
+Let \(k_h=R-h+1\), \(x_h=p_h-h\), and \(E_h=\sum_{\ell=h}^R(x_\ell-x_h)\). Then
+\begin{equation}\label{eq:tel}
+ S\bigl(K(c)-(n-1)\bigr)
+ =-\frac S2+\frac{R(R-1)}4+
+ \sum_{h=1}^{R-1}
+ \frac{2E_h(S-E_h)/(k_h(k_h-1))-S}{R+1+x_h}.
+\end{equation}
+An empty sum is zero. For a fixed list of positions the sum on the right is affine in the argument \(S\).
+\end{theorem}
+\begin{proof}
+At index \(j\ge1\) let \(k\) and \(s\) be the count and the sum of the remaining one positions, including \(j\) if it is a one. Their complementary prefix sum is \(S-s\). Write \(\delta_j\) for the \(j\)-th summand after \(n-1\) in \eqref{eq:breen}, and set
+\[
+ \Phi(j,k,s)=\frac{2s(S-s)}{Skj}.
+\]
+At a zero, \(w=2(S-s)\), \(z=k\), and
+\(\delta_j=\Phi(j,k,s)-\Phi(j+1,k,s)\), by \(1/[j(j+1)]=1/j-1/(j+1)\).
+
+At a nonfinal one, \(w=2(S-s)-j(j-1)\), \(z=j+k\). On subtracting the current potential and adding the next, the residual is
+\begin{align}
+ \delta_j-\Phi(j,k,s)+\Phi(j+1,k-1,s-j)
+ =\frac{3j+k-1}{2S}
+ +\frac{2E(S-E)/(Sk(k-1))-1}{j+k}.\label{eq:onestep}
+\end{align}
+One direct verification substitutes \(s=kj+\T(k-1)+E\) into the left side, with
+\(\delta_j=[w(2S-w)/(2Sj(j+1))-1]/(j+k)\).
+The coefficients of \(E^2,E,1\) are respectively
+\[
+ -\frac{2}{S k(k-1)(j+k)},\quad
+ \frac{2}{k(k-1)(j+k)},\quad
+ \frac{3j+k-1}{2S}-\frac1{j+k}.
+\]
+All denominators here are positive. At the final one \(k=1,s=j\). Substitution in the same expression for \(\delta_j\) gives
+\(\delta_j-\Phi(j,1,j)=-2+3j/(2S)\). This separate evaluation also covers the star, whose sole one is terminal.
+
+Sum the three identities from \(1\) to \(n-1\). The initial potential is \(\Phi(1,R,S)=0\). All later potentials cancel. The terms \(3j/(2S)\) sum to \(3/2\), and their terminal correction is \(-2\). The terms \((k-1)/(2S)\) sum to \(R(R-1)/(4S)\). At the \(h\)-th one, \(p_h+k_h=R+1+x_h\) and \(s-k_hp_h-\T(k_h-1)=E_h\). Multiplying by \(S\) yields \eqref{eq:tel}. For the affinity, each numerator in the sum has the form \((2E_h/[k_h(k_h-1)]-1)S-2E_h^2/[k_h(k_h-1)]\).
+\end{proof}
+
+\section{Moving the first interior run of zeros}\label{sec:shift}
+
+We compare words in which an entire run of zeros moves across a fixed number of ones. Consider
+\[
+ c_k=0^p1^{R-k}0^b1^{k-m}\tau,\qquad m\le k\le R,
+\]
+where \(p,b\ge1\), \(\tau\) ends in one, and \(m\ge1\) is its number of ones. An exponent zero denotes the empty word. All these codes have the same order. The suffix \(\tau\) starts at the fixed position \(J=p+b+R-m\). Set
+\[
+ x=p-1,\quad X=R+1+x,\quad U=\T(R)+Rx,\quad
+ D_*=\sum_{j\in\tau,\ b_j=1}j-mJ-\T(m-1).
+\]
+Here the suffix sum uses absolute positions. We have \(U,X>0\), \(D_*\ge0\). To obtain the half-volume \(S(k)=U+D_*+bk\), start with \(R\) consecutive positions at \(p\), add \(b\) to each of the last \(k\), then displace the last \(m\) according to the excess of \(\tau\).
+
+\begin{lemma}[Strict chord gap]\label{le:chord}
+Let \(F(k)=S(k)(K(c_k)-(n-1))\). For integers \(m\le l<k<u\le R\),
+\begin{align}
+ &\frac{(u-k)F(l)+(k-l)F(u)}{u-l}-F(k)\notag\\
+ &\hspace{12mm}=\left(\frac1X-\frac1{X+b}\right)(k-l)(u-k)
+ \left(b+\frac{2UD_*}{lku}\right)>0.\label{eq:chord}
+\end{align}
+Consequently at least one of \(c_l,c_u\) has strictly larger \(K\) than \(c_k\).
+\end{lemma}
+\begin{proof}
+For a string of \(L\) consecutive ones starting at \(j\), with \(r\ge1\) ones left after the string, the nonfinal summands of \eqref{eq:tel} have a common denominator \(j+L+r\) and a common excess \(E\). Their total is
+\[
+ \frac{2E(S-E)(1/r-1/(L+r))-LS}{j+L+r}.
+\]
+Indeed \(\sum_{v=r+1}^{r+L}1/[v(v-1)]=1/r-1/(r+L)\). The formula remains valid at \(L=0\).
+
+Take \(S=S(k)\). The first string of ones has excess \(D_*+bk\), so that \(S-(D_*+bk)=U\). The second has excess \(D_*\). Their two contributions are
+\[
+ \frac{2U(D_*+bk)(1/k-1/R)-(R-k)S}{X},
+ \qquad
+ \frac{2D_*(U+bk)(1/m-1/k)-(k-m)S}{X+b}.
+\]
+The suffix contribution is affine in \(S\) by Theorem~\ref{th:tel}. In the first numerator the nonaffine part in \(k\) is \(bk^2+2UD_*/k\). In the second it is the negative of this. The other terms in \eqref{eq:tel} are affine as well. Thus for constants \(A,B\) independent of \(k\),
+\[
+ F(k)=A+Bk+\left(\frac1X-\frac1{X+b}\right)\left(bk^2+\frac{2UD_*}{k}\right).
+\]
+Linear interpolation annihilates the affine part. Its excess over \(k^2\) is \((k-l)(u-k)\). Its excess over \(1/k\) is \((k-l)(u-k)/(lku)\). This proves \eqref{eq:chord} including strictness for \(D_*=0\). If neither endpoint improved \(K\), their \(F\)-values would be at most \(S(l)(K(c_k)-(n-1))\) and \(S(u)(K(c_k)-(n-1))\). Interpolation would bound \(F(k)\) from above by itself with a strict gap, since \(S(k)\) interpolates exactly. This is impossible.
+\end{proof}
+
+\begin{theorem}[Strict elimination at fixed order and one count]\label{th:elim}
+Every normalized connected code with at least six runs is strictly dominated by a normalized connected code with the same \(n,R\) and at most four runs.
+\end{theorem}
+\begin{proof}
+Take the first four full runs \(0^p1^a0^b1^c\) of the word. All lengths are positive. The remaining suffix \(\tau\) starts with zero and ends with one. Write \(m\) for its number of ones and \(R=a+c+m\). The original word is \(c_{m+c}\). Apply Lemma~\ref{le:chord} with \(l=m,u=R\). Its endpoints are
+\[
+ 0^p1^{a+c}0^b\tau,\qquad 0^{p+b}1^{a+c}\tau .
+\]
+At the left endpoint \(0^b\) merges with the beginning of \(\tau\). At the right endpoint the two initial runs of zeros merge. In either case the run count is \(2+\#\mathrm{runs}(\tau)\), down from \(4+\#\mathrm{runs}(\tau)\). Both retain order, one count and boundary bits. Choose an improving endpoint. Strong induction on the run count now applies whenever that endpoint still has at least six runs. Transitivity preserves strict improvement.
+\end{proof}
+
+\begin{corollary}[Fixed one count]\label{co:fiber}
+At fixed \(n,R\), every maximizing normalized connected code is \(0^p1^R\) or \(0^p1^{R-1}0^b1\), with positive run lengths in the displayed runs.
+\end{corollary}
+\begin{proof}
+The preceding theorem excludes six or more runs. For a four-run word \(0^p1^a0^b1^c\) with \(c\ge2\), take \(\tau=1\), \(m=1\) and \(k=c\) in Lemma~\ref{le:chord}. The two endpoints are \(0^p1^{a+c-1}0^b1\) and \(0^{p+b}1^{a+c}\). An interior value cannot maximize. This leaves exactly the asserted possibilities.
+\end{proof}
+
+\section{Two-run and four-run inequalities}\label{sec:short}
+
+For this section write \(B(p,q)=K(0^p1^q)\) and \(C(p,q,s,t)=K(0^p1^q0^s1^t)\), where every length is positive. Put \(m=p+q,\ n=m+s+t,\ e=q(2p+q-1)\), and
+\begin{align*}
+ V&=e+t(2n-t-1),\qquad H=V(m+s)(m+t),\\
+ N_2&=-q\{(p-1)(m-1)+e\},\\
+ N_a&=nq\{-(p-1)(V+p(p-1))-Vm\},\\
+ N_b&=ne(2n-t-1)s+mt\{(V-n(n-1))(n-1)-V(m+s)\},\\[-2pt]
+ N&=N_a(m+s)+N_b(m+t).
+\end{align*}
+We use subscripts on \(N,H,V\) below to indicate different quadruples of run lengths.
+
+\begin{lemma}[Run evaluation]\label{le:runs}
+The exact evaluations are
+\begin{equation}\label{eq:runforms}
+ B(p,q)=m-1+\frac{N_2}{me},\qquad
+ C(p,q,s,t)=n-1+\frac{N}{nmH}.
+\end{equation}
+In particular \(K(S_n)=n-3/2\) for the star of order \(n\ge2\).
+\end{lemma}
+\begin{proof}
+At the start of a run let \(j\) denote the current position, \(k\) the remaining one count and \(P_0\) the sum of preceding one positions. For a run of length \(L\) and bit \(\epsilon\), put \(w=2P_0-\epsilon j(j-1)\), \(z=k+\epsilon j\). The sum of its corrections to \(n-1\) is
+\begin{equation}\label{eq:runstep}
+ \frac{w(V-w)}{Vz}\left(\frac1j-\frac1{j+L}\right)-\frac{\epsilon L}{z}.
+\end{equation}
+At zeros, \(P_0,k\) do not change. At ones, \(P_0\) increases by \(j\) while \(k\) decreases by one, leaving both \(w,z\) constant at the next one. Summing \(1/j-1/(j+1)\) proves the identity. Skip the head bit in applying it.
+
+For \(B\), the leading zeros give zero. The last run has \(j=p,k=q,w=-p(p-1),z=m,V=e\). Substitution gives \(N_2/(me)\), using \(e+p(p-1)=m(m-1)\). Taking \(q=1\) yields the star formula. For \(C\), the three runs after the initial zeros use the following initial values.
+\[
+\begin{array}{c|ccccc}
+ \epsilon & j& L& k&w&z\\ \hline
+ 1&p&q&q+t&-p(p-1)&m+t\\
+ 0&m&s&t&e&t\\
+ 1&m+s&t&t&V-n(n-1)&n
+\end{array}
+\]
+For the last row \(w=e-(m+s)(m+s-1)=V-n(n-1)\). Multiply the sum of the three instances of \eqref{eq:runstep} by \(nmH\). The first becomes \(N_a(m+s)\). The last two give \(N_b(m+t)\). Division proves \eqref{eq:runforms}.
+\end{proof}
+
+\begin{proposition}[Strict short-code reduction]\label{th:short}
+At order \(n\ge4\) every normalized two-run or four-run word outside the proper pineapple family is strictly dominated by a proper pineapple of order \(n\).
+\end{proposition}
+\begin{proof}
+For \(B(p,1)\) the gain to \(\PA(n,3)\) is \((4n-15)/(6n)>0\), from \eqref{eq:runforms} at \((1,1,n-3,1)\). For \(B(p,2)\) the gain to the star is \(3p/[2(p+2)(2p+1)]>0\). For \(q\ge3\) the gain from \(B(p,q)\) to \(C(p,q-2,1,1)\) is positive by certificate (i) below.
+
+Starting at a four-run word, perform the following moves. If \(t\ge2\), replace \((s,t)\) by \((s+1,t-1)\). At \(t=1,\ p\ge2\), put \(M=pq+\T(q-1)\). When \(s\ge M\), replace \((p,q)\) by \((p-1,q+1)\). When \(s\le M\), replace \((p,s)\) by \((p-1,s+1)\). The inequalities below show that each prescribed move strictly improves \(C\). Either choice is legitimate at equality. They preserve \(n\) and positivity of the lengths. The first phase ends at \(t=1\), and the second ends at \(p=1\). The resulting \((1,q',s',1)\) gives \(r=q'+1\) with \(2\le r\le n-2\). A four-run initial word outside this family requires at least one move.
+
+Here are the polynomial sign certificates. They use only addition and multiplication of the polynomials displayed above. For a polynomial \(f\) let \([x^i]f\) be its coefficient of \(x^i\). The tables give the number of nonzero monomials, their least coefficient, and the value at the origin, in that order. A positive least coefficient and a positive value at the origin suffice throughout the closed nonnegative orthant.
+
+\smallskip\noindent\textit{(i) From two runs to four.}
+Use \(p=P+1,q=Q+3\) and subscript \(1\) for \((p,q-2,1,1)\). On cancelling common positive factors in \eqref{eq:runforms}, the gain has the sign of
+\[
+ N_1 e-N_2(m-2)(m-1)^2 V_1.
+\]
+Its coefficient data in \(P,Q\) are \((33,2,2016)\).
+
+\smallskip\noindent\textit{(ii) Shortening the terminal run.}
+Write \(p=P+1,q=Q+1,s=u+1,t=T+2\), with subscript \(0\) for the original quadruple and \(1\) for the edited one. The gain has the sign of \(D_t=N_1H_0-N_0H_1\). This has degree five in \(u\). The certificate is
+\[
+\begin{array}{c|rrrrrr}
+ i&0&1&2&3&4&5\\ \hline
+ \#\text{ monomials of }[u^i]D_t&196&153&114&81&53&23\\
+ \text{least coefficient}&2&6&6&2&3&4\\
+ \text{constant in }P,Q,T&70080&89456&45888&11840&1536&80
+\end{array}
+\]
+
+\smallskip\noindent\textit{(iii) Transferring an initial zero to the first one-run.}
+Now \(t=1,p=P+2\), and \(q=2a+1\) or \(2a+2\), \(a\ge0\). Put \(s=M+u\) and take subscript \(1\) for \((p-1,q+1,s,1)\). Since \(m\) is fixed, the sign polynomial is \(D_L=N_1V_0-N_0V_1\). Its coefficient data in \(u,P,a\) are respectively \((135,8,720)\) and \((135,8,54000)\) for odd and even \(q\).
+
+\smallskip\noindent\textit{(iv) Transferring an initial zero to the interior zero-run.}
+Here \(s=1+u\), \(v=M-s\), \(L=M-1=u+v>0\). With subscript \(1\) for \((p-1,q,s+1,1)\), cancellation gives
+\[
+ D_S=N_1(m+1)V_0-N_0(m-1)V_1=\sum_{j=0}^4 c_j u^j .
+\]
+Terms of this polynomial can have negative coefficients. Use the homogeneous Bernstein expansion
+\[
+ L^4D_S=\sum_{i=0}^4 B_i u^i v^{4-i},
+ \qquad B_i=\sum_{j=0}^i \binom{4-j}{i-j} c_j L^j .
+\]
+This follows by replacing \(L^{4-j}\) by \((u+v)^{4-j}\) term by term. In the following table coefficients are taken in \(P,a\), with \(p=P+2\). Here \(L=(2a+1)(P+2+a)-1\) for odd \(q\), and \(L=(a+1)(2(P+2)+2a+1)-1\) for even \(q\).
+\[
+\begin{array}{cc|rrrrr}
+ &i&0&1&2&3&4\\ \hline
+ q\text{ odd}&\#&42&49&56&63&62\\
+ &\min&16&112&288&256&128\\
+ & B_i(0,0)&7200&31240&49880&34512&8640\\
+ q\text{ even}&\#&42&49&56&63&62\\
+ &\min&32&192&384&256&256\\
+ & B_i(0,0)&113760&639168&1263360&988992&220320
+\end{array}
+\]
+Each \(B_i\) is strictly positive. If \(u=0\) the \(i=0\) term is positive. If \(u>0\) the \(i=4\) term is positive. This proves strictness also at the two boundaries.
+
+The same finite arithmetic rule reproduces all four certificates. Represent a constant \(c\) by an array with entry \(c\) at the zero multi-index, and the \(i\)-th variable by the unit entry at \(e_i\). Add arrays entrywise. For a product use
+\[
+ (fg)_\alpha=\sum_{0\le\beta\le\alpha} f_\beta g_{\alpha-\beta}.
+\]
+Build \(e,V,H,N_a,N_b,N\) in the order displayed, using the substituted lengths of the old and new words separately. Subtract their cross products as indicated in (i)--(iv). For (ii) fix the exponent of \(u\) before counting. For (iv) first take the five \(u\)-slices and convolve each with the indicated power of \(L\) before summing. Discard zero entries only after subtraction. This gives the displayed certificates by integer arithmetic and verifies all signs used in the reduction.
+\end{proof}
+\section{Choosing the clique and determining equality}\label{sec:select}
+
+The normalized code of \(\PA(n,r+1)\) is
+\[
+ 0\,1^{r-1}0^{n-1-r}1,\qquad 2\le r\le n-2 .
+\]
+Indeed the vertices \(0,\ldots,r-1\) form a clique. Each of the next \(n-r-1\) vertices joins none of its predecessors, and the final vertex joins every predecessor. Thus the clique including the hub has size \(r+1\). Each remaining vertex has degree one. The volume is \(2(n-1)+r(r-1)\). Our \(r\) exceeds the initial one-run length in \cite[Lemma 3.14]{breen} by one.
+
+\begin{theorem}[Optimal integer selector]\label{th:selector}
+Put \(t=n-1,\ k=\lfloor\sqrt{2t}\rfloor\), and
+\[
+ H(t,r)=t-3+\frac2{r+1}+\frac{t(2r+1)}{2t+r(r-1)} .
+\]
+For \(n\ge4\) the maximum over connected threshold graphs is \(H(t,r_*)\), where
+\[
+ r_*=\begin{cases}
+ k-1,& k-1\ge2\ \text{and }H(t,k-1)>H(t,k),\\
+ k,&\text{otherwise}.
+ \end{cases}
+\]
+Every maximizing graph is isomorphic to \(\PA(n,r+1)\) for a feasible \(r\in\{k-1,k\}\) attaining this value. Thus \(q^*(n)=r_*+1\) specifies one optimal clique size.
+\end{theorem}
+\begin{proof}
+In \eqref{eq:runforms} take \(p=1,\ q=r-1,\ s=t-r\), and final run length one. The first one-run has \(w=0,z=r+1\), the middle zero-run has \(w=r(r-1),z=1\), and the last one has \(w=V-t(t+1),z=t+1\), where \(V=2t+r(r-1)\). Formula \eqref{eq:runstep} gives
+\[
+ t-\frac{r-1}{r+1}
+ +\frac{2t r(r-1)}{V}\left(\frac1r-\frac1t\right)
+ +\frac{(V-t(t+1))t(t+1)}{V(t+1)}
+       \left(\frac1t-\frac1{t+1}\right)-\frac1{t+1}.
+\]
+Collecting terms gives \(H(t,r)\), the pineapple evaluation of \cite[Lemma 3.14]{breen} in these parameters.
+
+The forward difference \(H(t,r+1)-H(t,r)\) has numerator \(2r\,J\) and positive denominator
+\[
+ (r+1)(r+2)(2t+r(r-1))(2t+r(r+1)),\qquad
+ J=2(r+3)t^2-(r^3+5r^2+12r+4)t-r(r^2-1).
+\]
+When \(d=2t-(r+2)^2\ge0\), expansion gives
+\[
+ 2J=2r^4+10r^3+32r^2+50r+32+
+ (r^3+9r^2+20r+20)d+(r+3)d^2>0 .
+\]
+When \(d'=(r+1)^2-2t\ge0\), the same polynomial becomes
+\[
+ J=-t\{(r+3)d'+5r+1\}-r(r-1)(r+1)<0
+\]
+for \(r\ge1,\ t>0\). Thus \(H\) strictly increases up to the lower candidate and strictly decreases from the upper candidate onward. More explicitly the first test applies to \(r\le k-2\) and the second to \(r\ge k\). We have \(k\ge2\) since \(t\ge3\), and \(k<t\) since \(2t<t^2\). Hence \(k\) is always admissible. When \(k=2\), it is the only admissible candidate. Otherwise an exact comparison of the two values proves the selection rule. Theorem~\ref{th:global} excludes all other graph shapes, and Proposition~\ref{pr:iso} transports the conclusion to any vertex labeling.
+\end{proof}
+
+\begin{theorem}[Uniqueness and a rounding rule]\label{th:unique}
+For every \(n\ge4\) except \(21\), the maximizer is unique up to isomorphism. For \(n\ge247\) its clique size is
+\[
+                 q^*(n)=\left\lceil\sqrt{2n-8}\right\rceil .
+\]
+\end{theorem}
+\begin{proof}
+Use \(t,k\) from Theorem~\ref{th:selector}. When \(k=2\) there is just one candidate. Otherwise put \(d=2t-k^2\). At \(r=k-1\), twice the numerator factor \(J\) is
+\[
+ P(k,d)=(k^2+d)((k+2)d-5k+4)-2k(k-1)(k-2).
+\]
+Its sign is the sign of \(H(t,k)-H(t,k-1)\). It increases strictly with \(d\ge0\) because its linear coefficient is \((k+2)k^2-5k+4>0\). At the two consecutive integers six and seven we obtain
+\[
+ \begin{aligned}
+ P(k,7)&=24k^2+10k+126>0,\\
+ P(23+x,6)&=-(x^3+47x^2+573x+387)<0\quad(x\ge0).
+ \end{aligned}
+\]
+For \(k\ge23\) the optimal clique therefore has size \(k\) for \(d\le6\) and \(k+1\) for \(d\ge7\). Since \((k-1)^2<k^2-6\) and \(k^2+d<(k+1)^2\), this is exactly the stated rounding rule. For \(n\ge247\) we have \(2t\ge492\), so the only additional case is \(k=22\) with \(d\ge8\), where \(P>0\) again. At \(n=246\), \(P(22,6)=140>0\). The optimum is then \(23\) while the ceiling gives \(22\). The threshold is sharp, in agreement with the equivalent formula \(1+\lfloor\sqrt{2n-9}\rfloor\) in \cite{chen}.
+
+A tie now requires \(3\le k\le22\) and \(0\le d\le6\). For transparency, the entire remaining integer check is
+\begin{verbatim}
+[(k,d) for k in range(3,23) for d in range(7)
+ if (k*k+d)*((k+2)*d-5*k+4) == 2*k*(k-1)*(k-2)]
+\end{verbatim}
+The only pair is \((6,4)\), giving \(2(n-1)=40\). The two maximizing pineapples at that order are distinguished below.
+\end{proof}
+
+\begin{corollary}[The integer tie at order 21]\label{co:tie}
+Exactly two isomorphism types maximize \(K\) at order \(21\). They are \(\PA(21,6)\) and \(\PA(21,7)\), both with \(K=21\).
+\end{corollary}
+\begin{proof}
+Here \(t=20,\ k=6\). At \(r=5\), \(H=17+2/6+220/60=21\). At \(r=6\), \(H=17+2/7+260/70=21\). Their volumes are \(60\) and \(70\), so their edge counts are \(30\) and \(35\), distinguishing their isomorphism types. The selector chooses \(r_*=6\), and Theorem~\ref{th:selector} excludes every other type.
+\end{proof}
+
+\begin{theorem}[Uniform excess over the star]\label{th:band}
+For \(n\ge4\) and \(k=\lfloor\sqrt{2(n-1)}\rfloor\),
+\[
+ \frac{k}{2}-\frac94
+ <K(\PA(n,q^*(n)))-K(S_n)
+ <\frac{k}{2}-\frac13 .
+\]
+In particular the excess is \(\Theta(\sqrt n)\).
+\end{theorem}
+\begin{proof}
+Since \(K(S_n)=t-1/2\), the excess of a pineapple of parameter \(r\) is
+\(-5/2+2/(r+1)+t(2r+1)/(2t+r(r-1))\).
+At the feasible choice \(r=k\), subtract \((2k+1)/4\) from the last fraction. The difference is
+\[
+ \frac{(2k+1)(2t-k^2+k)}{4(2t+k(k-1))}>0 .
+\]
+This proves the lower estimate at \(k\), hence also at the optimum.
+
+For the upper estimate set \(s=k+1\), so \(2t<s^2,\ s\ge3\). For every \(r\ge2\),
+\[
+ \frac{t(2r+1)}{2t+r(r-1)}<\frac{s+2}{2}.
+\]
+Indeed the required positive difference after cross multiplication is \(2t(s+1-2r)+(s+2)r(r-1)\). If \(s+1-2r\ge0\), the second term is positive. Otherwise replace \(2t\) by \(s^2\) to obtain a smaller expression. Multiplying this last expression by \(4(s+2)\) and writing \(u=r-s\) gives
+\[
+ \bigl(2(s+2)u+3s-2\bigr)^2+8s^3-s^2-4s-4 .
+\]
+The cubic remainder equals \((s-3)(8s^2+23s+65)+191>0\). Now \(2/(r+1)\le2/3\). The claimed upper bound follows on inserting \(s=k+1\). Both bounds have leading term \(k/2\), and \(k=\sqrt{2(n-1)}+O(1)\).
+\end{proof}
+
+\section{Rounding and the distribution of the maximum}\label{sec:law}
+
+The constant term in the expansion of \(K_{\max}\) was obtained in \cite{chen}. We keep the next two orders because they separate the effect of rounding from the error in the limiting distribution.
+
+\begin{corollary}[First term affected by rounding]\label{co:expansion}
+Put \(x=\sqrt{2(n-1)}\) and \(a=r_*-x\). Then
+\[
+ K_{\max}(n)=n+\frac{x}{2}-\frac72+
+                  \frac{9-a-a^2}{4x}+O(x^{-2}).
+\]
+\end{corollary}
+\begin{proof}
+The selector gives \(-2<a\le0\). With \(r_*=x+a\), subtracting \((x+1)/2\) from the last fraction in \(H\) gives exactly
+\[
+ \frac{(1-a-a^2)x+a-a^2}{2(2x^2+(2a-1)x+a^2-a)}.
+\]
+Expand this quotient and use \(2/(r_*+1)=2/x+O(x^{-2})\). Both errors are uniform for the stated range of \(a\). The term of order \(1/x\) records the effect of rounding.
+\end{proof}
+
+\begin{theorem}[Distribution of the residual]\label{th:law}
+For \(x=\sqrt{2(n-1)}\) put
+\[
+ Z_n=4x\bigl(K_{\max}(n)-n-x/2+7/2\bigr)-9,\qquad
+ F_N(z)=\frac{\#\{4\le n\le N: Z_n\le z\}}{N-3}.
+\]
+Then \(F_N\) converges uniformly to the distribution function of \(U(1-U)\), where \(U\) is uniform on \([0,1]\). Explicitly,
+\[
+ F(z)=
+ \begin{cases}
+ 0&z<0,\\
+ 1-\sqrt{1-4z}&0\le z\le1/4,\\
+ 1&z>1/4.
+ \end{cases}
+\]
+The lower and upper limits of \(Z_n\) are \(0\) and \(1/4\). Its limiting arithmetic mean is \(1/6\).
+\end{theorem}
+
+\begin{proof}
+Write \(x=k+\theta\), \(0\le\theta<1\), and \(f(u)=u(1-u)\). Expanding the rational expression in Corollary~\ref{co:expansion} one order further gives, uniformly for \(-2<a\le0\),
+\[
+ Z_n=-a-a^2+\frac{B(a)}x+O(x^{-2}),\qquad
+ B(a)=a^3-\tfrac12 a^2-\tfrac{17}2 a-\tfrac{15}2.
+\]
+Usually \(r_*=k\), so \(a=-\theta\). If \(r_*=k-1\) and \(k\ge23\), then Theorem~\ref{th:unique} gives \(\theta=d/(x+k)\le6/(x+k)\). Replacing \(a=-\theta\) by \(-1-\theta\) changes \(-a-a^2\) by \(-2\theta\). In both cases \(Z_n=f(\theta)+O(1/k)\).
+
+To keep track of the error near the maximum of \(f\), put \(v=|\theta-1/2|\) and \(b=-B(-1/2)=7/2\). We claim that
+\begin{equation}\label{eq:peak}
+ Z_n=\frac14-v^2-\frac b k+O\left(\frac vk+\frac1{k^2}\right).
+\end{equation}
+For \(r_*=k\) this follows from boundedness of \(B'\) and \(x^{-1}=k^{-1}+O(k^{-2})\). For \(r_*=k-1\) the previous \(O(1/k)\) estimate suffices because \(v\) stays bounded away from zero for large \(k\).
+
+A complete block \(k\le x<k+1\) contains \(ku+O(1)\) indices with \(\theta<u\), uniformly for \(0\le u\le1\). Indeed \(n-1\) ranges from \(k^2/2\) inclusive to \((k+u)^2/2\) exclusive. The set where \(f\le z\) consists of at most two intervals of total length \(F(z)\).
+
+In a complete block, replacing \(Z_n\) by \(f(\theta)-b/k\) changes any sublevel count by \(O(1)\), uniformly in the threshold \(z\). To see this, put \(t=1/4-z-b/k\) and \(t_+=\max(t,0)\). By \eqref{eq:peak} a change requires
+\[
+ |v^2-t|\le C(v/k+k^{-2}).
+\]
+It follows that \(|v-\sqrt{t_+}|=O(1/k)\). For \(v\ge1/k\) divide \(|v^2-t_+|\) by \(v+\sqrt{t_+}\), and for \(v<1/k\) use \(t_+=O(k^{-2})\). The possible values of \(\theta\) thus occupy at most two intervals of length \(O(1/k)\), proving the count.
+
+Set \(X=\sqrt{2(N-1)}\). Summing the complete blocks and allowing \(O(X)\) indices for the last partial block gives
+\begin{equation}\label{eq:block}
+ F_N(z)=\frac{2}{X^2}\sum_{1\le k\le X}kF(z+b/k)+O(X^{-1})
+ \qquad(z\in\R).
+\end{equation}
+The first few missing indices and the change from \(N-3\) to \(X^2/2\) are absorbed in the error. Uniform \(1/2\)-Hölder continuity of \(F\) gives \(F_N(z)=F(z)+O(X^{-1/2})\). The approximation by \(f\) bounds all limit points, and positive limiting mass near each endpoint gives both extrema. Boundedness then gives convergence of means to \(\int_0^1 f(u)\,du=1/6\).
+\end{proof}
+
+\begin{theorem}[Leading error near the upper endpoint]\label{th:profile}
+Let \(X=\sqrt{2(N-1)}\), \(b=7/2\), and \(s_+=\max(s,0)\). Define
+\[
+ D(s)=2\sqrt s-4\int_0^1 u\sqrt{(s-b/u)_+}\,du,\qquad s\ge0,
+\]
+with the integrand zero at \(u=0\). Uniformly in \(z\in\R\),
+\begin{equation}\label{eq:profile}
+ F_N(z)-F(z)=X^{-1/2}D\bigl(X(1/4-z)_+\bigr)+O(X^{-1}).
+\end{equation}
+In particular, for \(C_*=\max_{s\ge0}D(s)>0\),
+\[
+ \sup_z |F_N(z)-F(z)|=2^{-1/4}C_* N^{-1/4}+O(N^{-1/2}).
+\]
+\end{theorem}
+\begin{proof}
+For \(0\le z\le1/4\) write \(s=X(1/4-z)\). In \eqref{eq:block} we have \(F(z+b/k)=1-2X^{-1/2}\sqrt{(s-bX/k)_+}\). Subtracting \(F(z)\) leaves
+\[
+ X^{-1/2}\left(2\sqrt s-\frac4X\sum_{1\le k\le X}
+ \frac{k}{X}\sqrt{(s-bX/k)_+}\right)+O(X^{-1}).
+\]
+The summand as a function of \(u=k/X\) is nondecreasing and bounded by \(\sqrt s\). Replacing the Riemann sum by the integral costs \(O(\sqrt s/X)\) inside the parentheses, including the fractional last interval. Since \(s\le X/4\), this proves \eqref{eq:profile} on the support of \(F\).
+
+For \(s>0\), subtract inside the integral and use
+\[
+ 0\le\sqrt s-\sqrt{(s-b/u)_+}\le \frac{b}{u\sqrt s}
+ \quad(0<u\le1)
+\]
+to obtain \(0\le D(s)\le4b/\sqrt s\). For \(z<0\) the profile term in \eqref{eq:profile} is therefore \(O(X^{-1})\). The same holds for \(F_N(z)\) by \eqref{eq:block} and \(F(b/k)\le4b/k\). For \(z>1/4\) all the \(F\)-values in \eqref{eq:block} equal one and \(D(0)=0\).
+
+Finally \(D\) is continuous by dominated convergence on bounded intervals, \(D(b)=2\sqrt b\), and \(D(s)\to0\) as \(s\to\infty\). Hence a positive finite maximum is attained. Take the supremum in \eqref{eq:profile} and use \(X^{-1/2}=(2N)^{-1/4}+O(N^{-5/4})\).
+\end{proof}
+
+Figure~\ref{fig:profile} illustrates why the uniform error comes from a window of width \(O(N^{-1/2})\) below \(1/4\). For example, at \(z=1/4-b/X\) the leading error is \(2\sqrt{b/X}\). On every fixed interval \(z\le1/4-\varepsilon\) it is \(O_\varepsilon(N^{-1/2})\), by the bound on \(D(s)\).
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=.87cm,y=.88cm,font=\small]
+  \foreach \y in {1,2,3,4}{
+    \draw[black!15] (0,\y)--(14.3,\y);
+    \node[left] at (0,\y) {\(\y\)};
+  }
+  \draw[-{Stealth}] (0,0)--(14.65,0) node[right] {\(s\)};
+  \draw[-{Stealth}] (0,0)--(0,4.55);
+  \foreach \x in {0,2,...,14}{
+    \draw (\x,0)--(\x,-.08) node[below] {\(\x\)};
+  }
+  \draw[black!55,densely dashed] (3.77352,0)--(3.77352,3.78550);
+  \draw[accent,line width=1pt,domain=0:1.870829,samples=58,variable=\u]
+    plot ({\u*\u},{2*\u});
+  \draw[accent,line width=1pt] plot[smooth,tension=.7] coordinates {
+    (3.5,3.74166)(3.6,3.77144)(3.7,3.78332)(3.77352,3.78550)
+    (3.8,3.78525)(4,3.77030)(4.5,3.67729)(5,3.55394)
+    (5.5,3.42473)(6,3.29878)(7,3.06823)(8,2.86903)(9,2.69792)
+    (10,2.55024)(11,2.42178)(12,2.30910)(13,2.20945)(14,2.12064)};
+  \foreach \x/\y in {.5/1.4142,1/2,1.5/2.4495,2/2.8284,2.5/3.1623,3/3.4641,
+    3.5/3.7191,4/3.6990,4.5/3.5884,5/3.4563,5.5/3.3213,6/3.1920,
+    7/2.9588,8/2.7603,9/2.5944,10/2.4538,11/2.3259,12/2.2224,13/2.1247,14/2.0400}{
+    \draw[fill=white,line width=.55pt] (\x,\y) circle[radius=1.85pt];
+  }
+  \draw[accent,line width=1pt] (9.1,4.38)--(10.05,4.38);
+  \node[right] at (10.14,4.38) {Limiting profile \(D(s)\)};
+  \draw[fill=white,line width=.55pt] (9.575,3.73) circle[radius=1.85pt];
+  \node[right] at (10.14,3.73) {Empirical, \(N=10\,000\)};
+  \node[anchor=west,align=left] at (3.95,1.13) {Maximum at\\ \(s\approx3.774\)};
+\end{tikzpicture}
+\caption{The scaled error \(\sqrt X\,(F_N(z)-F(z))\) at \(z=1/4-s/X\). The circles use the exact selector of Theorem~\ref{th:selector} for orders \(4\) through \(10\,000\), with ordinates rounded to four decimal places. For instance, at \(s=4\), \(9\,744\) of the \(9\,997\) residuals lie at or below \(z\).}
+\label{fig:profile}
+\end{figure}
+
+\begin{corollary}[Value of the leading constant]\label{co:lead}
+The coefficient of \(N^{-1/4}\) in the uniform error is \(3.18321\) to five decimal places. It is exactly
+\[
+ 2^{-1/4}C_*=\frac{8\sqrt b}{3\,2^{1/4}}\sqrt{\frac{1-y_*}{1+y_*}},
+\]
+where \(y_*\) is the unique root in \((0,1/2)\) of
+\[
+ g(y)=(5-3y^2)y+3(1-y^2)^2\operatorname{arctanh}y-2=0.
+\]
+\end{corollary}
+
+\begin{proof}
+For \(0\le s\le b\), \(D(s)=2\sqrt s\). For \(s>b\) put \(a=b/s\), \(y=\sqrt{1-a}\), and
+\[
+ I=\int_a^1 u\sqrt{1-a/u}\,du,\qquad
+ J=\int_a^1\frac{u}{\sqrt{1-a/u}}\,du .
+\]
+Then \(D(s)=\sqrt s(2-4I)\) and \(D'(s)=(1-2J)/\sqrt s\). Differentiation in the original integral is valid since its lower boundary value vanishes and the differentiated integrand has an integrable inverse square root there. Substituting \(v=\sqrt{u-a}\) gives
+\[
+ J=2\int_0^y(v^2+a)^{3/2}\,dv
+  =\tfrac14\bigl((2+3a)y+3a^2\operatorname{arctanh}y\bigr).
+\]
+Thus \(D'\) has the opposite sign to \(g(y)=4J-2\). On \([0,1/2]\),
+\[
+ g'(y)=8-12y^2-12y(1-y^2)\operatorname{arctanh}y\ge8-24y^2>0,
+\]
+using \(\operatorname{arctanh}y\le y/(1-y^2)\). Also \(g(0)=-2\), and for \(1/2\le y<1\) even the polynomial part \((1-y)(3y^2+3y-2)\) is positive. Hence \(D\) has a unique maximum at \(s=b/(1-y_*^2)\).
+
+Integrating the derivative of \(u^2\sqrt{1-a/u}\) gives \(2y=3I+J\). At the maximum \(J=1/2\), yielding the stated constant. For a rational check on the decimal, substitute the two endpoints of \(0.26922894<y_*<0.26922895\) into \(g\), using
+\[
+ 0\le\operatorname{arctanh}y-\sum_{j=0}^{8}\frac{y^{2j+1}}{2j+1}
+ \le\frac{y^{19}}{19(1-y^2)} .
+\]
+The upper estimate at the left endpoint is negative and the lower estimate at the right endpoint is positive. Substitution in the decreasing expression for \(2^{-1/4}C_*\) gives a value between \(3.1832147\) and \(3.1832148\).
+\end{proof}
+
+\section{Fibers and individual bit flips}\label{sec:flips}
+
+\begin{proposition}[Two constrained extrema]\label{pr:examples}
+At \(n=20,\ R=3\), the six-run word \(0101\,0^{15}1\) exceeds \(\PA(20,4)\) by \(7/1265\), and is strictly dominated by \(0^21^20^{15}1\) in the same fiber. At \(n=6,\ V=18\), the unique maximizing normalized word is the six-run word \(010101\).
+\end{proposition}
+\begin{proof}
+For the first comparison the three lists of one positions are \((1,2,19)\) for the pineapple, \((1,3,19)\) for the six-run word, and \((2,3,19)\) for the four-run word. Their one counts coincide while their half-volumes are \(22,23,24\). For three positions \(a<b<c\) set \(S=a+b+c\). The two terms in \eqref{eq:tel} have \((k,j,E)=(3,a,S-3a-3)\) and \((2,b,c-b-1)\). Substituting the three triples gives \(859/44,\ 8983/460,\ 1573/80\), in that order. Subtraction gives the claimed gap and strict inequalities. For the second fiber, one position is \(5\) and the other positions must sum to \(9-5=4\). The only subsets of \(\{1,2,3,4\}\) with that sum are \(\{1,3\}\) and \(\{4\}\). Formula \eqref{eq:breen} gives respectively \(821/180\) and \(79/18=790/180\). Thus prescribing volume can force six runs at the maximum even though prescribing one count always permits the reduction in Theorem~\ref{th:elim}.
+\end{proof}
+
+\begin{proposition}[Boundary flips]\label{pr:flips}
+Each row below gives a connected code by its alternating run lengths, starting with zeros. In the order shown, the indices under \(M_1,M_2,M_3,M_4\) strictly decrease \(K\). A listed improving index strictly increases it. All indices are zero-based.
+\[
+\begin{array}{r|rrrr|r}
+ n&M_1&M_2&M_3&M_4&\text{improving}\\ \hline
+ 390&3&2&387&\text{ineligible}&\\
+ 604&3&2&600&602&364\\
+ 10^9&5332472&5332471&509223081&999999998&19103203
+\end{array}
+\]
+The corresponding run lists are
+\begin{align*}
+ &(1,2,24,99,105,2,154,1,1,1),\\
+ &(1,2,58,179,122,3,235,1,1,2),\\
+ &(1,5332471,13770731,24590545,19623765,51012,\\[-2pt]
+ &\hspace{28mm}445851004,3553,490776916,2).
+\end{align*}
+\end{proposition}
+\begin{proof}
+The four proposed positions are the first zero after the initial one-run, the preceding one, the last one before the last zero-run, and the first one in the terminal run, respectively. A singleton terminal run makes the fourth edit ineligible. To check the comparisons with \eqref{eq:runstep}, the following recurrence gives the complete rational calculation for every row. Remove the initial zero, label the remaining runs \((\epsilon,L)\), and compute
+\[
+  S=\sum_{(\epsilon,L)}\epsilon\{Lj+\T(L-1)\},\qquad
+  j=1+\text{sum of preceding lengths}.
+\]
+For a flip at \(i\) split the containing run into lengths \(i-j,1,L-(i-j)-1\). Reverse the middle bit and omit zero lengths. Apply the same calculation to the resulting run list. In either list initialize \(j=1,k=\sum\epsilon L,P_0=0\). For each run add \eqref{eq:runstep} with \(V=2S\) and then update
+\[
+ (j,k,P_0)\longleftarrow(j+L,k-\epsilon L,P_0+\epsilon\{Lj+\T(L-1)\}).
+\]
+This evaluates only a fixed number of rational terms even for the last row. Writing \(\Delta_i=K(c^{(i)})-K(c)\), the integer certificate below records \(\lfloor 10^3\Delta_i\rfloor\) in the order of the preceding table. The scaling is for reporting exact integer divisions.
+\[
+\begin{array}{r|rrrr|r}
+ n&M_1&M_2&M_3&M_4&\text{improving}\\ \hline
+ 390&-1&-1&-2&&\\
+ 604&-1&-1&-1&-4&85\\
+ 10^9&-1&-1&-1&-5&0
+\end{array}
+\]
+At order \(604\), the unreduced calculation simplifies at bit \(364\) to
+\[
+ \Delta_{364}=\frac{11912961211824015074837857}{139512423707701415195056848}.
+\]
+At order \(10^9\), the finer integer division gives \(\lfloor 10^{12}\Delta_{19103203}\rfloor=12846>0\). Bit \(19103203=1+5332471+13770731\) is the first bit of the second one-run. The flip extends the preceding zero-run by one. Thus a failed test at all four proposed positions does occur in a code with a strictly improving interior flip.
+\end{proof}
+
+\section{Strict ascent inside the 01 prefix class}\label{sec:ascent}
+
+In this section a legal move reverses one bit at an index \(2\le i\le n-2\), so the prefix \(01\) and the final one are fixed. A greedy move chooses any legal neighbor of greatest value among those strictly improving the current value. We prove existence of an improving neighbor by comparing one insertion with one deletion. The run shifts in Section~\ref{sec:shift} can change several bits at once, so they do not settle this question.
+
+\begin{theorem}[Strict single-bit ascent]\label{th:ascent}
+Let \(n\ge4\). Every connected word of order \(n\) beginning with \(01\) which is not a proper pineapple has a strictly improving legal neighbor.
+\end{theorem}
+
+\begin{proof}
+Write \(R\) for the number of ones, \(S\) for the edge count and \(D=S-\T(R)\). A \emph{positive zero} is a zero at a positive index. Each such zero contributes its number of later ones to \(D\), by counting displacements from the packed positions \(1,\ldots,R\). In the complete word, deleting the penultimate one gives the strict two-run to four-run comparison of Proposition~\ref{th:short} at \(p=1\). Otherwise let \(a\ge1\) be the length of the initial one-run, \(x=a+1\) its first following zero, and \(q=R-a\). If \(q=1\), the code is a proper pineapple. Hence \(q\ge2\). Write \(\Delta_+\) for the gain on changing the zero at \(x\) to a one. Throughout this proof an insertion or deletion changes a bit and preserves the word length.
+
+The proof splits according to the edge count. Large \(S\) favors inserting at \(x\), and small displacement \(D\) favors deleting an early one. In the intermediate range we compare these edits by a positive weighted sum. Its sign depends only on the edge count and the prefix through the deletion site (Lemma~\ref{le:pair}). The choice of that site depends on how many ones follow the gap. When \(R\le3q\) we use a median one (Lemma~\ref{le:median}). When \(R\ge3q\) we use an earlier one (Lemma~\ref{le:long}). The cases with at most nine ones admit shorter finite tests.
+
+\smallskip\noindent\textit{The first gap.}
+Put \(z=S-R(R+1)\), \(Q=R+1\), and define
+\begin{align*}
+ f(R,q,S)={}&\frac{R(R^2-3R-4q-6)}{4(R+2)}
+ +\frac{R+q+2}{qQ(R+2)}z^2\\
+ &+\frac{RQ(R+2)+2q(2RQ-q-1)}{2qQ(R+2)}z .
+\end{align*}
+Let \(C\) be the constant term in \(S\) of the suffix sum in \eqref{eq:tel} for the list of the \(q\) ones after \(x\). Thus \(C\le0\). Then
+\[
+ S(S+x)\Delta_+=x(f(R,q,S)-C).
+\]
+To verify this, strip the consecutive initial ones in \eqref{eq:tel} using the run sum in Lemma~\ref{le:chord}. The nonsuffix contribution to \(S(K-n+3/2)\) is
+\[
+ A(a,q,S)=\frac{(a+q)(q-a-1)}4+
+ \frac{a(a+1)(S-\T(a+q))}{q(a+q+1)}.
+\]
+On insertion the initial run length in this arithmetic becomes \(a+1\) (the remaining \(q\) positions can still be treated as a suffix), and \(S\) becomes \(S+x\). The suffix slope cancels after cross multiplication. Expanding \(S A(a+1,q,S+x)-(S+x)A(a,q,S)\) gives \(xf\).
+
+For \(R\ge8,\ z\ge0\), all coefficients of \(f\) are positive since \(q\le R-1\). For any \(R\ge q+1\) its linear and quadratic coefficients are positive, and at \(z=R\) its value is
+\(R[R^2q+2R^2+4q(R-q)+6R-5q]/(4qQ)>0\).
+Thus insertion suffices at \(S\ge R(R+2)\), and already at \(S\ge R(R+1)\) for \(R\ge8\).
+
+\smallskip\noindent\textit{At most nine ones.}
+If \(R\le4\), the only remaining pairs \((a,q)\) are \((1,2),(2,2),(1,3)\). After the compulsory first zero of the gap, the first two cases have suffix \(0^b1\,0^c1\) with \(2b+c\le6,11\), respectively. The third has suffix \(0^b1\,0^c1\,0^d1\) with \(3b+2c+d\le10\). These bounds follow by summing the one positions and using \(S<R(R+2)\). For completeness, the finite test is as follows. In the first two rows enumerate \(b,c\) from zero through the budget and retain those satisfying the stated inequality. Test indices \(a+1,a+b+2\). In the last row do the same with \(b,c,d\), testing \(2,b+3,b+c+4\). Discard any index at or beyond the last bit. For each word take the maximum of \(S T(p')-S'T(p)\) over the listed flips, where \(T(p)\) is the right side of \eqref{eq:tel} plus \(S/2\), and the prime denotes the flipped word. The three rows contain \(16,42,67\) words respectively. Every tested maximum is positive.
+
+For \(5\le R\le9\), put \(D_{\max}=R(R+\delta)-1-\T(R)\), where \(\delta=2\) for \(R\le7\) and \(\delta=1\) otherwise. The columns of the following rows are in order of increasing \(q=2,\ldots,R-1\). They specify a cutoff \(d_c\) and the remaining rank \(K\) for use in \eqref{eq:pair} below.
+\[
+\begin{array}{c|l|l}
+R& d_c&K\\\hline
+5&5,7,6&2,2,2\\
+6&5,8,7,9&2,2,2,3\\
+7&5,8,12,10,8&2,2,3,3,3\\
+8&5,10,11,11,9,8&2,2,3,3,3,3\\
+9&5,14,12,11,11,9,10&2,2,3,3,3,3,4
+\end{array}
+\]
+For each integer \(q\le D<d_c\), substitution gives
+\(f(R-1,q,\T(R-1)+q+D)+2(D-q)^2(1-1/q)/(R+2)<0\) when \(a\ge2\). This is the reverse insertion bound for deletion at \(a\), derived just below. For \(a=1\) the same range gives \(4D^2\le R^3\), except for \((R,q,D)=(6,5,8)\). The singleton deletion bound \(L\) below applies in the former case. In the exception \(8=5b+E\) forces \(b=1,E=3\), and substitution gives \(L=57179/1680>0\).
+
+For \(d_c\le D\le D_{\max}\) use the following endpoint calculation. For each integer \(G=1,\ldots,1+\lfloor(D_{\max}-q)/K\rfloor\) put \(d_-=\max(d_c,q+K(G-1))\). Skip empty intervals. In \eqref{eq:pair} replace the target \(Z\) by its minimum at \(P_*=\T(R-K)+q-K,\T(R-K)+G(q-K)\). For each \(g\) replace \(C_g\) by its minimum for \(K\le r\le q\) at \(P=\T(R-r),\T(R-r)+g(q-r)\), using only \(r=q\) for \(g=0\). These endpoints bound the true positions by the prefix sums preceding Lemma~\ref{le:pair}. Both quadratics are concave in \(P\), hence the replacements give lower bounds. The resulting function is a sum of minima of affine functions of \(D\) and is therefore concave. The exact sign test substitutes \(s=\T(R)+d\) with \(d=d_-,D_{\max}\) into the indicated minima and adds \(Q/2-jX(s)\). The \(318\) nonempty intervals give \(636\) positive endpoint evaluations, counting both ends of a singleton. This test uses only the two columns per \(R\) and the three rational functions of Lemma~\ref{le:pair}. Thus it covers every possible suffix.
+
+\smallskip\noindent\textit{Small displacement at larger \(R\).}
+Henceforth \(R\ge10,\ 0\le D<\T(R)\). If \(4D^2\le R^3\), a deletion suffices. For a suffix with \(q\) ones past a position boundary \(p\), with excess \(e\) over consecutive ones starting there, the constant term of its telescoped sum satisfies
+\[
+ 0\le-C\le\frac{2e^2}{p+q}(1-1/q).
+\]
+Indeed the subsequent excesses weakly decrease, each \(j+k\ge p+q\), and the reciprocal differences \(1/(k(k-1))\) telescope. When \(a\ge2\), reverse the prospective deletion at \(a\) and test insertion in the new word. There \(R\) becomes \(R-1\), the mass is \(\T(R-1)+2q+e\) with \(e=D-q\ge0\), and the suffix bound has \(p+q=R+2\). The negative of the upper bound on the reverse test \(f-C\) is
+\[
+ \frac{R^3-4D^2}{2R}+\frac{c_0}{2RQ}+\frac{e c_1}{2qRQ}
+ +\frac{e^2(3qR+2q+R^2-R-2)}{qRQ(R+2)} .
+\]
+The coefficients \(c_0,c_1\) can conveniently be specified by their completed squares. Put \(v=R-9\). Direct expansion of \(f\) gives
+\begin{align*}
+ 16R c_0={}&(8Rq-3R^2-5R-4)^2+7v^4+206v^3+2079v^2+7736v+5456,\\
+ (32R+8)c_1={}&((16R+4)q-2R^2-6R-6)^2\\
+ &+28v^4+992v^3+13084v^2+76024v+163836.
+\end{align*}
+Both are positive, proving the deletion improves. When \(a=1\) delete the next one, at \(j=b+2\) after \(b\ge1\) zeros. Set \(m=q,\ E=D-bm\ge0,\ S=\T(m+1)+bm+E\), and
+\(B=(2E(S-E)/(m(m-1))-S)/(j+m)\).
+Subtract the two scores, separating the common suffix after \(j\) and applying the same bound on its constant term. This gives
+\[
+ S(S-j)\Delta_-\ \ge\
+ L=S A(1,m-1,S-j)-(S-j)(A(1,m,S)+B)
+       -\frac{2j E^2}{j+m}(1-1/(m-1)).
+\]
+An explicit positivity certificate is the numerator of
+\(L-j((m+1)^3-4(bm+E)^2)/(2(m+1))\).
+Substitute \(m=2+u,\ b=1+v\), multiply by
+\(4m(m-1)(m+1)(m+2)(m+j)\), and expand in \(u,v,E\). There are \(69\) nonzero coefficients. The least is \(8\) and the constant term is \(3200\). The coefficient convolution in Proposition~\ref{th:short} applies directly to these five factors. Since \(m+1=R\), the lower bound is positive.
+
+\smallskip\noindent\textit{The remaining cases.}
+Now \(R^3<4D^2,\ D<\T(R)\). Lemmas~\ref{le:median} and \ref{le:long} below show that insertion at \(x\) or deletion at a nonfinal one after \(x\) strictly improves, according as \(R\le3q\) or \(R\ge3q\). Both positions lie between \(2\) and \(n-2\). These alternatives exhaust the remaining cases and prove the theorem.
+\end{proof}
+
+\subsection{A comparison independent of the unused suffix}
+
+Number the zeros at positive positions preceding a chosen deletion. Choose the \((h+1)\)-st later one after \(x\), with \(K=q-h\ge2\) ones remaining including itself. There are \(G\ge1\) preceding positive zeros. Set \(H=Q+G,\ j=H-K\). At the \(g\)-th such zero (\(0\le g<G\)) put \(y=Q+g\), let \(r=r_g\) be the remaining one count, and write \(P=P_g\) for the preceding sum of one positions. The zero has position \(y-r\). If \(u_g=\sum_{i<g}r_i\) and \(U=u_G\), then
+\[
+ q=r_0\ge r_1\ge\cdots\ge r_{G-1}\ge K,\quad
+ P_g=\T(R-r)+u_g-gr,\quad P_*=\T(R-K)+U-GK .
+\]
+Here \(P_*\) is the preceding sum at \(j\). These identities count the displacement of earlier ones across each earlier zero. Each zero accounts for its rank less the number of ones still remaining.
+
+\begin{lemma}[Paired insertion and deletion]\label{le:pair}
+Define
+\begin{align*}
+ Z(s,P,r,y)&=\frac{2( Ps-(P-\T(r))^2)}{ry(y+1)},\\
+ C_g(s)&=Z(s-j,P,r-1,y-1)-Z(s,P,r,y)
+               +\frac{2j(s-P+2\T(r))}{ry(y+1)},\\
+ X(s)&=\frac32+\frac{R+q+2+(s-\T(R))(R-q+2)/q}{Q(Q+1)} .
+\end{align*}
+Then the affine function
+\begin{equation}\label{eq:pair}
+ W(s)=Q/2+Z(s-j,P_*,K-1,H-1)+\sum_{g<G}C_g(s)-jX(s)
+\end{equation}
+at \(s=S\) equals \(j(S+x)\Delta_+/x+(S-j)\Delta_-\), with deletion at \(j\). Positivity of \(W(S)\) certifies a legal strict ascent.
+\end{lemma}
+\begin{proof}
+An equivalent form of the graph formula is the following sum over the positive zeros.
+\[
+ S\left(K(c)-(n-1)+\tfrac12-\tfrac2n\right)
+ =-\frac{R(R+3)}4+\sum_{b_i=0,\ i>0} Z(S,P_i,r_i,i+r_i).
+\]
+For a direct verification, use the potential
+\[
+ B(i,r,P)=\frac{2P(S-P)}{ri}
+ -\frac{2(PS-(P-\T(r))^2)}{r(i+r)}
+ +\frac P2-\frac{3r^2+5r}{4}.
+\]
+Substitution in \eqref{eq:breen} gives \(S\delta_i=B(i,r,P)-B(i+1,r,P)+Z(S,P,r,i+r)\) at zero, and \(S\delta_i=B(i,r,P)-B(i+1,r-1,P+i)\) at a nonfinal one. At the last one it gives \(B(i,1,S-i)-S/2+2S/(i+1)\). Summation starts at \(B(1,R,0)=-R(R+3)/4\), which yields the formula.
+
+In the two edits the changes of \(S\) are \(x,-j\). For every zero after \(j\), its \(P\) changes by that very amount while \(r,y\) are fixed. The numerator \((P+t)(S+t)-(P+t-\T(r))^2\) is affine in \(t\) with slope \(S-P+2\T(r)\), so both edits cancel there in the weighted sum. Before \(j\), deletion replaces \((r,y)\) by \((r-1,y-1)\). The resulting terms are \(C_g\). The new zero at \(j\) supplies the displayed \(Z\)-term. At \(x\) remove the term for the old zero and its hypothetical affine increment, with \(P=\T(a),r=q,y=Q\). Combining this correction with the changes of \(-R(R+3)/4\) leaves \(Q/2-jX(S)\). These are all positions, proving \eqref{eq:pair}. Both weights are positive since the terminal one follows \(j\).
+\end{proof}
+
+\subsection{Estimates at the minimum possible suffix mass}
+
+In \eqref{eq:pair} hold the prefix before \(j\) fixed and pack the last \(K\) ones consecutively starting at \(j\). This gives the smallest mass \(S_0=\T(R)+U\). Here \(q+(G-1)K\le U\le qG\). For a zero at \(z=y-r\), put \(M_y=\T(z-1)-P\), the sum of the earlier positive zero positions, and \(E_y=\T(y-1)-\T(Q-1)-M_y\). Then \(E_y=u_g\). For any rate \(c\ge0\) put
+\begin{align*}
+ A_y&=\frac{(y-Q)H}{2y}+\frac{(2y+K)M_y}{y(y-1)}+\frac{cH E_y}{y},\\
+ L_y(c)&=\frac{QH}{2y(y+1)}+\frac{(2y+2+K)z}{y(y+1)}
+ -\frac{2(y+K+1)M_y}{y(y-1)(y+1)}+\frac{cQHr}{y(y+1)} .
+\end{align*}
+Use the same \(M_H\) for the sum of all \(G\) earlier zeros. Substitution of \(M_{y+1}=M_y+z,\ E_{y+1}=E_y+r\) yields
+\[
+ L_y(c)-(A_{y+1}-A_y)=\frac{cH(E_y-r(y-Q))}{y(y+1)}\ge0 .
+\]
+Each previous rank is at least \(r\). Since \(A_Q=0,\ P_*=\T(j-1)-M_H\), and \(S_0=\T(H-1)-M_H\), direct substitution gives
+\[
+ Q/2+Z(S_0-j,P_*,K-1,H-1)+A_H
+   = j\left(\tfrac32-\frac K{H(H-1)}\right)+cU .
+\]
+Thus an estimate on \(C_g(S_0)-L_y(c)\) can be summed without estimating \(P_*\) separately.
+
+Here are the two local coefficient tests used below. They are reported with their substitutions so their signs can be checked by polynomial multiplication. Write \(l=y-Q,\ e=H-y-1\). The allowed inputs satisfy
+\[
+ P_0=\T(Q-r-1)\le P\le P_0+l(q-r),\qquad
+ S_0\ge S_{\min}=P+r(y-r)+\T(r)+Ke .
+\]
+The \(q-r\) intervening ones can move at most \(l\) places each beyond the packed prefix. Each of the \(e\) later zeros before \(j\) contributes at least \(K\) to the packed total. The coefficient of \(s\) in \(C_g(s)\) is
+\[
+ 2P\left(\frac1{(r-1)(y-1)y}-\frac1{ry(y+1)}\right)+\frac{2j}{ry(y+1)}>0.
+\]
+Thus it suffices to test \(S_{\min}\). At this mass the expression is affine in \(P\), since the squared \(P\) term in each \(Z\)-numerator cancels. Test both endpoints \(P=P_0+\eta l(q-r)\), \(\eta=0,1\). In terms of \(B=y(y+1)(C_g(S_{\min})-L_y(c))\), the tests are
+\begin{align}
+ B&\ge0 &&\left(c=\frac{4j}{5qQ},\ R\le3q,\ 2K-q\in\{1,2\}\right),\label{eq:medcharge}\\
+ B&\ge\frac{Q(5e-l)}2-\frac{(Q-4q)Hh}q-\frac{Qyh(e+1)}{q(q-1)}
+ &&\left(c=\frac{j(Q-q+1)}{qQ(Q+1)},\ R\ge3q,\ 2h\le q-2\right).\label{eq:longcharge}
+\end{align}
+For \eqref{eq:medcharge} put \(t=r-K,\ w=q-r,\ K=t+w+\sigma,\ \sigma=1,2\).
+Parameterize \(Q=(q+2)u+(3q+1)v,\ u+v=1,\ u,v\ge0\).
+A compact prescription for the certificate is to multiply \(B\) by \(5qr(r-1)(y-1)\), insert \(Q=((q+2)u+(3q+1)v)/(u+v)\), and clear all powers of \(u+v\). For each \((\sigma,\eta)\) the coefficient array in \(t,w,l,u,v,e\) has no negative entries. For \eqref{eq:longcharge} take \(t=r-K,\ w=q-r,\ h=t+w,\ K=k+h+2,\ Q=3q+1+v\). Multiply \(B\) minus the right side by \(q^2(q-1)(Q+1)r(r-1)(y-1)\). For each \(\eta\) the coefficient array in \(k,t,w,v,l,e\) has 2683 nonzero entries, all positive. In both tests use \(q=K+t+w,\ y=Q+l,\ H=y+1+e,\ j=H-K\). This supplies all substitutions and positive multipliers for the coefficient rule in Proposition~\ref{th:short}. The bounds include endpoint values of the parameters.
+
+\begin{lemma}[Median deletion]\label{le:median}
+Suppose \(R\ge10,\ R\le3q,\ R^3<4D^2,\ 0\le D<\T(R)\). Taking \(h=\lfloor(q-1)/2\rfloor\) gives \(W(S)>0\).
+\end{lemma}
+\begin{proof}
+Now \(2K-q=1\) or \(2\). Put \(A_0=(R-q+2)/(R+2)\). Summing \eqref{eq:medcharge} with the potential above, dividing by \(j\), and subtracting \(X\) gives
+\[
+ qQ\, W(S_0)/j\ \ge\
+ -\frac{qKQ}{H(H-1)}-\frac{q(R+q+2)}{R+2}+(4/5-A_0)U .
+\]
+For the slope of \(W(s)/j\), the target has \(P_*\ge\T(R-K)\). Each earlier zero contributes at least \(2j/[qy(y+1)]\) before division by \(j\). Summing and subtracting \(X'\) gives
+\[
+ qQ\,W'(s)/j\ge
+ \beta=\frac{2G}{H}+\frac{qQ(R-K)(R-K+1)}{(K-1)H(H-1)j}-A_0 .
+\]
+
+For \(R\ge66\), one has \(\beta\ge4/5-A_0\). To verify it put \(t=R-K\ge(Q-2)/2\) and use \(q/(K-1)\ge2\), \(j=t+1+G\). Then the second positive summand is at least
+\(2Qt(t+1)/(H(H-1)(t+1+G))\), increasing in \(t\). At \(t=(Q-2)/2\), clearing denominators reduces the assertion to
+\[
+ J=Q^3-6Q^2G-6Q^2+10QG^2+2QG+12G^3-12G^2\ge0.
+\]
+For \(a_0=16Q-12,\ b_0=27Q/4-2\), a certificate is
+\begin{align*}
+ 4a_0J={}&(2a_0G-b_0Q)^2+48a_0G(G-Q/4)^2\\
+ &+Q^2\{295(Q-22)^2/16+1625(Q-22)/4+1191/4\}.
+\end{align*}
+Consequently the packed bound holds with \(D\) replacing \(U\) at \(S\). Since \(H\ge Q+1\), it suffices that \(D(5q-R-2)>5q(K+R+q+2)\). Here \(D>81R/20\) follows from \(4D^2>R^3,\ R\ge66\). With \(K\le(q+2)/2\), the remaining inequality follows on expanding the sum
+\[
+ R(4R-262)+(q-R/3)(255R-150q-300)\ge0.
+\]
+Indeed this sum is \(81R(5q-R-2)-50q(2R+3q+6)\), and both factors in each product are nonnegative.
+
+For \(10\le R\le65\), let \(d=\lfloor\sqrt{\lfloor R^3/4\rfloor}\rfloor+1\) and \(\ell=q+K(G-1)\). Here \(D\ge d\) and \(KG\le U<\T(R)\) implies \(G\le3Q\), since \(K\ge q/2\) and \(R\le3q\). The following finite inequalities retain the exact corrections at the first two zeros. At the first use \(P=\T(R-q), r=q,y=Q\). If \(G\ge2\) and \(r\) is the second rank, use \(P=\T(R-r)+q-r,y=Q+1\) at the second zero. Write \(c=4j/(5qQ)\), and put
+\begin{align*}
+ v&=\frac{j(5q-R-2)}{5qQ(Q+1)},\\
+ A(u)&=-\frac{jK}{H(H-1)}-\frac{j(R+q+2)}{Q(Q+1)}
+       +vu+C_0(\T(R)+u)-L_Q(c),\\
+ b_1&=v+C'_0,\qquad b_2=j\beta/(qQ),\\
+ B(r)&=C_1(\T(R)+q+r+K(G-2))-L_{Q+1}(c).
+\end{align*}
+The packed bound retains \(C_0-L_Q\) in full. The second residual is nonnegative by \eqref{eq:medcharge}, and is at least \(B(r)\) because \(U\ge q+r+K(G-2)\) and \(C'_1>0\). Thus \(W(S_0)\ge A(U)+\max(0,B(r))\). From \(U\ge\ell\), affinity with \(A'=b_1\), and \(W'\ge b_2\), one obtains
+\[
+ W(S)\ge A(\ell)+\min(b_1,b_2)\max(d-\ell,0)+\max(0,B(r)).
+\]
+Here \(b_1,b_2\) are positive in the finite range, as can be checked in the same loops below. Indeed \(D-\ell=(U-\ell)+(D-U)\). When \(G=1\) the prefix data are fixed, with \(P_*=\T(R-K)+q-K\).
+
+For reproducibility the finite sign tests, with inclusive integer limits, are
+\[
+\begin{array}{ll}
+ R=10,\ldots,65,\quad q=\lceil R/3\rceil,\ldots,R-1:
+ &K=q-\lfloor(q-1)/2\rfloor,\quad Q=R+1,\\
+ G=1:& W(\T(R)+d)>0,\quad \beta>0,\\
+ G=2,\ldots,3Q:& b_1>0,\ b_2>0,\\
+ r=K,\ldots,q:& A(\ell)+\min(b_1,b_2)\max(d-\ell,0)+\max(0,B(r))>0 .
+\end{array}
+\]
+In the last line \(G\ge2\). Each entry is obtained by substituting \(H=Q+G,\ j=H-K\) into the displayed rational functions and testing the numerator after multiplication by positive denominators. There are \(1381\) single-zero cases and \(187\,394\) triples \((R,q,G)\) with multiple zeros. Accepting a whole \(r\)-row whenever the first two summands already have positive sum leaves \(169\) individual values of \(r\) to test. All comparisons pass. Positive slope permits evaluation at the lower volume in the single-zero comparison as well.
+\end{proof}
+
+\begin{lemma}[Deletion after a long initial run]\label{le:long}
+Suppose \(R\ge10,\ R\ge3q,\ q\ge2,\ R^3<4D^2,\ D\ge0\). There is \(0\le2h\le q-2\) with \(W(S)>0\).
+\end{lemma}
+\begin{proof}
+Use \eqref{eq:longcharge} and the corresponding value of \(c\). Put
+\[
+ B_0=\frac{jK}{H(H-1)}+\frac{(Q+q+1)j}{Q(Q+1)} .
+\]
+The weights \(1/[y(y+1)]\), \(Q\le y<H\), decrease and sum to \(G/(QH)\). Pairing \(l=y-Q\) with \(G-1-l\) shows its weighted mean is at most \((G-1)/2\). The weighted mean of \((5e-l)/2\) is therefore at least \(G-1\). Also \(Q/(y+1)\le1\) and \(\sum(e+1)=G(G+1)/2\). Inserting these bounds in the telescoped estimate gives
+\[
+ W(S_0)\ge \frac{G(G-1)}H-\left(1-\frac{4q}Q\right)\frac{hG}q
+            -\frac{hG(G+1)}{2q(q-1)}-B_0 .
+\]
+In \eqref{eq:pair}, replace \(P_*\) in the slope by \(\T(R-K)\), and \(P_g\) by \(\T(R-q)\). Since \(r_g\le q\) and the positive difference of reciprocal denominators in the coefficient of \(P_g\) decreases with \(r_g\), summing in \(y\) gives the lower bound
+\begin{align*}
+ W' \ge \Lambda={}&\frac{(Q-K-1)(Q-K)}{(K-1)(H-1)H}+
+ \frac{2jG}{qQH}-\frac{j(Q-q+1)}{qQ(Q+1)}\\
+ &+(Q-q-1)(Q-q)\left(\frac G{(q-1)(Q-1)(H-1)}-\frac G{qQH}\right)
+ \ \ge\ \frac{Q(2h+2G+1)}{4q^2H}.
+\end{align*}
+For the last inequality substitute \(K=k+h+2,\ q=K+h,\ Q=3q+1+v,\ G=g+1\). Multiply the difference by
+\(4q^2H(K-1)(H-1)HqQ(q-1)(Q-1)(Q+1)\).
+Expansion in \(k,h,v,g\) has 798 nonzero coefficients, all positive. This also justifies evaluating at any lower bound on \(D\).
+
+The preceding bound for \(W(S_0)\) plus \(\Lambda\max(d-qG,0)\) will be denoted \(F_{\rm fine}(G,d)\), for \(d\le D\). It bounds \(W(S)\) from below because \(U\le qG\). A smaller expression is
+\begin{align}
+ f(G,d)={}&\frac{G(G-1)}H-\alpha G-\gamma G(G+1)-c_0H
+       +\frac{\mu(G+h+1/2)}{H}\max(d-qG,0),\label{eq:rough}\\
+ \alpha={}&(1-3q/R)h/q,\quad \gamma=h/(2q(q-1)),\quad
+ c_0=4/(3Q),\quad \mu=Q/(2q^2).\notag
+\end{align}
+Indeed \(B_0\le K/H+4j/(3Q)\le4H/(3Q)\), and \(4q/Q\ge3q/R\).
+On \(1\le G\le d/q\) the polynomial \(Hf\) is concave because its cubic coefficient is \(-\gamma\), and its quadratic coefficient is \(1-\alpha-\gamma(Q+1)-c_0-\mu q<0\).
+On \(G\ge d/q\) use instead
+\[
+ H f/G^2=1-1/G-\alpha(1+Q/G)-\gamma(Q+G)(1+1/G)-c_0(1+Q/G)^2 .
+\]
+This is affine plus nonpositive multiples of \(1/G,1/G^2\), hence concave. At \(h=0\) it is increasing. These observations reduce a full interval to its two endpoints and the junction \(d/q\).
+
+If \(D\ge qR\), choose \(h=0,\ d=qR\). At \(G=1\) the value of \(Hf/Q\) is \(3(R-1)/(4q)-(4/3)(1+1/Q)^2>0\), since \(R\ge9\) and \(3q\le R\). At \(G=R\) the value of \(Hf\) is \(R(R-1)-4(2R+1)^2/(3Q)>0\) since \(4(2R+1)^2/(3Q)<16(R+1)/3\). Monotonicity on the final interval completes this case. Otherwise \(D<qR\). For the permitted ranks \(KG\le D,\ 2K\ge q\), giving \(G<2R\).
+
+For \(R\ge225\), put \(t=2D/R,\ m=q/R,\ d=D\). Then \(t>\sqrt R\ge15,\ m\le1/3\). Choose \(h=\lfloor23q^2/(4Rt)\rfloor\). We have \(h\le23q/180\). If \(h>0\), the inequalities \(Rt\ge3375,\ q^2\ge4Rt/23\) give \(q\ge24\). Thus \(2h\le q-2\) in both cases. We verify the three endpoints of \eqref{eq:rough}.
+
+At \(G=1\) the losses \(\alpha\) and \(2\gamma\) are at most \(1/(2t)\) and \(1/(10t)\), respectively. Indeed \(m(1-3m)\le1/12,\ h\le6q^2/(Rt),\ q/(q-1)\le2\). Also \(c_0H\le27/20\). The positive term is at least \(34/25+1/t\). To see this use \(D-q\ge(43/90)Rt\) and \((h+3/2)Rt\ge(23/4+9/(2t))q^2\). The latter follows from the floor inequality and \(Rt^2\ge9q^2\). Multiplying these bounds gives
+\[
+ \frac Q{2(Q+1)}\frac{43}{90}\left(\frac{23}4+\frac9{2t}\right)
+ \ge\frac{34}{25}+\frac1t
+\]
+since \(Q\ge226\). Subtraction of the three losses leaves a strictly positive result.
+
+At \(G=2R\) the first term is at least \(R\), and \(\alpha G\le R/15,\ c_0H\le4\). For \(h>0,\ q\ge24\) gives \(h\le6q(q-1)/(Rt)\), so \(\gamma G(G+1)\le6(2R+1)/t\le17R/20\). The same upper bound holds at \(h=0\). The total losses are less than \(R\).
+
+At \(G=d/q\), let \(U'=1+2mQ/t=H/G\). The four quantities subtracted from one in \(H f/G^2\) are \(2m/t,\ \alpha U',\ c_0(U')^2,\ \gamma H(1+2m/t)\). The sum of the first three is bounded by
+\[
+ \frac{(22/3+23/4)m-69m^2/4}{t}
+ +\left(101m^2/6-69m^3/2\right)\frac Q{t^2}+\frac4{3Q}.
+\]
+This follows by multiplying out and using \(\alpha\le(23/4)m(1-3m)/t\). The first term is at most \(22/135\) by \(m\le1/3,\ t\ge15\), and \(Q/t^2\le226/225\). The cubic increases up to \(202/621\) and decreases thereafter. It is bounded by \(b=13/25\) for \(m\le1/4\) and by \(b=119/200\) otherwise. For the last loss use \(N=24\) in the first case and \(N=56\) in the second. Then \(h=0\) or \(q\ge N\). Substituting \(H/(Rt)=Q/(Rt)+1/(2q)\), \(1/G\le2/45\), gives the bound
+\[
+ \frac{23}{8}\frac{N}{N-1}
+       \left(\frac{226}{3375}+\frac1{2N}\right)(1+2/45).
+\]
+For each of the two pairs \((b,N)\), this quantity plus \(22/135+226b/225+4/678\) is less than one. The junction and both outer endpoints are therefore strictly positive.
+
+For clarity the bounded calculation below specifies how to recover its certificates using only integers. Run \(10\le R<225,\ 2\le q\le\lfloor R/3\rfloor\), and set \(d=\lfloor\sqrt{\lfloor R^3/4\rfloor}\rfloor+1\). If \(4(qR-1)^2\le R^3\) there is no admissible integer \(D<qR\). Set aside the twelve pairs
+\[
+ (12,4),(13,4),(15,5),(18,6),(21,7),(22,7),
+ (24,8),(25,8),(26,8),(27,9),(28,9),(29,9).
+\]
+For each other pair try \(h=0,\ldots,\min(7,\lfloor(q-2)/2\rfloor)\). Put \(K=q-h,\ m_0=\lfloor d/q\rfloor,\ u=\lfloor(qR-1)/K\rfloor\). Form the quartic \(P_w(G)\) by multiplying \(F_{\rm fine}(G,d)\) by \(2q(q-1)Q(Q+1)R(K-1)H(H-1)\) and replacing \(\max(d-qG,0)\) by \(w(d-qG)\). This clears the denominators in the displayed formula for \(\Lambda\). For \((w,A,B)=(1,1,m_0),(0,m_0+1,u)\), test all five coefficients of
+\[
+ (1+z)^4P_w\big((A+Bz)/(1+z)\big).
+\]
+For each of the \(7291\) remaining pairs, at least one choice of \(h\) gives positive coefficients in both tests. A reproducible integer rule for the test, writing \(P_w(X)=\sum_i p_iX^i\), is to compute coefficient \(k\) as
+\(\sum_{i=0}^4\sum_{\nu=0}^i p_i\binom{i}{\nu} A^{i-\nu} B^\nu\binom{4-i}{k-\nu}\), using zero for out-of-range binomial coefficients. Positivity on the closed interval follows by \(z\ge0\) and the coefficient of \(z^4\) at the right endpoint. The two intervals exhaust the integer \(G\)'s because \(KG\le D<qR\).
+
+For the twelve pairs take \(h=0\) if the first gap has length at least two. Then all \(G\) earlier ranks equal \(q\), with \(2\le G\le\lfloor(qR-1)/q\rfloor\). Otherwise take \(h=1\). The rank string is \(q\) followed by \(G-1\) entries \(q-1\), with \(1\le G\le\lfloor(qR-1)/(q-1)\rfloor\). For each string compute \(U\) by addition, take \(s=\T(R)+\max(d,U)\), and substitute \(P_g=\T(R-r_g)+u_g-gr_g,\ P_*=\T(R-K)+U-GK\) in \eqref{eq:pair}. All \(533\) evaluations over these integer ranges give \(W(s)>0\). Since \(D\ge\max(d,U)\), positive slope transfers each sign to \(S\). This completes the bounded calculation and the proof.
+\end{proof}
+
+\begin{corollary}[All maximal greedy paths]\label{co:greedy}
+At every \(n\ge4\), a connected \(01\)-prefixed code has no improving legal neighbor if and only if it attains the global maximum over all connected threshold codes of order \(n\). Every greatest-gain path continued until terminal reaches a global maximizer, for every way of choosing among equal gains.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{th:ascent} treats every word outside the proper pineapple family. A suboptimal proper pineapple has a strictly better adjacent feasible parameter. Below \(k-1\) use the positive forward difference, above \(k\) reverse the negative difference, and between the two candidates compare their actual values. Increasing \(r\) flips the zero immediately following the first one-run. Decreasing \(r\) flips the last one of that run. The smaller feasible parameter is still at least two. Both moves preserve the prefix and the terminal bit. Conversely a global maximizer admits no strict improvement. For termination let the rank of a word be the number of words of that length of strictly greater value. At any strict move the new word drops out of this set and no word enters it. This nonnegative integer strictly decreases. Whenever an improving neighbor exists, the finite set of such neighbors contains a greatest-value member. Hence all maximal greedy paths stop, and the terminal characterization applies at their endpoint.
+\end{proof}
+
+\section{Formal verification in Lean 4}
+
+The formal development uses Lean 4.36.0 \cite{lean} and Mathlib \cite{mathlib}, at the revision pinned by tag \texttt{v4.36.0}.
+\begin{center}\small\texttt{fc4f59e577feb1a4956671bc04ac18aaaf8cd842}\end{center}
+The graph is a finite simple graph with decidable adjacency. Its fundamental inverse and trace take values in \(\Q\). In the relabeling theorem the hypothesis is an isomorphism to the graph of a valid code of length \(n\). Normalization changes only the first bit, which never enters an edge. Strict improvement, weak optimality, equality of normalized words, and graph isomorphism are separate assertions in the formal statements.
+
+Every indexed declaration has a compiled proof. The indexed source modules have zero \texttt{sorry} proofs and zero custom axioms. The transitive axiom dependencies reported by Lean are contained in \(\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}\). Exact numerical evaluations in the formal proofs are checked by the kernel. The integer summaries above give additional ways to inspect the certificates. The bounded median comparison keeps the exact contributions of the first two zeros when both occur. The long-run proof uses quartic certificates below \(R=225\) and an explicit rank formula thereafter. The arithmetic and graph uniqueness proof for Theorem~\ref{th:unique} is in the \idxname{Equality} namespace of module U. The accompanying \idxname{KemenyEquality.lean} reports its axiom dependencies. Lean checks the equivalent floor formula and its failure at \(246\). Proposition~\ref{pr:scan} and all of Section~\ref{sec:law}, including the error profile and leading constant, have written proofs only.
+
+\subsection*{Verification index}
+Each module key specifies a suffix. Its full module name begins with
+\begin{center}\small\texttt{DDF.UnifiedReality.CombinatoricsAndGraphs.}\end{center}
+Replace the dots of the full module name by slashes and append \texttt{.lean} to obtain its source path relative to \texttt{formal/ddf-lean}. The declaration column gives the literal local identifier in the namespace declared in that file. Multiple entries for one result identify its component identities or proof certificates.
+
+{\small
+\begin{longtable}{@{}ll@{}}
+\toprule Key&Module suffix\\\midrule\endhead
+\modkey{A}{ThresholdKemenyFourRunElimination}
+\modkey{B}{KemenyTheorem38AndAllRunsElimination}
+\modkey{C}{KemenyConjecture313CompleteProof}
+\modkey{D}{KemenyCaptureAndSingleBitConvexity}
+\modkey{E}{KemenyAscent.KSearch.Kemeny}
+\modkey{F}{KemenyAscent.KLocal.Pair}
+\modkey{G}{KemenyAscent.KLocal.ZeroPositions}
+\modkey{H}{KemenyAscent.KContinuum.MedianAscent}
+\modkey{I}{KemenyAscent.KLocal.MedianVerified}
+\modkey{J}{KemenyAscent.KSearch.Checked}
+\modkey{L}{KemenyAscent.KLocal.RefinedRank}
+\modkey{L2}{KemenyAscent.KDelta.FiniteRange}
+\modkey{L3}{KemenyAscent.Predictions.Exceptions}
+\modkey{S1}{KemenyAscent.Predictions.SmallFour}
+\modkey{S2}{KemenyAscent.KDelta.SmallHead}
+\modkey{I1}{KemenyAscent.KContinuum.MedianSingle}
+\modkey{I2}{KemenyAscent.KProof.MedianReplay}
+\modkey{M}{KemenyAscent.KSearch.FirstGap}
+\modkey{N}{KemenyAscent.Core.Head}
+\modkey{P}{KemenyAscent.Core.Preserve}
+\modkey{Q}{KemenyAscent.KContinuum.SmallRows}
+\modkey{T}{KemenyAscent.KContinuum.GreedyPath}
+\modkey{U}{KemenyAscent.KSearch.SharpMoves}
+\bottomrule
+\end{longtable}
+}
+{\footnotesize
+\begin{longtable}{@{}l@{\quad}l@{\quad}p{0.80\linewidth}@{}}
+\toprule Result&Key&Lean declaration\\\midrule\endhead
+\verifyrow{th:global}{C}{breen_conjecture_3_13_strict_domination_all_orders}
+\verifyrow{th:global}{C}{breen_conjecture_3_13_global_maximizer_is_pineapple}
+\verifyrow{le:haar}{B}{thresholdGraph_laplacian_haarMode}
+\verifyrow{th:inverse}{B}{thresholdFundInv_mul_and_inv}
+\verifyrow{th:inverse}{B}{graphK_thresholdGraph_eq_kemenyCode}
+\verifyrow{pr:iso}{B}{thresholdGraph_firstHit_recurrence_unique_and_kemeny}
+\verifyrow{pr:iso}{C}{graphK_iso_invariant}
+\verifyrow{pr:iso}{C}{graphVolQ_iso_invariant}
+\verifyrow{th:tel}{C}{combinedPotential_zero_step}
+\verifyrow{th:tel}{C}{combinedPotential_one_step}
+\verifyrow{th:tel}{C}{combinedPotential_last_one}
+\verifyrow{th:tel}{C}{wholeCodeTeleSum_affine}
+\verifyrow{th:tel}{C}{whole_code_telescoping_identity_in_graphK}
+\verifyrow{le:chord}{C}{wholeCodeTeleSum_range'_append}
+\verifyrow{le:chord}{C}{shiftPrefixCode_equation2}
+\verifyrow{le:chord}{C}{rational_convex_chord_gap_identity}
+\verifyrow{le:chord}{C}{shiftPrefixCode_chord_gap_and_strict_ascent}
+\verifyrow{th:elim}{C}{six_or_more_runs_strict_two_run_elimination}
+\verifyrow{th:elim}{C}{six_or_more_runs_dominated_by_at_most_four_runs_same_n_R}
+\verifyrow{co:fiber}{C}{fixed_n_R_maximizer_at_most_four_runs}
+\verifyrow{le:runs}{A}{kemenyLoop_replicate_false}
+\verifyrow{le:runs}{A}{kemenyLoop_replicate_true}
+\verifyrow{le:runs}{A}{kemenyCode_twoRun_exact}
+\verifyrow{le:runs}{A}{kemenyCode_fourRun_exact}
+\verifyrow{le:runs}{A}{kemenyCode_star_exact}
+\verifyrow{th:short}{A}{kemenyCode_twoRun_q2_dominated_by_star}
+\verifyrow{th:short}{A}{kemenyCode_twoRun_ge3_dominated_by_fourRun}
+\verifyrow{th:short}{A}{kemenyCode_fourRun_t_reduction}
+\verifyrow{th:short}{A}{kemenyCode_fourRun_p_reduction_large_s}
+\verifyrow{th:short}{A}{kemenyCode_fourRun_p_reduction_small_s}
+\verifyrow{th:short}{A}{all_two_run_and_four_run_threshold_graphs_dominated_by_pineapple}
+\verifyrow{th:short}{B}{kemenyCode_pineapple2_sub_star_exact}
+\verifyrow{th:selector}{C}{thresholdGraph_pineappleCode_adj}
+\verifyrow{th:selector}{C}{kemenyCode_pineapple_eq_pineappleK}
+\verifyrow{th:selector}{C}{pineappleK_fwd_diff_pos}
+\verifyrow{th:selector}{C}{pineappleK_fwd_diff_neg}
+\verifyrow{th:selector}{C}{breen_conjecture_3_13_exact_optimal_pineapple_selector}
+\verifyrow{th:selector}{C}{breen_conjecture_3_13_relabeled_threshold_graphs}
+\verifyrow{co:tie}{C}{pineapple_global_maximizer_tie_at_n21}
+\verifyrow{th:band}{D}{pineapple_capture_excess_grows_unbounded_sqrt}
+\verifyrow{pr:examples}{C}{fixed_n_R_counterexample_n20_R3}
+\verifyrow{pr:examples}{C}{fixed_n_V_six_run_dominance_n6_V18}
+\verifyrow{pr:flips}{B}{kemenyCode_expandRuns}
+\verifyrow{pr:flips}{C}{single_bit_moves_M1_to_M4_falsified_up_to_ten_to_nine}
+\verifyrow{pr:flips}{D}{ten_to_nine_bit_19103203_improves}
+\verifyrow{ex:five}{A}{kemeny_concrete_witnesses_n5_n42_and_sixRun_counterexample}
+\verifyrow{ex:five}{A}{kemenyCode_twoRun_exact}
+\verifyrow{th:ascent}{M}{first_gap_improves}
+\verifyrow{th:ascent}{N}{delete_initial_end}
+\verifyrow{th:ascent}{P}{preserve_short}
+\verifyrow{th:ascent}{Q}{small_rows_positive}
+\verifyrow{th:ascent}{S1}{small_four}
+\verifyrow{th:ascent}{S2}{small_head_ascent}
+\verifyrow{th:ascent}{E}{checked_small}
+\verifyrow{th:ascent}{E}{all_orders_strict_ascent}
+\verifyrow{le:pair}{G}{graphK_zero_positions}
+\verifyrow{le:pair}{F}{segment_pair}
+\verifyrow{le:pair}{F}{pair_ascent}
+\verifyrow{le:median}{H}{packed_four_fifths}
+\verifyrow{le:median}{H}{large_median_single_bit_ascent}
+\verifyrow{le:median}{I1}{single_verified}
+\verifyrow{le:median}{I2}{several_checks}
+\verifyrow{le:median}{I}{finite_median_verified}
+\verifyrow{le:long}{J}{checked_long_head}
+\verifyrow{le:long}{L}{refined_rank}
+\verifyrow{le:long}{L2}{finite_ranks}
+\verifyrow{le:long}{L3}{exceptional_rank}
+\verifyrow{co:greedy}{T}{improving_wellFounded}
+\verifyrow{co:greedy}{E}{all_orders_terminal_iff_global}
+\verifyrow{co:greedy}{E}{all_orders_greedy_path}
+\verifyrow{co:greedy}{E}{every_maximal_greedy_path_is_global}
+\verifyrow{th:move}{B}{leading_zero_zero_Q_cancelling_combo_pos}
+\verifyrow{th:move}{U}{terminal_iff_global}
+\verifyrow{th:move}{U}{unique_swap}
+\verifyrow{th:move}{U}{escape}
+\verifyrow{th:move}{U}{improving_wf}
+\verifyrow{ex:five}{U}{sharp_five}
+\verifyrow{th:unique}{U}{Equality.gap}
+\verifyrow{th:unique}{U}{Equality.increasing}
+\verifyrow{th:unique}{U}{Equality.large_remainder}
+\verifyrow{th:unique}{U}{Equality.small_remainder}
+\verifyrow{th:unique}{U}{Equality.only_zero}
+\verifyrow{th:unique}{U}{Equality.tie_only_at_21}
+\verifyrow{th:unique}{U}{Equality.unique_off_21}
+\verifyrow{th:unique}{U}{Equality.rounding}
+\verifyrow{th:unique}{U}{Equality.rounding_sharp}
+\bottomrule
+\end{longtable}
+}
+
+\subsection*{Reproducing the formal checks}
+From the checkout's \texttt{formal/ddf-lean} directory, with the pinned toolchain and dependencies installed, run the following PowerShell commands. Lake builds the indexed imports transitively.
+\begin{small}
+\begin{verbatim}
+$m = 'DDF.UnifiedReality.CombinatoricsAndGraphs'
+lake build "$m.KemenyCaptureAndSingleBitConvexity"
+lake build "$m.KemenyAscent.KSearch.SharpMoves"
+$p = '../../papers/kemeny-conjecture-3-13'
+lake env lean -DwarningAsError=true -R $p "$p/KemenyEquality.lean"
+\end{verbatim}
+\end{small}
+The last command reports axiom dependencies for the nine declarations under \idxname{Equality} in the index. For any indexed result, import its module in a Lean file and use \texttt{\#print axioms} with its fully qualified name.
+
+\subsection*{Reproducing the empirical points in Figure~\ref{fig:profile}}
+This Python calculation uses only the standard library. The first loop compares the two feasible candidate values from Theorem~\ref{th:selector}, or the single candidate when \(k=2\). The second prints \(s\), the sublevel count and the plotted ordinate. These numerical checks play no role in the proof of Theorem~\ref{th:profile}.
+\begin{small}
+\begin{verbatim}
+from decimal import Decimal as D, getcontext
+from math import isqrt
+getcontext().prec = 38
+N = 10000
+X = D(2*(N-1)).sqrt()
+values = []
+for n in range(4, N+1):
+    t, k = n-1, isqrt(2*(n-1))
+    x = D(2*t).sqrt()
+    H = max(t-3 + D(2)/(r+1) + D(t*(2*r+1))/(2*t+r*(r-1))
+            for r in (k-1, k) if r >= 2)
+    values.append(4*x*(H-n-x/2+D(7)/2)-9)
+for i in [*range(1, 13), *range(14, 29, 2)]:
+    s = D(i)/2
+    z = D(1)/4-s/X
+    m = sum(v <= z for v in values)
+    print(s, m, round(X.sqrt()*(D(m)/(N-3)-1+2*(s/X).sqrt()), 4))
+\end{verbatim}
+\end{small}
+
+\clearpage
+\section*{Acknowledgments and use of AI}
+The author thanks Jane Breen, Sooyeong Kim, Alexander Low Fung, Amy Mann, Andrei A. Parfeni and Giovanni Tedesco for formulating the problem and establishing the creation-code and pineapple formulas. The author used OpenAI Codex for proof search, formalization, arithmetic checks, manuscript revision and figure preparation. In this study GPT-6.3 Astra developed the neighborhood algorithm and the leading error profile. The Lean 4 kernel independently verifies the formal derivations, including their arithmetic certificates. The author bears full responsibility for the mathematics, the correspondence between the prose and the formal statements, and the exposition.
+
+\begin{thebibliography}{9}
+\bibitem{chen} \texttt{chenzb911} (repository account),
+\href{https://github.com/chenzb911/Threshold-graphs-maximizing-Kemenys-constant/blob/586be03e6bc9d32aaa2536bd083f19e2961eb48e/Threshold_Kemeny_Pineapple_Proof.tex}{Threshold graphs maximizing Kemeny's constant}.
+GitHub manuscript, commit \texttt{586be03}, 20 November 2026.
+\bibitem{he} Z. He, Exact ordinary-walk Kemeny maximisers among threshold graphs.
+\href{https://doi.org/10.5281/zenodo.25144519}{Zenodo 25144519} (2026).
+\bibitem{flip} Z. He, Kemeny's constant on threshold graphs: uniform leading term and an interior Braess flip.
+\href{https://doi.org/10.5281/zenodo.25122205}{Zenodo 25122205} (2026).
+\bibitem{breen} J. Breen, S. Kim, A. Low Fung, A. Mann, A. A. Parfeni and G. Tedesco,
+Threshold graphs, Kemeny's constant, and related random walk parameters,
+\emph{Linear Algebra and its Applications} \textbf{709} (2025), 284--313.
+\href{https://doi.org/10.1016/j.laa.2024.12.022}{doi:10.1016/j.laa.2024.12.022}.
+\href{https://arxiv.org/abs/2310.08552}{arXiv:2310.08552}.
+\bibitem{lean} L. de Moura and S. Ullrich, The Lean 4 theorem prover and programming language (system description), \emph{Automated Deduction, CADE 28}, Lecture Notes in Computer Science \textbf{12699} (2021), 625--635.
+\href{https://doi.org/10.1007/978-3-030-79876-5_37}{doi:10.1007/978-3-030-79876-5\_37}.
+\href{https://lean-lang.org/papers/lean4.pdf}{Authors' version}.
+\bibitem{mathlib} The mathlib Community, The Lean mathematical library,
+\emph{Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs} (2020), 367--381.
+\href{https://doi.org/10.1145/3372885.3373824}{doi:10.1145/3372885.3373824}.
+\end{thebibliography}
+\end{document}

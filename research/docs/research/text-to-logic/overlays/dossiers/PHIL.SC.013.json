@@ -1,0 +1,1381 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.013",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.013",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "1a7c79e1f7efc3b7f4d6f6762843ba3437dfe76b770634ba3f9d9e40fd6eed99"
+    },
+    "text": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν",
+    "status": "extant",
+    "editionRef": "PHIL.SC.013 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.013",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "b7c9e51adb19612235d867804c2e3701882a2ac55be9760de4131e4c68d9916f"
+    },
+    "text": "P66, P75, א, and B all preserve John 3:3-8 and 6:37-58, while Codex Alexandrinus (A) is lacunose across John 6:50-8:52. At John 3:8, P66, P75, A, B, and NA28 read ἐκ τοῦ πνεύματος, whereas א harmonizes with v. 5 by expanding to ἐκ τοῦ ὕδατος καὶ τοῦ πνεύματος. At John 6:56 Codex Bezae (D) inserts a Western liturgical expansion referencing the body of the Son of Man as bread of life, whereas P66, P75, א, and B transmit the concise reciprocal formula ἐν ἐμοὶ μένει κἀγὼ ἐν αὐτῷ. At John 12:32, P75, א², A, B, and NA28 read masculine πάντας (‘all people’), while P66, א*, and D read neuter πάντα (‘all things’). Prophetic Jewish intertexts supply the governing vocabulary: Ezek 36:25-27 pairs cleansing water with a new Spirit, and LXX Jer 38:3 (εἵλκυσά σε εἰς οἰκτίρημα) depicts divine drawing as compassionate covenantal persuasion.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.013 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JHN 3:3",
+     "startToken": "43003003001",
+     "endToken": "43003003001",
+     "sourceHash": "eb2e9e1d03625ffd2b1c4a289b20689e30405177769208b466be0ac93d09c836"
+    },
+    "text": "ἀποκρίνομαι",
+    "status": "extant",
+    "editionRef": "SRC.NT.JA.JOHN.3.3-8, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JHN 6:37",
+     "startToken": "43006037001",
+     "endToken": "43006037001",
+     "sourceHash": "68fb25280161f8ce0812f9aacf9dcbfc9153db04e1123a385e97e0099ab4eeb3"
+    },
+    "text": "πᾶς",
+    "status": "extant",
+    "editionRef": "SRC.NT.JOHN.6.37-44, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JHN 6:51",
+     "startToken": "43006051001",
+     "endToken": "43006051001",
+     "sourceHash": "94bdb8407ee2e9f66219f1033fe89ea4bbcf214056c32d2c6401a9d6d0dc4f6c"
+    },
+    "text": "ἐγώ",
+    "status": "extant",
+    "editionRef": "SRC.NT.JA.JOHN.6.51-58, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JHN 12:32",
+     "startToken": "43012032002",
+     "endToken": "43012032002",
+     "sourceHash": "bfd7ee0493423f5d0178f7bb960f49d5b8568b34253078b799c11f31b4279f19"
+    },
+    "text": "ἐάν",
+    "status": "extant",
+    "editionRef": "SRC.NT.JOHN.12.32, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.P66.P75",
+     "startToken": "S4",
+     "endToken": "S4",
+     "sourceHash": "0faceac37465cfa79ea37cff4d15eb205518a39146b7b00c85b976e46007993b"
+    },
+    "text": "Bodmer Papyri P66 and P75 (Early Extensive Gospel Codices)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.P66.P75 registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.013",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "e01b8f9e6eb923b53a8b244ad9df093b80bcb446008276112f505215a6be43a7"
+    },
+    "text": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Ruled Out\nGreek τρώγων in John 6:54-58 lexically forces literal cannibalistic ingestion or overrides v. 63 on Spirit and flesh\nIn Hellenistic Greek τρώγω serves as an ordinary present-stem verb for eating (John 13:18; Matt 24:38), and John 6:63 explicitly excludes a flesh-only literalism (τὸ πνεῦμά ἐστιν τὸ ζῳοποιοῦν, ἡ σὰρξ οὐκ ὠφελεῖ οὐδέν).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.013 verdict 1, R.PHIL.SC013.R1, SRC.NT.JA.JOHN.6.51-58"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.013",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "2c2a169f79571de78df93221f5dc65feca46c2c63c27b92d8a1d199aea161a61"
+    },
+    "text": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Ruled Out\nThe verb ἕλκω in John 6:44 lexically requires coercive dragging against human understanding rather than illuminating instruction\nJohn 6:45 immediately explains the Father's drawing through Isa 54:13 as being ‘taught by God’ and ‘hearing and learning from the Father’, echoing relational drawing in LXX Jer 38:3.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.013 verdict 2, R.PHIL.SC013.R2, SRC.NT.JOHN.6.37-44"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.013",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "2feae33af0f3231801b8aadcdbfca58a268b0ec086b043a8c8340e26c399aa22"
+    },
+    "text": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nSingle preposition ἐξ ὕδατος καὶ πνεύματος evokes Ezekiel 36's unified cleansing and Spirit rebirth from above\nDirectly sustained by the single governing preposition, the primary Johannine meaning ‘from above’ of ἄνωθεν, and v. 10's expectation that a teacher of Israel should recognize the motif.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.013 verdict 3, R.JA.JOHN3.PROPHETIC_CLEANSING_NEW_BIRTH, SRC.NT.JA.JOHN.3.3-8"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.013",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "b037c36c075cb64eb4575e3a76c125faf96f638ce7943bdd568ab41e4819d9b3"
+    },
+    "text": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nWater and Spirit in John 3:5 point to sacramental baptismal initiation joined with the Spirit\nSupported by the immediate baptizing setting in John 3:22-26 and early patristic reception, while requiring extension beyond Nicodemus's scriptural horizon in v. 10.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.013 verdict 4, R.JA.JOHN3.SACRAMENTAL_BAPTISMAL_BIRTH, SRC.NT.JA.JOHN.3.3-8"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.013",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "cf6bacb8f75aaa5f568d7493bb32a98226314c49af5866e2834bf6e8cba80077"
+    },
+    "text": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nThe Father's drawing effectively brings those given to the Son so that the Son raises them on the last day\nSustained by the tight sequence from ἑλκύσῃ αὐτόν to κἀγὼ ἀναστήσω αὐτόν in 6:44 alongside 6:37's πᾶν ὃ δίδωσίν μοι ὁ πατὴρ πρὸς ἐμὲ ἥξει.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.013 verdict 5, R.GA.JOHN6.44.EFFECTUAL_DRAWING, SRC.NT.JOHN.6.37-44"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.013",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "25d88ff29ffdd7c00c1c7edb9c2a84deebe05b1788a16af5a0a39a3f8907338e"
+    },
+    "text": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nThe Father's drawing states a necessary enabling condition (ἐὰν μή) that illuminates without coercing response\nDirectly follows the necessary-condition syntax of ἐὰν μή, the learning explanation of v. 45, and the matching verb ἑλκύσω extended to πάντας in 12:32.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.013 verdict 6, R.GA.JOHN6.44.ENABLING_GRACE, SRC.NT.JOHN.6.37-44"
+   },
+   {
+    "id": "decision7",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.013",
+     "startToken": "decision7",
+     "endToken": "decision7",
+     "sourceHash": "31c6622bea502ed6cb1c161f95ece3ac95d690e14a9a3968f4cfa3bb98d36277"
+    },
+    "text": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nFeeding on Christ's flesh and blood parallels coming and believing in his incarnate self-giving\nDirectly mirrors vv. 35, 40, and 47 where believing carries the identical promise of eternal life and last-day resurrection, reinforced by v. 63.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.013 verdict 7, R.JA.JOHN6.METAPHORICAL_FAITH_APPROPRIATION, SRC.NT.JA.JOHN.6.51-58"
+   },
+   {
+    "id": "decision8",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.013",
+     "startToken": "decision8",
+     "endToken": "decision8",
+     "sourceHash": "d80d167ab3fb641bc71e41499c0cbf9f35a0cfde42e00a5b903ae49a114e4aa4"
+    },
+    "text": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nSacramental Eucharistic realism grounds somatic communion in Christ's given flesh and blood\nSupported by the vivid pairing of σάρξ and αἷμα, the future self-gift δώσω … ὑπὲρ τῆς τοῦ κόσμου ζωῆς (v. 51), and mutual indwelling (v. 56), though not proved by τρώγω alone.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.013 verdict 8, R.JA.JOHN6.EUCHARISTIC_REALISM, SRC.NT.JA.JOHN.6.51-58"
+   },
+   {
+    "id": "decision9",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.013",
+     "startToken": "decision9",
+     "endToken": "decision9",
+     "sourceHash": "36637e339ee3953202dabed9f53424e287a3874f0163f6684ce42a102983cfce"
+    },
+    "text": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nThe lifted-up Jesus extends a multiethnic, universal drawing that leaves personal response open\nFits the arrival of the Greeks in 12:20, the illuminating drawing of 6:45, and the persistent unbelief still attested immediately in 12:37.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.013 verdict 9, R.GA.JOHN12.32.NON_COERCIVE_UNIVERSAL_OFFER, SRC.NT.JOHN.12.32"
+   },
+   {
+    "id": "decision10",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.013",
+     "startToken": "decision10",
+     "endToken": "decision10",
+     "sourceHash": "41da090ad2c78469beb4c106eae3fc4fd8a7f5f19c0e550857ccb8462ba62c34"
+    },
+    "text": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Constrained\nThe lifted-up Jesus will eventually draw every individual effectively to himself\nCombines unrestricted masculine πάντας (or P66's neuter πάντα) in 12:32 with an infallibly effectual sense of ἕλκω from 6:44, requiring an additional premise overcoming the preference for darkness in John 3:19-20.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.013 verdict 10, R.GA.JOHN12.32.UNIVERSAL_RESTORATION, SRC.NT.JOHN.12.32"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. In Hellenistic Greek τρώγω serves as an ordinary present-stem verb for eating (John 13:18; Matt 24:38), and John 6:63 explicitly excludes a flesh-only literalism (τὸ πνεῦμά ἐστιν τὸ ζῳοποιοῦν, ἡ σὰρξ οὐκ ὠφελεῖ οὐδέν).",
+    "citation": "PHIL.SC.013 verdict 1, R.PHIL.SC013.R1, SRC.NT.JA.JOHN.6.51-58",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. John 6:45 immediately explains the Father's drawing through Isa 54:13 as being ‘taught by God’ and ‘hearing and learning from the Father’, echoing relational drawing in LXX Jer 38:3.",
+    "citation": "PHIL.SC.013 verdict 2, R.PHIL.SC013.R2, SRC.NT.JOHN.6.37-44",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν",
+      "senseId": "R.JA.JOHN3.PROPHETIC_CLEANSING_NEW_BIRTH"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by the single governing preposition, the primary Johannine meaning ‘from above’ of ἄνωθεν, and v. 10's expectation that a teacher of Israel should recognize the motif.",
+    "citation": "PHIL.SC.013 verdict 3, R.JA.JOHN3.PROPHETIC_CLEANSING_NEW_BIRTH, SRC.NT.JA.JOHN.3.3-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν",
+      "senseId": "R.JA.JOHN3.SACRAMENTAL_BAPTISMAL_BIRTH"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Supported by the immediate baptizing setting in John 3:22-26 and early patristic reception, while requiring extension beyond Nicodemus's scriptural horizon in v. 10.",
+    "citation": "PHIL.SC.013 verdict 4, R.JA.JOHN3.SACRAMENTAL_BAPTISMAL_BIRTH, SRC.NT.JA.JOHN.3.3-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν",
+      "senseId": "R.GA.JOHN6.44.EFFECTUAL_DRAWING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Sustained by the tight sequence from ἑλκύσῃ αὐτόν to κἀγὼ ἀναστήσω αὐτόν in 6:44 alongside 6:37's πᾶν ὃ δίδωσίν μοι ὁ πατὴρ πρὸς ἐμὲ ἥξει.",
+    "citation": "PHIL.SC.013 verdict 5, R.GA.JOHN6.44.EFFECTUAL_DRAWING, SRC.NT.JOHN.6.37-44",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν",
+      "senseId": "R.GA.JOHN6.44.ENABLING_GRACE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly follows the necessary-condition syntax of ἐὰν μή, the learning explanation of v. 45, and the matching verb ἑλκύσω extended to πάντας in 12:32.",
+    "citation": "PHIL.SC.013 verdict 6, R.GA.JOHN6.44.ENABLING_GRACE, SRC.NT.JOHN.6.37-44",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R7",
+    "action": {
+     "selectSense": {
+      "site": "decision7",
+      "lemmaName": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν",
+      "senseId": "R.JA.JOHN6.METAPHORICAL_FAITH_APPROPRIATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly mirrors vv. 35, 40, and 47 where believing carries the identical promise of eternal life and last-day resurrection, reinforced by v. 63.",
+    "citation": "PHIL.SC.013 verdict 7, R.JA.JOHN6.METAPHORICAL_FAITH_APPROPRIATION, SRC.NT.JA.JOHN.6.51-58",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R8",
+    "action": {
+     "selectSense": {
+      "site": "decision8",
+      "lemmaName": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν",
+      "senseId": "R.JA.JOHN6.EUCHARISTIC_REALISM"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Supported by the vivid pairing of σάρξ and αἷμα, the future self-gift δώσω … ὑπὲρ τῆς τοῦ κόσμου ζωῆς (v. 51), and mutual indwelling (v. 56), though not proved by τρώγω alone.",
+    "citation": "PHIL.SC.013 verdict 8, R.JA.JOHN6.EUCHARISTIC_REALISM, SRC.NT.JA.JOHN.6.51-58",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R9",
+    "action": {
+     "selectSense": {
+      "site": "decision9",
+      "lemmaName": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν",
+      "senseId": "R.GA.JOHN12.32.NON_COERCIVE_UNIVERSAL_OFFER"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Fits the arrival of the Greeks in 12:20, the illuminating drawing of 6:45, and the persistent unbelief still attested immediately in 12:37.",
+    "citation": "PHIL.SC.013 verdict 9, R.GA.JOHN12.32.NON_COERCIVE_UNIVERSAL_OFFER, SRC.NT.JOHN.12.32",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q10",
+    "action": {
+     "selectWitness": {
+      "site": "decision10",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Combines unrestricted masculine πάντας (or P66's neuter πάντα) in 12:32 with an infallibly effectual sense of ἕλκω from 6:44, requiring an additional premise overcoming the preference for darkness in John 3:19-20.",
+    "citation": "PHIL.SC.013 verdict 10, R.GA.JOHN12.32.UNIVERSAL_RESTORATION, SRC.NT.JOHN.12.32",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R10",
+    "action": {
+     "selectSense": {
+      "site": "decision10",
+      "lemmaName": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν",
+      "senseId": "R.GA.JOHN12.32.UNIVERSAL_RESTORATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Combines unrestricted masculine πάντας (or P66's neuter πάντα) in 12:32 with an infallibly effectual sense of ἕλκω from 6:44, requiring an additional premise overcoming the preference for darkness in John 3:19-20.",
+    "citation": "PHIL.SC.013 verdict 10, R.GA.JOHN12.32.UNIVERSAL_RESTORATION, SRC.NT.JOHN.12.32",
+    "requires": [
+     "Q10"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "P66, P75, א, and B all preserve John 3:3-8 and 6:37-58, while Codex Alexandrinus (A) is lacunose across John 6:50-8:52. At John 3:8, P66, P75, A, B, and NA28 read ἐκ τοῦ πνεύματος, whereas א harmonizes with v. 5 by expanding to ἐκ τοῦ ὕδατος καὶ τοῦ πνεύματος. At John 6:56 Codex Bezae (D) inserts a Western liturgical expansion referencing the body of the Son of Man as bread of life, whereas P66, P75, א, and B transmit the concise reciprocal formula ἐν ἐμοὶ μένει κἀγὼ ἐν αὐτῷ. At John 12:32, P75, א², A, B, and NA28 read masculine πάντας (‘all people’), while P66, א*, and D read neuter πάντα (‘all things’). Prophetic Jewish intertexts supply the governing vocabulary: Ezek 36:25-27 pairs cleansing water with a new Spirit, and LXX Jer 38:3 (εἵλκυσά σε εἰς οἰκτίρημα) depicts divine drawing as compassionate covenantal persuasion."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "ἀποκρίνομαι"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "πᾶς"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "ἐγώ"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "ἐάν"
+      ]
+     },
+     {
+      "site": "S4",
+      "status": "extant",
+      "contains": [
+       "Bodmer Papyri P66 and P75 (Early Extensive Gospel Codices)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Greek τρώγων in John 6:54-58 lexically forces literal cannibalistic ingestion or overrides v. 63 on Spirit and flesh",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Ruled Out\nGreek τρώγων in John 6:54-58 lexically forces literal cannibalistic ingestion or overrides v. 63 on Spirit and flesh\nIn Hellenistic Greek τρώγω serves as an ordinary present-stem verb for eating (John 13:18; Matt 24:38), and John 6:63 explicitly excludes a flesh-only literalism (τὸ πνεῦμά ἐστιν τὸ ζῳοποιοῦν, ἡ σὰρξ οὐκ ὠφελεῖ οὐδέν)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Greek τρώγων in John 6:54-58 lexically forces literal cannibalistic ingestion or overrides v. 63 on Spirit and flesh",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Ruled Out\nGreek τρώγων in John 6:54-58 lexically forces literal cannibalistic ingestion or overrides v. 63 on Spirit and flesh\nIn Hellenistic Greek τρώγω serves as an ordinary present-stem verb for eating (John 13:18; Matt 24:38), and John 6:63 explicitly excludes a flesh-only literalism (τὸ πνεῦμά ἐστιν τὸ ζῳοποιοῦν, ἡ σὰρξ οὐκ ὠφελεῖ οὐδέν)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. The verb ἕλκω in John 6:44 lexically requires coercive dragging against human understanding rather than illuminating instruction",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Ruled Out\nThe verb ἕλκω in John 6:44 lexically requires coercive dragging against human understanding rather than illuminating instruction\nJohn 6:45 immediately explains the Father's drawing through Isa 54:13 as being ‘taught by God’ and ‘hearing and learning from the Father’, echoing relational drawing in LXX Jer 38:3."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of The verb ἕλκω in John 6:44 lexically requires coercive dragging against human understanding rather than illuminating instruction",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Ruled Out\nThe verb ἕλκω in John 6:44 lexically requires coercive dragging against human understanding rather than illuminating instruction\nJohn 6:45 immediately explains the Father's drawing through Isa 54:13 as being ‘taught by God’ and ‘hearing and learning from the Father’, echoing relational drawing in LXX Jer 38:3."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Single preposition ἐξ ὕδατος καὶ πνεύματος evokes Ezekiel 36's unified cleansing and Spirit rebirth from above",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nSingle preposition ἐξ ὕδατος καὶ πνεύματος evokes Ezekiel 36's unified cleansing and Spirit rebirth from above\nDirectly sustained by the single governing preposition, the primary Johannine meaning ‘from above’ of ἄνωθεν, and v. 10's expectation that a teacher of Israel should recognize the motif."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Single preposition ἐξ ὕδατος καὶ πνεύματος evokes Ezekiel 36's unified cleansing and Spirit rebirth from above",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nSingle preposition ἐξ ὕδατος καὶ πνεύματος evokes Ezekiel 36's unified cleansing and Spirit rebirth from above\nDirectly sustained by the single governing preposition, the primary Johannine meaning ‘from above’ of ἄνωθεν, and v. 10's expectation that a teacher of Israel should recognize the motif."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Water and Spirit in John 3:5 point to sacramental baptismal initiation joined with the Spirit",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nWater and Spirit in John 3:5 point to sacramental baptismal initiation joined with the Spirit\nSupported by the immediate baptizing setting in John 3:22-26 and early patristic reception, while requiring extension beyond Nicodemus's scriptural horizon in v. 10."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Water and Spirit in John 3:5 point to sacramental baptismal initiation joined with the Spirit",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nWater and Spirit in John 3:5 point to sacramental baptismal initiation joined with the Spirit\nSupported by the immediate baptizing setting in John 3:22-26 and early patristic reception, while requiring extension beyond Nicodemus's scriptural horizon in v. 10."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. The Father's drawing effectively brings those given to the Son so that the Son raises them on the last day",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nThe Father's drawing effectively brings those given to the Son so that the Son raises them on the last day\nSustained by the tight sequence from ἑλκύσῃ αὐτόν to κἀγὼ ἀναστήσω αὐτόν in 6:44 alongside 6:37's πᾶν ὃ δίδωσίν μοι ὁ πατὴρ πρὸς ἐμὲ ἥξει."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. The Father's drawing effectively brings those given to the Son so that the Son raises them on the last day",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nThe Father's drawing effectively brings those given to the Son so that the Son raises them on the last day\nSustained by the tight sequence from ἑλκύσῃ αὐτόν to κἀγὼ ἀναστήσω αὐτόν in 6:44 alongside 6:37's πᾶν ὃ δίδωσίν μοι ὁ πατὴρ πρὸς ἐμὲ ἥξει."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. The Father's drawing states a necessary enabling condition (ἐὰν μή) that illuminates without coercing response",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nThe Father's drawing states a necessary enabling condition (ἐὰν μή) that illuminates without coercing response\nDirectly follows the necessary-condition syntax of ἐὰν μή, the learning explanation of v. 45, and the matching verb ἑλκύσω extended to πάντας in 12:32."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. The Father's drawing states a necessary enabling condition (ἐὰν μή) that illuminates without coercing response",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nThe Father's drawing states a necessary enabling condition (ἐὰν μή) that illuminates without coercing response\nDirectly follows the necessary-condition syntax of ἐὰν μή, the learning explanation of v. 45, and the matching verb ἑλκύσω extended to πάντας in 12:32."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record7",
+    "label": "Recorded as Linguistically Admissible. Feeding on Christ's flesh and blood parallels coming and believing in his incarnate self-giving",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nFeeding on Christ's flesh and blood parallels coming and believing in his incarnate self-giving\nDirectly mirrors vv. 35, 40, and 47 where believing carries the identical promise of eternal life and last-day resurrection, reinforced by v. 63."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply7",
+    "label": "Test reading. Feeding on Christ's flesh and blood parallels coming and believing in his incarnate self-giving",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nFeeding on Christ's flesh and blood parallels coming and believing in his incarnate self-giving\nDirectly mirrors vv. 35, 40, and 47 where believing carries the identical promise of eternal life and last-day resurrection, reinforced by v. 63."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R7"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record8",
+    "label": "Recorded as Linguistically Admissible. Sacramental Eucharistic realism grounds somatic communion in Christ's given flesh and blood",
+    "evidence": [
+     {
+      "site": "decision8",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nSacramental Eucharistic realism grounds somatic communion in Christ's given flesh and blood\nSupported by the vivid pairing of σάρξ and αἷμα, the future self-gift δώσω … ὑπὲρ τῆς τοῦ κόσμου ζωῆς (v. 51), and mutual indwelling (v. 56), though not proved by τρώγω alone."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply8",
+    "label": "Test reading. Sacramental Eucharistic realism grounds somatic communion in Christ's given flesh and blood",
+    "evidence": [
+     {
+      "site": "decision8",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nSacramental Eucharistic realism grounds somatic communion in Christ's given flesh and blood\nSupported by the vivid pairing of σάρξ and αἷμα, the future self-gift δώσω … ὑπὲρ τῆς τοῦ κόσμου ζωῆς (v. 51), and mutual indwelling (v. 56), though not proved by τρώγω alone."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R8"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record9",
+    "label": "Recorded as Linguistically Admissible. The lifted-up Jesus extends a multiethnic, universal drawing that leaves personal response open",
+    "evidence": [
+     {
+      "site": "decision9",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nThe lifted-up Jesus extends a multiethnic, universal drawing that leaves personal response open\nFits the arrival of the Greeks in 12:20, the illuminating drawing of 6:45, and the persistent unbelief still attested immediately in 12:37."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply9",
+    "label": "Test reading. The lifted-up Jesus extends a multiethnic, universal drawing that leaves personal response open",
+    "evidence": [
+     {
+      "site": "decision9",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Admissible\nThe lifted-up Jesus extends a multiethnic, universal drawing that leaves personal response open\nFits the arrival of the Greeks in 12:20, the illuminating drawing of 6:45, and the persistent unbelief still attested immediately in 12:37."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R9"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record10",
+    "label": "Recorded as Linguistically Constrained. The lifted-up Jesus will eventually draw every individual effectively to himself",
+    "evidence": [
+     {
+      "site": "decision10",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Constrained\nThe lifted-up Jesus will eventually draw every individual effectively to himself\nCombines unrestricted masculine πάντας (or P66's neuter πάντα) in 12:32 with an infallibly effectual sense of ἕλκω from 6:44, requiring an additional premise overcoming the preference for darkness in John 3:19-20."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply10",
+    "label": "Test subject to the recorded constraint. The lifted-up Jesus will eventually draw every individual effectively to himself",
+    "evidence": [
+     {
+      "site": "decision10",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν\nLinguistically Constrained\nThe lifted-up Jesus will eventually draw every individual effectively to himself\nCombines unrestricted masculine πάντας (or P66's neuter πάντα) in 12:32 with an infallibly effectual sense of ἕλκω from 6:44, requiring an additional premise overcoming the preference for darkness in John 3:19-20."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R10"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.013",
+    "hingeOrDomain": "Birth from above, non-coercive drawing, and incarnate communion",
+    "title": "John 3:3-8, 6:35-58, and 12:32: anōthen, helkō, and trōgō",
+    "sourceIds": [
+     "SRC.NT.JA.JOHN.3.3-8",
+     "SRC.NT.JOHN.6.37-44",
+     "SRC.NT.JA.JOHN.6.51-58",
+     "SRC.NT.JOHN.12.32",
+     "SRC.HIS.P66.P75"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ἐὰν μή τις γεννηθῇ ἄνωθεν … ἐξ ὕδατος καὶ πνεύματος … ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν … ὁ τρώγων μου τὴν σάρκα … πάντας ἑλκύσω πρὸς ἐμαυτόν",
+    "transliteration": "ean mē tis gennēthēi anōthen … ex hydatos kai pneumatos … ean mē ho patēr … helkysēi auton … ho trōgōn mou tēn sarka … pantas helkysō pros emauton",
+    "morphologicalAndSyntacticAnalysis": "Three Johannine lexical cruces connect regeneration, grace, and abiding. In John 3:3, 7 the adverb ἄνωθεν carries intentional double sense: ‘from above’ (its uniform sense elsewhere in John: 3:31; 19:11, 23) and ‘again’ (the sense Nicodemus takes up via δεύτερον in v. 4). In 3:5 a single preposition ἐξ governs coordinated anarthrous ὕδατος καὶ πνεύματος, evoking Ezek 36:25-27's single cleansing-and-Spirit renewal expected of a teacher of Israel (3:10) while remaining open to baptismal initiation (3:22-26). In John 6:44 ἐὰν μὴ ὁ πατὴρ … ἑλκύσῃ αὐτόν sets the Father's drawing (aorist active subjunctive of ἕλκω) as a necessary condition for coming to Jesus, paired with κἀγὼ ἀναστήσω αὐτόν. Crucially, v. 45 immediately glosses how the Father draws through Isa 54:13: ‘taught by God’ and ‘everyone who has heard and learned from the Father’, matching relational drawing in LXX Jer 38:3 (MT 31:3) rather than mechanical dragging; John 12:32 then uses the same verb in the future indicative (πάντας ἑλκύσω) for the lifted-up Jesus. In John 6:54-58 present participle τρώγων replaces ἐσθίω (vv. 49-53); yet in Hellenistic Koine τρώγω functions as a standard present-stem verb for ordinary eating (Matt 24:38; John 13:18 citing Ps 41:9), and v. 63 explicitly bars a crass flesh-only misunderstanding (ἡ σὰρξ οὐκ ὠφελεῖ οὐδέν).",
+    "secondTempleAndManuscriptEvidence": "P66, P75, א, and B all preserve John 3:3-8 and 6:37-58, while Codex Alexandrinus (A) is lacunose across John 6:50-8:52. At John 3:8, P66, P75, A, B, and NA28 read ἐκ τοῦ πνεύματος, whereas א harmonizes with v. 5 by expanding to ἐκ τοῦ ὕδατος καὶ τοῦ πνεύματος. At John 6:56 Codex Bezae (D) inserts a Western liturgical expansion referencing the body of the Son of Man as bread of life, whereas P66, P75, א, and B transmit the concise reciprocal formula ἐν ἐμοὶ μένει κἀγὼ ἐν αὐτῷ. At John 12:32, P75, א², A, B, and NA28 read masculine πάντας (‘all people’), while P66, א*, and D read neuter πάντα (‘all things’). Prophetic Jewish intertexts supply the governing vocabulary: Ezek 36:25-27 pairs cleansing water with a new Spirit, and LXX Jer 38:3 (εἵλκυσά σε εἰς οἰκτίρημα) depicts divine drawing as compassionate covenantal persuasion.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.SC013.R1",
+      "readingLabel": "Greek τρώγων in John 6:54-58 lexically forces literal cannibalistic ingestion or overrides v. 63 on Spirit and flesh",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "In Hellenistic Greek τρώγω serves as an ordinary present-stem verb for eating (John 13:18; Matt 24:38), and John 6:63 explicitly excludes a flesh-only literalism (τὸ πνεῦμά ἐστιν τὸ ζῳοποιοῦν, ἡ σὰρξ οὐκ ὠφελεῖ οὐδέν)."
+     },
+     {
+      "readingId": "R.PHIL.SC013.R2",
+      "readingLabel": "The verb ἕλκω in John 6:44 lexically requires coercive dragging against human understanding rather than illuminating instruction",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "John 6:45 immediately explains the Father's drawing through Isa 54:13 as being ‘taught by God’ and ‘hearing and learning from the Father’, echoing relational drawing in LXX Jer 38:3."
+     },
+     {
+      "readingId": "R.JA.JOHN3.PROPHETIC_CLEANSING_NEW_BIRTH",
+      "readingLabel": "Single preposition ἐξ ὕδατος καὶ πνεύματος evokes Ezekiel 36's unified cleansing and Spirit rebirth from above",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by the single governing preposition, the primary Johannine meaning ‘from above’ of ἄνωθεν, and v. 10's expectation that a teacher of Israel should recognize the motif."
+     },
+     {
+      "readingId": "R.JA.JOHN3.SACRAMENTAL_BAPTISMAL_BIRTH",
+      "readingLabel": "Water and Spirit in John 3:5 point to sacramental baptismal initiation joined with the Spirit",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Supported by the immediate baptizing setting in John 3:22-26 and early patristic reception, while requiring extension beyond Nicodemus's scriptural horizon in v. 10."
+     },
+     {
+      "readingId": "R.GA.JOHN6.44.EFFECTUAL_DRAWING",
+      "readingLabel": "The Father's drawing effectively brings those given to the Son so that the Son raises them on the last day",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Sustained by the tight sequence from ἑλκύσῃ αὐτόν to κἀγὼ ἀναστήσω αὐτόν in 6:44 alongside 6:37's πᾶν ὃ δίδωσίν μοι ὁ πατὴρ πρὸς ἐμὲ ἥξει."
+     },
+     {
+      "readingId": "R.GA.JOHN6.44.ENABLING_GRACE",
+      "readingLabel": "The Father's drawing states a necessary enabling condition (ἐὰν μή) that illuminates without coercing response",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly follows the necessary-condition syntax of ἐὰν μή, the learning explanation of v. 45, and the matching verb ἑλκύσω extended to πάντας in 12:32."
+     },
+     {
+      "readingId": "R.JA.JOHN6.METAPHORICAL_FAITH_APPROPRIATION",
+      "readingLabel": "Feeding on Christ's flesh and blood parallels coming and believing in his incarnate self-giving",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly mirrors vv. 35, 40, and 47 where believing carries the identical promise of eternal life and last-day resurrection, reinforced by v. 63."
+     },
+     {
+      "readingId": "R.JA.JOHN6.EUCHARISTIC_REALISM",
+      "readingLabel": "Sacramental Eucharistic realism grounds somatic communion in Christ's given flesh and blood",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Supported by the vivid pairing of σάρξ and αἷμα, the future self-gift δώσω … ὑπὲρ τῆς τοῦ κόσμου ζωῆς (v. 51), and mutual indwelling (v. 56), though not proved by τρώγω alone."
+     },
+     {
+      "readingId": "R.GA.JOHN12.32.NON_COERCIVE_UNIVERSAL_OFFER",
+      "readingLabel": "The lifted-up Jesus extends a multiethnic, universal drawing that leaves personal response open",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Fits the arrival of the Greeks in 12:20, the illuminating drawing of 6:45, and the persistent unbelief still attested immediately in 12:37."
+     },
+     {
+      "readingId": "R.GA.JOHN12.32.UNIVERSAL_RESTORATION",
+      "readingLabel": "The lifted-up Jesus will eventually draw every individual effectively to himself",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Combines unrestricted masculine πάντας (or P66's neuter πάντα) in 12:32 with an infallibly effectual sense of ἕλκω from 6:44, requiring an additional premise overcoming the preference for darkness in John 3:19-20."
+     }
+    ],
+    "frictionResolutionSummary": "John 3, 6, and 12 unite divine initiative from above (ἄνωθεν) and illuminating drawing (glossed as hearing and learning) with enduring communion, excluding both coercive dragging and crass cannibalistic literalism. In the formal enabling-grace theorem, enabling care preserves the choice menu, removes distortion, strictly lowers a compulsive barrier, strictly enlarges authentic options, and leaves both assent and refusal open so free agreement holds precisely upon assent.",
+    "formalWitnessTheorem": "DDF.Theology.GraceFreedomAndNonCoercivePersuasion.enabling_grace_expands_freedom",
+    "witnessModuleName": "DDF.Theology.GraceFreedomAndNonCoercivePersuasion",
+    "witnessTypeSignature": "∀ {Action : Type u_1} {Fact : Type u_2} (q : DDF.Theology.GraceFreedomAndNonCoercivePersuasion.Decision Action Fact) (s : DDF.Theology.GraceFreedomAndNonCoercivePersuasion.Situation Action Fact) (u : DDF.CorruptionAndFormation.AddictionCompulsionAndAgencyErosion.Care), DDF.Theology.GraceFreedomAndNonCoercivePersuasion.EnablingGrace q s u → have t := DDF.Theology.GraceFreedomAndNonCoercivePersuasion.enable q s u; And (Eq t.menu s.menu) (And (Eq t.distortion (Zero.toOfNat0.ofNat 0)) (And (Exists fun a ↦ And (SetLike.instMembership.mem s.menu a) (NNReal.instPartialOrder.lt (t.bondage a) (s.bondage a))) (And (Finset.instPartialOrder.lt (DDF.Theology.GraceFreedomAndNonCoercivePersuasion.authentic q s) (DDF.Theology.GraceFreedomAndNonCoercivePersuasion.authentic q t)) (And (instLTNat.lt (DDF.Theology.GraceFreedomAndNonCoercivePersuasion.authentic q s).card (DDF.Theology.GraceFreedomAndNonCoercivePersuasion.authentic q t).card) (And (DDF.Theology.GraceFreedomAndNonCoercivePersuasion.openResponses q t) (∀ (a : Action), Iff (DDF.Theology.GraceFreedomAndNonCoercivePersuasion.terms q t a).Free (Eq a q.assent)))))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.JA.JOHN.3.3-8",
+     "kind": "Scripture",
+     "title": "John 3:3-8: Birth from Above by Water and Spirit",
+     "sourceDigest": "4f4368ddee77d7bc2acad35677ccb56055093dfe362af2eeb6c560f9b0b6de85",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P66 / P75 / Vaticanus (03)",
+       "variantNote": "In v. 8, NA28 prints ἐκ τοῦ πνεύματος (03, P66, P75, A); Sinaiticus (01) and old Latin witnesses expand to ἐκ τοῦ ὕδατος καὶ τοῦ πνεύματος, harmonizing v. 8 with v. 5.",
+       "stability": "Core vv. 3 and 5 stable; harmonizing expansion in 01 at v. 8"
+      },
+      {
+       "editionOrManuscript": "Sinaiticus (01) / Alexandrinus (02) / Bezae (05)",
+       "variantNote": "All major uncials attest both ἄνωθεν in v. 3 and ἐξ ὕδατος καὶ πνεύματος under a single preposition in v. 5.",
+       "stability": "High stability on vv. 3 and 5"
+      }
+     ],
+     "blocks": "grc/04-john.tlr|JHN 3:3-8",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.JOHN.6.37-44",
+     "kind": "Scripture",
+     "title": "John 6:37-44 (The Father's drawing and the Son's welcome)",
+     "sourceDigest": "09037c1bf901439b26b292d00cf11b3795d6fd19e138e500cad119d7798cc834",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "John 6:37 promises welcome to the one coming. John 6:44 relates coming to the Father's drawing and to resurrection on the last day.",
+       "stability": "The necessity of drawing and the promise of welcome are both expressed."
+      },
+      {
+       "editionOrManuscript": "P66",
+       "variantNote": "The papyrus attests the emphatic negative in John 6:37 and the Father's act of drawing in John 6:44.",
+       "stability": "Both actions are present in one early witness."
+      }
+     ],
+     "blocks": "grc/04-john.tlr|JHN 6:37-44",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.JA.JOHN.6.51-58",
+     "kind": "Scripture",
+     "title": "John 6:51-58: Living Bread, Flesh and Blood, and Mutual Abiding",
+     "sourceDigest": "5cafbe1bd02afb25f50e2e4ca1586ced43bf0d15587c96c82e30f430606e1d68",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P66 / P75 / Vaticanus (03)",
+       "variantNote": "In v. 51, NA28 prints the shorter wording without ἣν ἐγὼ δώσω at the end, supported by 03, P66 (in substance), and C; Alexandrinus (02) is lacunose for John 6:50-8:52.",
+       "stability": "Minor word-order and repetition variants in v. 51; vv. 54-56 stable"
+      },
+      {
+       "editionOrManuscript": "Sinaiticus (01) / Bezae (05)",
+       "variantNote": "Bezae (05) adds a Western expansion in v. 56 describing receiving the body of the Son of Man as bread of life; 01, 03, P66, and P75 preserve the concise reciprocal abiding formula.",
+       "stability": "Alexandrian text concise and firmly attested"
+      }
+     ],
+     "blocks": "grc/04-john.tlr|JHN 6:51-58",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.JOHN.12.32",
+     "kind": "Scripture",
+     "title": "John 12:32 (The lifted Jesus draws all)",
+     "sourceDigest": "37356fb07266c1c9e755cdba32d6de1127eb5f06f0049e1cd29666c6676105f2",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "John 12:32 prints masculine πάντας. John 12:33 identifies the lifting up with the manner of Jesus' death.",
+       "stability": "The object of drawing has a significant variant."
+      },
+      {
+       "editionOrManuscript": "Vaticanus (B)",
+       "variantNote": "The codex has the masculine plural object for all persons.",
+       "stability": "Supports the printed gender."
+      },
+      {
+       "editionOrManuscript": "P66",
+       "variantNote": "The papyrus reads neuter πάντα, which also allows the rendering all things.",
+       "stability": "The competing form broadens the possible referent."
+      }
+     ],
+     "blocks": "grc/04-john.tlr|JHN 12:32",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.P66.P75",
+     "kind": "Historical",
+     "title": "Bodmer Papyri P66 and P75 (Early Extensive Gospel Codices)",
+     "sourceDigest": "4809373a1fad53b1fdc7e4fd6f777cbe30bb62873f327df21f062b3f9b095117",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.SC013.R1",
+     "sourceId": "SRC.NT.JA.JOHN.6.51-58",
+     "label": "Greek τρώγων in John 6:54-58 lexically forces literal cannibalistic ingestion or overrides v. 63 on Spirit and flesh",
+     "originalBasis": "In Hellenistic Greek τρώγω serves as an ordinary present-stem verb for eating (John 13:18; Matt 24:38), and John 6:63 explicitly excludes a flesh-only literalism (τὸ πνεῦμά ἐστιν τὸ ζῳοποιοῦν, ἡ σὰρξ οὐκ ὠφελεῖ οὐδέν).",
+     "formalParameterTag": "philology.ruled_out.sc013.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.SC013.R2",
+     "sourceId": "SRC.NT.JOHN.6.37-44",
+     "label": "The verb ἕλκω in John 6:44 lexically requires coercive dragging against human understanding rather than illuminating instruction",
+     "originalBasis": "John 6:45 immediately explains the Father's drawing through Isa 54:13 as being ‘taught by God’ and ‘hearing and learning from the Father’, echoing relational drawing in LXX Jer 38:3.",
+     "formalParameterTag": "philology.ruled_out.sc013.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.JA.JOHN3.PROPHETIC_CLEANSING_NEW_BIRTH",
+     "sourceId": "SRC.NT.JA.JOHN.3.3-8",
+     "label": "Ezekiel-36 covenantal renewal reading: water and Spirit denote one transformative cleansing and Spirit-impartation from above",
+     "originalBasis": "Single preposition governing ἐξ ὕδατος καὶ πνεύματος echoing Ezek 36:25-27, paired with Nicodemus's duty as teacher of Israel (v. 10)",
+     "formalParameterTag": "formation.regeneration.ezekiel36_single_cleansing_birth",
+     "isContested": true
+    },
+    {
+     "readingId": "R.JA.JOHN3.SACRAMENTAL_BAPTISMAL_BIRTH",
+     "sourceId": "SRC.NT.JA.JOHN.3.3-8",
+     "label": "Sacramental baptismal reading: water baptism combined with the Spirit constitutes entrance into the kingdom",
+     "originalBasis": "ἐὰν μή τις γεννηθῇ ἐξ ὕδατος καὶ πνεύματος read alongside immediate baptizing context in John 3:22-26 and patristic reception",
+     "formalParameterTag": "formation.regeneration.sacramental_water_and_spirit_entry",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.JOHN6.44.EFFECTUAL_DRAWING",
+     "sourceId": "SRC.NT.JOHN.6.37-44",
+     "label": "The Father draws those whom the Son will raise",
+     "originalBasis": "What the Father gives will come in John 6:37. John 6:44 joins the Father's drawing of a person to the Son's promise to raise him, supporting the efficacy of grace for those so given.",
+     "formalParameterTag": "grace.drawing.effectual",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.JOHN6.44.ENABLING_GRACE",
+     "sourceId": "SRC.NT.JOHN.6.37-44",
+     "label": "The Father's drawing enables a response that can be resisted",
+     "originalBasis": "The ἐὰν μή construction gives a necessary condition of coming. The one who comes receives the welcome in John 6:37. Whether every person drawn actually comes requires a further inference.",
+     "formalParameterTag": "grace.drawing.resistible",
+     "isContested": true
+    },
+    {
+     "readingId": "R.JA.JOHN6.METAPHORICAL_FAITH_APPROPRIATION",
+     "sourceId": "SRC.NT.JA.JOHN.6.51-58",
+     "label": "Christological faith-appropriation reading: feeding on flesh and blood signifies trusting Jesus' incarnate sacrificial death",
+     "originalBasis": "Parallelism between eating/drinking (v. 54) and believing/coming (vv. 35, 40, 47), clarified by v. 63 ('the Spirit gives life; the flesh profits nothing')",
+     "formalParameterTag": "christology.communion.metaphorical_faith_appropriation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.JA.JOHN6.EUCHARISTIC_REALISM",
+     "sourceId": "SRC.NT.JA.JOHN.6.51-58",
+     "label": "Sacramental Eucharistic realism reading: intensified eating language grounds somatic participation in Christ's given body and blood",
+     "originalBasis": "Shift from ἐσθίω to visceral τρώγων μου τὴν σάρκα καὶ πίνων μου τὸ αἷμα paired with reciprocal indwelling ἐν ἐμοὶ μένει κἀγὼ ἐν αὐτῷ",
+     "formalParameterTag": "christology.communion.sacramental_eucharistic_realism",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.JOHN12.32.NON_COERCIVE_UNIVERSAL_OFFER",
+     "sourceId": "SRC.NT.JOHN.12.32",
+     "label": "The cross draws people of every nation while leaving a response open",
+     "originalBasis": "The coming of Greeks in John 12:20 sets a multiethnic horizon. The promise extends the reach of drawing to all peoples, while the distinction between drawing and a completed response allows persistent refusal.",
+     "formalParameterTag": "finality.scope.non_coercive_universal_offer",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.JOHN12.32.UNIVERSAL_RESTORATION",
+     "sourceId": "SRC.NT.JOHN.12.32",
+     "label": "The lifted Jesus will eventually draw every person to himself",
+     "originalBasis": "The masculine πάντας has no expressed restriction and the future announces what Jesus will do. An effective sense of drawing, informed by John 6:44, yields a universal outcome if coming to Jesus culminates in reconciliation.",
+     "formalParameterTag": "finality.scope.universal_restoration",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T01_APOSTOLIC_EARLY_CHURCH",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.P66.P75"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Greek τρώγων in John 6:54-58 lexically forces literal cannibalistic ingestion or overrides v. 63 on Spirit and flesh",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of The verb ἕλκω in John 6:44 lexically requires coercive dragging against human understanding rather than illuminating instruction",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Single preposition ἐξ ὕδατος καὶ πνεύματος evokes Ezekiel 36's unified cleansing and Spirit rebirth from above",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Water and Spirit in John 3:5 point to sacramental baptismal initiation joined with the Spirit",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. The Father's drawing effectively brings those given to the Son so that the Son raises them on the last day",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. The Father's drawing states a necessary enabling condition (ἐὰν μή) that illuminates without coercing response",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "Review7",
+   "description": "Test reading. Feeding on Christ's flesh and blood parallels coming and believing in his incarnate self-giving",
+   "selected": [
+    "R7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "Review8",
+   "description": "Test reading. Sacramental Eucharistic realism grounds somatic communion in Christ's given flesh and blood",
+   "selected": [
+    "R8"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "Review9",
+   "description": "Test reading. The lifted-up Jesus extends a multiethnic, universal drawing that leaves personal response open",
+   "selected": [
+    "R9"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "Review10",
+   "description": "Test subject to the recorded constraint. The lifted-up Jesus will eventually draw every individual effectively to himself",
+   "selected": [
+    "Q10",
+    "R10"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "0ba339814b4fefa432119bae15b4f4dc287ffbc9501d5397871bc79ab2437754"
+  }
+ ]
+}

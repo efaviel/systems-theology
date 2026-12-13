@@ -1,0 +1,227 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.86in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{Efficient nonsplit sign cores and directed deck collisions}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+\begin{theorem}\label{core}
+Fix a prime $p$. For odd $p$, assume $p\mid t$ and $t\ge7$.
+For $p=2$, assume $4\mid t$ and $t\ge4$. There is a binary
+port gadget on $O(p^2t^2 2^t)$ vertices and directed incidences,
+with a bounded number of relation symbols, whose full group
+restricts to $A_t$ by a nonsplit extension. Its kernel is elementary
+abelian of characteristic $p$ and every kernel orbit has size
+at most $p^2$. There are opposite-sign versions interchanged by
+every odd port permutation.
+\end{theorem}
+\begin{proof}
+Use labels $P=\{0,\ldots,t-1\}$. For $p$ odd take antisymmetric
+assignments $v_{ij}=-v_{ji}$ on the edges of $K_t$ and for $p=2$
+use the same convention, which makes them symmetric. Put
+$(\partial v)_i=\sum_{j\ne i}v_{ij}$ and $\eta=e_0$. First realize
+the extension over $S_t$ consisting of $(v,\sigma)$ satisfying
+$\partial v=\eta-\sigma\eta$. Arbitrary zero-total divergences
+can be routed on a spanning tree, so the projection is onto.
+
+Include the natural ports and tagged points $(i,S,b)$ for every
+$\varnothing\ne S\subseteq P\setminus\{i\}$ and $b\in\mathbb F_p$.
+A binary center relation names $i$ and a distinct membership
+relation names the ports in $S$. Within each such class put the
+directed successor $b\mapsto b+1$. On singleton sets record the
+binary graph of $(i,\{j\},b)\mapsto(j,\{i\},-b)$. At
+$S=P\setminus\{i\}$ mark the point of value $\eta_i$.
+
+For $j\notin S\cup\{i\}$ add $p^2$ points with local coordinates
+$(b,c)$. Give each three distinct projection edges to
+\[
+          (i,S,b),\quad (i,\{j\},c),\quad (i,S\cup\{j\},b+c).
+\]
+The three edge roles are fixed across all indices. Given the first
+two endpoints the additional point is unique. A port permutation
+$\sigma$ must therefore act on each scalar class by a translation,
+as it commutes with the successor. Its shifts $d_{i,S}$ in the
+target indices satisfy $d_{i,S\cup\{j\}}=d_{i,S}+d_{i,\{j\}}$.
+The entire action is uniquely determined by $\sigma$ and
+$v_{ij}=d_{i,\{j\}}$. The singleton involution forces
+$v_{ij}=-v_{ji}$, and the marked full sums give
+$(\partial v)_{\sigma i}=\eta_{\sigma i}-\eta_i$. Conversely every
+$(v,\sigma)$ satisfying these equations acts on the scalar classes
+by
+\[
+    (i,S,b)\longmapsto
+    \left(\sigma i,\sigma S,b+\sum_{j\in\sigma S}v_{\sigma i,j}\right).
+\]
+Transport the two inputs of each addition point by this action.
+This proves the claimed full group before imposing parity.
+
+Use a second set of tagged points $(S,c)$ with every nonempty
+$S\subseteq P$ and $c\in\mathbb F_2$. Name membership in $S$
+by a binary port relation. For $j\in S$, $|S|\ge2$, put a
+directed edge
+\[
+ (S,c)\longrightarrow(S\setminus\{j\},\,c+r_S(j)),\qquad
+ r_S(j)=|\{a\in S:a<j\}|\bmod2.
+\]
+Mark the zero states of the singletons. On this part each port
+permutation has exactly one possible extension. Indeed write
+$\epsilon_\sigma(S)$ for its number of inversions on $S$ modulo two.
+It satisfies
+$\epsilon_\sigma(S)-\epsilon_\sigma(S\setminus\{j\})
+ =r_S(j)+r_{\sigma S}(\sigma j)$. Consequently its action on the
+second coordinate is addition of $\epsilon_\sigma(S)$, which is forced
+inductively by the marked singletons and the facet edges. Finally
+mark exactly one of $(P,0),(P,1)$, specifying the sign variant.
+The even permutations preserve each variant and the odd permutations
+interchange them. This parity part has trivial port kernel. The full
+group of either combined structure is therefore exactly the divergence
+extension restricted to $A_t$. Its nonsplitting is proved in
+\texttt{Nonsplit.tex} for odd $p$ and \texttt{BinaryFlow.tex} for $p=2$.
+
+There are $pt(2^{t-1}-1)$ scalar points,
+$p^2t(t-1)(2^{t-2}-1)$ addition points and $2(2^t-1)$ face points,
+besides the $t$ ports. The scalar membership lists have at most
+$t$ entries per scalar point. Every addition point has three
+outgoing edges. Face membership and deletion incidences have at most
+$2t$ edges per face point. These counts give the asserted vertex and
+incidence bounds. All kernel orbits have size at most $p^2$, since
+the only moving coordinates are one or two scalar values.
+\end{proof}
+
+For $p=3$, along $3\mid t$ the logarithm to base two of the least
+number of vertices in any nonsplit odd abelian parity gadget with
+$t$ ports is $t+O(\log t)$. The upper bound is Theorem~\ref{core}
+and the lower bound is \texttt{OddCharacters.tex}.
+For $p=2$ the construction exhibits two-bit cells genuinely carrying
+the divergence extension at this size. Its raw faithful permutation
+degree before the binary constraints is $t(t-1)$.
+\texttt{CheckSumCore.py} enumerates the four-port binary example
+with 234 vertices and 784 directed incidences. It finds 96
+automorphisms in 185 search nodes, with port image of order 12 and
+kernel of order eight. It verifies the opposite-sign isomorphism
+and the absence of compatible lifts of the Klein four. The kernel
+has 42 singleton orbits, 48 two-point orbits and 24 four-point orbits.
+
+\section*{Transferring the device to connected bounded orders}
+
+\begin{theorem}
+For each fixed $p$ and $t$ as in Theorem~\ref{core}, and every $L\ge1$,
+there is a pair of connected-interior bounded orders of equal order
+\[
+                         O(p^2t^2 2^t)+tL+\binom t2
+\]
+with equal five profiles and equal directed decks through every
+$k<(t-1)L$, which are neither isomorphic nor dual. The two
+unattached missing-graph cores induce the preceding nonsplit port
+action. With either $p=2$ or $p=3$ this produces an all-$k$ family
+with $\limsup (n-k)\log_2 k/k\le1$.
+\end{theorem}
+\begin{proof}
+First encode either binary structure as an uncoloured simple graph,
+preserving its exact group. Replace every labelled directed edge
+$(r,x,y)$ by a private four-edge path $x-u-e-v-y$, where the two
+middle endpoint roles are distinguished by colours and $e$ has
+the colour of $r$. Keep all unary sort and marking information
+as vertex colours. If $x=y$ the path gives a four-cycle.
+The resulting coloured graph is triangle-free. It recovers the
+binary structure from the colours, since a fixed directed label
+has at most one edge on each ordered pair.
+
+To remove the colours, use rooted theta graphs. Write $\Theta_d$
+for three internally disjoint paths of lengths $1,2,d$ between
+vertices $a,b$, with root $a$ and $d\ge4$. At every coloured
+vertex attach, by separate bridges to their roots, a copy of
+$\Theta_4$ and a copy of $\Theta_d$ for a distinct $d\ge5$ indexing
+its colour. There are boundedly many colours. Each decoration has
+one triangle with degrees $4,3,2$ in the ambient graph, distinguishing
+its root, other endpoint and short-path interior. The long path is
+the only remaining simple path inside the decoration between these
+endpoints and cannot leave through the sole bridge. All triangles
+arise this way. Removing their identified decorations recovers
+precisely the original coloured graph, since the lengths recover the
+colours. Each rooted decoration is rigid, so every automorphism lifts
+uniquely. The resulting main core $G$ is connected because the scalar
+incidences connect the ports and every other original object is
+attached through its incidences. Its minimum degree is at least two.
+
+If $w=|G|$, adjoin a disjoint rigid component by joining at their
+roots two theta graphs of unequal long-path lengths $4w+10,4w+11$.
+Its size exceeds that of $G$. Unequal halves and the joining bridge
+make it rigid. Next subdivide every edge of both components once.
+This gives the bipartite missing graph before tails, with original
+points lower and subdivision points upper. It has no four-cycle,
+since the underlying graph was simple. Each component has some
+vertices of degree at least three, all on the original side, so
+the side of every vertex is intrinsic in each component. Hence
+restriction and subdivision preserve each core's full group. The
+two signs still have isomorphisms inducing each odd port map. All
+added vertices have kernel orbit size at most $p^2$: directed
+projection edges were functional on the relevant sort, or joined a
+scalar or face to a kernel-fixed port, and the subsequent decorations
+and subdivisions introduce no further independent choices.
+
+At port $i$ attach a private pendant path of length $L+i$, with
+alternating colours. Make all lower-to-upper comparisons except the
+edges in this missing graph and add a global least and greatest
+element. The large rigid component ensures that the two side sizes
+are each greater than twice the maximum missing degree: that degree
+is at most $\max(w,4)$, and the padding component alone has more
+than $4w+10$ vertices on each subdivision side. Thus any two points
+on the same side have a shared comparison-neighbor, and every point
+has a comparison-neighbor. The interior is connected and its minimal
+and maximal points are exactly the two sides.
+
+Pruning leaves of a missing graph until no leaf remains recovers
+the entire subdivided core, since it had minimum degree two before
+the tails. The unequal pendant lengths then pin every port.
+No isomorphism between the signs fixes the ports, so even an
+undirected isomorphism of the missing graphs is impossible.
+This excludes both order isomorphism and order duality.
+
+For the deck correspondence apply the first missing-level rule of
+\texttt{Core/Arms.tex}. In any subset of at most $k<(t-1)L$ points
+there is a first tail depth $g\le L$ with at least two absent
+labels. Choose the two least absent labels there. Fix once for each
+such transposition an isomorphism of the positive core to the
+negative one inducing it. Apply that chosen map on the core, swap
+the two labels at depths strictly less than $g$, and fix the other
+points. The selected tail vertices at depth $g$ do not include
+either endpoint of the potential mismatch. Thus the suborders,
+including any selected bounds, are isomorphic. The reverse map
+uses the same depth and absent labels and the \emph{inverse} of
+the chosen core isomorphism. No involutory lift is needed. This
+is a bijection on subsets and proves directed deck equality with
+multiplicities.
+
+For completeness both signs have equal side sizes and missing-degree
+multisets on each side. Their bare cores are colour-preservingly
+isomorphic, all ports are transitive and each gains one edge, and
+the tails have the same lengths. It follows that the degree,
+chain and interval profiles of the bounded orders coincide: the
+interior has height two, each comparison is a chain by itself,
+and its interval is empty. Intervals meeting a bound are determined
+by interior past and future sizes, with the full interval between
+bounds also fixed. A mixed antichain is a biclique in the missing
+graph. Absence of four-cycles makes every mixed antichain of
+size at least three a star with unique center. Counts for size $j$
+therefore use $\sum_v\binom{\deg v}{j-1}$ and the same-side binomial
+coefficients. The cases $j\le2$ also agree. Interior three-point
+forks are counted by sums of degree binomials in the complement,
+and the total number of comparisons over triples is $e(m-2)$
+for $e$ comparisons and $m$ interior points. This determines the
+one-edge and empty triples as well. Triples involving a bound are
+then fixed by the same preceding data. These are the five profiles
+in the stated deck problem.
+
+For $k\to\infty$ choose $t$ a permitted multiple nearest
+$\log_2 k-5\log_2\log_2 k$, and $L=\lfloor k/(t-1)\rfloor+1$.
+Then $t/\log_2 k\to1$, $t^2 2^t=o(k/\log k)$ and
+$tL-k\le k/(t-1)+O(t)$. This proves the claimed upper limit.
+The odd abelian lower bound applied to this sufficient criterion
+gives the matching coefficient one in that subclass.
+\end{proof}
+\end{document}

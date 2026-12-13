@@ -1,0 +1,480 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\title{Recognizing the middle order and reconstructing a three-point middle chain}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+Write \(a(x),b(x)\) for the strict past and future sizes of a vertex.
+A middle point has both sizes positive. The joint degree table gives
+their number \(t\). All card counts are directed and induced. The
+usual subcard double count recovers the smaller decks. For an order
+of size less than the specified deck size, use its full deck.
+
+\begin{theorem}\label{thm:main}
+Every order on at most fifteen points with precisely three middle
+points forming a chain is determined up to directed isomorphism by
+its joint degree table and nine-card data. The active part of this
+class has \(266\,044\,416\) directed isomorphism types at fourteen
+points and \(4\,933\,481\,124\) at fifteen.
+\end{theorem}
+\begin{theorem}\label{thm:others}
+For every order on at most fifteen points having precisely three
+middle points, the joint degree table and nine-card data determine
+the directed base remaining after all middle points are deleted if
+either two middle points are comparable or all three positive
+degree pairs have the same ratio \(b/a\).
+\end{theorem}
+\begin{theorem}\label{thm:twins}
+On at most fifteen points, the same data determine the entire order
+also in the following two classes. The three middle points may form
+a fork in either direction whose two branches have identical strict
+pasts and identical strict futures. They may instead form one
+three-element class of such twins.
+\end{theorem}
+The second theorem allows both fork orientations and a comparable
+pair with a third incomparable middle point. In these cases any
+remaining counterexample must place its marked vertices differently
+on the same directed base. For the middle chain the placements also
+reconstruct. In particular, a witness at either interior size with
+exactly three middle points must have height three or four.
+The general results used below also apply to larger orders.
+
+\section{An anchor for any prescribed middle order}
+
+\begin{lemma}\label{lem:cover}
+Let \(T\) be the induced order on the \(t\) middle points of \(P\).
+Let \(\ell\) be the smallest number of points collectively lying below
+all minimal positions of \(T\), meaning that each minimal position
+has at least one of the \(\ell\) points below it. Define \(u\) dually
+on the maximal positions of \(T\). Put \(c=\ell+u\).
+If \(k\ge t+c\), the joint degree table and \(k\)-deck identify \(T\)
+and determine the exterior deck through \(k-t-c\) with the complete
+relation of each vertex to \(T\), up to simultaneous automorphisms
+of \(T\). Always \(c\le|\min T|+|\max T|\).
+\end{lemma}
+\begin{proof}
+In an induced embedding of a candidate \(t\)-vertex template \(S\),
+count the choices of distinct lower and upper witnesses covering
+all its local minimal and maximal vertices. Take them outside the
+template and let the number on each side range up to the available
+budget. A successful embedding takes every minimal position to a
+nonminimal point of \(P\) and every maximal position to a nonmaximal
+point. All other needed predecessor and successor conditions already
+hold in \(S\). Thus its image is the whole middle set and \(S\cong T\).
+Conversely the assumed covering witnesses give a positive count at
+\(T\). Each minimal middle position has at least one strict predecessor
+outside \(T\), and each maximal one has at least one strict successor
+outside \(T\), giving the stated upper bound.
+
+On the successful embeddings of \(T\), the number of witness choices
+of a fixed pair of sizes is constant and positive for a minimizing
+choice. It is invariant under every automorphism. Count also a prescribed
+list of exterior vertices with their complete relations to the
+embedded template. Witnesses may coincide with these exterior positions.
+Classify all such coincidences before taking deck counts. The union
+has at most \(t+c\) positions plus the length of the exterior list.
+Division by the constant witness count, with the usual labelled
+embedding multiplicity, gives exactly the claimed relative counts.
+Both the normalizer and a successful split of the budget are measured
+by applying the same procedure to the empty exterior list.
+\end{proof}
+
+In particular every possible middle order on three vertices is recognized
+at \(k=9\), even against competitors of arbitrary initial structure.
+For a chain of \(t\) middle points the cost is always two. If the
+exterior list already contains a point below the first chain vertex,
+only the upper witness is required. The dual saving applies at the
+other end. Equivalently, if \(z_1<\cdots<z_t\) are the distinguished
+middle positions, the polynomial \(a(x_1)b(x_t)/(a(z_1)b(z_t))\)
+on ambient \(t\)-chains selects this one chain exactly. Polynomial
+weights of degree \(d\) cost at most \(d\) extra vertices, by expanding
+the degree counts as comparison witnesses and grouping coincidences.
+The denominators here are fixed by ordering the middle degree pairs
+by strictly increasing past size.
+
+\section{A three-witness deletion lemma}
+
+\begin{lemma}\label{lem:cubic}
+Suppose the three middle points contain a comparison. Given their
+induced order and their joint degrees associated to its vertices
+up to automorphisms, their deletion leaves a base \(H\) with known
+\((k-3)\)-deck. For \(k\ge9\) the required labelled data follow
+from the joint degree table and the \(k\)-deck.
+\end{lemma}
+\begin{proof}
+For a connected height-two template with an edge, every source maps
+to a global minimum or a middle point, and every sink maps to a
+global maximum or a middle point. For a source position \(x\)
+write its testing variable as \(a(x)\), and for a sink use \(b(x)\).
+A polynomial of degree at most three, zero at zero and one on each
+possible positive value, gives each individual middle indicator.
+We give joint indicators at cost at most three to use inclusion and
+exclusion. All embeddings in this proof are injective and induced.
+
+For a chain \(z_1<z_2<z_3\), at most two middle images occur in
+such a template and they occupy a comparable pair \(x<y\).
+After factoring \(a(x)b(y)\), interpolate its reciprocal by an
+affine function of \(a(x),b(y)\) on the three index pairs
+\((1,2),(1,3),(2,3)\). These form a noncollinear triangle because
+the past sizes and future sizes strictly change along the chain.
+
+For a fork \(z<w_1,w_2\), a comparable pair of middle images is
+\((z,w_1)\) or \((z,w_2)\) in that order. An incomparable pair
+consists of the two branches. In either case multiply the two
+testing variables. If the product has two possible positive values,
+an affine function of a coordinate that differs between these
+assignments normalizes both. This works for same-rank positions
+as well. If three images are middle, their positions induce the
+fork, so the product of their testing variables is the constant
+\(a(z)b(w_1)b(w_2)\). Dividing gives the triple indicator. The
+centre has the unique smallest past size among the three middle
+vertices, so the necessary degrees are identified. Reverse the
+argument for the opposite fork.
+
+It remains to treat \(z<w\) and a middle vertex \(j\) incomparable
+to both. The sum of \(a(x)b(y)\) on \(x<y\) is positive only on
+\((z,w)\). Multiplying by one of the four root degrees and dividing
+by the unmodified sum recovers both labelled degree pairs from five
+positions. The third pair follows. Any comparable two-middle hit has
+the known central pair. For two source positions an incomparable hit
+consists of \(j\) and one chain endpoint. The two possible products
+are distinguished by the sum of the past sizes whenever they differ.
+Thus an affine factor again normalizes them. Two sink positions
+follow dually.
+
+For incomparable mixed positions \(x,y\) with \(x\) a source and
+\(y\) a sink, put
+\[
+ D(x)=\sum_{v<x}a(v),\qquad U(y)=\sum_{v>y}b(v).
+\]
+At an eligible source, \(D(x)\) is nonzero only at \(w\), where
+it equals \(a(z)\). At an eligible sink, \(U(y)\) is nonzero only
+at \(z\), where it equals \(b(w)\). Consequently the two cubic
+functions
+\[
+  J_1=\frac{D(x)b(y)}{a(z)b(j)},\qquad
+  J_2=\frac{a(x)U(y)}{a(j)b(w)}
+\]
+select exactly \((w,j)\) and \((j,z)\), respectively. Choose an
+affine function of \(a(x),b(y)\) such that its product \(W\) with
+\(a(x)b(y)\) equals one at \((z,j)\) and \((j,w)\). If the two raw
+products coincide use a constant, and otherwise one coordinate
+distinguishes the two assignments. Then
+\[
+             W+(1-W(w,j))J_1+(1-W(j,z))J_2
+\]
+is the joint indicator for all four assignments. For three selected
+middle positions the unique comparable pair fixes \(z,w\). The
+third position is \(j\), with source or sink known from the
+template. The normalized product of the three testing variables is
+therefore their joint indicator.
+
+In each shape inclusion and exclusion now counts every connected
+induced height-two pattern in \(H\) through size \(k-3\). Its singletons
+are known from the cardinality. Obtain disconnected counts by
+multiplying connected counts, subtracting overlaps at smaller size
+and extra comparisons that reduce the component count at full size.
+Lemma~\ref{lem:cover} identifies the middle shape at \(k\ge9\).
+\end{proof}
+
+\paragraph{Three middle points with one common degree ratio.}
+Suppose \(b(v)=\lambda a(v)\) on all three middle vertices.
+In a connected height-two pattern give each source the weight
+\(w=a(x)\) and each sink \(w=b(y)/\lambda\). The nonzero weights
+in an embedding are precisely the middle past sizes at its middle
+images, each used once. The coefficient of \(S^3\) in
+\[
+      \frac{\prod_{v\ {\rm middle}}(1+a(v)S)}
+           {\prod_{x\ {\rm in\ the\ image}}(1+w(x)S)}
+\]
+equals \(\prod_v a(v)\) when the image avoids the middle vertices,
+and zero otherwise. Expand at zero to obtain a polynomial of
+degree at most three in the local weights. This again recovers
+the six-deck of the base at \(k=9\).
+
+\section{Determining the directed base at the two sizes}
+
+Remove the common isolates counted by degree \((0,0)\). The
+remaining extremal ranks \(L,U\) of size \(r,s\) form an active
+bipartite base after deleting the middle points. Every active
+extremal point is comparable to at least one opposite extremal
+point. In active sizes fourteen and fifteen the base has eleven or
+twelve vertices. Its six-deck fixes the degree distributions on
+each rank. Use the zeroth moment from the rank size and the first
+five from directed stars. When the rank itself has size at most
+five, Newton's identities determine its multiset. Otherwise the
+opposite rank has size at most six, and interpolation on its
+possible positive degrees suffices.
+
+The rank-preserving binary matrix generator \texttt{MiddleBases.cpp}
+compares complete directed six-card histograms after valid degree
+and six-card filters. For a rank of size one the base is complete.
+With two lower rows, the common columns are exactly the columns of
+degree two. Their known count and the two row degrees determine the
+remaining column types. Up to simultaneous reversal, the program
+finds no distinct six-deck pair on eleven vertices, checking 565,
+5,745 and 20,755 bases at rank splits \(3+8,4+7,5+6\). On twelve
+vertices only \(5+7\) and \(6+6\) give candidates, with four
+and 104 base pairs.
+
+To test these 108 pairs, represent a new middle vertex by its sets
+\(A\subseteq L,B\subseteq U\) of extremal predecessors and
+successors. Each gives a nonempty complete rectangle in the base.
+For \(p<q\) in the middle template, require \(A_p\subseteq A_q\)
+and \(B_q\subseteq B_p\). These conditions are necessary and
+sufficient for transitivity of the insertion.
+
+For a fork first enumerate its centre rectangle, then two allowed
+branch rectangles in either order, including equal rectangles.
+For the single edge and isolated middle enumerate each nested pair
+and every rectangle for the remaining middle. On each true twin class
+the centre rectangle can always be put in prefix order, and all other
+permitted placements are retained. Unequal rank sizes require both
+fork orientations. Simultaneous reversal also exchanges the endpoints
+of a single-edge middle order. The chain case enumerates a nested
+triple on each rank as in the next section.
+In the common-ratio case the three middle points are incomparable,
+since a strict comparison increases \(a\) and decreases \(b\).
+Partition the complete rectangles by their reduced ratios, and
+enumerate every unordered triple with repetition in each group.
+
+The search compares the resulting ambient joint degrees, then two
+ordinary nine-card statistics, then the distribution of joint degrees
+inside nine-cards. The first ordinary statistic is the sum of the
+square of a rooted four-witness tree polynomial. The second sums
+over ordered roots a one-witness polynomial times the cube of a
+two-witness polynomial. The definitions and the size proofs appear
+in \texttt{Nine.tex} and \texttt{AntichainPair.tex}, respectively.
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+middle type&placements across different bases&final comparisons&ties\\
+\midrule
+chain&1\,995\,543&2&0\\
+fork, including the dual&5\,029\,409&8&0\\
+one edge with an isolated middle&58\,207\,534&6&0\\
+antichain, common degree ratio&3\,910\,340&10&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every terminal test was independently recomputed using the exact
+multiset of sorted joint-degree tables in all nine-cards. This proves
+the asserted base identification in active sizes fourteen and fifteen.
+
+\section{Reconstructing all markings for a three-element chain}
+
+For the chain \(z_1<z_2<z_3\), write \(A_i,B_i\) for its lower and
+upper rectangles. Thus \(A_1\subseteq A_2\subseteq A_3\) and
+\(B_3\subseteq B_2\subseteq B_1\). All sizes follow by subtracting
+the earlier and later middle vertices from their joint degrees.
+The anchor lemma gives four-vertex relative counts. Local sources
+and sinks of every nonisolated height-two pattern are forced into
+their proper rank when evaluated in the base. To specify also the
+ranks of isolated pattern positions, start with injective counts
+enforcing required edges and relative colours, insert the isolated
+positions by falling factorials of the known colour sizes, then
+use inclusion and exclusion to forbid extra edges. The middle
+degrees and rank sizes give all eight colour sizes.
+
+In particular, rooted sums on every \(A_i,B_i\) are known for
+patterns with up to four old vertices. Rooted sums on \(A_1,B_3\)
+are known through five old vertices, since their roots themselves
+cover one end of the middle chain. The number of marked vertices
+at each individual base degree is determined by the four-vertex
+stars. For a rank of size at most seven, equal-sized subsets have
+at most three vertices on each side of their symmetric difference, so
+their first three degree powers give those three degrees by Newton's
+identities. For a larger rank the opposite side has at most four
+vertices, so use interpolation.
+
+With one or two rows the result follows directly from the relative
+four-deck. If all rows belong to \(A_1\), every marked column has
+the full row neighbourhood. Their three nested sizes determine
+them within that twin class. Otherwise there are two rows having
+distinct middle colours, since \(A_1\) is nonempty. Anchor both
+rows by their colours and count each one-column neighbourhood and
+colour directly from the relative three-deck. Use duality for an
+upper rank of size at most two.
+
+For larger ranks use the weights in \texttt{AntichainPair.tex}.
+The four-vertex
+weights combine stars, neighbour degree sums, and the square of
+a common-neighbour count summed over second roots. The five-vertex
+weights add an additional neighbour or a degree factor while
+respecting the five-vertex budget. Both include a degree-dependent
+salt, using the recovered exact marked degree counts. Different
+residues modulo \(2^{64}\) exclude equality of these observables.
+
+Normalize a nested triple of subsets on each true twin class by
+taking three prefixes. The largest subset must have a common
+neighbour, since the smallest opposite subset is nonempty.
+Group triples on a rank by the four-vertex weight on each of its
+three subsets, and by the five-vertex weight on its smallest
+subset. An aligned pair of singleton groups fixes the normalized
+marking. For every other pair of groups enumerate all candidates
+satisfying the three rectangle conditions. Check exact marked
+isomorphism using all base automorphisms, with arbitrary true
+twin permutations already absorbed in the prefix normalization.
+
+A further filter compares the coloured edge sums on the nine pairs
+of nested sets, where an edge \(x<y\) is weighted by
+\[
+   71+31d(x)+43d(y)+17d(x)d(y)+53d(x)^2+59d(y)^2.
+\]
+Each comparison uses two named vertices and at most two witnesses
+in the relative four-deck. The other tests are the same two
+ordinary nine-card statistics and the local degree tables used
+for different bases. All unseparated pairs, including accidental
+hash collisions, advance to the next test.
+
+\begin{center}\small
+\begin{tabular}{rrrrr}
+\toprule
+\(r\)&\(s\)&bases&terminal comparisons&ties\\
+\midrule
+3&8&565&0&0\\
+4&7&5\,745&0&0\\
+5&6&20\,755&0&0\\
+3&9&930&0&0\\
+4&8&15\,274&0&0\\
+5&7&102\,089&0&0\\
+6&6&200\,082&90&0\\
+\midrule
+&&345\,440&90&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+The independent Python replay separated all 90 fixed-base pairs
+using uncompressed nine-card degree profiles. The seven single-core
+fixed-base runs took 139 seconds in total on the test machine.
+
+To extend both theorems to smaller active sizes \(s\le13\), append the
+same disjoint height-two star of size \(15-s\ge2\) to both competitors.
+This preserves the middle set, equality of all directed decks by
+the subset product, and equality of joint degree tables. The
+common star cancels in the unique multiset of connected components,
+both before and after deleting the middle points. Common isolates
+also cancel by classifying cards according to the number of selected
+isolates and solving the resulting triangular equations.
+
+\section{Middle points with identical neighbourhoods}
+
+Suppose the middle points form an ordinal sum of \(h\) nonempty
+antichains, each a class of true twins. Label one representative
+per class. Every \(h\)-chain with positive weight \(a(x_1)b(x_h)\)
+is a list of such representatives in the correct order. This also
+applies to \(h=1\) with the single-root weight \(a(x)b(x)\).
+The weights and the number of representative choices are constant.
+Consequently the \(k\)-deck gives the relative exterior counts
+through \(k-h-2\) vertices, initially including the unchosen copies.
+When an old flagged position is prescribed to lie below the first
+representative or above the last, one witness is already supplied
+and the relative counts extend one vertex further.
+
+There is an exact way to remove all the unchosen copies in these
+counts. Denote by \(m_i\) the known size of the \(i\)-th class and
+by \(E_s\) the unknown relative \(s\)-deck of the extremal base.
+For \(0\le j_i<m_i\), define \(T_{\mathbf j}\) on a flag by adjoining
+\(j_i\) new twins of its \(i\)-th labelled point. All their relations
+to all old positions are already specified in that flag. The observed
+relative deck at size \(s\) equals
+\[
+  E_s+
+  \sum_{\substack{0<\sum_i j_i\le s\\0\le j_i<m_i}}
+       \left(\prod_i\binom{m_i-1}{j_i}\right)
+       T_{\mathbf j}\left(E_{s-\sum_i j_i}\right).
+\]
+This triangular formula recovers \(E_s\) inductively. In the
+extra-vertex endpoint case, the distinguished old position lies
+below or above the entire middle chain, so it belongs to the
+extremal base. Thus the formula holds for the endpoint-marked
+flags as well.
+
+For the two classes in Theorem~\ref{thm:twins}, the full three-point
+middle anchor with one exterior vertex detects whether that vertex
+treats both fork branches, or all three incomparable middle points,
+identically. Its witness budget is at most three in the fork and
+two for a three-point twin class, which has a common predecessor
+and a common successor. The lower number in the latter case is
+certified by the existence of the corresponding anchor. Any
+competitor therefore belongs to the same twin class of orders.
+The directed extremal base is already common by
+Theorem~\ref{thm:others}.
+
+For the repeated fork branch take \(h=2\). The restored relative
+five-deck on the extremal base gives the entire input to the
+two-comparable-marking search in \texttt{ChainPair.tex}. For the
+three-element twin class take \(h=1\). The restored endpoint-marked
+rooted sums through seven vertices give the input to the
+one-marking search in \texttt{Nine.tex}. For both searches evaluate
+the final ordinary nine-card statistics on the actual order with
+its prescribed duplicate vertices. The same seven base splits are
+sufficient. For one or two rows an entire marked row rank forces
+all marked columns into the full-neighbourhood twin class.
+Otherwise the two rows have distinct relative colours and anchoring
+both determines each column incidence and its entire colour.
+In the nonsquare rank splits check both possible fork orientations.
+In the square split one orientation covers the other by duality.
+
+These twenty full fixed-base runs produced zero ties. Only the
+\(6+6\) split needed the terminal nine-card profile test, with 53
+comparisons for the fork and nine for the triplicate antichain.
+The independent Python implementation separated all 62 using
+uncompressed degree profiles. It also verified the marked formula
+on 121 small orders. Deleting the duplicate points gives a bijection
+with the earlier two-chain and one-marking classes, respectively.
+The resulting active counts in each fork orientation are 44,385,108
+at size fourteen and 686,998,375 at fifteen. The triplicate antichain
+counts are 3,938,854 and 47,509,875.
+
+\section{Independent counts and reproduction}
+
+Colour an extremal point by the number \(i\in\{0,1,2,3\}\) of middle
+chain points comparable to it. Both ranks contain colour three. A
+lower position of colour \(i\) and upper position of colour \(j\)
+are forced comparable precisely when \(i+j\ge4\). All remaining
+blocks are free. For fixed colour sizes on the two ranks apply
+Burnside's lemma to the product of the eight class permutation
+groups. Every pair of cycles of lengths \(p,q\) in a free block
+contributes \(\gcd(p,q)\) freely assignable cell cycles. Thus the
+number of fixed tables is two to the sum of these contributions.
+Sum the cycle partitions with their usual reciprocal centralizer
+weights, then sum the colour sizes. Denote the resulting count
+allowing isolates by \(G(r,s)\). The active directed count is
+\[
+ G(r,s)-G(r-1,s)-G(r,s-1)+G(r-1,s-1),
+\]
+since all isolates have colour zero and a unique isolated point
+of a specified rank cancels. Sum over ordered \(r,s\) to obtain
+the numbers in Theorem~\ref{thm:main}.
+
+Compile \texttt{MiddleBases.cpp}, \texttt{ThreeChain.cpp} and
+\texttt{ThreeForkCross.cpp} as native C++20 at optimization level
+three. Generate the two base-pair logs with arguments \(6,11\) and
+\(6,12\). Run \texttt{ThreeChain} on the seven displayed rank splits
+with the additional argument \texttt{trace}. Use its \texttt{cross}
+mode on the two base logs with final argument \texttt{trace}.
+Run \texttt{ThreeForkCross} on the twelve-vertex base log with
+\texttt{trace}, appending \texttt{edge} for the single-edge type
+or \texttt{ray} for the common-ratio antichain.
+Store the traces in \texttt{.build} under the names used in
+\texttt{ThreeChainAudit.py}. That script checks Burnside counts
+and all small middle anchors by default, and independently replays
+every final comparison with \texttt{--logs}. The native chain
+executable also accepts \texttt{audit} in place of \texttt{trace}
+to count every orbit on a small rank split with the collision
+shortcuts disabled. Its five small-rank counts agreed with Burnside,
+from 151 at \(2+3\) to 602,872 at \(4+5\).
+
+The two additional modes of \texttt{ChainPairCensus.cpp} are
+\texttt{top-\allowbreak twin-\allowbreak trace} and
+\texttt{bottom-\allowbreak twin-\allowbreak trace}. For a
+triplicate antichain run \texttt{MarkCensus.cpp} in
+\texttt{triple-\allowbreak trace} mode. The Python log audit covers
+all twenty runs.
+\end{document}

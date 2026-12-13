@@ -1,0 +1,622 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.001",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.001",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "04a669383786d69e723503933c894647836946b8dad33ece64632322baddad1c"
+    },
+    "text": "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
+    "status": "extant",
+    "editionRef": "PHIL.CG.001 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.001",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "19e9b5dc92d47d824839332bf74cad01100cd88b29a564157883df5273515c56"
+    },
+    "text": "The Qumran scroll 4QGenᵇ (4Q2) preserves fragments of the opening. Its consonants supply neither the later Tiberian vowels nor a decision about clause dependence. LXX Genesis 1:1 has ἐν ἀρχῇ ἐποίησεν followed by its subject, then a fresh clause with δέ in v. 2. This gives early evidence for an independent assertion. Compare Holmstedt, VT 58 (2008), 56-67, on the relative clause, and Kantor, JBL 144 (2025), on article use in the reading traditions.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.001 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "GEN 1:1",
+     "startToken": "010010010011",
+     "endToken": "010010010011",
+     "sourceHash": "6987cc72adc12baa6294277bf9973f804729f89685a9ded5cd3b9f470ea213b6"
+    },
+    "text": "בְּ",
+    "status": "extant",
+    "editionRef": "SRC.OT.GEN.1.1-3, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.001",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "faf11d3186009cc553b9560acf6f1f0665563ea0bfea1a3f9d7c843cf2793ef8"
+    },
+    "text": "בְּרֵאשִׁית בָּרָא אֱלֹהִים\nLinguistically Admissible\nAn independent declaration that God created heaven and earth\nAn adverbial רֵאשִׁית can introduce a finite assertion. Compare מֵרֵאשִׁית in Isaiah 46:10. The Greek translator also understood a main clause.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.001 verdict 1, PHIL.CG.001.local.1, SRC.OT.GEN.1.1-3"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.001",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "33ec7ad743024ffdd091500a491d93ea560708cf257ad3f8cde4a17662a647dd"
+    },
+    "text": "בְּרֵאשִׁית בָּרָא אֱלֹהִים\nLinguistically Admissible\nA temporal opening to the ordering of the deep\nA time noun can govern a clausal complement. With the waters as background in v. 2, the first command concerns light. The age of the waters stays open.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.001 verdict 2, R.OT.GEN.1.1-3.ORDERING, SRC.OT.GEN.1.1-3"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.001",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "07f6a993c0b031c546cbb4ec9ebc6a50367c1ee0fc579ce0e5cf3ca68379402a"
+    },
+    "text": "בְּרֵאשִׁית בָּרָא אֱלֹהִים\nLinguistically Constrained\nCreation without antecedent matter\nThis inference takes heaven and earth exhaustively and includes the deep of v. 2 in what God brings into being. The verb identifies the creator while leaving the question of prior material unstated.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.001 verdict 3, R.OT.GEN.1.1-3.EX_NIHILO, SRC.OT.GEN.1.1-3"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.001",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "58bbc2804f7b785115d79721ef8eed91a30f82016f1262c1cd8259e8d4796cfc"
+    },
+    "text": "בְּרֵאשִׁית בָּרָא אֱלֹהִים\nLinguistically Ruled Out\nבָּרָא itself is pointed as an infinitive construct\nThe Tiberian form is finite. Genesis 5:1 supplies the contrasting infinitive form בְּרֹא. The temporal analysis of 1:1 can retain its finite verb.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.001 verdict 4, R.PHIL.CG001.R1, SRC.OT.GEN.1.1-3"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
+      "senseId": "PHIL.CG.001.local.1"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "An adverbial רֵאשִׁית can introduce a finite assertion. Compare מֵרֵאשִׁית in Isaiah 46:10. The Greek translator also understood a main clause.",
+    "citation": "PHIL.CG.001 verdict 1, PHIL.CG.001.local.1, SRC.OT.GEN.1.1-3",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
+      "senseId": "R.OT.GEN.1.1-3.ORDERING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "A time noun can govern a clausal complement. With the waters as background in v. 2, the first command concerns light. The age of the waters stays open.",
+    "citation": "PHIL.CG.001 verdict 2, R.OT.GEN.1.1-3.ORDERING, SRC.OT.GEN.1.1-3",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. This inference takes heaven and earth exhaustively and includes the deep of v. 2 in what God brings into being. The verb identifies the creator while leaving the question of prior material unstated.",
+    "citation": "PHIL.CG.001 verdict 3, R.OT.GEN.1.1-3.EX_NIHILO, SRC.OT.GEN.1.1-3",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
+      "senseId": "R.OT.GEN.1.1-3.EX_NIHILO"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "This inference takes heaven and earth exhaustively and includes the deep of v. 2 in what God brings into being. The verb identifies the creator while leaving the question of prior material unstated.",
+    "citation": "PHIL.CG.001 verdict 3, R.OT.GEN.1.1-3.EX_NIHILO, SRC.OT.GEN.1.1-3",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The Tiberian form is finite. Genesis 5:1 supplies the contrasting infinitive form בְּרֹא. The temporal analysis of 1:1 can retain its finite verb.",
+    "citation": "PHIL.CG.001 verdict 4, R.PHIL.CG001.R1, SRC.OT.GEN.1.1-3",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּרֵאשִׁית בָּרָא אֱלֹהִים"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "The Qumran scroll 4QGenᵇ (4Q2) preserves fragments of the opening. Its consonants supply neither the later Tiberian vowels nor a decision about clause dependence. LXX Genesis 1:1 has ἐν ἀρχῇ ἐποίησεν followed by its subject, then a fresh clause with δέ in v. 2. This gives early evidence for an independent assertion. Compare Holmstedt, VT 58 (2008), 56-67, on the relative clause, and Kantor, JBL 144 (2025), on article use in the reading traditions."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "בְּ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. An independent declaration that God created heaven and earth",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "בְּרֵאשִׁית בָּרָא אֱלֹהִים\nLinguistically Admissible\nAn independent declaration that God created heaven and earth\nAn adverbial רֵאשִׁית can introduce a finite assertion. Compare מֵרֵאשִׁית in Isaiah 46:10. The Greek translator also understood a main clause."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. An independent declaration that God created heaven and earth",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "בְּרֵאשִׁית בָּרָא אֱלֹהִים\nLinguistically Admissible\nAn independent declaration that God created heaven and earth\nAn adverbial רֵאשִׁית can introduce a finite assertion. Compare מֵרֵאשִׁית in Isaiah 46:10. The Greek translator also understood a main clause."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּרֵאשִׁית בָּרָא אֱלֹהִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. A temporal opening to the ordering of the deep",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "בְּרֵאשִׁית בָּרָא אֱלֹהִים\nLinguistically Admissible\nA temporal opening to the ordering of the deep\nA time noun can govern a clausal complement. With the waters as background in v. 2, the first command concerns light. The age of the waters stays open."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. A temporal opening to the ordering of the deep",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "בְּרֵאשִׁית בָּרָא אֱלֹהִים\nLinguistically Admissible\nA temporal opening to the ordering of the deep\nA time noun can govern a clausal complement. With the waters as background in v. 2, the first command concerns light. The age of the waters stays open."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּרֵאשִׁית בָּרָא אֱלֹהִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. Creation without antecedent matter",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "בְּרֵאשִׁית בָּרָא אֱלֹהִים\nLinguistically Constrained\nCreation without antecedent matter\nThis inference takes heaven and earth exhaustively and includes the deep of v. 2 in what God brings into being. The verb identifies the creator while leaving the question of prior material unstated."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. Creation without antecedent matter",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "בְּרֵאשִׁית בָּרָא אֱלֹהִים\nLinguistically Constrained\nCreation without antecedent matter\nThis inference takes heaven and earth exhaustively and includes the deep of v. 2 in what God brings into being. The verb identifies the creator while leaving the question of prior material unstated."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּרֵאשִׁית בָּרָא אֱלֹהִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Ruled Out. בָּרָא itself is pointed as an infinitive construct",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "בְּרֵאשִׁית בָּרָא אֱלֹהִים\nLinguistically Ruled Out\nבָּרָא itself is pointed as an infinitive construct\nThe Tiberian form is finite. Genesis 5:1 supplies the contrasting infinitive form בְּרֹא. The temporal analysis of 1:1 can retain its finite verb."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Apply exclusion of בָּרָא itself is pointed as an infinitive construct",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "בְּרֵאשִׁית בָּרָא אֱלֹהִים\nLinguistically Ruled Out\nבָּרָא itself is pointed as an infinitive construct\nThe Tiberian form is finite. Genesis 5:1 supplies the contrasting infinitive form בְּרֹא. The temporal analysis of 1:1 can retain its finite verb."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "בְּרֵאשִׁית בָּרָא אֱלֹהִים"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.001",
+    "hingeOrDomain": "Creation and contingent dependence",
+    "title": "Genesis 1:1-3 and the scope of the opening clause",
+    "sourceIds": [
+     "SRC.OT.GEN.1.1-3"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
+    "transliteration": "bərēʾšît bārāʾ ʾĕlōhîm",
+    "morphologicalAndSyntacticAnalysis": "בְּרֵאשִׁית joins the preposition to a temporal noun without the article. On the absolute reading it modifies the whole clause. On a construct-temporal reading the following finite clause specifies the beginning in question, as in Hosea 1:2. Verse 2 then supplies the scene and the wayyiqtol וַיֹּאמֶר in v. 3 can open the main action. בָּרָא is Qal perfect, third masculine singular, agreeing with אֱלֹהִים. In Biblical Hebrew the active Qal in the sense ‘create’ has a divine subject, as in Isaiah 45:7. The Piel for clearing woodland in Joshua 17:15 belongs to a different usage. The two marked objects name heaven and earth.",
+    "secondTempleAndManuscriptEvidence": "The Qumran scroll 4QGenᵇ (4Q2) preserves fragments of the opening. Its consonants supply neither the later Tiberian vowels nor a decision about clause dependence. LXX Genesis 1:1 has ἐν ἀρχῇ ἐποίησεν followed by its subject, then a fresh clause with δέ in v. 2. This gives early evidence for an independent assertion. Compare Holmstedt, VT 58 (2008), 56-67, on the relative clause, and Kantor, JBL 144 (2025), on article use in the reading traditions.",
+    "readingVerdicts": [
+     {
+      "readingId": null,
+      "readingLabel": "An independent declaration that God created heaven and earth",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "An adverbial רֵאשִׁית can introduce a finite assertion. Compare מֵרֵאשִׁית in Isaiah 46:10. The Greek translator also understood a main clause."
+     },
+     {
+      "readingId": "R.OT.GEN.1.1-3.ORDERING",
+      "readingLabel": "A temporal opening to the ordering of the deep",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "A time noun can govern a clausal complement. With the waters as background in v. 2, the first command concerns light. The age of the waters stays open."
+     },
+     {
+      "readingId": "R.OT.GEN.1.1-3.EX_NIHILO",
+      "readingLabel": "Creation without antecedent matter",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "This inference takes heaven and earth exhaustively and includes the deep of v. 2 in what God brings into being. The verb identifies the creator while leaving the question of prior material unstated."
+     },
+     {
+      "readingId": "R.PHIL.CG001.R1",
+      "readingLabel": "בָּרָא itself is pointed as an infinitive construct",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The Tiberian form is finite. Genesis 5:1 supplies the contrasting infinitive form בְּרֹא. The temporal analysis of 1:1 can retain its finite verb."
+     }
+    ],
+    "frictionResolutionSummary": "Both parses identify God as creator. An inference to an ultimate ground needs premises about dependence. The formal result explicitly assumes grounding adequacy and well-foundedness.",
+    "formalWitnessTheorem": "DDF.Reality.GroundAndContingency.contingent_reaches_ground",
+    "witnessModuleName": "DDF.Reality.GroundAndContingency",
+    "witnessTypeSignature": "∀ {World : Type u_1} {Entity : Type u_2} (F : DDF.Reality.GroundAndContingency.GroundingFrame World Entity), DDF.Reality.GroundAndContingency.GroundingAdequacy F → WellFounded F.sustains → ∀ {x : Entity}, DDF.Reality.GroundAndContingency.Contingent F x → Exists fun g ↦ And (DDF.Reality.GroundAndContingency.SelfExistentGround F g) (Relation.TransGen F.sustains g x)",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.GEN.1.1-3",
+     "kind": "Scripture",
+     "title": "Genesis 1:1-3 (Heaven and earth at the beginning)",
+     "sourceDigest": "f04f52ef707315a425f6414d60248f48c0b6feebbf686597f9d10494f374c616",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Genesis 1:1. A finite verb follows the initial time expression. Genesis 1:2 describes the earth, darkness and deep before the first command.",
+       "stability": "The consonants allow debate over the opening clause's dependence on what follows."
+      },
+      {
+       "editionOrManuscript": "LXX, Genesis 1:1",
+       "variantNote": "The Greek opens with en archē and a finite aorist, epoiēsen, presenting an independent statement about God's making.",
+       "stability": "Early evidence for the sentence division. The Greek supplies no phrase meaning from nothing."
+      }
+     ],
+     "blocks": "hbo/01-Gen.tlr|GEN 1:1-3",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.OT.GEN.1.1-3.ORDERING",
+     "sourceId": "SRC.OT.GEN.1.1-3",
+     "label": "Creation as ordering an already present deep",
+     "originalBasis": "On a temporal reading of בְּרֵאשִׁית, Genesis 1:2 describes conditions already obtaining when God first commands light in Genesis 1:3. Darkness and water furnish the scene. Their ultimate origin remains an open question on this syntax.",
+     "formalParameterTag": "creation.material_origin.ordering_chaos",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OT.GEN.1.1-3.EX_NIHILO",
+     "sourceId": "SRC.OT.GEN.1.1-3",
+     "label": "Creation from nothing",
+     "originalBasis": "Reading בְּרֵאשִׁית as the start of an independent assertion makes heaven and earth the totality God creates. This reading includes the deep of Genesis 1:2 within that totality and infers creation without pre-existing matter.",
+     "formalParameterTag": "creation.material_origin.ex_nihilo",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.CG001.R1",
+     "sourceId": "SRC.OT.GEN.1.1-3",
+     "label": "בָּרָא itself is pointed as an infinitive construct",
+     "originalBasis": "The Tiberian form is finite. Genesis 5:1 supplies the contrasting infinitive form בְּרֹא. The temporal analysis of 1:1 can retain its finite verb.",
+     "formalParameterTag": "philology.ruled_out.cg001.r1",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bda61f9413d224be7a45b7ef8db699a8b6cd9d6f44960191ad6362bbefb53767"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. An independent declaration that God created heaven and earth",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bda61f9413d224be7a45b7ef8db699a8b6cd9d6f44960191ad6362bbefb53767"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. A temporal opening to the ordering of the deep",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bda61f9413d224be7a45b7ef8db699a8b6cd9d6f44960191ad6362bbefb53767"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. Creation without antecedent matter",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bda61f9413d224be7a45b7ef8db699a8b6cd9d6f44960191ad6362bbefb53767"
+  },
+  {
+   "id": "Review4",
+   "description": "Apply exclusion of בָּרָא itself is pointed as an infinitive construct",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bda61f9413d224be7a45b7ef8db699a8b6cd9d6f44960191ad6362bbefb53767"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V4",
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bda61f9413d224be7a45b7ef8db699a8b6cd9d6f44960191ad6362bbefb53767"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V4",
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bda61f9413d224be7a45b7ef8db699a8b6cd9d6f44960191ad6362bbefb53767"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V4",
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bda61f9413d224be7a45b7ef8db699a8b6cd9d6f44960191ad6362bbefb53767"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V4",
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bda61f9413d224be7a45b7ef8db699a8b6cd9d6f44960191ad6362bbefb53767"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V4",
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bda61f9413d224be7a45b7ef8db699a8b6cd9d6f44960191ad6362bbefb53767"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V4",
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bda61f9413d224be7a45b7ef8db699a8b6cd9d6f44960191ad6362bbefb53767"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V4",
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "bda61f9413d224be7a45b7ef8db699a8b6cd9d6f44960191ad6362bbefb53767"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "catalog": {
+    "catalogId": "example.scope.v1",
+    "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+    "tags": [
+      {
+        "id": "N1",
+        "action": {
+          "selectReading": {
+            "site": "negation",
+            "choiceKey": "scope",
+            "option": "universal_negation"
+          }
+        },
+        "interventionKind": "genuineAmbiguity",
+        "justification": "Read the prohibition distributively, no tree permitted.",
+        "citation": "MACULA Hebrew 47db250b, Gen 3:1, MT. Compare the reply in Gen 3:2-3. https://github.com/Clear-Bible/macula-hebrew",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      },
+      {
+        "id": "N2",
+        "action": {
+          "selectReading": {
+            "site": "negation",
+            "choiceKey": "scope",
+            "option": "negated_universal"
+          }
+        },
+        "interventionKind": "genuineAmbiguity",
+        "justification": "Test denial of universal permission, not every tree permitted.",
+        "citation": "MACULA Hebrew 47db250b, Gen 3:1, MT. Compare the reply in Gen 3:2-3. https://github.com/Clear-Bible/macula-hebrew",
+        "requires": [],
+        "conflictsWith": [],
+        "revision": 1
+      }
+    ],
+    "witnesses": [
+      {
+        "id": "negation",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 3:1",
+          "startToken": "010030010191",
+          "endToken": "010030010211",
+          "sourceHash": "30e0d296443f299dcf7e5dc0f3e10fa89e11844b6aed7756c028fdb714a2b1c7"
+        },
+        "text": "אָכַל מִן כֹּל עֵץ",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 3:1, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      },
+      {
+        "id": "negative",
+        "anchor": {
+          "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+          "witnessId": "MT",
+          "passageId": "GEN 3:1",
+          "startToken": "010030010181",
+          "endToken": "010030010181",
+          "sourceHash": "b38010887a440db0ca6b2b6d7fa7514d90d03486e1a15459ca7c50378585abe0"
+        },
+        "text": "לֹא",
+        "status": "extant",
+        "editionRef": "MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, GEN 3:1, ordered lemmas, CC BY 4.0. https://github.com/Clear-Bible/macula-hebrew"
+      }
+    ],
+    "claims": [
+      {
+        "id": "universal_negation",
+        "label": "Read every tree under prohibition.",
+        "evidence": [
+          {
+            "site": "negative",
+            "status": "extant",
+            "contains": [
+              "לֹא"
+            ]
+          },
+          {
+            "site": "negation",
+            "status": "extant",
+            "contains": [
+              "אָכַל מִן כֹּל עֵץ"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "N1"
+          ]
+        ],
+        "controls": []
+      },
+      {
+        "id": "negated_universal",
+        "label": "Deny the unrestricted universal.",
+        "evidence": [
+          {
+            "site": "negative",
+            "status": "extant",
+            "contains": [
+              "לֹא"
+            ]
+          },
+          {
+            "site": "negation",
+            "status": "extant",
+            "contains": [
+              "אָכַל מִן כֹּל עֵץ"
+            ]
+          }
+        ],
+        "routes": [
+          [
+            "N2"
+          ]
+        ],
+        "controls": []
+      }
+    ],
+    "licenses": [
+      {
+        "site": "negation",
+        "choiceKey": "scope",
+        "options": [
+          "universal_negation",
+          "negated_universal"
+        ]
+      }
+    ]
+  },
+  "profiles": [
+    {
+      "id": "Raw",
+      "description": "No resolution.",
+      "selected": [],
+      "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+      "catalogHash": "2d531f1914c209800fff21a3531619d937e165f316acb09bf2e1d4917067d73c"
+    },
+    {
+      "id": "Every",
+      "description": "Distributive prohibition.",
+      "selected": [
+        "N1"
+      ],
+      "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+      "catalogHash": "2d531f1914c209800fff21a3531619d937e165f316acb09bf2e1d4917067d73c"
+    },
+    {
+      "id": "Partial",
+      "description": "Denial of the universal.",
+      "selected": [
+        "N2"
+      ],
+      "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+      "catalogHash": "2d531f1914c209800fff21a3531619d937e165f316acb09bf2e1d4917067d73c"
+    }
+  ]
+}

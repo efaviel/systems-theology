@@ -1,0 +1,389 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.HTQ.015",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.015",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "8ca7ffc8b0bdde4922b8ec3604d3eca8546ae6134d568cf8b0294edf601075f0"
+    },
+    "text": "וְעַתָּה הִרְגוּ כָל־זָכָר בַּטָּף וְכָל־אִשָּׁה יֹדַעַת אִישׁ ... וְכֹל הַטַּף בַּנָּשִׁים ... הַחֲיוּ לָכֶם",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.015 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.015",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "69710249cee43016ea483c4f3dd2433cebc842624ce4984510c419060fbbc942"
+    },
+    "text": "Codex Leningradensis (MT), the Samaritan Pentateuch, and Old Greek LXX Numbers 31:17-18 (Codices Vaticanus and Alexandrinus: ἀποκτείνατε πᾶν ἀρσενικὸν ἐν πάσῃ τῇ ἀπαρτίᾳ ... ζωγρήσατε αὐτάς) transmit the post-battle execution and captive-taking clauses without mitigating variants. Notice that Midianites later reappear in Judges 6-8, showing the episode was not historically exhaustive, while Philo (Life of Moses 1.311-314) allegorizes or defends the punitive framing in Hellenistic apologetics. Philologically, no lexical device can turn הִרְגוּ כָל־זָכָר בַּטָּף or הַחֲיוּ לָכֶם into benign noncombatant protection: both a plain war-atrocity reading and a non-normative critical reading recognize a stark collision with inviolable human standing.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.015 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "NUM 31:7",
+     "startToken": "040310070011",
+     "endToken": "040310070011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE1.NUM.31.7-18, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.015",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "4ad6634b54553704ae7fbf16fa9e40fbaa54445f3e6bab7455d57a60055249f6"
+    },
+    "text": "וְעַתָּה הִרְגוּ כָל־זָכָר בַּטָּף וְכָל־אִשָּׁה יֹדַעַת אִישׁ ... וְכֹל הַטַּף בַּנָּשִׁים ... הַחֲיוּ לָכֶם\nLinguistically Admissible\nPlain post-battle narrative depicts execution of male children and captive-taking of young females\nDirectly grounded in Qal imperative הִרְגוּ כָל־זָכָר בַּטָּף (v. 17) and Hiphil הַחֲיוּ לָכֶם (v. 18), corroborated verbatim by LXX and Samaritan Pentateuch.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.015 verdict 1, R.SE1.NUM.31.7-18.PLAIN_WAR_ATROCITY, SRC.SE1.NUM.31.7-18"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.HTQ.015",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "adde38d807fe5364c878434b6cd932c56809a28cd63c1cbbee20faaecc0c6157"
+    },
+    "text": "וְעַתָּה הִרְגוּ כָל־זָכָר בַּטָּף וְכָל־אִשָּׁה יֹדַעַת אִישׁ ... וְכֹל הַטַּף בַּנָּשִׁים ... הַחֲיוּ לָכֶם\nLinguistically Admissible\nCritical non-normative reading notes Moses (not a divine oracle) speaks vv. 15-18 and refuses to treat the episode as morally binding\nAccurately tracks the Hebrew speaker attribution in vv. 14-18 (Moses speaking in anger) and treats the narrated command as non-normative without denying its plain collision with inviolable individual standing.",
+    "status": "extant",
+    "editionRef": "PHIL.HTQ.015 verdict 2, R.SE1.NUM.31.7-18.NON_NORMATIVE_CRITICAL_READING, SRC.SE1.NUM.31.7-18"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "וְעַתָּה הִרְגוּ כָל־זָכָר בַּטָּף וְכָל־אִשָּׁה יֹדַעַת אִישׁ ... וְכֹל הַטַּף בַּנָּשִׁים ... הַחֲיוּ לָכֶם",
+      "senseId": "R.SE1.NUM.31.7-18.PLAIN_WAR_ATROCITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in Qal imperative הִרְגוּ כָל־זָכָר בַּטָּף (v. 17) and Hiphil הַחֲיוּ לָכֶם (v. 18), corroborated verbatim by LXX and Samaritan Pentateuch.",
+    "citation": "PHIL.HTQ.015 verdict 1, R.SE1.NUM.31.7-18.PLAIN_WAR_ATROCITY, SRC.SE1.NUM.31.7-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "וְעַתָּה הִרְגוּ כָל־זָכָר בַּטָּף וְכָל־אִשָּׁה יֹדַעַת אִישׁ ... וְכֹל הַטַּף בַּנָּשִׁים ... הַחֲיוּ לָכֶם",
+      "senseId": "R.SE1.NUM.31.7-18.NON_NORMATIVE_CRITICAL_READING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Accurately tracks the Hebrew speaker attribution in vv. 14-18 (Moses speaking in anger) and treats the narrated command as non-normative without denying its plain collision with inviolable individual standing.",
+    "citation": "PHIL.HTQ.015 verdict 2, R.SE1.NUM.31.7-18.NON_NORMATIVE_CRITICAL_READING, SRC.SE1.NUM.31.7-18",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְעַתָּה הִרְגוּ כָל־זָכָר בַּטָּף וְכָל־אִשָּׁה יֹדַעַת אִישׁ ... וְכֹל הַטַּף בַּנָּשִׁים ... הַחֲיוּ לָכֶם"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Codex Leningradensis (MT), the Samaritan Pentateuch, and Old Greek LXX Numbers 31:17-18 (Codices Vaticanus and Alexandrinus: ἀποκτείνατε πᾶν ἀρσενικὸν ἐν πάσῃ τῇ ἀπαρτίᾳ ... ζωγρήσατε αὐτάς) transmit the post-battle execution and captive-taking clauses without mitigating variants. Notice that Midianites later reappear in Judges 6-8, showing the episode was not historically exhaustive, while Philo (Life of Moses 1.311-314) allegorizes or defends the punitive framing in Hellenistic apologetics. Philologically, no lexical device can turn הִרְגוּ כָל־זָכָר בַּטָּף or הַחֲיוּ לָכֶם into benign noncombatant protection: both a plain war-atrocity reading and a non-normative critical reading recognize a stark collision with inviolable human standing."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Plain post-battle narrative depicts execution of male children and captive-taking of young females",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "וְעַתָּה הִרְגוּ כָל־זָכָר בַּטָּף וְכָל־אִשָּׁה יֹדַעַת אִישׁ ... וְכֹל הַטַּף בַּנָּשִׁים ... הַחֲיוּ לָכֶם\nLinguistically Admissible\nPlain post-battle narrative depicts execution of male children and captive-taking of young females\nDirectly grounded in Qal imperative הִרְגוּ כָל־זָכָר בַּטָּף (v. 17) and Hiphil הַחֲיוּ לָכֶם (v. 18), corroborated verbatim by LXX and Samaritan Pentateuch."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Plain post-battle narrative depicts execution of male children and captive-taking of young females",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "וְעַתָּה הִרְגוּ כָל־זָכָר בַּטָּף וְכָל־אִשָּׁה יֹדַעַת אִישׁ ... וְכֹל הַטַּף בַּנָּשִׁים ... הַחֲיוּ לָכֶם\nLinguistically Admissible\nPlain post-battle narrative depicts execution of male children and captive-taking of young females\nDirectly grounded in Qal imperative הִרְגוּ כָל־זָכָר בַּטָּף (v. 17) and Hiphil הַחֲיוּ לָכֶם (v. 18), corroborated verbatim by LXX and Samaritan Pentateuch."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְעַתָּה הִרְגוּ כָל־זָכָר בַּטָּף וְכָל־אִשָּׁה יֹדַעַת אִישׁ ... וְכֹל הַטַּף בַּנָּשִׁים ... הַחֲיוּ לָכֶם"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Critical non-normative reading notes Moses (not a divine oracle) speaks vv. 15-18 and refuses to treat the episode as morally binding",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "וְעַתָּה הִרְגוּ כָל־זָכָר בַּטָּף וְכָל־אִשָּׁה יֹדַעַת אִישׁ ... וְכֹל הַטַּף בַּנָּשִׁים ... הַחֲיוּ לָכֶם\nLinguistically Admissible\nCritical non-normative reading notes Moses (not a divine oracle) speaks vv. 15-18 and refuses to treat the episode as morally binding\nAccurately tracks the Hebrew speaker attribution in vv. 14-18 (Moses speaking in anger) and treats the narrated command as non-normative without denying its plain collision with inviolable individual standing."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Critical non-normative reading notes Moses (not a divine oracle) speaks vv. 15-18 and refuses to treat the episode as morally binding",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "וְעַתָּה הִרְגוּ כָל־זָכָר בַּטָּף וְכָל־אִשָּׁה יֹדַעַת אִישׁ ... וְכֹל הַטַּף בַּנָּשִׁים ... הַחֲיוּ לָכֶם\nLinguistically Admissible\nCritical non-normative reading notes Moses (not a divine oracle) speaks vv. 15-18 and refuses to treat the episode as morally binding\nAccurately tracks the Hebrew speaker attribution in vv. 14-18 (Moses speaking in anger) and treats the narrated command as non-normative without denying its plain collision with inviolable individual standing."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְעַתָּה הִרְגוּ כָל־זָכָר בַּטָּף וְכָל־אִשָּׁה יֹדַעַת אִישׁ ... וְכֹל הַטַּף בַּנָּשִׁים ... הַחֲיוּ לָכֶם"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.HTQ.015",
+    "hingeOrDomain": "Hard ethical texts: post-battle captive execution and taking of girls in Midianite war narrative (Num 31:7-18)",
+    "title": "Post-battle slaughter of male children and captive women (ve-attah hargu kol zakhar ba-taf) in Numbers 31:7-18",
+    "sourceIds": [
+     "SRC.SE1.NUM.31.7-18"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "וְעַתָּה הִרְגוּ כָל־זָכָר בַּטָּף וְכָל־אִשָּׁה יֹדַעַת אִישׁ ... וְכֹל הַטַּף בַּנָּשִׁים ... הַחֲיוּ לָכֶם",
+    "transliteration": "wəʿattâ hirgû kol-zākār baṭṭāp wəkol-ʾiššâ yōdaʿat ʾîš ... wəkōl haṭṭap bannāšîm ... haḥăyû lākem",
+    "morphologicalAndSyntacticAnalysis": "Numbers 31:7-18 narrates a retaliatory expedition against Midian in which Israelite troops slay every adult male (v. 7) and bring women and children back as captives (v. 9). In vv. 15-18, Moses angrily issues two unambiguous Qal and Hiphil imperatives: הִרְגוּ כָל־זָכָר בַּטָּף ('kill every male among the little ones', v. 17) alongside every non-virgin woman (וְכָל־אִשָּׁה יֹדַעַת אִישׁ לְמִשְׁכַּב זָכָר), while commanding הַחֲיוּ לָכֶם ('keep alive for yourselves', v. 18) all female children who have not known a man. Critically, unlike v. 1's initial expedition commission, the Hebrew narrator attributes the post-battle execution and captive allocation order in vv. 14-18 explicitly to Moses (וַיֹּאמֶר אֲלֵיהֶם מֹשֶׁה, v. 15) rather than a direct divine oracle, yet the priestly camp-purification sequel in vv. 19-30 never rebukes the order.",
+    "secondTempleAndManuscriptEvidence": "Codex Leningradensis (MT), the Samaritan Pentateuch, and Old Greek LXX Numbers 31:17-18 (Codices Vaticanus and Alexandrinus: ἀποκτείνατε πᾶν ἀρσενικὸν ἐν πάσῃ τῇ ἀπαρτίᾳ ... ζωγρήσατε αὐτάς) transmit the post-battle execution and captive-taking clauses without mitigating variants. Notice that Midianites later reappear in Judges 6-8, showing the episode was not historically exhaustive, while Philo (Life of Moses 1.311-314) allegorizes or defends the punitive framing in Hellenistic apologetics. Philologically, no lexical device can turn הִרְגוּ כָל־זָכָר בַּטָּף or הַחֲיוּ לָכֶם into benign noncombatant protection: both a plain war-atrocity reading and a non-normative critical reading recognize a stark collision with inviolable human standing.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SE1.NUM.31.7-18.PLAIN_WAR_ATROCITY",
+      "readingLabel": "Plain post-battle narrative depicts execution of male children and captive-taking of young females",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in Qal imperative הִרְגוּ כָל־זָכָר בַּטָּף (v. 17) and Hiphil הַחֲיוּ לָכֶם (v. 18), corroborated verbatim by LXX and Samaritan Pentateuch."
+     },
+     {
+      "readingId": "R.SE1.NUM.31.7-18.NON_NORMATIVE_CRITICAL_READING",
+      "readingLabel": "Critical non-normative reading notes Moses (not a divine oracle) speaks vv. 15-18 and refuses to treat the episode as morally binding",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Accurately tracks the Hebrew speaker attribution in vv. 14-18 (Moses speaking in anger) and treats the narrated command as non-normative without denying its plain collision with inviolable individual standing."
+     }
+    ],
+    "frictionResolutionSummary": "Numbers 31:15-18 presents an unmistakable plain-sense collision with non-fungible individual standing (N) under both readings. Stage 1 philology records the exact speaker structure and unmitigated imperatives transparently, leaving computed outcome inTension with all three symmetric revision paths open.",
+    "formalWitnessTheorem": "DDF.LawAndEthics.JustWarNoncombatantImmunityAndLimits.Witness.neither_conduct_limit_substitutes_for_the_other",
+    "witnessModuleName": "DDF.LawAndEthics.JustWarNoncombatantImmunityAndLimits",
+    "witnessTypeSignature": "∀ (n : Nat), And (Exists fun a ↦ And (∀ (p : DDF.LawAndEthics.JustWarNoncombatantImmunityAndLimits.Standing), Set.instMembership.mem a.targets p → Eq (id p) DDF.LawAndEthics.JustWarNoncombatantImmunityAndLimits.Standing.combatant) (And (instLTNat.lt a.directMilitaryAdvantage a.expectedIncidentalHarm) (Not (DDF.LawAndEthics.JustWarNoncombatantImmunityAndLimits.JusInBello id a)))) (Exists fun a ↦ And (instLENat.le (instHAdd.hAdd a.expectedIncidentalHarm n) a.directMilitaryAdvantage) (And (DDF.LawAndEthics.JustWarNoncombatantImmunityAndLimits.ImmunityViolation id a) (Not (DDF.LawAndEthics.JustWarNoncombatantImmunityAndLimits.JusInBello id a))))",
+    "witnessAxiomProfile": "propext/Quot"
+   },
+   "sources": [
+    {
+     "id": "SRC.SE1.NUM.31.7-18",
+     "kind": "Scripture",
+     "title": "The Midian campaign and Moses' order regarding the captives",
+     "sourceDigest": "f640d0b48ad084925e56444ac13c028d28122401a48d395e0787221d0d15f0e1",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Masoretic Text, Codex Leningradensis B19a (BHS / WLC 4.20)",
+       "variantNote": "Numbers 31:7, Numbers 31:17-18. MT reports YHWH's command to avenge Israel on Midian in 31:1-2, while the specific order in 31:14-18 to kill captive boys and non-virgin women and spare virgin girls is spoken by an angry Moses.",
+       "stability": "Stable in the Leningrad Masoretic tradition."
+      },
+      {
+       "editionOrManuscript": "Septuagint (Old Greek) and 4QNumᵇ (4Q27), Numbers 31:17-18",
+       "variantNote": "LXX translates haḥăyū lākem as ζωγρήσατε αὐτάς ('take them alive') and reproduces the commands of 31:17-18 directly; SP and 4Q27 align with MT.",
+       "stability": "Consistent wording across MT, SP, DSS, and LXX."
+      }
+     ],
+     "blocks": "hbo/04-Num.tlr|NUM 31:7-18",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SE1.NUM.31.7-18.PLAIN_WAR_ATROCITY",
+     "sourceId": "SRC.SE1.NUM.31.7-18",
+     "label": "Moses commands killing captive boys and non-virgin women and keeping virgin girls",
+     "originalBasis": "In Numbers 31:17-18, attested without mitigation across MT, SP, 4Q27, and LXX, Moses commands the officers to kill every male among the little ones (hirgū kol-zākār baṭṭāp) and every woman who has known a man, and to keep alive for themselves (haḥăyū lākem) the young girls who have not known a man.",
+     "formalParameterTag": "warfare.midianCaptiveAtrocityPlain",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SE1.NUM.31.7-18.NON_NORMATIVE_CRITICAL_READING",
+     "sourceId": "SRC.SE1.NUM.31.7-18",
+     "label": "Moses speaks in anger without a quoted divine order for 31:17-18, amid schematic numbers",
+     "originalBasis": "While YHWH commands vengeance on Midian in 31:1-2, the specific directive of 31:14-18 is spoken by an angry Moses without a quoted divine instruction for those terms. The chapter also reports zero Israelite casualties (31:49), and Judges 6 later depicts Midian as a numerous people, indicating schematic war reporting rather than a standing rule.",
+     "formalParameterTag": "warfare.midianSchematicNonNormative",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fb8931a9bd9aa4d9c999d8e74d7baa4aba54341ec80fb31370dd0b01b3bbb35"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Plain post-battle narrative depicts execution of male children and captive-taking of young females",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fb8931a9bd9aa4d9c999d8e74d7baa4aba54341ec80fb31370dd0b01b3bbb35"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Critical non-normative reading notes Moses (not a divine oracle) speaks vv. 15-18 and refuses to treat the episode as morally binding",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fb8931a9bd9aa4d9c999d8e74d7baa4aba54341ec80fb31370dd0b01b3bbb35"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fb8931a9bd9aa4d9c999d8e74d7baa4aba54341ec80fb31370dd0b01b3bbb35"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fb8931a9bd9aa4d9c999d8e74d7baa4aba54341ec80fb31370dd0b01b3bbb35"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fb8931a9bd9aa4d9c999d8e74d7baa4aba54341ec80fb31370dd0b01b3bbb35"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fb8931a9bd9aa4d9c999d8e74d7baa4aba54341ec80fb31370dd0b01b3bbb35"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fb8931a9bd9aa4d9c999d8e74d7baa4aba54341ec80fb31370dd0b01b3bbb35"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fb8931a9bd9aa4d9c999d8e74d7baa4aba54341ec80fb31370dd0b01b3bbb35"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "5fb8931a9bd9aa4d9c999d8e74d7baa4aba54341ec80fb31370dd0b01b3bbb35"
+  }
+ ]
+}

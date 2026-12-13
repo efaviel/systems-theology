@@ -1,0 +1,60 @@
+{
+  "slug": "kemeny-conjecture-3-13",
+  "number": 1,
+  "title": "Local ascent for Kemeny’s constant on threshold graphs",
+  "shortTitle": "Local ascent for Kemeny’s constant",
+  "subtitle": "One additional move suffices from every connected creation code",
+  "author": "Elijah Faviel",
+  "affiliation": "Systems Theology Research Division",
+  "date": "2026-12-13",
+  "discipline": "Spectral Graph Theory and Combinatorics",
+  "msc2020": [
+    "05C81",
+    "05C50",
+    "60J10"
+  ],
+  "keywords": [
+    "Kemeny's constant",
+    "threshold graph",
+    "pineapple graph",
+    "graph Laplacian",
+    "hitting time",
+    "extremal graph theory"
+  ],
+  "abstract": "For the simple random walk on the threshold graph with creation code 00101, flipping any single interior bit decreases Kemeny's constant. Swapping the first one with the preceding zero increases the constant by 1/8. We prove that adjoining this one candidate to the single-bit moves suffices to maximize Kemeny's constant over connected threshold graphs of every order n ≥ 4. The swap is available whenever it preserves the boundary bits. Every maximal sequence of strictly improving moves ends at a global maximizer, regardless of the choices along the way. Prefix and suffix sums evaluate all candidate gains in O(n) rational operations per step. The proof pairs two possible moves so that their dependence on the remaining suffix cancels. We give a Lean verification of the ascent theorem and a creation-code proof of the known pineapple classification. We also determine how rounding the optimal clique size affects the maximum. The scaled residual has limiting law U(1−U) for U uniform on [0,1]. Through order N, the uniform distance between the empirical and limiting distribution functions is cN^(−1/4)+O(N^(−1/2)), where we determine c exactly and obtain c ≈ 3.18321.",
+  "keyResults": [
+    "Every maximal strictly improving walk using interior flips and the legal left swap of the first one reaches a global maximum. On five vertices the swap gains 1/8 where every flip loses.",
+    "Prefix and suffix sums evaluate the entire neighborhood in O(n) rational operations per step. This written result gives no polynomial bound on the number of steps.",
+    "The scaled residual converges in distribution to U(1−U) for U uniform on [0,1]. The written proof gives a uniform error profile and a leading coefficient of approximately 3.18321 multiplying N^(−1/4).",
+    "The Lean proof reproduces the known pineapple classification, the sole tie at order 21, and the exact rounding formula for n ≥ 247 including its failure at 246."
+  ],
+  "leanModules": [
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.ThresholdKemenyFourRunElimination",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyTheorem38AndAllRunsElimination",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyConjecture313CompleteProof",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyCaptureAndSingleBitConvexity",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KSearch.Kemeny",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KLocal.Pair",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KLocal.ZeroPositions",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KContinuum.MedianAscent",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KLocal.MedianVerified",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KSearch.Checked",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KLocal.RefinedRank",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KDelta.FiniteRange",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.Predictions.Exceptions",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.Predictions.SmallFour",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KDelta.SmallHead",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KContinuum.MedianSingle",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KProof.MedianReplay",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KSearch.FirstGap",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.Core.Head",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.Core.Preserve",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KContinuum.SmallRows",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KContinuum.GreedyPath",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KSearch.SharpMoves"
+  ],
+  "verifiedDeclarationsCount": 85,
+  "pages": 28,
+  "status": "AI-assisted working paper. Not peer reviewed.",
+  "standaloneProof": false
+}

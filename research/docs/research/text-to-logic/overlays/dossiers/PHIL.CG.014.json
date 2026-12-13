@@ -1,0 +1,513 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.014",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.014",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "2dcb979c321d9671592e8f5fc3e2314f0cf8c81b59f3a57eeb822f39c29d5b8b"
+    },
+    "text": "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere",
+    "status": "extant",
+    "editionRef": "PHIL.CG.014 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.014",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "77cde16408d79c2cd83019abd05981830ebb0e568cf37bf9105ac4b44120101c"
+    },
+    "text": "Aldus Manutius drew on the lost Paris codex for his 1508 edition of Book 10, including Ep. 10.96. The six Pierpont Morgan leaves (MS M.462, Pi, c. 500 CE, traditionally dated to the sixth century) preserve portions of Books II and III. Tertullian (Apologeticum 2.6-8) summarizes the Bithynian exchange, as does Eusebius (HE 3.33). Pliny provides a strictly independent pagan administrative stream dated c. 112 CE: Christians refused imperial cult sacrifice while singing dawn hymns to Christ as to a deity. At Stage 1, quasi deo admits both divine-identity liturgical worship and an outsider's Roman approximation of exalted-agent veneration, whereas absorbing cultic hymnody to Christ into a non-Creator agent frame requires introducing a delegated-worship qualification not stated in Pliny's letter.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.014 documentary assessment"
+   },
+   {
+    "id": "S0",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.PLINY.EP.10.96",
+     "startToken": "S0",
+     "endToken": "S0",
+     "sourceHash": "2bc6944206d8a2d52d81a5ffb806c7b30da7d150b2b7c89afd1a6fafa0407751"
+    },
+    "text": "Pliny the Younger, Epistulae 10.96 (Bithynian Christian Worship Report)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.PLINY.EP.10.96 registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.014",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "7477ffbe63b0dbd062d9d9337fc4e572eb9261bda2e23911c254e00a490bd8f3"
+    },
+    "text": "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere\nLinguistically Admissible\nIndependent Roman witness attests exclusive liturgical hymn worship addressed to Christ by c. 112 CE\nDirectly grounded in carmenque Christo quasi deo dicere paired with the same believers' capital refusal to sacrifice to Roman deities or the emperor's image (10.96.5-6).",
+    "status": "extant",
+    "editionRef": "PHIL.CG.014 verdict 1, R.HIS.PLINY.DIVINE_WORSHIP, SRC.HIS.PLINY.EP.10.96"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.014",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "682db1f00c7355cfc7a46c87e12645a607e19de2fda7dfae8296c7f8866a8604"
+    },
+    "text": "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere\nLinguistically Admissible\nOutsider Roman phrase 'quasi deo' may reflect pagan assimilation of messianic homage\nRespects the Latin qualifier quasi written by a Roman governor unfamiliar with Jewish monotheistic distinctions between royal homage and divine latreia.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.014 verdict 2, R.HIS.PLINY.EXALTED_AGENT, SRC.HIS.PLINY.EP.10.96"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.014",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "1839ed8c749f4a54930fed7fa9be8290f0412f7c9a399e7a8006bdd65f71d4be"
+    },
+    "text": "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere\nLinguistically Constrained\nCommissioned-agent reading qualifying Pliny's 'quasi deo' hymn witness as delegated homage\nPliny's letter directly reports responsive dawn hymns addressed Christo quasi deo beside refusal to sacrifice to Roman deities without stating a delegated-worship exception in the passage itself; absorbing this cultic report into a non-Creator agent frame adds an interpretive qualification beyond the local text.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.014 verdict 3, R.HIS.PLINY.AGENT_CULTIC_EXCEPTION, SRC.HIS.PLINY.EP.10.96"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere",
+      "senseId": "R.HIS.PLINY.DIVINE_WORSHIP"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in carmenque Christo quasi deo dicere paired with the same believers' capital refusal to sacrifice to Roman deities or the emperor's image (10.96.5-6).",
+    "citation": "PHIL.CG.014 verdict 1, R.HIS.PLINY.DIVINE_WORSHIP, SRC.HIS.PLINY.EP.10.96",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere",
+      "senseId": "R.HIS.PLINY.EXALTED_AGENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Respects the Latin qualifier quasi written by a Roman governor unfamiliar with Jewish monotheistic distinctions between royal homage and divine latreia.",
+    "citation": "PHIL.CG.014 verdict 2, R.HIS.PLINY.EXALTED_AGENT, SRC.HIS.PLINY.EP.10.96",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Pliny's letter directly reports responsive dawn hymns addressed Christo quasi deo beside refusal to sacrifice to Roman deities without stating a delegated-worship exception in the passage itself; absorbing this cultic report into a non-Creator agent frame adds an interpretive qualification beyond the local text.",
+    "citation": "PHIL.CG.014 verdict 3, R.HIS.PLINY.AGENT_CULTIC_EXCEPTION, SRC.HIS.PLINY.EP.10.96",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere",
+      "senseId": "R.HIS.PLINY.AGENT_CULTIC_EXCEPTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Pliny's letter directly reports responsive dawn hymns addressed Christo quasi deo beside refusal to sacrifice to Roman deities without stating a delegated-worship exception in the passage itself; absorbing this cultic report into a non-Creator agent frame adds an interpretive qualification beyond the local text.",
+    "citation": "PHIL.CG.014 verdict 3, R.HIS.PLINY.AGENT_CULTIC_EXCEPTION, SRC.HIS.PLINY.EP.10.96",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Aldus Manutius drew on the lost Paris codex for his 1508 edition of Book 10, including Ep. 10.96. The six Pierpont Morgan leaves (MS M.462, Pi, c. 500 CE, traditionally dated to the sixth century) preserve portions of Books II and III. Tertullian (Apologeticum 2.6-8) summarizes the Bithynian exchange, as does Eusebius (HE 3.33). Pliny provides a strictly independent pagan administrative stream dated c. 112 CE: Christians refused imperial cult sacrifice while singing dawn hymns to Christ as to a deity. At Stage 1, quasi deo admits both divine-identity liturgical worship and an outsider's Roman approximation of exalted-agent veneration, whereas absorbing cultic hymnody to Christ into a non-Creator agent frame requires introducing a delegated-worship qualification not stated in Pliny's letter."
+      ]
+     },
+     {
+      "site": "S0",
+      "status": "extant",
+      "contains": [
+       "Pliny the Younger, Epistulae 10.96 (Bithynian Christian Worship Report)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Independent Roman witness attests exclusive liturgical hymn worship addressed to Christ by c. 112 CE",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere\nLinguistically Admissible\nIndependent Roman witness attests exclusive liturgical hymn worship addressed to Christ by c. 112 CE\nDirectly grounded in carmenque Christo quasi deo dicere paired with the same believers' capital refusal to sacrifice to Roman deities or the emperor's image (10.96.5-6)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Independent Roman witness attests exclusive liturgical hymn worship addressed to Christ by c. 112 CE",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere\nLinguistically Admissible\nIndependent Roman witness attests exclusive liturgical hymn worship addressed to Christ by c. 112 CE\nDirectly grounded in carmenque Christo quasi deo dicere paired with the same believers' capital refusal to sacrifice to Roman deities or the emperor's image (10.96.5-6)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Outsider Roman phrase 'quasi deo' may reflect pagan assimilation of messianic homage",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere\nLinguistically Admissible\nOutsider Roman phrase 'quasi deo' may reflect pagan assimilation of messianic homage\nRespects the Latin qualifier quasi written by a Roman governor unfamiliar with Jewish monotheistic distinctions between royal homage and divine latreia."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Outsider Roman phrase 'quasi deo' may reflect pagan assimilation of messianic homage",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere\nLinguistically Admissible\nOutsider Roman phrase 'quasi deo' may reflect pagan assimilation of messianic homage\nRespects the Latin qualifier quasi written by a Roman governor unfamiliar with Jewish monotheistic distinctions between royal homage and divine latreia."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. Commissioned-agent reading qualifying Pliny's 'quasi deo' hymn witness as delegated homage",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere\nLinguistically Constrained\nCommissioned-agent reading qualifying Pliny's 'quasi deo' hymn witness as delegated homage\nPliny's letter directly reports responsive dawn hymns addressed Christo quasi deo beside refusal to sacrifice to Roman deities without stating a delegated-worship exception in the passage itself; absorbing this cultic report into a non-Creator agent frame adds an interpretive qualification beyond the local text."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. Commissioned-agent reading qualifying Pliny's 'quasi deo' hymn witness as delegated homage",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere\nLinguistically Constrained\nCommissioned-agent reading qualifying Pliny's 'quasi deo' hymn witness as delegated homage\nPliny's letter directly reports responsive dawn hymns addressed Christo quasi deo beside refusal to sacrifice to Roman deities without stating a delegated-worship exception in the passage itself; absorbing this cultic report into a non-Creator agent frame adds an interpretive qualification beyond the local text."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.014",
+    "hingeOrDomain": "Hinge 3, independent Roman administrative witness to early Christian worship",
+    "title": "Antiphonal hymns 'Christo quasi deo' in Pliny the Younger, Epistulae 10.96.7",
+    "sourceIds": [
+     "SRC.HIS.PLINY.EP.10.96"
+    ],
+    "language": "Latin",
+    "originalPhrase": "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere",
+    "transliteration": "carmenque Christo quasi deo dicere secum invicem seque sacramento non in scelus aliquod obstringere",
+    "morphologicalAndSyntacticAnalysis": "Writing as imperial legatus of Pontus-Bithynia to Emperor Trajan around 112 CE, Pliny summarizes testimony extracted from former Christians regarding their pre-dawn weekly assembly (stato die ante lucem convenire): they sing a hymn responsively (carmen ... dicere secum invicem) addressed in the dative to Christ (Christo) qualified by the Latin comparative phrase quasi deo ('as to a god'). The adverbial particle quasi marks Pliny's outsider perspective describing Christian liturgical address in Roman religious terms, immediately preceding their refusal to offer wine and incense before Trajan's statue and the Roman gods (10.96.5-6).",
+    "secondTempleAndManuscriptEvidence": "Aldus Manutius drew on the lost Paris codex for his 1508 edition of Book 10, including Ep. 10.96. The six Pierpont Morgan leaves (MS M.462, Pi, c. 500 CE, traditionally dated to the sixth century) preserve portions of Books II and III. Tertullian (Apologeticum 2.6-8) summarizes the Bithynian exchange, as does Eusebius (HE 3.33). Pliny provides a strictly independent pagan administrative stream dated c. 112 CE: Christians refused imperial cult sacrifice while singing dawn hymns to Christ as to a deity. At Stage 1, quasi deo admits both divine-identity liturgical worship and an outsider's Roman approximation of exalted-agent veneration, whereas absorbing cultic hymnody to Christ into a non-Creator agent frame requires introducing a delegated-worship qualification not stated in Pliny's letter.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.HIS.PLINY.DIVINE_WORSHIP",
+      "readingLabel": "Independent Roman witness attests exclusive liturgical hymn worship addressed to Christ by c. 112 CE",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in carmenque Christo quasi deo dicere paired with the same believers' capital refusal to sacrifice to Roman deities or the emperor's image (10.96.5-6)."
+     },
+     {
+      "readingId": "R.HIS.PLINY.EXALTED_AGENT",
+      "readingLabel": "Outsider Roman phrase 'quasi deo' may reflect pagan assimilation of messianic homage",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Respects the Latin qualifier quasi written by a Roman governor unfamiliar with Jewish monotheistic distinctions between royal homage and divine latreia."
+     },
+     {
+      "readingId": "R.HIS.PLINY.AGENT_CULTIC_EXCEPTION",
+      "readingLabel": "Commissioned-agent reading qualifying Pliny's 'quasi deo' hymn witness as delegated homage",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Pliny's letter directly reports responsive dawn hymns addressed Christo quasi deo beside refusal to sacrifice to Roman deities without stating a delegated-worship exception in the passage itself; absorbing this cultic report into a non-Creator agent frame adds an interpretive qualification beyond the local text."
+     }
+    ],
+    "frictionResolutionSummary": "Pliny Ep. 10.96 provides an independent non-Christian stream confirming antiphonal hymns to Christ by c. 112 CE. Both divine-worship and outsider-framing readings stay admissible at Stage 1 while the delegated-worship agent reading remains open as linguistically constrained.",
+    "formalWitnessTheorem": "DDF.Hinges.CreatorVsCommissionedAgentHinge.exact_discriminating_evidence",
+    "witnessModuleName": "DDF.Hinges.CreatorVsCommissionedAgentHinge",
+    "witnessTypeSignature": "∀ {ι : Type u_1} (I : DDF.Hinges.CreatorVsCommissionedAgentHinge.Inquiry ι) (K : DDF.Hinges.CreatorVsCommissionedAgentHinge.CodeLengths) (D : DDF.Hinges.CreatorVsCommissionedAgentHinge.Dossier ι), DDF.Hinges.CreatorVsCommissionedAgentHinge.SharedEvidence I → Iff (Real.instLT.lt (One.toOfNat1.ofNat 1) (DDF.Hinges.CreatorVsCommissionedAgentHinge.creatorOdds I K D)) (Real.instLT.lt (instHPow.hPow (instOfNatAtLeastTwo.ofNat 2) K.extraBits) (DDF.Hinges.CreatorVsCommissionedAgentHinge.prerogativeBF I D))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.HIS.PLINY.EP.10.96",
+     "kind": "Historical",
+     "title": "Pliny the Younger, Epistulae 10.96 (Bithynian Christian Worship Report)",
+     "sourceDigest": "24528d5ab6f2ffd1473e73a62eaf1d5bf1493d73989c1f86a118148544d13e3b",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.HIS.PLINY.DIVINE_WORSHIP",
+     "sourceId": "SRC.HIS.PLINY.EP.10.96",
+     "label": "Early cultic divine-identity worship of Christ",
+     "originalBasis": "Antiphonal dawn hymns addressed 'Christo quasi deo' in Bithynia by c. 112 CE place Christ inside exclusive liturgical devotion reserved for God in Jewish monotheism.",
+     "formalParameterTag": "hinge3.selfRevelation.early_cultic_worship",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HIS.PLINY.EXALTED_AGENT",
+     "sourceId": "SRC.HIS.PLINY.EP.10.96",
+     "label": "Outsider Roman framing of exalted-agent veneration",
+     "originalBasis": "Pliny's pagan qualifier 'quasi deo' ('as to a god') may assimilate messianic homage toward a commissioned royal mediator into familiar Roman hero-cult or emperor-cult categories.",
+     "formalParameterTag": "hinge3.commissionedAgent.veneration_reframe",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HIS.PLINY.AGENT_CULTIC_EXCEPTION",
+     "sourceId": "SRC.HIS.PLINY.EP.10.96",
+     "label": "Commissioned-agent cultic-exception clause absorbs Pliny's 'quasi deo' hymn witness (15-bit agent spec)",
+     "originalBasis": "Reads 'carmenque Christo quasi deo dicere' under an explicit ad hoc cultic-latreia exception clause added to the strict-agent specification.",
+     "formalParameterTag": "hinge3.commissionedAgent.cultic_exception_clause",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T01_APOSTOLIC_EARLY_CHURCH",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.PLINY.EP.10.96"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4996a01a6770e66fba19fd6a8ddecb850820b9205a70cdf4ce06c439ce36fffa"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Independent Roman witness attests exclusive liturgical hymn worship addressed to Christ by c. 112 CE",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4996a01a6770e66fba19fd6a8ddecb850820b9205a70cdf4ce06c439ce36fffa"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Outsider Roman phrase 'quasi deo' may reflect pagan assimilation of messianic homage",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4996a01a6770e66fba19fd6a8ddecb850820b9205a70cdf4ce06c439ce36fffa"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. Commissioned-agent reading qualifying Pliny's 'quasi deo' hymn witness as delegated homage",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4996a01a6770e66fba19fd6a8ddecb850820b9205a70cdf4ce06c439ce36fffa"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4996a01a6770e66fba19fd6a8ddecb850820b9205a70cdf4ce06c439ce36fffa"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4996a01a6770e66fba19fd6a8ddecb850820b9205a70cdf4ce06c439ce36fffa"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4996a01a6770e66fba19fd6a8ddecb850820b9205a70cdf4ce06c439ce36fffa"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4996a01a6770e66fba19fd6a8ddecb850820b9205a70cdf4ce06c439ce36fffa"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4996a01a6770e66fba19fd6a8ddecb850820b9205a70cdf4ce06c439ce36fffa"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4996a01a6770e66fba19fd6a8ddecb850820b9205a70cdf4ce06c439ce36fffa"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4996a01a6770e66fba19fd6a8ddecb850820b9205a70cdf4ce06c439ce36fffa"
+  }
+ ]
+}

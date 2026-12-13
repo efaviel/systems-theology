@@ -1,0 +1,928 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.005",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.005",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "6fb62244a18d92c5dd327824cf7d2e493888117f22591e8b4caff1f42c5d9c9b"
+    },
+    "text": "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.005 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.005",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "3fe1bd7330925149be084be369b4213a8661fc5ee9ad0843aef0b798b632a76a"
+    },
+    "text": "Psalm 110 is not preserved among surviving Qumran Psalms scrolls (11QPsᵃ / 11Q5 passes from Ps 109 directly to Ps 118), so Codex Leningradensis (MT) supplies the primary pointed Hebrew witness distinguishing לַאדֹנִי (v. 1) from אֲדֹנָי (v. 5). Crucially, pre-Christian LXX Ps 109:1 translates εἶπεν ὁ κύριος τῷ κυρίῳ μου ('the Lord said to my lord'): the possessive μου confirms the first-person suffixal sense אֲדֹנִי centuries before the Masoretes, while using the same Greek noun κύριος for both figures enabled early Christian reflection on shared lordship. Mark 12:35-37 cites LXX Ps 109:1 to ask how David's son is also his Lord; Mark 14:62 fuses Ps 110:1 with Dan 7:13; Heb 7:23-28 develops the sworn eternal priesthood of v. 4. Separately, 11Q13 (11QMelch) shows Second-Temple exaltation of Melchizedek as a heavenly judge without quoting Ps 110:4 in its extant columns.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.005 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "PSA 110:1",
+     "startToken": "191100010011",
+     "endToken": "191100010011",
+     "sourceHash": "27e3b729e3c85a64d51f959be97e048fea66aa0f552046c6794a5c1bc300e592"
+    },
+    "text": "לְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.WP.PS.110.1-4, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.11QMELCH",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "511c5a2dc1b4b43f430e1a1211f1deeb87d323f2e93aed51fe3a62feaa04e44b"
+    },
+    "text": "Melchizedek and the jubilee",
+    "status": "extant",
+    "editionRef": "SRC.HISX.11QMELCH registered title"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MRK 14:61",
+     "startToken": "41014061002",
+     "endToken": "41014061002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.MARK.14.61-64, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "HEB 7:23",
+     "startToken": "58007023001",
+     "endToken": "58007023001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.HEB.7.23-28, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.005",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "3018d023033dd411cd8b78cfc7629436b974c8e876fef1ee7e0c685219e39709"
+    },
+    "text": "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Ruled Out\nMT Psalm 110:1 vocalizes the second title as the exclusively divine title אֲדֹנָי\nCodex Leningradensis explicitly vocalizes v. 1 with chireq as לַאדֹנִי ('to my lord'), contrasting directly with divine אֲדֹנָי in v. 5; attributing אֲדֹנָי to MT v. 1 misstates the pointed Hebrew text.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.005 verdict 1, R.PHIL.ECE005.R1, SRC.OT.WP.PS.110.1-4"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.005",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "5745af5b735cd1db9821cbd8a0bf7e557cdde936e0b0dd480d83aefa10b715cd"
+    },
+    "text": "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Ruled Out\nThe Masoretic pointing la-adoni is a late anti-Christian alteration of an original divine adonai\nPre-Christian LXX Ps 109:1 already translates with the possessive τῷ κυρίῳ μου ('to my lord'), independently confirming suffixal אֲדֹנִי centuries before Masoretic vocalization and matching standard Hebrew court address.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.005 verdict 2, R.PHIL.ECE005.R2, SRC.OT.WP.PS.110.1-4"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.005",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "53ba4a26a6407267996bf955db076bb82859679578790cc9cb298e367a34c3c5"
+    },
+    "text": "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Admissible\nA royal court oracle honoring the Davidic monarch as my lord under YHWH's delegated rule\nDirectly fits MT vocalization לַאדֹנִי, prophetic oracle address (נְאֻם יְהוָה), Zion enthronement (v. 2), and YHWH acting as the one subduing the king's enemies.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.005 verdict 3, R.OTWP.PS110.DELEGATED_DAVIDIC_AGENT, SRC.OT.WP.PS.110.1-4"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.005",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "f7d39a0184d4b7c8094d3776a5a9255c84129403320b46b34445a3aab230cddb"
+    },
+    "text": "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Constrained\nMessianic co-enthronement sharing YHWH's heavenly throne and eternal Melchizedekian priesthood\nSupported by right-hand throne imagery, the irrevocable eternal priesthood oath (v. 4), and NT fusion with Dan 7:13, yet inferring uncreated divine ontology rather than supreme commissioned vicegerency requires additional Christological premises beyond Ps 110:1.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.005 verdict 4, R.OTWP.PS110.DIVINE_CO_ENTHRONEMENT, SRC.OT.WP.PS.110.1-4"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.005",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "e882f1e24ca17d64761ff04b556b93ab50e050a29d52db77fccb34394d6bc2b1"
+    },
+    "text": "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Admissible\nMark 14:62 fuses Psalm 110:1 and Daniel 7:13 to claim heavenly enthronement beside Power\nDirectly reflects the composite citation in Mark 14:62 and the high priest's charge of blasphemy, while leaving Hinge 3 open alongside exalted-agent construals.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.005 verdict 5, R.GA.MARK14.62.DIVINE_ENTHRONEMENT, SRC.NT.MARK.14.61-64"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.005",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "1facb0e3ead6e5a1b04030c2154bd916743d7c6de0cec3d30dacd32d7da28d13"
+    },
+    "text": "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Admissible\nMark 14:62 announces vindication of the commissioned Son of Man seated beside divine Power\nBoth Dan 7:13-14 (receiving dominion from the Ancient of Days) and Ps 110:1 (invited by YHWH to sit at his right hand) can grammatically sustain a vindicated commissioned envoy model.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.005 verdict 6, R.GA.MARK14.62.VINDICATED_AGENT, SRC.NT.MARK.14.61-64"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Codex Leningradensis explicitly vocalizes v. 1 with chireq as לַאדֹנִי ('to my lord'), contrasting directly with divine אֲדֹנָי in v. 5; attributing אֲדֹנָי to MT v. 1 misstates the pointed Hebrew text.",
+    "citation": "PHIL.ECE.005 verdict 1, R.PHIL.ECE005.R1, SRC.OT.WP.PS.110.1-4",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Pre-Christian LXX Ps 109:1 already translates with the possessive τῷ κυρίῳ μου ('to my lord'), independently confirming suffixal אֲדֹנִי centuries before Masoretic vocalization and matching standard Hebrew court address.",
+    "citation": "PHIL.ECE.005 verdict 2, R.PHIL.ECE005.R2, SRC.OT.WP.PS.110.1-4",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק",
+      "senseId": "R.OTWP.PS110.DELEGATED_DAVIDIC_AGENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly fits MT vocalization לַאדֹנִי, prophetic oracle address (נְאֻם יְהוָה), Zion enthronement (v. 2), and YHWH acting as the one subduing the king's enemies.",
+    "citation": "PHIL.ECE.005 verdict 3, R.OTWP.PS110.DELEGATED_DAVIDIC_AGENT, SRC.OT.WP.PS.110.1-4",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Supported by right-hand throne imagery, the irrevocable eternal priesthood oath (v. 4), and NT fusion with Dan 7:13, yet inferring uncreated divine ontology rather than supreme commissioned vicegerency requires additional Christological premises beyond Ps 110:1.",
+    "citation": "PHIL.ECE.005 verdict 4, R.OTWP.PS110.DIVINE_CO_ENTHRONEMENT, SRC.OT.WP.PS.110.1-4",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק",
+      "senseId": "R.OTWP.PS110.DIVINE_CO_ENTHRONEMENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Supported by right-hand throne imagery, the irrevocable eternal priesthood oath (v. 4), and NT fusion with Dan 7:13, yet inferring uncreated divine ontology rather than supreme commissioned vicegerency requires additional Christological premises beyond Ps 110:1.",
+    "citation": "PHIL.ECE.005 verdict 4, R.OTWP.PS110.DIVINE_CO_ENTHRONEMENT, SRC.OT.WP.PS.110.1-4",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק",
+      "senseId": "R.GA.MARK14.62.DIVINE_ENTHRONEMENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly reflects the composite citation in Mark 14:62 and the high priest's charge of blasphemy, while leaving Hinge 3 open alongside exalted-agent construals.",
+    "citation": "PHIL.ECE.005 verdict 5, R.GA.MARK14.62.DIVINE_ENTHRONEMENT, SRC.NT.MARK.14.61-64",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק",
+      "senseId": "R.GA.MARK14.62.VINDICATED_AGENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Both Dan 7:13-14 (receiving dominion from the Ancient of Days) and Ps 110:1 (invited by YHWH to sit at his right hand) can grammatically sustain a vindicated commissioned envoy model.",
+    "citation": "PHIL.ECE.005 verdict 6, R.GA.MARK14.62.VINDICATED_AGENT, SRC.NT.MARK.14.61-64",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Psalm 110 is not preserved among surviving Qumran Psalms scrolls (11QPsᵃ / 11Q5 passes from Ps 109 directly to Ps 118), so Codex Leningradensis (MT) supplies the primary pointed Hebrew witness distinguishing לַאדֹנִי (v. 1) from אֲדֹנָי (v. 5). Crucially, pre-Christian LXX Ps 109:1 translates εἶπεν ὁ κύριος τῷ κυρίῳ μου ('the Lord said to my lord'): the possessive μου confirms the first-person suffixal sense אֲדֹנִי centuries before the Masoretes, while using the same Greek noun κύριος for both figures enabled early Christian reflection on shared lordship. Mark 12:35-37 cites LXX Ps 109:1 to ask how David's son is also his Lord; Mark 14:62 fuses Ps 110:1 with Dan 7:13; Heb 7:23-28 develops the sworn eternal priesthood of v. 4. Separately, 11Q13 (11QMelch) shows Second-Temple exaltation of Melchizedek as a heavenly judge without quoting Ps 110:4 in its extant columns."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "לְ"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Melchizedek and the jubilee"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. MT Psalm 110:1 vocalizes the second title as the exclusively divine title אֲדֹנָי",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Ruled Out\nMT Psalm 110:1 vocalizes the second title as the exclusively divine title אֲדֹנָי\nCodex Leningradensis explicitly vocalizes v. 1 with chireq as לַאדֹנִי ('to my lord'), contrasting directly with divine אֲדֹנָי in v. 5; attributing אֲדֹנָי to MT v. 1 misstates the pointed Hebrew text."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of MT Psalm 110:1 vocalizes the second title as the exclusively divine title אֲדֹנָי",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Ruled Out\nMT Psalm 110:1 vocalizes the second title as the exclusively divine title אֲדֹנָי\nCodex Leningradensis explicitly vocalizes v. 1 with chireq as לַאדֹנִי ('to my lord'), contrasting directly with divine אֲדֹנָי in v. 5; attributing אֲדֹנָי to MT v. 1 misstates the pointed Hebrew text."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. The Masoretic pointing la-adoni is a late anti-Christian alteration of an original divine adonai",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Ruled Out\nThe Masoretic pointing la-adoni is a late anti-Christian alteration of an original divine adonai\nPre-Christian LXX Ps 109:1 already translates with the possessive τῷ κυρίῳ μου ('to my lord'), independently confirming suffixal אֲדֹנִי centuries before Masoretic vocalization and matching standard Hebrew court address."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of The Masoretic pointing la-adoni is a late anti-Christian alteration of an original divine adonai",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Ruled Out\nThe Masoretic pointing la-adoni is a late anti-Christian alteration of an original divine adonai\nPre-Christian LXX Ps 109:1 already translates with the possessive τῷ κυρίῳ μου ('to my lord'), independently confirming suffixal אֲדֹנִי centuries before Masoretic vocalization and matching standard Hebrew court address."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. A royal court oracle honoring the Davidic monarch as my lord under YHWH's delegated rule",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Admissible\nA royal court oracle honoring the Davidic monarch as my lord under YHWH's delegated rule\nDirectly fits MT vocalization לַאדֹנִי, prophetic oracle address (נְאֻם יְהוָה), Zion enthronement (v. 2), and YHWH acting as the one subduing the king's enemies."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. A royal court oracle honoring the Davidic monarch as my lord under YHWH's delegated rule",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Admissible\nA royal court oracle honoring the Davidic monarch as my lord under YHWH's delegated rule\nDirectly fits MT vocalization לַאדֹנִי, prophetic oracle address (נְאֻם יְהוָה), Zion enthronement (v. 2), and YHWH acting as the one subduing the king's enemies."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. Messianic co-enthronement sharing YHWH's heavenly throne and eternal Melchizedekian priesthood",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Constrained\nMessianic co-enthronement sharing YHWH's heavenly throne and eternal Melchizedekian priesthood\nSupported by right-hand throne imagery, the irrevocable eternal priesthood oath (v. 4), and NT fusion with Dan 7:13, yet inferring uncreated divine ontology rather than supreme commissioned vicegerency requires additional Christological premises beyond Ps 110:1."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. Messianic co-enthronement sharing YHWH's heavenly throne and eternal Melchizedekian priesthood",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Constrained\nMessianic co-enthronement sharing YHWH's heavenly throne and eternal Melchizedekian priesthood\nSupported by right-hand throne imagery, the irrevocable eternal priesthood oath (v. 4), and NT fusion with Dan 7:13, yet inferring uncreated divine ontology rather than supreme commissioned vicegerency requires additional Christological premises beyond Ps 110:1."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Mark 14:62 fuses Psalm 110:1 and Daniel 7:13 to claim heavenly enthronement beside Power",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Admissible\nMark 14:62 fuses Psalm 110:1 and Daniel 7:13 to claim heavenly enthronement beside Power\nDirectly reflects the composite citation in Mark 14:62 and the high priest's charge of blasphemy, while leaving Hinge 3 open alongside exalted-agent construals."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Mark 14:62 fuses Psalm 110:1 and Daniel 7:13 to claim heavenly enthronement beside Power",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Admissible\nMark 14:62 fuses Psalm 110:1 and Daniel 7:13 to claim heavenly enthronement beside Power\nDirectly reflects the composite citation in Mark 14:62 and the high priest's charge of blasphemy, while leaving Hinge 3 open alongside exalted-agent construals."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. Mark 14:62 announces vindication of the commissioned Son of Man seated beside divine Power",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Admissible\nMark 14:62 announces vindication of the commissioned Son of Man seated beside divine Power\nBoth Dan 7:13-14 (receiving dominion from the Ancient of Days) and Ps 110:1 (invited by YHWH to sit at his right hand) can grammatically sustain a vindicated commissioned envoy model."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. Mark 14:62 announces vindication of the commissioned Son of Man seated beside divine Power",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק\nLinguistically Admissible\nMark 14:62 announces vindication of the commissioned Son of Man seated beside divine Power\nBoth Dan 7:13-14 (receiving dominion from the Ancient of Days) and Ps 110:1 (invited by YHWH to sit at his right hand) can grammatically sustain a vindicated commissioned envoy model."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.005",
+    "hingeOrDomain": "Hinge 3, Davidic enthronement, Masoretic vocalization, and Melchizedekian oath",
+    "title": "Oracle pointing (la-adoni vs. adonai), right-hand enthronement, and the eternal priesthood in Psalm 110:1-4",
+    "sourceIds": [
+     "SRC.OT.WP.PS.110.1-4",
+     "SRC.HISX.11QMELCH",
+     "SRC.NT.MARK.14.61-64",
+     "SRC.NT.CR.HEB.7.23-28"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי ... נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק",
+    "transliteration": "nəʾum YHWH laʾdōnî šēb lîmînî ... nišbaʿ YHWH wəlōʾ yinnāḥēm ʾattâ-kōhēn ləʿôlām ʿal-dibrātî malkî-ṣedeq",
+    "morphologicalAndSyntacticAnalysis": "Verse 1 opens with the prophetic oracle formula נְאֻם יְהוָה directed לַאדֹנִי (preposition lə- plus singular אָדוֹן with 1cs suffix -î pointed with chireq, 'to my lord'). Across the Masoretic Text, אֲדֹנִי (with chireq, 195 occurrences) uniformly addresses a human king, superior, or angelic messenger (e.g., 1 Sam 24:9; 2 Sam 14:9), whereas אֲדֹנָי (with qamets and yod) is reserved for the divine title 'Lord' and appears four verses later in Ps 110:5 (אֲדֹנָי עַל־יְמִינְךָ). Although unpointed consonants לאדני are identical, Hebrew court-oracle syntax naturally uses אֲדֹנִי when a prophet addresses the Davidic king. The Qal imperative שֵׁב לִימִינִי grants the seat of highest shared honor beside YHWH's throne while YHWH acts to subdue enemies. Verse 4 adds an irrevocable divine oath (נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם) conferring an enduring royal priesthood (אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק, with archaic chireq compaginis on construct דִּבְרָתִי).",
+    "secondTempleAndManuscriptEvidence": "Psalm 110 is not preserved among surviving Qumran Psalms scrolls (11QPsᵃ / 11Q5 passes from Ps 109 directly to Ps 118), so Codex Leningradensis (MT) supplies the primary pointed Hebrew witness distinguishing לַאדֹנִי (v. 1) from אֲדֹנָי (v. 5). Crucially, pre-Christian LXX Ps 109:1 translates εἶπεν ὁ κύριος τῷ κυρίῳ μου ('the Lord said to my lord'): the possessive μου confirms the first-person suffixal sense אֲדֹנִי centuries before the Masoretes, while using the same Greek noun κύριος for both figures enabled early Christian reflection on shared lordship. Mark 12:35-37 cites LXX Ps 109:1 to ask how David's son is also his Lord; Mark 14:62 fuses Ps 110:1 with Dan 7:13; Heb 7:23-28 develops the sworn eternal priesthood of v. 4. Separately, 11Q13 (11QMelch) shows Second-Temple exaltation of Melchizedek as a heavenly judge without quoting Ps 110:4 in its extant columns.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.ECE005.R1",
+      "readingLabel": "MT Psalm 110:1 vocalizes the second title as the exclusively divine title אֲדֹנָי",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Codex Leningradensis explicitly vocalizes v. 1 with chireq as לַאדֹנִי ('to my lord'), contrasting directly with divine אֲדֹנָי in v. 5; attributing אֲדֹנָי to MT v. 1 misstates the pointed Hebrew text."
+     },
+     {
+      "readingId": "R.PHIL.ECE005.R2",
+      "readingLabel": "The Masoretic pointing la-adoni is a late anti-Christian alteration of an original divine adonai",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Pre-Christian LXX Ps 109:1 already translates with the possessive τῷ κυρίῳ μου ('to my lord'), independently confirming suffixal אֲדֹנִי centuries before Masoretic vocalization and matching standard Hebrew court address."
+     },
+     {
+      "readingId": "R.OTWP.PS110.DELEGATED_DAVIDIC_AGENT",
+      "readingLabel": "A royal court oracle honoring the Davidic monarch as my lord under YHWH's delegated rule",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly fits MT vocalization לַאדֹנִי, prophetic oracle address (נְאֻם יְהוָה), Zion enthronement (v. 2), and YHWH acting as the one subduing the king's enemies."
+     },
+     {
+      "readingId": "R.OTWP.PS110.DIVINE_CO_ENTHRONEMENT",
+      "readingLabel": "Messianic co-enthronement sharing YHWH's heavenly throne and eternal Melchizedekian priesthood",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Supported by right-hand throne imagery, the irrevocable eternal priesthood oath (v. 4), and NT fusion with Dan 7:13, yet inferring uncreated divine ontology rather than supreme commissioned vicegerency requires additional Christological premises beyond Ps 110:1."
+     },
+     {
+      "readingId": "R.GA.MARK14.62.DIVINE_ENTHRONEMENT",
+      "readingLabel": "Mark 14:62 fuses Psalm 110:1 and Daniel 7:13 to claim heavenly enthronement beside Power",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly reflects the composite citation in Mark 14:62 and the high priest's charge of blasphemy, while leaving Hinge 3 open alongside exalted-agent construals."
+     },
+     {
+      "readingId": "R.GA.MARK14.62.VINDICATED_AGENT",
+      "readingLabel": "Mark 14:62 announces vindication of the commissioned Son of Man seated beside divine Power",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Both Dan 7:13-14 (receiving dominion from the Ancient of Days) and Ps 110:1 (invited by YHWH to sit at his right hand) can grammatically sustain a vindicated commissioned envoy model."
+     }
+    ],
+    "frictionResolutionSummary": "Both MT vocalization לַאדֹנִי and pre-Christian LXX τῷ κυρίῳ μου confirm that Psalm 110:1 distinguishes YHWH from the enthroned lord without settling Hinge 3 by pointing alone. Under the formal Hinge 3 Bayesian model, shared evidence cancels out and strict preference for uncreated Creator identity holds if and only if the product of independent divine-prerogative factors exceeds the extra coding-bit penalty.",
+    "formalWitnessTheorem": "DDF.Hinges.CreatorVsCommissionedAgentHinge.exact_discriminating_evidence",
+    "witnessModuleName": "DDF.Hinges.CreatorVsCommissionedAgentHinge",
+    "witnessTypeSignature": "∀ {ι : Type u_1} (I : DDF.Hinges.CreatorVsCommissionedAgentHinge.Inquiry ι) (K : DDF.Hinges.CreatorVsCommissionedAgentHinge.CodeLengths) (D : DDF.Hinges.CreatorVsCommissionedAgentHinge.Dossier ι), DDF.Hinges.CreatorVsCommissionedAgentHinge.SharedEvidence I → Iff (Real.instLT.lt (One.toOfNat1.ofNat 1) (DDF.Hinges.CreatorVsCommissionedAgentHinge.creatorOdds I K D)) (Real.instLT.lt (instHPow.hPow (instOfNatAtLeastTwo.ofNat 2) K.extraBits) (DDF.Hinges.CreatorVsCommissionedAgentHinge.prerogativeBF I D))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.WP.PS.110.1-4",
+     "kind": "Scripture",
+     "title": "Psalm 110:1-4 (Oracle of enthronement and eternal priesthood)",
+     "sourceDigest": "60c8d88c928cdfc2adf8bfde7337325964437e5a16adb60cbdde950c6be6c3ee",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Psalm 110:1, 4. MT distinguishes YHWH from laʾdōnî (my lord) in Psalm 110:1, while Psalm 110:5 uses ʾădōnāy at the addressee's right hand. Psalm 110:3 contains famously difficult poetic syntax regarding birth and dew.",
+       "stability": "The enthronement invitation and sworn Melchizedekian priesthood are explicit; whether the addressee is divine or a delegated Davidic king is deeply contested."
+      },
+      {
+       "editionOrManuscript": "LXX, Psalm 109:1, 4",
+       "variantNote": "Renders both YHWH and ʾădōnî with kyrios (Eipen ho kyrios tōi kyriōi mou, The Lord said to my lord), a wording later cited in New Testament arguments about the Messiah (Mark 12:36; Acts 2:34).",
+       "stability": "Early Greek witness elevating the lexical symmetry between speaker and addressee."
+      }
+     ],
+     "blocks": "hbo/19-Psa.tlr|PSA 110:1-4",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HISX.11QMELCH",
+     "kind": "Historical",
+     "title": "Melchizedek and the jubilee",
+     "sourceDigest": "e6395934ab37298f63351018a745bb61766d42daaa8c6345e2e06ea7bbd079c2",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.NT.MARK.14.61-64",
+     "kind": "Scripture",
+     "title": "Mark 14:61-64 (The Son of Man before the council)",
+     "sourceDigest": "4d1511b5c6c6e229cd082871b4b55c2b8b27266ffd970bfa2153b29c1a6fe66b",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Mark 14:62 links the right hand of Power with the clouds of heaven in the reply to the high priest.",
+       "stability": "Both scriptural images occur in sequence."
+      },
+      {
+       "editionOrManuscript": "Sinaiticus (א)",
+       "variantNote": "The reply begins with a direct affirmation and proceeds to both the seating and coming participles.",
+       "stability": "The paired images are attested in the trial speech."
+      }
+     ],
+     "blocks": "grc/02-mark.tlr|MRK 14:61-64",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.CR.HEB.7.23-28",
+     "kind": "Scripture",
+     "title": "Hebrews 7:23-28: Unchanging Priesthood Able to Save Completely",
+     "sourceDigest": "8cc711660ffcb6dfd643be4485fad31ff118e912571dacfbd473cca7b9368f9c",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02)",
+       "variantNote": "Uniformly preserved across P46, 01, 02, 03, 06, and 04 (04 extends through Heb 7:26); minor variation in v. 27 on προσενέγκας vs ἀνενέγκας (01, 02, 03, NA28).",
+       "stability": "Very high stability"
+      }
+     ],
+     "blocks": "grc/19-hebrews.tlr|HEB 7:23-28",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.ECE005.R1",
+     "sourceId": "SRC.OT.WP.PS.110.1-4",
+     "label": "MT Psalm 110:1 vocalizes the second title as the exclusively divine title אֲדֹנָי",
+     "originalBasis": "Codex Leningradensis explicitly vocalizes v. 1 with chireq as לַאדֹנִי ('to my lord'), contrasting directly with divine אֲדֹנָי in v. 5; attributing אֲדֹנָי to MT v. 1 misstates the pointed Hebrew text.",
+     "formalParameterTag": "philology.ruled_out.ece005.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE005.R2",
+     "sourceId": "SRC.OT.WP.PS.110.1-4",
+     "label": "The Masoretic pointing la-adoni is a late anti-Christian alteration of an original divine adonai",
+     "originalBasis": "Pre-Christian LXX Ps 109:1 already translates with the possessive τῷ κυρίῳ μου ('to my lord'), independently confirming suffixal אֲדֹנִי centuries before Masoretic vocalization and matching standard Hebrew court address.",
+     "formalParameterTag": "philology.ruled_out.ece005.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTWP.PS110.DELEGATED_DAVIDIC_AGENT",
+     "sourceId": "SRC.OT.WP.PS.110.1-4",
+     "label": "Delegated Davidic agent: a court oracle honoring a human Israelite king as my lord (אֲדֹנִי) under YHWH's delegated authority",
+     "originalBasis": "MT vocalization לַאדֹנִי (distinct from divine אֲדֹנָי in Psalm 110:5) addressing a human monarch enthroned in Zion as YHWH's vicegerent",
+     "formalParameterTag": "christology.ps110.delegated_human_davidic_vicegerent",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTWP.PS110.DIVINE_CO_ENTHRONEMENT",
+     "sourceId": "SRC.OT.WP.PS.110.1-4",
+     "label": "Divine co-enthronement: the messianic Lord shares YHWH's heavenly throne and holds an eternal Melchizedekian priesthood",
+     "originalBasis": "שֵׁב לִימִינִי paired with LXX κύριος τῷ κυρίῳ μου and sworn eternal priesthood (כֹהֵן לְעוֹלָם), cited in the New Testament to describe the Messiah sharing God's rule",
+     "formalParameterTag": "christology.ps110.divine_co_enthronement_and_eternal_priesthood",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MARK14.62.DIVINE_ENTHRONEMENT",
+     "sourceId": "SRC.NT.MARK.14.61-64",
+     "label": "The Son of Man participates in divine rule",
+     "originalBasis": "Mark 14:62 joins the right hand of Psalm 110:1 with the clouds of Daniel 7:13. The heavenly imagery and the blasphemy verdict lend the reply the force of a claim to divine prerogative.",
+     "formalParameterTag": "christology.identity.creator_self_revelation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MARK14.62.VINDICATED_AGENT",
+     "sourceId": "SRC.NT.MARK.14.61-64",
+     "label": "God enthrones and vindicates his human representative",
+     "originalBasis": "The one seated at the right hand is distinguished from the Power. Daniel 7:13-14 depicts a figure receiving dominion, a pattern that can explain both the promise of vindication and the court's outrage.",
+     "formalParameterTag": "christology.identity.commissioned_agent",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of MT Psalm 110:1 vocalizes the second title as the exclusively divine title אֲדֹנָי",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of The Masoretic pointing la-adoni is a late anti-Christian alteration of an original divine adonai",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. A royal court oracle honoring the Davidic monarch as my lord under YHWH's delegated rule",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. Messianic co-enthronement sharing YHWH's heavenly throne and eternal Melchizedekian priesthood",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Mark 14:62 fuses Psalm 110:1 and Daniel 7:13 to claim heavenly enthronement beside Power",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. Mark 14:62 announces vindication of the commissioned Son of Man seated beside divine Power",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "ffa3e9247c2513754ac19c98c2ef8d5c552ebf15b82771843e6cdfd036ba9c93"
+  }
+ ]
+}

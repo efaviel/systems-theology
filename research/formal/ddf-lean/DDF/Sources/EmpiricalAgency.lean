@@ -1,0 +1,106 @@
+import DDF.Sources.Schema
+
+namespace DDF.Sources
+
+/-- Chapter 5 primary loci. Interpretive bridges are registered separately. -/
+def empiricalAgency : List SourceRecord :=
+  [
+    { id := "SRC.EMP.AG.BANKS09"
+      title := "Banks and Isham (2009), We infer rather than perceive the moment we decided to act, Psychological Science"
+      payload := .empirical
+        { citation := "Banks and Isham (2009), We infer rather than perceive the moment we decided to act, Psychological Science"
+          identifier := "DOI:10.1111/j.1467-9280.2008.02254.x"
+          studyDesign := "Manipulated feedback delay in voluntary action"
+          sampleOrScope := "Retrospective reports of decision time shift with sensory feedback."
+          quantitativeBounds := [] } },
+    { id := "SRC.EMP.AG.BOGLER23"
+      title := "Bogler, Grujičić and Haynes (2023), Clarifying the nature of stochastic fluctuations and accumulation processes in spontaneous movements, Frontiers in Psychology"
+      payload := .empirical
+        { citation := "Bogler, Grujičić and Haynes (2023), Clarifying the nature of stochastic fluctuations and accumulation processes in spontaneous movements, Frontiers in Psychology"
+          identifier := "DOI:10.3389/fpsyg.2023.1271180"
+          studyDesign := "Conceptual and methodological analysis"
+          sampleOrScope := "The authors compare accumulator models and quantify the deterministic input. Similar observations can arise with deterministic accumulation. The evidence for stochastic fluctuations is indirect."
+          quantitativeBounds := [] } },
+    { id := "SRC.EMP.AG.PECH25"
+      title := "Pech et al. (2025), A multi-measurement study of the relation between deliberation and volition, Neuroscience of Consciousness"
+      payload := .empirical
+        { citation := "Pech et al. (2025), A multi-measurement study of the relation between deliberation and volition, Neuroscience of Consciousness"
+          identifier := "DOI:10.1093/nc/niaf023"
+          studyDesign := "Behavioral comparison of measures of volition"
+          sampleOrScope := "Deliberation, self-report and effort. Deep locus for archive SRC.ARC.SCI.E0B1F431."
+          quantitativeBounds := [] } },
+    { id := "SRC.EMP.AG.MOHEBI19"
+      title := "Mohebi et al. (2019), Dissociable dopamine dynamics for learning and motivation, Nature 570, 65-70"
+      payload := .empirical
+        { citation := "Mohebi et al. (2019), Dissociable dopamine dynamics for learning and motivation, Nature 570, 65-70"
+          identifier := "DOI:10.1038/s41586-019-1235-y"
+          studyDesign := "Recording cell firing and dopamine release during reward learning"
+          sampleOrScope := "Rat task. Accumbens release and midbrain firing can differ."
+          quantitativeBounds := [] } },
+    { id := "SRC.EMP.AG.DEWIT18"
+      title := "de Wit et al. (2018), Shifting the balance between goals and habits, Journal of Experimental Psychology General"
+      payload := .empirical
+        { citation := "de Wit et al. (2018), Shifting the balance between goals and habits, Journal of Experimental Psychology General"
+          identifier := "DOI:10.1037/xge0000402"
+          studyDesign := "Five attempts to induce human habits by extended training"
+          sampleOrScope := "Training duration alone did not reliably yield the expected devaluation insensitivity."
+          quantitativeBounds := [] } },
+    { id := "SRC.EMP.AG.HARDWICK19"
+      title := "Hardwick et al. (2019), Time-dependent competition between goal-directed and habitual response preparation, Nature Human Behaviour 3, 1252-1262"
+      payload := .empirical
+        { citation := "Hardwick et al. (2019), Time-dependent competition between goal-directed and habitual response preparation, Nature Human Behaviour 3, 1252-1262"
+          identifier := "DOI:10.1038/s41562-019-0725-0"
+          studyDesign := "Timed responding after practice and remapping"
+          sampleOrScope := "Available preparation time affects expression of an old response."
+          quantitativeBounds := [] } },
+    { id := "SRC.EMP.AG.RIMSKY24"
+      title := "Rimsky et al. (2024), Steering Llama 2 via Contrastive Activation Addition, ACL"
+      payload := .empirical
+        { citation := "Rimsky et al. (2024), Steering Llama 2 via Contrastive Activation Addition, ACL"
+          identifier := "DOI:10.18653/v1/2024.acl-long.828"
+          studyDesign := "Interventions on residual stream activations"
+          sampleOrScope := "Behavioral steering in evaluated models. No measurement of personal agency."
+          quantitativeBounds := [] } },
+    { id := "SRC.EMP.AG.DPO23"
+      title := "Rafailov et al. (2023), Direct Preference Optimization, NeurIPS 36"
+      payload := .empirical
+        { citation := "Rafailov et al. (2023), Direct Preference Optimization, NeurIPS 36"
+          identifier := "DOI:10.52202/075280-2338"
+          studyDesign := "Preference optimization derived from a regularized objective"
+          sampleOrScope := "Preference pairs constrain a policy through a reference distribution."
+          quantitativeBounds := [] } },
+    { id := "SRC.EMP.AG.KIM21"
+      title := "Kim et al. (2021), Reward Identification in Inverse Reinforcement Learning, ICML"
+      payload := .empirical
+        { citation := "Kim et al. (2021), Reward Identification in Inverse Reinforcement Learning, ICML"
+          identifier := "PMLR:v139/kim21c"
+          studyDesign := "Identification analysis for inverse reinforcement learning"
+          sampleOrScope := "Recovering reward depends on the environments and assumptions supplied."
+          quantitativeBounds := [] } },
+    { id := "SRC.EMP.AG.GAO23"
+      title := "Gao, Schulman and Hilton (2023), Scaling Laws for Reward Model Overoptimization, ICML, preprint 2022"
+      payload := .empirical
+        { citation := "Gao, Schulman and Hilton (2023), Scaling Laws for Reward Model Overoptimization, ICML, preprint 2022"
+          identifier := "PMLR:v202/gao23h"
+          studyDesign := "Proxy reward optimization against a gold reward model"
+          sampleOrScope := "Greater optimization can separate proxy scores from the simulation target."
+          quantitativeBounds := [] } },
+    { id := "SRC.EMP.AG.LANGOSCO22"
+      title := "Langosco et al. (2022), Goal Misgeneralization in Deep Reinforcement Learning, ICML"
+      payload := .empirical
+        { citation := "Langosco et al. (2022), Goal Misgeneralization in Deep Reinforcement Learning, ICML"
+          identifier := "PMLR:v162/langosco22a"
+          studyDesign := "Distribution shifts in reinforcement learning environments"
+          sampleOrScope := "Tests separate retained competence from pursuit of the training objective."
+          quantitativeBounds := [] } },
+    { id := "SRC.EMP.AG.SHAH22"
+      title := "Shah et al. (2022), Goal Misgeneralization: Why Correct Specifications Are Not Enough For Correct Goals"
+      payload := .empirical
+        { citation := "Shah et al. (2022), Goal Misgeneralization: Why Correct Specifications Are Not Enough For Correct Goals"
+          identifier := "arXiv:2210.01790"
+          studyDesign := "Research preprint with case studies"
+          sampleOrScope := "Correct rewards during training can coexist with a divergent learned goal. No proceedings status assumed."
+          quantitativeBounds := [] } }
+  ]
+
+end DDF.Sources

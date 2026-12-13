@@ -1,0 +1,932 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.034",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.034",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "f1e9b0fac392672dae68f56518c8d00cf9c10ef6ff9072f80afffdb4edd81af8"
+    },
+    "text": "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.034 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.034",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "65b4d5a87c54ab615ee1999a08b830cb1cf5a9d868b24fe81f8dc4c837e71c05"
+    },
+    "text": "Hebrews quotes Greek Proverbs 3:11-12. At 12:7 P46^c supplies the material missed by P46* across 12:6b-7a. Proverbs 22:6 has עַל־פִּי דַרְכּוֹ, allowing discussion of what the youth's way denotes. Its genre differs from a covenant oath.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.034 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "HEB 12:1",
+     "startToken": "58012001001",
+     "endToken": "58012001001",
+     "sourceHash": "98c91fdadeafaa0a4fcd1fe0eb92b33e0139b142a7d2f059adc48c5d4ca0b493"
+    },
+    "text": "τοιγαροῦν",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.HEB.12.1-11, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JAS 1:2",
+     "startToken": "59001002004",
+     "endToken": "59001002004",
+     "sourceHash": "a95ab737aafc848e3379dc3645443e99f2f0c45ff6784356ac5f3898f0340877"
+    },
+    "text": "ἀδελφός",
+    "status": "extant",
+    "editionRef": "SRC.NT.JAS.1.2-5, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "PRO 22:6",
+     "startToken": "200220060011",
+     "endToken": "200220060011",
+     "sourceHash": "3fad2f414ee37323ef24947bbc2aa4007541b3679156bcd715aaa84aaab4b4de"
+    },
+    "text": "חָנַךְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.WP.PROV.22.6, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "PRO 1:1",
+     "startToken": "200010010011",
+     "endToken": "200010010011",
+     "sourceHash": "b3525f22dfcd347a9c3d4fe50a03c9fa2641ee04ac41048b84dff45dd13b0dc0"
+    },
+    "text": "מָשָׁל",
+    "status": "extant",
+    "editionRef": "SRC.SE3.PROV.1.1-6, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.034",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "10dda3d732cc527ae26eeef3a43eb54758c41039f5481e524e5c10cb9559cb84"
+    },
+    "text": "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Admissible\nThe stated end of discipline is formative\nThe participle γεγυμνασμένοις identifies those trained by it and v. 11 calls the ensuing fruit peaceful.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.034 verdict 1, R.CR.HEB12.FORMATIVE_PEDAGOGY_NON_SADISTIC, SRC.NT.CR.HEB.12.1-11"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.034",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "b513a3329ee09c81946c242e953b732ff1673169c461566b6890e9726a368f98"
+    },
+    "text": "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Admissible\nTesting of faith produces endurance\nJames 1:3 explicitly joins δοκίμιον with the verb κατεργάζεται and object ὑπομονήν.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.034 verdict 2, R.ER.JAS1.FORMATIVE_ENDURANCE, SRC.NT.JAS.1.2-5"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.034",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "014d85b66e1038110546fdb8b2efca0bd838cfe312389ef240b4b36f1f3c4098"
+    },
+    "text": "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Admissible\nTraining shapes a course into old age\nThe saying moves from an imperative addressed to the educator to a generalized future about the learner.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.034 verdict 3, R.OTWP.PROV22.WISDOM_MAXIM_FORMATION, SRC.OT.WP.PROV.22.6"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.034",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "131e8cca1ae93b8e54cbf49cb22a38db49f2cd4039e7468cb5f635edbc01a3bc"
+    },
+    "text": "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Constrained\nThe youth's way is an ironic warning about indulgence\nעַל־פִּי דַרְכּוֹ allows attention to the youth's bent. Irony depends on a larger literary judgment.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.034 verdict 4, R.OTWP.PROV22.IRONIC_INDULGENCE_WARNING, SRC.OT.WP.PROV.22.6"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.034",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "25de4335b365d236279c20be995bf17cee31df78a9c652ecf9b2b06ae60a723a"
+    },
+    "text": "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Ruled Out\nFilial discipline makes suffering for its own sake the Father's aim\nHebrews specifies benefit, sharing holiness, and peaceful fruit as ends in vv. 10-11.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.034 verdict 5, R.PHIL.ECE034.R1, SRC.NT.CR.HEB.12.1-11"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.034",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "f735d7db54af0729ea9ca0814830448faf64548331e1e9fd19ab5a658114f59a"
+    },
+    "text": "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Ruled Out\nThe proverb guarantees the later conduct of every individual pupil\nThe imperative and conventional maxim describe training and its characteristic course. There is no oath, universal quantifier, or promise to each teacher.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.034 verdict 6, R.PHIL.ECE034.R2, SRC.OT.WP.PROV.22.6"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר",
+      "senseId": "R.CR.HEB12.FORMATIVE_PEDAGOGY_NON_SADISTIC"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The participle γεγυμνασμένοις identifies those trained by it and v. 11 calls the ensuing fruit peaceful.",
+    "citation": "PHIL.ECE.034 verdict 1, R.CR.HEB12.FORMATIVE_PEDAGOGY_NON_SADISTIC, SRC.NT.CR.HEB.12.1-11",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר",
+      "senseId": "R.ER.JAS1.FORMATIVE_ENDURANCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "James 1:3 explicitly joins δοκίμιον with the verb κατεργάζεται and object ὑπομονήν.",
+    "citation": "PHIL.ECE.034 verdict 2, R.ER.JAS1.FORMATIVE_ENDURANCE, SRC.NT.JAS.1.2-5",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר",
+      "senseId": "R.OTWP.PROV22.WISDOM_MAXIM_FORMATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The saying moves from an imperative addressed to the educator to a generalized future about the learner.",
+    "citation": "PHIL.ECE.034 verdict 3, R.OTWP.PROV22.WISDOM_MAXIM_FORMATION, SRC.OT.WP.PROV.22.6",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. עַל־פִּי דַרְכּוֹ allows attention to the youth's bent. Irony depends on a larger literary judgment.",
+    "citation": "PHIL.ECE.034 verdict 4, R.OTWP.PROV22.IRONIC_INDULGENCE_WARNING, SRC.OT.WP.PROV.22.6",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר",
+      "senseId": "R.OTWP.PROV22.IRONIC_INDULGENCE_WARNING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "עַל־פִּי דַרְכּוֹ allows attention to the youth's bent. Irony depends on a larger literary judgment.",
+    "citation": "PHIL.ECE.034 verdict 4, R.OTWP.PROV22.IRONIC_INDULGENCE_WARNING, SRC.OT.WP.PROV.22.6",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Hebrews specifies benefit, sharing holiness, and peaceful fruit as ends in vv. 10-11.",
+    "citation": "PHIL.ECE.034 verdict 5, R.PHIL.ECE034.R1, SRC.NT.CR.HEB.12.1-11",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V6",
+    "action": {
+     "selectWitness": {
+      "site": "decision6",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The imperative and conventional maxim describe training and its characteristic course. There is no oath, universal quantifier, or promise to each teacher.",
+    "citation": "PHIL.ECE.034 verdict 6, R.PHIL.ECE034.R2, SRC.OT.WP.PROV.22.6",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Hebrews quotes Greek Proverbs 3:11-12. At 12:7 P46^c supplies the material missed by P46* across 12:6b-7a. Proverbs 22:6 has עַל־פִּי דַרְכּוֹ, allowing discussion of what the youth's way denotes. Its genre differs from a covenant oath."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "τοιγαροῦν"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "ἀδελφός"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "חָנַךְ"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "מָשָׁל"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. The stated end of discipline is formative",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Admissible\nThe stated end of discipline is formative\nThe participle γεγυμνασμένοις identifies those trained by it and v. 11 calls the ensuing fruit peaceful."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. The stated end of discipline is formative",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Admissible\nThe stated end of discipline is formative\nThe participle γεγυμνασμένοις identifies those trained by it and v. 11 calls the ensuing fruit peaceful."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Testing of faith produces endurance",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Admissible\nTesting of faith produces endurance\nJames 1:3 explicitly joins δοκίμιον with the verb κατεργάζεται and object ὑπομονήν."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Testing of faith produces endurance",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Admissible\nTesting of faith produces endurance\nJames 1:3 explicitly joins δοκίμιον with the verb κατεργάζεται and object ὑπομονήν."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Training shapes a course into old age",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Admissible\nTraining shapes a course into old age\nThe saying moves from an imperative addressed to the educator to a generalized future about the learner."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Training shapes a course into old age",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Admissible\nTraining shapes a course into old age\nThe saying moves from an imperative addressed to the educator to a generalized future about the learner."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. The youth's way is an ironic warning about indulgence",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Constrained\nThe youth's way is an ironic warning about indulgence\nעַל־פִּי דַרְכּוֹ allows attention to the youth's bent. Irony depends on a larger literary judgment."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. The youth's way is an ironic warning about indulgence",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Constrained\nThe youth's way is an ironic warning about indulgence\nעַל־פִּי דַרְכּוֹ allows attention to the youth's bent. Irony depends on a larger literary judgment."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Ruled Out. Filial discipline makes suffering for its own sake the Father's aim",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Ruled Out\nFilial discipline makes suffering for its own sake the Father's aim\nHebrews specifies benefit, sharing holiness, and peaceful fruit as ends in vv. 10-11."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Apply exclusion of Filial discipline makes suffering for its own sake the Father's aim",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Ruled Out\nFilial discipline makes suffering for its own sake the Father's aim\nHebrews specifies benefit, sharing holiness, and peaceful fruit as ends in vv. 10-11."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Ruled Out. The proverb guarantees the later conduct of every individual pupil",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Ruled Out\nThe proverb guarantees the later conduct of every individual pupil\nThe imperative and conventional maxim describe training and its characteristic course. There is no oath, universal quantifier, or promise to each teacher."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Apply exclusion of The proverb guarantees the later conduct of every individual pupil",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר\nLinguistically Ruled Out\nThe proverb guarantees the later conduct of every individual pupil\nThe imperative and conventional maxim describe training and its characteristic course. There is no oath, universal quantifier, or promise to each teacher."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.034",
+    "hingeOrDomain": "Filial instruction and wisdom",
+    "title": "Discipline that bears fruit and testing that produces endurance",
+    "sourceIds": [
+     "SRC.NT.CR.HEB.12.1-11",
+     "SRC.NT.JAS.1.2-5",
+     "SRC.OT.WP.PROV.22.6",
+     "SRC.SE3.PROV.1.1-6"
+    ],
+    "language": "Greek",
+    "originalPhrase": "εἰς παιδείαν ὑπομένετε … καρπὸν εἰρηνικὸν … τὸ δοκίμιον ὑμῶν τῆς πίστεως … חֲנֹךְ לַנַּעַר",
+    "transliteration": "eis paideian hypomenete … karpon eirēnikon … to dokimion hymōn tēs pisteōs … ḥănōk lannaʿar",
+    "morphologicalAndSyntacticAnalysis": "Hebrews 12:7 admits indicative or imperative inflection for ὑπομένετε. The purpose phrase εἰς παιδείαν, the comparison with fathers, and the later fruit for those trained specify a filial end. James makes the testing of faith the subject of κατεργάζεται and asks the hearer who lacks wisdom to ask God. The Hebrew imperative חֲנֹךְ addresses a trainer. The ensuing saying about old age is a wisdom maxim.",
+    "secondTempleAndManuscriptEvidence": "Hebrews quotes Greek Proverbs 3:11-12. At 12:7 P46^c supplies the material missed by P46* across 12:6b-7a. Proverbs 22:6 has עַל־פִּי דַרְכּוֹ, allowing discussion of what the youth's way denotes. Its genre differs from a covenant oath.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.CR.HEB12.FORMATIVE_PEDAGOGY_NON_SADISTIC",
+      "readingLabel": "The stated end of discipline is formative",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The participle γεγυμνασμένοις identifies those trained by it and v. 11 calls the ensuing fruit peaceful."
+     },
+     {
+      "readingId": "R.ER.JAS1.FORMATIVE_ENDURANCE",
+      "readingLabel": "Testing of faith produces endurance",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "James 1:3 explicitly joins δοκίμιον with the verb κατεργάζεται and object ὑπομονήν."
+     },
+     {
+      "readingId": "R.OTWP.PROV22.WISDOM_MAXIM_FORMATION",
+      "readingLabel": "Training shapes a course into old age",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The saying moves from an imperative addressed to the educator to a generalized future about the learner."
+     },
+     {
+      "readingId": "R.OTWP.PROV22.IRONIC_INDULGENCE_WARNING",
+      "readingLabel": "The youth's way is an ironic warning about indulgence",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "עַל־פִּי דַרְכּוֹ allows attention to the youth's bent. Irony depends on a larger literary judgment."
+     },
+     {
+      "readingId": "R.PHIL.ECE034.R1",
+      "readingLabel": "Filial discipline makes suffering for its own sake the Father's aim",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Hebrews specifies benefit, sharing holiness, and peaceful fruit as ends in vv. 10-11."
+     },
+     {
+      "readingId": "R.PHIL.ECE034.R2",
+      "readingLabel": "The proverb guarantees the later conduct of every individual pupil",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The imperative and conventional maxim describe training and its characteristic course. There is no oath, universal quantifier, or promise to each teacher."
+     }
+    ],
+    "frictionResolutionSummary": "Grief and the later yield of training are distinguished. The proverb instructs a teacher and allows differences among pupils.",
+    "formalWitnessTheorem": "DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.participatory_growth",
+    "witnessModuleName": "DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis",
+    "witnessTypeSignature": "∀ (G : DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.UncreatedGround), have path := DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.journey G fun x ↦ Bool.true; And (∀ (n : Nat), And (Real.instLT.lt (path n).participation (path (instHAdd.hAdd n ((instOfNatNat 1).ofNat 1))).participation) (And (Real.instLT.lt (path n).participation (One.toOfNat1.ofNat 1)) (And (Ne (path n).nature (DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.groundNature G)) (And (Eq (path n).standing G.gift) (And (Finset.instPartialOrder.lt (DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.contexts n) (DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.contexts (instHAdd.hAdd n ((instOfNatNat 1).ofNat 1)))) (IsGreatest { Mem := fun r ↦ Exists fun j ↦ And (Not (Finset.adjunctiveSet.mem (DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.contexts n) j)) (Eq r (DDF.UnifiedReality.MindBioAndFormation.ImageConscienceApplauseAndTheosis.regret (path n) j)) } (instHPow.hPow G.dynamics.α_g n))))))) (And (StrictAnti fun n ↦ instHPow.hPow G.dynamics.α_g n) (And (Filter.Tendsto (fun n ↦ instHPow.hPow G.dynamics.α_g n) Filter.atTop (nhds (Zero.toOfNat0.ofNat 0))) (Real.instLT.lt (Zero.toOfNat0.ofNat 0) (path ((instOfNatNat 0).ofNat 0)).standing)))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.CR.HEB.12.1-11",
+     "kind": "Scripture",
+     "title": "Hebrews 12:1-11: Endurance, Looking to Jesus, and Formative Discipline Yielding Righteous Peace",
+     "sourceDigest": "aba92b0b9138d6c3298ed2b8f191ad5d8d715590cd6017c18758bbd02c18e4f0",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / P13 (3rd c.) / Codex Sinaiticus (01) / Codex Alexandrinus (02) / Codex Claromontanus (06)",
+       "variantNote": "In v. 7, NA28 prints εἰς παιδείαν ὑπομένετε ('endure for the sake of discipline', P46^c, P13, 01, 02, 06) rather than conditional εἰ παιδείαν ('if you endure discipline', Majority). P46* skipped 12:6b-7a by homoeoteleuton. A corrector supplied the omission in the margin. Verse 2 reads perfect κεκάθικεν (P46, 01, 02, 06, NA28).",
+       "stability": "High stability across early papyri and uncials"
+      }
+     ],
+     "blocks": "grc/19-hebrews.tlr|HEB 12:1-11",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.JAS.1.2-5",
+     "kind": "Scripture",
+     "title": "James 1:2-5: Testing of Faith Producing Endurance and Unreproaching Gift of Wisdom",
+     "sourceDigest": "7bb5a1f9d2028b2f5d21036d85deb442564735c61ad20da67c5eb858c11718f0",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02)",
+       "variantNote": "Uniformly attested across 01, 02, 03, and Byzantine witnesses with negligible variation in vv. 2-5 (early papyrus P23 is extant beginning at Jas 1:10).",
+       "stability": "Very high stability"
+      }
+     ],
+     "blocks": "grc/20-james.tlr|JAS 1:2-5",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.WP.PROV.22.6",
+     "kind": "Scripture",
+     "title": "Proverbs 22:6 (Formative training of a youth)",
+     "sourceDigest": "90ff41806297a92ea501add95fe92bd297de01ba476bde195e4b4df2b520ba67",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Proverbs 22:6. The preposition lə on lannaʿar and the idiom ʿal-pî darkô allow both a positive instructional construal and a warning against indulging a youth's impulses.",
+       "stability": "Genre classification as a proverb rather than an unconditional covenant promise is central to interpretation."
+      },
+      {
+       "editionOrManuscript": "LXX, Proverbs 22:6",
+       "variantNote": "Absent from the Old Greek text of Proverbs (supplied only in later hexaplaric witnesses such as Symmachus and Theodotion).",
+       "stability": "Notable textual divergence between MT and the original Septuagint translation."
+      }
+     ],
+     "blocks": "hbo/20-Pro.tlr|PRO 22:6",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE3.PROV.1.1-6",
+     "kind": "Scripture",
+     "title": "Proverbs 1:1-6 (Instruction, discernment and continued learning)",
+     "sourceDigest": "d1b84dadc1bd1335ff6f69869f98941c97327079ff98cde402f89e3611abec6f",
+     "witnesses": [
+      {
+       "editionOrManuscript": "Westminster Leningrad Codex 4.20, Open Scriptures Hebrew Bible (B19a)",
+       "variantNote": "Pointed consonantal text of Proverbs 1:1-6. Cantillation and meteg omitted. The transliteration selects the focal clause.",
+       "stability": "Text of the named edition."
+      }
+     ],
+     "blocks": "hbo/20-Pro.tlr|PRO 1:1-6",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.CR.HEB12.FORMATIVE_PEDAGOGY_NON_SADISTIC",
+     "sourceId": "SRC.NT.CR.HEB.12.1-11",
+     "label": "Formative pedagogy reading: God redeems endured hostility into righteous peace without authoring arbitrary cruelty",
+     "originalBasis": "εἰς παιδείαν ὑπομένετε (enduring external social hostility of v. 4) contrasted with arbitrary human fathers (v. 10) and aimed at καρπὸν εἰρηνικὸν δικαιοσύνης",
+     "formalParameterTag": "hinge2.suffering.heb12_formative_non_sadistic_pedagogy",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.JAS1.FORMATIVE_ENDURANCE",
+     "sourceId": "SRC.NT.JAS.1.2-5",
+     "label": "Trials are not good in themselves but can cultivate endurance alongside candid prayer for generous wisdom",
+     "originalBasis": "τὸ δοκίμιον ὑμῶν τῆς πίστεως κατεργάζεται ὑπομονήν ... αἰτείτω παρὰ τοῦ διδόντος θεοῦ πᾶσιν ἁπλῶς",
+     "formalParameterTag": "suffering.formation.endurance_and_requested_wisdom",
+     "isContested": false
+    },
+    {
+     "readingId": "R.OTWP.PROV22.WISDOM_MAXIM_FORMATION",
+     "sourceId": "SRC.OT.WP.PROV.22.6",
+     "label": "General wisdom proverb: early training suited to a youth shapes lasting habits without acting as an absolute guarantee",
+     "originalBasis": "חֲנֹךְ לַנַּעַר עַל־פִּי דַרְכּוֹ states a general proverb about early upbringing and lasting habits rather than an unconditional promise",
+     "formalParameterTag": "formation.prov22.probabilistic_habit_formation_maxim",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTWP.PROV22.IRONIC_INDULGENCE_WARNING",
+     "sourceId": "SRC.OT.WP.PROV.22.6",
+     "label": "Cautionary reading: letting a youth follow his own unchecked bent entrenches undisciplined habits that persist into old age",
+     "originalBasis": "Construing עַל־פִּי דַרְכּוֹ ('according to his own chosen way') in light of Proverbs 22:15 (folly bound in a child's heart) as a warning against indulgent parenting",
+     "formalParameterTag": "formation.prov22.warning_against_unchecked_indulgence",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE034.R1",
+     "sourceId": "SRC.NT.CR.HEB.12.1-11",
+     "label": "Filial discipline makes suffering for its own sake the Father's aim",
+     "originalBasis": "Hebrews specifies benefit, sharing holiness, and peaceful fruit as ends in vv. 10-11.",
+     "formalParameterTag": "philology.ruled_out.ece034.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE034.R2",
+     "sourceId": "SRC.OT.WP.PROV.22.6",
+     "label": "The proverb guarantees the later conduct of every individual pupil",
+     "originalBasis": "The imperative and conventional maxim describe training and its characteristic course. There is no oath, universal quantifier, or promise to each teacher.",
+     "formalParameterTag": "philology.ruled_out.ece034.r2",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. The stated end of discipline is formative",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Testing of faith produces endurance",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Training shapes a course into old age",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. The youth's way is an ironic warning about indulgence",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  },
+  {
+   "id": "Review5",
+   "description": "Apply exclusion of Filial discipline makes suffering for its own sake the Father's aim",
+   "selected": [
+    "V5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  },
+  {
+   "id": "Review6",
+   "description": "Apply exclusion of The proverb guarantees the later conduct of every individual pupil",
+   "selected": [
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V5",
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V5",
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V5",
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V5",
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V5",
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V5",
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V5",
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1968ae4dd8c494db5bad453b9d599be127d3aa18b243ba5feb4599f69910384d"
+  }
+ ]
+}

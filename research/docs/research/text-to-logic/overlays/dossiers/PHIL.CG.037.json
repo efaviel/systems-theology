@@ -1,0 +1,967 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.037",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.037",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "ffc4df1ca92a3f1b9aa31e70b05651bd3d7f8c27fd4bb01dc937b5b869da9d2e"
+    },
+    "text": "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)",
+    "status": "extant",
+    "editionRef": "PHIL.CG.037 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.037",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "506076f01dbbf041198ef1d88c3057f813ea986de49d4fbc01cda41173b44090"
+    },
+    "text": "Jeremiah 33:14-26 (containing v. 25) is attested in MT / WLC and absent from the shorter Old Greek edition of Jeremiah; Jeremiah 31:35-36 appears at LXX Jeremiah 38:35-36; Psalm 147:4-5 appears at LXX Psalm 146:4-5 and is corroborated by 4QPs^d; Psalm 148:6 is attested in 11QPs^a and LXX.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.037 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "JER 33:25",
+     "startToken": "240330250011",
+     "endToken": "240330250011",
+     "sourceHash": "e6c2fe0e727532aa2971441d4bcf3217ea7982922c505c96b796b0fcd72d16aa"
+    },
+    "text": "כֹּה",
+    "status": "extant",
+    "editionRef": "SRC.SE4.JER.33.25, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "JOB 38:33",
+     "startToken": "180380330011",
+     "endToken": "180380330011",
+     "sourceHash": "9b6bf8a201378050ee5cd13ccaa0be774d6a494025273fd5125c678f7eb600c3"
+    },
+    "text": "הֲ",
+    "status": "extant",
+    "editionRef": "SRC.SE3.JOB.38.33, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "JER 31:35",
+     "startToken": "240310350011",
+     "endToken": "240310350011",
+     "sourceHash": "e6c2fe0e727532aa2971441d4bcf3217ea7982922c505c96b796b0fcd72d16aa"
+    },
+    "text": "כֹּה",
+    "status": "extant",
+    "editionRef": "SRC.SE4.JER.31.35-36, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "JER 5:22",
+     "startToken": "240050220011",
+     "endToken": "240050220011",
+     "sourceHash": "9b6bf8a201378050ee5cd13ccaa0be774d6a494025273fd5125c678f7eb600c3"
+    },
+    "text": "הֲ",
+    "status": "extant",
+    "editionRef": "SRC.SE4.JER.5.22, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S4B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "PSA 148:6",
+     "startToken": "191480060011",
+     "endToken": "191480060011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE3.PS.148.6, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S5B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "EZK 46:14",
+     "startToken": "260460140011",
+     "endToken": "260460140011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE4.EZEK.46.14, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S6B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "JOB 38:4",
+     "startToken": "180380040011",
+     "endToken": "180380040011",
+     "sourceHash": "cea65053414bbc7745469fadc332dff731defea7ffca77dbf7477fee77aee173"
+    },
+    "text": "אֵיפֹה",
+    "status": "extant",
+    "editionRef": "SRC.SE3.JOB.38.4-5, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S7B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "PSA 147:4",
+     "startToken": "191470040011",
+     "endToken": "191470040011",
+     "sourceHash": "82fa1c2bd969a055fd306134303ab44f89a5aa7d2212fb72bce1e73c5f504b27"
+    },
+    "text": "מָנָה",
+    "status": "extant",
+    "editionRef": "SRC.SE3.PS.147.4-5, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.037",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "153bbaaafc4d79a2d197d084a69782d8e278e6591a441b355d4b09982a1712d4"
+    },
+    "text": "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Ruled Out\nUnattested defective חֻקֹּת עוֹלָם or Pentateuchal cultic חֻקַּת עוֹלָם is the Hebrew Bible's generic formula for physical laws of nature\nDefective חֻקֹּת עוֹלָם is unattested in MT; all 32 Pentateuchal instances (22 fem. sg., 10 masc. sg.) and Ezek 46:14's lone plural חֻקּוֹת עוֹלָם are ritual statutes, whereas cosmic order uses explicit heaven/earth/celestial constructs.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.037 verdict 1, R.PHIL.CG037.R1, SRC.SE4.EZEK.46.14"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.037",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "9c4bdb6782b41a77789d4341b033e892beff1bc175645bd8b0906ca91dc89025"
+    },
+    "text": "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Admissible\nMT Jeremiah 33:25 names the fixed regularities of heaven and earth as חֻקּוֹת שָׁמַיִם וָאָרֶץ\nExact MT wording in 33:25, cited transparently as an MT oracle absent from the shorter Old Greek edition.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.037 verdict 2, R.SE4.JER.33.25.HEAVEN_AND_EARTH_ORDINANCES, SRC.SE4.JER.33.25"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.037",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "3678fd735d7dd1f93b55e41aa6ed653abc4b1f0fbab73784ecb49174a5ea3238"
+    },
+    "text": "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Admissible\nJob 38:33 uses חֻקּוֹת שָׁמָיִם for the appointed order of the heavens governing earth\nDirectly attested in WLC Job 38:33 paired with mišṭārô ('its rule').",
+    "status": "extant",
+    "editionRef": "PHIL.CG.037 verdict 3, R.SE3.JOB.38.33.HEAVENLY_ORDINANCES_AND_RULE, SRC.SE3.JOB.38.33"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.037",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "2f2468cd28770c40841f86b7c07a91c7c785e5929da7c2fe5b7f162743762987"
+    },
+    "text": "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Admissible\nJeremiah 5:22 uses masculine singular חָק־עוֹלָם for the sand boundary holding back the sea\nExact WLC text in 5:22, the lone natural-boundary occurrence of masculine singular חָק־עוֹלָם.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.037 verdict 4, R.SE4.JER.5.22.SHORELINE_BOUNDARY, SRC.SE4.JER.5.22"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.037",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "9049a53a527c101b1e29cd1c614e1e7879dd543014f7129fd457d8b0c229471c"
+    },
+    "text": "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Admissible\nEzekiel 46:14 uses the sole biblical plural חֻקּוֹת עוֹלָם for a temple grain-offering statute\nEstablishes an exact lexical control preventing conflation of cultic ritual statutes with cosmic-law phrases.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.037 verdict 5, R.SE4.EZEK.46.14.CULTIC_PLURAL_CONTROL, SRC.SE4.EZEK.46.14"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Defective חֻקֹּת עוֹלָם is unattested in MT; all 32 Pentateuchal instances (22 fem. sg., 10 masc. sg.) and Ezek 46:14's lone plural חֻקּוֹת עוֹלָם are ritual statutes, whereas cosmic order uses explicit heaven/earth/celestial constructs.",
+    "citation": "PHIL.CG.037 verdict 1, R.PHIL.CG037.R1, SRC.SE4.EZEK.46.14",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)",
+      "senseId": "R.SE4.JER.33.25.HEAVEN_AND_EARTH_ORDINANCES"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Exact MT wording in 33:25, cited transparently as an MT oracle absent from the shorter Old Greek edition.",
+    "citation": "PHIL.CG.037 verdict 2, R.SE4.JER.33.25.HEAVEN_AND_EARTH_ORDINANCES, SRC.SE4.JER.33.25",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)",
+      "senseId": "R.SE3.JOB.38.33.HEAVENLY_ORDINANCES_AND_RULE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly attested in WLC Job 38:33 paired with mišṭārô ('its rule').",
+    "citation": "PHIL.CG.037 verdict 3, R.SE3.JOB.38.33.HEAVENLY_ORDINANCES_AND_RULE, SRC.SE3.JOB.38.33",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)",
+      "senseId": "R.SE4.JER.5.22.SHORELINE_BOUNDARY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Exact WLC text in 5:22, the lone natural-boundary occurrence of masculine singular חָק־עוֹלָם.",
+    "citation": "PHIL.CG.037 verdict 4, R.SE4.JER.5.22.SHORELINE_BOUNDARY, SRC.SE4.JER.5.22",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)",
+      "senseId": "R.SE4.EZEK.46.14.CULTIC_PLURAL_CONTROL"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Establishes an exact lexical control preventing conflation of cultic ritual statutes with cosmic-law phrases.",
+    "citation": "PHIL.CG.037 verdict 5, R.SE4.EZEK.46.14.CULTIC_PLURAL_CONTROL, SRC.SE4.EZEK.46.14",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Jeremiah 33:14-26 (containing v. 25) is attested in MT / WLC and absent from the shorter Old Greek edition of Jeremiah; Jeremiah 31:35-36 appears at LXX Jeremiah 38:35-36; Psalm 147:4-5 appears at LXX Psalm 146:4-5 and is corroborated by 4QPs^d; Psalm 148:6 is attested in 11QPs^a and LXX."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "כֹּה"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "הֲ"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "כֹּה"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "הֲ"
+      ]
+     },
+     {
+      "site": "S4B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S5B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S6B0",
+      "status": "extant",
+      "contains": [
+       "אֵיפֹה"
+      ]
+     },
+     {
+      "site": "S7B0",
+      "status": "extant",
+      "contains": [
+       "מָנָה"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Unattested defective חֻקֹּת עוֹלָם or Pentateuchal cultic חֻקַּת עוֹלָם is the Hebrew Bible's generic formula for physical laws of nature",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Ruled Out\nUnattested defective חֻקֹּת עוֹלָם or Pentateuchal cultic חֻקַּת עוֹלָם is the Hebrew Bible's generic formula for physical laws of nature\nDefective חֻקֹּת עוֹלָם is unattested in MT; all 32 Pentateuchal instances (22 fem. sg., 10 masc. sg.) and Ezek 46:14's lone plural חֻקּוֹת עוֹלָם are ritual statutes, whereas cosmic order uses explicit heaven/earth/celestial constructs."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Unattested defective חֻקֹּת עוֹלָם or Pentateuchal cultic חֻקַּת עוֹלָם is the Hebrew Bible's generic formula for physical laws of nature",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Ruled Out\nUnattested defective חֻקֹּת עוֹלָם or Pentateuchal cultic חֻקַּת עוֹלָם is the Hebrew Bible's generic formula for physical laws of nature\nDefective חֻקֹּת עוֹלָם is unattested in MT; all 32 Pentateuchal instances (22 fem. sg., 10 masc. sg.) and Ezek 46:14's lone plural חֻקּוֹת עוֹלָם are ritual statutes, whereas cosmic order uses explicit heaven/earth/celestial constructs."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. MT Jeremiah 33:25 names the fixed regularities of heaven and earth as חֻקּוֹת שָׁמַיִם וָאָרֶץ",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Admissible\nMT Jeremiah 33:25 names the fixed regularities of heaven and earth as חֻקּוֹת שָׁמַיִם וָאָרֶץ\nExact MT wording in 33:25, cited transparently as an MT oracle absent from the shorter Old Greek edition."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. MT Jeremiah 33:25 names the fixed regularities of heaven and earth as חֻקּוֹת שָׁמַיִם וָאָרֶץ",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Admissible\nMT Jeremiah 33:25 names the fixed regularities of heaven and earth as חֻקּוֹת שָׁמַיִם וָאָרֶץ\nExact MT wording in 33:25, cited transparently as an MT oracle absent from the shorter Old Greek edition."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Job 38:33 uses חֻקּוֹת שָׁמָיִם for the appointed order of the heavens governing earth",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Admissible\nJob 38:33 uses חֻקּוֹת שָׁמָיִם for the appointed order of the heavens governing earth\nDirectly attested in WLC Job 38:33 paired with mišṭārô ('its rule')."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Job 38:33 uses חֻקּוֹת שָׁמָיִם for the appointed order of the heavens governing earth",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Admissible\nJob 38:33 uses חֻקּוֹת שָׁמָיִם for the appointed order of the heavens governing earth\nDirectly attested in WLC Job 38:33 paired with mišṭārô ('its rule')."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Jeremiah 5:22 uses masculine singular חָק־עוֹלָם for the sand boundary holding back the sea",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Admissible\nJeremiah 5:22 uses masculine singular חָק־עוֹלָם for the sand boundary holding back the sea\nExact WLC text in 5:22, the lone natural-boundary occurrence of masculine singular חָק־עוֹלָם."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Jeremiah 5:22 uses masculine singular חָק־עוֹלָם for the sand boundary holding back the sea",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Admissible\nJeremiah 5:22 uses masculine singular חָק־עוֹלָם for the sand boundary holding back the sea\nExact WLC text in 5:22, the lone natural-boundary occurrence of masculine singular חָק־עוֹלָם."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Ezekiel 46:14 uses the sole biblical plural חֻקּוֹת עוֹלָם for a temple grain-offering statute",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Admissible\nEzekiel 46:14 uses the sole biblical plural חֻקּוֹת עוֹלָם for a temple grain-offering statute\nEstablishes an exact lexical control preventing conflation of cultic ritual statutes with cosmic-law phrases."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Ezekiel 46:14 uses the sole biblical plural חֻקּוֹת עוֹלָם for a temple grain-offering statute",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)\nLinguistically Admissible\nEzekiel 46:14 uses the sole biblical plural חֻקּוֹת עוֹלָם for a temple grain-offering statute\nEstablishes an exact lexical control preventing conflation of cultic ritual statutes with cosmic-law phrases."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.037",
+    "hingeOrDomain": "Hebrew cosmic-ordinance vocabulary vs. Pentateuchal cultic statutes",
+    "title": "Jeremiah 33:25, Job 38:33, Jeremiah 31:35-36, Jeremiah 5:22, Psalm 148:6, and Ezekiel 46:14: exact Hebrew ordinance formulas",
+    "sourceIds": [
+     "SRC.SE4.JER.33.25",
+     "SRC.SE3.JOB.38.33",
+     "SRC.SE4.JER.31.35-36",
+     "SRC.SE4.JER.5.22",
+     "SRC.SE3.PS.148.6",
+     "SRC.SE4.EZEK.46.14",
+     "SRC.SE3.JOB.38.4-5",
+     "SRC.SE3.PS.147.4-5"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25) / חֻקּוֹת שָׁמָיִם (Job 38:33) / חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35) / חָק־עוֹלָם (Jer 5:22) / חָק־נָתַן וְלֹא יַעֲבוֹר (Ps 148:6)",
+    "transliteration": "ḥuqqōt šāmayim wāʾāreṣ / ḥuqqôt šāmāyim / ḥuqqōt yārēaḥ wəkōkābīm / ḥoq-ʿōlām / ḥoq-nātan wəlōʾ yaʿăbôr",
+    "morphologicalAndSyntacticAnalysis": "Full 39-book WLC concordance verification establishes that defective חֻקֹּת עוֹלָם never occurs in MT. All 32 Pentateuchal occurrences of the perpetual-statute formula divide into 22 feminine singular constructs (חֻקַּת עוֹלָם) and 10 masculine singular constructs (חָק־עוֹלָם), all cultic; Ezekiel 46:14 provides the sole plural חֻקּוֹת עוֹלָם, also cultic (morning grain offering). Genuine Hebrew cosmic-order phrases are plene חֻקּוֹת שָׁמַיִם וָאָרֶץ (MT Jer 33:25), חֻקּוֹת שָׁמָיִם (Job 38:33), defective חֻקֹּת יָרֵחַ וְכוֹכָבִים resumed by הַחֻקִּים (Jer 31:35-36), shoreline חָק־עוֹלָם (Jer 5:22), and clause-divided לְעוֹלָם ׀ חָק־נָתַן (Ps 148:6). Job 38:4-5 further pairs undageshed dalet בְּיָסְדִי־אָרֶץ with dageshed מְמַדֶּיהָ, while Psalm 147:4-5 repeats מִסְפָּר to contrast counted stars with unnumbered divine understanding.",
+    "secondTempleAndManuscriptEvidence": "Jeremiah 33:14-26 (containing v. 25) is attested in MT / WLC and absent from the shorter Old Greek edition of Jeremiah; Jeremiah 31:35-36 appears at LXX Jeremiah 38:35-36; Psalm 147:4-5 appears at LXX Psalm 146:4-5 and is corroborated by 4QPs^d; Psalm 148:6 is attested in 11QPs^a and LXX.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.CG037.R1",
+      "readingLabel": "Unattested defective חֻקֹּת עוֹלָם or Pentateuchal cultic חֻקַּת עוֹלָם is the Hebrew Bible's generic formula for physical laws of nature",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Defective חֻקֹּת עוֹלָם is unattested in MT; all 32 Pentateuchal instances (22 fem. sg., 10 masc. sg.) and Ezek 46:14's lone plural חֻקּוֹת עוֹלָם are ritual statutes, whereas cosmic order uses explicit heaven/earth/celestial constructs."
+     },
+     {
+      "readingId": "R.SE4.JER.33.25.HEAVEN_AND_EARTH_ORDINANCES",
+      "readingLabel": "MT Jeremiah 33:25 names the fixed regularities of heaven and earth as חֻקּוֹת שָׁמַיִם וָאָרֶץ",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Exact MT wording in 33:25, cited transparently as an MT oracle absent from the shorter Old Greek edition."
+     },
+     {
+      "readingId": "R.SE3.JOB.38.33.HEAVENLY_ORDINANCES_AND_RULE",
+      "readingLabel": "Job 38:33 uses חֻקּוֹת שָׁמָיִם for the appointed order of the heavens governing earth",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly attested in WLC Job 38:33 paired with mišṭārô ('its rule')."
+     },
+     {
+      "readingId": "R.SE4.JER.5.22.SHORELINE_BOUNDARY",
+      "readingLabel": "Jeremiah 5:22 uses masculine singular חָק־עוֹלָם for the sand boundary holding back the sea",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Exact WLC text in 5:22, the lone natural-boundary occurrence of masculine singular חָק־עוֹלָם."
+     },
+     {
+      "readingId": "R.SE4.EZEK.46.14.CULTIC_PLURAL_CONTROL",
+      "readingLabel": "Ezekiel 46:14 uses the sole biblical plural חֻקּוֹת עוֹלָם for a temple grain-offering statute",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Establishes an exact lexical control preventing conflation of cultic ritual statutes with cosmic-law phrases."
+     }
+    ],
+    "frictionResolutionSummary": "Distinguishing cultic perpetual-statute idioms from the Bible's actual cosmic-ordinance phrases (Jer 33:25, Job 38:33, Jer 31:35-36, Jer 5:22, Ps 148:6) keeps theological writing faithful to the real Masoretic wording and manuscript witnesses.",
+    "formalWitnessTheorem": "DDF.Physics.PhysicalLawContingencyAndFineTuning.law_internal_incompleteness",
+    "witnessModuleName": "DDF.Physics.PhysicalLawContingencyAndFineTuning",
+    "witnessTypeSignature": "∀ {Law : Type u_1} {Param : Type u_2} {State : Type u_3} (D : DDF.Physics.PhysicalLawContingencyAndFineTuning.Dynamics Law Param State) {menu : Set (Prod Law Param)} {a b : Prod Law Param}, Set.instMembership.mem menu a → Set.instMembership.mem menu b → Ne a b → ∀ (x : State), And (ExistsUnique fun u ↦ DDF.Physics.PhysicalLawContingencyAndFineTuning.Solves D { law := a.fst, parameter := a.snd, boundary := x } u) (And (ExistsUnique fun u ↦ DDF.Physics.PhysicalLawContingencyAndFineTuning.Solves D { law := b.fst, parameter := b.snd, boundary := x } u) (And (Not (DDF.Physics.PhysicalLawContingencyAndFineTuning.EntailsInput D menu fun c ↦ Eq c.setting a)) (Not (DDF.Physics.PhysicalLawContingencyAndFineTuning.EntailsInput D menu fun c ↦ Eq c.setting b))))",
+    "witnessAxiomProfile": "propext/Quot"
+   },
+   "sources": [
+    {
+     "id": "SRC.SE4.JER.33.25",
+     "kind": "Scripture",
+     "title": "Jeremiah 33:25 (Covenant with day and night and ordinances of heaven and earth)",
+     "sourceDigest": "6cfc8575dd3be9d0d00a930725d981c6241eef7bd978bf685c18a51cbaaf339d",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Jeremiah 33:25. Attested in WLC / MT as part of the oracle in 33:14-26 linking the stability of day, night, and the ordinances of heaven and earth to God's pledge to Jacob and David.",
+       "stability": "Present in MT; absent from the shorter Old Greek text of Jeremiah."
+      },
+      {
+       "editionOrManuscript": "Old Greek (LXX), Jeremiah 33:14-26",
+       "variantNote": "Jeremiah 33:14-26 is the longest plus in MT Jeremiah and is absent from the shorter Old Greek edition.",
+       "stability": "Edition-level divergence between MT and shorter Old Greek."
+      }
+     ],
+     "blocks": "hbo/24-Jer.tlr|JER 33:25",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE3.JOB.38.33",
+     "kind": "Scripture",
+     "title": "Job 38:33 (Ordinances of heaven and their rule upon the earth)",
+     "sourceDigest": "2403b269548a7d938298b1b633df5d0a9bc31c0a4cd6b25f489f97d94a75fce5",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Job 38:33. Follows the constellation questions in 38:31-32 and pairs חֻקּוֹת שָׁמָיִם with establishing its rule (mišṭārô) on earth.",
+       "stability": "Attested in MT and Old Greek (τροπὰς οὐρανοῦ)."
+      }
+     ],
+     "blocks": "hbo/18-Job.tlr|JOB 38:33",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE4.JER.31.35-36",
+     "kind": "Scripture",
+     "title": "Jeremiah 31:35-36 (Fixed ordinances of sun, moon, and stars as measure of covenant constancy)",
+     "sourceDigest": "7adc2403da9e5167594f253a66eeaeaff95c84b99b25c341985377ea88418a1b",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Jeremiah 31:35-36. Preserves both the defective feminine plural construct חֻקֹּת (v. 35) and the masculine plural הַחֻקִּים (v. 36) within one oracle.",
+       "stability": "MT places these verses at 31:35-36; LXX places them at Jeremiah 38:35-36."
+      },
+      {
+       "editionOrManuscript": "Old Greek (LXX), Jeremiah 38:35-36",
+       "variantNote": "Matches the solar, lunar, and stellar ordinance sequence while arranging the two clauses of vv. 35-37 in slightly different order.",
+       "stability": "Stable across MT and LXX with known verse-order variation."
+      }
+     ],
+     "blocks": "hbo/24-Jer.tlr|JER 31:35-36",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE4.JER.5.22",
+     "kind": "Scripture",
+     "title": "Jeremiah 5:22 (Sand set as a perpetual boundary for the sea)",
+     "sourceDigest": "bc8cecb38eba5c8ad198232a5e375994ebfa8ddf48863d1b4897c490805086cb",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Jeremiah 5:22. WLC reads masculine singular חָק־עוֹלָם in apposition to חוֹל גְּבוּל לַיָּם ('sand as a boundary for the sea').",
+       "stability": "Stable across MT and Old Greek (πρόσταγμα αἰώνιον)."
+      }
+     ],
+     "blocks": "hbo/24-Jer.tlr|JER 5:22",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE3.PS.148.6",
+     "kind": "Scripture",
+     "title": "Psalms 148:6 (Heavenly bodies established forever under a decree that does not pass away)",
+     "sourceDigest": "680da0a68be60208b4029753c0e7dc6544c49965295e957f1cec9d1c212a5eaa",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Psalm 148:6. WLC places the major verse divider (athnach) after לְעוֹלָם, separating לָעַד לְעוֹלָם ('forever and ever') from חָק־נָתַן ('he gave a decree'); it does not write חָק־עוֹלָם.",
+       "stability": "Stable across MT, 11QPs^a, and LXX (Ps 148:6)."
+      }
+     ],
+     "blocks": "hbo/19-Psa.tlr|PSA 148:6",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE4.EZEK.46.14",
+     "kind": "Scripture",
+     "title": "Ezekiel 46:14 (Perpetual ordinances for the daily temple grain offering (lexical control))",
+     "sourceDigest": "cbaf43ac9914e0ba8524e8d5fff169b810847f4d3ca26d53b554aa5dfa135a02",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Ezekiel 46:14. WLC reads plene חֻקּוֹת עוֹלָם in temple liturgy instructions for the morning grain offering; defective חֻקֹּת עוֹלָם does not occur in MT.",
+       "stability": "Stable lexical control in MT and LXX (νόμιμον αἰώνιον)."
+      }
+     ],
+     "blocks": "hbo/26-Ezk.tlr|EZK 46:14",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE3.JOB.38.4-5",
+     "kind": "Scripture",
+     "title": "Job 38:4-5 (Foundation, measurements, and measuring line of the earth)",
+     "sourceDigest": "ee8a03b198aac0cc605f5e74a0397826af1f796652892a575473e4262de67371",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Job 38:4-5. WLC marks בְּיָסְדִי without dagesh in dalet and מְמַדֶּיהָ with dagesh in dalet; Ketiv קוה / Qere קָו in v. 5.",
+       "stability": "Stable across MT and LXX."
+      }
+     ],
+     "blocks": "hbo/18-Job.tlr|JOB 38:4-5",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE3.PS.147.4-5",
+     "kind": "Scripture",
+     "title": "Psalms 147:4-5 (Counting the stars by number while divine understanding has no number)",
+     "sourceDigest": "c5e6af1e6189952b6f468b830398848cad5ac59fb1d5b7038c8cdf8856cd070e",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Psalm 147:4-5. WLC repeats the identical noun מִסְפָּר across vv. 4 and 5, setting counted stars beside unnumbered divine understanding; LXX divides the psalm at 146:4-5.",
+       "stability": "Stable across MT, 4QPs^d, and LXX (Ps 146:4-5)."
+      }
+     ],
+     "blocks": "hbo/19-Psa.tlr|PSA 147:4-5",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.CG037.R1",
+     "sourceId": "SRC.SE4.EZEK.46.14",
+     "label": "Unattested defective חֻקֹּת עוֹלָם or Pentateuchal cultic חֻקַּת עוֹלָם is the Hebrew Bible's generic formula for physical laws of nature",
+     "originalBasis": "WLC never attests defective חֻקֹּת עוֹלָם; the 32 Pentateuchal occurrences (22 feminine singular חֻקַּת עוֹלָם and 10 masculine singular חָק־עוֹלָם) and Ezekiel 46:14's sole plural חֻקּוֹת עוֹלָם denote ritual statutes, while cosmic order uses חֻקּוֹת שָׁמַיִם וָאָרֶץ (Jer 33:25), חֻקּוֹת שָׁמָיִם (Job 38:33), חֻקֹּת יָרֵחַ וְכוֹכָבִים (Jer 31:35), and shoreline חָק־עוֹלָם (Jer 5:22).",
+     "formalParameterTag": "philology.ruled_out.cg037.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SE4.JER.33.25.HEAVEN_AND_EARTH_ORDINANCES",
+     "sourceId": "SRC.SE4.JER.33.25",
+     "label": "MT Jeremiah 33:25 names the fixed regularities of heaven and earth as חֻקּוֹת שָׁמַיִם וָאָרֶץ",
+     "originalBasis": "MT Jeremiah 33:25 pairs בְרִיתִי יוֹמָם וָלָיְלָה ('my covenant with day and night') with חֻקּוֹת שָׁמַיִם וָאָרֶץ ('ordinances of heaven and earth'), while vv. 14-26 are absent from the shorter Old Greek edition.",
+     "formalParameterTag": "creation.jer33.ordinances_of_heaven_and_earth",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE3.JOB.38.33.HEAVENLY_ORDINANCES_AND_RULE",
+     "sourceId": "SRC.SE3.JOB.38.33",
+     "label": "Job 38:33 uses חֻקּוֹת שָׁמָיִם for the appointed order of the heavens governing earth",
+     "originalBasis": "Job 38:33 asks whether Job knows חֻקּוֹת שָׁמָיִם ('ordinances of heaven') or sets its rule (mišṭārô) upon the earth.",
+     "formalParameterTag": "creation.job38.ordinances_of_heaven",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE4.JER.5.22.SHORELINE_BOUNDARY",
+     "sourceId": "SRC.SE4.JER.5.22",
+     "label": "Jeremiah 5:22 uses masculine singular חָק־עוֹלָם for the sand boundary holding back the sea",
+     "originalBasis": "Jeremiah 5:22 applies חָק־עוֹלָם specifically to חוֹל גְּבוּל לַיָּם ('sand as a boundary for the sea') that the surging waves cannot cross.",
+     "formalParameterTag": "creation.jer5.shoreline_perpetual_boundary",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE4.EZEK.46.14.CULTIC_PLURAL_CONTROL",
+     "sourceId": "SRC.SE4.EZEK.46.14",
+     "label": "Ezekiel 46:14 uses the sole biblical plural חֻקּוֹת עוֹלָם for a temple grain-offering statute",
+     "originalBasis": "In Ezekiel 46:14 plene חֻקּוֹת עוֹלָם modifies the daily morning minḥāh ('grain offering'), establishing a cultic lexical control distinct from cosmic-order phrases.",
+     "formalParameterTag": "lexical.ezek46.cultic_plural_control",
+     "isContested": false
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2252e9501dca20967e3013dd27d519347e3eafaad10353916082f84c78a5c7ed"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Unattested defective חֻקֹּת עוֹלָם or Pentateuchal cultic חֻקַּת עוֹלָם is the Hebrew Bible's generic formula for physical laws of nature",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2252e9501dca20967e3013dd27d519347e3eafaad10353916082f84c78a5c7ed"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. MT Jeremiah 33:25 names the fixed regularities of heaven and earth as חֻקּוֹת שָׁמַיִם וָאָרֶץ",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2252e9501dca20967e3013dd27d519347e3eafaad10353916082f84c78a5c7ed"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Job 38:33 uses חֻקּוֹת שָׁמָיִם for the appointed order of the heavens governing earth",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2252e9501dca20967e3013dd27d519347e3eafaad10353916082f84c78a5c7ed"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Jeremiah 5:22 uses masculine singular חָק־עוֹלָם for the sand boundary holding back the sea",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2252e9501dca20967e3013dd27d519347e3eafaad10353916082f84c78a5c7ed"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Ezekiel 46:14 uses the sole biblical plural חֻקּוֹת עוֹלָם for a temple grain-offering statute",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2252e9501dca20967e3013dd27d519347e3eafaad10353916082f84c78a5c7ed"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2252e9501dca20967e3013dd27d519347e3eafaad10353916082f84c78a5c7ed"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2252e9501dca20967e3013dd27d519347e3eafaad10353916082f84c78a5c7ed"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2252e9501dca20967e3013dd27d519347e3eafaad10353916082f84c78a5c7ed"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2252e9501dca20967e3013dd27d519347e3eafaad10353916082f84c78a5c7ed"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2252e9501dca20967e3013dd27d519347e3eafaad10353916082f84c78a5c7ed"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2252e9501dca20967e3013dd27d519347e3eafaad10353916082f84c78a5c7ed"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2252e9501dca20967e3013dd27d519347e3eafaad10353916082f84c78a5c7ed"
+  }
+ ]
+}

@@ -1,0 +1,893 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\IfFileExists{../../shared/fonts/FreeSerif.otf}{\setmainfont[Path=../../shared/fonts/,BoldFont=FreeSerifBold.otf,ItalicFont=FreeSerifItalic.otf,BoldItalicFont=FreeSerifBoldItalic.otf]{FreeSerif.otf}}{\IfFontExistsTF{FreeSerif}{\setmainfont{FreeSerif}}{\setmainfont{Latin Modern Roman}}}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable,array,enumitem}
+\usepackage{tikz}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={Five-card reconstruction and time reversal in finite orders},pdfauthor={Elijah Faviel}}
+\clubpenalty=5000
+\widowpenalty=5000
+\usepackage{xurl}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem*{definition}{Definition}
+\newtheorem*{example}{Example}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\DeclareMathOperator{\tr}{tr}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\conn}{\mathrm{conn}}
+\newcommand{\deck}{\mathcal D}
+\newcommand{\sig}{\mathcal S}
+\newcommand{\N}{\mathbb N}
+\newcommand{\id}[1]{\nolinkurl{#1}}
+\newcommand{\entry}[3]{\ref{#1}&\textsf{#2}&\id{#3}\\}
+\setlist{nosep}
+\setlength{\emergencystretch}{1.4em}
+\title{Five-card reconstruction and time reversal in finite orders}
+\author{Elijah Faviel\\[3pt]\small Systems Theology Research Division}
+\date{\small Working paper, December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The directed five-deck of a finite order records the isomorphism type of each induced five-point suborder with its multiplicity. We show that these data determine every order on five through nine points. For orders with a least and a greatest point the range extends through eleven. At every larger size there are examples that remain distinct even up to reversal. A census gives 183,231 different five-decks on nine points. At ten points we construct two orders that agree on all 252 five-point cards and separate them by counting comparisons on six-point cards. We also determine the reconstruction ranges for smaller cards, where allowing reversal can change the answer. For bounded orders we require in addition equal chain counts, antichain counts, interval abundances, joint degrees and three-point counts. The least size of an inequivalent pair with these data and equal directed decks, divided by the card size, tends to one, even with connected interiors. At every sufficiently large size we give height-four examples whose indistinguishable cards contain a fraction of the points tending to one. Finally, among orders of height at most three with two minimal and two maximal points in disjoint sets, five-point cards always detect failure of self-duality. A fourteen-point example shows that four can fail.
+\end{abstract}
+\smallskip
+{\small\noindent\textit{MSC 2020.} 06A07, 05C60. \quad
+\textit{arXiv classes.} math.CO, gr-qc.\par
+\noindent\textit{Keywords.} Finite posets, induced decks, causal sets, order dimension, reconstruction, time reversal.}
+
+\section{Introduction}
+An order on nine points has \(\binom95=126\) induced five-point suborders. Erase the point names on each one, keep the directions of the comparisons, and count how often each type occurs. These counts determine the original order up to isomorphism. At ten points all \(\binom{10}5=252\) cards can agree for two orders that differ even after one is reversed.
+
+We call this multiset of induced orders the \emph{directed five-deck}. More generally, the \(k\)-deck retains \(k\) points per card. For each \(n\ge k\) we ask whether equal decks force two \(n\)-point orders to be isomorphic. We also ask the weaker question in which we accept an isomorphism to the dual. In both questions the observed cards keep their directions. A bounded order has a least and a greatest point.
+
+\begin{theorem}[Reconstruction from one directed deck]\label{five}
+For \(1\le k\le5\) and \(n\ge k\), the directed \(k\)-deck reconstructs every \(n\)-point order in the indicated class exactly when \(n\) is at most the entry below.
+\[
+\begin{array}{c|cc|cc}
+&\multicolumn{2}{c|}{\text{All orders}}&\multicolumn{2}{c}{\text{Bounded orders}}\\
+k & \text{Isomorphism} & \text{Up to duality} & \text{Isomorphism} & \text{Up to duality}\\ \hline
+1&1&1&3&3\\
+2&2&3&4&5\\
+3&4&5&6&7\\
+4&6&7&8&9\\
+5&9&9&11&11
+\end{array}
+\]
+\end{theorem}
+
+For example, among the \(2\,045\) orders on seven points just one pair shares a four-deck. Its members are dual. The first failure for the five-deck already involves orders outside each other's duality class. The proof in Section~\ref{sec:census} combines a reproducible finite enumeration with the two paths in Figure~\ref{fig:paths}. A bijection matches cards across a vacant position. When a card fills every position, the parity of the number of comparisons distinguishes the orders. Removing the bounds from a deck explains the two-point shift in every row.
+
+\paragraph{How much extra information helps?}
+For a bounded order we also supply the counts of chains and antichains at every size, the distribution of open-interval sizes, the joint distribution of predecessor and successor counts, and the three-deck. Write \(N_k\) for the smallest order size at which these data together with the decks through \(k\) allow a pair inequivalent even up to duality. Write \(N_k^\conn\) for the corresponding minimum when deleting the two bounds leaves each order connected. Theorems~\ref{five}, \ref{window} and \ref{ratio} give
+\[
+ N_k=N_k^\conn=\max(8,2k+2)\quad(0\le k\le5),
+ \qquad
+ \lim_{k\to\infty}\frac{N_k}{k}
+ =\lim_{k\to\infty}\frac{N_k^\conn}{k}=1.
+\]
+The examples for the limits use several paths. An odd permutation of their labels exchanges two orders locally, while the unequal path lengths prevent a global isomorphism. Corollary~\ref{allsizes} gives a pair at every sufficiently large \(n\) even when cards omit only \((1+o(1))n/\log_2 n\) points.
+
+\paragraph{Testing self-duality.}
+A different question fixes one order and compares its deck with the deck of its dual. On the class of orders of height at most three with two minimal and two maximal points in disjoint sets, three differences of integer statistics between the two orientations decide self-duality from the five-deck at every size \(n\ge5\). A fourteen-point example defeats the four-deck (Theorem~\ref{reversal}). This assertion concerns the specific comparison with the dual. It imposes no upper bound on the size of the order.
+
+\paragraph{Related work.}
+McKay \cite[p.~455]{mckay} verified that posets on four through thirteen points are reconstructible from the \emph{set} of their one-point deletions. This covers the \(n=k+1\) cases of our positive result for \(3\le k\le5\). At \(n=9\) those cards have eight points. Schröder \cite{schroeder} constructed pairs with equal extremal and selected rank-deletion decks. Another formulation, hypomorphy, compares the restrictions on each \emph{specified} subset of a common ground set \cite{hypo}. Here the identities of the subsets are lost.
+
+Write \(P(r)\) for the undirected path on \(r\) vertices. The result of Spinoza and West \cite{sw} for pairs of paths gives equal \(k\)-decks for \(P(k)\sqcup P(k)\) and \(P(k-1)\sqcup P(k+1)\) when \(k\ge2\). Our orders use these paths as the missing comparisons between two ranks. An uncolored card of a path forest can have several choices of lower rank, especially on isolated vertices. Our bijection preserves the ranks, and we compute the entire first difference by number of comparisons. For the construction with many paths, a related use of even permutations occurs in Ivanov's examples of large overlaps between vertex-deletion decks \cite{ivanov}. Here every card of a prescribed smaller size must be matched.
+
+Finite orders also model discrete spacetime \cite{blms}. The interval terms in the action of Benincasa and Dowker \cite{bd} motivate retaining the entire interval distribution. Section~\ref{sec:global} exhibits two ten-point orders with matching interval, chain and Möbius data, only one of which admits an order embedding in the causal Minkowski plane. This is a question about the order relation alone. A companion manuscript \cite{reports} uses the ten- and twelve-point examples from Figure~\ref{fig:paths} to study the information required to distinguish two known orders from repeated random six-point samples.
+
+\section{Counting conventions}
+\begin{definition}
+A finite order (or finite causal set) is a finite set \(V\) with a transitive, irreflexive relation \(<\). Write \(P^\op\) for the reversed relation and \(P\sim Q\) if \(P\simeq Q\) or \(P\simeq Q^\op\). Height is the maximum number of points in a chain. A bounded order has a least point \(0_P\) and a greatest point \(1_P\). For two or more points they are distinct. The interior is their complement. We call it connected if it is nonempty and every two of its points can be joined by a sequence of comparable interior points. Equivalently one may follow undirected cover edges in the interior, since every comparison in a finite order refines to a saturated chain.
+\end{definition}
+
+Put \(C_j(P)=\#\{x_1<\cdots<x_j\}\) and let \(A_j(P)\) count the \(j\)-element antichains. Both count the empty set once. For any histogram \(H=(H_j)_{j\ge0}\) write \(H(X)=\sum_{j\ge0}H_jX^j\). These polynomials have finite support. Put
+\[
+ I_j(P)=\#\{(x,y):x<y,\ |\{z:x<z<y\}|=j\}.
+\]
+Thus \(I_0\) counts covers. Write \(d^+(x)=|\{y:x<y\}|\), \(d^-(x)=|\{y:y<x\}|\), and \(D(P)\) for the multiset of ordered pairs \((d^+(x),d^-(x))\). These are degrees in the transitive relation. Let \(T(P)\) count the five directed three-point types in the order antichain, one comparison, one bottom under two tops, two bottoms under one top, chain. For a fixed \(P\) of size \(n\), the linear interval action is
+\begin{equation}\label{action}
+ B_{v,c}(P)=vn+\sum_{j=0}^n c_j I_j(P),\qquad v,c_j\in\mathbb R .
+\end{equation}
+Agreement of \(n\) and \(I\) gives equality term by term for every choice of coefficients, including the linear Benincasa--Dowker actions.
+
+\begin{definition}
+The directed \(j\)-deck \(\deck_j(P)\) is the multiset of isomorphism classes of induced orders \(P|_S\), over all \(j\)-subsets \(S\). For \(j>|P|\) the deck is empty. The observation \(\sig_k\) consists of \((C,I,A,D,T)\) and \((\deck_j)_{0\le j\le k}\). A collision is a pair of bounded orders of the same size with equal \(\sig_k\) and \(P\not\sim Q\). Write \(N_k\) for the least size of a collision and \(N_k^\conn\) for the least size when both interiors are connected. The constructions below establish existence for every \(k\ge0\).
+\end{definition}
+
+Each card records the order inherited by the selected points, including a comparison whose intervening points were omitted. One can encode a card by the least strict relation matrix over all labelings. Equal decks then mean equal multiplicities of these matrices. We never identify a card with its transpose unless the two are isomorphic.
+
+Kelly's counting argument \cite[Lemma~1]{kelly} applies to induced orders and also to statistics using a bounded number of named points.
+
+\begin{lemma}[Reading tuples from a deck]\label{tuple}
+Let \(j\le k\le n\). For any function \(W\) of the equality and strict-order matrices of \(j\) named vertices, with nonnegative integer values, the sum of \(W\) over all ordered \(j\)-tuples, allowing repetitions, is determined by \(\deck_k\).
+\end{lemma}
+\begin{proof}
+Fix the number \(h\) of distinct tuple entries. In each \(k\)-card sum \(W\) over the tuples having exactly \(h\) distinct entries on that card. The result depends only on its directed isomorphism class. In the sum over the deck a given ambient tuple appears once for each extension of its support to a \(k\)-set, precisely \(\binom{n-h}{k-h}\) times. This integer is positive since \(h\le j\le k\le n\). Dividing recovers the ambient sum for support size \(h\), and summing over \(h\) proves the assertion. The empty tuple has support zero and satisfies the same count.
+\end{proof}
+The same extension count applied to a fixed \(j\)-point isomorphism class recovers its multiplicity. At \(j=3\) this gives all five entries of \(T\), and at any \(j\) it recovers \(A_j\) whenever the \(j\)-deck is available.
+
+\begin{lemma}[Rooted moments]\label{moments}
+For $d<k\le n$, put $u_x=d^+(x)$ and $v_x=d^-(x)$. For arbitrary nonnegative integer coefficients the $k$-deck determines
+\[
+     \sum_x\prod_{j=1}^d (a_j+b_j u_x+c_j v_x).
+\]
+In particular the five-deck determines every mixed degree moment of total degree at most four, even if the joint degree profile is withheld.
+\end{lemma}
+\begin{proof}
+Take a common root $x$ and $d$ further named positions $y_j$. Multiply the factors $a_j[x=y_j]+b_j[x<y_j]+c_j[y_j<x]$ and sum over all choices. Lemma~\ref{tuple} applies since at most $d+1$ distinct points occur. Summing independently at each $y_j$ gives the formula. Taking factors $u_x$ and $v_x$ in any combination yields the mixed moments.
+\end{proof}
+
+\begin{lemma}[Removing two bounds]\label{floor}
+Suppose \(P\) is obtained by adjoining distinct bounds to an interior \(H\). The decks of \(P\) through \(k\) and those of \(H\) through \(k\) determine each other. Consequently every collision at card size \(k\) satisfies \(n\ge k+3\).
+\end{lemma}
+\begin{proof}
+Regard a deck as a vector of multiplicities indexed by directed isomorphism types. Extend the operations \(b,t\) of adjoining a bottom and a top linearly to these vectors. Partition the \(j\)-subsets by their intersection with the bounds to obtain
+\begin{equation}\label{eq:capping}
+ \deck_j(P)=\deck_j(H)+(b+t)\deck_{j-1}(H)+bt\,\deck_{j-2}(H).
+\end{equation}
+Negative indices give zero and the empty card has multiplicity one. Even if different summands produce the same type, their contributions add in its coordinate. Subtracting the last two terms successively for \(j=1,\ldots,k\) recovers the interior decks. An isomorphism of interiors extends by matching the bounds, and an anti-isomorphism extends by exchanging them. Both implications are reversible because the bounds are unique. If \(n-2\le k\), the full interior occurs as a single card, so a collision is impossible. The singleton bounded order also admits no collision.
+\end{proof}
+
+\section{Two paths of missing comparisons}\label{sec:paths}
+For \(k\ge1\) arrange slots \((i,b)\) at positions \(0\le i\le k\) in two rows \(b=0,1\). Keep both slots at each intermediate position. At the left end keep only \((0,s)\), with \(s=0\) or \(1\), and at the right end keep only \((k,1)\). Each even position belongs to the lower rank and each odd position to the upper. Place every lower point below every upper point except for consecutive positions in the same row. These exceptions are the edges drawn in Figure~\ref{fig:paths}. The resulting interiors \(H_0,H_1\) have \(2k\) points each. Adjoining a bottom and a top gives \(P_k,Q_k\), respectively.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=.91cm,y=.82cm,
+  lower/.style={circle,draw=black,fill=black,minimum size=5.4pt,inner sep=0pt},
+  upper/.style={rectangle,draw=black,line width=.7pt,fill=white,minimum size=5.4pt,inner sep=0pt},
+  chosen/.style={draw=teal!65!black,line width=1pt},
+  miss/.style={black!65,line width=.8pt}]
+\foreach \s/\offset/\start/\other/\panel in {0/0/0/1/{H_0},1/7/1/0/{H_1}} {
+  \begin{scope}[shift={(\offset,0)}]
+    \fill[black!8,rounded corners=2pt] (1.7,-.38) rectangle (2.3,1.38);
+    \draw[miss] (\start,1)--(4,1) (\other,0)--(5,0);
+    \foreach \i in {0,...,5}{
+      \node[font=\footnotesize] at (\i,1.77) {\(\i\)};
+    }
+    \node at (2.5,2.55) {\(\panel\)};
+    \foreach \b in {0,1}{
+      \node[anchor=east,font=\footnotesize] at (-.38,{1-\b}) {\(b=\b\)};
+      \foreach \i in {1,...,4}{
+        \ifodd\i \node[upper] at (\i,{1-\b}) {};
+        \else \node[lower] at (\i,{1-\b}) {}; \fi
+      }
+    }
+    \node[lower] at (0,{1-\s}) {};
+    \node[upper] at (5,0) {};
+    \foreach \x/\y in {0/{1-\s},1/{1-\s},3/1,4/0,5/0}{
+       \draw[chosen] (\x,{\y}) circle[radius=6.5pt];
+    }
+  \end{scope}
+}
+\end{tikzpicture}
+\caption{The first five-deck collision. Dots are lower points and squares are upper points. Each line deletes a comparison. The circled five-subsets miss position \(2\) (shaded). Exchanging the rows to its left takes one circled card to the other. Both have the same four comparisons.}
+\label{fig:paths}
+\end{figure}
+
+Each designated rank contains \(k\) points, counting isolated vertices on their assigned side. The two rows of \(H_0\) contain \(k,k\) points and those of \(H_1\) contain \(k-1,k+1\). We count how much of this difference first becomes visible at size \(k+1\).
+
+\begin{theorem}[Path decks and the separation polynomial]\label{path}
+The interiors agree on all directed decks through \(k\), as do \(P_k,Q_k\). For an order \(H\) let \(F_H(X)=\sum_{|S|=k+1}X^{e(S)}\), where \(e(S)\) counts the comparable pairs in \(S\). Then
+\[
+ F_{H_1}(X)-F_{H_0}(X)=F_{Q_k}(X)-F_{P_k}(X)
+     =X^{\lfloor (k-1)^2/4\rfloor}(1-X)^k .
+\]
+For each pair the numbers of \((k+1)\)-cards with an even number of comparisons differ in absolute value by \(2^{k-1}\). Thus \(H_0\not\sim H_1\) and \(P_k\not\sim Q_k\).
+\end{theorem}
+\begin{proof}
+A subset of an interior with at most \(k\) points misses at least one of the \(k+1\) positions. Let \(g\) be the first missing position. Exchange rows strictly to its left and leave everything to its right unchanged. This gives a subset in the other interior, including when \(g=0\), since then neither left endpoint is used. The map preserves the ranks. A deleted comparison joins consecutive positions in a single row, so its two selected endpoints either both change rows or both stay put. The same test preserves comparisons. The first missing position is unchanged and the inverse applies the same exchange. Equation~\eqref{eq:capping} now gives equality of the bounded decks. At size \(k+1\) the same equation cancels all contributions involving at least one bound.
+
+For the interior difference at size \(k+1\), subsets with a gap still cancel. Each remaining subset selects one point at every position. Its rows start at \(s\) and end at \(1\). Let \(J\subseteq\{1,\ldots,k\}\) consist of the steps at which the row changes. Starting from the right recovers the chosen points and gives \(s=1\) for \(|J|\) even and \(s=0\) for \(|J|\) odd. Of the \(\lfloor(k+1)^2/4\rfloor\) possible cross-rank comparisons, \(k-|J|\) are missing. Therefore
+\[
+ F_{H_1}-F_{H_0}
+ =\sum_{J\subseteq\{1,\ldots,k\}}(-1)^{|J|}X^{\lfloor(k-1)^2/4\rfloor+|J|}.
+\]
+The binomial theorem yields the polynomial. Its value at \(-1\) is twice the difference of the even-card counts since both decks have the same size. Reversal preserves the number of comparable pairs, so this difference also rules out duality.
+\end{proof}
+
+\begin{example}[The first six-point difference]
+For \(k=5\), the coefficient of \(X^e\) in each interior polynomial counts six-subsets with \(e\) comparable pairs. The two rows below sum to \(\binom{10}{6}=210\) each.
+\[
+\begin{array}{c|rrrrrrr|r}
+ e&3&4&5&6&7&8&9&\text{even total}\\ \hline
+ H_0&6&12&75&72&44&0&1&84\\
+ H_1&6&13&70&82&34&5&0&100\\ \hline
+ H_1-H_0&0&1&-5&10&-10&5&-1&16
+\end{array}
+\]
+To reproduce a row, among the six selected points count the \(a\) dots and the \(b\) squares, then subtract the number of selected line segments in Figure~\ref{fig:paths} from \(ab\). The last row gives \(X^4(1-X)^5\). Adjoining the two bounds raises the even totals to \(424\) and \(440\). These same two pairs define the sampling experiments in \cite{reports}.
+\end{example}
+
+\begin{proposition}[Global data and connectivity]\label{profiles}
+For \(k\ge3\), \(P_k,Q_k\) agree on all five invariants and all actions \eqref{action}. For \(k\ge4\) both interiors are connected.
+\end{proposition}
+\begin{proof}
+Each rank has \(k\) interior points. Across the two paths there are \(2k-2\) missing edges. Each rank contains two missing-degree-one vertices and \(k-2\) missing-degree-two vertices. Before removing the reserved endpoints each column is a path, and after their removal the two remaining paths have at least two vertices when \(k\ge3\). Counting endpoints by parity gives two per rank. Thus the number of interior comparisons is \(E=k^2-2k+2\). The degree pairs are
+\[
+\begin{array}{c|c}
+\text{multiplicity}&(d^+,d^-)\\ \hline
+1\text{ each}&(2k+1,0),(0,2k+1)\\
+2\text{ each}&(k,1),(1,k)\\
+k-2\text{ each}&(k-1,1),(1,k-1).
+\end{array}
+\]
+The interior has no three-chain. Choosing any subset of the two bounds yields
+\[
+ C(X)=(1+X)^2(1+2kX+EX^2).
+\]
+The \(E\) cross comparisons and the \(2k\) exterior covers give \(k^2+2\) empty intervals. The intervals from the bottom to an upper vertex and from a lower vertex to the top have as many intermediate points as that vertex has interior neighbors. The interval between the bounds has \(2k\) points. Consequently
+\[
+ I(X)=k^2+2+(2k-4)X^{k-2}+4X^{k-1}+X^{2k}.
+\]
+This also gives equality of the actions.
+
+An antichain meeting both ranks is a complete bipartite subgraph of the missing graph. A path forest has maximum degree two and has no square. Its mixed antichains are therefore single edges or a vertex of degree two together with its two neighbors. The latter triples have unique centers. Counting same-rank subsets, mixed subsets, and singleton bounds gives
+\[
+ A(X)=2(1+X)^k-1+2X+(2k-2)X^2+(2k-4)X^3.
+\]
+The three-decks agree by Theorem~\ref{path}, proving equality of \(T\).
+
+For connectivity in the interior comparability graph take \(o=(0,s)\). It is adjacent to both points at position three and to \((1,1-s)\). Each point \((2,b)\) joins \((3,1-b)\). Each point at an even position at least four joins \((1,1-s)\). Every point at an odd position joins \(o\) except possibly \((1,s)\), which joins \((2,1-s)\). These listed intermediate points are interior since \(k\ge4\). This constructs paths from all vertices to \(o\).
+\end{proof}
+
+\section{The exact reconstruction ranges}\label{sec:census}
+\begin{proof}[Proof of Theorem~\ref{five}]
+\emph{Generating the orders.}
+Begin with the empty order. Given an order, append one maximal point with strict past any down-set of size at least the largest existing past size, initially zero. Here a down-set contains every predecessor of each of its members, precisely the condition for transitivity at the new point. Conversely, a vertex of largest strict past is maximal since a strict successor would have a larger past. Deleting this vertex leaves all other pasts intact. Reversing the deletion proves by induction that the enumeration reaches every order.
+
+\emph{Testing isomorphism.}
+Write each strict past as a binary mask, with bit \(i\) denoting point \(i\), starting at zero. Sort the vertices by the pair \((d^-,d^+)\) in increasing lexicographic order. This is a linear extension because the first coordinate increases strictly along comparisons. Among all permutations within tied classes choose the least tuple of predecessor masks, relabeling the bits along with the vertices. An isomorphism preserves the degree classes, and equality of the resulting tuples gives an isomorphism. If all the members of a class have identical predecessors and successors, any permutation of that class fixes the relation, so one ordering suffices. Keep one copy of each tuple.
+
+\emph{Counting decks.}
+For every \(k\)-subset recompute the degrees and the canonical tuple on the induced order. For \(k\le4\) the sorted list of these tuples is the deck key. For \(k=5\) precompute a type number \(i\) for each strictly triangular five-point matrix by the same canonicalization. Only transitive matrices occur as cards. Set \(w=\lfloor\log_2\binom n5\rfloor+1\) and add \(2^{wi}\) for each card of type \(i\). In base \(2^w\) every digit fits without carry, so equality of the resulting integers is exact equality of decks.
+
+The upper row gives the number of isomorphism types at each size, agreeing with the enumeration of Brinkmann and McKay \cite[Table~1]{bm}. The other rows give numbers of distinct directed decks. Blank entries lie outside the computation.
+\[
+\begin{array}{c|rrrrrrrrr}
+n&1&2&3&4&5&6&7&8&9\\ \hline
+\text{orders}&1&2&5&16&63&318&2\,045&16\,999&183\,231\\ \hline
+k=1&1\\
+k=2&&2&4\\
+k=3&&&5&16&62\\
+k=4&&&&16&63&318&2\,044\\
+k=5&&&&&63&318&2\,045&16\,999&183\,231
+\end{array}
+\]
+Exactly three cells fall one short of the order count. Each has one repeated key, with the following two predecessor tuples.
+\[
+\begin{array}{cc|ll}
+k&n&\text{First order}&\text{Second order}\\ \hline
+2&3&(0,0,3)&(0,1,1)\\
+3&5&(0,0,2,3,11)&(0,0,2,6,7)\\
+4&7&(0,0,0,2,4,6,21)&(0,0,0,4,4,3,22)
+\end{array}
+\]
+Transposing the first relation and canonicalizing gives the second in every row. Thus the sole obstruction at each of these sizes is a dual pair. The accompanying \id{five_deck.py} performs the computation, starting from the empty tuple. Its default run checks size-five cards. The option \texttt{--small} checks the four other rows and the three transpositions.
+
+\emph{All larger sizes.}
+The first untested size in each row is \(2k\). For any \(r\ge0\), put a common \(r\)-point chain below each of \(H_0,H_1\), retaining every comparison from the chain to the interior. A card splits into a selected chain subset and an old card. Theorem~\ref{path} therefore gives equal decks through \(k\). At size \(k+1\), all cards using at least one added point cancel in the difference of the comparison polynomials. The surviving difference is still \(X^{\lfloor(k-1)^2/4\rfloor}(1-X)^k\), so duality is impossible as well. This proves the two columns for all orders.
+
+\emph{Bounded orders.}
+For \(n\ge k\), counting extensions recovers every smaller deck from the \(k\)-deck. Lemma~\ref{floor} then recovers the interior decks through \(k\). If \(n-2<k\) one reads off the entire interior, and otherwise the first two columns apply to size \(n-2\). Conversely the same lemma transfers every counterexample by adjoining bounds. This adds exactly two to each cutoff. The singleton case for \(k=1\) is immediate.
+\end{proof}
+
+\begin{corollary}[Every size from twelve onwards]\label{fiveglobal}
+There is a collision for \(\sig_5\) on \(n\) points if and only if \(n\ge12\). At every such size both interiors can be connected. In particular \(N_5=N_5^\conn=12\).
+\end{corollary}
+\begin{proof}
+The lower bound follows from Theorem~\ref{five}. For \(n=12\), use Proposition~\ref{profiles}. For larger \(n\) place the extra chain of the preceding proof below the ten-point interiors before adjoining the bounds. Each old interior has the same degree profile as its partner by deleting the two extreme entries and subtracting one from both coordinates of every remaining pair. Its chains, antichains and intervals also agree by the height-two construction.
+
+For a chain of size \(r\), the interior chain polynomial acquires a factor \((1+X)^r\). Nonempty antichains lie wholly on one side. Each old point gains \(r\) predecessors, and the degrees of the new points depend only on their positions. A new interval from chain point \(i\), numbered \(1,\ldots,r\), to old point \(y\) has \(r-i+d^-_{\rm old}(y)\) points. These rules preserve all profiles, including after adjoining the two bounds. The three-deck follows from the five-deck. The old interiors are connected and every new point is comparable to them all. The separation polynomial in the preceding proof rules out isomorphism and duality.
+\end{proof}
+
+\section{Small collisions with the five global invariants}
+In the preceding census we used only the deck. At smaller card sizes, equal decks can conceal differences in the global counts. We first locate the threshold for two of these counts and then for all five.
+
+\begin{theorem}[Small bounded orders]\label{small}
+Chains and intervals determine every bounded order of size at most six up to \(\sim\). At seven there is one unordered pair of distinct \(\sim\)-classes with equal data. Both representatives are graded of rank four. Adjoining any one of \(A,D,T\) restores uniqueness up to \(\sim\) through size seven. For \(D\) one may also allow simultaneous interchange of the two degree coordinates.
+\end{theorem}
+\begin{proof}
+Remove both bounds. Every strict order on the remaining \(m=n-2\) vertices has a linear extension, obtained by removing successive minimal vertices. Hence its matrix in that enumeration is strictly upper triangular. Conversely every transitive such matrix gives a bounded order by adjoining the bounds. Any interior isomorphism or anti-isomorphism extends uniquely on the bounds. For \(n=0\) the bounded class is empty and for \(n=1\) it is a singleton up to isomorphism.
+
+Here is the finite reduction, including the arithmetic for reproducing the classification. For an upper triangular matrix \(R\), let \(e\) be its number of ones and \(t=\sum_{i<j<l} R_{ij}R_{jl}\). The two- and three-chain counts after bounding are
+\[
+ e+2m+1,\qquad t+2e+m.
+\]
+The interior pairs contribute their own interval sizes. The pairs \((0_P,x)\) and \((x,1_P)\) contribute bins \(d^-_R(x)\) and \(d^+_R(x)\) and the pair of bounds contributes bin \(m\). These formulas count every pair exactly once. The chain generating polynomial of the bounded order is \((1+X)^2\sum_j C_j(R)X^j\), since each bound may be included independently.
+
+For clarity the following enumeration uses the full polynomials. The formal five-point interior check can discard entries, keeping \(C_2,C_3,I_0,I_1,I_2,I_3\). A precise short recurrence for the full enumeration follows. For \(m=0,\ldots,5\) visit the \(2^{\binom m2}\) binary strings, assigning bits to pairs \(i<j\) in lexicographic order. Discard a string if some \(R_{ij}R_{jl}(1-R_{il})=1\). Compute the chain polynomial by visiting subsets \(S\) and incrementing coefficient \(|S|\) when \(\sum_{i,j\in S}R_{ij}=\binom{|S|}{2}\). Compute \(I\) as above. Under the resulting key store the least row-major binary matrix among permutations of \(R\) and its transpose. Two stored matrices are equal exactly when the two interiors are equivalent. The resulting enumeration is
+\[
+\begin{array}{c|rrrrrr}
+m&0&1&2&3&4&5\\ \hline
+\text{distinct stored matrices}&1&1&2&4&12&39\\
+\text{distinct }(C,I)\text{ keys}&1&1&2&4&12&38
+\end{array}
+\]
+The sums and comparisons just specified include all entries of the matrices, also their zeros. Equivalently one can generate the tested strings a column at a time, allowing the predecessor set of the new vertex to be any down-set of the preceding columns. This gives the same recurrence with the transitivity test applied incrementally.
+
+For the exceptional key, label the bounds \(0,6\). In each interior put \(1<2,3,4,5\). For \(U\) add \(2<3,4,5\). For \(V\) add \(2<4\) and \(3<4,5\). These lists give the full interior comparisons. The common chain coefficients are \((1,7,18,22,13,3)\) and the interval coefficients are \((8,4,3,1,1,1)\). Each omitted coefficient vanishes. The successive interior ranks are \(\{1\},\{2\},\{3,4,5\}\) in \(U\) and \(\{1\},\{2,3\},\{4,5\}\) in \(V\). In both orders the greatest point has rank four. The former has one three-antichain and the latter has none. This distinguishes the two classes even under reversal and accounts for the entire excess of one matrix over the number of keys. It also separates their three-decks. The degree pair \((4,2)\) occurs in \(U\), while neither \((4,2)\) nor \((2,4)\) occurs in \(V\). Thus any of the three refinements separates the exceptional pair.
+\end{proof}
+
+\begin{proposition}[Eight-event witnesses]\label{eight}
+Eight is the least size of a five-invariant collision up to \(\sim\). At this same size a pair with connected interiors agrees through the three-deck.
+\end{proposition}
+\begin{proof}
+The lower bound follows from Theorem~\ref{small} using \(A\). For the first witness adjoin bounds \(0,7\) to the two interiors whose comparisons are listed here.
+\[
+\begin{array}{c|l}
+U'&(1,3),(2,3),(2,5),(4,5),(4,6)\\
+V'&(1,3),(1,4),(2,3),(2,4),(5,6).
+\end{array}
+\]
+The first interior is an alternating six-vertex path, the second a square and an edge. In each there are three lower and three upper points and five interior comparisons. Reading the two edge lists gives interior degrees \(1,2,2\) on each rank of each order. The chain and interval polynomials are
+\[
+ (1+X)^2(1+6X+5X^2),\qquad 11+2X+4X^2+X^6.
+\]
+For an antichain, inspection of the six interior vertices gives \(1+6X+10X^2+4X^3\). Adjoining the two bounds adds \(2X\). One may obtain the same coefficients by choosing a subset of the lower rank and then any subset of its common nonneighbors in the upper rank. Each interior point gains one predecessor and one successor from the bounds. Counting triples by their number of comparisons and orienting the two-edge triples gives \(T=(4,12,12,12,16)\). For instance a vee is counted by the incomparable pairs in each successor set, and summing over the bottom vertex counts it exactly once. There is no induced four-point square in \(U'\) and one in \(V'\). A square here is the order with two lower and two upper vertices and all four cross comparisons. A bound cannot belong to such a card. The square is self-dual, so it separates the pair in both orientations.
+
+For the connected witness the full successor masks in vertex order \(0,\ldots,7\) are
+\[
+ (254,240,160,192,192,128,128,0),\quad
+ (254,240,192,192,160,128,128,0).
+\]
+Bit \(j\) of row \(i\) denotes \(i<j\). In each interior, point 1 lies below 4, 5 and 6, and points 2 and 3 each lie below 5 or 6. These comparisons connect all six points. To verify the small counts from these rows, for each subset mask \(s\) let \(b(s)=\sum_{i\in s}|R_i\cap s|\), writing masks as sets. Count chains where \(b(s)=\binom{|s|}{2}\), antichains where \(b(s)=0\), and intervals by the pair formula in Theorem~\ref{small}. For triples of two comparisons distinguish a vertex of outdegree two from one of indegree two. These tests yield equal five-invariant data, as detailed immediately below. For the next deck count the masks of size four with \(b(s)=1\). The counts are two and three, respectively. Reversal preserves \(b(s)\), proving inequivalence. Equality of the three-decks includes the smaller decks by the extension count.
+\end{proof}
+
+For the connected pair the coefficient lists, starting at index zero, are
+\[
+\begin{array}{c|l}
+ C&(1,8,19,19,8,1)\\
+ I&(10,5,1,2,0,0,1)\\
+ A&(1,8,9,3)\\
+ T&(3,11,11,12,19)
+\end{array}
+\]
+The common multiset \(D\) consists of \((7,0),(4,1),(2,2),(1,3),(1,4),(0,7)\) and two copies of \((2,1)\). The two eight-point constructions serve different purposes. The path versus square comparison displays a four-point obstruction, while the second construction attains the minimum with both interiors connected.
+
+\begin{theorem}[Uniform linear bounds]\label{window}
+For every \(k\in\N\),
+\[
+ \max(8,k+3)\le N_k\le N_k^\conn\le\max(8,2k+2).
+\]
+Both minima equal eight for \(0\le k\le3\).
+\end{theorem}
+\begin{proof}
+A connected collision is also eligible for the unrestricted minimum. Proposition~\ref{eight} supplies a connected pair for all four card sizes \(0,1,2,3\), and gives the size floor eight. For \(k\ge4\), Theorem~\ref{path} separates the two orders on \(2k+2\) events up to duality, and Proposition~\ref{profiles} gives both connectedness and the remaining equalities. These witnesses make both sets of sizes nonempty, so their natural-number infima are attained minima. Apply Lemma~\ref{floor} to an attaining pair.
+\end{proof}
+
+Combining Theorems~\ref{five} and~\ref{window} gives \(N_4=N_4^\conn=10\) using the four-deck alone for the lower bound. The next calculation gives a second proof for the combined observations. It compresses the degree profile and four-deck into just two integers.
+
+\begin{theorem}[Exact four-deck onset]\label{four}
+One has \(N_4=N_4^\conn=10\). In fact on at most nine events a bounded order is determined up to \(\sim\) by the pair
+\[
+ d=\sum_x(d^+(x)+9d^-(x))^4,\qquad
+ q=\sum_{|S|=4}\left(\sum_{x\in S}d^+_S(x)^2\right)^3 .
+\]
+Here \(d^+_S(x)\) is the number of successors of \(x\) in \(S\).
+\end{theorem}
+\begin{proof}
+For the finite part it suffices to check all interiors of size \(m\le7\). We give the enumeration in a form that does not require a library of posets. Start the list \(E_0\) with the empty matrix. Given \(R\in E_m\), for every subset \(B\subseteq[m]\) check \(R_{ij}=1,\ j\in B\Rightarrow i\in B\). For each passing subset append a last vertex with predecessor column \(B\) and zero successor row. Keep one copy of each resulting matrix up to simultaneous permutations of its rows and columns. Deleting the last point of a linear extension gives the preceding order, and the predecessor column is down-closed. Conversely the down-closure test is exactly transitivity for triples ending at the new point.
+
+Bound each matrix as in Theorem~\ref{small}. For reproduction, the arithmetic part of the recurrence is written below using masks, \(\#\) for population count, and \(r_i\) for a successor mask of the bounded matrix.
+\[
+\begin{aligned}
+ h_i&=\textstyle\sum_j [i\in r_j],&
+ d&=\textstyle\sum_i(\#r_i+9h_i)^4,\\
+ v(s)&=\textstyle\sum_{i\in s}\#(r_i\cap s)^2,&
+ q&=\textstyle\sum_{\#s=4} v(s)^3 .
+\end{aligned}
+\]
+Grouping the representatives by the pair \((d,q)\) gives the following check sums. They use directed isomorphism when forming \(E_m\).
+\[
+\begin{array}{c|rrrrrrrr}
+ m&0&1&2&3&4&5&6&7\\ \hline
+ |E_m|&1&1&2&5&16&63&318&2045\\
+ \#\{(d,q)\}&1&1&2&5&16&63&318&2044
+\end{array}
+\]
+Here is the complete tie check. Encode the interior relation by \(\sum_{i<j}R_{ij}2^{8j+i}\), using indices starting at zero. Representatives for the one repeated key \((29721028,92916)\) are \(\mathtt{b060101000000}\) and \(\mathtt{d030201000000}\) in hexadecimal. Substitution in the bit formula shows that \(i\mapsto6-i\) carries the first matrix to the transpose of the second. Thus every repeated key has one \(\sim\)-class. The trivial sizes zero and one are disposed of as in Theorem~\ref{small}. The formal certificate performs the same down-set extension test, supplies a relabeling for each retained extension, and compares adjacent keys after sorting.
+
+The first score is a function of \(D\), and the second is a sum over the directed four-deck. Hence no collision for \(\sig_4\) occurs below ten. The connected witness at \(k=4\) in Theorem~\ref{window} has ten points and attains both minima.
+\end{proof}
+
+\begin{proposition}[Three smaller witnesses]\label{improve}
+For \(k=7,8,9\) there are connected collisions on \(15,16,18\) events, respectively. These give strict upper bounds below \(2k+2\) for both minima.
+\end{proposition}
+\begin{proof}
+In each case take two bounds and a bipartite interior with six lower vertices \(i=2,\ldots,7\) and \(u=7,8,10\) upper vertices numbered from 8. In the following table each entry is a full successor mask of a lower vertex, with the bit for top \(1\) included. The bottom 0 precedes every other vertex, and each upper vertex precedes just 1.
+\begin{center}\small
+\begin{tabular}{ccrrrrrr}
+\toprule
+\(k\)&side&2&3&4&5&6&7\\ \midrule
+7&\(P\)&30722&26114&21762&12802&6402&3586\\
+ &\(Q\)&27650&22018&28930&12802&6402&3586\\
+8&\(P\)&61442&52226&41730&7682&18690&4866\\
+ &\(Q\)&61442&52226&41730&7682&20738&2818\\
+9&\(P\)&245762&208898&166914&84482&42498&11010\\
+ &\(Q\)&245762&205826&169986&84482&42498&11010\\
+\bottomrule
+\end{tabular}
+\end{center}
+We give the strip computation establishing deck equality. A strip retains a subset of one rank and the whole opposite rank. To classify a lower strip with selected rows \(A\), permute the rows in \(A\), encode each restricted column as a binary integer in that order, and take the lexicographically least sorted tuple of these integers. This tuple and \(|A|\) determine the rank-preserving type, since columns with identical masks can be paired after the row permutation. Transposing the matrix gives the analogous upper-strip test. For the lower and upper ranks use respective cutoffs \((a,b)=(3,3),(3,4),(4,4)\).
+
+Here are the finite calculations in reproducible form. In the recurrence \(M\) denotes just the six-by-\(u\) incidence matrix, and \(\operatorname{sort}\) sorts a sequence into increasing order. For every \(h\) from zero to the appropriate cutoff form the multiset
+\[
+ \left[\,
+ \min_{\pi:[h]\simeq A}\operatorname{sort}_{j}
+       \left(\sum_{i=0}^{h-1}2^i M_{\pi(i),j}\right):
+             A\subseteq\operatorname{rows}(M),\ |A|=h\,\right].
+\]
+The number of distinct tuples at each \(h\) is recorded below. The last column counts keys with unequal multiplicity between the two sides, summed over all tested sizes and both ranks.
+\[
+\begin{array}{c|l|l|c}
+ k& M&M^{\mathsf T}&\text{unequal multiplicities}\\ \hline
+7&1,2,5,12&1,3,7,18&0\\
+8&1,2,6,17&1,2,7,19,41&0\\
+9&1,1,3,7,14&1,3,11,37,106&0
+\end{array}
+\]
+Each matrix entry is one bit of a displayed mask. At most \(4!\) permutations are needed per strip key. A \(j\)-card for \(j\le k\) either uses at most \(a\) lower points or uses more than \(a\) and at most \(b\) upper points, since \((a+1)+(b+1)>k\). In the first class match the lower strips and transport the selected upper subset along each strip isomorphism. In the second class match the upper strips and transport the selected lower subset. Each transport is invertible, preserves the class, and extends by the identity on any selected bounds. This proves equality with multiplicity.
+
+The bounded orders have at most four points in a chain, so their chain counts follow from the decks. The one-row and one-column strips give the degree distributions on both ranks, which also determine the interval counts by the calculation of Proposition~\ref{profiles}. The three-deck gives \(T\). For the remaining antichain bins pair the six lower vertices, in order, with the upper vertices of zero-based indices
+\[
+ (3,1,0,5,4,2),\quad (4,2,0,3,6,1),\quad (6,5,3,8,2,0)
+\]
+respectively. These are six disjoint comparisons on both sides. They extend to a partition into \(u\) chains by using each remaining upper vertex alone and placing the two bounds on the chain with upper index zero. Thus no antichain exceeds \(u\). For \(k=9,\ u=10\) the only additional bin is size ten. Such an antichain must meet every chain. The last two rows of the table give every lower vertex an upper neighbor with index in \(\{1,4,7,9\}\). Each such neighbor forms an entire singleton chain. A bound is comparable to every vertex. Hence the unique size-ten antichain is the entire upper rank. All smaller required bins follow from the decks.
+
+In each incidence matrix every interior vertex lies within graph distance three of vertex 5. This can be checked by starting at the singleton \(\{5\}\) and adjoining the opposite neighbors three times, retaining earlier points. Inequivalence can be checked with the same strip key on all six rows. For \(k=7\) the keys start \((3,13,21,26)\) and \((3,13,21,27)\). For \(k=8\) they start \((3,7,12,21,28)\) and \((3,7,12,21,25)\). For \(k=9\) they start \((1,2,7,12,21,25)\) and \((1,2,7,12,21,26)\). Every interior vertex has a neighbor, so the lower and upper ranks are intrinsic. In all three cases \(6\ne u\), ruling out an anti-isomorphism as well. Finally \(15<16,\ 16<18,\ 18<20\).
+\end{proof}
+
+\section{Cards containing almost all the points}\label{sec:asymptotic}
+The two paths in Figure~\ref{fig:paths} need an entire vacant position before the rows can be exchanged. With \(t\) paths, only two vacancies in a single position are needed. A permutation of the paths must act differently on the two whole orders while leaving room for such a partial exchange. We enforce this by a parity rule on subsets of the path labels.
+
+\begin{proposition}[Signed faces with unequal arms]\label{signed}
+Let \(t\ge4,\ L\ge2\) and \(k<(t-1)L\). There is a collision for \(\sig_k\) with connected interiors on
+\[
+ n(t,L)=(t+2)2^t+tL+\binom t2-1
+\]
+points.
+\end{proposition}
+\begin{proof}
+\emph{The two orders.}
+Use the ordered label set \([t]=\{0,\ldots,t-1\}\) and signs in \(\mathbb Z/2\). A face is a nonempty support \(S\subseteq[t]\) together with a sign \(c\). Keep both signs except on the full support, where only \(\epsilon\) is allowed. Join a face \((S,c)\) to its nonempty children
+\[
+ (S\setminus\{i\},\,c+|\{j\in S:j<i\}|\bmod2).
+\]
+Replace each such incidence by a path of length two. Join the two singleton faces of each label by a path of length four with fresh internal vertices. Attach a path with \(L+i\) new vertices to the sign-zero singleton of label \(i\). Write \(G_\epsilon\) for this undirected graph of missing comparisons. Its bipartition places the faces in the lower part and the incidence midpoints in the upper part. The length-four joins alternate, and the first new vertex on an attached path is upper. Form the height-two interior by comparing a lower to an upper exactly when they are nonadjacent in \(G_\epsilon\). Adjoin a bottom and a top.
+
+There are \(2^{t+1}-3\) faces. Summing the number of deletions over all subsets with both signs would give \(t2^t\), from which we subtract \(2t\) deletions from singletons and \(t\) from the discarded full face. Hence the number of incidence midpoints is \(t2^t-3t\). Add \(3t\) internal vertices on the singleton joins, \(tL+\binom t2\) attached vertices and the two bounds. The sum is \(n(t,L)\).
+
+\emph{Local isomorphisms.}
+For a permutation \(\pi\) of labels, send \((S,c)\) to \((\pi S,c+\operatorname{inv}_S(\pi))\), where the last term is the parity of the inversions of \(\pi\) on \(S\). Removing a label \(i\) changes the inversion parity by its old rank plus its new rank modulo two. Indeed each other label changes its order relative to \(i\) precisely when it contributes to exactly one of those ranks. Thus the map commutes with taking signed children. A transposition interchanges the full signs and transports singleton faces without changing their signs. Extend it across all the subdivided paths in the center.
+
+Call the new paths the tails, retaining their singleton attachment points in the center. On tail \(i\) number the new vertices \(g=0,1,\ldots,L+i-1\) starting next to the singleton. Row \(g\) consists of the vertices in position \(g\) on the various tails. For a transposition \((a\,b)\) and \(g<L\), exchange the prefixes of tails \(a,b\) at positions \(0,\ldots,g-1\), keeping every tail position fixed at \(g\) and beyond. Use the preceding transposition on the center and fix the bounds. This bijection respects the bipartition. The only possible discrepancies in missing edges meet slot \((g,a)\) or \((g,b)\). This holds also at \(g=0\), where the cut is at the singleton attachment.
+
+On a \(j\)-card with \(j\le k\), some row \(g<L\) contains at most \(t-2\) selected tail positions. Otherwise the first \(L\) rows alone would use at least \((t-1)L\) vertices. Take the first such row and the first two vacant labels there, as in Figure~\ref{fig:tails}. The exchange preserves row occupancies and fixes the chosen row pointwise. Hence the inverse selects the same transposition. Both possible discrepancies meet omitted points, so we obtain a bijection of directed cards.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1.02cm,y=-.48cm,
+  slot/.style={circle,draw=black!60,fill=white,minimum size=5.2pt,inner sep=0pt},
+  hit/.style={slot,draw=black,fill=black}]
+\foreach \side/\offset/\filled in {0/0/2,1/6.4/0}{
+  \begin{scope}[shift={(\offset,0)}]
+    \node at (1.5,-2.35) {\(G_{\side}\)};
+    \fill[black!8] (-.48,1.55) rectangle (3.48,2.45);
+    \foreach \i in {0,...,3}{
+      \node[font=\footnotesize] at (\i,-1.05) {\(\i\)};
+      \pgfmathtruncatemacro{\lastpos}{3+\i}
+      \draw[black!50] (\i,0)--(\i,\lastpos);
+      \foreach \g in {0,...,\lastpos}{\node[slot] at (\i,\g) {};}
+      \node[hit] at (\i,0) {};
+    }
+    \foreach \g in {0,...,6}{\node[font=\footnotesize,anchor=east] at (-.51,\g) {\(\g\)};}
+    \foreach \i/\g in {1/1,3/1,\filled/1,1/2,3/2,0/3,3/4}{
+      \node[hit] at (\i,\g) {};
+    }
+    \foreach \i in {0,2}{
+      \draw[teal!65!black,rounded corners=2pt,line width=.9pt]
+         ({\i-.2},-.45) rectangle ({\i+.2},1.4);
+    }
+  \end{scope}
+}
+\draw[->,thick] (4,2)--(5.15,2) node[midway,above] {\((0\,2)\)};
+\end{tikzpicture}
+\caption{An eleven-point card with \(t=L=4\). Only the tails of the missing graphs are shown. Each column is one tail. Filled dots mark selected points. Row \(2\) is the first with two vacancies, at labels \(0,2\). Exchange the two outlined prefixes and apply the same transposition in the center. The rest of each tail stays in place.}
+\label{fig:tails}
+\end{figure}
+
+\emph{All five invariants.}
+Fix four distinct labels \(a,b,c,d\). A chain misses the pair of slots with labels \(a,b\) at position zero, or it misses the pair \(c,d\) at position zero, since distinct vertices of that row are incomparable. An antichain misses the pair \(a,b\) at zero or the pair \(c,d\) at one, since every vertex of one pair is comparable to every vertex of the other, because their labels are distinct. Use the cut for the first missed pair, taking the pairs in the indicated order. Each of the two available transports fixes membership of both exceptional pairs, so its inverse uses the same rule. This gives bijections on chains and antichains of every size. Triples agree by the three-deck correspondence, applicable since \(3<(t-1)L\), even if \(k<3\).
+
+For degrees, match the centers by the transposition \((a\,b)\) and match all tail positions identically. The whole neighborhood of any center vertex is transported using the cut at position one on \(a,b\). The center incidences and its possible contact with position zero are preserved, and no center vertex touches position one in the missing graph. For a tail vertex on \(a\) or \(b\), relabel the center by \((c\,d)\) and keep all tails fixed when matching its neighborhood. For a tail vertex on another label use \((a\,b)\) in that same rule. These local bijections preserve both directed degrees at each matched vertex. The interval counts follow because interior comparisons are covers and an interval between a bound and an interior point counts the latter's interior predecessors or successors. The interval between the bounds has the fixed interior size.
+
+Every lower interior vertex is comparable to all but at most one label on path row zero, and every upper vertex is comparable to all but at most one label on row one. These facts follow directly from the missing edges at the path attachment and between consecutive positions. Two lower points have a common neighbor on row zero since \(t\ge4\). Every upper point has a neighbor on row one, whose points are lower. The interiors are connected.
+
+\emph{Recovering the sign.}
+Every vertex of either part has an interior comparison, so the two ranks are recognized as sources and sinks of the strict interior order. An isomorphism or anti-isomorphism would thus preserve the unoriented missing graph. Its vertices of degree at least three are exactly the faces. A face of size at least three has at least three deletion neighbors (through distinct incidence midpoints). A two-face has two deletions and a proper-support extension. A singleton has two distinct proper-support extensions and a neighbor on its length-four join. All auxiliary vertices have degree at most two. Two distinct faces have a common neighbor exactly when they are joined by a subdivided ordinary incidence.
+
+The leaves are exactly the far ends of the attached paths. Following a leaf through degree-two vertices to its first face measures the length \(L+i\), which fixes the label \(i\) and the sign-zero singleton at that end. Its partner singleton is identifiable by the four-edge path with three internal nonface vertices that lie off the attached paths. Indeed ordinary incidence midpoints lead directly from face to face in two steps, and the only remaining such internal vertices belong to a length-four join. All singleton faces are therefore fixed with their labels and signs.
+
+Induct on support size. Every nonempty child of a face \(x\) of size at least two is already fixed. Its image must be adjacent by ordinary incidence to each of these fixed children. If it were a child of one of them, it would be a smaller, already fixed face, violating injectivity. Hence it is a parent of every child. The union of the child supports is the support of \(x\), and the parent has that same size by the incidence rule. Any one child then recovers the parent sign by adding the rank of the deleted label. This forces the image of the full face to have sign \(\epsilon\), although the other graph retains only sign \(\epsilon+1\). This contradiction excludes isomorphism and duality and completes the construction.
+\end{proof}
+
+\begin{theorem}[Asymptotic minima]\label{ratio}
+Both \(N_k/k\) and \(N_k^\conn/k\) tend to \(1\) as \(k\to\infty\).
+\end{theorem}
+\begin{proof}
+Fix \(t\ge4\). For \(k\ge t-1\), put \(L=\lfloor k/(t-1)\rfloor+1\). Then \(L\ge2\) and \((t-1)L>k\). Proposition~\ref{signed} gives
+\[
+ N_k^\conn\le (t+2)2^t+t\lfloor k/(t-1)\rfloor+t+\binom t2-1 .
+\]
+The terms independent of \(k\) are fixed for this choice of \(t\). Thus \(\limsup_k N_k^\conn/k\le t/(t-1)\). Taking \(t\) arbitrarily large bounds the limsup by 1. Lemma~\ref{floor} and \(N_k\le N_k^\conn\) squeeze both ratios to 1.
+\end{proof}
+
+\begin{corollary}[Logarithmic excess]\label{lograte}
+For \(f(k)=N_k\) or \(N_k^\conn\),
+\[
+ \limsup_{k\to\infty}\frac{(f(k)-k)\log_2 k}{k}\le1 .
+\]
+Equivalently, for every fixed integer \(m\ge1\) and all sufficiently large \(k\),
+\(m\lfloor\log_2 k\rfloor(f(k)-k)\le(m+1)k\).
+\end{corollary}
+\begin{proof}
+Write \(B(t)=(t+2)2^t+\binom t2-1\) for the part of \(n(t,L)\) independent of \(L\). The choice of \(L\) in Theorem~\ref{ratio} yields
+\[
+  f(k)-k \le \frac{k}{t-1}+B(t)+t .
+\]
+Take \(u=\log_2 k\) and \(t=\lfloor u-3\log_2 u\rfloor\). Eventually \(4\le t\le k+1\), \(t/u\to1\), and \(2^t\le k/u^3\). Thus \(B(t)+t=O(k/u^2+u^2)=o(k/u)\). The first term is \((1+o(1))k/u\), proving the bound. For the integer formulation use \(\lfloor u\rfloor/u\to1\) and let \(m\) grow after taking the limsup.
+\end{proof}
+
+\begin{corollary}[A pair at every sufficiently large size]\label{allsizes}
+For every sufficiently large \(n\) there are two bounded \(n\)-point orders of height four with connected interiors, inequivalent even up to duality, with equal \(\sig_{k_n}\) for integers \(k_n\) satisfying
+\[
+ n-k_n=(1+o(1))\,\frac{n}{\log_2 n}.
+\]
+\end{corollary}
+\begin{proof}
+Put \(u=\log_2 n\), \(t=\lfloor u-3\log_2 u\rfloor\), and use \(B(t)\) from the preceding proof. Write \(n-B(t)=tL+r\) with \(0\le r<t\). For all sufficiently large \(n\) we have \(t\ge4\) and \(L\ge2\). Construct both orders in Proposition~\ref{signed}, adding \(r\) vertices to the end of the longest attached path in each. This gives exactly \(n\) vertices.
+
+All paths still contain the first \(L\) positions and the lengths are still pairwise distinct. The card bijections exchange only prefixes inside the first \(L\) positions. Their possible failures to preserve missing edges still meet one of the two vacant slots. The chain and antichain bijections use only positions zero and one for their cuts. New tail vertices are matched identically, and the degree argument for a tail applies unchanged, including at the old endpoint. Connectivity and recognition of the labels from leaf distances are unchanged. The interior has two ranks with a comparison between them, so adding the bounds gives height four.
+
+Set \(k_n=(t-1)L-1\). As \(t\sim u\) and \(B(t)=o(n/u)\), one has \(L\sim n/u\). Subtraction gives
+\[
+ n-k_n=B(t)+L+r+1\sim n/u ,
+\]
+as required.
+\end{proof}
+
+\begin{corollary}[Observation at a fixed fraction]\label{fraction}
+For every real \(\alpha<1\) and every sufficiently large \(n\), some connected-interior pair of size \(n\) agrees on the five invariants, all linear interval actions and all induced counts through a size \(k>\alpha n\), yet the pair is inequivalent up to duality.
+\end{corollary}
+\begin{proof}
+In Corollary~\ref{allsizes}, \(k_n/n\to1\), so eventually \(k_n>\alpha n\). Agreement of the actions follows from \eqref{action}. Any test depending only on these observations gives the same answer on both orders.
+\end{proof}
+
+The interiors also give connected bipartite graphs with identical induced \(k_n\)-decks on \(n-2\) vertices. Indeed, remove both bounds using Lemma~\ref{floor} and forget the directions. Any isomorphism of the connected graphs preserves the two parts or interchanges them, so it would give an isomorphism or anti-isomorphism of the interiors. Either would extend to the bounded pair, a contradiction.
+
+The estimate controls the excess from above. It leaves open how small \(N_k-k\) can be and whether requiring connected interiors ever increases the minimum.
+
+\section{What the global data recover}\label{sec:global}
+Two orders sharing all five invariants must have some local complexity if they are inequivalent. First we show that the degree profile and the number of four-chains recover any order with at most one induced pair of disjoint two-point chains. We then examine which observations distinguish orders built from alternating cycles.
+
+\subsection{Reconstruction with at most one induced \texorpdfstring{\(2+2\)}{2+2}}
+
+The four-point square used in Proposition~\ref{eight} is the complete bipartite order. The obstruction used here consists of two disjoint two-point chains, conventionally denoted \(2+2\). Its relation matrix has a two-by-two permutation submatrix. The count in the following theorem is the number of supporting four-subsets, with no choice of an ordering of the chains.
+
+\begin{theorem}[A single crossing]\label{crossing}
+Let \(P,Q\) be finite posets. If \(D(P)=D(Q)\), \(C_4(P)=C_4(Q)\), and \(P\) contains at most one induced \(2+2\), then \(P\simeq Q\). Every five-invariant collision has at least two induced \(2+2\)'s on each side.
+\end{theorem}
+\begin{proof}
+Match the vertices by equal directed degree pairs, using any bijection on each fiber. Pull back \(Q\) along this matching. Now the two strict relation matrices \(R,S\) have the same indexed row and column sums. Write \(H_y=\{x:R_{xy}=1\}\). If \(H_c,H_d\) are incomparable, choose \(a\in H_c\setminus H_d,\ b\in H_d\setminus H_c\). Then \(a<c,b<d\) and the cross comparisons are absent. Transitivity and irreflexivity force all four points distinct, force \(a,b\) and \(c,d\) to be incomparable, and exclude a comparison backwards across either missing pair. For instance \(d<a\) would imply \(b<c\). Thus they induce a \(2+2\). Conversely every such induced subset supplies this configuration. Its row and column pairs are determined up to simultaneous exchange of the chains.
+
+We first recover any column \(y\) whose predecessor set is comparable by inclusion with all the others. Call a set \(U\) of columns tight if
+\[
+ \sum_{z\in U}d^-(z)=\sum_x\min(d^+(x),|U|).
+\]
+The summand on the right bounds the number of entries in row \(x\) hitting \(U\). Tightness forces every row to attain its bound and depends only on the margins. If every column in \(U\) contains every exterior predecessor set, a row missing a column of \(U\) has no hits outside \(U\). Thus \(U\) is tight. For the stated \(y\), both cuts \(U=\{z:d^-(z)\ge d^-(y)\}\) and \(V=\{z:d^-(z)>d^-(y)\}\) have this property by inclusion through \(H_y\). If \(R_{xy}=1\), row \(x\) hits all of \(U\), so its degree is at least \(|U|\) and in \(S\) it must still hit all of \(U\). If \(R_{xy}=0\), its hits lie in \(V\), so tightness of \(V\) in \(S\) forces all its hits there. In both cases column \(y\) agrees entrywise. Transposition proves the corresponding row statement.
+
+With no crossing, all columns are recovered. With exactly one, only columns \(c,d\) and rows \(a,b\) can escape these two tests. Outside their two-by-two intersection the relations agree. Inside it the margins permit only the original diagonal or its switch to the other diagonal. Consider the switch. Each four-chain is counted exactly once by summing \(d^-(x)d^+(y)\) over its middle comparison \(x<y\). Equality of these sums for \(R,S\) therefore gives
+\[
+ (d^-(a)-d^-(b))(d^+(c)-d^+(d))=0.
+\]
+If the first factor vanishes, \(H_a=H_b\) since both columns are comparable by inclusion with all columns and have equal size. A discrepancy between rows \(a,b\) outside \(c,d\), together with the opposite discrepancy in \(c\) or \(d\), would give a second crossing. The rows consequently agree outside \(c,d\). Thus exchanging \(a,b\) on both coordinates gives an isomorphism, since their columns coincide and the row exchange implements the switch. If the second factor vanishes the transposed argument exchanges \(c,d\). This proves the first assertion. Apply it in each direction to get the lower bound on the crossing counts in a collision.
+\end{proof}
+
+\subsection{Order dimension and interval counts}
+The order dimension of a finite poset is the least number of linear extensions whose intersection is its reflexive order. A family giving this intersection is a realizer. Counts of all chains include information about the height, but do not in general recover the number of linear extensions needed in a realizer.
+
+\begin{theorem}[Ten events]\label{dimension}
+There are bounded ten-point orders \(S,Z\) with equal \(C,I\), all actions \eqref{action} equal, and identical histograms of Möbius values on strictly comparable pairs. Their dimensions are two and three respectively. The first embeds as an ordered set in the causal Minkowski plane and the second does not.
+\end{theorem}
+\begin{proof}
+Use bounds \(0,9\), lower points \(1,\ldots,4\) and upper points \(5,\ldots,8\). In \(S\), join the first two lower points to the first two upper points and the last two to the last two. In \(Z\), point \(i+1\) lies below \(5+i\) and \(5+((i+1)\bmod4)\), \(0\le i<4\). The interior comparability graphs are two squares and one eight-cycle, respectively. Both have eight edges and degree two at every interior vertex. Thus
+\[
+ C(X)=(1+X)^2(1+8X+8X^2),\qquad I(X)=16+8X^2+X^8 .
+\]
+The sixteen covers consist of the eight interior edges and the eight comparisons from the bottom to a lower point or an upper point to the top. The other eight comparisons incident to a single bound have two interior points each. Equation~\eqref{action} now gives the action claim.
+
+Use \(\mu(x,x)=1\) and \(\mu(x,y)=-\sum_{x\le z<y}\mu(x,z)\) for \(x<y\). Each cover contributes \(-1\). Each two-point open interval consists of two incomparable points and contributes \(1\). The interval from 0 to 9 contributes \(-(1-4+4)=-1\). The histogram on \emph{strict} pairs therefore has seventeen entries of value \(-1\) and eight of value \(1\). In particular every other bin is zero. The interior comparability graphs have two components and one component, respectively. Their cycle ranks \(E-V+\#\text{components}\) likewise equal two and one.
+
+Read each line below from left to right, placing 0 first and 9 last. The first two lines realize \(S\) and the last three realize \(Z\).
+\[
+\begin{array}{c|rrrrrrrr}
+S&1&2&5&6&3&4&7&8\\
+ &4&3&8&7&2&1&6&5\\ \midrule
+Z&2&3&7&1&6&4&8&5\\
+ &3&4&8&2&7&1&5&6\\
+ &1&4&5&2&6&3&7&8
+\end{array}
+\]
+Indeed the two levels have no constant within-level ordering across their respective lines. Intersecting the upper successors of each lower point gives, in lower-point order, \(56,56,78,78\) for \(S\), and \(56,67,78,85\) for \(Z\), where two juxtaposed digits denote a set. Every upper point follows each of its required predecessors in every line, and no upper precedes a lower in all lines. This checks the full intersection. Since \(1,2\) are incomparable, \(S\) needs at least two lines.
+
+For the lower bound on \(Z\) label its lower points \(a_i=i+1\) and its upper points \(b_j=5+((j+2)\bmod4)\), with subscripts in \(\mathbb Z/4\). In this labeling the interior is the crown \(S_3^1\), since \(a_i\) is incomparable with \(b_i,b_{i+1}\) and below the other two coatoms. A realizer must reverse each of these eight missing lower-to-upper comparisons in some line. In any one line the first coatom \(b_j\) is already preceded by its two required atoms. Only \(a_{j-1},a_j\) can be later than a reversed coatom. Reversing all four incident missing pairs would require both \(b_{j-1}<a_{j-1}\) and \(b_{j+1}<a_j\) in the line. The required relations \(a_{j-1}<b_{j+1}\) and \(a_j<b_{j-1}\) then close a strict cycle. Hence a line reverses at most three of these pairs, and two lines cover at most six. This is the \(S_3^1\) case of Trotter's reversal count \cite{trotter}. The displayed three lines attain the bound.
+
+Finally use the two ranks in a realizer of \(S\) as null coordinates \(u,v\). The chart \(u=t-x,\ v=t+x\) identifies the closed future order with the coordinatewise order on \(\mathbb R^2\). Inverting the chart gives the required embedding. Conversely, on any finite subset of the product plane, sorting lexicographically first by \(u\) then \(v\), and first by \(v\) then \(u\), gives two orders whose intersection is the product order. Pulling these orders back along an embedding would realize \(Z\) in two lines, contradicting the lower bound.
+\end{proof}
+
+\subsection{Alternating cycles and Lucas polynomials}
+A pure crown interior is a union of alternating even cycles, with the two parts assigned lower and upper rank. Its antichains are precisely the independent sets of the unoriented comparability graph. This makes the full antichain histogram a particularly strong constraint on attempts to construct collisions by splitting cycles.
+
+\begin{proposition}[Splitting an alternating cycle]\label{cycle}
+For \(m\ge2\), adjoin bounds to one alternating cycle of length \(4m\), or to two disjoint alternating cycles of length \(2m\). The resulting orders have the same \(j\)-deck for every \(j<2m\). Their antichain polynomials, in the order split minus single, differ by \(2X^{2m}\).
+\end{proposition}
+\begin{proof}
+A connected induced suborder with \(r<2m\) interior points is a run of \(r\) consecutive vertices on one cycle. For \(r=1\) both interiors have \(4m\) singletons. For \(r>1\), in a fixed cyclic direction the run has a unique start. Exactly \(2m\) starts have each parity in either interior, and the parity determines the directed path type. If the two parities yield isomorphic paths their counts add. All other connected types have count zero.
+
+To pass to disconnected types, let \(H=H_1\sqcup H_2\) be split into one connected component and the rest. Multiply the counts of the two specified types, thereby counting ordered pairs of subsets. Group the pairs by the isomorphism type of their union. Terms with overlap have fewer than \(|H|\) vertices. For a disjoint pair with additional cross comparisons the union has fewer connected components than \(H\). A disjoint pair with no such comparison has union \(H\), with a positive coefficient equal to the number of decompositions of a fixed \(H\) into this ordered pair of types. Every coefficient depends only on the union type. Induction on size and then number of components determines the count of \(H\) by subtraction and division. Partitioning subsets by their selected bounds and appending those bounds to each interior card preserves deck equality through the same size.
+
+Write \(M=\left(\begin{smallmatrix}1&X\\1&0\end{smallmatrix}\right)\) and \(L_r=\tr(M^r)\). Expanding the trace over cyclic binary words excludes adjacent ones, and contributes \(X\) once for each one. Hence \(L_r\) is the independence polynomial of a cycle of length \(r\) in the range used here. Disjoint union multiplies these polynomials, and adjoining bounds adds \(2X\) to each. For a two-by-two matrix \(A\), \((\tr A)^2-\tr(A^2)=2\det A\) by entrywise expansion. Substituting \(A=M^{2m}\) gives \(L_{2m}^2-L_{4m}=2(-X)^{2m}=2X^{2m}\).
+\end{proof}
+
+\begin{theorem}[Lucas product rigidity]\label{lucas}
+For finite multisets \(S,T\) of integers at least two, equality of \(\prod_{r\in S}L_r(X)\) and \(\prod_{r\in T}L_r(X)\) implies \(S=T\). In particular the antichain histogram recovers the multiset of cycle lengths of a pure crown interior.
+\end{theorem}
+\begin{proof}
+The transfer matrix gives \(L_0=2,\ L_1=1,\ L_{r+2}=L_{r+1}+XL_r\), by its quadratic identity \(M^2=M+XI\). Thus for \(r\ge2\) the constant term is 1 and the linear coefficient is \(r\), starting with \(L_2=1+2X\). The coefficient of \(X\) in each product recovers its total length \(s\). Make the substitution \(X=-Y/(1+Y)^2\) and multiply the product by \((1+Y)^s\). For each factor one has
+\[
+ (1+Y)^r L_r\!\left(\frac{-Y}{(1+Y)^2}\right)=1+Y^r.
+\]
+At \(r=0,1\) the two sides agree and give \(2\) and \(1+Y\), respectively. The transformed recurrence multiplies the previous term by \(1+Y\) and subtracts \(Y\) times the term before it, giving \(1+Y^{r+2}\). All identities therefore hold after clearing denominators. The transformed products of \(1+Y^r\) agree. Cancel their common factors in \(\mathbb Z[Y]\). If any remain, the least remaining exponent occurs on just one side, with a positive coefficient on that side and zero on the other. This contradiction proves equality of the multisets. For bounded crowns first subtract the two singleton contributions of the bounds.
+\end{proof}
+
+\section{The sharp time-reversal threshold}
+This section concerns finite orders with exactly two minimal points and two maximal points, the sets disjoint, and with no chain on four vertices. Write \(\mathcal E\) for this class and call a member chiral if it admits no isomorphism to its dual. The previous collision minima excluded dual pairs. Here we ask when the directed cards can tell a chiral order from its dual.
+
+For \(r\) the strict order relation define
+\[
+\begin{aligned}
+ p(x;y,z)&=\#\{m:x<m,\ m<y,\ m<z\},\\
+ J_{ab}(r)&=\sum_x\sum_{y\ne z}p(x;y,z)^a d^+(x)^b,\qquad
+ S_2(r)=\sum_x d^+(x)^2 .
+\end{aligned}
+\]
+The sum over \(y,z\) is ordered. Since \(J_{ab}\) counts assignments of a center, two distinct ends, \(a\) intermediate points and \(b\) successors of the center, it uses \(3+a+b\) named variables. Repetitions between variables are permitted subject to the displayed strict relations. Thus \(J_{10},J_{20},J_{11},S_2\) all come from a \(k\)-deck whenever \(5\le k\le n\), by Lemma~\ref{tuple}.
+
+\begin{theorem}[Four integer tests for reversal]\label{readings}
+For \(P\in\mathcal E\), self-duality is equivalent to equality of the four integers \((J_{10},J_{20},J_{11},S_2)\) for \(P\) and \(P^\op\).
+\end{theorem}
+\begin{proof}
+Label the minima and maxima separately by \(0,1\). Each middle point is above at least one minimum and below at least one maximum. Distinct middle points are incomparable since a comparison would extend to a four-chain. Let \(T_{ab}\) count the middle points with lower tag \(a\) and upper tag \(b\), each tag taking values in \(\{0,1,*\}\) with \(*\) denoting both. Let \(B_{ij}\in\{0,1\}\) indicate the direct relation between minimum \(i\) and maximum \(j\), including relations implied by transitivity. The relation is determined by \(T,B\), up to permutations within each cell. Duality transposes both arrays. In particular \(T_{ij}>0\) forces \(B_{ij}=1\).
+
+Write
+\[
+ p_i=T_{i*}+T_{**},\quad c_{ij}=T_{ij}+B_{ij},\quad
+ d_i=c_{i0}+c_{i1}+p_i+T_{*0}+T_{*1}.
+\]
+Here \(p_i\) counts middle points above minimum \(i\) and below both maxima, and \(d_i\) is its outdegree. Use \(q_i,e_i\) for the corresponding two quantities after transposition. If \(y\ne z\) and \(p(x;y,z)>0\), then \(x\) is a minimum and \(y,z\) must be the two maxima. In either order they give the same count. Thus \(J_{ab}=2\sum_i p_i^a d_i^b\) for \(a>0\).
+
+Suppose the four readings agree. The three \(J\)'s give equality of \(\sum p_i,\sum p_i^2,\sum p_id_i\) with their transposed counterparts. From equality of the first sums obtain \(T_{0*}+T_{1*}=T_{*0}+T_{*1}\). In the middle rank, a point has outdegree two precisely when its upper tag is \(*\), otherwise one. After transposition the number of degree-two middle points is the same by the last equality, and the number of degree-one points follows by subtraction. Thus the middle contributions to the first and second degree moments agree. The maxima contribute zero. The first moment of all outdegrees equals the number of comparisons in either orientation. Subtracting the middle contribution from it and from \(S_2\) yields
+\[
+ \sum d_i=\sum e_i,\qquad \sum d_i^2=\sum e_i^2.
+\]
+
+Choose \(K=1+d_0+d_1+e_0+e_1\). The two numbers \(Kp_i+d_i\) have the same sum and sum of squares as \(Kq_i+e_i\), by the five equalities just obtained. This determines their product and hence the unordered pair, as the roots of the same monic quadratic. Division with remainder by \(K\) supplies a single permutation \(\tau\) of \(\{0,1\}\) with \(p_i=q_{\tau i}\) and \(d_i=e_{\tau i}\).
+
+The first equality matches \(T_{i*}\) to \(T_{*,\tau i}\). Subtracting these matched terms and the equal totals from the degree equations gives
+\(\sum_j c_{ij}=\sum_j c_{j,\tau i}\). For the identity permutation this forces the off-diagonal entries to agree. For the transposition it forces the diagonal entries to agree. Both conclusions give \(c_{ij}=c_{\tau j,\tau i}\). Each \(c_{ij}\) uniquely recovers both constituents because \(T_{ij}>0\) forces \(B_{ij}=1\). A zero cell means both vanish, and a positive value means \(B_{ij}=1\), \(T_{ij}=c_{ij}-1\). Together with the starred cells this proves invariance of the whole presentation under transposition and \(\tau\), extending \(\tau(*)=*\). Map each minimum to the corresponding maximum, each maximum to the corresponding minimum and pair the middle cells by arbitrary bijections of the equal finite sets. The defining incidences show this bijection reverses every comparison and reflects every noncomparison. Conversely a reversing isomorphism preserves all four tuple counts on passage to the dual, which proves necessity.
+\end{proof}
+
+\begin{corollary}[Three readings suffice]\label{three}
+On \(\mathcal E\), equality under reversal of \(J_{20},J_{11},S_2\) alone characterizes self-duality.
+\end{corollary}
+\begin{proof}
+It remains to recover \(J_{10}\). Write \((a,b),(c,d)\) for the two pairs of marked populations \(p,q\) and \((h,i),(j,k)\) for the corresponding extremal degrees. Set \(A=a+b,\ C=c+d,\ H=h+i,\ K=j+k\). The presentation gives \(C\le H\), since \(C=T_{*0}+T_{*1}+2T_{**}\), while \(H\) contains twice each of \(T_{*0},T_{*1},T_{**}\). The difference between the numbers of middle points of outdegree two in the two orientations is \(A-C\). Their contributions to the first and second degree moments therefore differ by \(A-C\) and \(3(A-C)\), respectively. The common total edge count and the three readings give
+\[
+ H+A=K+C,\quad a^2+b^2=c^2+d^2,\quad ah+bi=cj+dk,\quad
+ h^2+i^2+3A=j^2+k^2+3C .
+\]
+Assume \(D=A-C\ne0\), and put \(\ell=A+C,\ f=H+A,\ u=a-b,\ v=c-d,\ x=h-i,\ y=j-k\). We have \(f\ge\ell\). The square-sum identity implies \(A,C\) have the same parity. If \(\ell\le8\), the larger of \(A,C\) exceeds the smaller \(s\) by at least two, with \(s\le3\). Its square is at most twice \(s^2\) by the square-sum identity and nonnegativity, whereas \((s+2)^2>2s^2\) for \(0\le s\le3\). Hence \(\ell>8\). Also \(|u-v|,|u+v|<\ell\). Equality would require both population pairs to have a zero entry, forcing their nonzero entries to agree by the same identity, against \(D\ne0\).
+
+Expanding the displayed equations gives
+\[
+ v^2-u^2=D\ell,\quad vy-ux=D(f-\ell),\quad
+ x^2-y^2=D(2f-\ell-6).
+\]
+Since \((vx-uy)^2=(vy-ux)^2+(v^2-u^2)(x^2-y^2)\), the integer \(f^2-6\ell\) is a rational square. A rational in lowest terms whose square is integral has denominator one. Write \(z\ge0\) for the integral square root. Now \((f-4)^2<f^2-6\ell<f^2\) since \(f\ge\ell>8\). Further \(z\equiv f\bmod2\). It follows that \(z=f-2\) and \(2f=3\ell+2\).
+
+We may simultaneously negate \(v,y\) to obtain \(vx-uy=D(f-2)\) while preserving the three expanded equations. Multiplying this last identity by \(v\) and the mixed identity by \(u\), then adding and canceling \(D\), gives \(\ell x=v(f-2)+u(f-\ell)\). Substitution for \(2f\) gives
+\[
+ \ell(2x-u-3v)=2(u-v).
+\]
+The left multiplier \(2x-u-3v\) is even because \(u,v\) have the same parity, also after the optional negation. Its absolute value is strictly below two since \(|u-v|<\ell\). It vanishes, whence \(u=v\) and \(D\ell=v^2-u^2=0\), a contradiction. Therefore \(A=C\). The formula \(J_{10}=2A\) supplies the fourth reading, and Theorem~\ref{readings} completes the proof.
+\end{proof}
+
+\begin{example}[The fourteen-point order]
+Take the minima \(0,1\) and the maxima \(12,13\), with all four comparisons between them. Place ten incomparable middle points according to the following table. The row gives the exact set of minima below a point and the column the exact set of maxima above it. Entries list the points themselves.
+\[
+\begin{array}{c|ccc}
+ &\{12\}&\{13\}&\{12,13\}\\ \hline
+ \{0\}&6&7&4,5\\
+ \{1\}&8,9&10,11&\varnothing\\
+ \{0,1\}&2&3&\varnothing
+\end{array}
+\]
+Every two-step comparison also occurs directly, so this gives an order in \(\mathcal E\). For the calculation below let \(R_i\) be the successor mask of point \(i\). Reading the table in point order gives
+\[
+ (12540,16140,4096,8192,12288,12288,4096,8192,4096,4096,8192,8192,0,0).
+\]
+\end{example}
+
+\begin{proposition}[Agreement through four]\label{chiral}
+The displayed order is chiral and its decks through size four equal those of its dual.
+\end{proposition}
+\begin{proof}
+The points \(4,5\) have the common predecessor \(0\) and both maxima above them. The reverse configuration would require two middle points above both minima with a common upper point. The only candidates, \(2,3\), have disjoint upper sets. Equivalently, the last column and last row give the marked populations \(p=(2,0)\) and \(q=(1,1)\). Thus \(J_{20}\) is \(8\) in the given orientation and \(4\) in the reverse. This is the five-point statistic that detects chirality here.
+
+For the four-deck use a six-bit integer for each card. Enumerate its four vertices in any linear extension \(a,b,c,d\) and read the comparison bits in order \(ab,ac,ad,bc,bd,cd\), least significant first. The minimum over all linear extensions is a complete directed type code because equal codes give the same matrix in the two minimizing enumerations. Below are all codes of positive multiplicity, their dual codes and their counts. They are grouped into the self-dual types and the four nontrivial pairs.
+\[
+\begin{array}{c|rrrrrrr}
+\text{code}&0&1&11&12&14&30&55\\
+\text{dual}&0&1&11&12&14&30&55\\
+\text{count}&226&146&22&32&70&7&18\\ \hline
+\text{code}&3&7&15&31\\
+\text{dual}&10&52&53&62\\
+\text{count on each side of the pair}&146&48&44&2
+\end{array}
+\]
+Explicitly, visit \(0\le i<j<l<h<14\). For each permutation \(v\) of those four points discard it if any bit \(v_a\) in row \(R_{v_b}\) is set for \(a<b\). Over the remaining permutations take the minimum of \(\sum_{a<b} 2^{\operatorname{index}(a,b)}[v_b\in R_{v_a}]\), with pair index starting at zero in lexicographic order, and add one in that bin. Using the transpose on the four vertices gives the dual column. This finite sum gives the displayed counts, totaling \(\binom{14}{4}=1001\). It is the directed histogram test, with minimization in place of a fixed table of representative permutations. Every dual pair has equal multiplicity. The lower decks follow by counting the extensions of their subsets to four vertices.
+\end{proof}
+
+\begin{theorem}[Sharp threshold for detecting reversal]\label{reversal}
+Fix an integer \(k\ge0\). Then \(k\ge5\) is necessary and sufficient for the implication
+\[
+ \deck_k(P)=\deck_k(P^\op)\quad\Longrightarrow\quad P\simeq P^\op
+\]
+to hold for every \(n\ge k\) and every \(P\in\mathcal E\) of size \(n\).
+\end{theorem}
+\begin{proof}
+If \(5\le k\le n\), Lemma~\ref{tuple} recovers all four readings of Theorem~\ref{readings} from the common deck, giving self-duality. For each \(k\le4\), the same fourteen-point order in Proposition~\ref{chiral} satisfies \(n\ge k\), has equal decks in the two orientations, and is chiral. This disproves the property for every such \(k\).
+\end{proof}
+
+\section{Computation and formal verification}\label{sec:verification}
+\paragraph{Finite census.}
+From the manuscript directory run the following commands with Python 3.10 or later and its standard library.
+\begin{verbatim}
+python five_deck.py --small
+python five_deck.py
+\end{verbatim}
+These are the finite computations in Theorem~\ref{five}. Neither requires a stored list of orders. A second five-card calculation in \path{formal/ddf-explorations/ThreeProblems/Core/FiveDeckAudit.py} reads stored coverage tables for sizes seven through nine and checks the sharp pairs. A separate Lean development in \path{Core/FiveSpectrum.lean} under the same exploration directory gives the five-deck range. Its target for \path{ReplayLean.ps1} is \id{Core.FiveSpectrum}. This exploratory project has its own dependency graph.
+
+\paragraph{Scope of the index.}
+Tables~\ref{modlist} and~\ref{vindex} cover the main Lean library. The directed census and the classification of its tied pairs in Theorem~\ref{five} are computer-assisted steps outside these tables. Corollary~\ref{fiveglobal} uses the census and the written chain extension. Corollary~\ref{allsizes} and the resulting assertion for every sufficiently large \(n\) in Corollary~\ref{fraction} are written deductions. For the latter corollary the indexed theorem supplies existence at some size for each fixed fraction.
+
+The formal development uses Lean 4.36.0 \cite{lean} and Mathlib \cite{mathlib} at tag \id{v4.36.0}, revision \id{fc4f59e577feb1a4956671bc04ac18aaaf8cd842}. The finite witnesses are decidable relations on finite types. The proofs use finite sums, explicit relabelings and reduction of decidable propositions in the kernel. The indexed modules contain no proof placeholders (\id{sorry}) or custom axiom declarations. The transitive axiom dependencies of the indexed results are contained in \(\{\)\id{propext}, \id{Classical.choice}, \id{Quot.sound}\(\}\).
+
+\paragraph{Reproduction.} From the repository root, change directory to \id{formal/ddf-lean}. For any module \(M\) listed below the build command is \texttt{lake build} followed by its exact dotted module name. For example, the following PowerShell commands build the source of the reversal theorem and the synthesis that imports the finite and asymptotic bounds.
+\begin{verbatim}
+$p = 'DDF.UnifiedReality.CombinatoricsAndGraphs'
+lake build "$p.CausalDeckLimits.FiveCardReversal"
+lake build "$p.CombinatorialGovernanceAndEpistemicLimits"
+\end{verbatim}
+To inspect dependencies, import the module and use \verb|#print axioms| followed by a fully qualified name. Replace dots by directory separators and append \id{.lean} to locate a module.
+
+\newcommand{\modulekey}[2]{\textsf{#1}&\id{#2}\\}
+{\footnotesize\raggedright
+\begin{longtable}{@{}p{0.08\linewidth}p{0.86\linewidth}@{}}
+\caption{Module paths used in the verification index.}\label{modlist}\\
+\toprule Key&Lean module\\ \midrule\endfirsthead
+\toprule Key&Lean module (continued)\\ \midrule\endhead
+\bottomrule\endfoot
+\modulekey{G}{DDF.FrontierDiscovery.CausalSetGlobalMinimalityAndFourEventInvariants}
+\modulekey{U}{DDF.UnifiedReality.CombinatoricsAndGraphs.CausalSetUniversalHigherDeck}
+\modulekey{P}{DDF.UnifiedReality.CombinatoricsAndGraphs.ConnectedFiveInvariantCausalDecks}
+\modulekey{R}{DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.FiveCardReversal}
+\modulekey{D}{DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDimensionHomologyAndGroundingGL}
+\modulekey{W}{DDF.UnifiedReality.CombinatoricsAndGraphs.CombinatorialGovernanceAndEpistemicLimits}
+\modulekey{O}{DDF.UnifiedReality.CombinatoricsAndGraphs.OpenCombinatoricsCausalDecksAndKemeny}
+\modulekey{F}{DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.DeckFour.Exact}
+\modulekey{H}{DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.DeckGraphs.Collisions}
+\modulekey{S}{DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.DeckPaths.FoldAsymptotic}
+\modulekey{I}{DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.DeckLocal.IdealRigidity}
+\end{longtable}}
+
+For entries with a local declaration name, its namespace is the full module path in Table~\ref{modlist}. Entries with a dotted declaration name give the complete name directly. A repeated result number indicates that the printed statement combines declarations or that the indicated component supplies the finite witness. The index contains 45 distinct declarations.
+
+{\footnotesize\raggedright
+\begin{longtable}{@{}p{0.09\linewidth}p{0.085\linewidth}p{0.765\linewidth}@{}}
+\caption{Selected Lean declarations and the results they support.}\label{vindex}\\
+\toprule Result&Module&Lean declaration\\ \midrule\endfirsthead
+\toprule Result&Module&Lean declaration (continued)\\ \midrule\endhead
+\bottomrule\endfoot
+\entry{tuple}{R}{DeckLocal.allMapWeight_eq}
+\entry{moments}{R}{DeckLocal.degree_product}
+\entry{moments}{R}{DeckLocal.degree_power}
+\entry{floor}{P}{collisionSizes_ge_k_add_three}
+\entry{path}{P}{bounded_path_decks}
+\entry{path}{P}{pathPoset_exact_k_plus_1_separation}
+\entry{profiles}{P}{pathPoset_same_five_invariants}
+\entry{profiles}{P}{pathPoset_interior_connected}
+\entry{profiles}{P}{pathPoset_degreeProfile}
+\entry{profiles}{P}{pathPoset_intervalAbundance}
+\entry{profiles}{P}{pathPoset_chainHistogram}
+\entry{profiles}{P}{pathPoset_antichainHistogram}
+\entry{small}{G}{bounded_le_six_unique_isoOrDual}
+\entry{small}{G}{bounded_seven_unique_collision}
+\entry{small}{G}{P7a_isGraded}
+\entry{small}{G}{P7b_isGraded}
+\entry{small}{G}{bounded_le_seven_unique_with_antichains}
+\entry{small}{G}{bounded_le_seven_unique_with_degreeProfile_isoOrDual}
+\entry{small}{G}{bounded_le_seven_unique_with_subposet3}
+\entry{eight}{G}{exact_global_minimum_five_invariants_is_eight}
+\entry{eight}{G}{P8_squareCount}
+\entry{eight}{P}{conn8_connected_deck3_collision}
+\entry{window}{P}{connected_five_invariant_causal_deck_linear_bounds}
+\entry{window}{O}{causal_deck_threshold_bounds}
+\entry{four}{F}{DeckFour.two_moments_reconstruct}
+\entry{four}{F}{DeckFour.exact_four_deck}
+\entry{improve}{H}{DeckGraphs.connected_fifteen}
+\entry{improve}{H}{DeckGraphs.connected_sixteen}
+\entry{improve}{H}{DeckGraphs.connected_eighteen}
+\entry{signed}{S}{DeckPaths.Fold.signed_family_mem}
+\entry{ratio}{S}{DeckPaths.Fold.causal_deck_minimum_ratios}
+\entry{lograte}{W}{causal_transparency_and_arbitrary_fraction_curtain}
+\entry{fraction}{W}{causal_transparency_and_arbitrary_fraction_curtain}
+\entry{crossing}{I}{DeckLocal.Ideal.iso_of_single_two_chain_card}
+\entry{crossing}{I}{DeckLocal.Ideal.collision_two_chain_floor}
+\entry{dimension}{D}{tri_invariant_causal_set_blindness}
+\entry{cycle}{U}{cycle_sameDeck_lt}
+\entry{cycle}{U}{cycle_antichain_poly_difference}
+\entry{cycle}{U}{lucas_trace_eq_antichainPoly}
+\entry{lucas}{P}{lucas_cycle_product_determines_multiset}
+\entry{readings}{R}{ThreeProblems.Core.TwoByTwoAnchor.selfDual_iff_fourReadings}
+\entry{three}{R}{ThreeProblems.Core.TwoByTwoAnchor.selfDual_iff_threeReadings}
+\entry{chiral}{R}{FastChiral.SharpFour.throughFour}
+\entry{chiral}{R}{FastChiral.SharpFour.chiral}
+\entry{chiral}{R}{FastChiral.SharpFour.shape}
+\entry{reversal}{R}{ThreeProblems.Core.TwoByTwoAnchor.exact_budget}
+\end{longtable}}
+
+\paragraph{Provenance.}
+Trotter's generalized crown bound is a prior theorem \cite{trotter}. The generalized-crown lower bound and the product-embedding realizer in the dimension module adapt the Apache-2.0 PaperLib developments \id{PaperLib.Order.Dimension.GeneralizedCrownDim} and \id{PaperLib.Order.PartialOrder.HiraguchiTrotterDimension.TrotterMooreDimension}, credited in the source to the PaperLib contributors and Google LLC \cite{paperlib}. The ten-point calculation pairs this dimension obstruction with explicit realizers, a planar embedding and equal interval statistics.
+
+\section*{Acknowledgments and disclosure of AI assistance}
+The author thanks the Lean, Mathlib and PaperLib contributors. The author used OpenAI Codex for proof exploration, formalization, computational checks, preparation of the figures and revision of the manuscript. In this study GPT-6.3 Astra developed the smaller-card checks and the extension to every sufficiently large size. The Lean kernel checks the formal statements in the index. Responsibility for the written arguments, computations, interpretation and attribution rests with the author.
+
+\newpage
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{hypo} H. Ben Brahim and M. Y. Sayar, Description of the \((\leq 3)\)-hypomorphic posets and bichains. Application to the \((\leq 3)\)-reconstruction, \emph{Ars Combinatoria} \textbf{158} (2024), 67--79. \url{https://doi.org/10.61091/ars158-08}.
+\bibitem{bd} D. M. T. Benincasa and F. Dowker, Scalar curvature of a causal set, \emph{Physical Review Letters} \textbf{104} (2010), 181301. \url{https://doi.org/10.1103/PhysRevLett.104.181301}.
+\bibitem{blms} L. Bombelli, J. Lee, D. Meyer and R. D. Sorkin, Space-time as a causal set, \emph{Physical Review Letters} \textbf{59} (1987), 521--524. \url{https://doi.org/10.1103/PhysRevLett.59.521}.
+\bibitem{bm} G. Brinkmann and B. D. McKay, Posets on up to 16 points, \emph{Order} \textbf{19} (2002), 147--179. \url{https://doi.org/10.1023/A:1016543307592}.
+\bibitem{lean} L. de Moura and S. Ullrich, The Lean 4 theorem prover and programming language (system description), \emph{Automated Deduction, CADE 28} (2021). \url{https://lean-lang.org/papers/lean4.pdf}.
+\bibitem{reports} E. Faviel, How many reports preserve a repeated binary decision? Companion manuscript (2026).
+\bibitem{paperlib} Google DeepMind and the PaperLib contributors, \emph{Formal Papers: PaperLib}, Lean source distribution, Apache License 2.0 (2026). \url{https://github.com/google-deepmind/formal-papers}.
+\bibitem{ivanov} S. Ivanov, Nonisomorphic graphs can share an arbitrarily large fraction of their vertex-deleted cards, preprint (2026). \url{https://arxiv.org/abs/2608.11930}.
+\bibitem{kelly} P. J. Kelly, A congruence theorem for trees, \emph{Pacific Journal of Mathematics} \textbf{7} (1957), 961--968. \url{https://doi.org/10.2140/pjm.1957.7.961}.
+\bibitem{mathlib} The mathlib Community, The Lean mathematical library, arXiv:1910.09336 (2019). \url{https://arxiv.org/abs/1910.09336}.
+\bibitem{mckay} B. D. McKay, Reconstruction of small graphs and digraphs, \emph{Australasian Journal of Combinatorics} \textbf{83} (2022), 448--457. \url{https://ajc.maths.uq.edu.au/pdf/83/ajc_v83_p448.pdf}.
+\bibitem{schroeder} B. S. W. Schröder, Nonisomorphic ordered sets with arbitrarily many ranks that produce equal decks, arXiv:math/0609702 (2006). \url{https://arxiv.org/abs/math/0609702}.
+\bibitem{sw} H. Spinoza and D. B. West, Reconstruction from the deck of \(k\)-vertex induced subgraphs, \emph{Journal of Graph Theory} \textbf{90} (2019), 497--522. \url{https://doi.org/10.1002/jgt.22409}.
+\bibitem{trotter} W. T. Trotter, Jr., Dimension of the crown \(S_n^k\), \emph{Discrete Mathematics} \textbf{8} (1974), 85--103. \url{https://www.sciencedirect.com/science/article/pii/0012365X74901137}.
+\end{thebibliography}
+\end{document}

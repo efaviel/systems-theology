@@ -1,0 +1,141 @@
+{
+  "preregistrationId": "PREREG.DDF.EMP.001",
+  "forecastVersion": "ddf-kper041-frozen-v1",
+  "preregistrationSha256": "a1ed2a80ae79363e1a6ca2c767e1c0ed9235e4d7dda5206b6345133867b98329",
+  "datasetSha256": {
+    "cleveland": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8",
+    "hungarian": "d1ad108f785768cd3d7e82dc522e6f5a61eea93cccfb3a46ee8076f73fc3d796",
+    "switzerland": "834a405ccf5b66ab4056bb77794adc8df0b7125186454c0a1d002d33c6c3b314",
+    "va_long_beach": "e7c93d8d0d2acdadfa4c5e8de768e2191e7f618b952e29623f1f0d5949ff6b8f"
+  },
+  "calibrationSiteN": 303,
+  "heldOutExternalSiteCounts": {
+    "hungarian": 294,
+    "switzerland": 123,
+    "va_long_beach": 200
+  },
+  "heldOutTotalN": 617,
+  "policies": {
+    "exclusiveSymptomOverride_S": {
+      "n": 617,
+      "tn": 128,
+      "fn": 342,
+      "fp": 119,
+      "tp": 28,
+      "exactCounts_O1_Fin4": [
+        128,
+        342,
+        119,
+        28
+      ],
+      "expectedHarmRat": "3567/617",
+      "expectedHarmFloat": 5.781199,
+      "missedDiseaseRateRat": "342/617",
+      "missedDiseaseRateFloat": 0.554295,
+      "sensitivityFloat": 0.075676,
+      "specificityFloat": 0.518219,
+      "accuracyFloat": 0.252836
+    },
+    "biomarkerOnly_B": {
+      "n": 617,
+      "tn": 191,
+      "fn": 118,
+      "fp": 56,
+      "tp": 252,
+      "exactCounts_O1_Fin4": [
+        191,
+        118,
+        56,
+        252
+      ],
+      "expectedHarmRat": "1488/617",
+      "expectedHarmFloat": 2.411669,
+      "missedDiseaseRateRat": "118/617",
+      "missedDiseaseRateFloat": 0.191248,
+      "sensitivityFloat": 0.681081,
+      "specificityFloat": 0.773279,
+      "accuracyFloat": 0.71799
+    },
+    "ddfConcurrentMedicalFirst_S_or_B": {
+      "n": 617,
+      "tn": 89,
+      "fn": 105,
+      "fp": 158,
+      "tp": 265,
+      "exactCounts_O1_Fin4": [
+        89,
+        105,
+        158,
+        265
+      ],
+      "expectedHarmRat": "1473/617",
+      "expectedHarmFloat": 2.387358,
+      "missedDiseaseRateRat": "105/617",
+      "missedDiseaseRateFloat": 0.170178,
+      "sensitivityFloat": 0.716216,
+      "specificityFloat": 0.360324,
+      "accuracyFloat": 0.573744
+    },
+    "secularCostSensitiveLogistic_ClevelandTrained": {
+      "n": 617,
+      "tn": 71,
+      "fn": 19,
+      "fp": 176,
+      "tp": 351,
+      "exactCounts_O1_Fin4": [
+        71,
+        19,
+        176,
+        351
+      ],
+      "expectedHarmRat": "717/617",
+      "expectedHarmFloat": 1.162075,
+      "missedDiseaseRateRat": "19/617",
+      "missedDiseaseRateFloat": 0.030794,
+      "sensitivityFloat": 0.948649,
+      "specificityFloat": 0.287449,
+      "accuracyFloat": 0.683955
+    }
+  },
+  "causalAbstractionBRG_EMP_01": {
+    "heldOutN": 617,
+    "m1_counts_S": [
+      128,
+      342,
+      119,
+      28
+    ],
+    "m1_counts_B": [
+      191,
+      118,
+      56,
+      252
+    ],
+    "m1_counts_conc": [
+      89,
+      105,
+      158,
+      265
+    ],
+    "m2_singleAxis_safeRat": "387/617",
+    "m2_concurrent_safeRat": "512/617",
+    "proposedPerInterventionL1": [
+      "224/617",
+      "224/617",
+      "0/1"
+    ],
+    "proposedEpsRat": "224/617",
+    "proposedEpsFloat": 0.363047,
+    "negativeControlEpsRat": "814/617",
+    "negativeControlEpsFloat": 1.319287,
+    "passesRubensteinHalfTol": true,
+    "beatsNegativeControl": true
+  },
+  "honestPreRegisteredVerdicts": {
+    "H1_concurrentBeatsExclusiveOverride": true,
+    "H2_rubensteinBridgeCertified": true,
+    "H3_concurrentVsSecularLogisticOutcome": "secular_logistic_lower_harm",
+    "harmDelta_conc_minus_excl": -3.393841,
+    "harmDelta_conc_minus_sec": 1.225284
+  }
+}

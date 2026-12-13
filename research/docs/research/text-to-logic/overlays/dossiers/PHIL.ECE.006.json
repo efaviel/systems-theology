@@ -1,0 +1,736 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.006",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.006",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "4ca73ca23b6d3768553eb0ac22598d2369ae15861246bdbf7277b5cfd9d8035b"
+    },
+    "text": "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.006 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.006",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "66686973cee06c4800167e5ae8e27efc4b51cb0a2d414202c4f157ca7538e3bc"
+    },
+    "text": "1QIsaᵃ (Great Isaiah Scroll, col. VIII; note that the bound SRC.HIS.DSS.1QISAA record samples Isa 40:3 and 53:11) preserves Isa 9:5-6 from the late second century BCE with active ויקרא שמו and all four Hebrew titles (פלא יועץ אל גבור אבי עד שר שלום), demonstrating that אֵל גִּבּוֹר predates Christianity. Old Greek LXX Isa 9:5 (Codex Vaticanus, Rahlfs-Hanhart) diverges markedly, condensing the epithets into Μεγάλης βουλῆς ἄγγελος ('Messenger of Great Counsel') followed by a divine pledge of peace and health upon the rulers. Later Greek revisions (Aquila, Symmachus, Theodotion, and hexaplaric expansions in אᶜ and A) restore renderings of the four Hebrew pairs. Targum Jonathan paraphrases the verse so that the first three titles name God who confers the title 'Messiah' upon the child.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.006 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ISA 9:5",
+     "startToken": "230090050011",
+     "endToken": "230090050011",
+     "sourceHash": "142e1d483ccd567b40b6a23bb50059e228847f64266c575303cb728c0fb582e0"
+    },
+    "text": "כִּי",
+    "status": "extant",
+    "editionRef": "SRC.OT.WP.ISA.9.6-7, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.DSS.1QISAA",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "1db0288f291f43fccbfa9a39439700215809f6d919499071c1e7e718d0d6ac73"
+    },
+    "text": "Great Isaiah Scroll (1QIsa-a, Qumran Cave 1, Isaiah 40:3 and 53:11)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.DSS.1QISAA registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.006",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "fb97b3f24641204ce7033129d035b958498038246aa15d53f4e407dbe5973f05"
+    },
+    "text": "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Ruled Out\nThe Masoretic title אֵל גִּבּוֹר is a post-Christian Hebrew interpolation\n1QIsaᵃ (late second century BCE) preserves אל גבור verbatim inside the full four-title sequence, refuting any hypothesis of post-Christian insertion.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.006 verdict 1, R.PHIL.ECE006.R1, SRC.OT.WP.ISA.9.6-7"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.006",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "dd2994c8054a18b59557d211619ad93b39f61f114e5fa3f590175245ee03cb9f"
+    },
+    "text": "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Ruled Out\nThe title אֲבִיעַד grammatically collapses the promised child into God the Father (modalism)\nConstruct אֲבִי in Hebrew royal/honorific idiom (cf. Isa 22:21) denotes enduring protective patronage ('father/guardian forever'), not an identity equation between Trinitarian hypostases.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.006 verdict 2, R.PHIL.ECE006.R2, SRC.OT.WP.ISA.9.6-7"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.006",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "dbb54de5c75319461683f4c10ba4bc599c8e75beba89f02137592244d990bc7e"
+    },
+    "text": "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Admissible\nאֵל גִּבּוֹר directly attributes true divine identity to the promised Davidic child\nSupported by the verbatim YHWH parallel אֵל גִּבּוֹר in Isa 10:21, Isaiah's strict אֵל versus אָדָם contrast (31:3), and the natural indefinite parse assigning all four titles to the child.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.006 verdict 3, R.OTWP.ISA9.DIVINE_TITLE_CHRISTOLOGY, SRC.OT.WP.ISA.9.6-7"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.006",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "72d81945dce63f6203d3d802ba03eb4f7d2aac271a4f2bd9a84479c6cb20f344"
+    },
+    "text": "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Admissible\nAn Ancient Near Eastern royal throne-name or theophoric sentence-name honoring a human Davidic king\nSustained by ANE royal titulary parallels, Hebrew theophoric naming practices, and early Jewish reception in Old Greek (Μεγάλης βουλῆς ἄγγελος) and Targum Jonathan.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.006 verdict 4, R.OTWP.ISA9.ROYAL_THRONE_EPITHET, SRC.OT.WP.ISA.9.6-7"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.006",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "f2cbf90c939fff4aa53900e09e4f67d895cf7b6a98dd733f51ee88a8b7e9c08f"
+    },
+    "text": "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Admissible\n1QIsa-a/MT and Old Greek Isaiah 9:5 witness divergent Second-Temple interpretive streams\nDirectly attested by the divergence between the four-title Hebrew tradition (1QIsaᵃ, MT) and the condensed Old Greek translation in Codex Vaticanus.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.006 verdict 5, R.HIS.1QISAA.PLURIFORM_TEXT_STREAMS, SRC.HIS.DSS.1QISAA"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. 1QIsaᵃ (late second century BCE) preserves אל גבור verbatim inside the full four-title sequence, refuting any hypothesis of post-Christian insertion.",
+    "citation": "PHIL.ECE.006 verdict 1, R.PHIL.ECE006.R1, SRC.OT.WP.ISA.9.6-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Construct אֲבִי in Hebrew royal/honorific idiom (cf. Isa 22:21) denotes enduring protective patronage ('father/guardian forever'), not an identity equation between Trinitarian hypostases.",
+    "citation": "PHIL.ECE.006 verdict 2, R.PHIL.ECE006.R2, SRC.OT.WP.ISA.9.6-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה",
+      "senseId": "R.OTWP.ISA9.DIVINE_TITLE_CHRISTOLOGY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Supported by the verbatim YHWH parallel אֵל גִּבּוֹר in Isa 10:21, Isaiah's strict אֵל versus אָדָם contrast (31:3), and the natural indefinite parse assigning all four titles to the child.",
+    "citation": "PHIL.ECE.006 verdict 3, R.OTWP.ISA9.DIVINE_TITLE_CHRISTOLOGY, SRC.OT.WP.ISA.9.6-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה",
+      "senseId": "R.OTWP.ISA9.ROYAL_THRONE_EPITHET"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Sustained by ANE royal titulary parallels, Hebrew theophoric naming practices, and early Jewish reception in Old Greek (Μεγάλης βουλῆς ἄγγελος) and Targum Jonathan.",
+    "citation": "PHIL.ECE.006 verdict 4, R.OTWP.ISA9.ROYAL_THRONE_EPITHET, SRC.OT.WP.ISA.9.6-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה",
+      "senseId": "R.HIS.1QISAA.PLURIFORM_TEXT_STREAMS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly attested by the divergence between the four-title Hebrew tradition (1QIsaᵃ, MT) and the condensed Old Greek translation in Codex Vaticanus.",
+    "citation": "PHIL.ECE.006 verdict 5, R.HIS.1QISAA.PLURIFORM_TEXT_STREAMS, SRC.HIS.DSS.1QISAA",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "1QIsaᵃ (Great Isaiah Scroll, col. VIII; note that the bound SRC.HIS.DSS.1QISAA record samples Isa 40:3 and 53:11) preserves Isa 9:5-6 from the late second century BCE with active ויקרא שמו and all four Hebrew titles (פלא יועץ אל גבור אבי עד שר שלום), demonstrating that אֵל גִּבּוֹר predates Christianity. Old Greek LXX Isa 9:5 (Codex Vaticanus, Rahlfs-Hanhart) diverges markedly, condensing the epithets into Μεγάλης βουλῆς ἄγγελος ('Messenger of Great Counsel') followed by a divine pledge of peace and health upon the rulers. Later Greek revisions (Aquila, Symmachus, Theodotion, and hexaplaric expansions in אᶜ and A) restore renderings of the four Hebrew pairs. Targum Jonathan paraphrases the verse so that the first three titles name God who confers the title 'Messiah' upon the child."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "כִּי"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Great Isaiah Scroll (1QIsa-a, Qumran Cave 1, Isaiah 40:3 and 53:11)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. The Masoretic title אֵל גִּבּוֹר is a post-Christian Hebrew interpolation",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Ruled Out\nThe Masoretic title אֵל גִּבּוֹר is a post-Christian Hebrew interpolation\n1QIsaᵃ (late second century BCE) preserves אל גבור verbatim inside the full four-title sequence, refuting any hypothesis of post-Christian insertion."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of The Masoretic title אֵל גִּבּוֹר is a post-Christian Hebrew interpolation",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Ruled Out\nThe Masoretic title אֵל גִּבּוֹר is a post-Christian Hebrew interpolation\n1QIsaᵃ (late second century BCE) preserves אל גבור verbatim inside the full four-title sequence, refuting any hypothesis of post-Christian insertion."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. The title אֲבִיעַד grammatically collapses the promised child into God the Father (modalism)",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Ruled Out\nThe title אֲבִיעַד grammatically collapses the promised child into God the Father (modalism)\nConstruct אֲבִי in Hebrew royal/honorific idiom (cf. Isa 22:21) denotes enduring protective patronage ('father/guardian forever'), not an identity equation between Trinitarian hypostases."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of The title אֲבִיעַד grammatically collapses the promised child into God the Father (modalism)",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Ruled Out\nThe title אֲבִיעַד grammatically collapses the promised child into God the Father (modalism)\nConstruct אֲבִי in Hebrew royal/honorific idiom (cf. Isa 22:21) denotes enduring protective patronage ('father/guardian forever'), not an identity equation between Trinitarian hypostases."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. אֵל גִּבּוֹר directly attributes true divine identity to the promised Davidic child",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Admissible\nאֵל גִּבּוֹר directly attributes true divine identity to the promised Davidic child\nSupported by the verbatim YHWH parallel אֵל גִּבּוֹר in Isa 10:21, Isaiah's strict אֵל versus אָדָם contrast (31:3), and the natural indefinite parse assigning all four titles to the child."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. אֵל גִּבּוֹר directly attributes true divine identity to the promised Davidic child",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Admissible\nאֵל גִּבּוֹר directly attributes true divine identity to the promised Davidic child\nSupported by the verbatim YHWH parallel אֵל גִּבּוֹר in Isa 10:21, Isaiah's strict אֵל versus אָדָם contrast (31:3), and the natural indefinite parse assigning all four titles to the child."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. An Ancient Near Eastern royal throne-name or theophoric sentence-name honoring a human Davidic king",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Admissible\nAn Ancient Near Eastern royal throne-name or theophoric sentence-name honoring a human Davidic king\nSustained by ANE royal titulary parallels, Hebrew theophoric naming practices, and early Jewish reception in Old Greek (Μεγάλης βουλῆς ἄγγελος) and Targum Jonathan."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. An Ancient Near Eastern royal throne-name or theophoric sentence-name honoring a human Davidic king",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Admissible\nAn Ancient Near Eastern royal throne-name or theophoric sentence-name honoring a human Davidic king\nSustained by ANE royal titulary parallels, Hebrew theophoric naming practices, and early Jewish reception in Old Greek (Μεγάλης βουλῆς ἄγγελος) and Targum Jonathan."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. 1QIsa-a/MT and Old Greek Isaiah 9:5 witness divergent Second-Temple interpretive streams",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Admissible\n1QIsa-a/MT and Old Greek Isaiah 9:5 witness divergent Second-Temple interpretive streams\nDirectly attested by the divergence between the four-title Hebrew tradition (1QIsaᵃ, MT) and the condensed Old Greek translation in Codex Vaticanus."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. 1QIsa-a/MT and Old Greek Isaiah 9:5 witness divergent Second-Temple interpretive streams",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה\nLinguistically Admissible\n1QIsa-a/MT and Old Greek Isaiah 9:5 witness divergent Second-Temple interpretive streams\nDirectly attested by the divergence between the four-title Hebrew tradition (1QIsaᵃ, MT) and the condensed Old Greek translation in Codex Vaticanus."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.006",
+    "hingeOrDomain": "Hinge 3, Isaianic royal titles, and MT/1QIsa-a vs. Old Greek transmission",
+    "title": "Mighty God (El Gibbor), Everlasting Father (Avi-Ad), and Prince of Peace in Isaiah 9:6-7",
+    "sourceIds": [
+     "SRC.OT.WP.ISA.9.6-7",
+     "SRC.HIS.DSS.1QISAA"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם ... לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה",
+    "transliteration": "wayyiqrāʾ šəmô peleʾ yôʿēṣ ʾēl gibbôr ʾăbîʿad śar-šālôm ... ləhākîn ʾōtāh ūləsaʿădāh bəmišpāṭ ūbiṣədāqāh",
+    "morphologicalAndSyntacticAnalysis": "English Isa 9:6-7 corresponds to MT 9:5-6. The verb וַיִּקְרָא is active Qal wayyiqtol 3ms without an overt subject before שְׁמוֹ ('and one calls his name', indefinite active equivalent to a passive, matching LXX καλεῖται). All four paired titles follow שְׁמוֹ as predicates of the child: פֶּלֶא יוֹעֵץ ('wonder of a counselor'), אֵל גִּבּוֹר ('Mighty God'), אֲבִיעַד ('Father of Perpetuity', written as one word in MT and two words אבי עד in 1QIsaᵃ), and שַׂר־שָׁלוֹם ('Prince of Peace'). Notably, אֵל גִּבּוֹר recurs verbatim in Isa 10:21 unambiguously naming YHWH, and Isaiah explicitly contrasts אֵל with mortal אָדָם (Isa 31:3). At the same time, Ancient Near Eastern royal accession names and Hebrew theophoric sentence-names (like Isaiah's own sons Shear-Jashub and Maher-Shalal-Hash-Baz) could honor a human king by predicating divine attributes in a throne-name. In אֲבִיעַד, construct אֲבִי expresses protective royal patronage (cf. Isa 22:21) rather than Trinitarian person-collapse. Verse 7 (MT 9:6) grounds the endless Davidic reign in justice and righteousness (בְּמִשְׁפָּט וּבִצְדָקָה).",
+    "secondTempleAndManuscriptEvidence": "1QIsaᵃ (Great Isaiah Scroll, col. VIII; note that the bound SRC.HIS.DSS.1QISAA record samples Isa 40:3 and 53:11) preserves Isa 9:5-6 from the late second century BCE with active ויקרא שמו and all four Hebrew titles (פלא יועץ אל גבור אבי עד שר שלום), demonstrating that אֵל גִּבּוֹר predates Christianity. Old Greek LXX Isa 9:5 (Codex Vaticanus, Rahlfs-Hanhart) diverges markedly, condensing the epithets into Μεγάλης βουλῆς ἄγγελος ('Messenger of Great Counsel') followed by a divine pledge of peace and health upon the rulers. Later Greek revisions (Aquila, Symmachus, Theodotion, and hexaplaric expansions in אᶜ and A) restore renderings of the four Hebrew pairs. Targum Jonathan paraphrases the verse so that the first three titles name God who confers the title 'Messiah' upon the child.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.ECE006.R1",
+      "readingLabel": "The Masoretic title אֵל גִּבּוֹר is a post-Christian Hebrew interpolation",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "1QIsaᵃ (late second century BCE) preserves אל גבור verbatim inside the full four-title sequence, refuting any hypothesis of post-Christian insertion."
+     },
+     {
+      "readingId": "R.PHIL.ECE006.R2",
+      "readingLabel": "The title אֲבִיעַד grammatically collapses the promised child into God the Father (modalism)",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Construct אֲבִי in Hebrew royal/honorific idiom (cf. Isa 22:21) denotes enduring protective patronage ('father/guardian forever'), not an identity equation between Trinitarian hypostases."
+     },
+     {
+      "readingId": "R.OTWP.ISA9.DIVINE_TITLE_CHRISTOLOGY",
+      "readingLabel": "אֵל גִּבּוֹר directly attributes true divine identity to the promised Davidic child",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Supported by the verbatim YHWH parallel אֵל גִּבּוֹר in Isa 10:21, Isaiah's strict אֵל versus אָדָם contrast (31:3), and the natural indefinite parse assigning all four titles to the child."
+     },
+     {
+      "readingId": "R.OTWP.ISA9.ROYAL_THRONE_EPITHET",
+      "readingLabel": "An Ancient Near Eastern royal throne-name or theophoric sentence-name honoring a human Davidic king",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Sustained by ANE royal titulary parallels, Hebrew theophoric naming practices, and early Jewish reception in Old Greek (Μεγάλης βουλῆς ἄγγελος) and Targum Jonathan."
+     },
+     {
+      "readingId": "R.HIS.1QISAA.PLURIFORM_TEXT_STREAMS",
+      "readingLabel": "1QIsa-a/MT and Old Greek Isaiah 9:5 witness divergent Second-Temple interpretive streams",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly attested by the divergence between the four-title Hebrew tradition (1QIsaᵃ, MT) and the condensed Old Greek translation in Codex Vaticanus."
+     }
+    ],
+    "frictionResolutionSummary": "Pre-Christian 1QIsaᵃ confirms the Hebrew four-title text while leaving open whether אֵל גִּבּוֹר asserts uncreated divine identity or functions as a theophoric royal accession name. The formal witness exhibits two explicit models showing that strict monotheism, undivided action, and general theism are jointly compatible with both an uncreated personal Logos and a first-created commissioned envoy.",
+    "formalWitnessTheorem": "DDF.ChristologyAndGrace.logos_and_envoy_witnesses",
+    "witnessModuleName": "DDF.ChristologyAndGrace",
+    "witnessTypeSignature": "Exists fun m ↦ Exists fun n ↦ And (And m.StrictMonotheism (And m.UndividedAction (And m.GeneralTheism (And m.CreatorPredicates (And m.UncreatedPersonalLogos (m.created ⟨2, Fin.instOfNat⟩)))))) (And n.StrictMonotheism (And n.UndividedAction (And n.GeneralTheism (And n.FirstCreatedEnvoy (And (n.through n.jesus ⟨2, Fin.instOfNat⟩) (Not (n.UncreatedCreator n.jesus)))))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.WP.ISA.9.6-7",
+     "kind": "Scripture",
+     "title": "Isaiah 9:6-7 (Royal child named Mighty God and endless reign of justice)",
+     "sourceDigest": "ef6d212acdb4dbce4dedb22fc31770fe6dba41fcf1acbdff872bedec6fb5ea0b",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Isaiah 9:5-6. English Isaiah 9:6-7 corresponds to MT Isaiah 9:5-6. MT writes ʾăbîʿad as one word and uses active wayyiqrāʾ, leaving open whether the titles predicate deity of the child or form a theophoric royal sentence-name.",
+       "stability": "The four titles and the endless Davidic reign of justice are explicit; whether the titles ascribe divine nature to the child or function as royal throne names is strongly contested."
+      },
+      {
+       "editionOrManuscript": "1QIsa^a, Isaiah 9:5 (DJD XXXII)",
+       "variantNote": "Preserves all four Hebrew titles (writing ʾăbî ʿad as two words) and active wyqrʾ.",
+       "stability": "Confirms the antiquity of the Hebrew throne-names including ʾēl gibbôr."
+      },
+      {
+       "editionOrManuscript": "LXX, Isaiah 9:5",
+       "variantNote": "Condenses the Hebrew titles into Megalēs boulēs angelos (Messenger of Great Counsel) followed by a promise of peace and health upon the rulers.",
+       "stability": "Major ancient Greek witness avoiding a direct Greek rendering of ʾēl gibbôr."
+      }
+     ],
+     "blocks": "hbo/23-Isa.tlr|ISA 9:5-6",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.DSS.1QISAA",
+     "kind": "Historical",
+     "title": "Great Isaiah Scroll (1QIsa-a, Qumran Cave 1, Isaiah 40:3 and 53:11)",
+     "sourceDigest": "df23dc8d3804ce3d6517c96f765899abaa83c1e7edae5404420f4c4d9e8980f8",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.ECE006.R1",
+     "sourceId": "SRC.OT.WP.ISA.9.6-7",
+     "label": "The Masoretic title אֵל גִּבּוֹר is a post-Christian Hebrew interpolation",
+     "originalBasis": "1QIsaᵃ (late second century BCE) preserves אל גבור verbatim inside the full four-title sequence, refuting any hypothesis of post-Christian insertion.",
+     "formalParameterTag": "philology.ruled_out.ece006.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE006.R2",
+     "sourceId": "SRC.OT.WP.ISA.9.6-7",
+     "label": "The title אֲבִיעַד grammatically collapses the promised child into God the Father (modalism)",
+     "originalBasis": "Construct אֲבִי in Hebrew royal/honorific idiom (cf. Isa 22:21) denotes enduring protective patronage ('father/guardian forever'), not an identity equation between Trinitarian hypostases.",
+     "formalParameterTag": "philology.ruled_out.ece006.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTWP.ISA9.DIVINE_TITLE_CHRISTOLOGY",
+     "sourceId": "SRC.OT.WP.ISA.9.6-7",
+     "label": "Explicit divine attribution: אֵל גִּבּוֹר designates the promised Davidic child as sharing true divine identity",
+     "originalBasis": "אֵל גִּבּוֹר ('Mighty God'), identical to the title unambiguously applied to YHWH in Isaiah 10:21, joined to an endless Davidic throne",
+     "formalParameterTag": "christology.isa9.divine_title_el_gibbor",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTWP.ISA9.ROYAL_THRONE_EPITHET",
+     "sourceId": "SRC.OT.WP.ISA.9.6-7",
+     "label": "Ancient Near Eastern royal throne-name or theophoric sentence-name honoring a human Davidic king rather than ascribing divine nature to the child",
+     "originalBasis": "Active וַיִּקְרָא שְׁמוֹ construed as a royal accession sentence-name ('The Mighty God is a Wonder-Counselor...') or hyperbolic court title (cf. LXX Megalēs boulēs angelos)",
+     "formalParameterTag": "christology.isa9.royal_accession_epithet",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HIS.1QISAA.PLURIFORM_TEXT_STREAMS",
+     "sourceId": "SRC.HIS.DSS.1QISAA",
+     "label": "Second-Temple textual pluriformity prior to Masoretic standardization",
+     "originalBasis": "Agreements of 1QIsa-a with 1QIsa-b and the Septuagint against MT (such as 'or' at Isaiah 53:11), plus fuller plene orthography, show multiple living text streams rather than monolithic uniformity.",
+     "formalParameterTag": "transmission.stemmatics.ot_pluriform_streams",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7a8e243cd05e95126dfa8efed5cd49d126e1a08324f37e6b5696549b33caee9c"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of The Masoretic title אֵל גִּבּוֹר is a post-Christian Hebrew interpolation",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7a8e243cd05e95126dfa8efed5cd49d126e1a08324f37e6b5696549b33caee9c"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of The title אֲבִיעַד grammatically collapses the promised child into God the Father (modalism)",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7a8e243cd05e95126dfa8efed5cd49d126e1a08324f37e6b5696549b33caee9c"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. אֵל גִּבּוֹר directly attributes true divine identity to the promised Davidic child",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7a8e243cd05e95126dfa8efed5cd49d126e1a08324f37e6b5696549b33caee9c"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. An Ancient Near Eastern royal throne-name or theophoric sentence-name honoring a human Davidic king",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7a8e243cd05e95126dfa8efed5cd49d126e1a08324f37e6b5696549b33caee9c"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. 1QIsa-a/MT and Old Greek Isaiah 9:5 witness divergent Second-Temple interpretive streams",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7a8e243cd05e95126dfa8efed5cd49d126e1a08324f37e6b5696549b33caee9c"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7a8e243cd05e95126dfa8efed5cd49d126e1a08324f37e6b5696549b33caee9c"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7a8e243cd05e95126dfa8efed5cd49d126e1a08324f37e6b5696549b33caee9c"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7a8e243cd05e95126dfa8efed5cd49d126e1a08324f37e6b5696549b33caee9c"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7a8e243cd05e95126dfa8efed5cd49d126e1a08324f37e6b5696549b33caee9c"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7a8e243cd05e95126dfa8efed5cd49d126e1a08324f37e6b5696549b33caee9c"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7a8e243cd05e95126dfa8efed5cd49d126e1a08324f37e6b5696549b33caee9c"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "7a8e243cd05e95126dfa8efed5cd49d126e1a08324f37e6b5696549b33caee9c"
+  }
+ ]
+}

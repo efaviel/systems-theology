@@ -1,0 +1,410 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newcommand{\FC}{\operatorname{FC}}
+\newcommand{\degH}{\operatorname{deg}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{The twenty-block boundary for Frankl-complete four-sets}
+\author{DDF research notes}
+\date{7 December 2026}
+
+\begin{document}
+\maketitle
+\begin{theorem}[Computer-assisted]
+The largest non-Frankl-complete family of distinct four-sets on ten points
+has nineteen members. Thus $\FC(4,10)=20$.
+\end{theorem}
+
+A family $G$ of blocks on $X$ is Frankl-complete (FC) if every finite
+union-closed extension containing its blocks has some point of $X$ in at
+least half its sets. The extension may introduce other points. Write
+\emph{obstruction} for a non-FC family. A witness against $G$ also witnesses
+failure for every subfamily. In particular, when deleting a point we keep
+only the blocks avoiding it and relabel the remaining points. The deleted
+point can still occur in the extension. Consequently it suffices to rule out
+obstructions of size exactly twenty.
+
+The argument below uses the small catalogues constructed in
+\texttt{FCExact/CatalogueProof.tex}. It makes no assumption that every row
+retained by a catalogue is an obstruction. Coverage in the other direction
+is essential. The numerical upper bound uses external finite computation.
+The final section specifies which implications are also verified in Lean.
+
+\section{The lower bound}
+
+Identify $X$ with $\{0,\ldots,9\}$ and encode a subset $S$ by
+$\sum_{i\in S}2^i$. The following family is Liu's nineteen-block example
+as recorded in the Wave 18 certificate \cite{wave18}.
+\[
+\begin{split}
+G=\{&15,23,27,39,43,71,75,135,139,240,263,267,\\
+    &368,432,519,523,624,688,848\}.
+\end{split}
+\]
+A test $B$ is stable for $G$ if it is closed under pairwise union and under
+adjoining every block of $G$. Put
+$r_j(B)=2|\{S\in B:j\in S\}|-|B|$. Take
+$K_0=K_1=\{7,11\}$, $K_2=\{7\}$ and $K_3=\{11\}$. For $i\geq4$ take
+$K_i=\{g\in G:i\in g\}$. Let $B_i$ consist of every subset avoiding $i$
+and every subset containing an element of $K_i$. Each $B_i$ is
+union-closed and contains $G$, hence is stable. With
+\[
+m=(4770,4770,1736,1736,752,545,395,267,256,256)
+\]
+the ten coordinates of $\sum_i m_i r(B_i)$ are
+\[
+(-910,-910,-986,-986,-910,-1066,-1014,-884,-1066,-1066).
+\]
+The strict separator gives a deficient extension by the theorem in
+\cite{wave14}. Wave 18 verifies the masks, stability, integer arithmetic
+and lower bound inside Lean.
+
+\section{Local tests and the degree split}
+
+For a family $H$ of twenty blocks write $d(v)$ for its point degrees and
+$d(u,v)$ for the number of blocks containing both points. Deletions on
+nine points have at most fifteen blocks in an obstruction. Deletions on
+eight points have at most eleven. Both bounds follow from the smaller
+catalogue calculations. Since $\sum_v d(v)=80$, the minimum degree
+$\delta$ lies between five and eight. There are two possibilities.
+\begin{itemize}
+\item If $5\leq\delta\leq7$, deleting a point of minimum degree leaves
+$20-\delta$ blocks on nine points.
+\item If $\delta=8$, every degree is eight. We delete a pair of maximum
+codegree and reconstruct the two points together.
+\end{itemize}
+
+Both searches check restrictions on seven and eight points. At seven
+points the lookup keeps all families of at most four blocks and tests
+larger ones against the verified upper cover. At eight points a restriction
+of at least nine blocks must be among the 68 boundary representatives,
+including all their labelings. For smaller restrictions the search excludes
+630 known FC patterns with five to seven blocks. At a leaf it checks all
+subfamilies of those sizes in restrictions having at most eight blocks.
+At an intermediate node it can use fewer tests. In particular, an
+eight-block restriction can already be rejected when a seven-block
+subfamily is one of the certified patterns. Each rejection removes a
+family containing a verified FC restriction, or one outside a covering
+list. These exclusions also apply to partial choices because taking a
+subfamily preserves an obstruction.
+
+All masks are ordered numerically. The shared header
+\texttt{FCExact/Catalogue.hpp} stores all relabelings for lookups and uses
+the full key when checking a hash match. Its dense ranks are the
+combinatorial numbers $\sum_{j=1}^k\binom{i_j}{j}$ for increasing zero-based
+positions $i_j$. The largest ranks used have $k\leq9$ among 35 positions
+or $k\leq7$ among 70, so each rank fits in a signed 32-bit integer.
+Families on eight points use 70 bits of an unsigned 128-bit word.
+When reducing a completed family to a representative, the algorithm
+only applies point permutations. Equality of two output lists therefore
+certifies an isomorphism. Any missed symmetry could only add work.
+
+\section{One marked point}
+
+Fix a minimum-degree point $x$. For $\delta=5,6,7$ the verified lists
+on nine points have respectively 14, 243 and 3,803 rows. The last count
+comes from the 55,396 thirteen-block candidates after excluding any with
+one of 1,416 separately verified positive eight-point restrictions.
+Every way to restore $x$ consists of choosing $\delta$ distinct triples
+among the $\binom{9}{3}=84$ triples on the other points and adjoining
+$x$ to each. Relabeling the base and transporting these triples gives a
+completion over the chosen representative. No symmetry of the base
+needs to be assumed.
+
+For a fixed base, \texttt{NodeSearch} precomputes all admissible single
+triples and compatible pairs. An edge in this compatibility graph merely
+permits further examination. A new block lies in exactly $\binom63=20$
+seven-point and $\binom62=15$ eight-point restrictions. When selecting
+a third or later triple, the search checks all of these restrictions
+against the current selection. The other restrictions do not change.
+
+With $r$ triples left to choose and current old-point degrees $a_v$, a
+completion must satisfy
+\[
+ a_v+r\geq\delta,\qquad a_v\leq80-9\delta,\qquad
+ \sum_v\max(0,\delta-a_v)\leq 3r.
+\]
+The first inequality counts how often a remaining block can use a point.
+The second reserves degree $\delta$ for each of the other nine points.
+The third counts the remaining old-point incidences. A point at its upper
+bound cannot be used again. A point below its lower target needs at least
+$\delta-a_v$ still available incident triples. If such a deficient point
+exists, choose one and branch on its incident triples in increasing order.
+Each possible completion occurs in the branch of its first incident triple.
+Only earlier triples incident to that chosen point are skipped in this
+step. When there is no deficit, branch on the first available triple of
+the completion. Each child intersects the remaining choices with the
+compatibility list of the newly selected triple. This proves completeness
+of the branching rule.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$\delta$ & Bases & Search nodes & Labeled passes & Types \\
+\midrule
+5 & 14 & 2,507 & 240 & 62 \\
+6 & 243 & 5,614,188 & 52 & 8 \\
+7 & 3,803 & 58,277,601 & 3 & 1 \\
+\midrule
+Total & 4,060 & 63,894,296 & 295 & 71 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Two marked points}
+
+\begin{lemma}
+In an eight-regular obstruction choose distinct $x,y$ maximizing
+$c=d(x,y)$. Then $3\leq c\leq7$. On the remaining eight points there
+are a core $B$ of $4+c$ four-sets, two lists $P,Q$ of $8-c$ triples
+each and a simple graph $R$ with $c$ edges. For every remaining point $v$,
+\begin{align*}
+ d_B(v)&\geq 8-2c, &
+ d_B(v)+d_P(v)&\geq8-c, &
+ d_B(v)+d_Q(v)&\geq8-c,\\
+ d_R(v)&=8-d_B(v)-d_P(v)-d_Q(v).
+\end{align*}
+\end{lemma}
+\begin{proof}
+For a fixed $x$ the nine codegrees $d(x,u)$ sum to $3\cdot8=24$,
+so the maximum is at least three. Blocks containing $x$ alone or $y$
+alone among the two markers contribute $8-c$ each. The remaining
+blocks avoiding both number $20-16+c=4+c\leq11$, giving $c\leq7$.
+Erase the single marker from each block meeting exactly one marker to
+obtain $P,Q$. Erase both from each of the other marked blocks to obtain
+$R$. Distinct blocks give distinct pairs, hence $R$ is simple.
+Deleting either marker removes at most $c$ blocks incident to $v$.
+Deleting both removes at most $2c$. Partitioning the eight blocks
+through $v$ yields the displayed equality.
+\end{proof}
+
+For a fixed core, \texttt{Regular} generates every side in increasing
+triple order. Each old point must reach degree $8-c$ in the core plus
+that side, and no degree can exceed eight. No pair can acquire more
+than $c$ common blocks. With $r$ triples still available to select, a
+deficit exceeding $r$ at one point or $3r$ in total is impossible.
+The one-marker restrictions are checked before admitting a side.
+Interchanging the markers exchanges $P,Q$, so unordered pairs suffice.
+The two sides may be identical.
+
+For each pair of sides subtract their degrees from the core deficits.
+The eight five-bit fields used in this subtraction start at $16+8-d_B(v)$.
+At most ten units are subtracted in one field since each side has at most
+five triples. No subtraction can borrow from a neighbouring field. A
+missing high bit means a negative residual degree. A positive residual
+degree must be at most $c$ and strictly less than the number of points
+with positive residual degree. A pair already attaining codegree $c$
+cannot be an edge of $R$. The residual degrees sum to $2c$.
+
+The search next checks restrictions containing both markers and
+enumerates simple graphs with the required degrees. It picks a point of
+maximum residual degree and fills all of its remaining neighbours in
+increasing order. Any graph completion supplies one such neighbour list,
+so the recursion misses none. Each selected edge is a new block carrying
+both markers. Only restrictions containing both markers can change.
+A restriction avoiding both was already checked in the core. This
+accounts for all restrictions used by the local tests.
+
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$c$ & Cores & Sides & Side pairs & Labeled passes & Types \\
+\midrule
+$5,6,7$ & 68 & 828 & 186,210 & 0 & 0 \\
+4 & 9,002 & 844,477 & 235,333,246 & 23 & 3 \\
+3 & 10,924 & 3,767 & 22,486 & 2 & 1 \\
+\midrule
+Total & 19,994 & 849,072 & 235,541,942 & 25 & 4 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Of these pairs, 13,279,166 pass the degree and codegree tests and
+13,256,502 also pass the support test. The remaining local checks admit
+8,447,417 partial configurations to the graph recursion. Its 34,125,100
+nodes include 220,073 completed labeled graphs before the final
+small-pattern tests. The labeled counts in both tables refer to choices
+over the selected base representatives. They do not count all labelings
+on ten points.
+
+\section{Checking the upper bound}
+
+For nonzero nonnegative integer weights $w$ set
+$q(S)=2\sum_{i\in S}w_i-\sum_i w_i$. If every stable test $B$ satisfies
+$\sum_{S\in B}q(S)\geq0$, the family is FC. Indeed the sets of any
+extension can be grouped by their part outside the original ground set.
+Each group projects bijectively to a stable test. Summing the inequalities
+precludes strict deficiency at all original points.
+
+The proof bundles supply a weight vector and a branching tree for each
+survivor. At a node join a source to every negative-cost set with capacity
+$-q(S)$ and every positive-cost set to a sink with capacity $q(S)$. With
+$M=\sum_{q(S)<0}-q(S)$, a selection $B$ on the source side has cost
+$M+\sum_{S\in B}q(S)$ before accounting for implications. Arcs of capacity
+$M$ impose necessary consequences of the generator and membership
+decisions in any cut of cost less than $M$. A flow of value $M$ therefore
+excludes every negative stable test at that node. Otherwise branch on a
+set being present or absent. The absence branch may exclude its orbit
+under verified permutations preserving generators, weights and earlier
+decisions. Any selection meeting the orbit can be transported to the
+presence branch. The verifier checks both children and recomputes every
+flow bound. Thus the numerical procedure for discovering weights and
+branch choices need not be trusted.
+
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+Minimum degree & Certified families & Tree nodes \\
+\midrule
+5 & 62 & 2,345,508 \\
+6 & 8 & 480,086 \\
+7 & 1 & 4,201 \\
+8 & 4 & 1,368 \\
+\midrule
+Total & 75 & 2,831,163 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The four proof bundles also contain two twenty-one-block cases. They
+are excluded from this table. The 75 subjects of size twenty agree
+exactly, mask for mask, with the two enumeration outputs. Every possible
+twenty-block obstruction would appear up to permutation in these outputs.
+The positive checks exclude them all. Together with the lower bound this
+proves the stated computer-assisted result.
+
+\section{Replay and formal scope}
+
+From the \texttt{ThreeProblems} directory run the following commands
+with native Windows Python, PowerShell and a C++20 compiler supporting
+unsigned 128-bit integers.
+\begin{verbatim}
+python -B .\FCExact\verify.py
+.\FCSearch\Replay.ps1
+.\FCPositive\Replay.ps1
+.\Check.ps1 FCSearch\Twenty.lean -Strict
+\end{verbatim}
+The first step reconstructs the smaller catalogues and checks the local
+positive exclusions. The second compiles \texttt{Twenty.cpp}, generates
+the two survivor files and checks equality with the subjects of the proof
+bundles. The option \texttt{-CompareOnly} checks existing outputs without
+repeating enumeration. The third step checks the actual positive trees.
+The fourth checks the Lean reduction against the compiled DDF modules.
+
+In \texttt{Twenty.lean}, \texttt{degree\_split} and
+\texttt{regular\_pair} prove the two cases with explicit hypotheses on
+the local filters. The relabeling lemma transports a strict separator
+under any point permutation. The theorem
+\texttt{exact\_of\_screened\_survivors} derives equality using the
+kernel-checked lower bound, the small catalogue coverage and cutoffs,
+coverage of both enumerations up to relabeling, and positive verification
+of their survivors. These last finite hypotheses are discharged by
+external computations in this note. They remain hypotheses of the Lean
+equality theorem. The proof makes no assumption about completeness of a
+particular heuristic class of negative tests.
+
+\section*{A second reduction through nine-point deletions}
+For a twenty-block family, the sum of the ten vertex degrees is eighty.
+If sixteen four-sets on nine points force completeness, deleting a point
+of minimum degree leaves thirteen, fourteen or fifteen blocks, or the
+original family has every degree eight. In the last case every deletion
+has twelve blocks. The formal statement is
+\texttt{FCSearch.threshold\_from\_degree\_branches}.
+
+Fix a deletion representative and label its ground set by
+$0,\ldots,8$. The blocks through the deleted point correspond to distinct
+triples from the 84 available. An explicit injection of a positive
+seven-, eight- or nine-point family into the old blocks and some selected
+triples rules out every extension containing those triples. The proof
+checks every point injection and every image block. Single and double
+exclusions restrict the available triples and their compatible pairs.
+The branching certificate selects or omits a triple at each internal
+node. A terminal node either has too few compatible triples left or
+contains all the triples of a checked positive subfamily. Induction on
+the number of available triples verifies the search for every choice of
+the required size.
+
+The fifteen-block catalogue has fourteen rows. The fourteen-block and
+thirteen-block catalogues have 243 and 3,803 rows. Positive-subfamily
+injections in \texttt{FCAnchors} reduce the latter catalogues to four
+and eighteen rows respectively. \texttt{FCSearch.AnchorLists} identifies
+these residual lists with those in the augmentation checks. Each of the
+four has a size-six branching certificate. Each of the eighteen has a
+size-seven certificate. These certificates cover every augmentation of
+their own anchor, including augmentations where the distinguished
+point does not have minimum degree.
+
+The actual deficient lists permit a shorter transition between sizes
+on nine points. Add one of the 113 missing four-sets to each of the
+eighteen thirteen-block rows. In 1,995 of the 2,034 cases, deleting an
+old block gives a degree multiset absent from the eighteen rows. In
+eleven further cases the block-intersection invariant
+$\sum_{b\in H}(\sum_{a\in H}32^{|a\cap b|})^2$ distinguishes the
+deletion. The other 28 additions are explicitly isomorphic to one of
+the four deficient fourteen-block rows. Among 448 additions to these
+four, 443 fail a degree test. The remaining five are isomorphic to the
+same fifteen-block row. All 111 additions to that row fail a degree
+test. Noncompleteness is inherited by each block deletion, which
+justifies rejecting an extension on the basis of a single deletion.
+\texttt{FCSearch.RootChain} contains the recorded deleted blocks and
+the point permutations for the 33 retained extensions.
+
+In every one of the twenty-two residual rows the points $7$ and $8$
+occur in exactly the same old blocks. Each has degree at least ten in
+the fourteen-block rows and at least nine in the thirteen-block rows.
+Consequently a minimum-degree point of degree six or seven has a
+distinct partner of degree at most seven. If all seven other points
+outside the marked and twin points had degree at least eight, the sum
+of degrees would be at least $6+10+10+7\cdot8=82$ or
+$7+9+9+7\cdot8=81$. This reduction is kernel checked in
+\texttt{FCSearch.TwoLow}.
+
+An independent labelled join of the two residual restrictions gives
+3,337 partial families. The remaining degree requirements exclude
+1,749 of these, and 1,042 already contain a positive pattern. Completing
+the remaining 546 gives 141,533 labelled choices meeting the degree
+requirements. Of these, 13,462 pass the single and pair checks. There
+are 9,834 distinct resulting families, and an explicit positive
+subfamily was found in each. These figures refer to the independent
+finite join. The kernel augmentation proof can instead use a coloring
+of still available triples. Two triples can share a color whenever the
+given pair is impossible, or their joint selection completes a verified
+positive pattern. Fewer colors than required triples rules out the
+entire partial choice by the pigeonhole principle.
+
+The standalone command \texttt{python -B FCSearch/CheckPairs.py} reads
+the twenty-two exported Lean records and independently reconstructs the
+3,337 marked sides. For each pair of eight-point cores it first preserves
+the multisets of vertex codegrees, then tests every remaining permutation
+on the actual blocks. It checks 313 singleton exclusions, 33,845 pair
+exclusions and 7,755 larger positive-subfamily witnesses by applying
+each recorded coordinate permutation to every positive source block.
+Finally, 79,026 recursive states exhaust the remaining choices of common
+blocks. This replay uses the exported positive source families and no
+coloring or branch certificate from the generating search. The separate
+Lean completion certificates visit 8,509 coloring states for the 1,437
+sides that require branching or coloring. The other sides fail a single
+or pair test (1,369), already contain a larger certificate (435), or
+offer too few remaining triples (96).
+
+The theorem \texttt{FCSearch.exact\_of\_nine\_and\_triangle}
+in \texttt{FCSearch.Canonical} assembles this reduction. Its inputs
+specify nine-point catalogue coverage, positive source families and
+the eight- and nine-point boundaries for the separate regular-case
+triangle argument. The shared script
+\texttt{ReplayLean.ps1 -Modules FCSearch.Canonical} strictly rechecks
+the local transitive imports in dependency order. The earlier
+\texttt{Replay.ps1} independently reproduces the seventy-five
+ten-point survivors of the first computation.
+
+\begin{thebibliography}{2}
+\bibitem{wave14} DDF, \emph{Wave 14 open combinatorics, causal decks
+and Kemeny frontier}, part I. The strict separator and deficient extension
+are related by \texttt{deficient\_extension\_iff\_strict\_separator}.
+\bibitem{wave18} DDF, \emph{Wave 18 Kemeny capture and single-bit
+convexity frontier}, part III. The nineteen-block input originates in
+Mingchang Liu, \emph{Frankl-complete sunflowers and extremal families
+of four-sets}, version 1, Zenodo record 22702735.
+\end{thebibliography}
+\end{document}

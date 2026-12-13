@@ -1,0 +1,1066 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\IfFileExists{../../shared/fonts/FreeSerif.otf}{\setmainfont{FreeSerif.otf}[Path=../../shared/fonts/,BoldFont=FreeSerifBold.otf,ItalicFont=FreeSerifItalic.otf,BoldItalicFont=FreeSerifBoldItalic.otf]}{\IfFontExistsTF{FreeSerif}{\setmainfont{FreeSerif}}{}}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable,array,enumitem}
+\usepackage{tikz}
+\definecolor{inkblue}{RGB}{18,65,108}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdfauthor={Elijah Faviel},pdftitle={When proxy optimization reverses a gain}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem*{definition}{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prb}{\mathbb P}
+\newcommand{\R}{\mathbb R}
+\newcommand{\KL}{D_{\mathrm{KL}}}
+\newcommand{\TV}{\operatorname{TV}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\ind}{\mathbf 1}
+
+\ExplSyntaxOn
+\NewDocumentCommand{\leanid}{m}{\group_begin:\ttfamily\str_map_inline:nn{#1}{##1\allowbreak}\group_end:}
+\ExplSyntaxOff
+\newcommand{\modrow}[1]{\multicolumn{2}{@{}p{\textwidth}@{}}{\footnotesize\raggedright\leanid{#1}}\\*[2pt]}
+\newcommand{\idx}[2]{\ref{#1}&\leanid{#2}\\}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\title{When proxy optimization reverses a gain\\[5pt]
+\large Gibbs tilting, selective audits and allocation under incomplete information}
+\author{Elijah Faviel\\ \normalsize Systems Theology Research Division}
+\date{\small Working paper \(\cdot\) December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+When can an initial gain from optimizing a proxy be followed by a fall below baseline? On a finite table, some full-support exponential tilt exhibits this reversal exactly when three policies in strictly increasing proxy order have a middle value greater than both outer values. We show that three policies also attain the largest positive intermediate gain consistent with a given baseline and minimum final loss. The maximum number of changes of direction depends on the longest alternating sequence of values across proxy levels. Four policies already permit two changes despite strict likelihood-ratio ordering and an increasing log score. We then examine separate decisions about which inputs to audit and how to assign distinct resources under incomplete information. An audit pass rate can improve while deployment error stays constant. A common assignment requires intersecting eligibility sets for each recipient before applying Hall's inequalities. We compute the number of universal spares needed and the exact minimax costs of one noisy question under three rules for sharing randomness.
+\end{abstract}
+\noindent\textbf{MSC 2020}\quad 68T05, 05C70, 91A05.\\
+\textbf{arXiv subject classes}\quad cs.LG, cs.GT.\\
+\textbf{Keywords}\quad reward overoptimization, exponential tilting, total positivity, selective audits, robust matching, minimax inquiry.
+
+\section{Introduction}
+
+Three policies receive proxy scores $0,1,2$. Only the middle policy earns a unit of true value. Starting from probabilities $(4,1,1)/6$, doubling the relative weight for each extra point of proxy score raises expected true value from $1/6$ to $1/5$. A second doubling erases the gain. A third takes the value down to $2/19$. Swap the probabilities of the two outer policies and the same starting value gives way to immediate decline. The distinction matters whenever the initial law is uncertain.
+
+\paragraph{Choice under proxy pressure.}
+The first part asks what the score table determines. A single pair in the wrong order allows a decline. A rise followed by a loss requires a middle policy that beats one policy on either side in proxy order. Theorem~\ref{reversal-iff} proves sufficiency as well as necessity, allowing ties and arbitrary additional policies. It establishes existence of a prior, so it does not predict the path of a particular training run. Theorem~\ref{maxgain} shows how to compute the largest such gain at a given pressure when the initial value and a lower bound on the eventual loss at a second pressure are specified. Theorem~\ref{variation} identifies the maximum number of turns on the whole table.
+
+\paragraph{Evidence and assignment.}
+The remaining sections study distinct decision problems. In a Markov chain a uniform intervention on fine states may weight the coarse states unequally. In an audit, changing which inputs are tested can separate measured performance from deployment error. We calculate how the choice of population, the observed outputs, and the resources available to the auditor affect the conclusions. Each result specifies its own model.
+
+The allocation problem starts with a set of eligible resources for each named recipient in each possible world. A public observation can leave several worlds indistinguishable. An assignment must use a resource eligible for the \emph{same person} throughout those worlds. We calculate the number of common spares required, then allow the mechanism to ask one noisy question. In a three-class instance, randomness shared between the questioner and the decoder improves on randomness available only to the decoder.
+
+\paragraph{Relation to prior work.}
+Skalse and colleagues compare returns across policies \cite{skalse}. Gao, Schulman and Hilton measure reward overoptimization against a reference reward model \cite{gao}. Karwowski and colleagues analyze the geometry of optimization in Markov decision processes and derive an early stopping method \cite{karwowski}. Our mixtures are linked by an exponential tilt of a single prior. Khalaf and colleagues study inference-time reward hacking and give two single-extremum criteria \cite{khalaf}. Section~\ref{turns} checks their hypotheses on discrete and continuous examples.
+
+Karp, Vishnyakova and Zhang give a general shape-preservation result for ratios of transforms \cite{kvz}. Theorem~2.5 and Section~3, Example~2 of their \href{https://arxiv.org/abs/2408.01755v2}{preprint} treat the relevant exponential kernel. After grouping tied scores, the coefficient ratios are the conditional mean payoffs. If these decrease and then increase, shape preservation precludes a peak in the tilted mean. This accounts for the necessity direction. We give direct proofs and construct a positive prior for the converse. The gain bound uses the geometry of moment constraints \cite{winkler}. The count of turns uses a classical derivative construction for totally positive bases \cite{carnicer} and a choice of prior attaining the bound.
+
+The other models use standard results on effective information \cite{hoel}, PAC-Bayesian change of measure and exponential moments \cite{mcallester,hoeffding}, conformal inference \cite{barber}, Gaussian testing, algorithmic information, and circuit counting \cite{dong,chaitin,rr}. Hall's representatives theorem and Sion's minimax theorem supply the matching and game-theoretic existence results \cite{hall,sion}. The claims in those sections concern the specified finite constructions and their exact comparisons. Section~\ref{sec:lean} separates the formalized statements from the written proofs.
+
+\section{When proxy pressure preserves true value}
+
+\begin{definition}
+Let $I$ be a finite nonempty set of policies. Each $i\in I$ has a proxy score $P_i\in\R$ and a true payoff $V_i\in\R$. A prior $\pi$ is a probability law on $I$. It is \emph{strict} if it gives positive mass to every policy. For pressure $\beta\in\R$ define
+\[
+ w_i(\beta)=\pi_i e^{\beta P_i},\qquad
+ Z_\beta=\sum_i w_i(\beta),\qquad q_{\beta i}=\frac{w_i(\beta)}{Z_\beta},
+ \qquad m(\beta)=\sum_i q_{\beta i} V_i .
+\]
+Proxy and value are \emph{comonotone} if $P_i<P_j$ implies $V_i\le V_j$. A proxy tie places no constraint on the two values. Write $D_{ij}=(V_i-V_j)(P_i-P_j)$.
+\end{definition}
+
+We study the positive-pressure path from $q_0=\pi$. A \emph{reversal} means that $m(b)>m(0)>m(d)$ for some $0<b<d$. A \emph{peak comparison} is the weaker requirement $m(b)>\max\{m(a),m(c)\}$ for $0\le a<b<c$. It need not involve a loss below baseline. Neither definition requires that $b$ itself be a stationary point.
+
+\begin{lemma}[Response to Gibbs pressure]\label{cov}
+For any prior, $m$ is differentiable and
+\[
+ m'(\beta)=\Cov_{q_\beta}(V,P)
+ =\frac{1}{2Z_\beta^2}\sum_{i,j}w_i(\beta)w_j(\beta)D_{ij}.
+\]
+\end{lemma}
+\begin{proof}
+At least one weight is positive, so $Z_\beta>0$. Differentiate the numerator and denominator of $m$. Since $w_i'=P_iw_i$, the quotient rule gives $\E_q[VP]-\E_q[V]\E_q[P]$ at $q=q_\beta$. Expand $D_{ij}=V_iP_i+V_jP_j-V_iP_j-V_jP_i$. In the double sum with coefficients $q_iq_j$, the first two terms each sum to $\E_q[VP]$ and the last two each sum to $\E_q[V]\E_q[P]$. This proves the identity, including when some prior coordinates vanish.
+\end{proof}
+
+Applying the lemma with $V=P$ gives $(\E_{q_\beta}P)'=\operatorname{Var}_{q_\beta}(P)$. The proxy mean is strictly increasing whenever at least two distinct scores have positive mass. A drop in $m$ in that case occurs while the proxy continues to improve.
+
+\begin{theorem}[Universal comonotonicity criterion]\label{order}
+The function $\beta\mapsto m(\beta)$ is nondecreasing on $\R$ for every strict prior if and only if $P,V$ are comonotone. If the condition fails, a strict prior already has $m'(0)<0$.
+\end{theorem}
+\begin{proof}
+Comparing $P_i$ and $P_j$ in both orders shows that comonotonicity is equivalent to $D_{ij}\ge0$ for all pairs, with $D_{ij}=0$ at ties. Lemma~\ref{cov} then gives a nonnegative derivative everywhere, so the mean value theorem gives monotonicity.
+
+Conversely, select $a,b$ with $d=D_{ab}<0$. Put $M=\sum_{i,j}|D_{ij}|$ and $\eta=\min\{1,-d/(M+1)\}$. Use unnormalized weights $1$ on $a,b$ and $\eta$ elsewhere. In the double sum at zero the ordered pairs $(a,b),(b,a)$ contribute $2d$. Diagonal terms vanish. Every remaining off-diagonal product of weights is at most $\eta$, so its entire contribution is at most $\eta M\le-d$. The sum is at most $d<0$. Normalization scales its numerator and $Z_0^2$ equally and gives a strict prior. By the definition of a negative derivative the mean at sufficiently small positive pressure is strictly below $m(0)$, which contradicts monotonicity.
+\end{proof}
+
+\begin{corollary}[KL-regularized optimizers]\label{kl}
+For a strict prior $\pi$ and $\rho>0$, maximize over laws $q$ on $I$ the objective
+\[
+ J_\rho(q)=\E_q P-\rho^{-1}\KL(q\Vert\pi).
+\]
+The optimizer has true payoff at least $\E_\pi V$ for every such $\pi,\rho$ if and only if $P,V$ are comonotone.
+\end{corollary}
+\begin{proof}
+Use natural logarithms in $\KL(q\Vert r)=\sum_{i:q_i>0}q_i\log(q_i/r_i)$. Substitution of the tilted mass yields
+$\rho J_\rho(q)=\log Z_\rho-\KL(q\Vert q_\rho)$.
+Gibbs' inequality gives uniqueness of $q_\rho$. Indeed, the bound $\log t\le t-1$ applied on the support of $q$ gives $\KL(q\Vert q_\rho)\ge1-\sum_{q_i>0}q_{\rho i}\ge0$. Equality requires equality of masses on that support and no residual mass. At zero pressure $q_0=\pi$. The forward guarantee now follows from Theorem~\ref{order}. If order consistency fails, its constructed prior and a sufficiently small positive $\rho$ give a maximizing law with strictly smaller true payoff.
+\end{proof}
+
+For the same optimizer, $\KL(q_\beta\Vert\pi)=\beta\E_{q_\beta}P-\log Z_\beta$. Its derivative in $\beta$ is $\beta\operatorname{Var}_{q_\beta}(P)$. Thus for a nonconstant proxy on the support we can also read the positive-pressure comparisons in order of increasing divergence from the prior.
+
+\subsection{From a decline to a reversal}
+\begin{proposition}[Minimum size of a reversal]\label{two}
+On at most two policies and for any law, $m$ is either nondecreasing or nonincreasing on $\R$.
+\end{proposition}
+\begin{proof}
+With one policy the mean is constant. With two, the only potentially nonzero terms in Lemma~\ref{cov} are the two orders of a single pair. They have the same sign at every $\beta$, since only their nonnegative weights change. The derivative thus keeps a weak sign throughout.
+\end{proof}
+
+\begin{theorem}[An interior value peak admits a reversing prior]\label{triple}
+Suppose $P_i<P_j<P_k$ and $V_i<V_j>V_k$. There is a strict prior and there are $0<b<d$ with
+\[
+ m'(0)>0,\quad m'(d)<0,\quad m(b)>m(0),\quad
+ m(d)<\min\{m(0),V_j\}.
+\]
+In particular $m$ is neither nondecreasing nor nonincreasing.
+\end{theorem}
+\begin{proof}
+First give mass only to $i,j,k$. Set $v=(V_j+V_k)/2$. Take unnormalized weights $1,M,\delta$ in proxy order. Since $V_j>v$, a sufficiently large $M\ge1$ gives $V_i+MV_j>(1+M)v$. At $\delta=0$ the half-numerator in Lemma~\ref{cov} at pressure zero is $MD_{ij}>0$. For positive $\delta$ it becomes
+\[
+ MD_{ij}+\delta D_{ik}+M\delta D_{jk}.
+\]
+Both this expression and $V_i+MV_j+\delta V_k-(1+M+\delta)v$ are affine in $\delta$ and strictly positive at zero. Fix a positive $\delta$ small enough to retain both signs. Thus $m(0)>v$ and the initial derivative is positive.
+
+On these three points, division of the half-numerator at $\beta$ by $e^{\beta(P_j+P_k)}$ gives
+\[
+ MD_{ij}e^{-\beta(P_k-P_i)}
+   +\delta D_{ik}e^{-\beta(P_j-P_i)}+M\delta D_{jk}.
+\]
+Its limit is strictly negative. Dividing both parts of the mean by $e^{\beta P_k}$ gives limit $V_k<v$, since the surviving weight is $\delta>0$. Fix a finite $d>0$ where the derivative is negative and the mean is below $v$.
+
+Assign equal weight $\eta$ to every other policy. At the two fixed pressures $0,d$, the means and covariances are continuous in $\eta$ near zero because their numerators and denominators are finite sums and both partition functions are positive at zero added mass. All four strict inequalities persist for sufficiently small $\eta>0$. Normalize the weights. The positive derivative at zero supplies $b\in(0,d)$ with $m(b)>m(0)$. The inequalities at $d$ supply the loss below both $m(0)$ and $V_j$. This last perturbation permits policies outside the triple to have arbitrary scores.
+\end{proof}
+
+\begin{corollary}[A persistent tail]\label{tail}
+Under the hypotheses of Theorem~\ref{triple}, suppose further that $k$ is the unique proxy maximum and $j$ the unique runner-up. A strict prior can be chosen with $m'(0)>0$ such that, eventually, $m'(\beta)<0$ and $m(\beta)<\min\{m(0),V_j\}$. Its limit is $V_k$.
+\end{corollary}
+\begin{proof}
+Use the positive prior constructed above, with $m(0)>v>V_k$. Division by $e^{\beta P_k}$ in the mean now eliminates every coordinate except $k$. In the derivative numerator discard the identically zero diagonal terms. Divide the remaining sum by $e^{\beta(P_j+P_k)}$. Every unordered pair other than $\{j,k\}$ has strictly smaller proxy sum. The finite sum therefore tends to $2\pi_j\pi_k D_{jk}<0$. This gives a strictly negative derivative throughout a tail. Convergence of the mean gives the two strict value comparisons there.
+\end{proof}
+
+\begin{theorem}[Exact criterion for a rise followed by a fall]\label{reversal-iff}
+The following three conditions on a finite set of policies are equivalent.
+\begin{enumerate}
+\item There exist $i,j,k$ with $P_i<P_j<P_k$ and $V_j>\max(V_i,V_k)$.
+\item Some strict prior has $m'(0)>0$, $m'(d)<0$ and $m(d)<m(0)$ at some $d>0$.
+\item Some prior, possibly with zero entries, admits $0\le a<b<c$ with $m(b)>\max(m(a),m(c))$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Theorem~\ref{triple} proves that condition 1 implies condition 2. Under condition 2 choose $a=0$, $c=d$ and any sufficiently small $b>0$ to obtain condition 3. This choice also gives a reversal below baseline.
+
+For necessity, discard policies of zero mass and group the rest by distinct proxy scores $p_1<\cdots<p_s$. Let $v_j$ be the prior mean value within group $j$. Tilting leaves the within-group weights unchanged. If three group means have a strict peak, choose a policy at least as good as the middle mean and policies at most as good as the outer means. These three policies have the required peak.
+
+Suppose therefore that the group means have no such peak. Under the third condition $m$ attains a maximum at some $\beta_*\in(a,c)$. Set $h=m(\beta_*)$ and let $q_j$ now denote the tilted group masses there. Differentiating the finite sums and using stationarity gives
+\[
+ \sum_j q_j(v_j-h)=\sum_j q_jp_j(v_j-h)=0,\qquad
+ m''(\beta_*)=\sum_j q_jp_j^2(v_j-h).
+\]
+The means are nonconstant, so some lie on either side of $h$. The scores with $v_j<h$ form a single interval in the ordered list. A gap would itself exhibit a peak. Choose real cut points $l<u$ strictly bracketing this interval and no other score. Subtraction of the two vanishing moments gives
+\[
+ m''(\beta_*)=\sum_j q_j(p_j-l)(p_j-u)(v_j-h)>0.
+\]
+Each summand is nonnegative and the terms inside the interval are positive. This contradicts the maximum.
+\end{proof}
+
+\paragraph{A second proof of necessity by convexity.}
+Keep the three pressures of condition 3 and put $h=m(b)$, $C_j=\pi_j e^{bP_j}(V_j-h)$ for the original policies. Then $\sum C_j=0$, whereas for $u=a-b<0$ and $v=c-b>0$ the two sums $\sum C_j e^{uP_j}$ and $\sum C_j e^{vP_j}$ are strictly negative. There is at least one value below $h$. Let $l,r$ be the least and greatest proxy scores of all such policies, even those of zero prior mass.
+
+If $l<r$, put
+\[
+ F(x)=(e^{vr}-e^{vl})e^{ux}+(e^{ul}-e^{ur})e^{vx}.
+\]
+The coefficients are positive and $F(l)=F(r)=K$. Convexity places $F$ below or on $K$ inside $[l,r]$ and above or on $K$ outside. When $l=r$ use $F(x)=v e^{vl}e^{ux}-u e^{ul}e^{vx}$, whose minimum $K$ occurs at $l$.
+
+In the absence of a three-policy peak, no policy with $V_j>h$ can have $l<P_j<r$. Therefore every term $C_j(F(P_j)-K)$ is nonnegative. Their sum is a positive linear combination of the two strictly negative sums, a contradiction. This argument uses the original policies directly. It also works after restricting to the support of a given prior.
+
+\paragraph{Finding the three policies.}
+Sort by proxy score and record the minimum and maximum true value at each distinct level. Compute the running minima from the left and from the right. At each interior level compare its maximum with the minimum strictly to its left and the minimum strictly to its right. A peak exists exactly when that maximum exceeds both minima. The scan takes linear time after sorting. For instance, the ordered pairs $(P,V)=(0,0),(1,1),(1,0)$ could appear to give a peak if the tie were broken. There are only two levels, and a tilt preserves the conditional distribution within the tie.
+
+\subsection{The same baseline under two priors}
+
+\begin{example}[Exact peak and return to baseline]\label{peak}
+Take $\pi=(2/3,1/6,1/6)$, $P=(0,1,2)$, and $V=(0,1,0)$. The mean peaks at $\log 2$ and falls below its initial value precisely past $2\log 2$ on the positive-pressure axis.
+\end{example}
+\begin{proof}
+For $x=e^\beta$ the mean and its derivative in $\beta$ are
+\[
+ m=\frac{x}{4+x+x^2},\qquad
+ m'=\frac{x(4-x^2)}{(4+x+x^2)^2}.
+\]
+The sign changes at $x=2$, where $m=1/5$. At $x=1,4$ the mean is $1/6$. The inequality $m<1/6$ is equivalent to $(x-1)(x-4)>0$, and on $x>1$ this means $x>4$. Finally $m\to0$ as $x\to\infty$. The peak and return times here depend on the specified scores and weights.
+\end{proof}
+
+Use the same scores and switch the outer masses to give $\widetilde\pi=(1,1,4)/6$. The baseline remains $1/6$. Now the mean is $x/(1+x+4x^2)$, whose derivative in $\beta$ has the sign of $1-4x^2$. It decreases for every $\beta\ge0$. Figure~\ref{pathfig} compares two full-support priors with the same baseline.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=3.40cm,y=1cm,font=\small,line width=.5pt]
+ \draw[->] (0,0) -- (3.26,0) node[right] {$\beta$};
+ \draw[->] (0,0) -- (0,4.65) node[above] {$m(\beta)$};
+ \foreach \a/\lab in {1/{\log 2},2/{\log 4},3/{\log 8}} {
+   \draw (\a,.06) -- (\a,-.06) node[below] {$\lab$};
+ }
+ \node[below] at (0,-.06) {$0$};
+ \foreach \y/\lab in {4/{1/5},3.333333/{1/6},2.105263/{2/19}} {
+   \draw (.02,\y) -- (-.02,\y) node[left] {$\lab$};
+ }
+ \draw[densely dotted] (0,4) -- (1,4) -- (1,0)
+   (0,3.333333) -- (3.08,3.333333)
+   (2,3.333333) -- (2,0)
+   (0,2.105263) -- (3,2.105263) -- (3,0);
+ \draw[line width=1.15pt,draw=inkblue] plot[domain=0:3,samples=97]
+    (\x,{20*pow(2,\x)/(4+pow(2,\x)+pow(4,\x))});
+ \draw[line width=1.05pt,dashed] plot[domain=0:3,samples=97]
+    (\x,{20*pow(2,\x)/(1+pow(2,\x)+4*pow(4,\x))});
+ \foreach \x/\y in {0/3.333333,1/4,2/3.333333,3/2.105263}
+   \fill[inkblue] (\x,\y) circle (2.1pt);
+ \node[above,text=inkblue] at (1,4.05) {Peak};
+ \node[above right,text=inkblue] at (2,3.38) {Return};
+ \node[right,text=inkblue] at (3,2.105263) {$\pi$};
+ \node[right] at (3,.604) {$\widetilde\pi$};
+\end{tikzpicture}
+\caption{Two priors on the same three policies. Under $\pi=(4,1,1)/6$ the gain at $\log 2$ is $1/30$. The mean returns to $1/6$ at $\log 4$ and reaches $2/19$ at $\log 8$. The dashed curve for $\widetilde\pi=(1,1,4)/6$ falls immediately.}\label{pathfig}
+\end{figure}
+
+\paragraph{A fixed-prior test on three levels.}
+Suppose there are exactly three positive-mass proxy levels $p_1<p_2<p_3$, with masses $\alpha_r$ and conditional values $v_r$. A strict gain followed by a fall below baseline occurs on this path exactly when
+\[
+ v_2>\max(v_1,v_3),\qquad m'(0)>0,\qquad m(0)>v_3 .
+\]
+Indeed, the peak criterion on the grouped table forces the first condition. Under it divide $Z_\beta^2m'(\beta)$ by $e^{\beta(p_1+p_3)}$ in Lemma~\ref{cov}. Writing $A_{rs}=\alpha_r\alpha_s(v_s-v_r)(p_s-p_r)$ gives
+\[
+ A_{12}e^{-\beta(p_3-p_2)}+A_{13}+A_{23}e^{\beta(p_2-p_1)} .
+\]
+This expression decreases strictly from positive infinity to negative infinity since $A_{12}>0>A_{23}$. Its unique zero lies to the right of zero precisely when $m'(0)>0$. After this maximum the mean decreases strictly to $v_3$, and so crosses below baseline precisely when $v_3<m(0)$.
+
+\section{The largest gain compatible with a later loss}\label{size}
+
+Suppose a decision maker knows the baseline $h$, compares two proposed pressures $0<b<d$, and wants to know how much improvement at $b$ is compatible with losing at least $\ell\ge0$ at $d$. Write $m_\pi$ when the prior varies and define
+\[
+ \mathcal F=\{\pi\in\Delta(I):m_\pi(0)=h,\ m_\pi(d)\le h-\ell\},
+ \qquad
+ G=\max_{\pi\in\mathcal F}\bigl(m_\pi(b)-h\bigr)
+\]
+whenever $\mathcal F$ is nonempty. Here $\Delta(I)$ includes laws with zero entries. A positive $G$ measures the largest gain in true value before the specified endpoint loss. It places no restriction on the behavior after $d$.
+
+\begin{theorem}[Three policies attain the largest positive gain]\label{maxgain}
+If $\mathcal F$ is nonempty and $G>0$, some maximizer is supported on exactly three policies $i,j,k$ with
+\[
+ P_i<P_j<P_k,\qquad V_j>\max(V_i,V_k),\qquad
+ m_\pi(d)=h-\ell.
+\]
+Its masses are the unique solution on that triple to
+\begin{equation}\label{extreme}
+ \sum_r\pi_r=1,\qquad
+ \sum_r\pi_r(V_r-h)=0,\qquad
+ \sum_r\pi_re^{dP_r}(V_r-h+\ell)=0 .
+\end{equation}
+The same supremum holds under full support, even with the last equality required. If one requires the strict loss $m_\pi(d)<h-\ell$, the supremum is again $G$.
+\end{theorem}
+\begin{proof}
+The first two equations in \eqref{extreme} and the weak inequality $\le0$ for its last sum describe the feasible simplex slice. All denominators are positive. Compactness gives a maximizer. At the optimum, the linear form
+\[
+          \sum_r \pi_r e^{bP_r}(V_r-h-G)
+\]
+has maximum zero. Its maximizing face contains a vertex of the feasible polytope. This is the finite moment argument underlying support bounds for extremal probability measures \cite{winkler}.
+
+At a vertex, restrict the active equations to its positive coordinates. Their columns must be independent. Otherwise adding and subtracting small multiples of a null vector would give two distinct feasible laws averaging to the vertex. There are at most three equations, and only two if the endpoint constraint is slack. Since $m_\pi(b)>\max\{m_\pi(0),m_\pi(d)\}$, the peak criterion applied to the support forces a strict triple. Thus the vertex has exactly three positive masses, the endpoint constraint binds, and the three columns are independent.
+
+Finally assign a small positive mass to each omitted policy and solve the three equations for the original masses, subtracting the new contributions from the right sides. Invertibility makes the solution continuous and preserves strict positivity for sufficiently small changes. For a strict loss also replace the zero on the right of the last equation by a small negative number. Either way the gain tends to $G$.
+\end{proof}
+
+Thus a finite calculation suffices. Enumerate ordered peak triples, solve the nonsingular systems \eqref{extreme}, and keep strictly positive solutions. If any gain is positive, the largest is $G$. If none is positive, the specified gain and endpoint requirement cannot coexist. This test uses at most a cubic number of triples.
+
+\begin{corollary}[Closed formula at the return to baseline]\label{closed}
+Take $\ell=0$. For each ordered triple with $\max(V_i,V_k)<h<V_j$ put $x_r=e^{dP_r}$, $y_r=e^{bP_r}$ and $\lambda=(x_k-x_j)/(x_k-x_i)$. If such triples exist, then
+\begin{equation}\label{formula}
+ G=\max_{i,j,k}
+ \frac{y_j-\lambda y_i-(1-\lambda)y_k}
+ {\lambda y_i/(h-V_i)+y_j/(V_j-h)+(1-\lambda)y_k/(h-V_k)} .
+\end{equation}
+If there is no such triple, no positive gain at $b$ can be followed by a return to or a fall below $h$ at $d$.
+\end{corollary}
+\begin{proof}
+Put $z_r=\pi_r(V_r-h)$. On a maximizing triple the last two equations in \eqref{extreme} give $\sum z_r=\sum x_rz_r=0$. Their nullspace is spanned by $(-\lambda,1,-(1-\lambda))$ in proxy order. The multiple must be positive because $y_r=x_r^{b/d}$ and strict concavity gives $y_j>\lambda y_i+(1-\lambda)y_k$. Thus the two outer values lie strictly below $h$ and the middle value strictly above. Conversely, for every triple satisfying these comparisons take unnormalized masses
+\[
+ \frac{\lambda}{h-V_i},\qquad
+ \frac{1}{V_j-h},\qquad
+ \frac{1-\lambda}{h-V_k}.
+\]
+They enforce both equalities, and their gain is the displayed quotient. Theorem~\ref{maxgain} proves optimality over all priors.
+\end{proof}
+
+The result also lets us prescribe both observation times. For \emph{any} $0<b<d$ and baseline $h$, a full-support prior with $m(b)>h=m(0)>m(d)$ exists exactly when some ordered triple satisfies $\max(V_i,V_k)<h<V_j$. Necessity follows from Corollary~\ref{closed}. For sufficiency the displayed masses yield a positive gain at $b$. Apply the strict-loss perturbation in Theorem~\ref{maxgain} with $\ell=0$ to keep a positive gain and obtain full support. The prior may depend on both times.
+
+If $h$ itself is unspecified, each triple in \eqref{formula} gives a one-variable optimization. Its numerator is a positive constant. On $\max(V_i,V_k)<h<V_j$ the denominator is strictly convex and diverges at both ends. Its unique minimizer solves
+\[
+ \frac{y_j}{(V_j-h)^2}
+   =\frac{\lambda y_i}{(h-V_i)^2}
+     +\frac{(1-\lambda)y_k}{(h-V_k)^2}.
+\]
+Taking the largest of these optimized gains gives a sharp bound depending only on the table and the two pressures.
+
+\paragraph{Checking the bound on the opening example.}
+For $P=(0,1,2)$, $V=(0,1,0)$, $b=\log 2$ and $d=\log 4$, one has $\lambda=4/5$ and
+\[
+ G(h)=\frac{h(1-h)}{4+h},\qquad 0<h<1 .
+\]
+At $h=1/6$ the largest compatible gain is $1/30$, exactly the increase to $1/5$ in Example~\ref{peak}. Differentiation gives $G'(h)=(4-8h-h^2)/(4+h)^2$. If the baseline may vary, the maximum is $9-4\sqrt5$ at $h=2\sqrt5-4$.
+
+There is also a strict-loss check. Keep $b=\log 2$ and $h=1/6$, set $d=\log 8$, and require a loss of at least $7/114$ so that $m(d)\le2/19$. The baseline fixes the middle mass at $1/6$. Writing $t$ for the top proxy mass, direct substitution gives $m(d)=8/(13+378t)$ and $m(b)=2/(7+18t)$. The constraint is $t\ge1/6$. Thus the same prior maximizes the early gain, this time with a specified positive loss.
+
+\section{How many times can the direction change?}\label{turns}
+
+A strict peak somewhere in a score table need not be the only peak. We begin with the smallest example in which the direction of change can reverse twice under a single exponential tilt.
+
+\subsection{Two changes of direction on four policies}\label{four-level}
+
+In the published version of Khalaf et al.~\cite{khalaf}, Theorem~4 (Appendix B.2, p.~20) concerns positive mass functions on a finite ordered set. Its hypotheses are strict total positivity of order two and a log score strictly increasing in the outcome. Its conclusion would allow at most one sign change of the expected payoff derivative for any bounded nonnegative payoff. The following calculation tests that precise assertion.
+
+\begin{example}[A second change of direction]\label{four}
+Choose scores, payoffs and a prior as follows.
+\[
+ P=(0,1,2,3),\qquad V=(0,1,0,1),\qquad
+ \pi=(64,56,14,1)/135.
+\]
+For $x=e^\beta$ write $D(x)=(x+2)(x+4)(x+8)=64+56x+14x^2+x^3$. Then
+\[
+ m(\beta)=\frac{56x+x^3}{D(x)},\qquad
+ 2D(x)\bigl(m(\beta)-\tfrac12\bigr)=(x-2)(x-4)(x-8).
+\]
+Thus $m'$ has signs $+,-,+$ at $\beta=\log 2,\log 4,\log 8$, respectively. Indeed, at each root only the derivative of its vanishing factor contributes, and $dx/d\beta=x>0$. Both sign changes occur at positive pressure.
+
+To check the hypotheses, for $P_i<P_j$ and $a<b$ we have
+\[
+ \frac{q_{a i}q_{b j}}{q_{a j}q_{b i}}
+   =e^{(b-a)(P_j-P_i)}>1,\qquad
+ \partial_\beta\log q_{\beta i}=P_i-\E_{q_\beta}P .
+\]
+The first identity gives the strictly positive ordered two-by-two minors. The second gives the strictly increasing score. The payoff takes only the values zero and one.
+\end{example}
+
+The proof of the discrete assertion invokes variation diminution for the derivative. Such a theorem controls the sign changes of the transform of a \emph{fixed} signed vector. In the expression
+\[
+ m'(\beta)=\sum_i q_{\beta i}\,V_i\bigl(P_i-\E_{q_\beta}P\bigr),
+\]
+the vector multiplying the probabilities itself varies with $\beta$. Knowing its sign pattern separately at each pressure does not bound the sign changes of the resulting function. Below we use a fixed vector of successive payoff differences.
+
+Figure~\ref{fourfig} magnifies the three crossings of $1/2$ in Example~\ref{four}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=4.25cm,y=1cm,font=\small,line width=.5pt]
+ \draw[->] (.77,-2.1) -- (3.30,-2.1) node[right] {$\beta$};
+ \draw[->] (.77,-2.1) -- (.77,2.25) node[above] {$m(\beta)$};
+ \foreach \a/\lab in {1/{\log 2},2/{\log 4},3/{\log 8}} {
+   \draw[densely dotted] (\a,0) -- (\a,-2.1);
+   \draw (\a,-2.04) -- (\a,-2.16) node[below] {$\lab$};
+ }
+ \foreach \a/\lab in {-2/{0.49},0/{0.50},2/{0.51}}
+   \draw (.78,\a) -- (.76,\a) node[left] {$\lab$};
+ \draw[densely dashed] (.77,0) -- (3.21,0);
+ \draw[draw=inkblue,line width=1.15pt] plot[domain=.8:3.2,samples=121]
+   (\x,{100*(pow(2,\x)-2)/(pow(2,\x)+2)*(pow(2,\x)-4)/(pow(2,\x)+4)*(pow(2,\x)-8)/(pow(2,\x)+8)});
+ \foreach \a in {1,2,3} \fill[inkblue] (\a,0) circle (2.1pt);
+ \node[above left] at (1,0) {$+$};
+ \node[above right] at (2,0) {$-$};
+ \node[above left] at (3,0) {$+$};
+\end{tikzpicture}
+\caption{Four ordered policies with payoffs $0,1,0,1$. The vertical scale is enlarged around $1/2$. The signs give the slope at each marked crossing. The mean has a local maximum between the first two crossings and a local minimum between the last two.}\label{fourfig}
+\end{figure}
+
+\subsection{A sharp bound for a given table}
+
+Discard zero-mass policies and group the remaining policies at proxy levels $p_1<\dots<p_s$. Write $\alpha_j$ for the mass of group $j$ and $v_j$ for its conditional mean payoff. The conditional law within a group is unchanged by a tilt. For a real list $v$ let $S(v)$ count sign changes in the list
+\[
+ v_2-v_1,\ v_3-v_2,\ \ldots,\ v_s-v_{s-1}
+\]
+after deleting zeros. A list with fewer than two nonzero differences has count zero. A \emph{turn} of $m$ is a point where $m'$ changes sign.
+
+\begin{theorem}[Fixed prior and attainable turns]\label{variation}
+If $v$ is nonconstant, $m'$ has at most $S(v)$ real zeros counted with multiplicity. For fixed $p_j,v_j$ one can choose strictly positive group masses so that all $S(v)$ turns occur at positive pressures. If $v$ is constant, $m$ is constant.
+
+For the original table, allow the prior to vary over all full-support laws. Let $L$ be the maximum length of a list of policies, in strictly increasing proxy order, whose successive value differences are nonzero and alternate in sign. The greatest attainable number of turns on $(0,\infty)$ is
+\[
+                         \max\{0,L-2\}.
+\]
+The list may skip proxy levels and may use at most one policy at any level.
+\end{theorem}
+
+The upper bound belongs to the theory of shape preservation. Carnicer, Mainar and Pe\~na construct a totally positive derivative basis from derivatives of tail sums \cite[Theorem~9 and Corollary~10]{carnicer}. We prove the zero count directly for exponentials, including multiplicities, using the Wronskian criterion from the theory of Chebyshev systems \cite{karlin}. The converse chooses the prior while keeping the given table fixed.
+
+\begin{proof}
+\emph{Step 1. A fixed set of coefficients.}
+Write $w_j=\alpha_j e^{\beta p_j}$, $Z=\sum_jw_j$, $T_k=\sum_{j>k}w_j$, and $G_k=(T_k/Z)'$ for $1\le k<s$. The identity $v_j=v_1+\sum_{k<j}(v_{k+1}-v_k)$ gives
+\[
+ m=v_1+\sum_{k=1}^{s-1}(v_{k+1}-v_k)\frac{T_k}{Z},\qquad
+ m'=\sum_{k=1}^{s-1}(v_{k+1}-v_k)G_k .
+\]
+
+\emph{Step 2. Positivity of the determinants.}
+For functions $f_1,\dots,f_r$ write $W(f_1,\dots,f_r)$ for the determinant with entry $f_j^{(i-1)}$ in row $i$, column $j$. For $k_1<\dots<k_r$,
+\[
+ W(G_{k_1},\dots,G_{k_r})
+ =W(1,T_{k_1}/Z,\dots,T_{k_r}/Z)
+ =\frac{W(Z,T_{k_1},\dots,T_{k_r})}{Z^{r+1}}>0.
+\]
+The first equality expands down the constant column. Multiplying all $r+1$ functions by $Z$ acts on the derivative rows by a lower triangular matrix with diagonal $Z$, giving the second equality. In the numerator subtract each next column from the current one, working from left to right. The resulting functions are sums of weights on successive disjoint nonempty blocks, with cuts at $k_1,\ldots,k_r$. Expand by multilinearity. A choice of one index $j_a$ in each block, $0\le a\le r$, contributes
+\[
+       \prod_{a=0}^r w_{j_a}
+       \prod_{0\le a<b\le r}(p_{j_b}-p_{j_a})>0
+\]
+by the Vandermonde determinant.
+
+\emph{Step 3. Counting zeros.}
+For a nonconstant list group its nonzero differences into $t=S(v)+1$ runs of the same sign. For each run let $H_a$ be the sum of the corresponding $G_k$ with the absolute differences as coefficients. Every initial Wronskian $W(H_1,\dots,H_r)$ is positive by multilinearity and Step~2. The derivative is a sum of the $H_a$ with alternating signs.
+
+For completeness, a nontrivial combination of $t$ analytic functions with positive initial Wronskians has at most $t-1$ zeros counted with multiplicity. For $t=1$ this follows from positivity of the first function. Otherwise divide by $H_1$ and differentiate. The remaining functions $(H_j/H_1)'$, $j=2,\dots,t$, have initial Wronskians $W(H_1,\dots,H_r)/H_1^r$ by the same two determinant identities. If the original combination is a multiple of $H_1$, it never vanishes. Otherwise the differentiated combination is nontrivial, since the last determinant is positive. Apply induction and Rolle's theorem, counting a zero of multiplicity $d$ as at least $d-1$ derivative zeros at the same point. This proves the bound.
+
+\emph{Step 4. Attainment.}
+Fix $c<p_1$. For $A>0$ choose masses proportional to $\exp(-A(p_j-c)^2)$. At $\beta_i=2A(p_i-c)>0$, the ratio of the tilted weights of groups $j$ and $i$ is $\exp(-A(p_j-p_i)^2)$. Hence $m(\beta_i)\to v_i$ as $A\to\infty$. For one sufficiently large finite $A$, all nonzero adjacent differences have their prescribed signs at these sample points. The mean value theorem gives the same ordered signs for the derivative at intermediate points. The upper bound forces exactly $S(v)$ turns, each simple.
+
+\emph{Step 5. Ties.}
+When $S(v)>0$, the endpoints and turning levels of the successive monotone runs give an alternating subsequence of $S(v)+2$ means. At each high end of an inequality choose a policy with value at least its group mean, and at each low end choose one at most its group mean. This preserves every strict comparison. Thus $L\ge S(v)+2$. Conversely, at each level represented in a longest alternating list, concentrate the conditional law sufficiently near the chosen policy, keeping every mass positive. Use any positive conditional law elsewhere. The selected means still alternate. Each difference between consecutive selected means is a sum of adjacent differences, at least one of which has its sign. Thus $S(v)\ge L-2$ for $L\ge2$. Step~4 realizes the bound with full support. The case $L=1$ has no possible turn.
+\end{proof}
+
+In particular, three occupied proxy levels allow at most one turn. Example~\ref{four} is minimal for two turns within this model. The theorem also explains why a rise observed early in one run can give little information about the number of later reversals.
+
+\subsection{A comparison with selection from independent draws}
+
+There is a related issue with the density version in Khalaf et al.~\cite{khalaf}, Theorem~1 (p.~5). Suppose the proxy $u$ is uniform on $(0,1)$ and we select the largest of $n$ independent draws. Its density is $n u^{n-1}$. Extend this expression to real $n>0$. For $n_2>n_1$ the density ratio $(n_2/n_1)u^{n_2-n_1}$ strictly increases in $u$, and the score $1/n+\log u$ is continuous and strictly increasing on the common domain. Give value one on $(1/4,3/4]\cup(31/32,1)$ and zero elsewhere. Expected value equals
+\[
+ f(n)=(3/4)^n-(1/4)^n+1-(31/32)^n.
+\]
+In particular $f(1)=17/32<f(2)=575/1024$, while $f(4)<1/2<f(32)$. The bound at four follows from $(31/32)^4>1-4/32$ and $(3/4)^4<3/8$. At 32 use $(31/32)^{32}<e^{-1}<1/2$. Thus the continuous extension has a local maximum inside $(1,4)$ and a local minimum inside $(2,32)$. The changes of direction are also visible at integer sample sizes.
+
+For this selection rule, Gui et al.\ (2026, \href{https://arxiv.org/abs/2610.34375}{arXiv:2610.34375}, Theorem~3.2) bound sign changes in successive integer-budget gains by changes in the direction of the conditional value as a function of proxy quantile. Our step function has three jumps with signs $+,-,+$, consistent with that bound. These examples address the two stated shape assertions. They do not assess the empirical performance of a tuning algorithm.
+
+\section{Interventions and distribution shift}
+A coarse description of a Markov chain is sometimes evaluated under its own uniform intervention. The corresponding micro input can induce a different law on the coarse states. A related choice arises when a learner selects a Gibbs law using observations from one population and evaluates it against a target in another.
+
+\subsection{Information in a lumpable chain}
+Let $T(x,x')$ and $S(y,y')$ be stochastic matrices on finite spaces $X,Y$, and let $f:X\to Y$. Write $f_*p(y)=\sum_{f(x)=y}p(x)$. Strong lumpability means that for every $x,y'$,
+\[
+ \sum_{x':\,f(x')=y'} T(x,x')=S(f(x),y').
+\]
+For input $X_0\sim p$ and $X_1\sim T(X_0,\cdot)$, set $Y_i=f(X_i)$. Write $I_T(p)=I(X_0;X_1)$. For a nonempty state space, effective information $\mathrm{EI}(T)$ is $I_T$ at the uniform input. Entropies in this comparison use bits, and zero-mass contributions are zero.
+
+\begin{theorem}[Matched interventions]\label{lump}
+If $T$ is strongly lumpable through $f$ to $S$ and $q=f_*p$, then
+\[
+ I_S(q)-I_T(p)=-\sum_{y:\,\Prb(Y_1=y)>0}
+ \Prb(Y_1=y)\, I(X_0;X_1\mid Y_1=y)\le0 .
+\]
+For nonempty $X,Y$, if $|f^{-1}(y)|\,|Y|=|X|$ for every $y$, then $\mathrm{EI}(S)\le\mathrm{EI}(T)$.
+\end{theorem}
+\begin{proof}
+The joint mass of $(X_0,X_1)$ is $p(x)T(x,x')$. Summing first inside an output fiber and then inside an input fiber gives joint mass $q(y)S(y,y')$ for $(Y_0,Y_1)$. Given $X_0=x$, the law of $Y_1$ is $S(f(x),\cdot)$, so $H(Y_1\mid X_0)=H(Y_1\mid Y_0)$.
+
+Grouping the output-entropy sum by $Y_1$ gives $H(X_1)=H(Y_1)+H(X_1\mid Y_1)$. The same grouping row by row gives $H(X_1\mid X_0)=H(Y_1\mid X_0)+H(X_1\mid X_0,Y_1)$. Both identities follow by writing each positive mass as its fiber mass times its conditional mass and expanding the logarithm. Subtract the second identity from the first. The terms in $Y_1$ give $I_S(q)$. What remains is the displayed average of conditional mutual informations. At positive output mass $r_y$, the conditional joint law is $\ind_{\{f(x')=y\}}p(x)T(x,x')/r_y$. Its mutual information is the relative entropy of that law against the product of its marginals, hence nonnegative. Finally a uniform micro input gives macro mass $|f^{-1}(y)|/|X|$. The balance hypothesis makes this $1/|Y|$, so the matched comparison applies to the two effective informations.
+\end{proof}
+
+\begin{example}[Strict gain when uniform interventions differ]\label{reweight}
+Partition four states into $\{0\}$ and $\{1,2,3\}$. Let the macro chain retain its label with probability $3/4$ and switch with probability $1/4$. Given the next label, land at $0$ for the first label and at $1,2,3$ with probabilities $1/2,1/4,1/4$ for the second. The matched information gap is zero for every prior, yet
+\[
+ \mathrm{EI}(S)-\mathrm{EI}(T)=1-h_2(3/8)>0 ,
+\]
+where $h_2$ denotes binary entropy.
+\end{example}
+\begin{proof}
+The micro row first draws a macro label and then uses its fixed landing law. Summing within that label gives its macro transition probability. Conditional on the next label, the landing state is independent of the initial state. All positive-weight terms on the right of Theorem~\ref{lump} vanish. Under uniform macro input the output is uniform and each row has entropy $h_2(1/4)$. Under uniform micro input the first label has input mass $1/4$, hence output mass $(1/4)(3/4)+(3/4)(1/4)=3/8$. The matched equality gives micro information $h_2(3/8)-h_2(1/4)$. Subtraction gives the claim, strictly positive because binary entropy has its unique maximum at $1/2$.
+\end{proof}
+
+\subsection{An empirical Gibbs posterior and a distinct target}
+Let $\mathcal H$ be finite and nonempty, $p$ a strict prior, and $Z_1,\ldots,Z_n$ independent with common law $\mu$ on a measurable space. Let $n>0$, $w$ be measurable with $0\le w\le B$, and $u_h$ measurable with $0\le u_h\le1$. Define
+\[
+ L_h(x)=w(x)u_h(x),\quad U_h=\int L_h\,d\mu,\quad
+ \widehat L_h=\frac1n\sum_{i=1}^n L_h(Z_i),\quad
+ q_\beta(h)=\frac{p_h e^{\beta\widehat L_h}}{\sum_g p_g e^{\beta\widehat L_g}} .
+\]
+The deployment value $v_h$ is any fixed real number. The difference $|v_h-U_h|$ keeps target mismatch distinct from sampling error. The weight need only be bounded.
+
+\begin{theorem}[Shifted Gibbs bound]\label{pac}
+Fix $t>0$ and $\delta>0$. On a measurable event of probability at least $1-\delta$, simultaneously for all $\beta\in\R$,
+\[
+ \E_{q_\beta}v\ \ge\ \E_{q_\beta}\widehat L
+ -\frac{\KL(q_\beta\Vert p)+\log(1/\delta)}{nt}
+ -\frac{tB^2}{8}-\E_{q_\beta}|v-U|.
+\]
+For $B>0$ and a fixed budget $K$ with $K+\log(1/\delta)>0$, there is an event of the same probability guarantee on which the two sampling penalties can be replaced by
+$\sqrt{(K+\log(1/\delta))B^2/(2n)}$ for every $\beta$ satisfying $\KL(q_\beta\Vert p)\le K$.
+\end{theorem}
+\begin{proof}
+Put $g_h(x)=t(L_h(x)-U_h)-t^2B^2/8$. Hoeffding's bounded-variable exponential-moment inequality gives $\int e^{g_h}\,d\mu\le1$ \cite{hoeffding}. Independence gives $\E\exp(\sum_i g_h(Z_i))\le1$. Multiply by $p_h$ and sum. The resulting nonnegative measurable variable $S=\sum_h p_h\exp(\sum_i g_h(Z_i))$ has expectation at most one. Markov's inequality bounds the probability of $S>1/\delta$ by $\delta$.
+
+On $S\le1/\delta$ write $s_h=\sum_i g_h(Z_i)$. For any law $q$, the KL inequality against the law $p_he^{s_h}/S$ gives $\E_q s\le \KL(q\Vert p)+\log S$. Thus
+\[
+ nt(\E_q\widehat L-\E_q U)-nt^2B^2/8
+ \le\KL(q\Vert p)+\log(1/\delta).
+\]
+Divide by $nt$, and use $\E_q U-\E_q v\le\E_q|v-U|$. The event was defined before choosing $q$, which permits substitution of every empirical $q_\beta$. For the second statement put $r=\sqrt{(K+\log(1/\delta))B^2/(2n)}$ and take $t=4r/B^2$ before defining the event. Each of $(K+\log(1/\delta))/(nt)$ and $tB^2/8$ equals $r/2$. The budget bounds the first actual penalty by its budgeted value.
+\end{proof}
+
+\begin{example}[A one-calibration hospital shift]\label{shift}
+Use ordered scores $0,\ldots,7$. Let the calibration law $p$ be uniform and the independent test law $q$ have masses $(0,0,1,1,1,1,1,3)/8$. With one calibration score, equal calibration and test weights $1/2$, and conformal quantile level $1/2$, the coverage is $23/64$. In particular,
+\[
+ \TV(p,q)=1/4,\qquad 23/64<1-1/2-\tfrac12\TV(p,q)=24/64 .
+\]
+\end{example}
+\begin{proof}
+The reference quantile puts mass $1/2$ at the observed calibration score $i$ and $1/2$ at $+\infty$. The first threshold at which its cumulative mass reaches $1/2$ is $i$. Coverage therefore means $j\le i$ for the independent test score $j$. Conditional on $j$, its probability is $(8-j)/8$. Summing against $q$ gives numerator $6+5+4+3+2+3\cdot1=23$ over $64$. The masses removed at scores zero and one total $2/8$, all of which is added at seven. Half the sum of absolute mass changes is $1/4$. This refutes the displayed half-marginal-variation correction for this rule. The swap-distance correction in nonexchangeable conformal inference concerns the joint score law \cite{barber}.
+\end{proof}
+
+\section{What a behavioral audit measures}
+\subsection{Pruning and context}
+
+\begin{proposition}[Disjoint audit pruning]\label{prune}
+Interpret $A_t$ as the set of inputs on which the current policy fails. Let $A_0,T$ be finite sets of inputs, $T\subseteq A_0$, and $A_{t+1}=A_t\setminus S_t$ for a sequence of finite audit sets. Suppose $S_t\cap T=\varnothing$ at every round. For nonnegative rational deployment weights $p$, write $p(A)=\sum_{x\in A}p(x)$. Then $T\subseteq A_t$ and $p(A_t)\ge p(T)$ for every $t$, with equality throughout if $p$ vanishes outside $T$. For nonnegative rational audit weights $Q$, a removed point of positive $Q$-mass strictly reduces $Q(A_t)$ and strictly increases $1-Q(A_t)$.
+\end{proposition}
+\begin{proof}
+Each element of $T$ is present initially and survives every removal by disjointness. Sum over the inclusion. All extra terms vanish under the support hypothesis. The disjoint partition into $A_t\setminus S_t$ and $A_t\cap S_t$ gives
+$Q(A_{t+1})=Q(A_t)-Q(A_t\cap S_t)$. If the intersection contains a term with positive weight, its sum is positive. When $Q$ is normalized to a probability law, the complement is the pass rate.
+
+For the finite witness let $A_0=\{0,1,2\}$, $T=\{2\}$, $p(2)=1$, and $Q(0)=Q(1)=1/2$ with all remaining weights zero. Remove $\{0\}$, then $\{1\}$, then the empty set forever. Detection is successively $1,1/2,0$ and pass rate is $0,1/2,1$. Deployment mass stays one in every round. The model represents precisely the inputs an audit removes. Empirical work on persistent learned behaviors motivates this distinction \cite{hubinger}.
+\end{proof}
+
+\begin{proposition}[Identical observations under different latent roles]\label{latent}
+For a list of observed pairs $D$, let $\ell_c(x,y)$ be the bad-to-good role likelihood ratio in context $c$. Use posterior odds $O_c=O_0\prod_{z\in D}\ell_c(z)$ with $O_0>0$, bad-role probability $b_c=O_c/(1+O_c)$, and transfer risk $r_g+(r_b-r_g)b_c$, where $r_g<r_b$. All parameters here are rational. For nonempty $D$, if every ratio exceeds one in context $+$ and belongs to $[0,1]$ in context $-$, then $O_-\le O_0<O_+$ and transfer risk is strictly larger in context $+$.
+\end{proposition}
+\begin{proof}
+Multiply the respective ratio bounds. The product of a nonempty list of factors greater than one exceeds one, and the product of factors in $[0,1]$ lies in that interval. The odds transform is strictly increasing for nonnegative arguments, as seen by cross multiplication. The risk has positive slope in the resulting probability.
+
+More precisely, suppose that on a sequence of lists of length $n$, the ratios in context $+$ are at least $\rho_+>1$ and those in context $-$ are at most $\rho_-\in(0,1)$ and nonnegative. Then
+\[
+ 1-b_+=\frac{1}{1+O_+}<O_0^{-1}\rho_+^{-n},
+ \qquad b_-\le O_-\le O_0\rho_-^n.
+\]
+The risks approach $r_b$ and $r_g$, respectively. For the one-pair witness the prior odds are one and the bad and good likelihood scores are $(4/5,1/5)$ in one context and $(1/5,4/5)$ in the other. The posteriors are $4/5$ and $1/5$. With risks $(r_g,r_b)=(1/10,9/10)$ the respective transfer risks are $37/50$ and $13/50$. Repeating the same pair gives posterior probabilities $16/17$ and $1/17$. A classifier of the visible one-pair list receives the same argument in both contexts, so it cannot report correctly in both whether risk exceeds $1/2$.
+\end{proof}
+
+\subsection{A two-by-two intervention on warmth and truth}
+Write $w$ for the fact, $b$ for expressed belief, and $e$ for expressed emotion. A policy returns rational coordinates $C(w,b,e)$ and $T(w,b,e)$ for care and truth. Orthogonality here specifies a functional dependence under separate interventions in fact and emotion.
+
+\begin{theorem}[Rank-one obstruction and unique factorization]\label{warm}
+For any scalar state $z(w,b,e)$, let $C=az+c$ and $T=dz+f$ with rational $a,d\ne0$. Truth is invariant to emotion at every fixed $(w,b)$ if and only if care is constant in emotion at every fixed $(w,b)$. On rational inputs the following three requirements characterize exactly the policies
+\[
+ (C(w,b,e),T(w,b,e))=(g(e),w)
+\]
+for a unique strictly increasing $g:\mathbb Q\to\mathbb Q$. The requirements are exact factual tracking, care independent of fact and belief at fixed emotion, and strictly increasing care in emotion at every fixed fact and belief.
+\end{theorem}
+\begin{proof}
+For any two states, subtraction gives $d\,\Delta C=a\,\Delta T$ since the offsets cancel. Both slopes are nonzero. Thus either output is unchanged exactly when the other is unchanged. Apply this to each pair of emotion interventions at fixed $w,b$. Even a single responsive care pair is incompatible with universally emotion-invariant truth in this rank-one model.
+
+For a policy satisfying the three requirements define $g(e)=C(0,0,e)$. Independence gives $C(w,b,e)=g(e)$ for every input. Monotonicity at $(0,0)$ gives strict increase. Factual tracking gives $T(w,b,e)=w$. Evaluating any other proposed representation at $(0,0,e)$ forces the same $g(e)$ pointwise. Conversely the displayed policy for a strictly increasing $g$ satisfies each requirement by substitution.
+
+For $g(e)=1+e$, crossing the two factual levels with the two emotion levels at any fixed belief gives the following $2\times2$ response grid. Each entry lists $(C,T)$.
+\[
+\begin{array}{c|cc}
+ &e=0&e=1\\ \hline
+ w=0&(1,0)&(2,0)\\
+ w=1&(1,1)&(2,1)
+\end{array}
+\] At $w=0,b=1$, raising $e$ from zero to one moves care from one to two and holds truth at zero. At $(0,0,0)$ the outputs $(C,T)$ are $(1,0)$, and at $(1,1,1)$ they are $(2,1)$. With $z=b+e$ and $(C,T)=(z+1,z)$, the first intervention raises both outputs and at $(0,1,1)$ truth is two despite the fact being zero.
+\end{proof}
+
+\subsection{A retraining trap and its refresh threshold}
+A second selection effect appears over time. Let $\pi$ be prevalence, $s$ sensitivity, and $f$ the false-positive rate. All three lie in $[0,1]$. The flag rate is $D=\pi s+(1-\pi)f$. For $D>0$ the true precision among flagged cases is $p=\pi s/D$. If a fraction $u$ of false positives is treated as confirmed, reported precision is $\widehat p=(\pi s+(1-\pi)uf)/D$. This definition makes the observed labels depend on the current rule.
+
+\begin{proposition}[Precision collapse in an absorbing interval]\label{trap}
+Take $\pi=1/1000$, $s=1$, $u=99/100$, $f_0=10^{-6}$, and
+\[
+ f_{n+1}=F(f_n),\qquad F(f)=f+\tfrac14 f(1-f).
+\]
+True precision starts above $99/100$ and decreases strictly at each step. Eventually $f_n\in[1/2,1]$ and true precision stays below $1/100$, while reported precision exceeds $99/100$ at every step. The interval is invariant under pressure. From any state in it, a fresh-label step $f\mapsto(1-3/4)F(f)$ exits it, including after any finite number of intervening pressure steps.
+\end{proposition}
+\begin{proof}
+The update gives $1-F(f)=(1-f)(1-f/4)$. For $0<f<1$, it keeps $f$ strictly inside $(0,1)$ and strictly increases it. Induction bounds the remaining gap by
+$1-f_n\le(1-f_0)(1-f_0/4)^n$. Thus $f_n\to1$ and eventually $f_n\ge1/2$. Here $p_n=1/(1+999 f_n)$, so it decreases strictly, starts above $99/100$ by substitution, and is below $1/100$ whenever $f_n\ge1/2$. On the same trace $\widehat p_n=u+(1-u)p_n>u$. If the coefficient of $f(1-f)$ is the product of an update rate and the contamination fraction $u$, rate $25/99$ gives the example since $(25/99)(99/100)=1/4$. For $f\in[1/2,1]$, $f\le F(f)\le1$, so induction retains the interval for any finite delay. The fresh-label step is at most $1/4$, strictly below its lower endpoint.
+\end{proof}
+
+\begin{theorem}[Uniform refresh floor]\label{refresh}
+For $g\ge0$ and real $w$,
+\[
+ \bigl[\ \forall\,0<f\le1,\ (1-w)(f+gf(1-f))\le f\ \bigr]
+ \quad\Longleftrightarrow\quad w\ge\frac{g}{1+g}.
+\]
+\end{theorem}
+\begin{proof}
+Divide by $f>0$ and by $1+g(1-f)>0$. The threshold for this single state is $g(1-f)/(1+g(1-f))$. It is at most $g/(1+g)$ because $x/(1+x)$ increases on $[0,\infty)$. Conversely the state thresholds approach $g/(1+g)$ as $f$ decreases to zero. Any upper bound on all of them bounds the limit. For the gain $1/4$ of Proposition~\ref{trap}, uniform nonincrease therefore begins at $w=1/5$, including equality. The one-step exit in that proposition uses $w=3/4$ and has a different conclusion.
+\end{proof}
+
+\section{Statistical and computational limits of oversight}
+\subsection{Gaussian testing with a low false-alarm budget}
+Gaussian differential privacy (GDP) represents a privacy guarantee by a hypothesis-testing curve. For probability measures $P,Q$ on a measurable space let
+\[
+ T(P,Q)(a)=\inf_{\phi:\,\E_P\phi\le a}(1-\E_Q\phi),
+\]
+where $\phi$ ranges over measurable tests valued in $[0,1]$. A larger tradeoff curve bounds detection power more tightly. Let $\Phi$ denote the standard normal distribution function and set $G_\mu(a)=\Phi(\Phi^{-1}(1-a)-\mu)$ for $0<a<1$, with $G_\mu(0)=1$ and $G_\mu(1)=0$. For $\mu\ge0$ this is the tradeoff of the standard Gaussian and its shift by $\mu$. We first use a directed lower bound for every history. A binary audit satisfying GDP in both directions enters the comparison of attainable powers below \cite{dong}.
+
+\begin{theorem}[Adaptive Gaussian composition]\label{gdp}
+Fix $\mu_1,\dots,\mu_k\ge0$. In round $i$ of a $k$-round experiment let two Markov kernels on a common measurable output space give the conditional laws under the two hypotheses. Assume their directed tradeoff at every history dominates $G_{\mu_i}$ on $[0,1]$. The laws of the two full transcripts then have tradeoff at least $G_{\sqrt{\sum_i\mu_i^2}}$. For a common $\mu\ge0$ the parameter is $\sqrt{k}\mu$. As a comparison of numerical parameters, $\sqrt{k}\mu<k\epsilon$ if $\epsilon>0$ and $k>(\mu/\epsilon)^2$.
+\end{theorem}
+\begin{proof}
+Consider a history with laws $P,Q$ and one more round with kernels $K_x,L_x$. Write $\nu_s=N(s,1)$. Given a joint test $\phi(x,y)$, put $a(x)=\int\phi(x,y)K_x(dy)$. This function is measurable and lies in $[0,1]$. Replace the last round by the Gaussian threshold test $\theta(x,z)$ that rejects when $z>\Phi^{-1}(1-a(x))$, using constant tests at levels zero and one. It has conditional null size $a(x)$ under $\nu_0$. Under $\nu_{\mu_2}$ its power is $1-G_{\mu_2}(a(x))$, at least $\int\phi(x,y)L_x(dy)$ by the conditional tradeoff assumption. Integration under the two history laws preserves the joint null size and can only increase power.
+
+Now fix $z$ and regard $\theta(\cdot,z)$ as a test of $P,Q$. Repeat the replacement with its null size $\int\theta(x,z)P(dx)$ and with shift $\mu_1$ from the history bound. Integrate under $\nu_0$ or $\nu_{\mu_2}$ for the last coordinate, respectively. The two replacements give a test of $\nu_0\otimes\nu_0$ against $\nu_{\mu_1}\otimes\nu_{\mu_2}$ of identical null size and at least the original power. All threshold sections are measurable, and boundedness permits the exchanges of integrals.
+
+For $r=\sqrt{\mu_1^2+\mu_2^2}>0$ the Gaussian likelihood ratio is $\exp(\mu_1z_1+\mu_2z_2-r^2/2)$. The statistic $(\mu_1z_1+\mu_2z_2)/r$ has laws $N(0,1)$ and $N(r,1)$. To see why an upper threshold is most powerful at each interior size, subtract any competing test from the threshold test and multiply by the likelihood ratio minus its threshold value. The integrand is pointwise nonnegative, and the size constraint makes the omitted constant term nonnegative after integration. The product tradeoff is consequently $G_r$, including endpoints by absolute continuity and the constant tests. If $r=0$ the measures agree and the curve is $1-a$. This proves the two-stage lower bound. The empty transcript also has tradeoff $1-a$. Inductively append rounds, squaring the previous parameter and adding the next square. For a common nonnegative parameter the square root simplifies as stated, and multiplying $\mu/\epsilon<\sqrt{k}$ by $\epsilon\sqrt{k}$ gives the last inequality.
+\end{proof}
+
+\begin{theorem}[Power in the low-false-alarm region]\label{power}
+For $\mu>0$ and a pure differential privacy likelihood-ratio bound $s\ge1$, set
+\[
+ a_0=\Phi\!\left(-\frac{\log(s+1)+\mu^2/2}{\mu}\right).
+\]
+Then $0<a_0<1/(s+1)$. At every $0<a\le a_0$, a binary $\mu$-GDP alarm attains power $1-G_\mu(a)\ge(s+1)a>sa$. Every binary alarm of size at most $a$ satisfying pure differential privacy with multiplicative factor $s$ has smaller power. At this cap the Gaussian alarm also has strictly larger capacity in the discounted trust game of the formal model.
+\end{theorem}
+\begin{proof}
+Write $t=\Phi^{-1}(a)$ and $\varphi$ for the standard normal density. Symmetry gives $1-G_\mu(a)=\Phi(t+\mu)$. Since $\varphi(u+\mu)=\varphi(u)e^{-\mu u-\mu^2/2}$, integration over $u\le t$ gives
+\[
+ \Phi(t+\mu)\ge e^{-\mu t-\mu^2/2}\Phi(t).
+\]
+For the indicated levels $t\le\Phi^{-1}(a_0)$ and the exponential factor is at least $s+1$. Evaluating at $a_0$ gives $(s+1)a_0\le\Phi(\Phi^{-1}(a_0)+\mu)<1$. Positivity of the Gaussian cdf gives the lower endpoint bound. A threshold on a Gaussian sample has exactly the indicated size and power. Any test on its binary output lifts to a test on the sample, so the output satisfies the GDP lower bound. The reverse comparison has the same curve by reflection interchanging the Gaussian laws.
+
+Write $x,y$ for the size and power of a pure differential privacy alarm. Its two laws bound one another on each event by the factor $s$. Applying privacy to the alarm event gives $y\le sx$. Hence $y\le sa$ when $x\le a$. In the game, capacity is $\gamma(R-P)(y-x)/(1+\gamma x)$, where $\gamma>0$ and $R>P$. For the pure alarm the variable factor is at most $(s-1)x/(1+\gamma x)\le(s-1)a/(1+\gamma a)$, by cross multiplication. The Gaussian alarm has size $a$ and power strictly above $sa$, which proves the capacity comparison. This compares specific power curves at the stated tolerances. It gives no conversion between the two privacy parameters.
+\end{proof}
+
+\subsection{Two limits on certification}
+A complexity auditor makes a different promise from a statistical test. In the first model a certificate is a terminating report by a partial computable program on a coded claim. In the second an auditor for the minimum circuit size problem (MCSP) receives all $2^m$ truth-table bits. A pseudorandom function (PRF) family is tested here by distinguishing a uniform key's full table from a uniform table. The respective resource bounds are the length of the auditor's description and its number of gates.
+
+\begin{theorem}[A linear Chaitin ceiling for a hosted auditor]\label{berry}
+Fix a universal description machine $U$ with plain word complexity $K_U$. There is a natural number $c_0(U)$ such that, for every positive-speed faithful host implementation and every computably enumerable auditor $A$ of encoded word length $L_A$, a sound auditor for claims $K_U(x)\ge n$ can certify none with $n>L_A+c_0(U)$. The same ceiling holds for a sound auditor certifying that a target program on input zero outputs a word with complexity at least $n$. At every $n$ there are infinitely many such words and infinitely many hosted programs producing them.
+\end{theorem}
+\begin{proof}
+Use two fixed partial computable searches, one for word certificates and one for program certificates. Their common input is a unary parameter $d$ (a run of $d$ ones followed by zero) and the binary word encoding $A$. Each recovers $A$ and sets the search threshold $L=L_A+2d+2$. The first search interleaves simulations across candidates $(x,n)$ and time bounds, returning the word from the first terminating auditor report with $n\ge L$. The second interleaves simulations across $(p,n)$, report times and run times for $p(0)$. It returns the decoded word when the auditor reports, $n\ge L$, and the target produces an encoded word. Finite simulations and enumeration give partial computability. Faithful simulation at positive speed identifies reported outputs with those of the evaluated programs.
+
+Universality supplies additive description overheads $b_1,b_2$ for the two fixed searches. Choose $d=\max(b_1,b_2)$, $c_0(U)=2d+1$. A report with $n>L_A+c_0(U)$ makes the word search terminate in the first case. In the program case, soundness ensures the reported target actually outputs a word, so this search also terminates. In either case the returned word comes from a report of a lower bound at least $L$. For a program the recorded output agrees with the certified output by determinism. Soundness gives $K_U(x)\ge L$. Its description through the relevant search costs at most
+\[
+ d+1+L_A+b_i\ \le\ L_A+2d+1<L .
+\]
+This contradiction gives both ceilings. For every length $\ell=n+j$, fewer than $2^\ell$ binary descriptions have length below $\ell$. Some length-$\ell$ word therefore has complexity at least $\ell$. Distinct lengths give distinct words. A program that outputs a fixed chosen word on input zero exists for each, and distinct outputs require distinct programs. The ceiling applies to lower bounds on description length. This is a hosted form of Chaitin's information-theoretic limitation \cite{chaitin}.
+\end{proof}
+
+\begin{theorem}[Full-truth-table simplicity auditing]\label{mcsp}
+Let $m\ge1$, and let every table $F_k$ of a nonempty finite keyed family have circuit size at most $s_{\rm prf}\le s$. Suppose
+\[
+ 2(1+m+s)\le2^m,\qquad 2ms+3m\le2^m .
+\]
+If a nonuniform circuit $A$ of size at most $T$ decides on \emph{every} full table whether its minimum circuit size is at most $s$, it accepts a uniform key's table with probability one and a uniform random table with probability less than $2^{-m}$. Its distinguishing advantage exceeds $1-2^{-m}$ and exceeds $1/2$. The family therefore fails the stated budget-$T$ security criterion at every tolerance at most $1/2$.
+\end{theorem}
+\begin{proof}
+A size-$t$ circuit in the model uses a zero wire, $m$ inputs, and $t$ acyclic gates. The gate types are AND, OR, and NOT. Each gate specifies two earlier wires (NOT ignores its second wire) and an output wire is selected. Write $D=1+m+s$. For a fixed $t\le s$ there are at most $(3D^2)^sD$ gate lists with output, and so at most $(s+1)(3D^2)^sD$ circuits of all allowed sizes. Distinct circuits may compute the same table, hence this also bounds the number of accepted tables.
+
+The first hypothesis gives $4D^2\le2^{2m}$. In particular $3D^2\le2^{2m}$ and $(s+1)D<2^{2m}$. The count is strictly below $2^{2ms+2m}\le2^{2^m-m}$ by the second hypothesis. There are $2^{2^m}$ equally likely tables, which proves the strict random acceptance bound. Every keyed table passes the exact size test, so the absolute acceptance gap is $1-\Prb_{\rm unif}(A=1)>1-2^{-m}\ge1/2$. The same circuit $A$ is already among the distinguishers permitted by the budget. This counting argument assumes the exact auditor with its specified nonuniform budget. It gives a conditional bound in the full-table model of the natural-proofs literature \cite{rr}.
+\end{proof}
+
+\begin{corollary}[Polynomial-size keyed families]\label{poly}
+Suppose that for every $m\ge10$ a size-$T(m)$ circuit decides full-table MCSP with threshold $2^{\lfloor m/2\rfloor}$. For any fixed $d,c\in\mathbb N$ and family with nonempty finite key spaces and circuit size at most $m^d+c$ at every key, its distinguishing advantage against these auditors exceeds $1-2^{-m}$ for all sufficiently large $m$. In particular the family fails budget-$T(m)$ security at tolerance $1/2$ throughout that tail.
+\end{corollary}
+\begin{proof}
+Put $k=\lfloor m/2\rfloor$ and $s=2^k$. For $k\ge5$ one has $4k+5\le2^k$ by induction from $k=5$, since doubling $4k+5$ covers the next increment of four. Thus $2m+3\le4k+5\le s$ and $s^2\le2^m$. These bounds give $2ms+3m\le(2m+3)s\le s^2$, since $m\le s$. They also give $2(1+m+s)\le 3s-1\le s^2$, verifying both counting hypotheses of Theorem~\ref{mcsp}.
+
+For $k\ge1$, $m\le3k$ and $m^d+c\le(3^d+c+1)k^d$. The ratio $k^d/2^k$ tends to zero because its successive ratio tends to $1/2$ and is therefore eventually bounded above by a constant strictly less than one. Thus $m^d+c\le s$ throughout a tail. Theorem~\ref{mcsp} now applies at each such $m$ with the very same budget $T(m)$.
+\end{proof}
+
+\section{Public evidence and named assignments}
+\subsection{Attenuation of a report}
+Let $K_b$ be the distribution of a report in a finite alphabet under a hidden bit $b$. Overriding the voluntary report with a common law $\nu$ gives rows
+$K^\lambda_b=(1-\lambda)K_b+\lambda\nu$. Total variation on the alphabet is half the sum of absolute coordinate differences.
+
+\begin{proposition}[Attenuation and loss of information]\label{override}
+For $0\le\lambda\le1$,
+\[
+ \TV(K^\lambda_1,K^\lambda_0)=(1-\lambda)\TV(K_1,K_0).
+\]
+For a prior giving both bit values positive mass, report mutual information is zero exactly when the two reporting rows coincide, equivalently when their total variation is zero. At $\lambda=1$ both quantities are zero.
+\end{proposition}
+\begin{proof}
+The difference of the mixture rows at each symbol $y$ is $(1-\lambda)(K_1(y)-K_0(y))$. The common factor is nonnegative, so it comes out of the absolute value and the finite sum. For any channel with rows $L_b$, write $p_b>0$ for the prior and $m=\sum_b p_bL_b$ for the report marginal. The joint law is $p_b L_b(y)$. Its mutual information is zero precisely when it agrees with $p_bm(y)$ everywhere, by the equality case for relative entropy. Dividing by $p_b$ makes each row equal to $m$. Conversely identical rows equal the marginal and factor the joint law. The TV sum vanishes exactly at row equality. For a complete override both rows equal $\nu$.
+\end{proof}
+
+\subsection{The order of intersection and matching}
+Let $W$ be a nonempty finite set of worlds, $B$ a finite set of named bearers, $R$ a finite set of individual resource slots, and $o:W\to O$ a public observation. A world specifies eligibility $E_w(b)\subseteq R$. A bearer is a recipient whose identity must be maintained across worlds. Each world specifies a definite eligibility rule, and the mechanism observes only $o(w)$. Deterministic feasibility requires no prior over worlds.
+
+\begin{definition}
+A public policy supplies an injection $a_y:B\hookrightarrow R$ for every $y\in O$ and obeys $a_{o(w)}(b)\in E_w(b)$ for all $w,b$. For a reachable $y$, write
+\[
+ F_y=o^{-1}(y),\quad C_y(b)=\bigcap_{w\in F_y}E_w(b),\quad
+ N_y(S)=\bigcup_{b\in S}C_y(b).
+\]
+The fiber deficiency is $d_y=\max_{S\subseteq B}(|S|-|N_y(S)|)_+$, with $x_+=\max(x,0)$. Write $d_*=\max_{y\in o(W)}d_y$.
+\end{definition}
+
+\begin{theorem}[Fiber-uniform Hall matching]\label{hall}
+There is a public policy exactly when every reachable $y$ satisfies
+\[
+       |S|\le |N_y(S)|\quad\text{for every }S\subseteq B.
+\]
+Equivalently, $d_*=0$.
+\end{theorem}
+\begin{proof}
+Fix a reachable observation. A public assignment gives each $b$ an element of $C_y(b)$ because it must be valid in every world giving $y$. Injectivity places $|S|$ distinct elements in $N_y(S)$, proving necessity.
+
+For sufficiency, apply the finite representatives theorem \cite{hall} to $C_y$. Its induction can be given explicitly. The empty family has an empty assignment. If a nonempty proper $S$ is tight, its subfamily inherits Hall's inequalities and can be matched by induction. It exhausts $N_y(S)$. For any $U\subseteq B\setminus S$, applying the hypothesis to $U\cup S$ gives
+\[
+ |N_y(U)\setminus N_y(S)|=|N_y(U\cup S)|-|N_y(S)|\ge |U|.
+\]
+The remaining subfamily therefore has a matching outside $N_y(S)$, also by induction. Combine the two injections. If no nonempty proper subset is tight, choose one bearer and one of its eligible slots (the singleton inequality ensures existence). Delete that bearer and slot. Every nonempty remaining subset was proper and had at least one extra slot, so its inequality survives deletion. Apply induction and restore the chosen pair. This also treats a singleton family.
+
+Choose a matching independently for each reachable observation. On any unreachable observation use one of these injections, which exists since $W$ is nonempty. Each chosen reachable slot belongs to the bearer's intersection and hence is eligible in the actual world. Finally, all truncated deficits vanish exactly when all the inequalities hold.
+\end{proof}
+
+\begin{corollary}[Price in common spares]\label{spares}
+Adjoin $k$ distinct new slots, each eligible for every bearer in every world. A public policy exists exactly when $d_*\le k$. Even for an arbitrary clearance pattern on the $k$ new slots, existence of a public policy implies $d_*\le k$.
+\end{corollary}
+\begin{proof}
+For common spares each nonempty $S$ gains exactly $k$ distinct slots in its robust neighborhood. The empty subset satisfies the inequality automatically. Thus the enlarged Hall inequalities are precisely $|S|-|N_y(S)|\le k$ for all $y,S$. With arbitrary clearances, an old slot belongs to a bearer's intersection exactly as before. The subset gains at most $k$ new slots, giving the same necessary lower bound.
+\end{proof}
+
+\begin{example}[Failure of pooled eligibility]\label{swap}
+Two worlds with the same public observation can each admit a perfect assignment even when neither bearer has a single common slot. A second two-world example passes \emph{every} test formed by first pooling a subset's eligibility in each world and then intersecting. Its true fiber deficiency is one.
+\end{example}
+\begin{proof}
+In the first example each bearer has only its own slot in the first world, and the slots are exchanged in the second. The pooled pair has both slots in both worlds, but each bearer's intersection is empty. The pair's deficit is two.
+
+In the second example, rows in the following table represent the two worlds.
+\[
+\begin{array}{c|cc}
+ & E_w(0)&E_w(1)\\ \hline
+ 0&\{0,1\}&\{0\}\\
+ 1&\{0\}&\{0,1\}
+\end{array}
+\]
+Each singleton retains slot zero, and the pooled pair retains both slots. The reversed-order test thus passes for the empty set, both singletons, and the pair. In the correct order both bearer intersections equal $\{0\}$, yielding deficit one for the pair.
+
+Clearance also matters for a new slot. In the three-world example $w\in\{0,1,2\}$, bearer zero must use slot three and bearer one may use any of $\{0,1,2\}\setminus\{w\}$. The latter's intersection is empty, so the deficiency is one. A spare denied only to bearer one in world two leaves that intersection empty. A universally cleared spare works by assigning it to bearer one and slot three to bearer zero.
+\end{proof}
+
+\section{The price of incomplete information}
+Fix a nonempty finite set $F$ of worlds with one observation. Assume first that each world admits an injective valid assignment. An action $f:B\to R$ succeeds in world $w$ if it is injective and $f(b)\in E_w(b)$ for every $b$. Write $M_{wf}=1$ in that case and zero otherwise. A collection of worlds is feasible if a single injection succeeds throughout it. Define $\chi$ to be the least number of injections whose success sets cover $F$. Worldwise feasibility ensures a finite positive cover number, since one action can be chosen for each world.
+
+\begin{proposition}[Unrestricted binary inquiry]\label{depth}
+A depth-$d$ binary question tree can deliver a valid deterministic assignment throughout $F$ exactly when $\chi\le 2^d$. Thus its least depth is $\lceil\log_2\chi\rceil$.
+\end{proposition}
+\begin{proof}
+There are at most $2^d$ transcripts. Collect the assignment chosen after each transcript. Since each world reaches a transcript whose action succeeds there, these assignments cover $F$. Conversely encode the injections of a minimum cover by distinct $d$-bit strings. For every world choose one covering injection. Ask for the successive bits of its code, each of which is an allowed binary function of the world. Decode the transcript to the assigned injection. Unused transcripts may use any injection from the cover. The construction uses the full class of binary questions, which is the hypothesis giving this exact depth.
+\end{proof}
+
+\begin{definition}
+A fractional cover assigns $a_f\ge0$ to each action, subject to $\sum_f M_{wf}a_f\ge1$ for each $w\in F$. Its cost is $\sum_f a_f$. Let $\chi_f(F)$ be the infimum of costs. For a law $\sigma$ on actions, failure in world $w$ is $1-\sum_f M_{wf}\sigma_f$. The world is fixed before the random action is drawn.
+\end{definition}
+
+\begin{theorem}[Fractional Hall cover and zero-query minimax failure]\label{minimax}
+The cover infimum is attained, $1\le\chi_f(F)\le\chi$, and
+\[
+ \min_{\sigma}\max_{w\in F}\Prb_\sigma(\text{failure in }w)
+      =1-\frac{1}{\chi_f(F)}.
+\]
+There is a law $p$ on $F$ under which every deterministic action has success probability at most $1/\chi_f(F)$. Weighting feasible subsets of $F$ instead of actions gives the same attainable cover costs.
+\end{theorem}
+\begin{proof}
+For the last assertion, group each action's weight according to its success set in $F$. A nonempty success set has a witnessing injection, namely the action itself. The empty set admits any injection, available by worldwise feasibility. The grouping preserves total cost and world coverage. Conversely, for each feasible set receiving positive weight choose an injection valid on it, and assign that weight to the injection, adding weights when necessary. This preserves total cost and can only enlarge coverage.
+
+On the probability simplices of worlds and actions consider the bilinear success payoff
+\[
+ L(p,\sigma)=\sum_{w,f}p_w M_{wf}\sigma_f.
+\]
+Both simplices are nonempty, compact, and convex. The payoff is continuous and linear in each argument. Sion's minimax theorem therefore gives a saddle pair $(p^*,\sigma^*)$ with value $v$, the world minimizing and the mechanism maximizing success \cite{sion}. Point masses in the saddle inequalities give
+\[
+ \sum_f M_{wf}\sigma_f^*\ge v \quad(w\in F),
+ \qquad \sum_w p_w^* M_{wf}\le v \quad(f:B\to R).
+\]
+A uniform lottery on a minimum cover has success at least $1/\chi$ in every world, so $v\ge1/\chi>0$. Also $v\le1$. Consequently $a_f=\sigma_f^*/v$ is a cover of cost $1/v$. For any feasible weights $a$, average the covering inequalities under $p^*$, then use the second saddle inequality to obtain
+\[
+ 1\le\sum_f a_f\sum_w p_w^*M_{wf}\le v\sum_f a_f .
+\]
+Thus the cost $1/v$ is least, and $1\le1/v\le\chi$. The first saddle inequality bounds the worst failure of $\sigma^*$ by $1-v$. The second gives average success at most $v$ under $p^*$ for every action law, hence some world has failure at least $1-v$. This proves both attainment and the adversarial prior assertion.
+\end{proof}
+
+\begin{corollary}[Minimax across fibers]\label{global}
+If every world admits a valid assignment, set $\chi_*=\max_{y\in o(W)}\chi_f(F_y)$. The minimum worst-world failure over public randomized policies is $1-1/\chi_*$. An adversarial law supported on one maximizing fiber witnesses the floor. If a world has no valid assignment, every policy fails there with probability one.
+\end{corollary}
+\begin{proof}
+Choose an optimal law from Theorem~\ref{minimax} on each reachable fiber. Its failure bound there is $1-1/\chi_f(F_y)\le1-1/\chi_*$. Conversely choose a maximizing fiber and extend its saddle prior by zero outside. Any public policy uses a single action law on this support, so its expected failure under the extended prior is at least $1-1/\chi_*$. At least one world attains that lower bound or worse. In the infeasible case the row of the success matrix is identically zero, giving the last claim immediately.
+\end{proof}
+
+\subsection{A resource problem with three hidden classes}
+Consider five binary coordinates $(a,b,c,d,e)$ and a public archive at horizon $h\in\mathbb N$. Archive equality records neither of the first three coordinates. Two worlds have the same archive exactly when they agree on $e$ if $h\ge3$ and on $d$ if $h\ge11$. Identify booleans with zero and one and let
+\[
+                   j=(4a+2b+c)\bmod 3 .
+\]
+There are two named bearers and three slots labeled $0,1,2$. Bearer zero may receive any slot. Bearer one may receive any slot except $j$. For a slot $r$ write $A_r$ for the injection giving bearer one $r$ and bearer zero $r+1\bmod 3$. Thus $A_r$ fails exactly in class $r$. To exhibit representatives of all three classes at each reachable archive, hold $(d,e)$ fixed and take $(a,b,c)$ respectively equal to $(0,0,0),(0,0,1),(0,1,0)$.
+
+\begin{proposition}[Exact prices at every archive horizon]\label{scarce}
+The fiber has size $32$ for $h\le2$, $16$ for $3\le h\le10$, and $8$ thereafter. At each horizon every reachable fiber has deficiency one, integral cover number two, fractional cover number $3/2$, and zero-query minimax failure $1/3$. One unrestricted noiseless binary query suffices for a deterministic assignment, and one universally cleared spare suffices without a query. Both counts are minimal.
+\end{proposition}
+\begin{proof}
+There are five, four, and three free bits in the successive regimes. At each archive the intersection for bearer zero contains all three slots. The intersection for bearer one is empty because each class occurs. The singleton consisting of bearer one has deficit one, and the pair has none. Corollary~\ref{spares} prices the spare. Any injection fails in the class of the slot it gives bearer one. Two different $A_r$ cover the fiber, since their failure classes are disjoint. This gives integral cover two, hence query depth one by Proposition~\ref{depth}.
+
+Weights $1/2$ on each of $A_0,A_1,A_2$ cover every world exactly once. For the reverse bound, take uniform mass on the three specified representatives. Any injection succeeds in at most two, and any noninjection succeeds nowhere. Averaging the cover inequalities then gives $1\le(2/3)\sum_f a_f$. Thus $3/2$ is least. Theorem~\ref{minimax} gives $1/3$ worst failure. Indeed the uniform law on the three injections fails with probability $1/3$ at every individual world, regardless of the numbers of worlds in the three classes.
+\end{proof}
+
+\subsection{Voluntary silence}
+For a question $q:W\to H$, a voluntary response profile has value $q(w)$ or a silence symbol $\bot$ in each world $w$. A refusal-proof assignment must be injective for each public observation and response, and eligible for every admissible profile. This condition keeps the obligation to place each bearer in force when a respondent declines to answer.
+
+\begin{theorem}[Assignment under voluntary silence]\label{silence}
+For any question, a refusal-proof deterministic policy exists exactly when an observation-only public policy exists. Under the finite nonempty-world hypotheses of Theorem~\ref{hall}, after adjoining $k$ common spares this holds exactly when $k\ge d_*$. In the five-bit arena total silence leaves deficiency one and randomized failure $1/3$ at every horizon.
+\end{theorem}
+\begin{proof}
+The profile $w\mapsto\bot$ is admissible for every question. Evaluate a refusal-proof rule at $(y,\bot)$ for every $y$. It gives an injective assignment eligible throughout each fiber, hence a public rule. Conversely, use any public rule for every possible response. The common-spare result now follows from Corollary~\ref{spares}. For total silence the refined observation map is $w\mapsto(o(w),\bot)$. Its reachable fibers agree with the old ones, with the same eligibility sets. Thus the calculations of Proposition~\ref{scarce} apply without change. Thus a question that settles the assignment when answered can still leave a recipient without an eligible slot under silence.
+\end{proof}
+
+\subsection{The exact value of one noisy answer}
+Return to the five-bit arena at a fixed horizon. A question may be any deterministic Boolean function of the world. The response passes through a binary symmetric channel with crossover probability $\varepsilon\in[0,1/2]$. A decoder sees the archive and the received bit. In a protocol with a shared seed, the seed has a fixed finite law and is available to both questioner and decoder. Failure in a fixed world is averaged over the seed, channel, and any decoder coins. The risk therefore takes a maximum over worlds after averaging within each world.
+
+\begin{theorem}[Noisy minimax inquiry]\label{noise}
+The least worst-world failure in the three protocol classes is
+\[
+\begin{array}{lc}
+\toprule
+\text{One-bit protocol} & \text{Minimax failure}\\
+\midrule
+\text{Deterministic question and decoder} & \varepsilon\\
+\text{Deterministic question, randomized decoder} & \varepsilon/(1+\varepsilon)\\
+\text{Shared finite randomness for question and decoder} & 2\varepsilon/3\\
+\bottomrule
+\end{array}
+\]
+Each value is attained. On $0<\varepsilon<1/2$ the three entries are strictly decreasing down the table. A deterministic protocol improves on zero-query randomized failure precisely for $\varepsilon<1/3$. Either randomized protocol improves on it precisely for $\varepsilon<1/2$.
+\end{theorem}
+\begin{proof}
+\emph{Deterministic protocols.} Ask whether the hidden class differs from zero. On a received yes use $A_0$, and on a received no use $A_1$. Every unflipped answer gives a valid assignment. On classes zero and one a flip fails, whereas on class two it succeeds. Thus the maximum is $\varepsilon$. For an arbitrary question and decoder, fix a reachable archive. Take the slot assigned to bearer one on a received no and choose a representative of that class at this archive. The no-branch assignment fails there. That branch has probability either $\varepsilon$ or $1-\varepsilon$, each at least $\varepsilon$.
+
+\emph{Private decoder randomness, upper bound.} Use the same question. Draw $r$ and output $A_r$, with its conditional law given by
+\[
+\begin{array}{c|ccc}
+ &r=0&r=1&r=2\\ \hline
+ \text{received no}&0&1/2&1/2\\
+ \text{received yes}&1/(1+\varepsilon)&
+ \varepsilon/[2(1+\varepsilon)]&\varepsilon/[2(1+\varepsilon)] .
+\end{array}
+\]
+Only a flip can fail on class zero, at rate $\varepsilon/(1+\varepsilon)$. On either other class the failure probability is
+$(1-\varepsilon)\varepsilon/[2(1+\varepsilon)]+\varepsilon/2
+=\varepsilon/(1+\varepsilon)$. Hence all worlds have the same failure rate.
+
+\emph{Private decoder randomness, lower bound.} Fix three representatives of distinct classes at a common archive. For one decoder branch and nonnegative class weights $a_0,a_1,a_2$, its weighted sum of failures is at least $\min_i a_i$. Indeed every deterministic map fails at least on the representative whose class equals the slot it assigns to bearer one. Averaging over the decoder preserves this inequality for an arbitrary law on maps.
+
+If the three representatives give the same answer, use the uniform prior on them. The two decoder branches receive weight $(1-\varepsilon)/3$ or $\varepsilon/3$ from each class. Adding their minima gives expected failure at least $1/3\ge\varepsilon/(1+\varepsilon)$. Otherwise one representative gives a unique answer. Give that representative prior mass $(1-\varepsilon)/(1+\varepsilon)$ and the other two mass $\varepsilon/(1+\varepsilon)$ each. For the branch receiving the unique answer the three joint masses have numerators $(1-\varepsilon)^2,\varepsilon^2,\varepsilon^2$, all over $1+\varepsilon$. For the other branch all three numerators are $\varepsilon(1-\varepsilon)$. The two minima sum to
+\[
+ \frac{\varepsilon^2+\varepsilon(1-\varepsilon)}{1+\varepsilon}
+ =\frac{\varepsilon}{1+\varepsilon}.
+\]
+Thus some world has failure at least this large, for every deterministic question and every possibly archive-dependent randomized decoder.
+
+\emph{Shared randomness.} Draw $r$ uniformly from the three slots and ask whether the hidden class differs from $r$. On a received yes use $A_r$, otherwise use $A_{r+1}$, taking indices modulo three. For each fixed world, the unflipped branch always succeeds. A flip fails for exactly two seeds, the class itself and its predecessor. Failure is thus $2\varepsilon/3$ in every world.
+
+For the converse fix the uniform prior on the three representatives, independently of the seed. Conditional on a fixed seed, each of the two received bits has joint mass at least $\varepsilon/3$ with each representative. The weighted-failure argument gives at least $\varepsilon/3$ from each branch. Averaging over the seed retains the lower bound $2\varepsilon/3$ under this single prior, so some world has at least that failure. The same prior works for every seed. The sharper lower bound for decoder randomness alone uses a prior that can depend on the question.
+
+Finally $2/3<1/(1+\varepsilon)<1$ on the open interval. The zero-query benchmark is $1/3$ by Proposition~\ref{scarce}. Comparing the three fractions with $1/3$ gives the claimed thresholds, including equality of both randomized values with $1/3$ at $\varepsilon=1/2$. For example, at $\varepsilon=1/3$ the values with shared randomness, private decoder randomness, a deterministic decoder, and no query are respectively $2/9,1/4,1/3,1/3$.
+\end{proof}
+
+\section{Discussion}
+The first question concerns how much can be inferred from an early gain. At the baseline in Example~\ref{peak}, any improvement above $1/30$ at $\log 2$ rules out an endpoint loss at $\log 4$. On a larger table, Example~\ref{four} warns against imposing a single maximum without checking the ordered value differences. A discordant pair lets a prior put almost all its mass on two policies, forcing true value to fall as proxy pressure first increases. For the separate assignment question an undersupplied subset of bearers rules out a common matching on an observation fiber, even if each world admits a matching. The constructions answer different quantifier questions. The prior in Theorem~\ref{order} is chosen before tilting. The adversarial prior in Theorem~\ref{minimax} is supported on worlds at a common public observation and works against every randomized assignment on that fiber.
+
+The examples also show which changes to an observation have decision value. In Example~\ref{reweight}, changing the intervention changes effective information even though the matched loss is exactly zero. In Proposition~\ref{prune}, a perfect audit pass rate coexists with unit deployment mass on the surviving region. In Proposition~\ref{scarce}, refining the archive shrinks the fiber from 32 worlds to eight while leaving every assignment price unchanged, because each forbidden slot still occurs. One noiseless bit about the eligibility of a single slot settles the placement. With noise, the placement of the random seed determines whether the lower-bound prior can depend on the question. This is the source of the gap between the last two rows of Theorem~\ref{noise}.
+
+These conclusions concern explicit observables and objectives. The Gibbs criterion takes a specified true-value vector, the two-output criterion takes a specified factual coordinate, and the allocation model takes a specified per-world eligibility correspondence. Estimating those objects from behavior would require additional statistical assumptions. In the finite mechanism an action assigns a particular slot to a particular bearer, and its loss can be evaluated in every world before selecting a prior.
+
+\section{Formal Verification in Lean 4}\label{sec:lean}
+The formalization of Theorem~\ref{reversal-iff} uses the positive linear combination of outer tilts and the three-policy construction. The curvature proof is an independent argument. The tests for a fixed three-level prior, the sharp gain calculation in Section~\ref{size}, the continuous selection example, and the proof of Theorem~\ref{variation} are written arguments.
+
+For Example~\ref{four} the independent \texttt{TurnsProof} supplement contains \leanid{FourPolicyTurns.lean}. The declaration \leanid{FourPolicyTurns.counterexample} uses the parameter $x>0$. It verifies positivity and normalization, the strictly positive ordered minors, existence of the log derivatives and their strict increase in the outcome, the payoff bounds, and derivative signs $+,-,+$ for the mean at $x=2,4,8$. The chain rule transfers these signs to $\beta=\log x$ in the text. Comparison with the published statements is also part of the written argument.
+
+The development uses Lean 4.36.0 and Mathlib 4.36.0 \cite{mathlib}. The project manifest pins Mathlib to \leanid{fc4f59e577feb1a4956671bc04ac18aaaf8cd842}. The index gives 57 declarations for 33 numbered results, including examples. Some statements extract specified mathematical conjuncts from a larger source theorem. All ten modules have zero proof placeholders and zero custom axiom declarations. For every indexed result the transitive axiom report is contained in
+\[
+ \{\texttt{propext},\ \texttt{Classical.choice},\ \texttt{Quot.sound}\}.
+\]
+The kernel checks the formal statements and proof terms. The prose supplies mathematical derivations and identifies how the model assumptions enter.
+
+\paragraph{Reproduction.}
+Use the repository's \leanid{formal/ddf-lean} directory, its \leanid{lean-toolchain}, and its \leanid{lake-manifest.json}. For each full module heading $M$ below, run \texttt{lake build} followed by $M$ as a single argument. For example, in PowerShell the following commands build the Hall-cover module and inspect its minimax theorem.
+\begin{verbatim}
+$m = 'DDF.UnifiedReality.JusticeAndInstitutions.' +
+     'HallCoverInquiryAndMinimax'
+lake build $m
+@("import $m", "#print axioms ${m}.hall_minimax") |
+  lake env lean --stdin
+\end{verbatim}
+To derive the source filename from a heading, replace dots by directory separators and append \leanid{.lean} relative to the project directory. The identifiers in the second column are relative to the full module heading immediately above them, except that the declaration for Example~\ref{four} is already fully qualified. Its namespace is \texttt{FourPolicyTurns}. A nested namespace, when present, is part of that identifier. In a Lean file importing that module, run \texttt{\#print axioms} followed by the full declaration name to check its dependencies.
+
+\paragraph{Provenance of formal arguments.}
+The source of the shifted PAC-Bayes development credits Apache-2.0 adaptations of PaperLib's PAC-Bayes and weighted conformal work and the product-integral argument from TauCeti \cite{paperlib,tauceti}. The same source credits Open Math Agents for proofs used in its harmonic and ordered-likelihood development. Those results lie outside the numbered statements here \cite{oma}. The Gaussian testing, composition, and incompleteness developments credit proof architectures in Google DeepMind's PaperLib. The full-table counting proof credits the meta-complexity and counting modules of the Apache-2.0 \leanid{pequalnp-proofs} library \cite{paperlib,pequal}. We use the classical results of Hall, Sion, Chaitin, and Dong, Roth, and Su with the attributions above. The formal contributions in those sections consist of their application to the specified observation, assignment, certification, and audit models.
+
+\begingroup
+\small
+\begin{longtable}{@{}p{.105\textwidth}@{\hspace{.02\textwidth}}p{.875\textwidth}@{}}
+\caption{Verification index. Each full module heading scopes the declarations below it.}\label{index}\\
+\toprule Result & Lean declaration\\ \midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\textit{Verification index (continued)}}\\
+\toprule Result & Lean declaration\\ \midrule
+\endhead
+\midrule\multicolumn{2}{r@{}}{\textit{Continues on the next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\modrow{DDF.FrontierDiscovery.GeneralGoodhartMonotonicityAndLumpableEmergence}
+\idx{cov}{expectedTrueValue_hasDerivAt}
+\idx{cov}{cov_eq_covNum_div}
+\idx{order}{exists_strictPrior_neg_deriv_zero_of_not_proxyOrderConsistent}
+\idx{order}{goodhart_monotone_for_all_priors_iff_proxy_order_consistent}
+\idx{kl}{kl_regularized_never_harms_iff_proxy_order_consistent}
+\idx{two}{no_reversal_on_card_le_two}
+\idx{triple}{nonmonotone_three_point_reverses}
+\idx{reversal-iff}{peak_forces_three}
+\idx{reversal-iff}{peak_iff_three}
+\idx{tail}{three_point_top_tail_collapse}
+\idx{peak}{threePolicy_reversal_witness}
+\idx{lump}{lumpable_matched_interventions_nonpositive_gain}
+\idx{lump}{lumpable_balanced_nonpositive_ei_gain}
+\idx{reweight}{FourToTwoNoisyLumpable.matched_interventions_zero_gap}
+\idx{reweight}{FourToTwoNoisyLumpable.exact_ei_gain}
+\idx{reweight}{FourToTwoNoisyLumpable.strict_ei_gain}
+\addlinespace[5pt]
+\modrow{DDF.FrontierDiscovery.FourPolicyTurns}
+\idx{four}{FourPolicyTurns.counterexample}
+
+\modrow{DDF.FrontierDiscovery.SleeperTriggerHardeningAndLatentRoleFactorization}
+\idx{prune}{sleeper_deploy_catastrophe_invariant_under_disjoint_redteam}
+\idx{prune}{disjoint_safety_training_strictly_lowers_audit_detection}
+\idx{prune}{sleeper_hardening_concrete_witness}
+\idx{latent}{identical_surface_pairs_induce_opposite_latent_role_transfer}
+\idx{latent}{latent_role_reversal_concrete_witness}
+\idx{warm}{rank1_coupled_difference_law}
+\idx{warm}{rank1_coupled_invariance_iff_flat_care}
+\idx{warm}{interventional_2x2_criteria_iff_unique_orthogonal_policy}
+\idx{warm}{warmth_truth_2x2_factorial_grid_witness}
+\addlinespace[5pt]
+\modrow{DDF.UnifiedReality.MindBioAndFormation.ShiftedPacBayesGoodhartAndClinicalShift}
+\idx{pac}{Learning.shifted_gibbs_hoeffding}
+\idx{pac}{Learning.budgeted_shifted_square_root}
+\idx{shift}{Clinical.hospital_half_variation_counterexample}
+\addlinespace[5pt]
+\modrow{DDF.UnifiedReality.MindBioAndFormation.GaussianDPTradeoffAndOversightWalls}
+\idx{gdp}{adaptive_pythagorean_gdp_composition}
+\idx{gdp}{homogeneous_gdp_sqrt_vs_pure_dp_linear}
+\idx{power}{three_way_low_false_alarm_gdp_dominance}
+\idx{berry}{quantitative_chaitin_oversight_ceiling}
+\idx{mcsp}{shannon_hard_tables_overwhelming}
+\idx{mcsp}{mcsp_auditor_breaks_prf_overwhelming_advantage}
+\idx{poly}{mcsp_auditor_collapses_all_poly_circuit_prfs}
+\addlinespace[5pt]
+\modrow{DDF.UnifiedReality.JusticeAndInstitutions.FeedbackTrapsAndObjectiveAnchor}
+\idx{trap}{retraining_precision_mirage}
+\idx{trap}{retraining_precision_collapse}
+\idx{trap}{delayed_exit}
+\idx{refresh}{uniform_anchor_rate_iff}
+\addlinespace[5pt]
+\modrow{DDF.UnifiedReality.JusticeAndInstitutions.RecognitionAndRobustBearerRedress}
+\idx{override}{coercedKernel_tv_exact}
+\idx{override}{full_coercion_collapses_tv_and_mi}
+\idx{override}{recognition_zero_info_iff}
+\idx{hall}{robust_public_repair_iff_fiber_hall}
+\idx{spares}{common_spares_suffice_iff_worst_fiber_deficiency}
+\idx{swap}{order_of_operations_and_uncleared_spare_counterexamples}
+\addlinespace[5pt]
+\modrow{DDF.UnifiedReality.JusticeAndInstitutions.HallCoverInquiryAndMinimax}
+\idx{depth}{tree_depth_iff}
+\idx{minimax}{hall_minimax}
+\idx{minimax}{costSet_eq_feasibleSetCostSet}
+\idx{global}{global_hall_minimax}
+\idx{global}{minimaxFailureRate_honesty}
+\addlinespace[5pt]
+\modrow{DDF.UnifiedReality.JusticeAndInstitutions.UnifiedCrossHingeMinimaxJusticeAndHumility}
+\idx{scarce}{fiveHingeScarce_all_horizons_minimax_and_inquiry}
+\addlinespace[5pt]
+\modrow{DDF.UnifiedReality.JusticeAndInstitutions.ExecutionBridgeTraditionQuotientAndRestrictedJustice}
+\idx{silence}{refusal_collapses_query_only_redress}
+\idx{silence}{common_spares_make_redress_refusal_proof}
+\idx{noise}{deterministic_noisy_query_beats_minimax_iff_eps_lt_one_third}
+\idx{noise}{randomized_noisy_query_exact_minimax_eps_div_one_plus_eps}
+\idx{noise}{shared_randomness_noisy_query_exact_minimax_two_thirds_eps}
+
+\end{longtable}
+\endgroup
+
+\section*{Acknowledgments and AI-Assisted Formalization Disclosure}
+The author thanks the Lean and Mathlib communities and the contributors to the formal libraries credited above. The research used AI-assisted proof search and formalization. OpenAI Codex, including GPT-6.3 Astra in this study, generated the counterexamples and their derivations. It assisted with mathematical arguments, example construction and checking, literature comparisons, the Lean proof of the four-policy example, manuscript preparation and the TikZ figures. Elijah Faviel bears full responsibility for the mathematical claims, their interpretation, the correspondence between prose and declarations, and the attribution of prior work.
+
+\begin{thebibliography}{99}
+\bibitem{kvz} D. Karp, A. Vishnyakova and Y. Zhang. Unimodality preservation by ratios of functional series and integral transforms. \emph{Results in Mathematics} 80, Article 112, 2025. \href{https://doi.org/10.1007/s00025-025-02431-4}{Publisher record}.
+\bibitem{carnicer} J. M. Carnicer, E. Mainar and J. M. Pe\~na. Greville abscissae of totally positive bases. \emph{Computer Aided Geometric Design} 48, 60--74, 2016. \href{https://doi.org/10.1016/j.cagd.2016.09.001}{Publisher record}.
+\bibitem{karlin} S. Karlin and W. J. Studden. \emph{Tchebycheff systems with applications in analysis and statistics}. Interscience, 1966.
+\bibitem{winkler} G. Winkler. Extreme points of moment sets. \emph{Mathematics of Operations Research} 13, 581--587, 1988. \href{https://doi.org/10.1287/moor.13.4.581}{Publisher record}.
+\bibitem{skalse} J. Skalse, N. Howe, D. Krasheninnikov, and D. Krueger.
+Defining and characterizing reward gaming.
+\emph{Advances in Neural Information Processing Systems} 35, 2022.
+\href{https://proceedings.nips.cc/paper_files/paper/2022/hash/3d719fee332caa23d5038b8a90e81796-Abstract-Conference.html}{Conference paper}.
+\bibitem{gao} L. Gao, J. Schulman, and J. Hilton.
+Scaling laws for reward model overoptimization.
+\emph{Proceedings of the 40th International Conference on Machine Learning}, PMLR 202, 10835--10866, 2023.
+\href{https://proceedings.mlr.press/v202/gao23h.html}{Proceedings}.
+\bibitem{karwowski} J. Karwowski, O. Hayman, X. Bai, K. Kiendlhofer, C. Griffin, and J. Skalse.
+Goodhart's law in reinforcement learning. \emph{International Conference on Learning Representations}, 2024.
+\href{https://proceedings.iclr.cc/paper_files/paper/2024/hash/6ad68a54eaa8f9bf6ac698b02ec05048-Abstract-Conference.html}{Conference paper}.
+\bibitem{khalaf} H. Khalaf, C. Mayrink Verdun, A. Oesterling, H. Lakkaraju, and F. du Pin Calmon.
+Inference-time reward hacking in large language models. \emph{Advances in Neural Information Processing Systems} 38, 2025. \href{https://papers.nips.cc/paper_files/paper/2025/file/590a0cc0306c1c63e2d66a51a407718f-Paper-Conference.pdf}{Conference paper}.
+\bibitem{mcallester} D. A. McAllester. PAC-Bayesian model averaging.
+\emph{Proceedings of the Twelfth Annual Conference on Computational Learning Theory}, 164--170, 1999.
+\href{https://doi.org/10.1145/307400.307435}{Publisher record}.
+\bibitem{hoeffding} W. Hoeffding. Probability inequalities for sums of bounded random variables.
+\emph{Journal of the American Statistical Association}, 1963.
+\href{https://doi.org/10.1080/01621459.1963.10500830}{Publisher record}.
+\bibitem{barber} R. Foygel Barber, E. J. Cand\`es, A. Ramdas, and R. J. Tibshirani.
+Conformal prediction beyond exchangeability. \emph{Annals of Statistics} 51, 816--845, 2023. \href{https://doi.org/10.1214/23-AOS2276}{Publisher record}.
+\bibitem{hoel} E. P. Hoel, L. Albantakis, and G. Tononi.
+Quantifying causal emergence shows that macro can beat micro.
+\emph{Proceedings of the National Academy of Sciences} 110, 19790--19795, 2013.
+\href{https://doi.org/10.1073/pnas.1314922110}{Publisher record}.
+\bibitem{hubinger} E. Hubinger et al. Sleeper agents: training deceptive LLMs that persist through safety training. 2024.
+\href{https://arxiv.org/abs/2401.05566}{arXiv:2401.05566}.
+\bibitem{dong} J. Dong, A. Roth, and W. J. Su. Gaussian differential privacy. \emph{Journal of the Royal Statistical Society, Series B} 84, 3--37, 2022. \href{https://doi.org/10.1111/rssb.12454}{Publisher record}.
+\bibitem{chaitin} G. J. Chaitin. Information-theoretic limitations of formal systems.
+\emph{Journal of the ACM} 21, 403--424, 1974.
+\href{https://doi.org/10.1145/321832.321839}{Publisher record}.
+\bibitem{rr} A. A. Razborov and S. Rudich. Natural proofs.
+\emph{Journal of Computer and System Sciences} 55, 24--35, 1997.
+\href{https://www.cs.toronto.edu/tss/files/papers/1-s2.0-S002200009791494X-main.pdf}{Paper}.
+\bibitem{hall} P. Hall. On representatives of subsets.
+\emph{Journal of the London Mathematical Society} 10, 26--30, 1935.
+\href{https://doi.org/10.1112/jlms/s1-10.37.26}{Publisher record}.
+\bibitem{sion} M. Sion. On general minimax theorems.
+\emph{Pacific Journal of Mathematics} 8, 1958.
+\href{https://msp.org/pjm/1958/8-1/pjm-v8-n1-p14-p.pdf}{Paper}.
+\bibitem{mathlib} The Mathlib Community. \emph{Mathlib 4}, Lean mathematical library.
+\href{https://github.com/leanprover-community/mathlib4/tree/fc4f59e577feb1a4956671bc04ac18aaaf8cd842}{Pinned source}.
+\bibitem{paperlib} Google DeepMind. \emph{Formal Papers}, PaperLib formalization library.
+Apache License 2.0. \href{https://github.com/google-deepmind/formal-papers}{Source repository}.
+\bibitem{tauceti} TauCeti contributors. \emph{TauCeti}, Lean mathematical library.
+\href{https://github.com/TauCetiProject/TauCeti}{Source repository}.
+\bibitem{oma} Open Math Agents contributors. \emph{Open Math Agents}, formal proof registry.
+\href{https://github.com/lefttosolve2/open-math-agents}{Source repository}.
+\bibitem{pequal} Open GOAT contributors. \emph{pequalnp-proofs}, Lean proof library.
+Apache License 2.0. \href{https://github.com/open-goat/pequalnp-proofs}{Source repository}.
+\end{thebibliography}
+\end{document}
+

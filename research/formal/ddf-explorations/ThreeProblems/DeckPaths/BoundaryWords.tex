@@ -1,0 +1,206 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\title{The first distinguishing deck of an ordinal block swap}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+For two nonisomorphic posets \(A,B\) of common size \(s\), let \(r\)
+be the least cardinality of a directed induced deck that distinguishes
+them. Then \(2\le r\le s\). Write \(P(w)\) for the ordinal sum of a
+binary word \(w\) in which \(0\) is replaced by \(B\) and \(1\) by \(A\).
+These orders permit arbitrarily many correlated interchanges.
+
+\begin{theorem}\label{th:main}
+For distinct binary words \(u,v\) of length \(\ell\), let \(p\) be the
+multiplicity of the root \(1\) of
+\(S(z)=\sum_{i=1}^{\ell}(u_i-v_i)z^{i-1}\), allowing \(p=0\).
+The first distinguishing directed deck of \(P(u),P(v)\) has size at most
+\(r+p\). Equality holds if \(p\le r\).
+Arbitrary common ordinal prefixes and suffixes preserve that size.
+\end{theorem}
+
+\begin{corollary}
+For \(\ell\ge2\), if \(P(u),P(v)\) agree on decks through \(k\),
+their two-bound extensions have at least \(2k+2\) elements.
+This holds regardless of the five additional profiles or the
+nonduality requirement. A single exchange \(A\oplus M\oplus B\)
+against \(B\oplus M\oplus A\), for any common middle order \(M\),
+has its first different deck precisely at \(r+1\).
+\end{corollary}
+
+\section{The signed induced-suborder polynomial}
+
+The connected components of the incomparability graph of any finite
+poset are its unique ordinally indecomposable factors. Indeed, a point
+comparable to every point of an incomparability-connected set must
+be on the same side of all of them. Distinct components are therefore
+totally ordered. The empty order corresponds to the empty list.
+In the free associative algebra on the isomorphism types of nonempty
+ordinally indecomposable posets, write \([H]\) for the resulting word
+of an order \(H\). Give each letter its cardinality as weight.
+The polynomial
+\[
+                 D(P)=\sum_{T\subseteq P}[P|_T]
+\]
+records every directed deck by homogeneous weight. It has constant
+term one, and \(D(P\oplus Q)=D(P)D(Q)\). Multiplying a nonzero
+difference on either side by such a polynomial preserves its first
+nonzero homogeneous part.
+
+Put \(X=D(B)-1\), \(Y=D(A)-D(B)\), and let \(\xi\) be the singleton
+letter. The lowest homogeneous parts are \(s\xi\) in weight one and a
+nonzero \(E\) in weight \(r\). The coefficients of \(E\) sum to zero,
+since each \(r\)-deck has \(\binom sr\) cards. Thus some word in \(E\)
+uses a letter other than \(\xi\).
+
+The two elements \(s\xi,E\) freely generate a subalgebra. To check
+this, put \(\xi\) first in a total ordering of the letters and compare
+words of the same weight lexicographically. The largest word \(W\) of
+\(E\) contains a letter different from \(\xi\), since any such word of
+weight \(r\) exceeds \(\xi^r\). Equal-weight words cannot strictly
+prefix each other, so leading words multiply under concatenation in
+homogeneous expressions. The words \(\xi,W\) form a uniquely
+decodable pair. If \(W\) has \(q\ge1\) letters other than \(\xi\),
+read those letters in the output in consecutive groups of \(q\).
+Each group's first such letter locates the start of its \(W\) by
+the known length of the initial singleton run. All other letters
+outside the resulting copies of \(W\) are singleton words. Hence the
+leading words of distinct monomials in \(s\xi,E\) are distinct.
+
+It follows that substituting \(X,Y\) for formal noncommuting letters
+\(x,y\), assigned weights \(1,r\), preserves the least weighted degree
+of every nonzero polynomial. Its first homogeneous component after
+substitution is its first weighted component evaluated at \(s\xi,E\).
+In particular the first different deck in the theorem is exactly the
+least weighted degree of
+\[
+    \prod_{i=1}^{\ell}(1+x+u_i y)
+        -\prod_{i=1}^{\ell}(1+x+v_i y),
+    \tag{1}
+\]
+where the order of the factors is the order of the positions.
+
+\section{Which swaps can stay hidden}
+
+The part of (1) containing exactly one \(y\) is
+\[
+     \sum_{i=1}^{\ell}(u_i-v_i)(1+x)^{i-1}\,y\,(1+x)^{\ell-i}.
+\]
+The coefficient of \(x^a yx^b\) is a sum of \(u_i-v_i\) weighted
+by \(\binom{i-1}{a}\binom{\ell-i}{b}\), a polynomial in \(i-1\) of
+degree at most \(a+b\). By definition of \(p\) the sum vanishes for
+\(a+b<p\) and is nonzero for \(a=p,b=0\). Therefore the one-\(y\)
+part first differs at weight \(r+p\). The part with no \(y\) cancels.
+Terms with two or more \(y\)'s have weight at least \(2r\), and none
+can cancel a distinct one-\(y\) monomial in the free algebra.
+This proves Theorem~\ref{th:main}.
+
+Since \(S\) is nonzero of degree at most \(\ell-1\), \(p\le\ell-1\).
+Thus common decks through \(k\) imply
+\[
+           k\le r+p-1\le s+\ell-2,\qquad
+           \ell s-2(s+\ell-2)=(s-2)(\ell-2)\ge0.
+\]
+Adding both bounds gives the stated lower bound. Their addition also
+preserves the first differing size, by the common-prefix and suffix
+property. The integer polynomial estimate in \texttt{NearFull.tex}
+sharpens the positional bound to
+\(p\le\sqrt{(2\ell-1)\log\ell}\), since \(\|S\|_1\le\ell\).
+
+For the arbitrary middle order put \(V=D(B)\) and \(W=D(M)\).
+The signed difference before common outer factors is
+\(Y W V - V W Y\). The constant terms cancel. Its first candidate,
+at weight \(r+1\), is \((s+|M|)(E\xi-\xi E)\), which is nonzero by
+the free generation just proved. This also covers an empty middle.
+
+\paragraph{Scope.}
+The result concerns chains of ordinally composed modules built from
+two equal-size posets. A single exchange also admits the following
+extension to a host of arbitrary height and width.
+
+\section{Exchanging modules at pseudo-similar points}
+
+Replace a point of a host poset \(K\) by a module \(A\): every outside
+point has its original relation to every member of \(A\), while the
+relations inside \(A\) are the order of \(A\). Write \(a(v)\) and \(b(v)\)
+for the numbers of strict predecessors and successors of a host point.
+
+\begin{theorem}
+Suppose host points \(u,v\) satisfy
+\[
+        a(u)+b(u)=a(v)+b(v),\qquad a(u)\ne a(v).
+\]
+Form one poset by placing \(A\) at \(u\) and \(B\) at \(v\), and a
+second by exchanging them. Their first different directed deck has
+size \(r+1\). In particular if they agree through \(k\), their
+bounded extensions have at least \(2k+|K|\) points.
+\end{theorem}
+\begin{proof}
+For a card, fix its chosen vertices in the host outside the two
+modules. Then sum over the two chosen module cards by directed type.
+All selections of fewer than \(r\) points from each module have equal
+multiplicities. When a card comes wholly from one module, the
+differences cancel between the two possible sites at every weight.
+This proves equality through weight \(r\). At weight \(r+1\) there
+remain exactly the choices with \(r\) points at one site and one
+external point. The other module contributes \(s\) choices of that
+point when selected. Consequently define
+\[
+ a'(u)=a(u)+(s-1)\mathbf{1}_{v<u},\qquad
+ b'(u)=b(u)+(s-1)\mathbf{1}_{u<v}
+\]
+and interchange \(u,v\) for the other two counts. Both sites have
+equal total adjusted comparable degree and therefore equally many
+incomparable outside points. The weight-\((r+1)\) signed difference
+is
+\[
+             (a'(u)-a'(v))(\xi E-E\xi).
+\]
+For incomparable sites the predecessor difference is unchanged.
+For comparable sites it increases in absolute value since the higher
+point has more predecessors already. The commutator is nonzero as in
+the proof above. Finally \(k\le r\le s\), and the two-bound extension
+has size \(2s+|K|\).
+\end{proof}
+
+Equal deleted orders \(K-u\cong K-v\) force the total comparable
+degrees to be equal by subtracting the numbers of comparable pairs.
+Consequently the theorem includes every connected host with a
+pseudo-similar minimal and maximal pair. A pseudo-similar pair has
+isomorphic deleted orders and belongs to two different automorphism
+orbits of the host.
+
+Consider instead placing the \emph{same} nonempty module \(T\) at \(u\)
+in one order and at \(v\) in the other, leaving the second site a
+single point. Suppose \(u\) is minimal and \(v\) maximal, \(K\) is
+connected and \(K-u\cong K-v\). If \(T\) has \(I>0\) incomparable
+pairs, the difference of three-point counts of one point below two
+incomparable points equals
+\[
+                          I(a(u)-a(v))\ne0 .
+\]
+Indeed the cards selecting zero module points cancel by the deletion
+isomorphism. Those selecting one cancel because the unmarked
+one-site counts in \(K\) are the difference between its ordinary
+deck and the corresponding deleted deck. Those wholly in \(T\)
+cancel as well. Exactly two selected points in \(T\) form this fork
+only when they are incomparable and the outside point lies below
+them. If \(I=0\), \(T\) is a chain. For a genuinely pseudo-similar
+minmax pair in a connected host, there is a reversing automorphism
+exchanging its two sites by Proposition 4.6 of Schr\"oder,
+\href{https://doi.org/10.1016/j.disc.2010.06.022}
+{\emph{Pseudo-similar points in ordered sets}}. Reversing the chain
+as well gives a duality between the two inflated orders. If an
+ordinary automorphism exchanges the sites, every common inflation is
+already isomorphic. Thus no such one-site inflation produces a
+nondual, nonisomorphic collision through \(k\ge3\).
+
+The checker \texttt{check\_boundary\_words.py} compares (1) with direct
+enumeration of induced orders for small words, an exchange across
+a common middle, and module replacements in a four-point fence.
+\end{document}

@@ -1,0 +1,1045 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.010",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.010",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "96612b65613238c70282e1043d5447971de48fb5d525fab77738397208e8b329"
+    },
+    "text": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν",
+    "status": "extant",
+    "editionRef": "PHIL.SC.010 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.010",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "4157018c04cd98abe0d439957fdd231f65bfcec1eed8278ddff997addea36bc6"
+    },
+    "text": "Neither P46 nor Codex Vaticanus (B / 03) contains the Pastoral Epistles, and Codex Ephraemi (C / 04) is lacunose at 1 Tim 2:4-6 (though C is extant at 1 Tim 4:10). At 1 Tim 2:4-6, extant early uncials Codex Sinaiticus (א / 01), Codex Alexandrinus (A / 02), Codex Claromontanus (D / 06), Augiensis (F / 010), and Boernerianus (G / 012), together with critical edition NA28, preserve πάντας ἀνθρώπους θέλει σωθῆναι and ἀντίλυτρον ὑπὲρ πάντων. At 1 Tim 4:10, א, A, C, and D attest σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν; the opening verb varies between ἀγωνιζόμεθα (‘we strive’, א*, A, C, NA28) and ὀνειδιζόμεθα (‘we suffer reproach’, א², D, Majority), leaving the soteriological clause completely stable. In Hellenistic Jewish and civic usage (Psalms of Solomon 17:3; Philo, De Specialibus Legibus 1.252), σωτήρ spans both providential preserver and eschatological deliverer, while 4 Macc 6:29 and 17:21 supply the cognate ἀντίψυχον parallel for self-giving ransom vocabulary.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.010 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "1TI 2:3",
+     "startToken": "54002003001",
+     "endToken": "54002003001",
+     "sourceHash": "27ef440ba46d4ef04c8685e0c14c967d6af09cf84d33eaa437f0203cb63215d0"
+    },
+    "text": "οὗτος",
+    "status": "extant",
+    "editionRef": "SRC.NT.1TIM.2.3-6, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "1TI 4:10",
+     "startToken": "54004010003",
+     "endToken": "54004010003",
+     "sourceHash": "c51475aa7fc253ea0eb059083fbad7321e9460839455f5059957920fe79ceafa"
+    },
+    "text": "γάρ",
+    "status": "extant",
+    "editionRef": "SRC.NT.1TIM.4.10, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.ALEXANDRINUS",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "4eaf6031dc1bd2c3c10aa90ef71cf92d7389a55f1296811d911cf04e5e71f0b2"
+    },
+    "text": "Codex Alexandrinus, the longer ending of Mark",
+    "status": "extant",
+    "editionRef": "SRC.HISX.ALEXANDRINUS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.010",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "f82d42e36cbf6acb05f82221c60eda9bbad4a91e71c112b7795f5eedf5dca607"
+    },
+    "text": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Ruled Out\n1 Timothy 2:4-6 asserts as an already-completed indicative fact that every human is presently saved without coming to truth\nθέλει expresses divine desire governing prospective infinitives (σωθῆναι, ἐλθεῖν) within an exhortation to ongoing intercession and witness, not a completed past indicative asserting present universal reception.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.010 verdict 1, R.PHIL.SC010.R1, SRC.NT.1TIM.2.3-6"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.010",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "c84c636d881b98279844ee1b62781be2c2458f148e2e3e8a68c4df8e732bb8cb"
+    },
+    "text": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Admissible\nUnrestricted universal salvific desire (θέλει) and ransom provision (ἀντίλυτρον ὑπὲρ πάντων) for every person\nDirectly fits unrestricted πάντας ἀνθρώπους, the universal monotheistic and anthropological ground in vv. 5-6, and lexical uses of θέλω for genuine volitional desire governing prospective infinitives (whether or not every individual complies; cf. Matt 23:37). Pairing this lexical scope with a formal non-coercive freedom model belongs to Stage 2.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.010 verdict 2, R.ER.1TIM2.UNIVERSAL_SALVIFIC_WILL, SRC.NT.1TIM.2.3-6"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.010",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "b2811870f07c900310f2a57d7a55ea74be82b72036712040e739c904d1652462"
+    },
+    "text": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Constrained\nAll-classes-of-people reading restricting πάντας ἀνθρώπους to social ranks compatible with particular election\nMotivated by the mention of kings and officials in 2:2, yet strained because the explanatory warrant in 2:5-6 appeals to one God and one human Mediator for humankind as such rather than civic strata.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.010 verdict 3, R.ER.1TIM2.ALL_CLASSES_RESTRICTION, SRC.NT.1TIM.2.3-6"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.010",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "7f72830bdd599ffd8c89dab96cd70aa8aa1cb97908ae0068746fcd867d2d57af"
+    },
+    "text": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Constrained\nEfficacious universalism inferring that God's desire for all and ransom for all must ultimately save everyone\nDraws real force from the universal scope of πάντας in 2:4, 6 and 4:10, yet adds a theological premise that divine θέλω here is unconditionally efficacious against every creaturely refusal.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.010 verdict 4, R.ER.1TIM2.EFFICACIOUS_UNIVERSALISM, SRC.NT.1TIM.2.3-6"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.010",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "565c909d156d122cc67afcacf8670e753f4a16d15a2926b8494a98126bdde532"
+    },
+    "text": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Admissible\nTwo-tier reading: providential preserver or provisional Savior of all, realized eternal Savior especially of believers\nPreserves the ordinary superlative sense of μάλιστα (‘especially’) alongside the attested Hellenistic breadth of σωτήρ covering both providential preservation and eschatological rescue.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.010 verdict 5, R.ER.1TIM4.TEMPORAL_AND_ETERNAL, SRC.NT.1TIM.4.10"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.010",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "8c06cdf462eca90a2be19db1f5f66740f79fd71a55fb5d548290bbfc285cad67"
+    },
+    "text": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Admissible\nStaged universal-salvation reading taking σωτήρ univocally with believers saved first and especially\nMaintains both a univocal soteriological sense of σωτήρ (linking 4:10 directly to 2:3-4) and the comparative sense of μάλιστα, while adding a staged eschatological timetable.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.010 verdict 6, R.ER.1TIM4.STAGED_UNIVERSAL, SRC.NT.1TIM.4.10"
+   },
+   {
+    "id": "decision7",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.010",
+     "startToken": "decision7",
+     "endToken": "decision7",
+     "sourceHash": "3d88055a73cc14933e2b9167105e43b7145fa81b543490a0d94cbab2e1bced9c"
+    },
+    "text": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Constrained\nEpexegetical reading taking μάλιστα as ‘namely’ to narrow ‘all people’ exclusively to believers\nAppeals to rare specifying parallels documented by Skeat, yet sits awkwardly with the explicit pairing of πάντων ἀνθρώπων and πιστῶν, which mirrors the broad-class/subset pattern of Gal 6:10.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.010 verdict 7, R.ER.1TIM4.EXPLICATIVE_MALISTA, SRC.NT.1TIM.4.10"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. θέλει expresses divine desire governing prospective infinitives (σωθῆναι, ἐλθεῖν) within an exhortation to ongoing intercession and witness, not a completed past indicative asserting present universal reception.",
+    "citation": "PHIL.SC.010 verdict 1, R.PHIL.SC010.R1, SRC.NT.1TIM.2.3-6",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν",
+      "senseId": "R.ER.1TIM2.UNIVERSAL_SALVIFIC_WILL"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly fits unrestricted πάντας ἀνθρώπους, the universal monotheistic and anthropological ground in vv. 5-6, and lexical uses of θέλω for genuine volitional desire governing prospective infinitives (whether or not every individual complies; cf. Matt 23:37). Pairing this lexical scope with a formal non-coercive freedom model belongs to Stage 2.",
+    "citation": "PHIL.SC.010 verdict 2, R.ER.1TIM2.UNIVERSAL_SALVIFIC_WILL, SRC.NT.1TIM.2.3-6",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Motivated by the mention of kings and officials in 2:2, yet strained because the explanatory warrant in 2:5-6 appeals to one God and one human Mediator for humankind as such rather than civic strata.",
+    "citation": "PHIL.SC.010 verdict 3, R.ER.1TIM2.ALL_CLASSES_RESTRICTION, SRC.NT.1TIM.2.3-6",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν",
+      "senseId": "R.ER.1TIM2.ALL_CLASSES_RESTRICTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Motivated by the mention of kings and officials in 2:2, yet strained because the explanatory warrant in 2:5-6 appeals to one God and one human Mediator for humankind as such rather than civic strata.",
+    "citation": "PHIL.SC.010 verdict 3, R.ER.1TIM2.ALL_CLASSES_RESTRICTION, SRC.NT.1TIM.2.3-6",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Draws real force from the universal scope of πάντας in 2:4, 6 and 4:10, yet adds a theological premise that divine θέλω here is unconditionally efficacious against every creaturely refusal.",
+    "citation": "PHIL.SC.010 verdict 4, R.ER.1TIM2.EFFICACIOUS_UNIVERSALISM, SRC.NT.1TIM.2.3-6",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν",
+      "senseId": "R.ER.1TIM2.EFFICACIOUS_UNIVERSALISM"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Draws real force from the universal scope of πάντας in 2:4, 6 and 4:10, yet adds a theological premise that divine θέλω here is unconditionally efficacious against every creaturely refusal.",
+    "citation": "PHIL.SC.010 verdict 4, R.ER.1TIM2.EFFICACIOUS_UNIVERSALISM, SRC.NT.1TIM.2.3-6",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν",
+      "senseId": "R.ER.1TIM4.TEMPORAL_AND_ETERNAL"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Preserves the ordinary superlative sense of μάλιστα (‘especially’) alongside the attested Hellenistic breadth of σωτήρ covering both providential preservation and eschatological rescue.",
+    "citation": "PHIL.SC.010 verdict 5, R.ER.1TIM4.TEMPORAL_AND_ETERNAL, SRC.NT.1TIM.4.10",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν",
+      "senseId": "R.ER.1TIM4.STAGED_UNIVERSAL"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Maintains both a univocal soteriological sense of σωτήρ (linking 4:10 directly to 2:3-4) and the comparative sense of μάλιστα, while adding a staged eschatological timetable.",
+    "citation": "PHIL.SC.010 verdict 6, R.ER.1TIM4.STAGED_UNIVERSAL, SRC.NT.1TIM.4.10",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q7",
+    "action": {
+     "selectWitness": {
+      "site": "decision7",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Appeals to rare specifying parallels documented by Skeat, yet sits awkwardly with the explicit pairing of πάντων ἀνθρώπων and πιστῶν, which mirrors the broad-class/subset pattern of Gal 6:10.",
+    "citation": "PHIL.SC.010 verdict 7, R.ER.1TIM4.EXPLICATIVE_MALISTA, SRC.NT.1TIM.4.10",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R7",
+    "action": {
+     "selectSense": {
+      "site": "decision7",
+      "lemmaName": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν",
+      "senseId": "R.ER.1TIM4.EXPLICATIVE_MALISTA"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Appeals to rare specifying parallels documented by Skeat, yet sits awkwardly with the explicit pairing of πάντων ἀνθρώπων and πιστῶν, which mirrors the broad-class/subset pattern of Gal 6:10.",
+    "citation": "PHIL.SC.010 verdict 7, R.ER.1TIM4.EXPLICATIVE_MALISTA, SRC.NT.1TIM.4.10",
+    "requires": [
+     "Q7"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Neither P46 nor Codex Vaticanus (B / 03) contains the Pastoral Epistles, and Codex Ephraemi (C / 04) is lacunose at 1 Tim 2:4-6 (though C is extant at 1 Tim 4:10). At 1 Tim 2:4-6, extant early uncials Codex Sinaiticus (א / 01), Codex Alexandrinus (A / 02), Codex Claromontanus (D / 06), Augiensis (F / 010), and Boernerianus (G / 012), together with critical edition NA28, preserve πάντας ἀνθρώπους θέλει σωθῆναι and ἀντίλυτρον ὑπὲρ πάντων. At 1 Tim 4:10, א, A, C, and D attest σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν; the opening verb varies between ἀγωνιζόμεθα (‘we strive’, א*, A, C, NA28) and ὀνειδιζόμεθα (‘we suffer reproach’, א², D, Majority), leaving the soteriological clause completely stable. In Hellenistic Jewish and civic usage (Psalms of Solomon 17:3; Philo, De Specialibus Legibus 1.252), σωτήρ spans both providential preserver and eschatological deliverer, while 4 Macc 6:29 and 17:21 supply the cognate ἀντίψυχον parallel for self-giving ransom vocabulary."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "οὗτος"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "γάρ"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Codex Alexandrinus, the longer ending of Mark"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. 1 Timothy 2:4-6 asserts as an already-completed indicative fact that every human is presently saved without coming to truth",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Ruled Out\n1 Timothy 2:4-6 asserts as an already-completed indicative fact that every human is presently saved without coming to truth\nθέλει expresses divine desire governing prospective infinitives (σωθῆναι, ἐλθεῖν) within an exhortation to ongoing intercession and witness, not a completed past indicative asserting present universal reception."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of 1 Timothy 2:4-6 asserts as an already-completed indicative fact that every human is presently saved without coming to truth",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Ruled Out\n1 Timothy 2:4-6 asserts as an already-completed indicative fact that every human is presently saved without coming to truth\nθέλει expresses divine desire governing prospective infinitives (σωθῆναι, ἐλθεῖν) within an exhortation to ongoing intercession and witness, not a completed past indicative asserting present universal reception."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Unrestricted universal salvific desire (θέλει) and ransom provision (ἀντίλυτρον ὑπὲρ πάντων) for every person",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Admissible\nUnrestricted universal salvific desire (θέλει) and ransom provision (ἀντίλυτρον ὑπὲρ πάντων) for every person\nDirectly fits unrestricted πάντας ἀνθρώπους, the universal monotheistic and anthropological ground in vv. 5-6, and lexical uses of θέλω for genuine volitional desire governing prospective infinitives (whether or not every individual complies; cf. Matt 23:37). Pairing this lexical scope with a formal non-coercive freedom model belongs to Stage 2."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Unrestricted universal salvific desire (θέλει) and ransom provision (ἀντίλυτρον ὑπὲρ πάντων) for every person",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Admissible\nUnrestricted universal salvific desire (θέλει) and ransom provision (ἀντίλυτρον ὑπὲρ πάντων) for every person\nDirectly fits unrestricted πάντας ἀνθρώπους, the universal monotheistic and anthropological ground in vv. 5-6, and lexical uses of θέλω for genuine volitional desire governing prospective infinitives (whether or not every individual complies; cf. Matt 23:37). Pairing this lexical scope with a formal non-coercive freedom model belongs to Stage 2."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. All-classes-of-people reading restricting πάντας ἀνθρώπους to social ranks compatible with particular election",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Constrained\nAll-classes-of-people reading restricting πάντας ἀνθρώπους to social ranks compatible with particular election\nMotivated by the mention of kings and officials in 2:2, yet strained because the explanatory warrant in 2:5-6 appeals to one God and one human Mediator for humankind as such rather than civic strata."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. All-classes-of-people reading restricting πάντας ἀνθρώπους to social ranks compatible with particular election",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Constrained\nAll-classes-of-people reading restricting πάντας ἀνθρώπους to social ranks compatible with particular election\nMotivated by the mention of kings and officials in 2:2, yet strained because the explanatory warrant in 2:5-6 appeals to one God and one human Mediator for humankind as such rather than civic strata."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. Efficacious universalism inferring that God's desire for all and ransom for all must ultimately save everyone",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Constrained\nEfficacious universalism inferring that God's desire for all and ransom for all must ultimately save everyone\nDraws real force from the universal scope of πάντας in 2:4, 6 and 4:10, yet adds a theological premise that divine θέλω here is unconditionally efficacious against every creaturely refusal."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. Efficacious universalism inferring that God's desire for all and ransom for all must ultimately save everyone",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Constrained\nEfficacious universalism inferring that God's desire for all and ransom for all must ultimately save everyone\nDraws real force from the universal scope of πάντας in 2:4, 6 and 4:10, yet adds a theological premise that divine θέλω here is unconditionally efficacious against every creaturely refusal."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Two-tier reading: providential preserver or provisional Savior of all, realized eternal Savior especially of believers",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Admissible\nTwo-tier reading: providential preserver or provisional Savior of all, realized eternal Savior especially of believers\nPreserves the ordinary superlative sense of μάλιστα (‘especially’) alongside the attested Hellenistic breadth of σωτήρ covering both providential preservation and eschatological rescue."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Two-tier reading: providential preserver or provisional Savior of all, realized eternal Savior especially of believers",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Admissible\nTwo-tier reading: providential preserver or provisional Savior of all, realized eternal Savior especially of believers\nPreserves the ordinary superlative sense of μάλιστα (‘especially’) alongside the attested Hellenistic breadth of σωτήρ covering both providential preservation and eschatological rescue."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. Staged universal-salvation reading taking σωτήρ univocally with believers saved first and especially",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Admissible\nStaged universal-salvation reading taking σωτήρ univocally with believers saved first and especially\nMaintains both a univocal soteriological sense of σωτήρ (linking 4:10 directly to 2:3-4) and the comparative sense of μάλιστα, while adding a staged eschatological timetable."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. Staged universal-salvation reading taking σωτήρ univocally with believers saved first and especially",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Admissible\nStaged universal-salvation reading taking σωτήρ univocally with believers saved first and especially\nMaintains both a univocal soteriological sense of σωτήρ (linking 4:10 directly to 2:3-4) and the comparative sense of μάλιστα, while adding a staged eschatological timetable."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record7",
+    "label": "Recorded as Linguistically Constrained. Epexegetical reading taking μάλιστα as ‘namely’ to narrow ‘all people’ exclusively to believers",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Constrained\nEpexegetical reading taking μάλιστα as ‘namely’ to narrow ‘all people’ exclusively to believers\nAppeals to rare specifying parallels documented by Skeat, yet sits awkwardly with the explicit pairing of πάντων ἀνθρώπων and πιστῶν, which mirrors the broad-class/subset pattern of Gal 6:10."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply7",
+    "label": "Test subject to the recorded constraint. Epexegetical reading taking μάλιστα as ‘namely’ to narrow ‘all people’ exclusively to believers",
+    "evidence": [
+     {
+      "site": "decision7",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν\nLinguistically Constrained\nEpexegetical reading taking μάλιστα as ‘namely’ to narrow ‘all people’ exclusively to believers\nAppeals to rare specifying parallels documented by Skeat, yet sits awkwardly with the explicit pairing of πάντων ἀνθρώπων and πιστῶν, which mirrors the broad-class/subset pattern of Gal 6:10."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R7"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.010",
+    "hingeOrDomain": "Universal salvific desire, ransom for all, and the adverb malista",
+    "title": "1 Timothy 2:3-6 and 4:10: thelei, antilytron hyper pantōn, and malista",
+    "sourceIds": [
+     "SRC.NT.1TIM.2.3-6",
+     "SRC.NT.1TIM.4.10",
+     "SRC.HIS.SINAITICUS.VATICANUS",
+     "SRC.HISX.ALEXANDRINUS"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι … ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων … ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν",
+    "transliteration": "hos pantas anthrōpous thelei sōthēnai … ho dous heauton antilytron hyper pantōn … hos estin sōtēr pantōn anthrōpōn malista pistōn",
+    "morphologicalAndSyntacticAnalysis": "In 1 Tim 2:4 the present active indicative θέλει (‘desires, wishes, wills’) governs the accusative and aorist passive infinitive πάντας ἀνθρώπους … σωθῆναι coordinated with εἰς ἐπίγνωσιν ἀληθείας ἐλθεῖν (‘to come to a knowledge of truth’). While 2:1-2 urges prayers ὑπὲρ πάντων ἀνθρώπων including kings and officials, the theological ground in 2:5-6 appeals not merely to civic classes but to universal creation monotheism (εἷς γὰρ θεός) and Christ's shared humanity (ἄνθρωπος Χριστὸς Ἰησοῦς) as mediator and ἀντίλυτρον ὑπὲρ πάντων (‘ransom in place of / on behalf of all’, NT hapax combining ἀντί and λύτρον, echoing Mark 10:45). In 1 Tim 4:10 σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν uses the superlative adverb μάλιστα (‘most of all, especially, above all’). Across the New Testament (12 occurrences, e.g. Gal 6:10, 1 Tim 5:8, 5:17), μάλιστα ordinarily singles out a prominent subset within a broader class rather than erasing the broader class. Skeat (JTS 30, 1979, 173-177) noted papyrological contexts where μάλιστα can carry a specifying nuance (‘namely, in particular’), yet reducing πάντων ἀνθρώπων exclusively to believers remains syntactically strained against the explicit two-term contrast and 1 Tim 2:4-6.",
+    "secondTempleAndManuscriptEvidence": "Neither P46 nor Codex Vaticanus (B / 03) contains the Pastoral Epistles, and Codex Ephraemi (C / 04) is lacunose at 1 Tim 2:4-6 (though C is extant at 1 Tim 4:10). At 1 Tim 2:4-6, extant early uncials Codex Sinaiticus (א / 01), Codex Alexandrinus (A / 02), Codex Claromontanus (D / 06), Augiensis (F / 010), and Boernerianus (G / 012), together with critical edition NA28, preserve πάντας ἀνθρώπους θέλει σωθῆναι and ἀντίλυτρον ὑπὲρ πάντων. At 1 Tim 4:10, א, A, C, and D attest σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν; the opening verb varies between ἀγωνιζόμεθα (‘we strive’, א*, A, C, NA28) and ὀνειδιζόμεθα (‘we suffer reproach’, א², D, Majority), leaving the soteriological clause completely stable. In Hellenistic Jewish and civic usage (Psalms of Solomon 17:3; Philo, De Specialibus Legibus 1.252), σωτήρ spans both providential preserver and eschatological deliverer, while 4 Macc 6:29 and 17:21 supply the cognate ἀντίψυχον parallel for self-giving ransom vocabulary.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.SC010.R1",
+      "readingLabel": "1 Timothy 2:4-6 asserts as an already-completed indicative fact that every human is presently saved without coming to truth",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "θέλει expresses divine desire governing prospective infinitives (σωθῆναι, ἐλθεῖν) within an exhortation to ongoing intercession and witness, not a completed past indicative asserting present universal reception."
+     },
+     {
+      "readingId": "R.ER.1TIM2.UNIVERSAL_SALVIFIC_WILL",
+      "readingLabel": "Unrestricted universal salvific desire (θέλει) and ransom provision (ἀντίλυτρον ὑπὲρ πάντων) for every person",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly fits unrestricted πάντας ἀνθρώπους, the universal monotheistic and anthropological ground in vv. 5-6, and lexical uses of θέλω for genuine volitional desire governing prospective infinitives (whether or not every individual complies; cf. Matt 23:37). Pairing this lexical scope with a formal non-coercive freedom model belongs to Stage 2."
+     },
+     {
+      "readingId": "R.ER.1TIM2.ALL_CLASSES_RESTRICTION",
+      "readingLabel": "All-classes-of-people reading restricting πάντας ἀνθρώπους to social ranks compatible with particular election",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Motivated by the mention of kings and officials in 2:2, yet strained because the explanatory warrant in 2:5-6 appeals to one God and one human Mediator for humankind as such rather than civic strata."
+     },
+     {
+      "readingId": "R.ER.1TIM2.EFFICACIOUS_UNIVERSALISM",
+      "readingLabel": "Efficacious universalism inferring that God's desire for all and ransom for all must ultimately save everyone",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Draws real force from the universal scope of πάντας in 2:4, 6 and 4:10, yet adds a theological premise that divine θέλω here is unconditionally efficacious against every creaturely refusal."
+     },
+     {
+      "readingId": "R.ER.1TIM4.TEMPORAL_AND_ETERNAL",
+      "readingLabel": "Two-tier reading: providential preserver or provisional Savior of all, realized eternal Savior especially of believers",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Preserves the ordinary superlative sense of μάλιστα (‘especially’) alongside the attested Hellenistic breadth of σωτήρ covering both providential preservation and eschatological rescue."
+     },
+     {
+      "readingId": "R.ER.1TIM4.STAGED_UNIVERSAL",
+      "readingLabel": "Staged universal-salvation reading taking σωτήρ univocally with believers saved first and especially",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Maintains both a univocal soteriological sense of σωτήρ (linking 4:10 directly to 2:3-4) and the comparative sense of μάλιστα, while adding a staged eschatological timetable."
+     },
+     {
+      "readingId": "R.ER.1TIM4.EXPLICATIVE_MALISTA",
+      "readingLabel": "Epexegetical reading taking μάλιστα as ‘namely’ to narrow ‘all people’ exclusively to believers",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Appeals to rare specifying parallels documented by Skeat, yet sits awkwardly with the explicit pairing of πάντων ἀνθρώπων and πιστῶν, which mirrors the broad-class/subset pattern of Gal 6:10."
+     }
+    ],
+    "frictionResolutionSummary": "First Timothy 2:3-6 and 4:10 give strong lexical weight to universal divine goodwill and universal ransom provision while leaving the final extent of personal reception formally open. The formal Pascha witness proves that accomplished offering and universal representation through shared human nature remain consistent with both a history where some represented person never receives and a history where every represented person eventually receives.",
+    "formalWitnessTheorem": "DDF.ChristologyAndGrace.shared_nature_does_not_settle_reception",
+    "witnessModuleName": "DDF.ChristologyAndGrace",
+    "witnessTypeSignature": "Exists fun early ↦ Exists fun late ↦ And (∀ (m : DDF.ChristologyAndGrace.Pascha (Fin ((instOfNatNat 3).ofNat 3)) Unit), List.instMembership.mem (List.cons early (List.cons late List.nil)) m → And m.Application (And m.Accomplished (And (∀ (p : Fin ((instOfNatNat 3).ofNat 3)), Eq (m.nature p) (m.nature m.head)) (And (∀ (p : Fin ((instOfNatNat 3).ofNat 3)), Ne p m.head → m.Represents p) (m.savingReception ((instOfNatNat 0).ofNat 0) ⟨1, Fin.instOfNat⟩))))) (And (∀ (p : Fin ((instOfNatNat 3).ofNat 3)), Iff (early.savingReception ((instOfNatNat 0).ofNat 0) p) (late.savingReception ((instOfNatNat 0).ofNat 0) p)) (And (Exists fun p ↦ And (Ne p early.head) (∀ (t : Nat), Not (early.savingReception t p))) (∀ (p : Fin ((instOfNatNat 3).ofNat 3)), Ne p late.head → Exists fun t ↦ late.savingReception t p)))",
+    "witnessAxiomProfile": "propext/Quot"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.1TIM.2.3-6",
+     "kind": "Scripture",
+     "title": "1 Timothy 2:3-6: God Desiring All People to Be Saved and Ransom for All",
+     "sourceDigest": "b9c187e6b3e5751e05a34c135cb91f9b568dd110221abdfa422bd0e0ecf455eb",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 (critical edition); Codex Sinaiticus (01) / Codex Alexandrinus (02) / Codex Claromontanus (06) / Augiensis (010) / Boernerianus (012)",
+       "variantNote": "Vaticanus (03) and P46 do not contain the Pastoral Epistles, and Codex Ephraemi (04 / C) is lacunose at 1 Tim 2:4-6; extant early uncials 01, 02, 06, 010, and 012 preserve πάντας ἀνθρώπους θέλει σωθῆναι and ἀντίλυτρον ὑπὲρ πάντων.",
+       "stability": "High stability across extant Pastoral uncials (04 lacunose here)"
+      }
+     ],
+     "blocks": "grc/15-1timothy.tlr|1TI 2:3-6",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.1TIM.4.10",
+     "kind": "Scripture",
+     "title": "1 Timothy 4:10: Living God Who Is Savior of All People, Especially of Believers",
+     "sourceDigest": "f73ac5e2186b7c84a8de81fd5e4168e69eb6f767cff63eee9bdb525030dc2323",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Codex Sinaiticus (01) / Codex Alexandrinus (02) / Codex Ephraemi (04) / Codex Claromontanus (06)",
+       "variantNote": "Opening verb ἀγωνιζόμεθα (01*, 02, 04, NA28) competes with ὀνειδιζόμεθα ('suffer reproach', 01^2, 06, Majority); the soteriological clause σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν is completely stable.",
+       "stability": "High stability in soteriological clause; verb variant in opening clause"
+      }
+     ],
+     "blocks": "grc/15-1timothy.tlr|1TI 4:10",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.ALEXANDRINUS",
+     "kind": "Historical",
+     "title": "Codex Alexandrinus, the longer ending of Mark",
+     "sourceDigest": "9e227244beaca7d2fd8bd2fa5b6087e8111d7ce37bf958254b6c84f2fdc87060",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.SC010.R1",
+     "sourceId": "SRC.NT.1TIM.2.3-6",
+     "label": "1 Timothy 2:4-6 asserts as an already-completed indicative fact that every human is presently saved without coming to truth",
+     "originalBasis": "θέλει expresses divine desire governing prospective infinitives (σωθῆναι, ἐλθεῖν) within an exhortation to ongoing intercession and witness, not a completed past indicative asserting present universal reception.",
+     "formalParameterTag": "philology.ruled_out.sc010.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.1TIM2.UNIVERSAL_SALVIFIC_WILL",
+     "sourceId": "SRC.NT.1TIM.2.3-6",
+     "label": "Universal saving will paired with genuine human freedom to accept or refuse",
+     "originalBasis": "πάντας ἀνθρώπους θέλει σωθῆναι and ἀντίλυτρον ὑπὲρ πάντων express God's antecedent goodwill toward every person without overriding free refusal",
+     "formalParameterTag": "finality.grace.antecedent_universal_will_with_freedom",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.1TIM2.ALL_CLASSES_RESTRICTION",
+     "sourceId": "SRC.NT.1TIM.2.3-6",
+     "label": "All-classes-of-people reading compatible with particular election",
+     "originalBasis": "In immediate context of 1 Tim 2:1-2 (prayers for kings and all in authority), πάντας ἀνθρώπους denotes all ranks and nations without distinction",
+     "formalParameterTag": "finality.grace.all_classes_particular_election",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.1TIM2.EFFICACIOUS_UNIVERSALISM",
+     "sourceId": "SRC.NT.1TIM.2.3-6",
+     "label": "Efficacious universalism: an omnipotent Savior's desire for all to be saved cannot ultimately be defeated",
+     "originalBasis": "Combining πάντας ἀνθρώπους θέλει σωθῆναι and universal ransom ἀντίλυτρον ὑπὲρ πάντων with divine sovereignty",
+     "formalParameterTag": "finality.scope.1tim2_efficacious_universal_salvation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.1TIM4.TEMPORAL_AND_ETERNAL",
+     "sourceId": "SRC.NT.1TIM.4.10",
+     "label": "Two-tier reading: providential preserver or provisional Savior of all, actual eternal Savior especially of believers",
+     "originalBasis": "σωτὴρ πάντων ἀνθρώπων μάλιστα πιστῶν distinguishes universal benevolence or offer from realized eschatological salvation of believers",
+     "formalParameterTag": "finality.scope.1tim4_two_tier_salvation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.1TIM4.STAGED_UNIVERSAL",
+     "sourceId": "SRC.NT.1TIM.4.10",
+     "label": "Staged universal-salvation reading: believers saved first and especially, all humanity saved ultimately",
+     "originalBasis": "Reading σωτήρ univocally across πάντων ἀνθρώπων and μάλιστα πιστῶν as differing in timing and priority rather than final inclusion",
+     "formalParameterTag": "finality.scope.1tim4_staged_universalism",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.1TIM4.EXPLICATIVE_MALISTA",
+     "sourceId": "SRC.NT.1TIM.4.10",
+     "label": "Epexegetical malista reading: Savior of all people, that is to say, of believers",
+     "originalBasis": "Taking μάλιστα in its documented koine specifying sense ('namely/in particular') to define the effective recipients of salvation",
+     "formalParameterTag": "finality.scope.1tim4_explicative_believers",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T08_ARMINIAN_WESLEYAN",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.NT.1TIM.2.3-6"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of 1 Timothy 2:4-6 asserts as an already-completed indicative fact that every human is presently saved without coming to truth",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Unrestricted universal salvific desire (θέλει) and ransom provision (ἀντίλυτρον ὑπὲρ πάντων) for every person",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. All-classes-of-people reading restricting πάντας ἀνθρώπους to social ranks compatible with particular election",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. Efficacious universalism inferring that God's desire for all and ransom for all must ultimately save everyone",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Two-tier reading: providential preserver or provisional Savior of all, realized eternal Savior especially of believers",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. Staged universal-salvation reading taking σωτήρ univocally with believers saved first and especially",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "Review7",
+   "description": "Test subject to the recorded constraint. Epexegetical reading taking μάλιστα as ‘namely’ to narrow ‘all people’ exclusively to believers",
+   "selected": [
+    "Q7",
+    "R7"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "4c2a370d5015380f30562ab089746c0cd7730b325bb1bd57f2eae9ff206d409f"
+  }
+ ]
+}

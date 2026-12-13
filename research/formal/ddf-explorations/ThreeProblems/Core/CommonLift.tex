@@ -1,0 +1,108 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\title{Lifting a forcing configuration to many common satellites}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+Let \(H\) be a nonempty family on a fixed \(v\)-point ground set \(V\).
+Suppose \(w\) is a nonnegative integer vector, with \(W=\sum_i w_i>0\),
+which satisfies Poonen's inequalities on \(H\). Write
+\[
+       Q(D)=\sum_{S\in D}\left(2\sum_{i\in S}w_i-W\right).
+\]
+Call a stable union-closed old test \(D\) tight if \(Q(D)=0\).
+For an arbitrary old union-closed family \(A\) and a tight \(D\), call
+the pair compatible when \(S\cup E\in D\) for every \(S\in A,E\in H\)
+and \(S\cup T\in D\) for every \(S\in A,T\in D\).
+
+\begin{theorem}
+Suppose \(0\le a<b\). For every compatible pair suppose
+\[
+       |D|-|A|+bQ(A)\ge0.
+\]
+When \(A\) is also old-stable, suppose
+\[
+       |D|-|A|+aQ(A)\ge0.
+\]
+Then \(\{E\cup\{y\}:E\in H,\ y\in[t]\}\), with the satellites disjoint
+from \(V\), is FC whenever
+\[
+           t(b-a)\ \ge\ 2^v(1+bW).
+\]
+It admits old weights \(tbw\) and weight one on every satellite.
+\end{theorem}
+
+\begin{proof}
+For a stable test on \(V\sqcup[t]\), denote its exact satellite slice
+at \(U\subseteq[t]\) by \(A_U\). Each slice is union-closed. If \(U\)
+is nonempty, adjoining \(E\cup\{y\}\) for \(y\in U\) proves old stability
+of \(A_U\). For any cube edge from \(U\) to \(U'=U\cup\{y\}\), union
+closure and generator stability imply the two compatibility properties.
+The sum of all satellite frequency rows is
+\[
+                 \sum_{U\to U'} (|A_{U'}|-|A_U|).
+\]
+Add \(bQ(A_\varnothing)\) to every edge leaving the empty slice, and
+\(aQ(A_U)\) to every other edge. Every edge with tight upper slice now
+has nonnegative total by the two hypotheses.
+
+Consider a positive-score upper slice \(A_{U'}\). An old set
+\(S\notin A_{U'}\) can belong to at most one of its immediate predecessor
+slices. Indeed, the union of the corresponding full sets from two
+different predecessors is \(S\cup U'\). Thus the total cardinality
+loss into this upper slice, summed over its incoming edges, is at most
+\(2^v\). Terms \(aQ(A_U)\) at nonempty lower slices are nonnegative.
+There is at most one edge from the empty slice into \(U'\), which can
+cost at most \(bW2^v\). The deficit charged to \(U'\) is therefore
+at most \(2^v(1+bW)\).
+
+The weighted old score still available at every nonempty slice \(A_U\)
+after the edge charges is at least \(t(b-a)Q(A_U)\). Every positive
+slice has integer score at least one and pays its full charge. At the
+empty slice we have used exactly \(tbQ(A_\varnothing)\). This proves
+nonnegative total weighted score on every stable test.
+\end{proof}
+
+A convenient sufficient condition is that every nonempty tight
+\(D\) contain the empty set. Then \(A\subseteq D\) by compatibility.
+For empty \(D\), the nonemptiness of \(H\) forces \(A\) empty as well.
+Since one old set has score at most \(W\),
+\(-Q(A)=Q(D\setminus A)\le W(|D|-|A|)\). The theorem applies with
+\(a=0\), \(b=1/W\) and \(t\ge2^{v+1}W\).
+When \(H\) spans \(V\), every nonempty stable test contains \(V\), so
+this sufficient condition can be checked by the single inequality
+\[
+            Q(D)\ge {\bf1}_{V\in D}-{\bf1}_{\varnothing\in D}.
+\]
+Both displayed pair conditions involve only \(2^v\) old subsets.
+The first is also necessary at any fixed ratio \(b\) of the displayed
+weights. Indeed a compatible \(A,D\) gives a valid full test with
+\(A_\varnothing=A\) and all nonempty slices equal to \(D\).
+Its total weighted score is exactly \(t(bQ(A)+|D|-|A|)\).
+
+\texttt{CommonLift.py} enumerates the two finite pair inequalities for
+small old ground sets. For one two-point generator with old weights
+\((1,1)\) it checks all 14 union-closed families and finds a permissible
+interval \(0\le b\le1/2\), with \(a=0\). For the three edges of a
+triangle with unit weights it checks all 122 union-closed families
+and obtains \(0\le b\le1\), again with \(a=0\).
+The choice \(a<b\) is part of the theorem. Merely verifying
+nondecreasing cardinality when both old scores vanish does not
+supply the needed inequalities for lower families of other scores.
+\section*{The nine-point instance}
+The general implication from the top-minus-empty inequality to the
+common-satellite conclusion is kernel-checked in
+\texttt{FCStructure/CommonLift.lean}. For the masks
+\([7,25,98,388]\) the weights on the nine old points are
+\((2,2,2,1,1,1,1,1,1)\), of total 12. The required stronger
+inequality has a strict kernel proof in
+\texttt{FCPositive/ClawTerminal.lean}. The general bound yields
+12,288 common satellites for that instance. The direct twelve-point
+certificate \texttt{FCRectangles/Claw3.json} proves that three
+already suffice. It can be replayed without external packages by
+running \texttt{python -I -B FCRectangles/VerifyCommon.py}.
+\end{document}

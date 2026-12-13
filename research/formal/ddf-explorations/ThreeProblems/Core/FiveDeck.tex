@@ -1,0 +1,170 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Deck}{\mathcal D}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\emergencystretch=3em
+\title{How far does a single five-card deck reconstruct an order?}
+\author{DDF research notes}
+\date{12 December 2026}
+\begin{document}
+\maketitle
+
+For a strict partial order $R$ on $n$ points, $\Deck_k(R)$ is the multiset
+of directed isomorphism classes of its restrictions to $k$-subsets.
+A bounded order has a least and a greatest point. The cards carry no
+labels, even for these two points. Throughout, $n\ge k$.
+
+\begin{theorem}
+The five-deck reconstructs every $n$-point order up to directed
+isomorphism precisely for $5\le n\le9$. For bounded orders the range
+is $5\le n\le11$. At every larger size in either problem there is a pair
+of orders with the same five-deck, inequivalent even under reversal.
+In the bounded problem the pair can also have connected interiors and
+agree on the five global invariants.
+\end{theorem}
+
+\textbf{Why a fourth power matters.}
+Let $u_x$ and $v_x$ be the numbers of strict successors and predecessors
+of $x$. For nonnegative integers $a,b,c$ the directed $k$-deck determines
+\[
+   \sum_x (a+b u_x+c v_x)^d \qquad (0\le d<k).
+\]
+Indeed, assign the weight $a[x=y]+b[x<y]+c[y<x]$ to $(x,y)$.
+Sum the product over $d$ independent samples $y$ with a common root $x$.
+Expanding gives the displayed power sum. Each tuple uses at most $d+1$
+distinct points. The total contribution of tuples with support size $j$
+can be counted on all $k$-cards and divided by $\binom{n-j}{k-j}$.
+This proof permits repetitions, including equality to the root.
+A fifth power in the first column of an earlier certificate used
+the degree profile as extra input. A fourth power fits on five points.
+
+\textbf{Reduction to two finite calculations.}
+Capping adjoins a new least and greatest point. The deck of the capped
+order at size five is determined by the original decks of sizes five,
+four and three, according to which bounds occur in a card. Double
+counting recovers the smaller decks from the largest. Conversely an
+isomorphism of capped orders restricts to an isomorphism of their
+interiors. Thus bounded reconstruction at 10 and 11 gives ordinary
+reconstruction at 8 and 9. Iterating the same argument for ordinary
+orders descends in steps of two to sizes 5 through 7. This argument
+preserves direction throughout.
+
+\newpage
+\section*{A certificate for the last two sizes}
+
+For $n=10,11$ use the following four integer scores of the bounded
+order. In the last score the degrees are computed within the card $S$.
+\begin{align*}
+ D &= \sum_x (1+u_x+16v_x)^4,\\
+ E &= \sum_{x<y}(u_x+19v_x+233u_y+1009v_y)^3,\\
+ P &= \sum_{x,y} \left(\sum_z H([x<z],[z<x],[y<z],[z<y])\right)^3,\\
+ W &= \sum_{|S|=5}\left(\sum_{x\in S}(1+u_x^S+7v_x^S)^3\right)^3,\\
+ H(a,b,c,d)&=a+2b+c+2d+3ac+5bd+7(ad+bc).
+\end{align*}
+The $P$ sum uses ordered pairs including $x=y$. The first score follows
+from the rooted count above. The next two use two roots and three
+samples after expansion, so the same counting proof applies. The last
+is a sum of a function of a single directed card.
+
+\textbf{Coverage.}
+Use a linear extension to code the interior by bits indexed by pairs
+$i<j$, at position $\binom{j}{2}+i$ starting from zero.
+A point with largest strict past is maximal. Removing it yields a
+smaller order in which the removed past is a down-set at least as
+large as every remaining past. The coverage certificate in
+\code{DeckFour/FiveClassified.lean} checks that every such extension
+has a representative, including a relabeling certificate when needed.
+No lower bound on the number of isomorphism classes is required.
+
+\textbf{Separation.}
+Use each score modulo $B=2^{64}$ as a digit in base $B$.
+A prefix $p$ of length $h$ confines the complete key to
+$[p B^{4-h},(p+1)B^{4-h})$. For each row Lean checks the inverse
+rank lookup, recomputes the indicated prefix and verifies that
+consecutive intervals do not overlap. Hence no two different codes
+share all four scores. Equality of the mathematical scores implies
+equality of their residues, so no assumption on machine overflow is
+needed. The table shows how many rows end at each digit.
+
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$n$ & Rows & $D$ & $DE$ & $DEP$ & $DEPW$\\
+\midrule
+10 & 16,999 & 11,641 & 5,028 & 330 & 0\\
+11 & 183,231 & 89,005 & 85,820 & 8,386 & 20\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Only ten pairs at size 11 survive the first three scores. The last
+digit separates all ten. The external generator proposes the ranks.
+The Lean proof uses the row predicates in \code{Core/FivePrefix.lean}
+and the checked spans in \code{Core/FiveChecked8.lean} and
+\code{Core/FiveChecked9.lean}.
+
+\newpage
+\section*{Sharpness and all larger sizes}
+
+Use two rows of slots $(i,r)$ with $0\le i\le5$ and $r\in\{0,1\}$.
+Reserve $(5,0)$ for the top. For order $A$ reserve $(0,1)$ for the
+bottom, and for $B$ reserve $(0,0)$. On the ten interior slots put
+each even level below each odd level, except for consecutive levels
+in the same row. The missing edges inside the bipartite graph form two
+paths with orders $5,5$ for $A$ and $4,6$ for $B$. Each part has five
+vertices of degree at least three, so any two vertices in the same
+part have a common neighbor. Both interiors are connected.
+
+\textbf{Five cards.}
+Every five-card leaves some level empty. Below the first empty level
+interchange the two rows. The bottom slot changes sides if that level
+is positive, and neither bottom is sampled if level zero is empty.
+The top is unchanged. No consecutive-level constraint straddles the
+gap. The same empty level is available for the inverse map.
+This directed card bijection also works on the interiors alone.
+
+\textbf{Six cards.}
+Let $F_R(X)$ sum $X^e$ over six-cards, with $e$ the number of
+comparable pairs. The gap argument cancels all cards missing a level.
+In the remaining cards choose exactly one slot at every level.
+Whenever a bound occurs, the row choices on the other side of that
+bound give the same distribution in both orders. More explicitly,
+if the bottom occurs, change just the chosen bottom slot. If only
+the top occurs, interchange rows at levels zero through four.
+With no bounds, the end rows are different in $A$ and equal in $B$.
+A sequence with $s$ row changes has $9-(5-s)=4+s$ comparisons.
+Choosing its $s$ change positions therefore gives
+\[
+ F_B(X)-F_A(X)=X^4(1-X)^5.
+\]
+The sum of the even coefficients is 16, invariant under reversal.
+The even counts are 84 and 100 on the interiors, 424 and 440 after
+capping.
+
+\textbf{Further invariants and sizes.}
+The interior has height two, and an antichain meeting both parts
+would give a complete bipartite subgraph in the missing paths.
+Such a subgraph has at most three vertices. Thus all chain and
+antichain counts follow from the smaller decks and the part sizes.
+The paths give identical degree multisets on each part. Capping
+adds two bounds, and intervals touching one bound have sizes read
+from degrees. The remaining intervals are empty inside or span the
+entire interior. Three-point counts follow from the deck.
+These are the five invariant families.
+
+For every larger interior adjoin a common chain below it.
+The decks through size five still agree by splitting a card between
+the two parts. The chain, antichain and degree counts update equally, and
+new intervals ending in the old order use only its predecessor counts.
+Direct isomorphism cancels the added least points. Reversal fails
+because the enlarged interiors have one minimum and five maxima.
+Capping again gives the connected bounded examples. The Lean endpoint
+\code{Core/FiveSpectrum.lean} uses the more general one-point extension
+in \code{Core/CollisionExtension.lean}.
+\end{document}

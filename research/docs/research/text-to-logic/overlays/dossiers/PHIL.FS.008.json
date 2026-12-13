@@ -1,0 +1,1017 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.FS.008",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.008",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "7886232f1bd119e285b696e715db326486c512bef688954379a64fbb4b864823"
+    },
+    "text": "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον",
+    "status": "extant",
+    "editionRef": "PHIL.FS.008 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.008",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "13d699c54db9cb072f2b48309f5279f19486c1daf56e244ae84428056326f331"
+    },
+    "text": "Mal 3:3 LXX retains the sons of Levi, and Heb 12:29 echoes Deut 4:24 LXX. At Mark 9:49 B reads ἁλισθήσεται, ‘will be salted’, of everyone with fire. D gives the sacrifice salted with salt, echoing Lev 2:13, and A gives both sayings. W has ἀλισγηθήσεται, a future passive of ἀλισγέω, ‘defile’. A purification argument based on salt depends on which text is read. At 1 Cor 3:13 P46 and א omit αὐτό after πῦρ, while A and B include it. At Heb 12:28 P46 corrects ἔχομεν to ἔχωμεν and writes aorist λατρεύσωμεν. א writes ἔχομεν and λατρεύομεν, both with omicron.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.008 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "MAL 3:2",
+     "startToken": "390030020011",
+     "endToken": "390030020011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.MAL.3.2-3, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "MAL 3:19",
+     "startToken": "390030190011",
+     "endToken": "390030190011",
+     "sourceHash": "142e1d483ccd567b40b6a23bb50059e228847f64266c575303cb728c0fb582e0"
+    },
+    "text": "כִּי",
+    "status": "extant",
+    "editionRef": "SRC.OT.MAL.4.1-3, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "1CO 3:11",
+     "startToken": "46003011002",
+     "endToken": "46003011002",
+     "sourceHash": "c51475aa7fc253ea0eb059083fbad7321e9460839455f5059957920fe79ceafa"
+    },
+    "text": "γάρ",
+    "status": "extant",
+    "editionRef": "SRC.NT.1COR.3.11-15, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MRK 9:43",
+     "startToken": "41009043001",
+     "endToken": "41009043001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.MARK.9.43-49, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S4B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "HEB 12:22",
+     "startToken": "58012022001",
+     "endToken": "58012022001",
+     "sourceHash": "dde7d437df57c64967a34a026cc8cc949061cc2caca49b7d8c1c4463e80b62ab"
+    },
+    "text": "ἀλλά",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.HEB.12.22-29, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S5B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "HEB 10:26",
+     "startToken": "58010026002",
+     "endToken": "58010026002",
+     "sourceHash": "c51475aa7fc253ea0eb059083fbad7321e9460839455f5059957920fe79ceafa"
+    },
+    "text": "γάρ",
+    "status": "extant",
+    "editionRef": "SRC.NT.HEB.10.26-31, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.008",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "ba7180ad771c6af9929e99507bf139af5c4bd392e227181e2d60afade6fcb4af"
+    },
+    "text": "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Admissible\nRefining restores the Levites to service\nThe people purified become the people presenting offerings in righteousness. Their continuity through the judgment is explicit.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.008 verdict 1, R.OT.MAL.3.2-3.LEVITES_REFINED, SRC.OT.MAL.3.2-3"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.008",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "2efd16a366d1b9232ce264783097e632d2c73526f3c068981ace52b1b402d8d0"
+    },
+    "text": "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Admissible\nThe builder loses the work and survives the test\nPaul distinguishes what was built, the reward at issue, and the emphatic αὐτός who is saved. The foundation laid in v. 11 limits the immediate application.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.008 verdict 2, R.ER.1COR3.MINISTERIAL_REWARD_LOSS, SRC.NT.1COR.3.11-15"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.008",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "385ea698e10bcf9b5384fab907cb97d32a2eb507a3d5d1fd19600a8555d15b1c"
+    },
+    "text": "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Admissible\nSalting with fire can describe a purifying ordeal\nIn B the dative πυρί gives the means of salting. The call to peace and the sacrificial parallel support a formative reading of the salting text. W's verb of defilement supplies different evidence.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.008 verdict 3, R.GA.MARK9.PURIFYING_SALT_FIRE, SRC.NT.MARK.9.43-49"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.008",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "6c5e678d4ebc9d3533f677dd7104c50dbc971f2f8e9005922c93dd32ea5a06d6"
+    },
+    "text": "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Admissible\nThe burning day consumes the wicked like stubble\nThe wicked become ashes underfoot. The passage supplies no valuable metal surviving its furnace.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.008 verdict 4, R.OT.MAL.4.1-3.COMPLETE_CONSUMPTION, SRC.OT.MAL.4.1-3"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.008",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "99ffc56cf54261b72d1e93a4487ed61b358f4b2576fe595330f79520dec96ec7"
+    },
+    "text": "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Constrained\nPaul's builder supplies a pattern for eventual purification of persons\nA saved builder is a real precedent for survival through judgment. Generalizing to every person requires extending the class of builders and the object of testing.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.008 verdict 5, R.ER.1COR3.PURGATIVE_FIRE_PARADIGM, SRC.NT.1COR.3.11-15"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.008",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "6114d5dd8aad1c91740e4a8459ed17cbe82cc1b5c6bbfe8ba6bf7f5b460b208f"
+    },
+    "text": "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Ruled Out\nEvery person whose work burns in 1 Cor 3:15 is consumed with it\nσωθήσεται is future passive singular. Its emphatically named subject survives the very case in which the work burns up.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.008 verdict 6, R.PHIL.FS008.R1, SRC.NT.1COR.3.11-15"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον",
+      "senseId": "R.OT.MAL.3.2-3.LEVITES_REFINED"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The people purified become the people presenting offerings in righteousness. Their continuity through the judgment is explicit.",
+    "citation": "PHIL.FS.008 verdict 1, R.OT.MAL.3.2-3.LEVITES_REFINED, SRC.OT.MAL.3.2-3",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον",
+      "senseId": "R.ER.1COR3.MINISTERIAL_REWARD_LOSS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Paul distinguishes what was built, the reward at issue, and the emphatic αὐτός who is saved. The foundation laid in v. 11 limits the immediate application.",
+    "citation": "PHIL.FS.008 verdict 2, R.ER.1COR3.MINISTERIAL_REWARD_LOSS, SRC.NT.1COR.3.11-15",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον",
+      "senseId": "R.GA.MARK9.PURIFYING_SALT_FIRE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "In B the dative πυρί gives the means of salting. The call to peace and the sacrificial parallel support a formative reading of the salting text. W's verb of defilement supplies different evidence.",
+    "citation": "PHIL.FS.008 verdict 3, R.GA.MARK9.PURIFYING_SALT_FIRE, SRC.NT.MARK.9.43-49",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον",
+      "senseId": "R.OT.MAL.4.1-3.COMPLETE_CONSUMPTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The wicked become ashes underfoot. The passage supplies no valuable metal surviving its furnace.",
+    "citation": "PHIL.FS.008 verdict 4, R.OT.MAL.4.1-3.COMPLETE_CONSUMPTION, SRC.OT.MAL.4.1-3",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. A saved builder is a real precedent for survival through judgment. Generalizing to every person requires extending the class of builders and the object of testing.",
+    "citation": "PHIL.FS.008 verdict 5, R.ER.1COR3.PURGATIVE_FIRE_PARADIGM, SRC.NT.1COR.3.11-15",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον",
+      "senseId": "R.ER.1COR3.PURGATIVE_FIRE_PARADIGM"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "A saved builder is a real precedent for survival through judgment. Generalizing to every person requires extending the class of builders and the object of testing.",
+    "citation": "PHIL.FS.008 verdict 5, R.ER.1COR3.PURGATIVE_FIRE_PARADIGM, SRC.NT.1COR.3.11-15",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V6",
+    "action": {
+     "selectWitness": {
+      "site": "decision6",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. σωθήσεται is future passive singular. Its emphatically named subject survives the very case in which the work burns up.",
+    "citation": "PHIL.FS.008 verdict 6, R.PHIL.FS008.R1, SRC.NT.1COR.3.11-15",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Mal 3:3 LXX retains the sons of Levi, and Heb 12:29 echoes Deut 4:24 LXX. At Mark 9:49 B reads ἁλισθήσεται, ‘will be salted’, of everyone with fire. D gives the sacrifice salted with salt, echoing Lev 2:13, and A gives both sayings. W has ἀλισγηθήσεται, a future passive of ἀλισγέω, ‘defile’. A purification argument based on salt depends on which text is read. At 1 Cor 3:13 P46 and א omit αὐτό after πῦρ, while A and B include it. At Heb 12:28 P46 corrects ἔχομεν to ἔχωμεν and writes aorist λατρεύσωμεν. א writes ἔχομεν and λατρεύομεν, both with omicron."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "כִּי"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "γάρ"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     },
+     {
+      "site": "S4B0",
+      "status": "extant",
+      "contains": [
+       "ἀλλά"
+      ]
+     },
+     {
+      "site": "S5B0",
+      "status": "extant",
+      "contains": [
+       "γάρ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Refining restores the Levites to service",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Admissible\nRefining restores the Levites to service\nThe people purified become the people presenting offerings in righteousness. Their continuity through the judgment is explicit."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Refining restores the Levites to service",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Admissible\nRefining restores the Levites to service\nThe people purified become the people presenting offerings in righteousness. Their continuity through the judgment is explicit."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. The builder loses the work and survives the test",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Admissible\nThe builder loses the work and survives the test\nPaul distinguishes what was built, the reward at issue, and the emphatic αὐτός who is saved. The foundation laid in v. 11 limits the immediate application."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. The builder loses the work and survives the test",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Admissible\nThe builder loses the work and survives the test\nPaul distinguishes what was built, the reward at issue, and the emphatic αὐτός who is saved. The foundation laid in v. 11 limits the immediate application."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Salting with fire can describe a purifying ordeal",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Admissible\nSalting with fire can describe a purifying ordeal\nIn B the dative πυρί gives the means of salting. The call to peace and the sacrificial parallel support a formative reading of the salting text. W's verb of defilement supplies different evidence."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Salting with fire can describe a purifying ordeal",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Admissible\nSalting with fire can describe a purifying ordeal\nIn B the dative πυρί gives the means of salting. The call to peace and the sacrificial parallel support a formative reading of the salting text. W's verb of defilement supplies different evidence."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. The burning day consumes the wicked like stubble",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Admissible\nThe burning day consumes the wicked like stubble\nThe wicked become ashes underfoot. The passage supplies no valuable metal surviving its furnace."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. The burning day consumes the wicked like stubble",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Admissible\nThe burning day consumes the wicked like stubble\nThe wicked become ashes underfoot. The passage supplies no valuable metal surviving its furnace."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. Paul's builder supplies a pattern for eventual purification of persons",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Constrained\nPaul's builder supplies a pattern for eventual purification of persons\nA saved builder is a real precedent for survival through judgment. Generalizing to every person requires extending the class of builders and the object of testing."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. Paul's builder supplies a pattern for eventual purification of persons",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Constrained\nPaul's builder supplies a pattern for eventual purification of persons\nA saved builder is a real precedent for survival through judgment. Generalizing to every person requires extending the class of builders and the object of testing."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Ruled Out. Every person whose work burns in 1 Cor 3:15 is consumed with it",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Ruled Out\nEvery person whose work burns in 1 Cor 3:15 is consumed with it\nσωθήσεται is future passive singular. Its emphatically named subject survives the very case in which the work burns up."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Apply exclusion of Every person whose work burns in 1 Cor 3:15 is consumed with it",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον\nLinguistically Ruled Out\nEvery person whose work burns in 1 Cor 3:15 is consumed with it\nσωθήσεται is future passive singular. Its emphatically named subject survives the very case in which the work burns up."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.FS.008",
+    "hingeOrDomain": "Hinge 4, testing, purification, and consumption",
+    "title": "What survives the fire?",
+    "sourceIds": [
+     "SRC.OT.MAL.3.2-3",
+     "SRC.OT.MAL.4.1-3",
+     "SRC.NT.1COR.3.11-15",
+     "SRC.NT.MARK.9.43-49",
+     "SRC.NT.CR.HEB.12.22-29",
+     "SRC.NT.HEB.10.26-31"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "מְצָרֵף וּמְטַהֵר / σωθήσεται … ὡς διὰ πυρός / πυρὶ ἁλισθήσεται / πῦρ καταναλίσκον",
+    "transliteration": "məṣārēp̄ ûməṭahēr / sōthēsetai … hōs dia pyros / pyri halisthēsetai / pyr katanaliskon",
+    "morphologicalAndSyntacticAnalysis": "In Mal 3:2-3 the two Piel masculine singular participles depict a refiner purifying silver. The sons of Levi become the explicit human object and resume making offerings. Mal 4:1-3 (MT 3:19-21) changes the material to stubble and the residue to ashes. In 1 Cor 3:13-15 fire tests the quality of each builder's work. The subject shifts from the work that burns to αὐτός, the builder who suffers loss yet will be saved. The ὡς in as through fire marks a comparison. In Heb 12:29 the participle καταναλίσκον characterizes God's fire and grounds the appeal to reverent worship in v. 28. Heb 10:27 specifies adversaries as the object of ἐσθίειν, to devour.",
+    "secondTempleAndManuscriptEvidence": "Mal 3:3 LXX retains the sons of Levi, and Heb 12:29 echoes Deut 4:24 LXX. At Mark 9:49 B reads ἁλισθήσεται, ‘will be salted’, of everyone with fire. D gives the sacrifice salted with salt, echoing Lev 2:13, and A gives both sayings. W has ἀλισγηθήσεται, a future passive of ἀλισγέω, ‘defile’. A purification argument based on salt depends on which text is read. At 1 Cor 3:13 P46 and א omit αὐτό after πῦρ, while A and B include it. At Heb 12:28 P46 corrects ἔχομεν to ἔχωμεν and writes aorist λατρεύσωμεν. א writes ἔχομεν and λατρεύομεν, both with omicron.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.OT.MAL.3.2-3.LEVITES_REFINED",
+      "readingLabel": "Refining restores the Levites to service",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The people purified become the people presenting offerings in righteousness. Their continuity through the judgment is explicit."
+     },
+     {
+      "readingId": "R.ER.1COR3.MINISTERIAL_REWARD_LOSS",
+      "readingLabel": "The builder loses the work and survives the test",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Paul distinguishes what was built, the reward at issue, and the emphatic αὐτός who is saved. The foundation laid in v. 11 limits the immediate application."
+     },
+     {
+      "readingId": "R.GA.MARK9.PURIFYING_SALT_FIRE",
+      "readingLabel": "Salting with fire can describe a purifying ordeal",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "In B the dative πυρί gives the means of salting. The call to peace and the sacrificial parallel support a formative reading of the salting text. W's verb of defilement supplies different evidence."
+     },
+     {
+      "readingId": "R.OT.MAL.4.1-3.COMPLETE_CONSUMPTION",
+      "readingLabel": "The burning day consumes the wicked like stubble",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The wicked become ashes underfoot. The passage supplies no valuable metal surviving its furnace."
+     },
+     {
+      "readingId": "R.ER.1COR3.PURGATIVE_FIRE_PARADIGM",
+      "readingLabel": "Paul's builder supplies a pattern for eventual purification of persons",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "A saved builder is a real precedent for survival through judgment. Generalizing to every person requires extending the class of builders and the object of testing."
+     },
+     {
+      "readingId": "R.PHIL.FS008.R1",
+      "readingLabel": "Every person whose work burns in 1 Cor 3:15 is consumed with it",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "σωθήσεται is future passive singular. Its emphatically named subject survives the very case in which the work burns up."
+     }
+    ],
+    "frictionResolutionSummary": "Levi's restored worship, the builder's escape, and the ashes of stubble have different outcomes. A theology of universal purification must establish that the obstruction to assent actually clears. The witness models repeated grace with an obstruction that persists.",
+    "formalWitnessTheorem": "DDF.Rivals.UniversalReconciliationSteelman.repeated_grace_without_purification",
+    "witnessModuleName": "DDF.Rivals.UniversalReconciliationSteelman",
+    "witnessTypeSignature": "Exists fun w ↦ And (DDF.Rivals.UniversalReconciliationSteelman.TeleologicalAttraction w) (And (DDF.Rivals.UniversalReconciliationSteelman.UnendingTruthfulGrace w) (And (∀ (t : Nat), w.illumination t) (And (DDF.Rivals.UniversalReconciliationSteelman.NoClearEyedFinalChoiceOfEvil w) (And (DDF.Rivals.UniversalReconciliationSteelman.FidelityOfLucidAssent w) (And (Not (DDF.Rivals.UniversalReconciliationSteelman.RestorativeJudgment w)) (And (∀ (t : Nat), Eq (w.obstruction t) ((instOfNatNat 1).ofNat 1)) (Not (DDF.Rivals.UniversalReconciliationSteelman.FreelyReconciled w DDF.Rivals.UniversalReconciliationSteelman.byConsent))))))))",
+    "witnessAxiomProfile": "propext/Quot"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.MAL.3.2-3",
+     "kind": "Scripture",
+     "title": "Malachi 3:2-3 (A refiner at work on the Levites)",
+     "sourceDigest": "a889a2fd6e006e7948e7082b453d4096625832592a1809671cf4a00bb7c6d7a0",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Malachi 3:3. Silver provides the material for the comparison. In Malachi 3:3 the sons of Levi are purified so that they can present an offering in righteousness.",
+       "stability": "The people who undergo refining and the purpose of their restoration are both named."
+      }
+     ],
+     "blocks": "hbo/39-Mal.tlr|MAL 3:2-3",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.MAL.4.1-3",
+     "kind": "Scripture",
+     "title": "Malachi 4:1-3 (The day that leaves neither root nor branch)",
+     "sourceDigest": "93e04a96a1d90d2d1ae7d516a97336d0c6022e2d00e51cc4062ed2c98ed02fe2",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Malachi 3:19. English Malachi 4:1-3 corresponds to MT Malachi 3:19-21. The arrogant are pictured as stubble, with root and branch gone, and the wicked become ashes underfoot.",
+       "stability": "The images of consumption here and of refining Levi in Malachi 3:2-3 have different stated objects."
+      }
+     ],
+     "blocks": "hbo/39-Mal.tlr|MAL 3:19-21",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.1COR.3.11-15",
+     "kind": "Scripture",
+     "title": "1 Corinthians 3:11-15: Testing of Work by Fire and Salvation as Through Fire",
+     "sourceDigest": "91bacb096266ac03137f02d36faa707eee4098a0318e9d17beeeedd502835a05",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03)",
+       "variantNote": "In v. 13, P46 and א omit αὐτό after πῦρ. A and B include it, and NA28 brackets it. The fire tests the character of each person's work in both readings.",
+       "stability": "The witnesses differ on the pronoun following πῦρ."
+      }
+     ],
+     "blocks": "grc/07-1corinthians.tlr|1CO 3:11-15",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.MARK.9.43-49",
+     "kind": "Scripture",
+     "title": "Mark 9:43-49 (Gehenna, the undying worm and salting with fire)",
+     "sourceDigest": "3d82b4a31d4ec8b9494034c8f5a572629dd0f8f81417f1c9dbb40c2994297a6e",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "The refrain from Isaiah 66:24 stands at Mark 9:48. NA28 omits its repetitions numbered Mark 9:44 and Mark 9:46 and prints a short fire-salting saying at Mark 9:49.",
+       "stability": "The refrain's repetition and the wording about salt both vary."
+      },
+      {
+       "editionOrManuscript": "Vaticanus (B)",
+       "variantNote": "B has the refrain once. In 9:49 it reads ἁλισθήσεται ('will be salted').",
+       "stability": "Supports the short sequence."
+      },
+      {
+       "editionOrManuscript": "Alexandrinus (A)",
+       "variantNote": "The codex repeats the refrain and adds a clause in Mark 9:49 about every sacrifice being salted with salt.",
+       "stability": "Attests an expanded sequence."
+      },
+      {
+       "editionOrManuscript": "Bezae (D)",
+       "variantNote": "In Mark 9:49 the codex gives the sacrifice-and-salt clause on its own.",
+       "stability": "The sacrificial wording also circulated as a replacement."
+      },
+      {
+       "editionOrManuscript": "Washingtonianus (W)",
+       "variantNote": "In Mark 9:49 W reads ἀλισγηθήσεται, the future passive of ἀλισγέω ('defile' or 'pollute').",
+       "stability": "W gives the fire saying a different verb."
+      }
+     ],
+     "blocks": "grc/02-mark.tlr|MRK 9:43,9:45,9:47-49",
+     "variantOmitted": "MRK 9:44,MRK 9:46",
+     "gaps": "MRK 9:44,MRK 9:46"
+    },
+    {
+     "id": "SRC.NT.CR.HEB.12.22-29",
+     "kind": "Scripture",
+     "title": "Hebrews 12:22-29: Heavenly Zion, Unshakeable Kingdom, and God as Consuming Fire",
+     "sourceDigest": "5941dca2c21c0c6566d0f0b407665fc970d1647a37d114bf2df81493f7e79f17",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Alexandrinus (02) / Codex Ephraemi (04) / Codex Claromontanus (06)",
+       "variantNote": "In v. 28, NA28 prints ἔχωμεν ('let us have') and λατρεύωμεν ('let us worship'). P46 corrects ἔχομεν to ἔχωμεν and writes the aorist subjunctive λατρεύσωμεν. א has the omicron spellings ἔχομεν and λατρεύομεν. NA28 reads εὐλαβείας καὶ δέους where the Byzantine text has αἰδοῦς καὶ εὐλαβείας.",
+       "stability": "The witnesses differ in the spelling of both verbs, the stem of the worship verb, and the nouns in v. 28."
+      }
+     ],
+     "blocks": "grc/19-hebrews.tlr|HEB 12:22-29",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.HEB.10.26-31",
+     "kind": "Scripture",
+     "title": "Hebrews 10:26-31: Willful Apostasy, No Remaining Sacrifice, and Consuming Fire",
+     "sourceDigest": "98499d1cf3ce8d746c787af6a037c976e13247bddf271164d054d86854e36f11",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Alexandrinus (02) / Codex Claromontanus (06)",
+       "variantNote": "Vaticanus (03) ends at Heb 9:14; P46, 01, 02, and 06 strongly attest vv. 26-31 (in v. 30, 01^2, 02, 06 add λέγει κύριος after ἐγὼ ἀνταποδώσω, omitted by P46, 01*, 06^2, NA28).",
+       "stability": "High stability in P46 and extant uncials"
+      }
+     ],
+     "blocks": "grc/19-hebrews.tlr|HEB 10:26-31",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.OT.MAL.3.2-3.LEVITES_REFINED",
+     "sourceId": "SRC.OT.MAL.3.2-3",
+     "label": "Refining restores the Levites' capacity to offer rightly",
+     "originalBasis": "The refiner purifies the sons of Levi as one works gold and silver. The purpose becomes visible when those same Levites present offerings in righteousness in Malachi 3:3.",
+     "formalParameterTag": "judgment.fire.levitical_purification",
+     "isContested": false
+    },
+    {
+     "readingId": "R.ER.1COR3.MINISTERIAL_REWARD_LOSS",
+     "sourceId": "SRC.NT.1COR.3.11-15",
+     "label": "Believer-specific judgment of ministerial works: shoddy works burn while the builder is saved",
+     "originalBasis": "Builders already grounded on the foundation Jesus Christ (vv. 11-12) forfeit reward (ζημιωθήσεται) yet escape loss of salvation",
+     "formalParameterTag": "finality.judgment.1cor3_believer_works_testing",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.MARK9.PURIFYING_SALT_FIRE",
+     "sourceId": "SRC.NT.MARK.9.43-49",
+     "label": "Salting with fire gives the ordeal a purifying function",
+     "originalBasis": "In the salting form of Mark 9:49, the universal subject and the sacrificial salt imagery of Leviticus 2:13 allow fire to stand for testing or purification. Extending the saying to eventual restoration of the condemned is a further inference.",
+     "formalParameterTag": "finality.judgment.purifying_fire",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OT.MAL.4.1-3.COMPLETE_CONSUMPTION",
+     "sourceId": "SRC.OT.MAL.4.1-3",
+     "label": "The fire consumes the wicked completely",
+     "originalBasis": "Stubble burns, root and branch disappear in Malachi 4:1, and ashes remain in Malachi 4:3. Read as an account of final personal destiny, the successive images support the cessation of the wicked and their capacity to do harm.",
+     "formalParameterTag": "finality.fire.complete_cessation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.1COR3.PURGATIVE_FIRE_PARADIGM",
+     "sourceId": "SRC.NT.1COR.3.11-15",
+     "label": "Patristic restorative paradigm: divine fire consumes corrupted deeds while purifying and saving persons",
+     "originalBasis": "αὐτὸς δὲ σωθήσεται, οὕτως δὲ ὡς διὰ πυρός cited by Origen and Gregory of Nyssa as a pattern of purifying judgment",
+     "formalParameterTag": "finality.judgment.1cor3_purgative_refinement",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.FS008.R1",
+     "sourceId": "SRC.NT.1COR.3.11-15",
+     "label": "Every person whose work burns in 1 Cor 3:15 is consumed with it",
+     "originalBasis": "σωθήσεται is future passive singular. Its emphatically named subject survives the very case in which the work burns up.",
+     "formalParameterTag": "philology.ruled_out.fs008.r1",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Refining restores the Levites to service",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. The builder loses the work and survives the test",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Salting with fire can describe a purifying ordeal",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. The burning day consumes the wicked like stubble",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. Paul's builder supplies a pattern for eventual purification of persons",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  },
+  {
+   "id": "Review6",
+   "description": "Apply exclusion of Every person whose work burns in 1 Cor 3:15 is consumed with it",
+   "selected": [
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6fb29dd75b93c630d59c008d6874175e823edd6e71790e308d786bd1779ca399"
+  }
+ ]
+}

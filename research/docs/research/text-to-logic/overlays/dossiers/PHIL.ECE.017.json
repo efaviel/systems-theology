@@ -1,0 +1,714 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.017",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.017",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "22eebfbf4a953c0b6947ecc5ad82af13b73b8d854e30a2d378fabf2b55b4e9ed"
+    },
+    "text": "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.017 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.017",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "8d8390d53d3591a4d0bdfef3a41c30e5d349e6510f7e724ea1e8376f7421d203"
+    },
+    "text": "For Isa 5:8-23, Codex Leningradensis (MT) and 1QIsaᵃ agree throughout all six woes, including the syntactic number shift from plural צַדִּיקִים to singular suffix מִמֶּנּוּ in v. 23, where Old Greek LXX harmonizes the noun to singular τοῦ δικαίου. For Amos 1:3-2:8, MT 2:7's participle הַשֹּׁאֲפִים engages homonymous roots שׁאף ('pant after' vs. 'trample upon'); MurXII preserves portions of Amos 1-2 agreeing with MT, and LXX renders τὰ πατοῦντα ('trampling') while preserving the entire eight-oracle sequence. For Amos 3:1-8, MT and LXX (rendering אֶפְקֹד as ἐκδικήσω and רָעָה in 3:6b as κακία, 'calamity') preserve the exact עַל־כֵּן consequence from election to accounting. For Zech 7:8-14, MT and LXX preserve all four vulnerable classes (widow, orphan, proselyte, poor) in 7:10 while LXX paraphrases 'heart of שָׁמִיר' in 7:12 as καρδίαν ἀπειθῆ ('a disobedient heart').",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.017 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ISA 5:8",
+     "startToken": "230050080011",
+     "endToken": "230050080011",
+     "sourceHash": "f4be45bd38fc223013b63076850b3cf6e6719997fdf65ee62a23c5ab3bb56359"
+    },
+    "text": "הוֹי",
+    "status": "extant",
+    "editionRef": "SRC.SE4.ISA.5.8-23, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "AMO 1:3",
+     "startToken": "300010030011",
+     "endToken": "300010030011",
+     "sourceHash": "e6c2fe0e727532aa2971441d4bcf3217ea7982922c505c96b796b0fcd72d16aa"
+    },
+    "text": "כֹּה",
+    "status": "extant",
+    "editionRef": "SRC.SE5.AMOS.1.3-2.8, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "AMO 3:1",
+     "startToken": "300030010091",
+     "endToken": "300030010091",
+     "sourceHash": "68a24b1b5e061d060c989cd5516a161c67691b8eb50c0635f18615406f74f1e3"
+    },
+    "text": "בֵּן",
+    "status": "extant",
+    "editionRef": "SRC.SE5.AMOS.3.1-8, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "ZEC 7:8",
+     "startToken": "380070080011",
+     "endToken": "380070080011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE5.ZECH.7.8-14, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.017",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "98c9da4c30dcbab37d7b759db4d94759ee08da53e799882555e0aafe555bb4b9"
+    },
+    "text": "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ\nLinguistically Admissible\nJoining house to house, reversing good and evil, and taking bribes in court appear together in one series of woes\nDirectly mirrors the six coordinated הוֹי sayings uniting property monopoly (v. 8), moral inversion (v. 20), and bribed acquittal (v. 23) across MT, 1QIsaᵃ, and LXX.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.017 verdict 1, R.SE4.ISA5.ANTI_MONOPOLY_AND_MORAL_INVERSION, SRC.SE4.ISA.5.8-23"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.017",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "e5cb00327c5d926629de8ba1df39bf8be799e9029e8a54003de4e3238d8544bf"
+    },
+    "text": "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ\nLinguistically Admissible\nNeighboring nations are indicted for war atrocities under the same term applied to Israel\nDirectly grounded in the eightfold refrain repeating פֶּשַׁע across Damascus, Gaza, Tyre, Edom, Ammon, Moab, Judah, and Israel (2:6-7) in MT, MurXII, and LXX.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.017 verdict 2, R.SE5.AMOS1.UNIVERSAL_HUMANITARIAN_LAW, SRC.SE5.AMOS.1.3-2.8"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.017",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "2deba2bf69ac2d6af66911427924bc4f6edd4d54cba05404a3f66459e7fd5ee8"
+    },
+    "text": "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ\nLinguistically Admissible\nBeing uniquely known by YHWH is given as the reason Israel is called to account for its iniquities\nDirectly follows the explicit inferential syntax linking רַק אֶתְכֶם יָדַעְתִּי through עַל־כֵּן to אֶפְקֹד עֲלֵיכֶם אֵת כָּל־עֲוֺנֹתֵיכֶם in MT and LXX.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.017 verdict 3, R.SE5.AMOS3.ELECTION_HEIGHTENS_ACCOUNTABILITY, SRC.SE5.AMOS.3.1-8"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.017",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "aa21d40e10756077f71f28077ea1695496e38af8d12604db8c04db0c6d077ae1"
+    },
+    "text": "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ\nLinguistically Admissible\nThe answer to the fasting question summarizes earlier prophecy as true judgment, mercy, and not oppressing four vulnerable groups\nDirectly grounded in מִשְׁפַּט אֱמֶת שְׁפֹטוּ, חֶסֶד וְרַחֲמִים, and the fourfold prohibition naming widow, orphan, resident alien, and poor (7:9-10) in response to Bethel's fasting question (7:3).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.017 verdict 4, R.SE5.ZECH7.VULNERABLE_PROTECTION_OVER_FASTING, SRC.SE5.ZECH.7.8-14"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ",
+      "senseId": "R.SE4.ISA5.ANTI_MONOPOLY_AND_MORAL_INVERSION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly mirrors the six coordinated הוֹי sayings uniting property monopoly (v. 8), moral inversion (v. 20), and bribed acquittal (v. 23) across MT, 1QIsaᵃ, and LXX.",
+    "citation": "PHIL.ECE.017 verdict 1, R.SE4.ISA5.ANTI_MONOPOLY_AND_MORAL_INVERSION, SRC.SE4.ISA.5.8-23",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ",
+      "senseId": "R.SE5.AMOS1.UNIVERSAL_HUMANITARIAN_LAW"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in the eightfold refrain repeating פֶּשַׁע across Damascus, Gaza, Tyre, Edom, Ammon, Moab, Judah, and Israel (2:6-7) in MT, MurXII, and LXX.",
+    "citation": "PHIL.ECE.017 verdict 2, R.SE5.AMOS1.UNIVERSAL_HUMANITARIAN_LAW, SRC.SE5.AMOS.1.3-2.8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ",
+      "senseId": "R.SE5.AMOS3.ELECTION_HEIGHTENS_ACCOUNTABILITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly follows the explicit inferential syntax linking רַק אֶתְכֶם יָדַעְתִּי through עַל־כֵּן to אֶפְקֹד עֲלֵיכֶם אֵת כָּל־עֲוֺנֹתֵיכֶם in MT and LXX.",
+    "citation": "PHIL.ECE.017 verdict 3, R.SE5.AMOS3.ELECTION_HEIGHTENS_ACCOUNTABILITY, SRC.SE5.AMOS.3.1-8",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ",
+      "senseId": "R.SE5.ZECH7.VULNERABLE_PROTECTION_OVER_FASTING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in מִשְׁפַּט אֱמֶת שְׁפֹטוּ, חֶסֶד וְרַחֲמִים, and the fourfold prohibition naming widow, orphan, resident alien, and poor (7:9-10) in response to Bethel's fasting question (7:3).",
+    "citation": "PHIL.ECE.017 verdict 4, R.SE5.ZECH7.VULNERABLE_PROTECTION_OVER_FASTING, SRC.SE5.ZECH.7.8-14",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "For Isa 5:8-23, Codex Leningradensis (MT) and 1QIsaᵃ agree throughout all six woes, including the syntactic number shift from plural צַדִּיקִים to singular suffix מִמֶּנּוּ in v. 23, where Old Greek LXX harmonizes the noun to singular τοῦ δικαίου. For Amos 1:3-2:8, MT 2:7's participle הַשֹּׁאֲפִים engages homonymous roots שׁאף ('pant after' vs. 'trample upon'); MurXII preserves portions of Amos 1-2 agreeing with MT, and LXX renders τὰ πατοῦντα ('trampling') while preserving the entire eight-oracle sequence. For Amos 3:1-8, MT and LXX (rendering אֶפְקֹד as ἐκδικήσω and רָעָה in 3:6b as κακία, 'calamity') preserve the exact עַל־כֵּן consequence from election to accounting. For Zech 7:8-14, MT and LXX preserve all four vulnerable classes (widow, orphan, proselyte, poor) in 7:10 while LXX paraphrases 'heart of שָׁמִיר' in 7:12 as καρδίαν ἀπειθῆ ('a disobedient heart')."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "הוֹי"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "כֹּה"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "בֵּן"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Joining house to house, reversing good and evil, and taking bribes in court appear together in one series of woes",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ\nLinguistically Admissible\nJoining house to house, reversing good and evil, and taking bribes in court appear together in one series of woes\nDirectly mirrors the six coordinated הוֹי sayings uniting property monopoly (v. 8), moral inversion (v. 20), and bribed acquittal (v. 23) across MT, 1QIsaᵃ, and LXX."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Joining house to house, reversing good and evil, and taking bribes in court appear together in one series of woes",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ\nLinguistically Admissible\nJoining house to house, reversing good and evil, and taking bribes in court appear together in one series of woes\nDirectly mirrors the six coordinated הוֹי sayings uniting property monopoly (v. 8), moral inversion (v. 20), and bribed acquittal (v. 23) across MT, 1QIsaᵃ, and LXX."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Neighboring nations are indicted for war atrocities under the same term applied to Israel",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ\nLinguistically Admissible\nNeighboring nations are indicted for war atrocities under the same term applied to Israel\nDirectly grounded in the eightfold refrain repeating פֶּשַׁע across Damascus, Gaza, Tyre, Edom, Ammon, Moab, Judah, and Israel (2:6-7) in MT, MurXII, and LXX."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Neighboring nations are indicted for war atrocities under the same term applied to Israel",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ\nLinguistically Admissible\nNeighboring nations are indicted for war atrocities under the same term applied to Israel\nDirectly grounded in the eightfold refrain repeating פֶּשַׁע across Damascus, Gaza, Tyre, Edom, Ammon, Moab, Judah, and Israel (2:6-7) in MT, MurXII, and LXX."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Being uniquely known by YHWH is given as the reason Israel is called to account for its iniquities",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ\nLinguistically Admissible\nBeing uniquely known by YHWH is given as the reason Israel is called to account for its iniquities\nDirectly follows the explicit inferential syntax linking רַק אֶתְכֶם יָדַעְתִּי through עַל־כֵּן to אֶפְקֹד עֲלֵיכֶם אֵת כָּל־עֲוֺנֹתֵיכֶם in MT and LXX."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Being uniquely known by YHWH is given as the reason Israel is called to account for its iniquities",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ\nLinguistically Admissible\nBeing uniquely known by YHWH is given as the reason Israel is called to account for its iniquities\nDirectly follows the explicit inferential syntax linking רַק אֶתְכֶם יָדַעְתִּי through עַל־כֵּן to אֶפְקֹד עֲלֵיכֶם אֵת כָּל־עֲוֺנֹתֵיכֶם in MT and LXX."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. The answer to the fasting question summarizes earlier prophecy as true judgment, mercy, and not oppressing four vulnerable groups",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ\nLinguistically Admissible\nThe answer to the fasting question summarizes earlier prophecy as true judgment, mercy, and not oppressing four vulnerable groups\nDirectly grounded in מִשְׁפַּט אֱמֶת שְׁפֹטוּ, חֶסֶד וְרַחֲמִים, and the fourfold prohibition naming widow, orphan, resident alien, and poor (7:9-10) in response to Bethel's fasting question (7:3)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. The answer to the fasting question summarizes earlier prophecy as true judgment, mercy, and not oppressing four vulnerable groups",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ\nLinguistically Admissible\nThe answer to the fasting question summarizes earlier prophecy as true judgment, mercy, and not oppressing four vulnerable groups\nDirectly grounded in מִשְׁפַּט אֱמֶת שְׁפֹטוּ, חֶסֶד וְרַחֲמִים, and the fourfold prohibition naming widow, orphan, resident alien, and poor (7:9-10) in response to Bethel's fasting question (7:3)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.017",
+    "hingeOrDomain": "Prophetic social ethics, universal humanitarian law, election accountability, and non-derogable protection of the weak",
+    "title": "Land monopoly and moral inversion (Isaiah 5:8-23), universal transgression (Amos 1-3), and justice over fasting (Zechariah 7:8-14)",
+    "sourceIds": [
+     "SRC.SE4.ISA.5.8-23",
+     "SRC.SE5.AMOS.1.3-2.8",
+     "SRC.SE5.AMOS.3.1-8",
+     "SRC.SE5.ZECH.7.8-14"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "הוֹי מַגִּיעֵי בַיִת בְּבַיִת ... הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע / עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק ... רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם / מִשְׁפַּט אֱמֶת שְׁפֹטוּ ... וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ",
+    "transliteration": "hôy maggîʿê bayit bəbayit ... hôy hāʾōmərîm lāraʿ ṭôb wəlaṭṭôb rāʿ / ʿal-šəlōšâ pišʿê dammeśeq ... raq ʾetkem yādaʿtî ... ʿal-kēn ʾepqōd ʿălêkem / mišpaṭ ʾĕmet šəpōṭû ... wəʾalmānâ wəyātôm gēr wəʿānî ʾal-taʿăšōqû",
+    "morphologicalAndSyntacticAnalysis": "In Isa 5:8-23 six consecutive הוֹי ('woe') sayings bind Hiphil construct participles of property concentration (מַגִּיעֵי בַיִת בְּבַיִת, joining house to house and field to field עַד אֶפֶס מָקוֹם, 'until there is no room left', v. 8), moral-semantic inversion (הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע, v. 20), and bribed adjudication (מַצְדִּיקֵי רָשָׁע עֵקֶב שֹׁחַד, Hiphil construct participle 'acquitting the guilty for a bribe' while removing the right of the righteous, v. 23). In Amos 1:3-2:8 the graded numerical refrain עַל־שְׁלֹשָׁה פִּשְׁעֵי ... וְעַל־אַרְבָּעָה applies the exact same legal-moral noun פֶּשַׁע ('transgression/crime') equally to six foreign kingdoms' wartime atrocities (threshing Gilead, mass enslavement, treaty breach, ripping open pregnant women, desecrating royal bones) and to Israel's sale of צַדִּיק ('righteous') and אֶבְיוֹן ('needy') for silver and sandals alongside trampling the poor (דַּלִּים, 2:6-7). Amos 3:2 immediately tightens this parity with restrictive particle רַק and Qal perfect יָדַעְתִּי ('only you have I known of all the families of the earth') linked via inferential עַל־כֵּן ('therefore') to Qal imperfect אֶפְקֹד ('I will call you to account for all your iniquities'). In Zech 7:8-14, answering Bethel's ritual fast inquiry, cognate Qal imperative מִשְׁפַּט אֱמֶת שְׁפֹטוּ ('judge true judgment') and the fourfold prohibition אַל־תַּעֲשֹׁקוּ ('do not oppress') enumerate אַלְמָנָה (widow), יָתוֹם (orphan), גֵּר (resident alien), and עָנִי (poor) as the summary of earlier prophecy, contrasting moral listening with hearts made like flint (שָׁמִיר, v. 12).",
+    "secondTempleAndManuscriptEvidence": "For Isa 5:8-23, Codex Leningradensis (MT) and 1QIsaᵃ agree throughout all six woes, including the syntactic number shift from plural צַדִּיקִים to singular suffix מִמֶּנּוּ in v. 23, where Old Greek LXX harmonizes the noun to singular τοῦ δικαίου. For Amos 1:3-2:8, MT 2:7's participle הַשֹּׁאֲפִים engages homonymous roots שׁאף ('pant after' vs. 'trample upon'); MurXII preserves portions of Amos 1-2 agreeing with MT, and LXX renders τὰ πατοῦντα ('trampling') while preserving the entire eight-oracle sequence. For Amos 3:1-8, MT and LXX (rendering אֶפְקֹד as ἐκδικήσω and רָעָה in 3:6b as κακία, 'calamity') preserve the exact עַל־כֵּן consequence from election to accounting. For Zech 7:8-14, MT and LXX preserve all four vulnerable classes (widow, orphan, proselyte, poor) in 7:10 while LXX paraphrases 'heart of שָׁמִיר' in 7:12 as καρδίαν ἀπειθῆ ('a disobedient heart').",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SE4.ISA5.ANTI_MONOPOLY_AND_MORAL_INVERSION",
+      "readingLabel": "Joining house to house, reversing good and evil, and taking bribes in court appear together in one series of woes",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly mirrors the six coordinated הוֹי sayings uniting property monopoly (v. 8), moral inversion (v. 20), and bribed acquittal (v. 23) across MT, 1QIsaᵃ, and LXX."
+     },
+     {
+      "readingId": "R.SE5.AMOS1.UNIVERSAL_HUMANITARIAN_LAW",
+      "readingLabel": "Neighboring nations are indicted for war atrocities under the same term applied to Israel",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in the eightfold refrain repeating פֶּשַׁע across Damascus, Gaza, Tyre, Edom, Ammon, Moab, Judah, and Israel (2:6-7) in MT, MurXII, and LXX."
+     },
+     {
+      "readingId": "R.SE5.AMOS3.ELECTION_HEIGHTENS_ACCOUNTABILITY",
+      "readingLabel": "Being uniquely known by YHWH is given as the reason Israel is called to account for its iniquities",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly follows the explicit inferential syntax linking רַק אֶתְכֶם יָדַעְתִּי through עַל־כֵּן to אֶפְקֹד עֲלֵיכֶם אֵת כָּל־עֲוֺנֹתֵיכֶם in MT and LXX."
+     },
+     {
+      "readingId": "R.SE5.ZECH7.VULNERABLE_PROTECTION_OVER_FASTING",
+      "readingLabel": "The answer to the fasting question summarizes earlier prophecy as true judgment, mercy, and not oppressing four vulnerable groups",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in מִשְׁפַּט אֱמֶת שְׁפֹטוּ, חֶסֶד וְרַחֲמִים, and the fourfold prohibition naming widow, orphan, resident alien, and poor (7:9-10) in response to Bethel's fasting question (7:3)."
+     }
+    ],
+    "frictionResolutionSummary": "Across Isaiah 5, Amos 1-3, and Zechariah 7, prophetic grammar applies one shared moral standard (פֶּשַׁע, מִשְׁפָּט) across nations and treats covenant election as heightening rather than relaxing accountability for land dispossession, war brutality, and oppression of the vulnerable. In the formal redress theorem, an aggregate societal gain can still leave a wronged victim strictly below the non-derogable protection floor, confirming why prophetic law bars sacrificing vulnerable individuals to wealth or collective privilege.",
+    "formalWitnessTheorem": "DDF.Reality.JusticeRedressAndFinality.aggregate_gain_can_leave_victim_below_floor",
+    "witnessModuleName": "DDF.Reality.JusticeRedressAndFinality",
+    "witnessTypeSignature": "∀ {Person : Type u_1} {Event : Type u_2} {Good : Type u_3} {Choice : Type u_4} (loss : DDF.Reality.JusticeRedressAndFinality.VictimLoss Person Event Good Choice) {population : Finset Person}, instLENat.le ((instOfNatNat 2).ofNat 2) population.card → SetLike.instMembership.mem population loss.wrong.victim → ∀ {baseline : Person → Real} {floor depth gain : Real}, DDF.Foundations.AgencyChoiceAndIncentives.FloorOn population floor baseline → Real.instLT.lt (Zero.toOfNat0.ofNat 0) depth → Real.instLT.lt (Zero.toOfNat0.ofNat 0) gain → Exists fun result ↦ And (Eq (result loss.wrong.victim) (instHSub.hSub floor depth)) (And (Not (DDF.Foundations.AgencyChoiceAndIncentives.FloorOn population floor result)) (And (∀ (p : Person), Ne p loss.wrong.victim → Real.instLE.le (baseline p) (result p)) (Eq (population.sum fun p ↦ result p) (instHAdd.hAdd (population.sum fun p ↦ baseline p) gain))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.SE4.ISA.5.8-23",
+     "kind": "Scripture",
+     "title": "Isaiah 5:8-23 (Woes against joining house to house, reversing good and evil, and taking bribes)",
+     "sourceDigest": "e21f960b12ba71fd555b4993de03673a03c9c93a988387183f412ba7d0411406",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Isaiah 5:8, 20, 23. The woe series moves from joining house to house and field to field (v. 8) to calling evil good and good evil (v. 20) and acquitting the guilty for a bribe (v. 23); MT ends v. 23 with the singular suffix mimmennû after plural ṣaddîqîm.",
+       "stability": "Consonantal and vocalized wording are attested across the Leningrad tradition."
+      },
+      {
+       "editionOrManuscript": "1QIsa^a and LXX, Isaiah 5:8-23",
+       "variantNote": "1QIsa^a matches MT throughout the woe series, including singular mmnw in v. 23; LXX renders v. 23's final noun in the singular (tou dikaiou) to match the singular pronoun.",
+       "stability": "Hebrew and Greek witnesses agree on all three indictments."
+      }
+     ],
+     "blocks": "hbo/23-Isa.tlr|ISA 5:8-23",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE5.AMOS.1.3-2.8",
+     "kind": "Scripture",
+     "title": "Amos 1:3-2:8 (War crimes of neighboring states and selling the needy in Israel)",
+     "sourceDigest": "304bd4fcaa30074fae4a02b9a91aabf1a715def0072c1378e45d7e3137f5a99d",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (WLC 4.20)",
+       "variantNote": "Amos 1:3-2:8. Charges six foreign kingdoms with wartime brutality (threshing Gilead, deporting whole communities into slavery, breaking a treaty of brothers, ripping open pregnant women, burning Moab's king's bones), then turns the same formula onto Judah (2:4-5) and Israel's treatment of the poor and righteous (2:6-8).",
+       "stability": "MT 2:7 haššōʾăpîm involves homonymous roots šʾp (pant after / trample upon)."
+      },
+      {
+       "editionOrManuscript": "MurXII and LXX, Amos 1:3-2:8",
+       "variantNote": "MurXII preserves portions of Amos 1-2 matching MT; LXX renders haššōʾăpîm as ta patounta (trampling) in 2:7.",
+       "stability": "Hebrew and Greek witnesses preserve the eight-nation sequence."
+      }
+     ],
+     "blocks": "hbo/30-Amo.tlr|AMO 1:3-15,2:1-8",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE5.AMOS.3.1-8",
+     "kind": "Scripture",
+     "title": "Amos 3:1-8 (Election brings accountability and the lion's roar)",
+     "sourceDigest": "370486d6454d3ba5c029aae5f6ea5f81d060a0785623af8aebb318fd70a8f2ab",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (WLC 4.20)",
+       "variantNote": "Amos 3:1-8. Pairs the inference from election to accounting (3:2) with seven rhetorical questions linking cause and effect (3:3-6), including 3:6b (does calamity occur in a city unless YHWH has done it?), ending with the lion's roar and prophetic speech (3:7-8).",
+       "stability": "Attested in WLC. In 3:6b the noun rāʿâ denotes civic calamity or disaster."
+      },
+      {
+       "editionOrManuscript": "LXX, Amos 3:1-8",
+       "variantNote": "Translates ʾepqōd as ekdikēsō (I will call to account / punish) and renders rāʿâ in 3:6b as kakia (calamity/evil).",
+       "stability": "Preserves both the ʿal-kēn consequence in 3:2 and the rhetorical question in 3:6b."
+      }
+     ],
+     "blocks": "hbo/30-Amo.tlr|AMO 3:1-8",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE5.ZECH.7.8-14",
+     "kind": "Scripture",
+     "title": "Zechariah 7:8-14 (True justice for widow, orphan, stranger, and poor over fasting)",
+     "sourceDigest": "ca14d56aaead4e9c6ae5c14c4ec9fd46d6fd7b3571eaf920672a671eb22e2157",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (WLC 4.20)",
+       "variantNote": "Zechariah 7:8-14. Responds to the Bethel delegation's question about keeping fifth-month mourning fasts (7:1-7) by summarizing the words of the former prophets (7:9-10) and attributing the exile to stubborn refusal to listen (7:11-14).",
+       "stability": "Attested in WLC."
+      },
+      {
+       "editionOrManuscript": "LXX, Zechariah 7:8-14",
+       "variantNote": "Preserves the four protected groups (widow, orphan, proselyte, poor) in 7:10 and renders 'heart of šāmîr' in 7:12 as kardian apeithē (a disobedient heart).",
+       "stability": "Hebrew and Greek witnesses agree across the summary of duties and the account of exile."
+      }
+     ],
+     "blocks": "hbo/38-Zec.tlr|ZEC 7:8-14",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SE4.ISA5.ANTI_MONOPOLY_AND_MORAL_INVERSION",
+     "sourceId": "SRC.SE4.ISA.5.8-23",
+     "label": "Joining house to house, reversing good and evil, and taking bribes in court appear together in one series of woes",
+     "originalBasis": "Six consecutive hôy sayings link adding house to house and field to field (v. 8), calling evil good and good evil (v. 20), and acquitting the guilty for a bribe while stripping the right of the righteous (v. 23).",
+     "formalParameterTag": "ethics.isa5.land_monopoly_semantic_inversion_bribery",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE5.AMOS1.UNIVERSAL_HUMANITARIAN_LAW",
+     "sourceId": "SRC.SE5.AMOS.1.3-2.8",
+     "label": "Neighboring nations are indicted for war atrocities under the same term applied to Israel",
+     "originalBasis": "Damascus, Gaza, Tyre, Edom, Ammon, and Moab are charged with brutal threshing, mass enslavement, treaty breach, ripping open pregnant women, and burning royal bones under the same noun פֶּשַׁע ('transgression') applied to Israel's sale of the righteous and needy in 2:6-7",
+     "formalParameterTag": "ethics.amos1.universal_international_humanitarian_law",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SE5.AMOS3.ELECTION_HEIGHTENS_ACCOUNTABILITY",
+     "sourceId": "SRC.SE5.AMOS.3.1-8",
+     "label": "Being uniquely known by YHWH is given as the reason Israel is called to account for its iniquities",
+     "originalBasis": "רַק אֶתְכֶם יָדַעְתִּי מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה ('only you have I known of all the families of the earth') connects through עַל־כֵּן ('therefore') directly to אֶפְקֹד עֲלֵיכֶם אֵת כָּל־עֲוֺנֹתֵיכֶם ('I will call you to account for all your iniquities', 3:2)",
+     "formalParameterTag": "justice.amos3.privilege_increases_accountability",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SE5.ZECH7.VULNERABLE_PROTECTION_OVER_FASTING",
+     "sourceId": "SRC.SE5.ZECH.7.8-14",
+     "label": "The answer to the fasting question summarizes earlier prophecy as true judgment, mercy, and not oppressing four vulnerable groups",
+     "originalBasis": "מִשְׁפַּט אֱמֶת שְׁפֹטוּ ('judge true judgment', 7:9) and וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ ('do not oppress widow, orphan, resident alien, or poor', 7:10) respond to Bethel's inquiry about mourning fasts (7:3)",
+     "formalParameterTag": "ethics.zech7.vulnerable_quartet_over_fasting",
+     "isContested": false
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fe4bca24891dc656d3cbacc0dc0a3b072000e276811ca7d34d1712d932192174"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Joining house to house, reversing good and evil, and taking bribes in court appear together in one series of woes",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fe4bca24891dc656d3cbacc0dc0a3b072000e276811ca7d34d1712d932192174"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Neighboring nations are indicted for war atrocities under the same term applied to Israel",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fe4bca24891dc656d3cbacc0dc0a3b072000e276811ca7d34d1712d932192174"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Being uniquely known by YHWH is given as the reason Israel is called to account for its iniquities",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fe4bca24891dc656d3cbacc0dc0a3b072000e276811ca7d34d1712d932192174"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. The answer to the fasting question summarizes earlier prophecy as true judgment, mercy, and not oppressing four vulnerable groups",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fe4bca24891dc656d3cbacc0dc0a3b072000e276811ca7d34d1712d932192174"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fe4bca24891dc656d3cbacc0dc0a3b072000e276811ca7d34d1712d932192174"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fe4bca24891dc656d3cbacc0dc0a3b072000e276811ca7d34d1712d932192174"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fe4bca24891dc656d3cbacc0dc0a3b072000e276811ca7d34d1712d932192174"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fe4bca24891dc656d3cbacc0dc0a3b072000e276811ca7d34d1712d932192174"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fe4bca24891dc656d3cbacc0dc0a3b072000e276811ca7d34d1712d932192174"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fe4bca24891dc656d3cbacc0dc0a3b072000e276811ca7d34d1712d932192174"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "fe4bca24891dc656d3cbacc0dc0a3b072000e276811ca7d34d1712d932192174"
+  }
+ ]
+}

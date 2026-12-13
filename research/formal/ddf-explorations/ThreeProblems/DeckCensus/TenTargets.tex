@@ -1,0 +1,158 @@
+% Standalone section, requiring amsmath and amssymb.
+\section{Ten-point quotients from nine-card support}
+\label{sec:ten-targets}
+
+Write \(S(K)\) for the set of twin-free nine-card isomorphism types in
+\(K\), and use the twin-free deletion lemma from
+Section~\ref{sec:twin-quotient-census}. The identity
+\[
+ S(K)=\bigcup_{v\in K}S(\operatorname{quot}(K-v)),\qquad |K|>9,
+\]
+follows by omitting a point outside each nine-set. Here
+\(\operatorname{quot}\) replaces each twin class by one representative.
+For any cap \(b\), all twin-free cores with \(1\le |S(K)|\le b\)
+can be generated from the ten-point ones by the same ideal/filter
+extension as before. Union the supports on the right of the identity
+and reject any candidate with too many types. All smaller cores needed
+to evaluate a candidate occur earlier. The deletion lemma supplies an
+eligible parent of each larger twin-free core, and taking an induced
+suborder cannot increase the support.
+
+\paragraph{Support sizes two through six.}
+\texttt{FewSupport\_test.go} carried the cap through core size
+15 separately at each of the five values. Pool all weight assignments
+on every core producing the \emph{same} support set, including across
+different quotient sizes. Only the outer size, the joint degree
+fingerprint and the total number of twin-free nine-cards enter the
+first comparison. No assumption is made about the unknown competing
+order. At cap six the unique-product rank certificate of the preceding
+section also resolves 4,540 cores symbolically. All other canonical
+weight counts agree with Burnside's formula for each core. The numbers
+of reconstructed outer order types in the following rows are disjoint.
+\[
+\begin{array}{r|rr|rr|rr}
+ |S|&\text{ten-cores}&\text{fifteen-cores}&
+ \text{14-point types}&\text{15-point types}&
+ \text{14-point ties}&\text{15-point ties}\\ \hline
+ 2&133&12&63,771&178,391&396&939\\
+ 3&1,439&50&763,827&2,123,603&2,008&5,317\\
+ 4&9,559&85&5,452,115&15,119,949&12,701&33,584\\
+ 5&40,805&185&25,116,435&69,841,432&50,122&130,149\\
+ 6&125,815&372&82,631,539&230,455,463&143,047&362,452
+\end{array}
+\]
+All listed ties separated at the first ninth-deck pair moment.
+
+\paragraph{Which larger cores can compete with a ten-point quotient?}
+Construct the library of all twin-free ten-orders. For each target
+support \(S=S(T)\) in this library compute its complete list
+\[
+    \mathcal K(S)=\{R:\ |R|=10,\ R\text{ twin-free},\ S(R)\subseteq S\}.
+\]
+Every twin-free ten-suborder of a competitor must lie in this list.
+Group the ten-cores by their exact sorted distinct nine-type identifiers.
+For each support, pick its nine-type with the shortest posting list of
+supersets, then test inclusion against every candidate on that list.
+Thus this inverse comparison visits every containment.
+
+The 4,087,766 generated ten-point words gave 2,422,442 twin-free words,
+1,405,173 twin-free isomorphism types and 1,405,157 different supports.
+Their nine-types numbered 91,873, in agreement with the independent
+nine-point enumeration. For 1,404,550 supports the list
+\(\mathcal K(S)\) has one element. Only 607 supports have larger
+lists and no list has more than four elements. All the larger lists
+together involve just 788 distinct ten-cores.
+
+If \(\mathcal K(S)=\{T\}\), any larger competitor contains a twin-free
+eleven-suborder \(U\) all of whose twin-free ten-deletions have type
+\(T\). A separate stream of 81,417,546 eleven-point words, including
+51,938,841 twin-free ones, checked this condition directly. For each
+word, find all deletions retaining distinct ternary relation words.
+The degrees of the eligible deletions gave the same fingerprint on
+22 words. Applying exact isomorphism produced eight choices for
+\(T\). Their explicit past matrices are printed by
+\texttt{TestTenTargets}.
+
+At the first extension retain the union of these exceptional parents
+and the 788 parents in the larger lists. For each candidate, compute
+its support by the union identity and require that the result is a
+subset of some ten-point target. At higher levels extend every
+surviving parent. This includes every twin-free core with support
+equal to a target, along with any intermediate core whose support
+is a proper subset. The following counts include distinct directed
+orders up to isomorphism, allowing both orientations.
+\[
+\begin{array}{r|rrr r}
+ |K|&\text{parents}&\text{extensions}&\text{passing words}&
+ \text{distinct cores}\\ \hline
+ 11&788&215,119&520&158\\
+ 12&158&90,490&358&65\\
+ 13&65&52,968&309&63\\
+ 14&63&85,974&391&59\\
+ 15&59&128,071&336&57
+\end{array}
+\]
+Singleton ten-core lists avoid extending almost the entire library.
+The nontrivial lists and unique-deletion exceptions leave 788 roots
+out of 1,405,173, a factor of more than 1,780 at the eleven-point
+extension step.
+
+The eleven-point list also certifies a conclusion valid at every
+ambient size. If a target support has more than one nine-type,
+exactly one matching ten-core and no listed eleven-core whose
+support is a subset, the twin quotient must be that ten-core.
+This holds for 1,404,754 of the 1,405,173 twin-free ten-point
+orders. A larger quotient would contain one of the missing
+eleven-cores, and a smaller quotient could not support two types.
+As an independent library count, Burnside's formula on the cores
+of sizes one through nine gives 1,162,111 ten-point orders in those
+classes. Adding 1,405,173 gives the known total 2,567,284.
+
+\paragraph{Finite weights.}
+For support sizes at least seven only the 1,227,418 support families
+actually realized by a ten-core enter the final weight check. Combine
+all ten-point and all larger surviving cores with that exact support.
+When just one rigid core is eligible, the full-rank unique-product
+criterion may settle all its weight vectors simultaneously. Otherwise
+enumerate all positive weight assignments modulo the full automorphism
+group, and compare every pair that agrees on the first screen.
+\texttt{TestTenTargets} accepts disjoint half-open intervals of the
+deterministic target list. The lower support sizes were already
+handled against arbitrary competitors by the preceding table and
+the results for zero and one type.
+
+The two intervals were \([0,613709)\) and
+\([613709,1227418)\). For each, both the exact canonically
+enumerated weight count and the analytic count on rigid cores
+were checked. The two intervals completed in 292 and 350 seconds
+on separate idle-priority logical processors, peaking at 929
+and 928 MiB of private commit respectively.
+\[
+\begin{array}{c|rr|rr}
+n&\text{types checked}&\text{by full rank}&
+   \text{first-screen ties}&\text{nine-moment ties}\\ \hline
+14&865,500,318&422,525,675&1,036,286&0\\
+15&2,421,343,136&1,183,071,890&2,580,480&0
+\end{array}
+\]
+In total 590,945 of the 1,227,418 target families admitted
+the full-rank certificate. Every fourteen- or fifteen-point
+order whose quotient has at most ten vertices is reconstructed
+against arbitrary competitors. The disjoint union of supports
+of size at most six and the remaining ten-point target supports
+contains exactly 1,107,272,024 fourteen-point and 3,031,616,560
+fifteen-point orders. Any remaining pair must have at least
+eleven distinct strict past/future classes on each side and at
+least seven nonisomorphic twin-free nine-cards.
+
+\paragraph{Replaying the finite checks.}
+Run \texttt{SelectorRun.ps1 -Mode All -Processor 0} in the
+canonical \texttt{DeckCensus} directory. A different valid
+logical processor index may be supplied. To replay just one
+of the large final intervals use \texttt{-Mode Ten},
+\texttt{-TenCount 613709} and \texttt{-TenFirst 0} or
+\texttt{-TenFirst 613709}. To replay one support size use
+\texttt{-Mode Support -SupportCap 5}, for example.
+All generated files go under \texttt{.build}. The structural
+search and interval accounting are described in
+\texttt{QuotientRun.txt}.

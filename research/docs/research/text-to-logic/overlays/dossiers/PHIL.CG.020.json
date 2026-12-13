@@ -1,0 +1,389 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.020",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.020",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "d4793f6dd31543b3a286fd9937178a39e1abff2e99ec6a3b74d477f428629445"
+    },
+    "text": "ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί",
+    "status": "extant",
+    "editionRef": "PHIL.CG.020 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.020",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "955b8c6d14d8df6272eeaceec14ede57bd322275f1d01713a8a5af451579a11a"
+    },
+    "text": "P66 (c. 200 CE), P75 (early 3rd c.), Sinaiticus (א), Alexandrinus (A, extant from John 8:53 onward), Vaticanus (B), Washingtonianus (W), and NA28 solidly attest the exact wording πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί. (Old Syriac Sinaiticus translates the present idiomatically into Aramaic/Syriac temporal phrasing 'I have been', illustrating translational ambiguity rather than a competing Greek archetype.) Second Temple Jewish texts attest both absolute divine self-declarations in LXX Isaiah and preexistent figures (such as Wisdom or heavenly envoys) existing before the patriarchs, leaving both readings linguistically live.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.020 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JHN 8:58",
+     "startToken": "43008058001",
+     "endToken": "43008058001",
+     "sourceHash": "67182f2965355fe74e837c5509d43e82122ef02ab9c78aca9abff3b0e4d3cf77"
+    },
+    "text": "λέγω",
+    "status": "extant",
+    "editionRef": "SRC.NT.JOHN.8.58, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.020",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "39ec9f39c7d60d6f7d062c8ef9585bca19795f6ffa1695f142710f0ecca65376"
+    },
+    "text": "ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί\nLinguistically Admissible\nAbsolute present ἐγὼ εἰμί contrasted with Abraham's γενέσθαι evokes YHWH's Isaianic self-declaration\nDirectly grounded in the stark verb contrast γενέσθαι vs. unpredicated present ἐγὼ εἰμί, LXX Isaiah parallels (41:4; 43:10; 48:12), the preceding absolute sayings in 8:24, 28, and the immediate stoning response in 8:59.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.020 verdict 1, R.GA.JOHN8.58.DIVINE_SELF_IDENTIFICATION, SRC.NT.JOHN.8.58"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.020",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "7584e4442145ae572309e1acfe68ab315c78ba56984e073ba8cbd65a8a6cf048"
+    },
+    "text": "ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί\nLinguistically Admissible\nThe saying asserts antecedent existence prior to Abraham as a preexistent emissary\nSustained by the temporal question in v. 57 ('not yet fifty years old') and Greek idiom allowing present tense after πρίν to express enduring antecedent existence without explicitly naming the Creator.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.020 verdict 2, R.GA.JOHN8.58.PREEXISTENT_AGENT, SRC.NT.JOHN.8.58"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί",
+      "senseId": "R.GA.JOHN8.58.DIVINE_SELF_IDENTIFICATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in the stark verb contrast γενέσθαι vs. unpredicated present ἐγὼ εἰμί, LXX Isaiah parallels (41:4; 43:10; 48:12), the preceding absolute sayings in 8:24, 28, and the immediate stoning response in 8:59.",
+    "citation": "PHIL.CG.020 verdict 1, R.GA.JOHN8.58.DIVINE_SELF_IDENTIFICATION, SRC.NT.JOHN.8.58",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί",
+      "senseId": "R.GA.JOHN8.58.PREEXISTENT_AGENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Sustained by the temporal question in v. 57 ('not yet fifty years old') and Greek idiom allowing present tense after πρίν to express enduring antecedent existence without explicitly naming the Creator.",
+    "citation": "PHIL.CG.020 verdict 2, R.GA.JOHN8.58.PREEXISTENT_AGENT, SRC.NT.JOHN.8.58",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "P66 (c. 200 CE), P75 (early 3rd c.), Sinaiticus (א), Alexandrinus (A, extant from John 8:53 onward), Vaticanus (B), Washingtonianus (W), and NA28 solidly attest the exact wording πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί. (Old Syriac Sinaiticus translates the present idiomatically into Aramaic/Syriac temporal phrasing 'I have been', illustrating translational ambiguity rather than a competing Greek archetype.) Second Temple Jewish texts attest both absolute divine self-declarations in LXX Isaiah and preexistent figures (such as Wisdom or heavenly envoys) existing before the patriarchs, leaving both readings linguistically live."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "λέγω"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Absolute present ἐγὼ εἰμί contrasted with Abraham's γενέσθαι evokes YHWH's Isaianic self-declaration",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί\nLinguistically Admissible\nAbsolute present ἐγὼ εἰμί contrasted with Abraham's γενέσθαι evokes YHWH's Isaianic self-declaration\nDirectly grounded in the stark verb contrast γενέσθαι vs. unpredicated present ἐγὼ εἰμί, LXX Isaiah parallels (41:4; 43:10; 48:12), the preceding absolute sayings in 8:24, 28, and the immediate stoning response in 8:59."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Absolute present ἐγὼ εἰμί contrasted with Abraham's γενέσθαι evokes YHWH's Isaianic self-declaration",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί\nLinguistically Admissible\nAbsolute present ἐγὼ εἰμί contrasted with Abraham's γενέσθαι evokes YHWH's Isaianic self-declaration\nDirectly grounded in the stark verb contrast γενέσθαι vs. unpredicated present ἐγὼ εἰμί, LXX Isaiah parallels (41:4; 43:10; 48:12), the preceding absolute sayings in 8:24, 28, and the immediate stoning response in 8:59."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. The saying asserts antecedent existence prior to Abraham as a preexistent emissary",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί\nLinguistically Admissible\nThe saying asserts antecedent existence prior to Abraham as a preexistent emissary\nSustained by the temporal question in v. 57 ('not yet fifty years old') and Greek idiom allowing present tense after πρίν to express enduring antecedent existence without explicitly naming the Creator."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. The saying asserts antecedent existence prior to Abraham as a preexistent emissary",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί\nLinguistically Admissible\nThe saying asserts antecedent existence prior to Abraham as a preexistent emissary\nSustained by the temporal question in v. 57 ('not yet fifty years old') and Greek idiom allowing present tense after πρίν to express enduring antecedent existence without explicitly naming the Creator."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.020",
+    "hingeOrDomain": "Hinge 3, absolute ego eimi self-declaration vs. preexistent envoy priority",
+    "title": "Absolute present ego eimi before Abraham's coming to be in John 8:58",
+    "sourceIds": [
+     "SRC.NT.JOHN.8.58"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί",
+    "transliteration": "amēn amēn legō hymin, prin Abraam genesthai egō eimi",
+    "morphologicalAndSyntacticAnalysis": "Following the doubled solemn opening ἀμὴν ἀμὴν λέγω ὑμῖν, the temporal clause πρὶν Ἀβραὰμ γενέσθαι pairs accusative subject Ἀβραάμ with the aorist middle infinitive γενέσθαι (of γίνομαι, 'come into being / be born'), contrasting sharply with the main clause's emphatic present active indicative ἐγὼ εἰμί ('I am') lacking any expressed predicate complement and avoiding the past imperfect ἤμην. Lexically and syntactically, this absolute ἐγὼ εἰμί echoes the LXX rendering of YHWH's Hebrew self-declaration אֲנִי הוּא in Deuteronomy 32:39 and Isaiah 41:4, 43:10, 46:4, and 48:12 (as well as John 8:24, 28), reinforced narratively by the listeners taking up stones in v. 59. Yet Greek syntax also allows a present tense after a πρίν clause to denote existence continuing from before a past landmark into the present (compare LXX Ps 89:2 / MT 90:2), and v. 57's question about age and seeing Abraham frames a temporal priority claim that a preexistent-envoy reading can accommodate.",
+    "secondTempleAndManuscriptEvidence": "P66 (c. 200 CE), P75 (early 3rd c.), Sinaiticus (א), Alexandrinus (A, extant from John 8:53 onward), Vaticanus (B), Washingtonianus (W), and NA28 solidly attest the exact wording πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί. (Old Syriac Sinaiticus translates the present idiomatically into Aramaic/Syriac temporal phrasing 'I have been', illustrating translational ambiguity rather than a competing Greek archetype.) Second Temple Jewish texts attest both absolute divine self-declarations in LXX Isaiah and preexistent figures (such as Wisdom or heavenly envoys) existing before the patriarchs, leaving both readings linguistically live.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.GA.JOHN8.58.DIVINE_SELF_IDENTIFICATION",
+      "readingLabel": "Absolute present ἐγὼ εἰμί contrasted with Abraham's γενέσθαι evokes YHWH's Isaianic self-declaration",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in the stark verb contrast γενέσθαι vs. unpredicated present ἐγὼ εἰμί, LXX Isaiah parallels (41:4; 43:10; 48:12), the preceding absolute sayings in 8:24, 28, and the immediate stoning response in 8:59."
+     },
+     {
+      "readingId": "R.GA.JOHN8.58.PREEXISTENT_AGENT",
+      "readingLabel": "The saying asserts antecedent existence prior to Abraham as a preexistent emissary",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Sustained by the temporal question in v. 57 ('not yet fifty years old') and Greek idiom allowing present tense after πρίν to express enduring antecedent existence without explicitly naming the Creator."
+     }
+    ],
+    "frictionResolutionSummary": "John 8:58's contrast between γενέσθαι and unpredicated ἐγὼ εἰμί strongly evokes LXX divine self-naming while remaining syntactically compatible with preexistent priority over Abraham. Both readings pass Stage 1 openly into Hinge 3.",
+    "formalWitnessTheorem": "DDF.Hinges.CreatorVsCommissionedAgentHinge.exact_discriminating_evidence",
+    "witnessModuleName": "DDF.Hinges.CreatorVsCommissionedAgentHinge",
+    "witnessTypeSignature": "∀ {ι : Type u_1} (I : DDF.Hinges.CreatorVsCommissionedAgentHinge.Inquiry ι) (K : DDF.Hinges.CreatorVsCommissionedAgentHinge.CodeLengths) (D : DDF.Hinges.CreatorVsCommissionedAgentHinge.Dossier ι), DDF.Hinges.CreatorVsCommissionedAgentHinge.SharedEvidence I → Iff (Real.instLT.lt (One.toOfNat1.ofNat 1) (DDF.Hinges.CreatorVsCommissionedAgentHinge.creatorOdds I K D)) (Real.instLT.lt (instHPow.hPow (instOfNatAtLeastTwo.ofNat 2) K.extraBits) (DDF.Hinges.CreatorVsCommissionedAgentHinge.prerogativeBF I D))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.JOHN.8.58",
+     "kind": "Scripture",
+     "title": "John 8:58 (Before Abraham)",
+     "sourceDigest": "819a76818229673c32f9da0ddf334b9c365eb1b589e6f7167dd8112fc34da0b2",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "The saying puts an infinitive of coming to be alongside a present-tense self-declaration.",
+       "stability": "The juxtaposition is present in the critical text."
+      },
+      {
+       "editionOrManuscript": "P75",
+       "variantNote": "The papyrus has the Abraham clause and the first-person present εἰμί.",
+       "stability": "Both verb forms are attested together."
+      }
+     ],
+     "blocks": "grc/04-john.tlr|JHN 8:58",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.GA.JOHN8.58.DIVINE_SELF_IDENTIFICATION",
+     "sourceId": "SRC.NT.JOHN.8.58",
+     "label": "The absolute self-declaration evokes divine speech",
+     "originalBasis": "The present ἐγὼ εἰμί stands across the temporal boundary set by Abraham's coming to be. Read alongside God's self-declarations in Isaiah 43:10, the wording invites a divine identification.",
+     "formalParameterTag": "christology.identity.creator_self_revelation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.GA.JOHN8.58.PREEXISTENT_AGENT",
+     "sourceId": "SRC.NT.JOHN.8.58",
+     "label": "The saying establishes priority to Abraham",
+     "originalBasis": "The πρίν clause answers the question about Abraham by asserting existence before him. A preexistent emissary could make that temporal assertion without claiming to be the Creator.",
+     "formalParameterTag": "christology.identity.commissioned_agent",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "753fd62f095e4e2f2aee45297d0659ca7e055475732bfd6563fe36c1464409db"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Absolute present ἐγὼ εἰμί contrasted with Abraham's γενέσθαι evokes YHWH's Isaianic self-declaration",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "753fd62f095e4e2f2aee45297d0659ca7e055475732bfd6563fe36c1464409db"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. The saying asserts antecedent existence prior to Abraham as a preexistent emissary",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "753fd62f095e4e2f2aee45297d0659ca7e055475732bfd6563fe36c1464409db"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "753fd62f095e4e2f2aee45297d0659ca7e055475732bfd6563fe36c1464409db"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "753fd62f095e4e2f2aee45297d0659ca7e055475732bfd6563fe36c1464409db"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "753fd62f095e4e2f2aee45297d0659ca7e055475732bfd6563fe36c1464409db"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "753fd62f095e4e2f2aee45297d0659ca7e055475732bfd6563fe36c1464409db"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "753fd62f095e4e2f2aee45297d0659ca7e055475732bfd6563fe36c1464409db"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "753fd62f095e4e2f2aee45297d0659ca7e055475732bfd6563fe36c1464409db"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "753fd62f095e4e2f2aee45297d0659ca7e055475732bfd6563fe36c1464409db"
+  }
+ ]
+}

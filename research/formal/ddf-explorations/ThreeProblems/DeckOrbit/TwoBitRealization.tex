@@ -1,0 +1,163 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\title{A binary realization with two-bit kernel coordinates}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+\begin{theorem}
+Let $1\to K\to H\xrightarrow{\pi} A_t\to1$ be an extension with
+$K\cong\mathbb F_2^d$ and $d\ge1$. If $H$ has a generating set of
+size $s$, it is the full automorphism group of a finite structure
+with unary and directed binary relations, whose action on $t$
+specified ports is exactly $\pi$. Every kernel orbit has size
+one, two or four. The structure has at most
+\[
+        t+ |A_t|\bigl(1+2d+10s d(d-1)\bigr)
+\]
+vertices.
+\end{theorem}
+\begin{proof}
+There is one tagged base vertex for each $q\in A_t$. Regard
+$H_q=\pi^{-1}(q)$ as a right $K$-torsor. Its elements will be
+reconstructed from the binary structure. Left multiplication by $H$
+preserves the right shift labels $k\in K$ between these torsors.
+Fix a basis $\beta_1,\ldots,\beta_d$ of $K^\vee$ and a generating
+set $S$ of $H$. For each $a\in S$ and each output basis character
+$\beta_j$, express
+\[
+          \alpha_{a,j}(k)=\beta_j(a^{-1}ka)
+\]
+as a sum of distinct basis characters. For a sum of length at
+least two, form its successive nonzero prefix sums in the fixed
+basis order. For each step from $u$ to $u+\beta$ retain the
+two-dimensional plane spanned by $u,\beta$. Let $\mathcal P$ be the
+set of retained planes. Let $\mathcal L$ consist of the basis
+characters and the three nonzero characters in every retained
+plane. Then $|\mathcal P|\le sd(d-1)$ and
+$|\mathcal L|\le d+3|\mathcal P|$.
+
+Over each $q$ and each $\lambda\in\mathcal L$ add the two points of
+$H_q/\ker\lambda$ (right cosets). Over each $q$ and each
+$U\in\mathcal P$ add the four points of $H_q/U^\perp$. Give the
+line and plane labels fixed unary tags, and connect each such point
+to its base index. For the three lines of each plane record as
+binary relations the actual quotient projections from that plane's
+four points to each line's two points. The notation
+$\lambda\in U$ for a nonzero character identifies it with its
+one-dimensional span over $\mathbb F_2$.
+
+For each $a\in S$ and each $j$, add a binary relation on the
+indicated line sorts containing all pairs
+\[
+     \bigl(h\ker\alpha_{a,j},\,ha\ker\beta_j\bigr),\qquad h\in H .
+\]
+The source line belongs to $\mathcal L$. The relation gives a
+well-defined bijection between the appropriate two-point quotients
+over $q$ and $q\pi(a)$ since right multiplication by $a$ conjugates a
+source shift $k$ to $a^{-1}ka$. Also name the directed maps
+$q\mapsto q\pi(a)$ on base points. Finally for each base port label
+$b$ record the binary relation $R_b(q,p)$ if $q(b)=p$. Use
+distinct unary tags for the port sort, base sort and all line and
+plane sorts. Left multiplication by any $h_0\in H$ and its
+natural port map preserve every relation.
+
+A coherent assignment above $q$ selects one point in every line
+there and has, in every retained plane, a four-point-fibre element
+whose three projections are the three selected points. Such
+assignments are precisely the projections of the individual
+$h\in H_q$. In fact, choices on the basis lines determine a unique
+$h$ since the basis evaluates $K$ isomorphically onto
+$\mathbb F_2^d$. In any retained plane, choices on two distinct
+lines prescribe the third uniquely. Following each prefix chain
+therefore prescribes the choice from $h$ on every retained line.
+Conversely every $h$ supplies all required plane elements.
+
+An automorphism of the binary structure consequently induces a
+permutation $\theta$ of the reconstructed set $H$. The labelled
+line relations for $a,j$ imply that $\theta(ha)$ and $\theta(h)a$
+have the same image on every basis line of their common target
+fibre, hence are equal. Since $S$ generates $H$, we get
+$\theta(h)=\theta(1)h$ for every $h$. Every local quotient point
+is the projection of some reconstructed $h$, including plane
+points, which are determined by their two basis projections in
+that plane. Thus the automorphism on base and local vertices is
+left multiplication by $\theta(1)$ throughout. The relations
+$R_b$ force its action on the ports to be $\pi(\theta(1))$.
+This proves that the entire group is $H$. Its kernel acts by
+translations on the named quotient torsors, so their kernel
+orbits have the asserted sizes. Counting base, line and plane
+points gives the displayed bound.
+\end{proof}
+
+\begin{theorem}
+The same extension is the full automorphism group of a finite
+uncoloured poset with its prescribed port action and kernel orbits
+of size at most four. Its order is $|A_t|$ times a polynomial in
+$t,d,s$.
+\end{theorem}
+\begin{proof}
+From the constructed binary structure form a three-level coloured
+poset. Put original vertices on the bottom. For every labelled
+directed edge $(r,x,y)$ introduce two middle vertices $u,v$ and a
+top vertex $e$, with covers $x<u<e$ and $y<v<e$. Give the middle
+vertices fixed source and target colours, and give $e$ the relation
+colour $r$. Keep the original unary sort colours at the bottom.
+Each top vertex recovers its edge label and ordered endpoints, and
+there is at most one edge of a fixed label on a fixed ordered pair.
+Thus restriction and extension give mutually inverse automorphism
+group isomorphisms. Every directed edge relation used above is a
+graph of a function on its source sort. Each edge and its three
+new vertices therefore have kernel orbit size at most that of their
+source, at most four.
+
+Index all the colours from $1$ to $m$ so that every colour at a
+higher level has a greater index than every colour at the preceding
+levels. Adjoin one chain $a_1<\cdots<a_{m+4}$. For each poset
+vertex $x$ of colour $j$ put $a_j<x$ and take the transitive
+closure. A chain containing an original poset vertex has at most
+$m$ marker elements and at most three other vertices. Thus the
+marker chain is the unique chain of maximum size. Its vertices are
+fixed individually, and the greatest marker below $x$ recovers its
+colour because those colours increase strictly along the original
+order. Forgetting the colours therefore preserves the full group.
+There are three new points per binary edge and $m+4$ further
+points. The binary edge count is at most
+$|A_t|(t+s+2sd+2d+22sd(d-1))$ by the construction.
+\end{proof}
+
+Guralnick and Liebeck's elementary abelian nonsplit $2$-extensions
+supply examples with the prescribed nonsplitting. This construction
+uses $|A_t|$ base indices, so it does not improve the sufficient
+signed-tail deck window. It shows explicitly how local two-bit
+coordinates can retain genuine extension data in a binary structure.
+For the lower bound when all two-primary fibre quotients are cyclic,
+see \texttt{CyclicPrimary.tex}.
+
+An exact four-port example uses
+$(C_2\times C_2)\rtimes(Q_8\rtimes C_3)$, where $C_3$ rotates the
+three nonzero vectors and the quaternion directions $i,j,k$.
+The port projection onto $A_4$ kills the first factor and the
+quaternion center. Each lift of a specified nontrivial translation
+in the normal four-group of $A_4$ squares to the nontrivial
+quaternion center, so a section is impossible.
+\texttt{CheckTwoBit.py} builds the resulting 160-vertex binary
+structure and enumerates its full automorphism group by individualization
+and color refinement. It obtains 96 automorphisms, 12 port maps,
+and eight kernel elements. The kernel has 16 singleton orbits,
+48 orbits of length two, and 12 orbits of length four. The calculation
+uses 588 labelled directed incidences and 185 search nodes.
+Running the same program with \texttt{--poset} enumerates the full
+group of the resulting 1,957-point uncoloured poset directly from
+its 4,308 cover relations, again in 185 search nodes. It recovers
+exactly the original 96 automorphisms on the 160 binary vertices.
+
+\begin{thebibliography}{9}
+\bibitem{GL} R. M. Guralnick and M. W. Liebeck, \emph{Permutation
+representations of nonsplit extensions involving alternating groups},
+Theorem 1.2(ii). \href{https://arxiv.org/pdf/1710.10838}{Paper}.
+\end{thebibliography}
+\end{document}

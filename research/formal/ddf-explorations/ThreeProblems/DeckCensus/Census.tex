@@ -1,0 +1,368 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\hypersetup{hidelinks}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\conn}{\mathrm{conn}}
+\title{Exact minima for directed decks through order eight}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+Let \(N_k\) denote the least size of a pair of bounded finite strict orders
+with equal induced directed decks through \(k\) and equal chain, interval,
+antichain, joint degree and directed three-point profiles, excluding
+isomorphisms and order reversals. Let \(N_k^{\conn}\) impose connectivity
+of both interior comparability graphs as well. Both bounds count as events.
+These are the Wave 14 and Wave 18 definitions of \texttt{CollisionSizes}
+and \texttt{ConnectedCollisionSizes}.
+
+\textbf{Computer-assisted result.}
+The two minima agree at each of the following five sizes.
+\[
+\begin{array}{c|rrrrr}
+k&4&5&6&7&8\\ \hline
+N_k=N_k^{\conn}&10&12&14&15&16
+\end{array}
+\]
+Through order seven the directed decks alone suffice for the lower
+bounds. We give two exhaustive computations with different orderings,
+card classifiers and tests for equality up to isomorphism. At order
+eight, we classify all thirteen-point interiors using the directed
+deck and the five global invariants together. The finite lower-bound
+computations are external to the Lean kernel.
+
+\section{Reducing the question to arbitrary interiors}
+
+Write \(D_j(P)\) for the multiset of directed isomorphism types of all
+induced \(j\)-suborders. This is precisely the equivalence tested by
+\texttt{SameDeck}. Matching adjacency matrices after vertex permutations
+matches card types with multiplicity. Conversely one can choose a common
+matrix in each matched pair and act as the identity on lists outside the
+deck. Card comparisons use the entire strict relation, including transitive
+comparisons.
+
+If \(P\) has \(m\ge k\) vertices, every \(j\)-subset lies in exactly
+\(\binom{m-j}{k-j}\) different \(k\)-subsets. Counting inside the cards and
+dividing by this positive number recovers \(D_j(P)\) from \(D_k(P)\) for
+every \(j\le k\). For a smaller interior the full interior deck is present.
+
+The empty order has no bounds, and the one-point order is unique. On a
+larger bounded order the extrema are distinct. Let \(L\) and \(U\) adjoin
+a least or greatest point to each card. Choosing
+which bounds occur gives the multiset identity
+\[
+D_j(LUP)=D_j(P)+L D_{j-1}(P)+U D_{j-1}(P)+LU D_{j-2}(P),
+\]
+with negative indices empty. Cancellation in increasing order of \(j\)
+recovers the interior decks. Both isomorphisms and order reversals extend
+over the two bounds and restrict back to the interiors.
+
+It is enough to rule out nondual, nonisomorphic pairs at one interior size
+\(M\) to rule them out at every smaller size for that \(k\). Add \(M-m\)
+isolated points to each interior. Choosing the added points in each card
+shows that equal decks through \(k\) remain equal. Cancelling the same
+number of singleton components preserves nonisomorphism and nonduality.
+This padding is used only for unrestricted lower bounds.
+
+\newpage
+\section{An exhaustive census with no height restriction}
+
+For each \(m\), use \(k=\lfloor m/2\rfloor+1\). The table counts labelled
+records surviving the symmetry tests, distinct order types, connected types,
+unordered pairs of distinct types sharing the preliminary key, and pairs
+with exactly equal \(k\)-decks. Both equal-deck pairs are order reversals.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rr rrr rr@{}}
+\toprule
+\(m\)&\(k\)&Records&Types&Connected&Candidates&Equal decks\\
+\midrule
+6&4&354&318&238&0&0\\
+7&4&2,473&2,045&1,650&2&1\\
+8&5&22,494&16,999&14,512&0&0\\
+9&5&266,093&183,231&163,341&10&0\\
+10&6&4,087,766&2,567,284&2,360,719&763&0\\
+11&6&81,417,546&46,749,427&43,944,974&36,390&1\\
+12&7&2,098,841,672&1,104,891,746&1,055,019,099&1,601,895&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+All type and connected totals independently match Table 1 of
+\href{https://users.cecs.anu.edu.au/~bdm/papers/posets.pdf}{G. Brinkmann
+and B. D. McKay, \emph{Posets on up to 16 Points}, Order 19 (2002),
+147--179}. These published numbers check the output. The completeness
+argument does not use them.
+
+\paragraph{Enumeration.}
+In a linear extension numbered from zero let \(D_i\) be the strict past
+of vertex \(i\), encoded by the integer \(\sum_{j<i,\ j<_P i}2^j\).
+Use \(D_i\) interchangeably for a set and its mask. A new last vertex may
+have as its past precisely any ideal \(D\) of the prefix. The new ideal
+list consists of the previous ideals and all \(E\cup\{i\}\) with \(E\)
+a previous ideal containing \(D\). This proves the list invariant starting
+from the unique empty ideal and proves transitivity at every step.
+
+For the first pass choose labels in nondecreasing order of past size.
+Such labels form a linear extension because past size increases strictly
+along a comparison. Among these labellings take the lexicographically
+least sequence of masks. Adjacent equal-size rows are incomparable, so a
+decrease between them would allow a swap reducing the sequence. Thus the
+rows are ordered by \((|D_i|,D_i)\). If adjacent prior vertices \(j-1,j\)
+have identical pasts and identical futures within the prefix, a new row
+containing \(j\) without \(j-1\) would also allow a lexicographic reduction.
+Swapping those two labels leaves all earlier rows unchanged. These are the
+only symmetry exclusions. At least one labelling of every type survives.
+
+\paragraph{Removing repetitions.}
+Within each key, try all unused images matching the in- and out-degrees,
+in topological order of the first input. Require each image's whole past
+to be the image of the prescribed past. This is necessary for every
+isomorphism and sufficient at a complete bijection. Identical types always
+share a key by the argument below. For duality reverse the second relation.
+Connectivity is ordinary graph traversal using predecessors and successors.
+
+\newpage
+\section{Why the fast filter is lossless}
+
+All filter arithmetic is in \(\mathbb Z/2^{64}\mathbb Z\).
+For a vertex \(x\) let \(d(x),u(x)\) be the sizes of its strict past
+and future. Write \(A(x)\) and \(B(x)\) for two fixed linear combinations
+of \(d(x),u(x)\). Take one term per unordered pair. For a comparable pair
+use the intrinsic order \(x<y\) and set
+\[
+z(x,y)=c+A(x)+B(y)+e\,|\{v:x<v<y\}|.
+\]
+For incomparable points use the symmetric expression
+\[
+z(x,y)=c'+A(x)+A(y)+f\,|D_x\cap D_y|+g\,|U_x\cap U_y|,
+\]
+where \(U_x\) denotes the strict future. The key mixes the value of
+\(\sum_{\{x,y\}}z(x,y)^{k-2}\). All coefficients and the final mixing
+function are fixed in \texttt{signature} and \texttt{mix} in \texttt{census.go}.
+
+To prove that equal decks force equal keys, express every cardinality in
+\(z\) as a sum of indicators over one further vertex. Expand the power,
+allowing repeated vertices and occurrences of either marked point.
+Every summand depends on the induced relation on a set of at most \(k\)
+points. Group the summands by their exact support. For a given support,
+summing over the choices of the marked pair and all additional positions
+depends only on the directed isomorphism type of that support. There is
+no choice of ordering for comparable points and the incomparable expression
+is symmetric. Summing over supports therefore gives a linear combination
+of the counts in \(D_2,\ldots,D_k\). Mixing equal totals preserves equality.
+
+No probability assumption is involved. Any key collision between unrelated
+types merely requires an extra exact comparison. In particular all members
+of an equal-deck pair lie in the same sorting bucket.
+
+\paragraph{Exact comparison.}
+For each \(k\), scan the \(2^{\binom{k}{2}}\) possible triangular matrices.
+Transitivity requires \(D_j\subseteq D_i\) whenever \(j\in D_i\).
+Group the survivors by the bijection test on the preceding page, using a
+degree multiset key only to narrow the list of possible matches.
+The numbers of card types are \(16,63,318,2045\) for \(k=4,5,6,7\).
+For each candidate order, restrict the full relation to every increasing
+\(k\)-subset and increment the corresponding type count. Compare the entire
+count arrays. No reversal is permitted in classifying a card.
+
+The largest histogram entry is at most \(\binom{13}{7}=1716\) for the
+tested decks. All-subset counts for the upper witnesses are bounded by
+\(2^{13}\). Both fit the unsigned 16-bit counters. A twelve-point triangular
+matrix would take 66 bits. The first seven rows are stored by a checked
+index into their exact prefix list. The primary pass uses 12 prefix bits
+and 45 remaining relation bits. The audit uses 16 and 45. The spare high
+bit records a flag and never forms part of a relation.
+
+\newpage
+\section{An independent all-card audit}
+
+The second pass in \texttt{audit.go} orders past masks numerically,
+without sorting by past size. Among \emph{all} linear extensions choose
+the lexicographically least mask sequence. A strict decrease between
+adjacent rows would force incomparability, since a predecessor's past is
+a proper subset of its successor's past. Swapping the two labels contradicts
+minimality. The twin argument applies unchanged. This pass recomputes
+which adjacent vertices are twins directly from earlier rows.
+
+The alternative classifier enumerates every linear extension of a
+previously unclassified transitive card and gives all those matrices one
+weight. These are exactly its matrices in topological order. For each
+retained order sum the weights of \emph{all} its \(k\)-subsets, appending
+one triangular row at a time. A partial restriction on \(S\) upon adding
+vertex \(i\) acquires the row \(D_i\cap S\), compressed to the ordered
+positions in \(S\). A completed subset contributes once when its last
+vertex is appended. Prefix computations are shared by all their extensions.
+
+Every pair with equal decks must have equal sums. Each group of equal
+sums is tested against its first element by a separate bijection search.
+After mapping a vertex, restrict the available images of each later
+vertex to successors or incomparable points as required. If any order is
+neither isomorphic nor dual to the first, the audit stops. Thus even a
+coincidental equality of sums cannot hide a counterexample.
+
+At \(m=12\) the audit reduces memory by identifying one orientation of
+each nonzero value of
+\[
+\delta(P)=\sum_x\left(\binom{d(x)}2-\binom{u(x)}2\right).
+\]
+Chains of three cancel, so this is the difference of two directed
+three-card counts. It changes sign under reversal. A pair with equal
+decks and negative sign reverses to an equal-deck pair with positive
+sign. The audit retains every zero and positive case, counting each
+positive class twice when checking the published total. Adding a new
+maximal point with past \(D\) changes \(\delta\) by
+\(\binom{|D|}2-\sum_i |D\cap D_i|\), where the sum runs over old vertices.
+The primary pass retains both orientations throughout.
+
+\paragraph{Reproduction.}
+Run the following from the research directory in native PowerShell with
+64-bit Go 1.22 or later. The runs use only the Go standard library.
+\begin{verbatim}
+Set-Location formal/ddf-explorations/ThreeProblems
+.\DeckCensus\Run.ps1 -Mode Both -Workers 8
+\end{verbatim}
+The switches \texttt{-Mode Census} and \texttt{-Mode Audit} select the
+passes separately. Use \texttt{-MaxSize 11} for the smaller replay.
+For the full run allow 60 GB of available memory. All build products
+and caches are local to the ignored \texttt{.build} directory.
+
+\newpage
+\section{Attainment and conclusions}
+
+For \(4\le k\le6\), Wave 18 supplies connected examples on \(2k+2\)
+events. The replay constructs the interiors independently from levels
+\(0,\ldots,k\) and two rows indexed by \(0,1\). Keep row \(s\) only at
+level zero and row one only at level \(k\), retaining both rows at all
+other levels. Compare every even-level vertex to every odd-level vertex
+except same-row neighbours at consecutive levels. Use \(s=0,1\) for
+the two examples.
+
+For \(k=7\), take six minimal vertices and seven maximal vertices.
+The two lists of row masks for the strict comparisons are
+\[
+ (120,102,85,50,25,14),\qquad (120,102,85,50,41,7).
+\]
+Bit \(j\) in row \(i\) means that minimal vertex \(i\) precedes maximal
+vertex \(j\), starting at zero. Each order has 13 interior vertices.
+Add the two bounds to obtain 15 events. This is the height-two witness
+from the separate \texttt{DeckGraphs} computation.
+
+\paragraph{Checks on each witness.}
+The function \texttt{testWitness} checks connectivity, rejects both a
+direct isomorphism and a reversal, compares the entire directed \(k\)-deck
+and counts the four remaining interior profiles directly. For chains and
+antichains it tests whether every pair, respectively no pair, is comparable
+in a given subset. A chain subset has exactly one increasing order.
+For intervals it intersects the future of the lower endpoint with the
+past of the upper endpoint. Degrees are counted jointly. The three-point
+profile follows from the directed deck.
+
+On adjoining both bounds, the chain polynomial gains the factor
+\((1+X)^2\), the antichain polynomial gains \(2X\), and each old
+degree pair increases by \((1,1)\) with the same two new extreme degrees
+on both sides. The new intervals have sizes \(d(x)\), \(u(x)\) for each
+old point \(x\), and \(m\) once. The deck identity on the first page
+transfers all directed decks through \(k\). Hence the bounded witnesses
+meet all five conditions and the connectivity requirement.
+
+\paragraph{Conclusion.}
+The rows \(m=7,9,11,12\), respectively, exclude every smaller candidate
+than these witnesses by isolated-point padding. Adding the two bounds
+gives the four minima through order seven. In fact the pure directed five-deck
+determines every order on five through nine points, and the pure directed
+seven-deck determines every order on seven through twelve points.
+At the last tested sizes for the four- and six-decks the only ambiguity
+in either case is a single pair of mutually dual order types.
+
+\paragraph{Independent replay totals.}
+For \(m=6,\ldots,11\) the second pass examined \(370\), \(2{,}693\),
+\(25{,}752\), \(322{,}452\), \(5{,}270{,}946\), and \(112{,}183{,}539\)
+records. It found one dual tie at seven and at eleven, with no other ties
+between distinct types. At twelve it retained \(1{,}772{,}589{,}569\)
+records with nonnegative \(\delta\). There were \(564{,}921{,}839\)
+distinct retained types, of which \(539{,}969{,}907\) had positive
+\(\delta\). Restoring their reversals gives \(1{,}104{,}891{,}746\).
+No two distinct retained types had equal projected sums. The optional
+\texttt{-ShowDual} switch prints strict past masks for the dual exceptions
+in the primary pass.
+
+\texttt{Projection.lean} proves that equal decks force equal sums for
+any relabelling-invariant matrix weight in an additive commutative
+monoid. Its theorem \texttt{audit\_sound} uses coverage and verification
+of each tied group as explicit hypotheses. The counts above come from
+the executable checks.
+
+\newpage
+\input{Partition.tex}
+
+\newpage
+\appendix
+\section{Why the even cases have a dual exception}
+
+For every even \(k\ge4\) there is a connected \((2k-1)\)-point order
+whose dual is nonisomorphic and has the same directed decks through \(k\).
+This explains the two exceptional rows of the census. Dual pairs do not
+qualify for \(N_k\).
+
+On a path, write \(U\) for a step to a larger point and \(D\) for a step
+to a smaller point. Let \(F_r\) be the alternating word of length \(r\)
+starting with \(D\). Put \(a=k-3,\ b=k-1\) and take the transitive closures
+of the two oriented paths
+\[
+ A=F_a\,UU\,F_b,\qquad B=F_b\,UU\,F_a .
+\]
+Both \(a,b\) are odd, so \(B\) is the reverse word of \(A\), representing
+the dual order read from the other end. Their Hasse diagrams are paths.
+An isomorphism would either preserve the word or reverse it and exchange
+\(U,D\). The repeated \(UU\) is in different positions and neither word
+contains \(DD\). Thus the orders are nonisomorphic.
+
+The only additional comparability is the chord joining the ends of \(UU\).
+A connected induced card with at least two points is either a contiguous
+interval or an interval omitting just the middle of \(UU\) and using the
+chord. We count both kinds as oriented words.
+
+\paragraph{Contiguous intervals.}
+For \(t\le k-1\) edges, a factor containing \(UU\) uses at most
+\(t-2\le a\) other edges, so each possible split fits on both paths.
+Every other factor lies in one of two alternating blocks, the left one
+ending with the first \(U\) and the right one starting with the second.
+Their lengths \(k-2,k\) are interchanged. The left block always starts
+with \(D\), the right with \(U\). For every \(1\le t\le k-1\), extending
+an alternating block of length \(k-2\) by two adds two factors of length
+\(t\), one of each starting letter. Their combined counts therefore agree.
+
+\paragraph{Intervals using the chord.}
+The chord replaces \(UU\) by one \(U\), leaving an alternating path.
+For a \(j\)-card distribute its \(j-2\) extra edges to either side.
+Every split fits both paths if \(j<k\). At \(j=k\) only the two extreme
+splits differ. Each puts all \(k-2\) edges on one side of the chord, so
+both words start with \(U\) because \(k-2\) is even.
+
+\paragraph{Disconnected cards.}
+Induct on size, then on the number \(c\) of connected components.
+For components \(H_1,\ldots,H_c\), multiply the occurrence counts of the
+\(H_i\) and group the ordered choices by their union. Overlap gives smaller
+size. Disjoint choices with a comparison between components give fewer
+components. Both contributions are determined inductively since the
+number of choices within a fixed union depends only on its type.
+The remaining contribution is the desired card count times
+\(\prod_H m_H!\), where \(m_H\) counts components of type \(H\).
+This proves equality through \(k\), including the empty and singleton cards.
+
+\paragraph{Sharpness and profiles.}
+At order \(k+1\) the connected card \(UU F_{k-2}\) occurs once in \(A\)
+and never in \(B\). The right block of \(B\) is too short, and neither
+a chord shortcut nor a reversed traversal can provide the required
+double ascent. The degree profiles agree. There is one minimal and
+one maximal point of each degree one and three, the middle point has
+one predecessor and one successor, and the remaining extrema of degree
+two balance by equality of total in- and out-degree. Duality preserves
+chains, antichains and intervals. The three-point profile follows from
+the deck. Run \texttt{python -B DualPaths.py} to enumerate every card
+through \(k+1\) directly for \(k=4,6,8,10\).
+\end{document}

@@ -1,0 +1,180 @@
+% Section for a document using amsmath and amssymb.
+\section{A resumable fourteen-point search and fifteen-point reductions}
+\label{sec:fourteen-sweep}
+
+The input order is the interior of a bounded causal order. Write
+\(T_n\) for the number of isomorphism classes and \(V_n\) for the number
+of ordinally indecomposable classes. Table~1 of Brinkmann and McKay gives
+\[
+\begin{array}{c|rr}
+n&T_n&V_n\\ \hline
+13&33{,}823{,}827{,}452&31{,}559{,}446{,}774\\
+14&1{,}338{,}193{,}159{,}771&1{,}269{,}310{,}589{,}336\\
+15&68{,}275{,}077{,}901{,}156&65{,}562{,}045{,}668{,}340
+\end{array}
+\]
+
+\paragraph{Structural classes.}
+Use \(I,L,U\) for adjoining an isolate, a least point and a greatest
+point. The degree table detects their applicability. Each operation
+cancels on truncated deck series by induction on subset size and also
+on the four remaining profiles, as detailed in \texttt{NinePilot.txt}.
+At fourteen points all three operations reduce to the complete
+thirteen-point census. Every ordinal decomposition of a fourteen-point
+input likewise suffices: if one factor is larger than nine, all other
+factors together have size at most four and are recognized by their
+degree profiles; cancelling them reduces the problem to at most
+thirteen points. If all factors have size at most nine, their order and
+types reconstruct by \texttt{DeckAll/Nine.tex}. All ordinally
+decomposable orders on at least two points have connected comparability
+graphs. The fourteen-point images of \(I\), of all nontrivial ordinal
+sums, and of the isolate-free small-component family in
+\texttt{NinePilot.txt} are therefore pairwise disjoint.
+
+At fifteen points consider the two-step \(I,L,U\) family and the
+ordinally decomposable orders with no factor larger than thirteen.
+The first has size \(8T_{13}-3T_{12}\). The second has size
+\(T_{15}-V_{15}-2V_{14}\), since an indecomposable fourteen-point
+factor leaves a singleton at exactly one end. Their intersection has
+size \(3T_{13}-2T_{12}\). Indeed, the first operation must be \(L\)
+or \(U\), and deletion must expose another \(L\) or \(U\). Exposing an
+isolate alone would leave an indecomposable fourteen-point factor.
+The initial \(L\) and \(U\) cases each contribute \(2T_{13}-T_{12}\),
+overlapping in \(T_{13}\) doubly bounded orders. In addition there are
+\(67{,}679{,}175\) isolate-free orders with all comparability components
+of size at most nine. This gives \(342{,}492{,}978{,}833\) classes.
+
+The zero-middle and one-middle theorems in \texttt{DeckGraphs} and
+\texttt{DeckAll} eliminate both shapes. To count their additional
+classes, use the isolate-free cases, subtract those with only small
+components, and subtract the ordinally decomposable cases. Among
+isolate-free zero-middle orders the latter are precisely the \(n-1\)
+nontrivial complete two-rank orders. For one middle point, let
+\(A_j\) denote a \(j\)-antichain. The ordinally decomposable cases
+are \(A_a\oplus 1\oplus A_b\), or \(A_a\oplus
+((1\oplus A_b)\sqcup A_c)\), or the duals of the latter, with
+positive subscripts. An indecomposable height-two factor adjoining an
+antichain must have exactly one nonmaximal vertex (or dually one
+nonminimal vertex); these are all such factors. This counts
+\((n-2)+2\binom{n-2}2=(n-2)^2\) orders.
+
+\texttt{NineClasses.py} applies Burnside's lemma to the bipartite
+base, distinguishing selected rows and columns for the unique middle
+point. It derives connected counts by the unique component that
+contains that middle. The additional zero- and one-middle counts
+are respectively \(62{,}894{,}011\) and \(731{,}111{,}478\) at
+fourteen points, and \(1{,}156{,}182{,}280\) and \(14{,}570{,}692{,}986\)
+at fifteen. The resulting structural totals are
+\(103{,}513{,}360{,}560\) and \(358{,}219{,}854{,}099\).
+Direct enumeration through six checks the formulas and their ordinal
+overlaps. The isolate-free one-middle counts agree independently with
+\texttt{DeckAll/Nine.tex}.
+
+\paragraph{Other recognizable types.}
+An isolated two-chain has an edge from joint degree \((0,1)\) to
+\((1,0)\), and every such edge is an isolated two-chain. With at most
+nine distinct degree classes the counts in every degree-to-degree
+comparison block are determined by the nine-deck and degree profile
+using \texttt{Triangular.lean}. Removing one such component from each
+order cancels under disjoint union on deck series, antichain polynomials,
+nonempty chain counts, intervals, and degrees. At fifteen points this
+reduces directly to the completed thirteen-point census. The runner
+implements this nine-color test. A separate sufficient criterion
+also works for larger palettes. Form the cells \((f(x),d(y))\) for
+all degree-class pairs consistent with \(d(x)<d(y)\) and
+\(f(x)>f(y)\). Suppose rows \(A\) and columns \(B\) cover every
+cell except \((1,1)\), with \(1\notin A\cup B\) and
+\(|A|+|B|\le7\). The pair sum of
+\[
+  \prod_{a\in A}(f(x)-a)\prod_{b\in B}(d(y)-b),\qquad x<y,
+\]
+has support at most nine. Its sole nonzero cell is exactly the
+isolated two-chain count times its value at \((1,1)\).
+\texttt{TwoChain.py} finds such covers. Its fixed fifteen-point
+input has twelve degree colors and a connected thirteen-point
+remainder. Rows \(4,5,6\) and columns \(2,4,5\) suffice.
+The runner
+also recognizes the tall indecomposable cases proved in
+\texttt{DeckAll/Nine.tex}. The later rules incorporate the two
+comparable middle points theorem in \texttt{DeckAll/ChainPair.tex},
+as well as its incomparable cases with at most two minima or maxima,
+or three minima each below a middle, or the dual condition.
+These last classes have no assumed global cardinality in the totals.
+
+\paragraph{Fifteen-point representatives.}
+Take a globally determined fourteen-point order \(P\) outside the
+removable, small-component, zero-middle, one-middle and decomposable
+classes. In a shard with zero nine-deck ties after all necessary tests,
+every such \(P\) is determined up to directed isomorphism. The tall,
+two-chain and later two-middle reductions on those shards also give
+directed isomorphism. Each of \(I(P),L(P),U(P)\) is therefore
+determined on fifteen points. These three images are disjoint:
+\(I(P)\) is disconnected, while \(L(P)\) lacks a greatest point
+and \(U(P)\) lacks a least point. Deletion recovers \(P\) uniquely
+in each case. They are outside the previously counted fifteen-point
+families. The isolate admits only one removal; the two endpoint images
+have an indecomposable block of size fourteen. Each has at least two
+middle points. Thus each new representative gives three further
+fifteen-point exclusions without generating any fifteen-point order.
+
+\paragraph{Partition and checkpoint.}
+The archived thirteen-point manifest comprises 11,818 disjoint
+sorted past-degree intervals. For each interval, append one degree
+for each threshold \(300{,}000\), \(4{,}000{,}000\), \(24{,}000{,}000\)
+that its raw count reaches, stopping at fourteen digits. All
+nondecreasing continuations with \(d_i\le i\) are retained.
+The resulting 178,108 intervals partition every fourteen-point
+degree sequence. Larger jobs divide further by later degree digits
+and then by bits of the necessary comparison key. Every possible
+mate shares the same invariant digits and key.
+
+The search tries symmetry-reduced ideals as in \texttt{Partition.tex}.
+It can discard a prefix if its current number of minima already
+exceeds the current number of maxima plus all available future
+vertices. This prevents the prefix from reaching a retained
+orientation. Raw counts refer to terminal labellings reached after
+this additional pruning. Restored type counts retain their previous
+meaning. Each completed job records disjoint structural counts, exact
+isomorphism-class totals, comparison-stage counts and any witnesses.
+The additional two-middle counts carry a per-record rules version;
+the original rules can be replayed.
+
+The Windows runner sets Idle priority, processor affinity and a Job
+Object limit on process commit of at most 12 GiB. It synchronizes the
+checkpoint after each completed interval, rejects concurrent writers
+and truncates an incomplete final line on resume. A soft stop allows
+finished jobs to reach the coordinator before a hard wall-clock cap.
+An unfinished interval restarts in full. Run from \texttt{DeckCensus},
+for example, with the bounded controls
+\begin{verbatim}
+.\NineSweep.ps1 -Seconds 300 -Workers 2 -RamGiB 6 -Rows 4000000
+\end{verbatim}
+\texttt{NineSweepCheck.py} reconstructs the entire interval set from
+the durable thirteen-point archive, checks every row and reports a
+digest of the numerical results. It handles raw or gzip checkpoints.
+The fixed 34 pilot groups and any overlapping subsequent groups are
+counted only once in the exclusion bound.
+
+\paragraph{Bounded sweep result.}
+The two-worker run completed 182 of 178,108 jobs, including one
+independently replayed job already present at startup. With 6 GiB
+of allowed commit and a 900-second cap, its observed peak was
+1,584 MiB and elapsed time was 890.04 seconds. The completed groups
+contain \(1{,}063{,}913{,}682\) restored classes. The first key
+left \(100{,}145{,}760\) candidate pairs, the pair moment
+\(1{,}306{,}507\), the star moment \(857{,}151\), and the additional
+flag \(9{,}194\). No remaining pair had equal eight-decks.
+\texttt{FourteenSweep.jsonl.gz} preserves the exact per-job counts.
+The fixed pilot separately found two eight-deck pairs and distinguished
+both by their nine-decks.
+
+The sweep supplies \(1{,}039{,}526{,}953\) fourteen-point
+representatives outside the fixed pilot and the structural
+families. Together with \(10{,}287{,}768\) from the fixed
+pilot, they yield \(3{,}149{,}444{,}163\) fifteen-point lifts.
+The combined distinct class exclusions are therefore at least
+\[
+ 104{,}563{,}175{,}281\quad(m=14),\qquad
+ 361{,}369{,}298{,}262\quad(m=15).
+\]
+The unrestricted bounds remain \(16\le N_9\le N_9^{\mathrm{conn}}\le18\).

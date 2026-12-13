@@ -1,0 +1,412 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\newcommand{\FC}{\operatorname{FC}}
+\newcommand{\del}{\mathbin{\setminus}}
+\newtheorem{lemma}{Lemma}
+\newtheorem{theorem}{Theorem}
+\title{A finite catalogue for four-set obstructions on ten points}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+\begin{theorem}
+Every family of at least 21 distinct four-sets on ten points is Frankl-complete.
+The computer-assisted proof also supplies the boundary lists used in the
+separate twenty-block calculation.
+\end{theorem}
+
+A family $G$ is Frankl-complete (FC) when every finite union-closed extension
+containing its blocks has an original point in at least half its sets.
+A non-FC family is called an obstruction. Only original points are tested,
+even if the extension has other points. The threshold $\FC(4,n)$ is one
+greater than the largest size of an obstruction on $n$ points.
+Deleting a point means keeping precisely the blocks avoiding it, then
+relabeling the remaining points. Deletion and taking subfamilies preserve
+obstructions. A witnessing extension for the starting family still witnesses
+the required strict deficiencies for all remaining points. This also proves
+the contrapositive used throughout the search. A family containing an FC
+subfamily is FC. We may therefore treat the exact target size in each search.
+
+\section{How a positive exclusion is checked}
+
+For a fixed list of generators $G$ on $[n]$, consider every family $B$ of
+subsets of $[n]$ closed under pairwise union and under adjoining any
+$g\in G$. Given a nonzero vector $w$ of nonnegative integers, put
+\[
+ q(S)=2\sum_{i\in S}w_i-\sum_iw_i,
+ \qquad Q(B)=\sum_{S\in B} q(S).
+\]
+If $Q(B)\geq0$ for all such $B$, then $G$ is FC. Indeed, group the sets in
+an extension by their common part outside $[n]$. Each group projects
+injectively onto a family $B$ with these two closure properties. Summing
+their inequalities rules out strict deficiency at every original point of
+positive weight. This is the sufficient direction of Poonen's criterion.
+
+The integer search in \texttt{FCPositive/proof.cpp} assigns one vertex to
+each subset. Join the source to each negative-cost vertex with capacity
+$-q(S)$ and each positive-cost vertex to the sink with capacity $q(S)$.
+Let $M=\sum_{q(S)<0}-q(S)$. An implication $S\Rightarrow T$ is an arc
+of capacity $M$ from $S$ to $T$. Thus any cut of value less than $M$
+respects all these implications. The cost arcs of the cut with selected
+vertices $B$ on its source side contribute exactly $M+Q(B)$. The same
+capacity forces membership by a source arc and exclusion by a sink arc.
+
+Initially the implications include adjoining each generator, with redundant
+arcs optionally discarded. Forced-in sets can also be adjoined to any
+selected set. A flow of value $M$ excludes a negative test at that node.
+Otherwise a violating union in the relaxed cut suggests a set $s$ to branch
+on. The two branches require membership and nonmembership. The latter
+can exclude the orbit of $s$ under any generators-and-weights preserving
+permutations that preserve previous decisions. If a possible test meets
+this orbit, such a permutation takes it to the membership branch without
+changing its share. Omitting any valid implication or symmetry only weakens
+pruning. The algorithm accepts a weight vector only after closing every
+branch by a flow bound. It uses integer capacities throughout.
+
+\section{Seven and eight points}
+
+The starting data are the candidate masks and proposed integer weights in
+Mingchang Liu's published V1 index \cite{liu}. The file is pinned by its
+SHA-256 digest in \texttt{prepare.py}. There is no reliance on the correctness
+of the index labels. The putative obstruction rows are compared against
+recomputed coverage sets. Every positive row used to exclude a family is
+checked by a fresh integer search. No published proof trees are needed.
+
+A point subset is an integer with its member bits set. Four-sets are ordered
+by increasing numeric mask. A family on seven or eight points is a bit
+vector in that order. For the small dense tables, the zero-based positions
+$i_1<\cdots<i_k$ are indexed injectively by $\sum_{j=1}^k\binom{i_j}{j}$.
+Other tables store the full key and check equality after hashing.
+To identify isomorphism classes, order points by degree and their sorted
+multisets of pairs (codegree with the neighbour, degree of the neighbour).
+Permute within equal classes and retain the least sorted block list.
+Transpositions verified to preserve the blocks allow a fixed ordering of
+interchangeable points. All representatives are actual permutations.
+For restriction lookups every labeling is included.
+
+On seven points start at the empty family. Adjoin every missing block to
+each surviving class, keeping a class only if every one-block deletion
+survived the previous layer and it has no applicable positive exclusion.
+An obstruction has such a parent and passes all these tests. The calculation
+in \texttt{foundation.cpp} gives the following counts.
+\[
+\begin{array}{c|rrrrrrrrrr}
+ \text{Blocks}&1&2&3&4&5&6&7&8&9&10\\ \hline
+ \text{Retained}&1&3&10&38&126&111&16&3&1&0\\
+ \text{Direct positive tests}&0&0&0&0&11&280&52&0&0&1
+\end{array}
+\]
+In particular, the 309 nonempty retained types cover every possible
+obstruction. No conclusion about the status of a retained type is needed.
+
+For each vertex augmentation, choose a point of minimum degree $d$ in an
+$m$-block family on $n$ points. The degree sum is $4m$, so $nd\leq4m$.
+The base obtained by deletion has size $m-d$. For every representative of
+such a base, try every $d$-subset of the triples on the old points as the
+incident blocks of the new point. A prefix can be discarded if a restriction
+already contains an FC family. With $r$ triples still to choose, each old
+degree $d_i$ must satisfy $d_i+r\geq d$ and $d_i\leq4m-(n-1)d$.
+Also $\sum_i\max(0,d-d_i)\leq3r$. All these tests are necessary.
+
+On eight points, a nine-block obstruction has $d\leq4$. Its seven-point
+base has between five and nine blocks. This gives 257 bases. Use the
+seven-point coverage just obtained and 630 certified eight-point positive
+patterns with five, six or seven blocks. Every subset of these sizes is
+checked at the final step. This seed calculation never uses the proposed
+eight-point boundary list as a pruning test. There are 631,315 visited
+prefixes, 1,269 completed labeled augmentations after all tests and 360
+classes. Direct positive tests remove 308 of them, leaving 52. For sizes
+ten through twelve revert to one-block augmentation with all immediate
+deletions checked, together with the seven-point restrictions. The retained
+counts are 13, 3 and 0. Only one further direct positive test is needed,
+at size twelve. Thus the eight-point boundary consists of 68 possible
+classes at sizes nine to eleven, and no obstruction has twelve blocks.
+
+The total number of verified local weight vectors is
+$344+630+308+1=1,283$. The recorded build visits 1,680,445 search nodes.
+The smaller eight-point layers of sizes seven and eight, needed as possible
+bases later, are also generated by minimum-degree augmentation from seven
+points. They contain 10,924 and 9,002 types respectively. These are
+deliberately upper covers.
+
+\section{Nine points}
+
+For $m=16,15,14,13$, the minimum-degree inequality gives the smallest
+possible base sizes $9,9,8,8$, respectively. Thus only the eight-point lists
+already proved sufficient are needed. At every prefix check seven- and
+eight-point restrictions containing the new vertex. On eight points use
+the boundary for sizes nine and above, and the certified small patterns
+otherwise. At a leaf with at most eight blocks in a given restriction, test
+all its five-, six- and seven-block subfamilies for those patterns.
+Restrictions avoiding the new point inherit coverage from the base.
+The following counts are from \texttt{augment.cpp}.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+Blocks& Bases& Visited prefixes& Accepted augmentations& Classes\\
+\midrule
+16&68&168,114&0&0\\
+15&68&280,866&62&14\\
+14&9,070&370,039,731&1,429&243\\
+13&9,070&455,919,826&286,415&55,396\\
+\bottomrule
+\end{tabular}
+\end{center}
+The empty first row proves $\FC(4,9)\leq16$. Larger obstructions would
+contain one with exactly sixteen blocks.
+
+For the separate twenty-block computation, \texttt{Weights8.txt} contains
+1,416 additional eight-point, eight-block positive certificates. Each row
+gives the ground size, number of blocks, block masks and a proposed integer
+weight vector in point order. The weights were found by repeatedly averaging
+a trial vector with the upper bounds on each coordinate from single-point
+stable tests, then rounding positive multiples of the result. Only the
+subsequent exhaustive integer checks enter the proof. They visit 1,822,284
+nodes. Removing each thirteen-block source with such a vertex deletion
+leaves 3,803 possible classes. The 21-block calculation below uses the
+full list of 55,396.
+
+\section{Twenty-one blocks on ten points}
+
+A minimum-degree point has degree at most eight. Since its deletion leaves
+at most fifteen blocks, it has degree at least six. For degree six or seven,
+ordinary augmentation from the 257 bases of sizes fourteen and fifteen
+visits 16,861,280 prefixes. Seven accepted augmentations reduce to two
+classes. The weights for these two classes are respectively the all-ones
+vector and $(8,8,5,5,5,5,8,4,12,12)$ in the exact mask order recorded in
+\texttt{verify.py}. Both pass the integer test and a replay of the resulting
+trees.
+
+\begin{lemma}
+Suppose the minimum degree is eight and every two-point deletion leaves at
+most eleven blocks. There exist distinct points $x,y,z$ of degree eight
+with codegrees $c_{xy}\geq3$ and $c_{xz}\geq2$.
+\end{lemma}
+
+\begin{proof}
+Let $L$ consist of the degree-eight points, $l=|L|$. The degree sum is
+84, so $6\leq l\leq10$. For each block $g$ put $t_g=|g\cap L|$. Count
+ordered pairs, including equal pairs, with $c_{xx}=8$ for $x\in L$.
+For every nonnegative integer $t$ one has $t^2+6\geq5t$. Consequently
+\[
+ \sum_{x,y\in L} c_{xy} = \sum_g t_g^2
+ \geq 5\sum_g t_g - 126 = 40l - 126.
+\]
+Two distinct points in $L$ leave $5+c_{xy}$ blocks on deletion, so their
+codegree is at most six. If there were no such triple, each row on $L$
+would have off-diagonal entries at most two, or one entry between three
+and six and all other off-diagonal entries at most one. Its total would
+be at most $\max(8+2(l-1),8+6+l-2)=2l+6$. But $40l-126>l(2l+6)$
+for $6\leq l\leq10$.
+\end{proof}
+
+Write $H=G\del x$ for the family after deletion, with thirteen blocks.
+The degrees of $y,z$ in $H$ are at most five and six. For each such
+marked point $i$, write $B_i=H\del i$. The family $G\del i$ also has
+thirteen blocks. Thus the new triples avoiding $i$ must be listed among
+the ways to extend $B_i$ back to a thirteen-block source. The program
+\texttt{join.cpp} builds this list from all thirteen-block sources with
+a marked point of degree at most six. In canonicalizing $B_i$, it retains
+\emph{all} images of the marked triples attaining the minimum core key.
+Composing those maps with one inverse core map therefore recovers every
+possible labeling over a given $B_i$.
+
+For each source, order marked points by extension-list length. One may use
+the first eligible low-degree $y$ and then the first eligible low-degree
+$z$ distinct from $y$. Earlier eligible skipped points must have degree at
+least nine in $G$, and there can be at most four. The two choices of
+extension must agree on all triples avoiding both points. Their union
+leaves only triples of the form $\{y,z,i\}$ undetermined. Each remaining
+point $i$ can gain at most one unit, so deficits larger than one rule out a
+completion and deficits of one force a triple. Enumerate all remaining
+choices to reach eight triples. Check every further applicable degree-eight
+deletion against its extension list, followed by all seven- and eight-point
+restrictions. There are 16,343 distinct marked cores, 590,878 oriented
+extensions and 621,253 degree-feasible completions in the recorded run.
+Of these, 9,744 pass the alternate-deletion checks and none passes all
+local restrictions. This finishes the proof.
+
+\section{Reproduction and scope}
+
+Run \texttt{python verify.py} from the \texttt{FCExact} directory using
+native Windows Python and \texttt{clang++} with C++20 and unsigned
+128-bit integer support. Generated files remain in \texttt{.build}.
+The V1 JSON index is bundled as \texttt{LiuV1.json.gz} with its original
+MIT license in \texttt{LiuLicense.txt}. The script checks the digest of the
+uncompressed data, rebuilds the local and larger lists, verifies the
+supplement, and checks the two twenty-one-block cases. The companion
+\texttt{FCSearch} and \texttt{FCPositive} computations handle twenty
+blocks. \texttt{TwentyOne.lean} proves the degree split and the
+three-point lemma. The full threshold replay in the Python script uses the finite enumerations
+and the integer flow checks as separate computer-assisted arguments.
+
+
+\section*{Kernel coverage and small marked families}
+
+The research namespace \texttt{ThreeProblems.FCExact.Catalogue} represents
+a family by a list of subset masks. The predicate
+\texttt{Covers} $n\ k\ R$ says that every deficient four-uniform family
+of cardinality $k$ on $n$ labels is carried to a member of $R$ by a
+point permutation. For a one-block extension, the witness gives a
+permutation and an index into either a positive table or the next
+retained table. A positive row must be included after relabeling.
+A retained row must equal the entire extension. The proof removes one
+block, applies coverage at the previous size, extends the relabeling,
+and uses heredity under subfamily inclusion. The kernel checks both
+the permutation fields and the required comparisons. The conclusion
+does not assume that a retained representative is deficient.
+
+For the seven- and eight-block boundary on eight points, write $m$
+for the number of blocks and $d$ for the minimum vertex degree.
+Deleting a vertex of degree $d$ leaves a seven-point base of size
+$m-d$. The marked blocks are indexed by the $35$ triples on seven
+points. Since $8d\leq4m$, the required base sizes are $4,5,6,7$ at
+$m=7$ and $4,5,6,7,8$ at $m=8$. Each old vertex occurs in at least
+$d$ and at most $4m-7d$ blocks. A partial augmentation already violates
+a lower bound if more than $m-d$ known blocks avoid that vertex, and
+it violates an upper bound if more than $4m-7d$ known blocks contain
+it. These tests are hereditary as marked triples are added.
+
+\begin{center}
+\begin{tabular}{r|r|r|r|r}
+$m$ & Seven-point bases & Retained marked cases & Isomorphism types &
+Selected clauses\\ \hline
+7 & 291 & 36,525 & 10,924 & 105,839\\
+8 & 294 & 30,742 & 9,002 & 197,853
+\end{tabular}
+\end{center}
+
+The standalone programs \texttt{SmallWitness.cpp} and
+\texttt{SmallReduce.cpp} propose the clause lists in this table.
+The module \texttt{FCExact.SmallCoverage} proves the validity of each
+form of clause and the marked-vertex reconstruction. The two bounds on
+partial degrees are formalized in \texttt{FCExact.SmallDegree}.
+The four- and five-layer reductions are \texttt{reduce\_small7} and
+\texttt{reduce\_small8} in \texttt{FCExact.SmallReduction}.
+\texttt{SmallCases.py} turns proposed clauses into independent Lean
+inputs so that the numerical completeness checks can be replayed.
+The population counts are the native enumeration results.
+
+For the cap-three regular case, the seven-block seed has minimum vertex
+degree at least two and every pair lies in at most three blocks. Its
+minimum degree is therefore two or three, so the old seven-point base
+has four or five blocks. The new restricted enumeration leaves 6,520
+marked completions in 1,844 classes. Its 38,156 clauses comprise 6,520
+equalities, 14,614 single-vertex degree rejections, 3,312 pair-degree
+rejections, 212 seven-point positive containments and 13,498 eight-point
+positive containments. The seven-point containments use nine of the
+eleven certified five-block patterns. The eight-point containments use
+10 five-block patterns, 417 six-block patterns and 15 seven-block
+patterns. Their indices are recorded in \texttt{CapData.lean}.
+\texttt{ReplayCapThree.ps1} builds the input and replays the separate
+seven-point base and eight-point augmentation modules.
+
+The upper layers also admit a separate deletion proof. Starting from
+the 52 nine-block rows on eight points, try all 3,172 one-block
+extensions. A failed extension usually has a nine-block deletion whose
+multiset of intersection profiles differs from every retained row.
+The numerical invariant is
+\[
+ I(A)=\sum_{b\in A}\left(\sum_{a\in A}32^{|a\cap b|}\right)^2.
+\]
+Three values of $I$ call for further refinement using weighted
+intersection profiles and, at one value, a point-codegree count.
+There are 120 placements of ten-block retained rows and one
+placement of a certified seven-point ten-block positive row. Each
+of the other 3,051 extensions has a disallowed deletion. At eleven
+blocks 28 of 780 extensions are retained placements and all 752
+others have a disallowed intersection invariant. At twelve blocks two
+of 177 extensions are placements of the single certified twelve-block
+positive row. Each of the other 175 has an eleven-block deletion with
+a disallowed degree sequence. This proof uses the nine-block seed and
+only the two indicated positive rows. \texttt{Hereditary.py} generates
+its proposed permutations and deletions. The modules
+\texttt{EightHereditary} and \texttt{EightHer10}, \texttt{EightHer11},
+\texttt{EightHer12} give the invariant arguments and the corresponding
+finite replay inputs.
+
+An alternative calculation retains all 360 rows of the original
+nine-block seed before its 308 direct positivity tests. Keeping
+the seven-point restrictions and the single already confirmed
+twelve-block positive row, the all-deletions rule now gives
+$37,11,4,1,0$ representatives at sizes $10$ through $14$.
+Both the two-row and five-row lists below use zero-based indices in
+the eight-point positive array from \texttt{EightData.lean}.
+Each of the four twelve-block rows contains an image of index 600 or
+934. On nine points the 413 nonempty old bases of sizes nine through
+thirteen give 2,428,226 visited prefixes, 256 accepted labelled
+augmentations and 50 isomorphism types at size sixteen. Each has
+an eight-point subfamily isomorphic to one of the five rows
+with indices $1,9,293,306,934$. Thus the proof of the nine-point upper
+bound can replace the 308 direct nine-block positivity tests by five.
+The widened proof retains the seven-point boundary and the 630
+eight-point patterns of sizes five through seven.
+\texttt{WeakUpper.cpp} reproduces both finite searches and reconstructs
+the inverse permutations for the four and fifty containments.
+The command \verb|python verify.py --only widened| rebuilds this
+alternative argument independently, validating 981 local weight vectors
+in 1,330,167 search nodes and checking the written permutations.
+\texttt{WeakSeed.lean} interprets the original marked-vertex
+certificates with the larger survivor table by using equality of
+cardinalities whenever a full-size pattern is included.
+
+The public lower bounds on seven and eight points are proved in
+\texttt{FCExact.Lower}. On nine points the fifteen masks in
+\texttt{FCExact.NineLower} embed into the publicly certified
+thirty-four-block thirteen-point obstruction via $i\mapsto i+4$.
+Pulling its deficient extension back along this embedding gives
+$16\leq\operatorname{FC}(4,9)$ without requiring a new numerical
+separator.
+
+The three eleven-block eight-point rows in Table~\ref{tab:eight-point-extremal}
+all admit independent strict multipliers. For each label $i$, the stable
+test consists of all subsets omitting $i$ together with the up-set of a
+short list of masks. The multiplier vector combines the eight signed
+frequency rows. In each case the eight resulting coordinates equal the
+negative integer in the last column. The exact up-set generators are
+given in \texttt{EightExtremal.lean}.
+\begin{table}[ht]
+\centering
+\begin{tabular}{rll}
+\hline
+First mask & Multiplier vector in label order & Sum per coordinate\\
+\hline
+15 & $(2656,10864,10864,10864,31689,38544,86933,86933)$ & $-13552$\\
+201 & $(24,24,24,592,592,629,3606,3606)$ & $-32$\\
+202 & $(52,5980,5980,17606,29956,29956,139345,139345)$ & $-5408$\\
+\hline
+\end{tabular}
+\caption{Strict deficiency multipliers for the three eight-point rows with eleven blocks.}
+\label{tab:eight-point-extremal}
+\end{table}
+
+Among the fourteen fifteen-block nine-point representatives, precisely
+the displayed old obstruction is deficient. Seven of the other rows
+contain an image of the seven-block positive family
+$[78,102,113,393,394,404,432]$. Five contain images of the certified
+nine-point sources used for the ten-point residual families. The last
+contains the ten-block three-input source indexed 88 in the direct
+anchor table. \texttt{NineExtremal.lean} checks all thirteen
+permutations and contains the classification theorem.
+
+There is also a direct eight-point threshold calculation. At twelve
+blocks a point of minimum degree leaves one of 131 seven-point bases
+with six through nine blocks. Imposing the seven-point catalogue
+condition on every other deletion admits 480 marked presentations, or
+100 families up to label permutation. All 100 contain a positive
+eight-point family from the eleven zero-based indices
+$42,129,278,293,306,406,480,590,607,936,938$.
+\texttt{Twelve.cpp} reproduces the presentations and returns an
+explicit permutation and source for every remaining family.
+
+\begin{thebibliography}{1}
+\bibitem{liu}
+Mingchang Liu, \emph{Frankl-complete sunflowers and extremal families of
+four-sets}, version 1, sections 5 and 6,
+\href{https://doi.org/10.5281/zenodo.22702735}{Zenodo record}.
+The \href{https://github.com/michaeliu4/frankl-complete-four-sets/blob/V1/fc49/certificate_index.json}{V1 certificate index}
+provides the input masks and proposed local weights.
+\end{thebibliography}
+\end{document}

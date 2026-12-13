@@ -1,0 +1,806 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.007",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.007",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "a5e2e7ba092148c55652653bb87b7004f10d91f9a38dc8c753c509d57ca17fc7"
+    },
+    "text": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν",
+    "status": "extant",
+    "editionRef": "PHIL.SC.007 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.007",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "8e0fc873cbe74f762e3aaf8c83108817a7e5baa0e2f6eb2de628edec2f596568"
+    },
+    "text": "P46 has a large lacuna across Romans 6:14-8:15 and does not witness Rom 6:23. Sinaiticus (א), Alexandrinus (A), Vaticanus (B), Ephraemi (C), and Claromontanus (D) uniformly attest both verbless clauses, plural ὀψώνια, singular χάρισμα, and the restriction of αἰώνιος to ζωή. In Hellenistic Jewish Greek, 1 Macc 3:28 and 14:32 use ὀψώνια for military pay, while Wisdom 1:12-2:24 contrasts death brought on by unrighteousness with life and incorruption granted by God. First John 5:11-12 similarly locates ζωὴ αἰώνιος strictly as a divine gift possessed in the Son.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.007 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 6:23",
+     "startToken": "45006023002",
+     "endToken": "45006023002",
+     "sourceHash": "c51475aa7fc253ea0eb059083fbad7321e9460839455f5059957920fe79ceafa"
+    },
+    "text": "γάρ",
+    "status": "extant",
+    "editionRef": "SRC.NT.PAUL.ROM.6.23, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "1JN 5:11",
+     "startToken": "62005011001",
+     "endToken": "62005011001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.1JOHN.5.11-13, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.ALEXANDRINUS",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "4eaf6031dc1bd2c3c10aa90ef71cf92d7389a55f1296811d911cf04e5e71f0b2"
+    },
+    "text": "Codex Alexandrinus, the longer ending of Mark",
+    "status": "extant",
+    "editionRef": "SRC.HISX.ALEXANDRINUS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.007",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "e94912b8b9462b154920fea8f7c70d6becdf0ba47fb18a45a748662947efe8c1"
+    },
+    "text": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Ruled Out\nRomans 6:23 presents eternal life as earned compensation (ὀψώνια) paid out for human service\nPaul intentionally breaks his own parallelism in the second clause, replacing ὀψώνια (‘wages’) with χάρισμα (‘free gift’), explicitly ruling out a wage economy for eternal life.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.007 verdict 1, R.PHIL.SC007.R1, SRC.NT.PAUL.ROM.6.23"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.007",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "bbc3cf473e498287f2afa4064e1ec70ee66cfd286dda0e61623bb7f7230e8dfd"
+    },
+    "text": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Ruled Out\nRomans 6:23 explicitly attaches the modifier αἰώνιος to θάνατος to assert endless conscious dying\nThe transmitted Greek writes unmodified θάνατος in the first clause and restricts αἰώνιος exclusively to ζωή in the second. Asserting unending conscious death adds both a modifier and a persistence premise absent from the text.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.007 verdict 2, R.PHIL.SC007.R2, SRC.NT.PAUL.ROM.6.23"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.007",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "3e15471566b98685960725e1916e14f3b7082d13f0f130b533f583057e3df89b"
+    },
+    "text": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Admissible\nDeath as terminal cessation of life contrasted with eternal life sustained solely as God's gift\nDirectly sustained by the ordinary mortal sense of θάνατος, the end-point phrasing τὸ τέλος in v. 21, and the presentation of enduring life as a χάρισμα in Christ rather than an innate trait.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.007 verdict 3, R.PAUL.ROM.6.23.CESSATION, SRC.NT.PAUL.ROM.6.23"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.007",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "c67e73f8b8b9344e4c02e73e19646a4b6a8d7dd49bdcf01cbda055e53f333113"
+    },
+    "text": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Admissible\nDeath as relational estrangement from God contrasted with communion in Christ\nSupported by Paul's relational dead/alive language in Rom 6:2, 11, 13 and the locative phrase ἐν Χριστῷ Ἰησοῦ; extending estrangement into unending conscious existence requires a separate ontological premise.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.007 verdict 4, R.PAUL.ROM.6.23.SEPARATION, SRC.NT.PAUL.ROM.6.23"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.007",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "6f3233d96752988417f44d6459fdb401a7c0665f820d10b7ca12d53b21ea92e9"
+    },
+    "text": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Admissible\nUnending life is a gift located in union with the Son rather than an autonomous possession\nMatches Rom 6:23's χάρισμα … ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ directly in Johannine vocabulary (1 John 5:11-12).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.007 verdict 5, R.CR.1JOHN5.CONDITIONAL_LIFE_IN_THE_SON, SRC.NT.CR.1JOHN.5.11-13"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Paul intentionally breaks his own parallelism in the second clause, replacing ὀψώνια (‘wages’) with χάρισμα (‘free gift’), explicitly ruling out a wage economy for eternal life.",
+    "citation": "PHIL.SC.007 verdict 1, R.PHIL.SC007.R1, SRC.NT.PAUL.ROM.6.23",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The transmitted Greek writes unmodified θάνατος in the first clause and restricts αἰώνιος exclusively to ζωή in the second. Asserting unending conscious death adds both a modifier and a persistence premise absent from the text.",
+    "citation": "PHIL.SC.007 verdict 2, R.PHIL.SC007.R2, SRC.NT.PAUL.ROM.6.23",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν",
+      "senseId": "R.PAUL.ROM.6.23.CESSATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by the ordinary mortal sense of θάνατος, the end-point phrasing τὸ τέλος in v. 21, and the presentation of enduring life as a χάρισμα in Christ rather than an innate trait.",
+    "citation": "PHIL.SC.007 verdict 3, R.PAUL.ROM.6.23.CESSATION, SRC.NT.PAUL.ROM.6.23",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν",
+      "senseId": "R.PAUL.ROM.6.23.SEPARATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Supported by Paul's relational dead/alive language in Rom 6:2, 11, 13 and the locative phrase ἐν Χριστῷ Ἰησοῦ; extending estrangement into unending conscious existence requires a separate ontological premise.",
+    "citation": "PHIL.SC.007 verdict 4, R.PAUL.ROM.6.23.SEPARATION, SRC.NT.PAUL.ROM.6.23",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν",
+      "senseId": "R.CR.1JOHN5.CONDITIONAL_LIFE_IN_THE_SON"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Matches Rom 6:23's χάρισμα … ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ directly in Johannine vocabulary (1 John 5:11-12).",
+    "citation": "PHIL.SC.007 verdict 5, R.CR.1JOHN5.CONDITIONAL_LIFE_IN_THE_SON, SRC.NT.CR.1JOHN.5.11-13",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "P46 has a large lacuna across Romans 6:14-8:15 and does not witness Rom 6:23. Sinaiticus (א), Alexandrinus (A), Vaticanus (B), Ephraemi (C), and Claromontanus (D) uniformly attest both verbless clauses, plural ὀψώνια, singular χάρισμα, and the restriction of αἰώνιος to ζωή. In Hellenistic Jewish Greek, 1 Macc 3:28 and 14:32 use ὀψώνια for military pay, while Wisdom 1:12-2:24 contrasts death brought on by unrighteousness with life and incorruption granted by God. First John 5:11-12 similarly locates ζωὴ αἰώνιος strictly as a divine gift possessed in the Son."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "γάρ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Codex Alexandrinus, the longer ending of Mark"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Romans 6:23 presents eternal life as earned compensation (ὀψώνια) paid out for human service",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Ruled Out\nRomans 6:23 presents eternal life as earned compensation (ὀψώνια) paid out for human service\nPaul intentionally breaks his own parallelism in the second clause, replacing ὀψώνια (‘wages’) with χάρισμα (‘free gift’), explicitly ruling out a wage economy for eternal life."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Romans 6:23 presents eternal life as earned compensation (ὀψώνια) paid out for human service",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Ruled Out\nRomans 6:23 presents eternal life as earned compensation (ὀψώνια) paid out for human service\nPaul intentionally breaks his own parallelism in the second clause, replacing ὀψώνια (‘wages’) with χάρισμα (‘free gift’), explicitly ruling out a wage economy for eternal life."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. Romans 6:23 explicitly attaches the modifier αἰώνιος to θάνατος to assert endless conscious dying",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Ruled Out\nRomans 6:23 explicitly attaches the modifier αἰώνιος to θάνατος to assert endless conscious dying\nThe transmitted Greek writes unmodified θάνατος in the first clause and restricts αἰώνιος exclusively to ζωή in the second. Asserting unending conscious death adds both a modifier and a persistence premise absent from the text."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of Romans 6:23 explicitly attaches the modifier αἰώνιος to θάνατος to assert endless conscious dying",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Ruled Out\nRomans 6:23 explicitly attaches the modifier αἰώνιος to θάνατος to assert endless conscious dying\nThe transmitted Greek writes unmodified θάνατος in the first clause and restricts αἰώνιος exclusively to ζωή in the second. Asserting unending conscious death adds both a modifier and a persistence premise absent from the text."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Death as terminal cessation of life contrasted with eternal life sustained solely as God's gift",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Admissible\nDeath as terminal cessation of life contrasted with eternal life sustained solely as God's gift\nDirectly sustained by the ordinary mortal sense of θάνατος, the end-point phrasing τὸ τέλος in v. 21, and the presentation of enduring life as a χάρισμα in Christ rather than an innate trait."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Death as terminal cessation of life contrasted with eternal life sustained solely as God's gift",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Admissible\nDeath as terminal cessation of life contrasted with eternal life sustained solely as God's gift\nDirectly sustained by the ordinary mortal sense of θάνατος, the end-point phrasing τὸ τέλος in v. 21, and the presentation of enduring life as a χάρισμα in Christ rather than an innate trait."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Death as relational estrangement from God contrasted with communion in Christ",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Admissible\nDeath as relational estrangement from God contrasted with communion in Christ\nSupported by Paul's relational dead/alive language in Rom 6:2, 11, 13 and the locative phrase ἐν Χριστῷ Ἰησοῦ; extending estrangement into unending conscious existence requires a separate ontological premise."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Death as relational estrangement from God contrasted with communion in Christ",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Admissible\nDeath as relational estrangement from God contrasted with communion in Christ\nSupported by Paul's relational dead/alive language in Rom 6:2, 11, 13 and the locative phrase ἐν Χριστῷ Ἰησοῦ; extending estrangement into unending conscious existence requires a separate ontological premise."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Unending life is a gift located in union with the Son rather than an autonomous possession",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Admissible\nUnending life is a gift located in union with the Son rather than an autonomous possession\nMatches Rom 6:23's χάρισμα … ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ directly in Johannine vocabulary (1 John 5:11-12)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Unending life is a gift located in union with the Son rather than an autonomous possession",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν\nLinguistically Admissible\nUnending life is a gift located in union with the Son rather than an autonomous possession\nMatches Rom 6:23's χάρισμα … ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ directly in Johannine vocabulary (1 John 5:11-12)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.007",
+    "hingeOrDomain": "Wages versus free gift and the conditional-life contrast",
+    "title": "Romans 6:23: earned military ration (opsōnia) versus free gift (charisma)",
+    "sourceIds": [
+     "SRC.NT.PAUL.ROM.6.23",
+     "SRC.NT.CR.1JOHN.5.11-13",
+     "SRC.HIS.SINAITICUS.VATICANUS",
+     "SRC.HISX.ALEXANDRINUS"
+    ],
+    "language": "Greek",
+    "originalPhrase": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν",
+    "transliteration": "ta gar opsōnia tēs hamartias thanatos, to de charisma tou theou zōē aiōnios en Christōi Iēsou tōi kyriōi hēmōn",
+    "morphologicalAndSyntacticAnalysis": "Two balanced verbless clauses joined by adversative δέ conclude Paul's master-slave argument in Rom 6:15-22. In the first clause, nominative neuter plural ὀψώνια denotes a soldier's daily ration allowance or earned wages (Luke 3:14; 1 Cor 9:7; 2 Cor 11:8; Polybius, Histories 6.39.12), paid out by personified sin (τῆς ἁμαρτίας, genitive of source) as the bare masculine predicate nominative θάνατος (‘death’). In the second clause Paul deliberately breaks lexical symmetry: God does not pay ὀψώνια, but bestows a singular neuter χάρισμα (‘free gift, gracious bestowal’). Furthermore, only the second predicate carries the adjective αἰώνιος (ζωὴ αἰώνιος), explicitly anchored relationally ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν. Because Rom 6 uses death/life imagery both for relational allegiance (vv. 2, 11, 13) and for terminal end (τὸ τέλος ἐκείνων θάνατος, v. 21), both final cessation and spiritual separation remain within the lexical range of θάνατος, whereas treating eternal life as an earned stipend or predicating αἰώνιος of θάνατος contradicts the wording.",
+    "secondTempleAndManuscriptEvidence": "P46 has a large lacuna across Romans 6:14-8:15 and does not witness Rom 6:23. Sinaiticus (א), Alexandrinus (A), Vaticanus (B), Ephraemi (C), and Claromontanus (D) uniformly attest both verbless clauses, plural ὀψώνια, singular χάρισμα, and the restriction of αἰώνιος to ζωή. In Hellenistic Jewish Greek, 1 Macc 3:28 and 14:32 use ὀψώνια for military pay, while Wisdom 1:12-2:24 contrasts death brought on by unrighteousness with life and incorruption granted by God. First John 5:11-12 similarly locates ζωὴ αἰώνιος strictly as a divine gift possessed in the Son.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.SC007.R1",
+      "readingLabel": "Romans 6:23 presents eternal life as earned compensation (ὀψώνια) paid out for human service",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Paul intentionally breaks his own parallelism in the second clause, replacing ὀψώνια (‘wages’) with χάρισμα (‘free gift’), explicitly ruling out a wage economy for eternal life."
+     },
+     {
+      "readingId": "R.PHIL.SC007.R2",
+      "readingLabel": "Romans 6:23 explicitly attaches the modifier αἰώνιος to θάνατος to assert endless conscious dying",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The transmitted Greek writes unmodified θάνατος in the first clause and restricts αἰώνιος exclusively to ζωή in the second. Asserting unending conscious death adds both a modifier and a persistence premise absent from the text."
+     },
+     {
+      "readingId": "R.PAUL.ROM.6.23.CESSATION",
+      "readingLabel": "Death as terminal cessation of life contrasted with eternal life sustained solely as God's gift",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by the ordinary mortal sense of θάνατος, the end-point phrasing τὸ τέλος in v. 21, and the presentation of enduring life as a χάρισμα in Christ rather than an innate trait."
+     },
+     {
+      "readingId": "R.PAUL.ROM.6.23.SEPARATION",
+      "readingLabel": "Death as relational estrangement from God contrasted with communion in Christ",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Supported by Paul's relational dead/alive language in Rom 6:2, 11, 13 and the locative phrase ἐν Χριστῷ Ἰησοῦ; extending estrangement into unending conscious existence requires a separate ontological premise."
+     },
+     {
+      "readingId": "R.CR.1JOHN5.CONDITIONAL_LIFE_IN_THE_SON",
+      "readingLabel": "Unending life is a gift located in union with the Son rather than an autonomous possession",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Matches Rom 6:23's χάρισμα … ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ directly in Johannine vocabulary (1 John 5:11-12)."
+     }
+    ],
+    "frictionResolutionSummary": "Romans 6:23 breaks verbal symmetry so that eternal life appears strictly as a free gift (χάρισμα) in Christ while sin pays bare death (θάνατος). In the conditional-immortality formalization, a person remains alive at any epoch if and only if sustained by the conditional grant, modeling continuing life as gift-dependent rather than autonomous.",
+    "formalWitnessTheorem": "DDF.Rivals.ConditionalImmortalitySteelman.conditional_gift_iff_alive",
+    "witnessModuleName": "DDF.Rivals.ConditionalImmortalitySteelman",
+    "witnessTypeSignature": "∀ {P : Type u_1} (f : DDF.Rivals.ConditionalImmortalitySteelman.Facts P) (w : DDF.Rivals.ConditionalImmortalitySteelman.History P) (p : P) (t : Nat), Iff (DDF.Rivals.ConditionalImmortalitySteelman.Sustained f DDF.Rivals.ConditionalImmortalitySteelman.conditionalGrant w p t) (DDF.Rivals.ConditionalImmortalitySteelman.Alive (DDF.Rivals.ConditionalImmortalitySteelman.stage f DDF.Rivals.ConditionalImmortalitySteelman.conditional w p t))",
+    "witnessAxiomProfile": "propext/Quot"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.PAUL.ROM.6.23",
+     "kind": "Scripture",
+     "title": "Sin's wages and God's gift",
+     "sourceDigest": "1d9a1e74222c8868fcef4758a3b1c2c9779d72a85837b448c623cf4ef39f5592",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Quoted from 6:23. Two verbless clauses set the wage against the gift. Only the predicate describing life carries the adjective αἰώνιος.",
+       "stability": "NA28 main text"
+      },
+      {
+       "editionOrManuscript": "Alexandrinus (02)",
+       "variantNote": "At 6:23 the manuscript has the plural wage term followed by singular death. The second clause places the gift opposite eternal life.",
+       "stability": "Agreement at both predicates"
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 6:23",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.CR.1JOHN.5.11-13",
+     "kind": "Scripture",
+     "title": "1 John 5:11-13: Eternal Life Given in the Son and Grounded Assurance",
+     "sourceDigest": "d45922ff4cf9400e686683dbb259e2c01a6588b2e023804ccf2ec2236e632b9c",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02)",
+       "variantNote": "In v. 13, 01, 02, and 03 establish the concise NA28 text (omitting the Majority repetition 'and that you may continue to believe'); in v. 11, NA28 follows 03 word order ἔδωκεν ὁ θεὸς ἡμῖν.",
+       "stability": "High stability in Alexandrian uncials"
+      }
+     ],
+     "blocks": "grc/23-1john.tlr|1JN 5:11-13",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.ALEXANDRINUS",
+     "kind": "Historical",
+     "title": "Codex Alexandrinus, the longer ending of Mark",
+     "sourceDigest": "9e227244beaca7d2fd8bd2fa5b6087e8111d7ce37bf958254b6c84f2fdc87060",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.SC007.R1",
+     "sourceId": "SRC.NT.PAUL.ROM.6.23",
+     "label": "Romans 6:23 presents eternal life as earned compensation (ὀψώνια) paid out for human service",
+     "originalBasis": "Paul intentionally breaks his own parallelism in the second clause, replacing ὀψώνια (‘wages’) with χάρισμα (‘free gift’), explicitly ruling out a wage economy for eternal life.",
+     "formalParameterTag": "philology.ruled_out.sc007.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.SC007.R2",
+     "sourceId": "SRC.NT.PAUL.ROM.6.23",
+     "label": "Romans 6:23 explicitly attaches the modifier αἰώνιος to θάνατος to assert endless conscious dying",
+     "originalBasis": "The transmitted Greek writes unmodified θάνατος in the first clause and restricts αἰώνιος exclusively to ζωή in the second. Asserting unending conscious death adds both a modifier and a persistence premise absent from the text.",
+     "formalParameterTag": "philology.ruled_out.sc007.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PAUL.ROM.6.23.CESSATION",
+     "sourceId": "SRC.NT.PAUL.ROM.6.23",
+     "label": "Death as final cessation of life",
+     "originalBasis": "The ordinary mortal sense of θάνατος and its opposition to the gift of enduring life support a terminal loss of life. On this reading continued existence depends on God's gift.",
+     "formalParameterTag": "judgment.death.cessation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PAUL.ROM.6.23.SEPARATION",
+     "sourceId": "SRC.NT.PAUL.ROM.6.23",
+     "label": "Death as spiritual separation from God",
+     "originalBasis": "The chapter already describes people as alive or dead relative to a master in v. 11. This reading takes death as enduring estrangement and life in Christ as communion with God.",
+     "formalParameterTag": "judgment.death.spiritual_separation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.1JOHN5.CONDITIONAL_LIFE_IN_THE_SON",
+     "sourceId": "SRC.NT.CR.1JOHN.5.11-13",
+     "label": "Conditional-immortality reading: unending life is a gift located exclusively in union with the Son rather than innate soul immortality",
+     "originalBasis": "ζωὴν αἰώνιον ἔδωκεν ὁ θεὸς ... ὁ ἔχων τὸν υἱὸν ἔχει τὴν ζωήν· ὁ μὴ ἔχων ... τὴν ζωὴν οὐκ ἔχει",
+     "formalParameterTag": "hinge4.judgment.1john5_conditional_life_in_the_son",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T09_CONDITIONAL_IMMORTALITY",
+     "verdict": "honest_open_hinge",
+     "sharedSources": [
+      "SRC.NT.PAUL.ROM.6.23"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3ae6ffc984c02d7fc047f7429753a99e28763d49837e094c26f4f7a5c00613b0"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Romans 6:23 presents eternal life as earned compensation (ὀψώνια) paid out for human service",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3ae6ffc984c02d7fc047f7429753a99e28763d49837e094c26f4f7a5c00613b0"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of Romans 6:23 explicitly attaches the modifier αἰώνιος to θάνατος to assert endless conscious dying",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3ae6ffc984c02d7fc047f7429753a99e28763d49837e094c26f4f7a5c00613b0"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Death as terminal cessation of life contrasted with eternal life sustained solely as God's gift",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3ae6ffc984c02d7fc047f7429753a99e28763d49837e094c26f4f7a5c00613b0"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Death as relational estrangement from God contrasted with communion in Christ",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3ae6ffc984c02d7fc047f7429753a99e28763d49837e094c26f4f7a5c00613b0"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Unending life is a gift located in union with the Son rather than an autonomous possession",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3ae6ffc984c02d7fc047f7429753a99e28763d49837e094c26f4f7a5c00613b0"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3ae6ffc984c02d7fc047f7429753a99e28763d49837e094c26f4f7a5c00613b0"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3ae6ffc984c02d7fc047f7429753a99e28763d49837e094c26f4f7a5c00613b0"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3ae6ffc984c02d7fc047f7429753a99e28763d49837e094c26f4f7a5c00613b0"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3ae6ffc984c02d7fc047f7429753a99e28763d49837e094c26f4f7a5c00613b0"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3ae6ffc984c02d7fc047f7429753a99e28763d49837e094c26f4f7a5c00613b0"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3ae6ffc984c02d7fc047f7429753a99e28763d49837e094c26f4f7a5c00613b0"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "3ae6ffc984c02d7fc047f7429753a99e28763d49837e094c26f4f7a5c00613b0"
+  }
+ ]
+}

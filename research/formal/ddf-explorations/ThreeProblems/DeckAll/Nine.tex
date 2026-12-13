@@ -1,0 +1,726 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{Reductions for nine-card reconstruction on fourteen and fifteen points}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+Write \(m\) for the number of points after deleting the two global
+bounds. Equal Wave 18 data give the same directed induced \(j\)-decks
+for \(j\le9\) and the same joint multiplicities of
+\(a(x)=|\{y:y<x\}|\) and \(b(x)=|\{y:x<y\}|\).
+The two interior sizes considered here are 14 and 15.
+These results restrict the search for \(N_9\) and \(N_9^{\rm conn}\).
+
+\begin{theorem}
+At \(m=14,15\), a pair whose ordinal factors all have size at most nine
+is reconstructible. If a decomposable pair of minimum unrestricted size
+exists, both interiors have one common end point and the complementary
+ordinal factors are dual nonisomorphic nine-deck mates. At \(m=14\)
+these factors have size 13, and at \(m=15\) they have size 14.
+\end{theorem}
+
+\begin{theorem}
+Every ordinally indecomposable order on 14 points of height at least 10,
+or on 15 points of height at least 11, is determined by its joint degree
+profile, height, and nine-card deck. The finite check uses a maximum
+chain, at most four vertices outside it, and two integer statistics.
+\end{theorem}
+
+\begin{theorem}
+Every interior on at most fifteen points with exactly one point that
+has both a predecessor and a successor is determined up to directed
+isomorphism by its five invariant families and nine-card data.
+The computation covers all 48,422,289 fixed bipartite bases in the
+five required rank splits. In particular neither candidate size for
+\(N_9\) or \(N_9^{\rm conn}\) admits this type of witness.
+\end{theorem}
+These reductions leave numerical values at both proposed sizes to a
+further argument or computation.
+
+\section{Ordered factors are visible}
+
+Every finite poset has a unique sequence of ordinally indecomposable
+nonempty factors, whose vertex sets are the connected components of
+its incomparability graph. Comparisons between two different components
+all have one uniform direction. An edge of incomparability cannot
+straddle a third point between its endpoints, and this observation
+propagates along each component.
+
+The entire ordered sequence of factor sizes and of their separate
+joint degree profiles is visible from the joint degree table. For a
+cut \(r\) let \(I_r=\{x:a(x)<r\}\). This is an ideal. There is an
+ordinal cut after \(r\) positions precisely if
+\[
+      |I_r|=r,\qquad
+      \sum_{x\in I_r}\{b(x)-a(x)\}=r(m-r).
+\]
+In one direction an ordinal cut puts exactly the first \(r\) points
+in the displayed ideal. In the other, the sum counts comparisons
+from that ideal to its complement because internal pairs cancel.
+Equality to the product of the two sizes gives the cut. For a block
+of size \(s\) at initial offset \(o\), select the entries with
+\(o\le a<o+s\). Subtract \(o\) from their first coordinates and
+\(m-o-s\) from the second.
+
+More generally fix any \(k\) with \(m<2k\) and assume each factor
+has size at most \(k\). Recover the factors in descending size.
+For an indecomposable test type \(T\) on \(s\) points, every copy
+\(W\) lies inside one factor. Let \(c(W)\) count the ambient points
+strictly less than every point of \(W\). The \(k\)-deck determines
+\[
+       \sum_{W\cong T}\binom{c(W)}j,\qquad 0\le j\le k-s.
+\]
+Indeed this counts the copy together with \(j\) distinct common
+predecessors. Subtract all occurrences from known larger factors,
+including their known lower offsets in \(c(W)\). The remaining
+occurrences are whole factors of size \(s\). Their possible offsets
+are distinct known integers. The binomial polynomials interpolate
+arbitrarily on these offsets since, for \(2\le s\le k\),
+\[
+ \lfloor m/s\rfloor\le k-s+1,\qquad
+ s(k-s+2)=2k+(s-2)(k-s)\ge2k.
+\]
+Thus we recover precisely which of the positions carry \(T\).
+Singleton factors have just one possible type.
+
+At \(m=14,15\) and \(k=9\), a factor larger than the deck size is
+unique, and the other factors together have at most five points.
+Every order on at most five points is recognized by its joint degree
+profile. For example \texttt{CheckNine.py} enumerates the ordinally
+indecomposable types at those sizes, obtaining \(1,1,2,7,31\)
+distinct profiles for exactly as many types. The cut criterion gives
+the same conclusion for general orders of those sizes.
+
+Consequently any decomposable ambiguity has the form
+\(A\oplus P\oplus B,\ A\oplus Q\oplus B\) with known \(A,B\).
+Their truncated deck series multiply under ordinal sum in the
+noncommutative algebra whose words are lists of nonempty ordinal
+factors. The series includes all subsets, with the empty word for the
+empty subset. Each constant term is one, so the series for \(A,B\)
+cancel in increasing weight, leaving equal decks of \(P,Q\).
+Their joint degrees were just recovered. Chain polynomials multiply
+under ordinal sum and nonempty antichain counts add. An interval from
+one factor to a later one has size equal to the successor count of the
+first endpoint within its factor, the predecessor count of the second
+there, and the total size of the intervening factors. Thus interval
+abundances of the remainders agree too. Triple counts come from their
+decks. The remainders are nonisomorphic. If they are nondual, bounding
+them gives a smaller witness. If dual, placing a single least point
+below both gives a connected nondual pair, since the indecomposable
+remainders have no greatest point and no least point. When at least
+two points had been removed this again gives a smaller witness. With
+one common end point the dual exception remains possible.
+
+\section{Exhausting tall indecomposable orders}
+
+Choose a maximum chain \(c_0<\cdots<c_{h-1}\) and put \(q=m-h\).
+Each outside vertex \(x\) is above exactly the chain positions less
+than \(l_x\), incomparable with the positions in \([l_x,u_x)\),
+and below the positions at least \(u_x\), where \(0\le l_x<u_x\le h\).
+The strict inequality follows from chain maximality.
+Sort the \(q\) outside vertices lexicographically by \((l_x,u_x)\),
+using a linear extension to break ties. A comparison \(x<y\)
+implies \(l_x\le l_y,\ u_x\le u_y\), so this listing is a linear
+extension of the outside order.
+
+Enumerate all multisets of \(q\) such intervals and each transitively
+closed upper triangular relation on the outside vertices. For \(i<j\)
+require \(i<_{P}j\) if \(u_i<l_j\); forbid it if \(u_i>u_j\).
+The former corresponds to an intervening chain vertex and the latter
+to failure of nested filters. These conditions, together with sorted
+\(l_i\) and transitivity inside the outside relation, account for
+transitivity on every triple meeting the chain. For every chain \(T\)
+of outside vertices require
+\[
+           \left|\bigcup_{x\in T}[l_x,u_x)\right|\ge |T|.
+\]
+All chain points outside that union can be inserted among the chosen
+outside vertices in their directed order. These are exactly the
+chain points comparable to all of \(T\), so this inequality is
+equivalent to having height \(h\).
+
+Full interval coverage is a necessary preliminary check.
+An uncovered position gives a point comparable to
+the entire order and thus gives an ordinal cut. The final test also
+traverses the incomparability graph to require just one component.
+Every indecomposable order of the stated height occurs.
+
+For the two small deck statistics put \(f_1(x)=97a(x)+211b(x)\) and
+\(L_{s,t}(f)(x)=s\sum_{y<x}f(y)+t\sum_{y>x}f(y)\). Define
+\[
+\begin{aligned}
+f_2&=13f_1^2+L_{29,47}(f_1),\\
+f_3&=73f_1f_2+L_{109,151}(f_2),\\
+f_4&=101f_1f_3+197f_2^2+L_{233,317}(f_3).
+\end{aligned}
+\]
+Each \(f_j\) counts a fixed linear combination of rooted patterns using
+at most \(j\) additional vertices. Multiplication identifies roots and
+summing over neighbours adds one further vertex. Coincidences of any
+unmarked vertices are permitted. Grouping maps by their image proves
+that \(\sum_x f_4(x)^2\) is determined by the nine-card deck.
+The same reasoning applies to
+\[
+     \sum_{x<y}\bigl(f_1(x)+41a(y)+181b(y)\bigr)^7.
+\]
+The program uses both values modulo \(2^{64}\) and a hash of the sorted
+joint degrees. Distinct hash values rule out equality of the data.
+Within every bucket it canonicalizes each relation by ordering its
+degree classes and trying all permutations inside the classes.
+The maximum chain has \(h\) distinct indegrees, so this takes at
+most \((q+1)!\) permutations. Indeed \(\sum_i(n_i-1)\le q\) for the
+class sizes, and \((a+1)!(b+1)!\le(a+b+1)!\) for \(a,b\ge0\).
+A canonical row matrix is compared exactly. Hash collisions could
+increase the number of nonisomorphic ties.
+
+\begin{center}\small
+\begin{tabular}{rrrrrrr}
+\toprule
+\(m\)&\(h\)&\(q\)&covering interval multisets&labelled records&types&ties\\
+\midrule
+14&13&1&1&1&1&0\\
+14&12&2&144&222&220&0\\
+14&11&3&5951&21243&20323&0\\
+14&10&4&97219&1225030&1085971&0\\
+15&14&1&1&1&1&0\\
+15&13&2&169&260&258&0\\
+15&12&3&8438&29632&28543&0\\
+15&11&4&172348&2075723&1877201&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+A whole chain has only singleton ordinal factors. The height and all
+ordinal cuts are already determined by the given invariants. The
+table therefore proves the second theorem, including comparison with
+prospective mates of any height. It comes from \texttt{NineTall.cpp}.
+Compile using native \texttt{clang++ -std=c++20 -O3} and supply
+\(m,q\) as the two arguments. Optional arguments give the number of
+hash buckets and the zero-based bucket to run; summing their type and
+tie counts recovers the full totals. The four-outside calculation used
+four serial buckets. The option \texttt{CheckNine.py --audit-tall}
+also reproduces every type count of this maximum-chain generator at
+17 small sizes and heights by an independent maximal-element generation
+of all orders on at most eight points. For five outside vertices the same interval-cover
+count, allowing every optional comparison before any transitivity
+or height test, gives 92,875,774 raw choices for \(m=14\) and
+189,636,838 for \(m=15\). Those sizes are cost estimates.
+
+\section{Deleting a unique middle point}
+
+Write \(z\) for the unique point satisfying \(a=a(z)>0,\ b=b(z)>0\).
+The joint degree table identifies these two numbers in both hosts.
+The remainder \(H=P-z\) has height two. It has no isolates: every
+predecessor of \(z\) is also below each of its successors and the
+dual implication holds for successors. In a minimum, initial isolated
+points have the same multiplicity on both sides and cannot occur by
+the disjoint-component cancellation lemma in \texttt{SecondTrial.tex}.
+
+For any connected height-two pattern \(F\) of size \(2\le j\le k-1\),
+count its induced injective embeddings into \(P\) and remove those
+whose image contains \(z\). If the prescribed position \(v\) has a
+successor in \(F\), the weight \(a(x)/a\) at its image \(x\) is one
+precisely for \(x=z\), since any other such image is globally minimal.
+If \(v\) is a sink use \(b(x)/b\) instead. Each weight introduces
+at most one additional vertex in the count, and each embedding
+containing \(z\) is subtracted precisely once. Divide by the
+automorphism count to obtain the induced type counts of \(H\).
+The singleton count is known. This suffices for the full
+\((k-1)\)-deck of \(H\): multiply the occurrence counts of the connected
+components of any desired pattern and group by the union of the chosen
+copies. Overlaps involve smaller orders. Disjoint copies with comparisons
+between them involve fewer components at the same size. Subtract these
+in increasing size and then increasing component count; the remaining
+coefficient is the product of factorials of the equal component
+multiplicities. A pattern with a three-element chain has count zero
+in \(H\).
+
+We also recover every induced \(j\)-card containing a distinguished
+\(z\), up to isomorphism preserving that point, for \(j\le k-1\).
+Subtract \(D_j(H)\) from \(D_j(P)\) to count all unmarked cards
+containing \(z\). If the marked position is nonisolated, its pointed
+type count is already given by the same one-witness formula, now
+using arbitrary patterns in \(P\). Subtract all those possibilities
+from the unmarked total. All remaining choices mark an isolated point
+of the card, and its isolated points are interchangeable.
+Consequently the relative colours (below, above, or incomparable
+with \(z\)) are known on the \((k-2)\)-deck of \(H\).
+
+In particular the suborder \(I\) on the incomparable points of \(z\)
+has known \((k-2)\)-deck, or its full order if smaller.
+For \(k=9\) and \(m\le15\), its size \(m-1-a-b\) is at most twelve.
+The exhaustive seven-deck reconstruction at size twelve and isolated
+padding in \texttt{DeckCensus/Census.tex} determine \(I\) up to
+isomorphism. Writing \(A\) for the antichain generating polynomial,
+\[
+                   A_H(X)=A_P(X)-X A_I(X).
+\]
+The two nonempty ranks of \(H\) have known sizes. Its eight-deck also
+fixes the degrees on either rank. On a rank of \(l\) points opposite
+\(u\), take the degree moments through seven by counting stars.
+For \(u\le8\), interpolate on the integers \(1,\ldots,u\). For \(u\ge9\)
+one has \(l\le5\), and Newton's identities recover the multiset from
+its first \(l\) powers. For degree moments of positive order, the
+oriented star fixes the root rank. Degrees and the total comparison
+count give the chain and interval profiles. Thus the full five
+invariants and the eight-deck agree on the remainders.
+
+The height-two census in \texttt{DeckGraphs/HeightTwo.tex} lists
+all possibilities. Its full \(k=8\) output gives zero dual pairs at
+\(m-1=13,14\). A dual with distinct rank sizes is excluded also by
+the common directed degree profile. At 13 points it finds no unequal
+remainders. At 14 there are exactly two unordered pairs up to
+simultaneous reversal. Each has six rows and eight columns. In row
+mask notation they are
+\[
+\begin{array}{l}
+ (240,204,163,30,73,19),\quad (240,204,163,30,81,11),\\
+ (248,230,209,135,60,43),\quad (248,230,209,141,58,39).
+\end{array}
+\]
+To insert \(z\), choose nonempty sets \(A\) of rows and \(B\) of
+columns such that \(A\times B\) is already complete. This is sufficient
+for transitivity and each marked pair gives the desired unique middle.
+The two bases in the first row each have 106 such rectangles; those in
+the second each have 193. The joint degree table together with
+\(\sum_x f_4(x)^2\) leaves nine and 26 cross-base pairs, respectively.
+Every such pair is separated by the multiset of \emph{joint degrees
+inside the nine-cards}. \texttt{CheckNine.py} computes these multisets
+directly. Hence the directed remainder is common at both target sizes.
+
+\section{Testing the remaining markings on a fixed base}
+
+A marking has two nonempty supports \(A,B\) forming a complete rectangle.
+Given the common directed base and the original degree table, the
+number of marked rows of each base degree is fixed. With \(t_d\)
+this number and \(c_d,c'_d\) the two row-frequency tables before
+and after inserting \(z\), respectively,
+\[
+                 c'_d-c_d=t_{d-1}-t_d,\qquad t_0=0.
+\]
+Use the same recurrence on the upper rank. In particular when each
+degree class consists of interchangeable twins, the marking is unique
+up to isomorphism.
+
+The relative seven-deck gives a stronger condition. For any rooted
+undirected tree \(T\) on at most seven points, let \(f_T(x)\) count
+homomorphisms into the comparability graph of \(H\) rooted at \(x\).
+Both \(\sum_{x\in A}f_T(x)\) and \(\sum_{x\in B}f_T(x)\) are read from
+the relative seven-deck by grouping maps by their image.
+The same applies to the rooted weights
+\[
+  d(x)^c \sum_{y\ne x\ {\rm same\ rank}}d(y)^a
+                    \binom{|N(x)\cap N(y)|}{b},\qquad
+       b\ge2,\quad a+b+c\le5 .
+\]
+They count two marked vertices, \(b\) distinct common neighbours
+and up to \(a+c\) extra witnesses. The common neighbours force
+the second root to the correct rank. Add the characteristic functions
+of each degree class, whose marked sums are already known.
+
+A true twin class here consists of vertices in one rank with identical
+neighbourhoods in the whole base. Evaluate these functions on one
+representative per twin class on each rank. If both matrices have full
+column rank modulo a prime greater than \(m\), equality of the marked
+sums recovers the number marked in every twin class. Independent
+permutations of each such class then give a marked isomorphism.
+Thus a base satisfying the rank test contributes no collision,
+regardless of how many complete rectangles it has.
+
+\paragraph{Ranks of size at most four.}
+In fact, for the two target sizes any marking is reconstructed if
+either rank has at most four points. The relative seven-deck can be
+refined to four colours \(A,C,B,D\), with \(C,D\) the unmarked lower
+and upper vertices. To see this, first count injective maps preserving
+the comparisons of a proposed bipartite pattern and its three relative
+colours, allowing extra comparisons. Every nonisolated vertex of the
+pattern is forced to its prescribed rank, and the numbers in each of
+the four colours are known. Insert the isolated vertices of each
+colour by a falling factorial of the number remaining in that colour.
+Inclusion and exclusion on the missing cross-rank edges gives all
+four-colour induced counts.
+
+For eight vertices there is one further family of four-colour counts.
+If the pattern contains a point of \(A\) and a point of \(B\),
+adjoining \(z\) gives a nine-card in which \(z\) is the unique middle.
+This directly gives the three-colour induced counts. In the rank
+refinement above, removing any isolated position reduces the pattern
+to seven or fewer vertices, where all the required counts are known.
+Thus the eight-deck restricted to colours meeting both marked ranks
+also follows.
+
+By simultaneous reversal take the rank of size \(r\le4\) as the rows.
+If all these rows are marked, the marked columns are all in the same
+full-neighbourhood twin class. Their count and the already known base
+fix the marking. Otherwise write \(1\le a=|A|<r\), choose a fixed
+numbering of rows respecting the two row colours, and let
+\(G=S_a\times S_{r-a}\).
+Let \(v\) list the numbers of columns of each possible neighbourhood
+and each mark colour. Its \(G\)-orbit determines the marked graph.
+The seven-deck determines all orbit sums of monomials in \(v\)
+of total degree at most \(7-r\). Choose all the rows and prescribed
+distinct columns with their incidence types and marks, summing over
+the permissible labellings of the rows. These counts give the orbit
+sums of products of falling factorials, which span the same degrees
+as ordinary monomials.
+
+The invariant polynomials of degree at most three separate the
+relevant orbits. For \(r\le3\) all nontrivial groups here have order
+two. For \(r=4,a=1,3\), the group is \(S_3\). Each variable index is
+fixed or belongs to a natural triple: a subset of the three permuted
+letters of size one or two is determined by a single included or
+missing letter. Thus the unfixed entries are three vectors, permuted
+simultaneously. Apply a single linear encoding injective on all
+possible integer vectors, for instance powers of \(m+1\), and use
+the invariant sums of its first three powers. Newton's identities
+recover the three vectors up to a common permutation.
+For \(r=4,a=2\) the group is \(C_2\times C_2\). Diagonalize the
+commuting involutions over the rationals. Each invariant monomial
+in these linear coordinates has trivial product of its characters.
+It factors into monomials of degree at most three: remove a trivial
+character, an equal pair, or one of each of the three nontrivial
+characters. These monomials generate the invariants, which separate
+finite orbits (the product of squared distances to one orbit is a
+separating polynomial). The same argument with one nontrivial
+character handles \(C_2\). Since \(7-r\ge3\), all required invariants
+are available. The remaining unordered rank splits are therefore
+\((5,8),(6,7)\) at \(m=14\) and \((5,9),(6,8),(7,7)\) at \(m=15\).
+
+The same argument reconstructs every case with \(|I|\le4\).
+If either \(C\) or \(D\) is empty an entire rank is marked, already
+handled with the known base. Otherwise anchor all of \(C\cup D\)
+in the relative deck, giving the entire order \(I\).
+The rest are the completely comparable pair of marked ranks \(A,B\).
+Count the numbers of their respective neighbourhoods in \(D,C\).
+The relevant group is the rank-preserving automorphism group of \(I\),
+a subgroup of \(S_{|C|}\times S_{|D|}\), and its orbit sums are
+available through degree \(7-|I|\). For the split \(2+2\) the
+previous character argument applies to every subgroup. For \(1+3\)
+the full group acts by natural triples as above, and every proper
+subgroup has order at most three. For a group of order \(s\), the
+first \(s\) powers of a linear encoding injective on the vector
+orbit recover that orbit as a multiset, so degree \(s\) suffices.
+The smaller splits follow too. More generally, with \(|I|<7\),
+\(|\mathrm{Aut}_{C,D}(I)|\le7-|I|\) suffices for the same reason.
+
+The single-core \texttt{MarkRank.py} uses all 85 rooted trees on at most
+seven points and the prime 65,521. It certifies 1,555 of the 2,161 labelled
+active three-by-four incidences.
+
+For a fixed base, the code also compares all complete marking
+rectangles if the rank test is inconclusive. Keep one representative
+per orbit of the full base automorphism group. Enumerate the row
+permutations preserving degrees and the multiset of column types.
+Each extends to a base automorphism, with arbitrary permutations among
+columns of equal type. Hence the transformed row mark and the number
+of marked columns of each transformed type give the entire marking
+orbit. Separate these orbits first by the two marked-sum vectors and
+then by the joint degree profile and \(\sum_x f_4(x)^2\) of the
+resulting order. The table below gives the first test to exclude
+each base in seeded uniform samples of 512 labelled active bases
+per rank split. These are per-base certificates for the sample,
+leaving the unsampled bases to check. An independent comparison
+with full directed isomorphism verified the orbit keys on 3,613
+insertions across all 265 labelled active three-by-three bases.
+To check a specific base, use \texttt{MarkRank.py --columns 8 --rows}
+followed by its row masks. For unresolved pairs, it compares
+nine-card degree-profile multisets, then the exact five invariants
+and nine-decks.
+
+\begin{center}\small
+\begin{tabular}{rrrrr}
+\toprule
+lower&upper&rank test&marked sums by orbit&nine-card statistic\\
+\midrule
+5&8&472&31&9\\
+6&7&462&42&8\\
+5&9&476&27&9\\
+6&8&472&31&9\\
+7&7&477&28&7\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For scale one can count the directed single-middle orders exactly
+without generating them. Write \(a,c\) for the sizes of marked and
+unmarked rows and \(b,d\) for the corresponding column sizes.
+For partitions \(\lambda,\mu\) put
+\(g(\lambda,\mu)=\sum_{i\in\lambda,j\in\mu}\gcd(i,j)\), counting
+parts with multiplicity, and \(z_\lambda=\prod_i i^{m_i}m_i!\).
+The orbit count of all marked matrices before excluding zero rows
+and columns is
+\[
+ T(a,c,b,d)=\sum_{\substack{\alpha\vdash a,\,\gamma\vdash c\\
+                      \beta\vdash b,\,\delta\vdash d}}
+ \frac{2^{g(\alpha,\delta)+g(\gamma,\beta)+g(\gamma,\delta)}}
+ {z_\alpha z_\gamma z_\beta z_\delta}.
+\]
+Burnside's lemma gives the formula, since \(A\times B\) is forced and
+the other three rectangles contribute their free cell orbits. For
+\(a,b\ge1\) only unmarked rows or columns may be zero. Deletion of
+one zero row or column is reversible at the orbit level. The mixed
+finite difference in \(c,d\), with negative inputs interpreted as zero,
+therefore counts the active bases. Summing over
+\(a+b+c+d=m-1\) gives
+\[
+           731{,}330{,}020\quad(m=14),\qquad
+           14{,}571{,}328{,}933\quad(m=15).
+\]
+The formula counts directed types. The fixed-base rank test eliminates
+a whole family of markings at once. The corresponding active base
+count in ranks \(l,u\) is the mixed finite difference of \(T(0,l,0,u)\)
+in \(l,u\). The two surviving splits at \(m=14\) have 461,272 and
+1,781,941 directed bases, in the order shown. At \(m=15\) the
+three split counts are 1,930,310, 14,637,962, and 29,610,804.
+Allowing simultaneous
+reversal to choose \(l\le u\), this bounds a full one-middle scan
+by 2,243,213 bases at \(m=14\) and 46,179,076 bases at \(m=15\).
+The equal-size split counts both orientations when possible.
+
+\section{Complete one-middle reconstruction through fifteen points}
+
+The single-core program \texttt{MarkCensus.cpp} tests every active
+directed base in the five required rank splits. It reuses the
+canonical row-prefix comparison of \texttt{DeckGraphs/census.cpp}.
+The rows are ordered by nonincreasing degree. Generate every legal
+row prefix after sorting equal-prefix columns. Reject a prefix if
+a permutation of its equal-degree rows sorts to a lexicographically
+larger matrix. At the end require every column to be used. This
+canonical generation and the independent Burnside count above give
+the same number of distinct base types in every split.
+
+For each side of a base the marked counts at each degree are known.
+If equal-degree vertices have equal neighbourhoods on each side,
+this already identifies the marking up to permutations of true
+twins. Otherwise, compute one additional rooted function \(F(x)\)
+of the bipartite base. It uses the actual vertex degree \(d\) and
+the operator \(L(f)(x)=\sum_{y\sim x}f(y)\). Initialize \(f_1=d\).
+At weight \(j=2,\ldots,6\), use the fixed linear combination in the
+source of \(L(f_{j-1})\) and products \(f_hf_{j-h}\). Thus \(f_j\)
+uses at most \(j\) witnesses besides its root. The difference
+\(F(x)-f_6(x)\) equals
+\[
+ \sum_{y\ne x\ {\rm same\ rank}}
+    c^2(7297+61c+313d(y))(371+317d(x)+29cd(y)),
+ \qquad c=|N(x)\cap N(y)|.
+\]
+Here every monomial has total degree at most five in the degrees
+and common-neighbour counts, with two initial vertices \(x,y\).
+The factor \(c^2\) forces the rank of \(y\). Hence the two marked sums
+of \(F\) follow from the relative seven-deck. All calculations of
+these necessary conditions may be reduced modulo \(2^{64}\).
+
+To prove uniqueness on a single rank, let \(n_g\) be the multiplicity
+of a true twin class \(g\). Enumerate the possible signed differences
+\(\delta_g\in[-n_g,n_g]\) between two marked class counts, imposing
+\(\sum_{g:d(g)=d}\delta_g=0\) for each degree. If only the zero
+vector can satisfy \(\sum_g\delta_g F(g)=0\bmod 2^{64}\), the marked
+class counts are determined. If both ranks pass, the base is finished.
+
+For a remaining base, enumerate its complete nonempty rectangles
+\(S\times T\). Within every true twin class keep the first prescribed
+number of vertices. Bucket each rank subset by its sum of \(F(x)\)
+and a degree-dependent constant per marked vertex. Both terms are
+known. Compare two rectangles only if both of their side buckets
+agree. The programs test equivalence by all row permutations that
+preserve degree and \(F\) and the multiset of column neighbourhoods.
+Each such permutation extends to the columns. Choose the
+order-preserving bijection within each equal-neighbourhood column
+class. The same choice may be imposed within true twin rows.
+Permuting either true twin class independently preserves the entire
+base and takes any subset to the normalized prefix of its size.
+Consequently these tests compute exactly the orbits of rectangles.
+
+For two inequivalent rectangles compare \(\sum_x f_4(x)^2\) on
+the two decorated orders, using the directed recursion from the
+high-height check above. It is a nine-card invariant. Whenever it
+agrees, compare a function of the joint degree table within each
+nine-card, summed over the cards. A difference proves that the two
+decks differ.
+
+\begin{center}\scriptsize
+\begin{tabular}{rrrrrrr}
+\toprule
+lower&upper&degree only&signed counts&rectangle orbits&
+directed statistic&nine-card profiles\\
+\midrule
+5&8&2227&381712&59486&17845&2\\
+6&7&5122&1488502&238779&49467&71\\
+5&9&3971&1674320&184089&67918&12\\
+6&8&12771&12875173&1419037&330081&900\\
+7&7&20058&26139724&2914303&535237&1482\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each base is counted once, at the last test needed. The final
+comparison counts for the five rows were 4, 230, 38, 3,808 and 6,928.
+All 11,008 were distinguished. This proves directed reconstruction
+for the active cases at 14 and 15, including the small-rank and
+unequal-base arguments of the previous sections.
+
+For any purported one-middle pair with isolates, the joint degrees
+give the same number of isolates. Cancel their disjoint sum.
+If the resulting active size is 14 or 15, the preceding verification
+applies. For any resulting size \(s\le13\), append to each order a
+disjoint fixed active height-two component of size \(15-s\ge2\), for
+example a star. Disjoint addition preserves deck and five-invariant
+equality, and component multiplicities cancel in any isomorphism.
+The resulting active size 15 still has exactly one middle point.
+This proves the third theorem at every size in its statement.
+
+\paragraph{Independent replay.}
+The two native executables are built in \texttt{.build}. Compile
+\texttt{MarkCensus.cpp} and \texttt{MarkReplay.cpp} as C++20 with
+optimization level three.
+Run \texttt{MarkCensus} on each of the five rank pairs in the
+table. A last argument \texttt{trace} prints the two competing
+rectangles for every final comparison. Save each trace as
+\texttt{.build/marks-}\(l\)\texttt{-}\(u\)\texttt{.log}.
+The five complete streams ran serially in 126 seconds altogether
+in the audited run. The optional argument pair \emph{parts index}
+before \texttt{trace} restricts the stream to a deterministic hash
+partition.
+
+Run \texttt{MarkReplay} on those five logs. This separate program
+examines only cards containing the middle point because deleting it
+gives the same underlying base. In a nine-card assign a vertex with
+joint degrees \(i,j\) the integer
+\[
+        s(i,j)=(1+7i+11j+13ij+17i^2+19j^2)^3\bmod251
+           \ \in\{0,\dots,250\}.
+\]
+Use the sum of \(s(i,j)\) as an index between zero and 2,250 in an
+ordinary integer frequency table. The two tables differ for each of
+the 11,008 pairs. This replay uses no modular arithmetic on card
+multiplicities and imports no code from the original comparator.
+\texttt{MarkCensusAudit.py} also independently reconstructs the
+uncompressed nine-card degree multisets in all 234 final comparisons
+at size 14 and 166 at size 15. Its default small audit compares the
+native generator totals, rooted weights, signed-subset predicates
+and marked isomorphism orbits against direct enumeration for 243
+bases and 8,540 insertions in the four splits from two-by-three to
+four-by-four.
+
+\section{An extension when all middle points form a chain}
+
+Let there be \(t\ge1\) middle vertices, forming a chain
+\(z_1<\cdots<z_t\), and \(k>t\). The property is detected by
+the joint degree profile and the height \(t+2\): a longest chain
+can be extended to global extremal endpoints and all its internal
+vertices are middle. The \(k\)-deck and the profile then recover
+the \((k-t)\)-deck of the height-two order obtained by deleting
+all the middle vertices.
+
+On a connected induced height-two pattern, each source \(x\) maps
+to a global minimum or some \(z_i\). Its indicator for the latter
+event is represented by a polynomial of degree \(t\) in \(a(x)\)
+which vanishes at zero and takes value one on each \(a(z_i)\).
+Use the corresponding \(b(y)\) polynomial for a sink.
+At most two middle points can appear in an induced height-two
+pattern, and if two appear they occupy a directed comparison.
+For such an edge \(x<y\), their joint indicator has a polynomial
+of the form \(a(x)b(y)q(a(x),b(y))\) of total degree at most \(t\).
+For \(t\ge2\), interpolate \(q\) to the values
+\(1/(a(z_i)b(z_j))\) on \(i<j\). The triangular array admits
+degree \(t-2\): for each \(i<j\), the product of the lower-variable
+linear factors at all indices before \(i\) and of the upper-variable
+factors at all indices after \(j\) has degree at most \(t-2\).
+It is nonzero at \((i,j)\), and its other supported pairs have
+smaller gap. Triangular elimination spans all functions on the
+array. The two coordinate lists are injective by comparability.
+At \(t=1\) there is no pair contribution.
+
+Inclusion and exclusion over the marked positions now removes every
+embedding meeting the middle chain. Each individual or pair indicator
+costs at most \(t\) extra vertices, by the same expansion of vertex
+degrees. Connected counts determine the full deck as above. In
+particular at \(m=14,k=9,t=2\), when the two middle points are
+comparable, the underlying twelve-point bipartite order is fixed up
+to isomorphism by the seven-deck census.
+
+\paragraph{Degree pairs on one ray.}
+The same deletion conclusion holds without the chain assumption if
+all middle points have \(b(z)/a(z)=\lambda\) for one positive
+\(\lambda\). On each nonisolated position of a connected bipartite
+pattern let \(w=a(x)\) at sources and \(w=b(x)/\lambda\) at sinks.
+The positive weights are exactly the middle indegrees of the points
+hit, each appearing with its appropriate multiplicity. In the quotient
+\[
+     \frac{\prod_{z\ {\rm middle}}(1+a(z)T)}
+          {\prod_{x\ {\rm in\ the\ image}}(1+w(x)T)}
+\]
+the denominator divides the numerator. The coefficient of \(T^t\)
+is \(\prod_z a(z)\) when the image misses all middle points, and zero
+when it hits at least one. Expanding the reciprocal around zero shows
+that this coefficient is a polynomial of degree at most \(t\) in
+the rooted weights. Summing over embeddings proves the assertion.
+
+\paragraph{Two incomparable middle points.}
+Write \(z_1,z_2\) for the middle points, \(a_i=a(z_i), b_i=b(z_i)\).
+The individual indicators still cost two degrees. For two sources the
+weight is \(a(x)a(y)/(a_1a_2)\). Use the dual formula for two sinks.
+For a mixed pair \(x,y\) with \(x\)
+a source, \(y\) a sink, the product \(a(x)b(y)\) vanishes unless
+both are middle, in which case its values are \(a_1b_2,a_2b_1\).
+Equal values give the joint indicator at cost two. With unequal
+values one can multiply the product by an affine function taking the
+required reciprocal at the two assignments. Either \(a(x)\) or
+\(b(y)\) separates these assignments. Thus every such pair costs
+at most three, and gives the \((k-3)\)-deck of the base in general.
+
+A stronger two-witness test often restores the \((k-2)\)-deck.
+For \(i\ne j\), let \(V_{ij}\) count the pairs \(u<z_i,\ z_j<v\)
+by the induced type of the ordered four vertices \(z_i,z_j,u,v\).
+Evaluate each such coordinate on mixed roots \(x,y\) in place of
+\(z_i,z_j\), taking zero on comparable roots. This uses two
+witnesses and vanishes if \(x\) is minimal or \(y\) maximal.
+When \(V_{12},V_{21}\) are linearly independent, some rational linear
+combination evaluates to one on both. The vectors are known from
+the nine-deck and degree profile: in an ordered four-vertex count,
+the factor \(a(x)b(x)a(y)b(y)/(a_1b_1a_2b_2)\) selects precisely
+the two middle points. An affine function of one additional degree
+orients the pair whenever their profiles are distinct. Equal profiles
+already give equal products in the preceding test.
+
+There is also a support restriction. For the ordered assignment
+\((i,j)\), a selected predecessor of sink \(z_j\) must be outside the
+past of source \(z_i\), and a selected successor of \(z_i\) outside
+the future of \(z_j\). If at most one assignment passes these
+requirements, the product weight with its one normalization suffices.
+The two common-neighbour counts are read from the same vectors.
+In particular the proportional-vector obstruction with unequal totals
+requires disjoint pasts whenever \(a_1\ne a_2\), and disjoint futures
+whenever \(b_1\ne b_2\). Indeed the normalized marginal for \(u<z_j\)
+is the common-past size divided by \(a_i\), with the reversed formula
+for the other ordering. The same calculation applies to \(z_i<v\).
+With both a common predecessor and a common successor, seven-deck
+recovery of the twelve-point base always holds at \(m=14,k=9\).
+
+Even in the proportional residual, the six-deck fixes the full joint
+degrees of the base on twelve or thirteen points. Deleting all
+middle points preserves activity because each extremal point of a
+nontrivial component is comparable to an opposite extremal point.
+On a rank of size \(l\) opposite \(u\), the directed star moments
+through five are available. The two rank sizes are known from the
+original degree data. If \(l\le5\), Newton's identities apply.
+If \(u\le6\), interpolate on \(1,\dots,u\). The one remaining
+case is \(l=6,u=7\). An integer difference vector orthogonal to all
+polynomials through degree five on \(1,\dots,7\) is an integer multiple
+of the order-six finite difference vector. Each sign in that vector
+has total mass 32, exceeding the six vertices available. The other
+size, triple, chain, degree and interval quantities for the base
+therefore agree. Only its full antichain polynomial can add
+information to the six-deck here.
+
+As a small arithmetic check, \texttt{CheckNine.py} examines all
+464 directed orders through seven points with two incomparable
+middle points. Of these, 232 have equal products, 220 more have at
+most one supported assignment, and eight more have independent
+four-point vectors. Four orders remain after these tests. Two have
+disconnected comparability graph and two have a complete bipartite
+base.
+\end{document}

@@ -1,0 +1,76 @@
+* {box-sizing:border-box}
+:root {--ink:#182e32;--sea:#145953;--gold:#9b5c17;--muted:#526765;--line:#cfd9d1;--white:#fffef9;background:#f5f3eb;color:var(--ink);font:16px/1.5 "Segoe UI",Arial,sans-serif}
+body,h1,h2,h3,p,figure,fieldset {margin:0}
+.wrap {width:min(1160px,93%);margin:auto}
+header {background:#112f32;color:white}
+.bar,.brand,nav,footer {display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.bar,footer {justify-content:space-between;padding:16px 0}
+a {color:var(--sea);text-underline-offset:4px}
+a:hover {text-decoration-thickness:2px}
+header a {text-decoration:none;color:inherit}
+header a:hover {text-decoration:underline}
+nav {gap:24px;font-size:14px}
+.brand {font:22px Georgia,serif}
+.intro,.paper,.pattern,.verdicts {display:grid;align-items:center;grid-template-columns:1.5fr 1fr;gap:30px}
+.intro {padding:40px 0 32px;border-bottom:1px solid #bacbc4}
+.tag {font-size:12px;text-transform:uppercase;letter-spacing:.16em;color:var(--sea);font-weight:700}
+h1,h2,h3 {font:normal 49px/1.1 Georgia,serif;letter-spacing:-.03em;margin:10px 0 14px}
+h2 {font-size:35px} h3 {font-size:25px}
+p {max-width:84ch}
+.intro p {font-size:19px}
+figure svg {width:min(100%,445px);text-anchor:middle;display:block;margin:auto}
+section+section {padding:30px 0 6px}
+.paper {margin-top:21px;grid-template-columns:minmax(250px,29%) 1fr;gap:0;border-radius:14px;background:var(--white);border:1px solid var(--line);overflow:hidden;align-items:stretch}
+.controls {background:#e7eee6;padding:22px 24px;display:flex;flex-direction:column;align-items:stretch;gap:7px}
+label,legend,select,button {font:600 15px/1.5 "Segoe UI",Arial,sans-serif}
+select,button {color:var(--sea);background:var(--white);padding:7px 10px;border:1px solid #92ada6;border-radius:6px;width:100%;cursor:pointer}
+select {margin-bottom:6px;min-width:0;color:var(--ink)}
+input,summary {accent-color:var(--sea);cursor:pointer}
+input[type=range] {width:100%;margin:4px 0 9px}
+input[type=checkbox] {width:18px;height:18px;margin:0;flex-shrink:0}
+label.check {display:flex;align-items:center;gap:9px;font-weight:400;padding:4px 0}
+output {float:right;font-variant-numeric:tabular-nums;color:var(--sea)}
+button:hover {background:#d9e6dc}
+:focus-visible {outline:3px solid #b06916;outline-offset:3px}
+.read,.pattern {padding:30px clamp(20px,3vw,48px);align-self:center;min-width:0}
+.verdicts {grid-template-columns:1fr 1fr;gap:12px}
+.verdicts div {display:flex;flex-direction:column;gap:5px;border-radius:9px;padding:15px 20px}
+.verdicts span {font-size:14px;font-weight:600}
+.verdicts strong {font:normal 34px/1.2 Georgia,serif}
+.forced {background:#dbede6;color:#134b45} .rival {background:#faecd7;color:#784513}
+.read p,.pattern p,details p {margin-top:15px}
+#example {padding-left:15px;border-left:3px solid #c99953;color:#415855}
+details,.fine {margin-top:16px} summary {font-weight:600;color:var(--sea)}
+fieldset {padding:0;border:0;min-width:0}
+fieldset+fieldset {margin-top:12px}
+legend {padding:0;margin-bottom:5px}
+.pattern {grid-template-columns:1fr 1fr;gap:30px}
+.matrix {display:grid;grid-template-columns:1.4fr repeat(8,1fr);gap:4px;align-items:center;text-align:center;font:12px Consolas,monospace}
+.matrix button,.key {background:var(--sea);color:white;border-color:transparent;aspect-ratio:1;padding:0;font-size:14px}
+.matrix .fail,.key.fail {background:#e5e6df;color:#555f5e}
+.matrix button[aria-pressed=true] {outline:2px solid #9e5500;outline-offset:1px;background:#a05510;color:white}
+.matrix button:hover {outline:2px solid #152f30}
+.legend,.fine {font-size:14px;color:var(--muted)}
+.key {display:inline-block;width:13px;border-radius:3px;margin:0 4px 0 6px}
+table {font-size:14px;width:100%;border-collapse:collapse}
+th,td {text-align:right;padding:7px 3px;border-bottom:1px solid var(--line)}
+th:first-child {text-align:left}
+footer {margin-top:42px;border-top:1px solid var(--line);padding:26px 0 40px;font-size:15px}
+@media(max-width:1050px) {
+  .pattern {grid-template-columns:1fr}.matrix {max-width:355px}
+  .paper {grid-template-columns:300px 1fr}
+}
+@media(max-width:780px) {
+  .intro,.paper {grid-template-columns:1fr}
+  .intro {padding:24px 0 18px;gap:15px} .intro p {font-size:17px}
+  h1 {font-size:38px} h2 {font-size:29px}
+  .read,.pattern,.controls {padding:18px}
+  .verdicts div {padding:12px} .verdicts strong {font-size:25px}
+  nav {gap:14px}
+}
+@media(max-width:425px) {
+  .matrix {font-size:10px;gap:3px}
+  .verdicts {gap:6px}.verdicts strong {font-size:21px}.verdicts span {font-size:13px}
+  .controls,.read,.pattern {padding:14px}
+  table {font-size:12px}
+}

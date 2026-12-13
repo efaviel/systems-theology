@@ -1,0 +1,608 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.PLW.024",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.024",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "1d30dac749795f65b345a8b1f546669c919c5831413fc73dc918f7ebe6c7655d"
+    },
+    "text": "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.024 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.024",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "f612e1cf97acb9fda0e1fb5f621976083659455c633a01daa2fb09ba9a6fe61c"
+    },
+    "text": "Ibn Sīnā composed al-Ilāhiyyāt of Al-Shifāʾ in Arabic in the early eleventh century CE (critically presented in M. Marmura, The Metaphysics of The Healing); its twelfth-century Latin translation (Liber de philosophia prima I-IV, edited by S. van Riet in Avicenna Latinus) directly shaped thirteenth-century Latin scholasticism, including Aquinas's Prima pars (c. 1265-1268 CE; Leonine critical edition, Opera omnia IV). Each Aquinas clause appears in Aquinas's own respondeo after the objections, providing a stable critical text for auditing the interplay between causal existence arguments, anti-composition simplicity, and Trinitarian subsistent relations.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.024 documentary assessment"
+   },
+   {
+    "id": "S0",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.IBNSINA.SHIFA",
+     "startToken": "S0",
+     "endToken": "S0",
+     "sourceHash": "403a334665d5936683f5b491c16253e30a4220c18c1cd17d5b37fa56db231e25"
+    },
+    "text": "Ibn Sīnā on the Necessary Existent",
+    "status": "extant",
+    "editionRef": "SRC.HISX.IBNSINA.SHIFA registered title"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.AQUINAS.ST",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "51b0dce6b66749c644a742f711e717ae23c647d7d11bf8c14b1f0a775817a193"
+    },
+    "text": "Thomas Aquinas on five ways, simplicity and relations",
+    "status": "extant",
+    "editionRef": "SRC.HISX.AQUINAS.ST registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.024",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "017541ef94fd7c37eca34a548430b1bb19e0717a0a11d9cbb0aef09b86ca3c74"
+    },
+    "text": "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex\nLinguistically Admissible\nWhat is possible in itself depends on a cause\nBoth the Arabic of al-Ilāhiyyāt I.6 and its medieval Latin translation explicitly contrast the uncaused Necessary Existent in itself with what is possible in itself and ontologically dependent on a cause, even if temporally eternal.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.024 verdict 1, R.HISX.IBNSINA.SHIFA.MODAL_DEPENDENCE, SRC.HISX.IBNSINA.SHIFA"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.024",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "e88640c2a7a202836da251f0902eaa094556b2ae1de2fa8db51b05ef5fa7b8d6"
+    },
+    "text": "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex\nLinguistically Admissible\nCausal arguments precede the inquiry into simplicity\nThe textual order of the Prima pars explicitly places the five routes in q. 2 a. 3 ahead of q. 3's simplicity analysis, allowing causal arguments for a first ground to be evaluated independently before examining further divine attributes.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.024 verdict 2, R.HISX.AQUINAS.ST.FIVE_WAYS, SRC.HISX.AQUINAS.ST"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.024",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "833460b268ecec8864ce5916e18e2a8df1bed3bcb8f98dbed875e4cbbba1b133"
+    },
+    "text": "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex\nLinguistically Admissible\nStrict simplicity excludes distinct constituent powers\nI q. 3 a. 7 explicitly writes Deus nullo modo compositus est, sed est omnino simplex, and q. 28 a. 2 identifies real relations in reality with the divine essence, directly ruling out separately constituted causal powers while leaving broader modal implications to independent philosophical evaluation.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.024 verdict 3, R.HISX.AQUINAS.ST.STRICT_SIMPLICITY, SRC.HISX.AQUINAS.ST"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.PLW.024",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "3f61c54239caa4e72df126e07d4684282541d596e3f3e85dab4404c2bab17dd6"
+    },
+    "text": "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex\nLinguistically Admissible\nReal relations distinguish the persons in one creative act\nI q. 28 a. 3 locates real personal distinction in opposed relations of origin and q. 45 a. 6 attributes creation to one common divine power acting through Son and Spirit, directly sustaining personal attribution within a single indivisible act.",
+    "status": "extant",
+    "editionRef": "PHIL.PLW.024 verdict 4, R.HISX.AQUINAS.ST.RELATIONAL_AGENCY, SRC.HISX.AQUINAS.ST"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex",
+      "senseId": "R.HISX.IBNSINA.SHIFA.MODAL_DEPENDENCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Both the Arabic of al-Ilāhiyyāt I.6 and its medieval Latin translation explicitly contrast the uncaused Necessary Existent in itself with what is possible in itself and ontologically dependent on a cause, even if temporally eternal.",
+    "citation": "PHIL.PLW.024 verdict 1, R.HISX.IBNSINA.SHIFA.MODAL_DEPENDENCE, SRC.HISX.IBNSINA.SHIFA",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex",
+      "senseId": "R.HISX.AQUINAS.ST.FIVE_WAYS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The textual order of the Prima pars explicitly places the five routes in q. 2 a. 3 ahead of q. 3's simplicity analysis, allowing causal arguments for a first ground to be evaluated independently before examining further divine attributes.",
+    "citation": "PHIL.PLW.024 verdict 2, R.HISX.AQUINAS.ST.FIVE_WAYS, SRC.HISX.AQUINAS.ST",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex",
+      "senseId": "R.HISX.AQUINAS.ST.STRICT_SIMPLICITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "I q. 3 a. 7 explicitly writes Deus nullo modo compositus est, sed est omnino simplex, and q. 28 a. 2 identifies real relations in reality with the divine essence, directly ruling out separately constituted causal powers while leaving broader modal implications to independent philosophical evaluation.",
+    "citation": "PHIL.PLW.024 verdict 3, R.HISX.AQUINAS.ST.STRICT_SIMPLICITY, SRC.HISX.AQUINAS.ST",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex",
+      "senseId": "R.HISX.AQUINAS.ST.RELATIONAL_AGENCY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "I q. 28 a. 3 locates real personal distinction in opposed relations of origin and q. 45 a. 6 attributes creation to one common divine power acting through Son and Spirit, directly sustaining personal attribution within a single indivisible act.",
+    "citation": "PHIL.PLW.024 verdict 4, R.HISX.AQUINAS.ST.RELATIONAL_AGENCY, SRC.HISX.AQUINAS.ST",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Ibn Sīnā composed al-Ilāhiyyāt of Al-Shifāʾ in Arabic in the early eleventh century CE (critically presented in M. Marmura, The Metaphysics of The Healing); its twelfth-century Latin translation (Liber de philosophia prima I-IV, edited by S. van Riet in Avicenna Latinus) directly shaped thirteenth-century Latin scholasticism, including Aquinas's Prima pars (c. 1265-1268 CE; Leonine critical edition, Opera omnia IV). Each Aquinas clause appears in Aquinas's own respondeo after the objections, providing a stable critical text for auditing the interplay between causal existence arguments, anti-composition simplicity, and Trinitarian subsistent relations."
+      ]
+     },
+     {
+      "site": "S0",
+      "status": "extant",
+      "contains": [
+       "Ibn Sīnā on the Necessary Existent"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Thomas Aquinas on five ways, simplicity and relations"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. What is possible in itself depends on a cause",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex\nLinguistically Admissible\nWhat is possible in itself depends on a cause\nBoth the Arabic of al-Ilāhiyyāt I.6 and its medieval Latin translation explicitly contrast the uncaused Necessary Existent in itself with what is possible in itself and ontologically dependent on a cause, even if temporally eternal."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. What is possible in itself depends on a cause",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex\nLinguistically Admissible\nWhat is possible in itself depends on a cause\nBoth the Arabic of al-Ilāhiyyāt I.6 and its medieval Latin translation explicitly contrast the uncaused Necessary Existent in itself with what is possible in itself and ontologically dependent on a cause, even if temporally eternal."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Causal arguments precede the inquiry into simplicity",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex\nLinguistically Admissible\nCausal arguments precede the inquiry into simplicity\nThe textual order of the Prima pars explicitly places the five routes in q. 2 a. 3 ahead of q. 3's simplicity analysis, allowing causal arguments for a first ground to be evaluated independently before examining further divine attributes."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Causal arguments precede the inquiry into simplicity",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex\nLinguistically Admissible\nCausal arguments precede the inquiry into simplicity\nThe textual order of the Prima pars explicitly places the five routes in q. 2 a. 3 ahead of q. 3's simplicity analysis, allowing causal arguments for a first ground to be evaluated independently before examining further divine attributes."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Strict simplicity excludes distinct constituent powers",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex\nLinguistically Admissible\nStrict simplicity excludes distinct constituent powers\nI q. 3 a. 7 explicitly writes Deus nullo modo compositus est, sed est omnino simplex, and q. 28 a. 2 identifies real relations in reality with the divine essence, directly ruling out separately constituted causal powers while leaving broader modal implications to independent philosophical evaluation."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Strict simplicity excludes distinct constituent powers",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex\nLinguistically Admissible\nStrict simplicity excludes distinct constituent powers\nI q. 3 a. 7 explicitly writes Deus nullo modo compositus est, sed est omnino simplex, and q. 28 a. 2 identifies real relations in reality with the divine essence, directly ruling out separately constituted causal powers while leaving broader modal implications to independent philosophical evaluation."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Real relations distinguish the persons in one creative act",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex\nLinguistically Admissible\nReal relations distinguish the persons in one creative act\nI q. 28 a. 3 locates real personal distinction in opposed relations of origin and q. 45 a. 6 attributes creation to one common divine power acting through Son and Spirit, directly sustaining personal attribution within a single indivisible act."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Real relations distinguish the persons in one creative act",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex\nLinguistically Admissible\nReal relations distinguish the persons in one creative act\nI q. 28 a. 3 locates real personal distinction in opposed relations of origin and q. 45 a. 6 attributes creation to one common divine power acting through Son and Spirit, directly sustaining personal attribution within a single indivisible act."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.PLW.024",
+    "hingeOrDomain": "Classical Islamic and Latin Scholastic Metaphysics: Contingency, Simplicity, and Subsistent Relations",
+    "title": "Ibn Sīnā (Al-Shifāʾ I.6) and Thomas Aquinas (Summa Theologiae I, qq. 2, 3, 28, 45): Necessary Being, Simplicity, and Relations",
+    "sourceIds": [
+     "SRC.HISX.IBNSINA.SHIFA",
+     "SRC.HISX.AQUINAS.ST"
+    ],
+    "language": "Arabic",
+    "originalPhrase": "الواجب الوجود بذاته لا علة له | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex",
+    "transliteration": "al-wājib al-wujūd bi-dhātihi lā ʿillata lahu | necesse esse per se non habet causam | Deum esse quinque viis probari potest … Deus nullo modo compositus est, sed est omnino simplex",
+    "morphologicalAndSyntacticAnalysis": "In Ibn Sīnā's Al-Shifāʾ (al-Ilāhiyyāt I.6), the Arabic construct phrase al-wājib al-wujūd ('the Necessary of Existence') modified by bi-dhātihi ('in/by its own essence', rendered into twelfth-century scholastic Latin as necesse esse per se) takes the categorical negation of genus lā ʿillata lahu ('has no cause whatsoever', Latin non habet causam). Across I.6, this syntax contrasts the uncaused Necessary Existent in itself with the possible-in-itself (mumkin al-wujūd bi-dhātihi), whose ontological dependence on an external cause for existence holds regardless of temporal duration. In Thomas Aquinas's Summa theologiae Prima pars, I q. 2 a. 3 opens its respondeo with the indirect statement Deum esse governed by passive probari potest and ablative of means quinque viis ('that God exists can be proved in five ways'), structurally preceding q. 3 on divine simplicity. In I q. 3 a. 7, emphatic negative ablative nullo modo compositus est ('is in no way composite') is adversatively paired via sed with omnino simplex ('altogether simple'), read alongside q. 28 aa. 2-3 (where real relations have the same reality as the essence yet distinguish persons by opposition of origin) and q. 45 a. 6 (where creation belongs to the single common power of the Trinity).",
+    "secondTempleAndManuscriptEvidence": "Ibn Sīnā composed al-Ilāhiyyāt of Al-Shifāʾ in Arabic in the early eleventh century CE (critically presented in M. Marmura, The Metaphysics of The Healing); its twelfth-century Latin translation (Liber de philosophia prima I-IV, edited by S. van Riet in Avicenna Latinus) directly shaped thirteenth-century Latin scholasticism, including Aquinas's Prima pars (c. 1265-1268 CE; Leonine critical edition, Opera omnia IV). Each Aquinas clause appears in Aquinas's own respondeo after the objections, providing a stable critical text for auditing the interplay between causal existence arguments, anti-composition simplicity, and Trinitarian subsistent relations.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.HISX.IBNSINA.SHIFA.MODAL_DEPENDENCE",
+      "readingLabel": "What is possible in itself depends on a cause",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Both the Arabic of al-Ilāhiyyāt I.6 and its medieval Latin translation explicitly contrast the uncaused Necessary Existent in itself with what is possible in itself and ontologically dependent on a cause, even if temporally eternal."
+     },
+     {
+      "readingId": "R.HISX.AQUINAS.ST.FIVE_WAYS",
+      "readingLabel": "Causal arguments precede the inquiry into simplicity",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The textual order of the Prima pars explicitly places the five routes in q. 2 a. 3 ahead of q. 3's simplicity analysis, allowing causal arguments for a first ground to be evaluated independently before examining further divine attributes."
+     },
+     {
+      "readingId": "R.HISX.AQUINAS.ST.STRICT_SIMPLICITY",
+      "readingLabel": "Strict simplicity excludes distinct constituent powers",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "I q. 3 a. 7 explicitly writes Deus nullo modo compositus est, sed est omnino simplex, and q. 28 a. 2 identifies real relations in reality with the divine essence, directly ruling out separately constituted causal powers while leaving broader modal implications to independent philosophical evaluation."
+     },
+     {
+      "readingId": "R.HISX.AQUINAS.ST.RELATIONAL_AGENCY",
+      "readingLabel": "Real relations distinguish the persons in one creative act",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "I q. 28 a. 3 locates real personal distinction in opposed relations of origin and q. 45 a. 6 attributes creation to one common divine power acting through Son and Spirit, directly sustaining personal attribution within a single indivisible act."
+     }
+    ],
+    "frictionResolutionSummary": "Ibn Sīnā's Arabic-Latin modal distinction and Aquinas's Prima pars establish the primary scholastic vocabulary for uncaused necessity, anti-composition simplicity, and opposed relations in a single act. The formal witness theorem proves that a relational unity can preserve distinct poles, a unique atomic shared nature, equal rank, and uniform outward action simultaneously without collapsing personal distinctions.",
+    "formalWitnessTheorem": "DDF.Reality.GroundAndContingency.relational_unity_noncollapse",
+    "witnessModuleName": "DDF.Reality.GroundAndContingency",
+    "witnessTypeSignature": "∀ {Pole : Type u_1} {Part : Type u_2} [inst : PartialOrder Part] [inst_1 : OrderBot Part] {D : DDF.Reality.GroundAndContingency.OriginDiagram Pole} (U : DDF.Reality.GroundAndContingency.RelationalUnity D Part) {Rank : Type u_3} {Circumstance : Type u_4} {Act : Type u_5} (rank : Part → Rank) (act : Part → Circumstance → Act), And D.DistinctPoles (And (ExistsUnique fun e ↦ And (IsAtom e) (∀ (p : Pole), Eq (U.nature p) e)) (And (∀ (p : Pole) (a : Part), inst.le a (U.nature p) → Or (Eq a inst_1.bot) (Eq a (U.nature p))) (And (∀ (p q : Pole), Eq (rank (U.nature p)) (rank (U.nature q))) (∀ (p q : Pole) (c : Circumstance), Eq (act (U.nature p) c) (act (U.nature q) c)))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.HISX.IBNSINA.SHIFA",
+     "kind": "Historical",
+     "title": "Ibn Sīnā on the Necessary Existent",
+     "sourceDigest": "33b2550e0780ef7aac6e9c0007131f1c9425cef14095d5360791284d91573b00",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.AQUINAS.ST",
+     "kind": "Historical",
+     "title": "Thomas Aquinas on five ways, simplicity and relations",
+     "sourceDigest": "e9825781b2959fab408ac9b8b283e63d1cc8b6930713b9d0b861123e347642e8",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.HISX.IBNSINA.SHIFA.MODAL_DEPENDENCE",
+     "sourceId": "SRC.HISX.IBNSINA.SHIFA",
+     "label": "What is possible in itself depends on a cause",
+     "originalBasis": "I.6 contrasts the uncaused Necessary Existent with something possible in itself whose existence requires a cause. Dependence here concerns what accounts for existence even if the dependent being has always existed.",
+     "formalParameterTag": "metaphysics.contingency.avicennian_necessity",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISX.AQUINAS.ST.FIVE_WAYS",
+     "sourceId": "SRC.HISX.AQUINAS.ST",
+     "label": "Causal arguments precede the inquiry into simplicity",
+     "originalBasis": "I q. 2 a. 3 offers five routes beginning with motion, efficient causation, possibility and necessity, degrees of perfection, and the governance of things. The structure allows an argument for a first cause to be assessed before the further account of God's attributes.",
+     "formalParameterTag": "metaphysics.natural_theology.five_ways",
+     "isContested": false
+    },
+    {
+     "readingId": "R.HISX.AQUINAS.ST.STRICT_SIMPLICITY",
+     "sourceId": "SRC.HISX.AQUINAS.ST",
+     "label": "Strict simplicity excludes distinct constituent powers",
+     "originalBasis": "I q. 3 a. 7 rules out composition in God. Read with q. 28 a. 2, relations have the same reality as the divine essence. This constrains a model that assigns each divine person a separately constituted causal power.",
+     "formalParameterTag": "worldview.ClassicalThomisticSimplicity.indivisible_act",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISX.AQUINAS.ST.RELATIONAL_AGENCY",
+     "sourceId": "SRC.HISX.AQUINAS.ST",
+     "label": "Real relations distinguish the persons in one creative act",
+     "originalBasis": "I q. 28 a. 3 locates real distinction in opposed relations. In q. 45 a. 6 the Father creates through the Son and the Spirit in the one act common to the Trinity. These loci warrant personal attribution while preserving a single divine power.",
+     "formalParameterTag": "theology.trinity.relational_agency",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T06_MEDIEVAL_CLASSICAL_THOMISM",
+     "verdict": "mixed_with_formal_obstruction",
+     "sharedSources": [
+      "SRC.HISX.AQUINAS.ST"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "df28d5935b77a58b6463cfe35fadeebb0047de02cbb58f15b52e4f68a7687243"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. What is possible in itself depends on a cause",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "df28d5935b77a58b6463cfe35fadeebb0047de02cbb58f15b52e4f68a7687243"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Causal arguments precede the inquiry into simplicity",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "df28d5935b77a58b6463cfe35fadeebb0047de02cbb58f15b52e4f68a7687243"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Strict simplicity excludes distinct constituent powers",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "df28d5935b77a58b6463cfe35fadeebb0047de02cbb58f15b52e4f68a7687243"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Real relations distinguish the persons in one creative act",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "df28d5935b77a58b6463cfe35fadeebb0047de02cbb58f15b52e4f68a7687243"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "df28d5935b77a58b6463cfe35fadeebb0047de02cbb58f15b52e4f68a7687243"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "df28d5935b77a58b6463cfe35fadeebb0047de02cbb58f15b52e4f68a7687243"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "df28d5935b77a58b6463cfe35fadeebb0047de02cbb58f15b52e4f68a7687243"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "df28d5935b77a58b6463cfe35fadeebb0047de02cbb58f15b52e4f68a7687243"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "df28d5935b77a58b6463cfe35fadeebb0047de02cbb58f15b52e4f68a7687243"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "df28d5935b77a58b6463cfe35fadeebb0047de02cbb58f15b52e4f68a7687243"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "df28d5935b77a58b6463cfe35fadeebb0047de02cbb58f15b52e4f68a7687243"
+  }
+ ]
+}

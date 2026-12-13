@@ -1,0 +1,189 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{Recovering interval abundances from nine-point decks}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+For a finite poset \(P\), write \(a(x)=|\{y:y<x\}|\) and
+\(b(x)=|\{y:x<y\}|\). Let \(I_j(P)\) be the number of comparable
+ordered endpoint pairs with exactly \(j\) points strictly between
+them. The directed \(k\)-deck counts induced \(k\)-point orders
+with their multiplicities, and hence determines the smaller decks
+by double counting. If \(|P|<k\), use its full deck.
+
+\begin{theorem}\label{thm:main}
+Suppose \(|P|=|Q|\le15\), their directed nine-decks agree, and
+their joint tables of \((a,b)\) agree. Then \(I_j(P)=I_j(Q)\)
+for every \(j\). In conjunction with the separate recovery of the
+joint degree table from the nine-deck at these sizes, the nine-deck
+alone determines the entire open-interval histogram.
+\end{theorem}
+
+\section{An interval tail bound for arbitrary order and deck sizes}
+
+An ordinal sum \(A\oplus B\) makes every point of \(A\) smaller
+than every point of \(B\). The unique sequence of nonempty
+ordinally indecomposable factors of \(P\) consists of the connected
+components of its incomparability graph in their induced linear
+order. Indeed an outside vertex comparable to both ends of an
+incomparability edge has the same comparison direction to both.
+Propagating along paths proves the claim.
+
+\begin{lemma}\label{lem:tree}
+For an ordinally indecomposable order \(P\) on \(m\ge1\) vertices
+and \(h\ge0\),
+\[
+   \sum_{j\ge h}I_j(P)\ \le\
+              \binom{\max(0,m-1-h)}{2}.
+\]
+The chain on \(m-1\) vertices together with an isolated point
+achieves equality for every \(h\) when \(m\ge2\).
+\end{lemma}
+\begin{proof}
+For a fixed \(x\), order its \(b(x)\) strict successors by a linear
+extension. If \(y\) occurs among the first \(h\) positions, its
+interval with \(x\) has fewer than \(h\) points. Hence at most
+\((b(x)-h)_+\) possible upper endpoints contribute.
+
+Let \(S=\{x:b(x)>h\}\), of size \(\ell\). It is an ideal, because
+strict predecessors have larger futures. It is proper since every
+finite nonempty order has a maximal point. In a linear extension
+starting with \(S\), the number of candidate directed pairs whose
+first endpoint lies in \(S\) is
+\[
+                   \ell m-\binom{\ell+1}{2}.
+\]
+Among these pairs, the incomparable ones are precisely the
+incomparability edges incident to \(S\), counting each edge once.
+At least \(\ell\) such edges exist. A spanning tree of the connected
+incomparability graph has \(m-1\) edges, at most \(m-\ell-1\) of
+which lie in the nonempty complement of \(S\). Consequently
+\[
+ \sum_{j\ge h} I_j(P)
+ \ \le\ \sum_{x\in S}(b(x)-h)
+ \ \le\ \ell(m-h-1)-\binom{\ell+1}{2}
+ \ \le\ \binom{\max(0,m-h-1)}{2}.
+\]
+The final inequality follows by adding the positive integers
+among \(m-h-2,m-h-3,\dots\). The example has a connected
+incomparability graph and all comparable pairs lie in its chain.
+\end{proof}
+
+For general \(P\), let \(C_j(P)\) count intervals whose endpoints
+belong to different ordinal factors. The whole sequence \(C_j(P)\)
+is determined by the joint degree table. For \(1\le r<m\), the
+set \(S_r=\{x:a(x)<r\}\) is an ideal. There is an ordinal cut after
+\(r\) points if and only if
+\[
+       |S_r|=r,\qquad
+       \sum_{x\in S_r}\bigl(b(x)-a(x)\bigr)=r(m-r).
+\]
+The sum counts the outgoing comparisons from that ideal after
+internal pairs cancel. At an ordinal cut exactly the initial \(r\)
+vertices have fewer than \(r\) predecessors, which proves the
+converse as well. These tests recover the sequence of factor sizes.
+If a factor of size \(s\) follows \(o\) previous points, its entries
+are precisely those with \(o\le a<o+s\). Its local degree pairs
+are \((a-o,b-(m-o-s))\).
+
+For an interval crossing from factor \(i\) to factor \(j>i\), its
+size is the local future size of the first endpoint plus the local
+past size of the second, plus the sizes of the intervening factors.
+The local degree tables therefore give all these counts, including
+their multiplicities. Put \(R_j(P)=I_j(P)-C_j(P)\). Applying
+Lemma~\ref{lem:tree} inside all factors of sizes \(s_i\) gives
+\[
+ \sum_{j\ge h}R_j(P)
+   \le\sum_i\binom{\max(0,s_i-h-1)}2
+   \le\binom{\max(0,m-h-1)}2 .
+\]
+The positive-part arguments on the left sum to at most the argument
+on the right, and \(\binom{v}{2}\) is superadditive on nonnegative
+integers.
+
+\begin{lemma}\label{lem:integer}
+Let two \(m\)-point orders have the same directed \(k\)-deck
+and the same joint degree table, with \(k\ge2\). Their integer
+interval discrepancy \(D_j=I_j(P)-I_j(Q)\) satisfies
+\[
+ \sum_{j\ge0}\binom jt D_j=0\quad (0\le t\le k-2),
+ \qquad
+ \sum_{j\ge h}(D_j)_+,\ 
+ \sum_{j\ge h}(-D_j)_+
+   \ \le\ \binom{\max(0,m-h-1)}2\quad(h\ge0).
+\]
+\end{lemma}
+\begin{proof}
+The \(t\)-th binomial moment counts comparable endpoints with a
+chosen \(t\)-set strictly between them. It is readable from the
+\((t+2)\)-deck. The crossing histograms agree, so \(D_j\) is also
+\(R_j(P)-R_j(Q)\). Its positive part is bounded by \(R_j(P)\),
+and its negative part by \(R_j(Q)\). Apply the residual tail bound.
+\end{proof}
+
+\section{The integer certificate}
+
+For \(m\le15\) the bound in Lemma~\ref{lem:integer} is at most
+\(\binom{\max(0,14-h)}2\). It gives \(D_j=0\) for \(j\ge13\).
+Up to changing the overall sign, choose the last nonzero coordinate
+to be positive. Enumerate \(D_{12},D_{11},D_{10},D_9,D_8\) in that
+order. At step \(j\), if the larger indices have positive and
+negative masses \(p,q\), the allowable integer range is
+\[
+           q-\binom{14-j}{2}\ \le D_j\le\
+                     \binom{14-j}{2}-p .
+\]
+Until the first nonzero term, raise the lower limit to zero. There
+are 36,503 admissible nonzero high tails. A zero high tail forces
+all eight low coordinates to vanish by the triangular moments.
+
+For a nonzero high tail, the same moments successively give
+\[
+              D_j=-\sum_{t=j+1}^{12}\binom tj D_t,
+                          \qquad j=7,6,\dots,0 .
+\]
+After each step retain only those tails satisfying the positive and
+negative budgets at that index.
+\begin{center}
+\begin{tabular}{crrrrr}
+\toprule
+smallest checked index &8&7&6&5&4\\
+\midrule
+remaining nonzero tails &36,503&490&25&1&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+At index five one tuple remains. Its entries in increasing index
+order are
+\[
+             (D_5,\dots,D_{12})=(-14,-14,4,7,-5,1,0,0).
+\]
+It forces
+\(D_4=70\), already above the positive budget of 45. This proves
+Theorem~\ref{thm:main}.
+
+\texttt{IntervalNine.py} implements the descending triangular
+recurrence directly. Its optional small-order check verifies the
+structural bound for all 19,449 nonempty directed orders through
+size eight. The independent Lean certificate \texttt{IntervalNine.lean}
+uses the explicit inverse
+\[
+ D_i=(-1)^{8-i}\sum_{t=8}^{12}
+          \binom{t}{i}\binom{t-i-1}{7-i}D_t,\qquad 0\le i\le7.
+\]
+This follows by binomial inversion, or by expanding at \(X=0\) the
+degree-seven Taylor polynomial at \(X=1\) of each \(X^t\).
+The certificate rechecks the count of admissible high tails and
+their zero survivor count by kernel computation.
+
+Adjoining two global bounds to an interior adds one interval of
+size \(m\), together with the intervals from the lower bound of
+sizes \(a(x)\) and to the upper bound of sizes \(b(x)\). The
+recovered joint degrees and interior interval histogram therefore
+give the complete bounded interval invariant used in Wave 18.
+\end{document}

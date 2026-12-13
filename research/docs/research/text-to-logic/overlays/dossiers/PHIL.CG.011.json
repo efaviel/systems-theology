@@ -1,0 +1,835 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.011",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.011",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "34fbad8bd4d65add361ad59efa150a1aa4dd4d85d919e71141aeeb4eb8d82897"
+    },
+    "text": "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν",
+    "status": "extant",
+    "editionRef": "PHIL.CG.011 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.011",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "d022d3628197cb0d22293a7c4ffcb65b64eaaa4a9aaca40b455e580465b09c28"
+    },
+    "text": "Sinaiticus and Vaticanus both include the Son in Mark 13:32. The well-known variation over the parallel in Matthew 24:36 is a separate textual question. NA28 prints both the exception in Mark and the comparative in John. At John 14:28 א has ὁ πατήρ μου μείζων μού ἐστιν, with a possessive after πατήρ and a genitive of comparison after μείζων. A and B have only the latter. P66 preserves part of the peace saying in 14:27 and has a lacuna at the comparative in 14:28. The Definition of Chalcedon (451) attributes the properties of two natures to one and the same Son, offering a further way to qualify predication.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.011 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MRK 13:32",
+     "startToken": "41013032002",
+     "endToken": "41013032002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.SYN.MARK.13.32, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "JHN 14:15",
+     "startToken": "43014015001",
+     "endToken": "43014015001",
+     "sourceHash": "bfd7ee0493423f5d0178f7bb960f49d5b8568b34253078b799c11f31b4279f19"
+    },
+    "text": "ἐάν",
+    "status": "extant",
+    "editionRef": "SRC.NT.JA.JOHN.14.15-28, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.CHALCEDON.451",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "a794e8195cc223f3d7be3022166a4ca0453f79c35b3ff3e3ba8a1a81e1b686e8"
+    },
+    "text": "Council of Chalcedon (451 CE), Definition of Faith (Two Natures in One Hypostasis)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.CHALCEDON.451 registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.011",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "b0f32023e6f02da27a2d4e0508ffe1abf1235bdc4dedf054ed4c4ae4b73bf915"
+    },
+    "text": "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Constrained\nA genuine limitation in the Son's incarnate life qualified by two natures\nThe plain Greek syntax predicates genuine non-knowledge (οἶδεν) of ὁ υἱός (εἰ μὴ ὁ πατήρ) without stating a two-natures partition in the clause itself; qualifying the predication by nature preserves the verb's plain sense while adding an interpretive distinction beyond the local sentence.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.011 verdict 1, R.SYN.MARK.13.32.KENOSIS, SRC.NT.SYN.MARK.13.32"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.011",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "08d8c1b75eaf960243c6ba3031727a55e35d94caaff14e8b4979db24af1416e2"
+    },
+    "text": "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Admissible\nThe commissioned Son depends on the Father's knowledge\nThe exception reserves knowledge of this matter to the Father. This supplies direct evidence of epistemic asymmetry at the time of the saying.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.011 verdict 2, R.SYN.MARK.13.32.AGENT, SRC.NT.SYN.MARK.13.32"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.011",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "e1fb714a9419279a8a7c9aa99f1373aec5da08b149420b5e24894a0afb27f356"
+    },
+    "text": "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Admissible\nThe Father's greatness concerns the Son's mission and return\nThe comparative explains why the disciples could rejoice at Jesus' going to the Father. A comparison of standing within that mission fits its setting.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.011 verdict 3, R.JA.JOHN14.ECONOMIC_SUBORDINATION, SRC.NT.JA.JOHN.14.15-28"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.011",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "c265ab49ce23bb34434b110689e0781b7146f410b570f9b30395f4c3a706e154"
+    },
+    "text": "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Constrained\nThe comparison establishes an enduring inequality of nature\nRank is a possible dimension of μείζων. Extending the comparison to intrinsic nature for all time requires a premise specifying its dimension and scope.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.011 verdict 4, R.JA.JOHN14.ONTOLOGICAL_SUBORDINATION, SRC.NT.JA.JOHN.14.15-28"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.011",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "e467d5a5534d709973cb05e935d43d79a9da39c292b16c4e0febec80f5902369"
+    },
+    "text": "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Ruled Out\nMark's verb literally means that the Son knows and merely withholds disclosure\nThe single predicate οἶδεν concerns knowledge throughout the series. A claim about permission to announce the day would supply a different predicate for the Son and change what the Father's exception singles out.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.011 verdict 5, R.PHIL.CG011.R1, SRC.NT.SYN.MARK.13.32"
+   }
+  ],
+  "tags": [
+   {
+    "id": "Q1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. The plain Greek syntax predicates genuine non-knowledge (οἶδεν) of ὁ υἱός (εἰ μὴ ὁ πατήρ) without stating a two-natures partition in the clause itself; qualifying the predication by nature preserves the verb's plain sense while adding an interpretive distinction beyond the local sentence.",
+    "citation": "PHIL.CG.011 verdict 1, R.SYN.MARK.13.32.KENOSIS, SRC.NT.SYN.MARK.13.32",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν",
+      "senseId": "R.SYN.MARK.13.32.KENOSIS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The plain Greek syntax predicates genuine non-knowledge (οἶδεν) of ὁ υἱός (εἰ μὴ ὁ πατήρ) without stating a two-natures partition in the clause itself; qualifying the predication by nature preserves the verb's plain sense while adding an interpretive distinction beyond the local sentence.",
+    "citation": "PHIL.CG.011 verdict 1, R.SYN.MARK.13.32.KENOSIS, SRC.NT.SYN.MARK.13.32",
+    "requires": [
+     "Q1"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν",
+      "senseId": "R.SYN.MARK.13.32.AGENT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The exception reserves knowledge of this matter to the Father. This supplies direct evidence of epistemic asymmetry at the time of the saying.",
+    "citation": "PHIL.CG.011 verdict 2, R.SYN.MARK.13.32.AGENT, SRC.NT.SYN.MARK.13.32",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν",
+      "senseId": "R.JA.JOHN14.ECONOMIC_SUBORDINATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The comparative explains why the disciples could rejoice at Jesus' going to the Father. A comparison of standing within that mission fits its setting.",
+    "citation": "PHIL.CG.011 verdict 3, R.JA.JOHN14.ECONOMIC_SUBORDINATION, SRC.NT.JA.JOHN.14.15-28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Rank is a possible dimension of μείζων. Extending the comparison to intrinsic nature for all time requires a premise specifying its dimension and scope.",
+    "citation": "PHIL.CG.011 verdict 4, R.JA.JOHN14.ONTOLOGICAL_SUBORDINATION, SRC.NT.JA.JOHN.14.15-28",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν",
+      "senseId": "R.JA.JOHN14.ONTOLOGICAL_SUBORDINATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Rank is a possible dimension of μείζων. Extending the comparison to intrinsic nature for all time requires a premise specifying its dimension and scope.",
+    "citation": "PHIL.CG.011 verdict 4, R.JA.JOHN14.ONTOLOGICAL_SUBORDINATION, SRC.NT.JA.JOHN.14.15-28",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The single predicate οἶδεν concerns knowledge throughout the series. A claim about permission to announce the day would supply a different predicate for the Son and change what the Father's exception singles out.",
+    "citation": "PHIL.CG.011 verdict 5, R.PHIL.CG011.R1, SRC.NT.SYN.MARK.13.32",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Sinaiticus and Vaticanus both include the Son in Mark 13:32. The well-known variation over the parallel in Matthew 24:36 is a separate textual question. NA28 prints both the exception in Mark and the comparative in John. At John 14:28 א has ὁ πατήρ μου μείζων μού ἐστιν, with a possessive after πατήρ and a genitive of comparison after μείζων. A and B have only the latter. P66 preserves part of the peace saying in 14:27 and has a lacuna at the comparative in 14:28. The Definition of Chalcedon (451) attributes the properties of two natures to one and the same Son, offering a further way to qualify predication."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "ἐάν"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Council of Chalcedon (451 CE), Definition of Faith (Two Natures in One Hypostasis)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Constrained. A genuine limitation in the Son's incarnate life qualified by two natures",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Constrained\nA genuine limitation in the Son's incarnate life qualified by two natures\nThe plain Greek syntax predicates genuine non-knowledge (οἶδεν) of ὁ υἱός (εἰ μὴ ὁ πατήρ) without stating a two-natures partition in the clause itself; qualifying the predication by nature preserves the verb's plain sense while adding an interpretive distinction beyond the local sentence."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test subject to the recorded constraint. A genuine limitation in the Son's incarnate life qualified by two natures",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Constrained\nA genuine limitation in the Son's incarnate life qualified by two natures\nThe plain Greek syntax predicates genuine non-knowledge (οἶδεν) of ὁ υἱός (εἰ μὴ ὁ πατήρ) without stating a two-natures partition in the clause itself; qualifying the predication by nature preserves the verb's plain sense while adding an interpretive distinction beyond the local sentence."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. The commissioned Son depends on the Father's knowledge",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Admissible\nThe commissioned Son depends on the Father's knowledge\nThe exception reserves knowledge of this matter to the Father. This supplies direct evidence of epistemic asymmetry at the time of the saying."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. The commissioned Son depends on the Father's knowledge",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Admissible\nThe commissioned Son depends on the Father's knowledge\nThe exception reserves knowledge of this matter to the Father. This supplies direct evidence of epistemic asymmetry at the time of the saying."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. The Father's greatness concerns the Son's mission and return",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Admissible\nThe Father's greatness concerns the Son's mission and return\nThe comparative explains why the disciples could rejoice at Jesus' going to the Father. A comparison of standing within that mission fits its setting."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. The Father's greatness concerns the Son's mission and return",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Admissible\nThe Father's greatness concerns the Son's mission and return\nThe comparative explains why the disciples could rejoice at Jesus' going to the Father. A comparison of standing within that mission fits its setting."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. The comparison establishes an enduring inequality of nature",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Constrained\nThe comparison establishes an enduring inequality of nature\nRank is a possible dimension of μείζων. Extending the comparison to intrinsic nature for all time requires a premise specifying its dimension and scope."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. The comparison establishes an enduring inequality of nature",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Constrained\nThe comparison establishes an enduring inequality of nature\nRank is a possible dimension of μείζων. Extending the comparison to intrinsic nature for all time requires a premise specifying its dimension and scope."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Ruled Out. Mark's verb literally means that the Son knows and merely withholds disclosure",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Ruled Out\nMark's verb literally means that the Son knows and merely withholds disclosure\nThe single predicate οἶδεν concerns knowledge throughout the series. A claim about permission to announce the day would supply a different predicate for the Son and change what the Father's exception singles out."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Apply exclusion of Mark's verb literally means that the Son knows and merely withholds disclosure",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν\nLinguistically Ruled Out\nMark's verb literally means that the Son knows and merely withholds disclosure\nThe single predicate οἶδεν concerns knowledge throughout the series. A claim about permission to announce the day would supply a different predicate for the Son and change what the Father's exception singles out."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.011",
+    "hingeOrDomain": "Hinge 3, limitation, qualified predication and subordination",
+    "title": "Mark 13:32 and John 14:28 as evidence of asymmetry",
+    "sourceIds": [
+     "SRC.NT.SYN.MARK.13.32",
+     "SRC.NT.JA.JOHN.14.15-28",
+     "SRC.HIS.CHALCEDON.451"
+    ],
+    "language": "Greek",
+    "originalPhrase": "οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ / ὁ πατὴρ μείζων μού ἐστιν",
+    "transliteration": "oude ho huios, ei mē ho patēr / ho patēr meizōn mou estin",
+    "morphologicalAndSyntacticAnalysis": "In Mark, οἶδεν is a perfect form with present sense, ‘knows’. One predicate governs οὐδείς and the οὐδέ series, including the angels and the Son. The topic is the day or hour, and εἰ μή singles out the Father as the exception. In John, μείζων is a nominative comparative predicated of the Father, and μού is the genitive of comparison. Jesus is going to the Father. The final ὅτι clause gives the Father's greatness as a reason for rejoicing. The comparison is real, while its dimension comes from context.",
+    "secondTempleAndManuscriptEvidence": "Sinaiticus and Vaticanus both include the Son in Mark 13:32. The well-known variation over the parallel in Matthew 24:36 is a separate textual question. NA28 prints both the exception in Mark and the comparative in John. At John 14:28 א has ὁ πατήρ μου μείζων μού ἐστιν, with a possessive after πατήρ and a genitive of comparison after μείζων. A and B have only the latter. P66 preserves part of the peace saying in 14:27 and has a lacuna at the comparative in 14:28. The Definition of Chalcedon (451) attributes the properties of two natures to one and the same Son, offering a further way to qualify predication.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SYN.MARK.13.32.KENOSIS",
+      "readingLabel": "A genuine limitation in the Son's incarnate life qualified by two natures",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "The plain Greek syntax predicates genuine non-knowledge (οἶδεν) of ὁ υἱός (εἰ μὴ ὁ πατήρ) without stating a two-natures partition in the clause itself; qualifying the predication by nature preserves the verb's plain sense while adding an interpretive distinction beyond the local sentence."
+     },
+     {
+      "readingId": "R.SYN.MARK.13.32.AGENT",
+      "readingLabel": "The commissioned Son depends on the Father's knowledge",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The exception reserves knowledge of this matter to the Father. This supplies direct evidence of epistemic asymmetry at the time of the saying."
+     },
+     {
+      "readingId": "R.JA.JOHN14.ECONOMIC_SUBORDINATION",
+      "readingLabel": "The Father's greatness concerns the Son's mission and return",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The comparative explains why the disciples could rejoice at Jesus' going to the Father. A comparison of standing within that mission fits its setting."
+     },
+     {
+      "readingId": "R.JA.JOHN14.ONTOLOGICAL_SUBORDINATION",
+      "readingLabel": "The comparison establishes an enduring inequality of nature",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Rank is a possible dimension of μείζων. Extending the comparison to intrinsic nature for all time requires a premise specifying its dimension and scope."
+     },
+     {
+      "readingId": "R.PHIL.CG011.R1",
+      "readingLabel": "Mark's verb literally means that the Son knows and merely withholds disclosure",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The single predicate οἶδεν concerns knowledge throughout the series. A claim about permission to announce the day would supply a different predicate for the Son and change what the Father's exception singles out."
+     }
+    ],
+    "frictionResolutionSummary": "A creator reading owes an account of real limitation in the one Son. The qualified predications witness permits omniscience through the divine nature and incomplete knowledge through the human nature. A subordinate-agent reading can accept the asymmetry directly.",
+    "formalWitnessTheorem": "DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Frame.qualified_predications",
+    "witnessModuleName": "DDF.Theology.IncarnationTwoNaturesLogicalConsistency",
+    "witnessTypeSignature": "∀ {Person : Type u_1} {Nature : Type u_2} (m : DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Frame Person Nature) {p : Person}, m.Realizes p → And (And (m.HasVia p m.divine DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Omniscient) (m.HasVia p m.human fun x ↦ Not (DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Omniscient x))) (And (And (m.HasVia p m.divine DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Immortal) (m.HasVia p m.human fun x ↦ Not (DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Immortal x))) (And (m.HasVia p m.human DDF.Theology.IncarnationTwoNaturesLogicalConsistency.FiniteGrowth) (And (m.HasVia p m.human DDF.Theology.IncarnationTwoNaturesLogicalConsistency.Mortal) (m.HasVia p m.human DDF.Theology.IncarnationTwoNaturesLogicalConsistency.EmbodiedSuffering))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.SYN.MARK.13.32",
+     "kind": "Scripture",
+     "title": "Mark 13:32 (The Son and the knowledge reserved to the Father)",
+     "sourceDigest": "6dbe3e1c5c3dc36ab976c079f7d831f5a6015500f60bc9427845c0240af96df6",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Sinaiticus (01) / Vaticanus (03)",
+       "variantNote": "Both codices include the Son and the exception for the Father. B has a singular angel where Sinaiticus and the printed text have angels.",
+       "stability": "The angel variant leaves the Son clause intact."
+      }
+     ],
+     "blocks": "grc/02-mark.tlr|MRK 13:32",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.JA.JOHN.14.15-28",
+     "kind": "Scripture",
+     "title": "John 14:15-28: The Paraclete, Indwelling Peace, and 'The Father Is Greater Than I'",
+     "sourceDigest": "b8b8c7125d7949ca48d5668942d9d1a74d3dc137642619c0b65381410ebc34ae",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Vaticanus (03) / Sinaiticus (01)",
+       "variantNote": "In v. 15, NA28 prints future indicative τηρήσετε (B, L). A and D have the imperative τηρήσατε and א has the subjunctive τηρήσητε. In v. 28, א reads ὁ πατήρ μου μείζων μού ἐστιν, with a possessive after πατήρ and a genitive of comparison after μείζων. A and B lack the first μου.",
+       "stability": "The possessive after πατήρ varies. All three witnesses retain the comparison."
+      },
+      {
+       "editionOrManuscript": "P66 / Alexandrinus (A) / Bezae (D)",
+       "variantNote": "P66 attests the promise of another Paraclete and the Spirit's teaching role in vv. 15-26. It preserves part of the peace saying in v. 27. The comparative in v. 28 falls outside its surviving text.",
+       "stability": "P66 supplies evidence for the peace saying. The comparison is preserved in the uncials."
+      }
+     ],
+     "blocks": "grc/04-john.tlr|JHN 14:15-28",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.CHALCEDON.451",
+     "kind": "Historical",
+     "title": "Council of Chalcedon (451 CE), Definition of Faith (Two Natures in One Hypostasis)",
+     "sourceDigest": "6c8cc8615452a7dc02e734a896e5957e96ed7f8439952f7a34dad0f1ca50639a",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SYN.MARK.13.32.KENOSIS",
+     "sourceId": "SRC.NT.SYN.MARK.13.32",
+     "label": "A real limitation within an incarnate mission",
+     "originalBasis": "Mark specifies a matter unknown to the Son and links the saying with the disciples' vigilance. A self-emptying reading takes this to be a limitation of the Son's earthly mission.",
+     "formalParameterTag": "hinge3.selfRevelation.kenoticLimitation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SYN.MARK.13.32.AGENT",
+     "sourceId": "SRC.NT.SYN.MARK.13.32",
+     "label": "The envoy depends on the Father's knowledge",
+     "originalBasis": "The ascending series culminates in the exception for the Father. A commissioned-agent reading understands this reservation as evidence of a subordinate relation between sender and envoy.",
+     "formalParameterTag": "hinge3.commissionedAgent.reservedKnowledge",
+     "isContested": true
+    },
+    {
+     "readingId": "R.JA.JOHN14.ECONOMIC_SUBORDINATION",
+     "sourceId": "SRC.NT.JA.JOHN.14.15-28",
+     "label": "Functional, economic, and incarnational-state reading: 'the Father is greater than I' contrasts heavenly glory and sending taxis with incarnate lowliness",
+     "originalBasis": "Contextual causal chain εἰ ἠγαπᾶτέ με ἐχάρητε ἄν, ὅτι πορεύομαι πρὸς τὸν πατέρα, ὅτι ὁ πατὴρ μείζων μού ἐστιν compares the Son's humbled earthly mission with the Father's unincarnate glory and sending role, consistent with shared divine identity (John 1:1, 10:30, 20:28)",
+     "formalParameterTag": "hinge3.christology.john14_28_economic_and_incarnational_taxis",
+     "isContested": true
+    },
+    {
+     "readingId": "R.JA.JOHN14.ONTOLOGICAL_SUBORDINATION",
+     "sourceId": "SRC.NT.JA.JOHN.14.15-28",
+     "label": "Subordination or commissioned-agent reading: 'the Father is greater than I' affirms a real hierarchy of rank and being between Father and Son",
+     "originalBasis": "Unqualified comparative ὁ πατὴρ μείζων μού ἐστιν read straightforwardly as inequality of rank or status between the sender and the sent Son",
+     "formalParameterTag": "hinge3.christology.john14_28_ontological_subordination",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.CG011.R1",
+     "sourceId": "SRC.NT.SYN.MARK.13.32",
+     "label": "Mark's verb literally means that the Son knows and merely withholds disclosure",
+     "originalBasis": "The single predicate οἶδεν concerns knowledge throughout the series. A claim about permission to announce the day would supply a different predicate for the Son and change what the Father's exception singles out.",
+     "formalParameterTag": "philology.ruled_out.cg011.r1",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T02_COMMISSIONED_AGENT_ADOPTIONISM",
+     "verdict": "honest_open_hinge",
+     "sharedSources": [
+      "SRC.NT.SYN.MARK.13.32"
+     ]
+    },
+    {
+     "id": "T03_NICENE_CHALCEDONIAN",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.CHALCEDON.451"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "194f014bca2062a741c21d0a37c70fb419c9b0ad47a7f4086506c9ada8d2938e"
+  },
+  {
+   "id": "Review1",
+   "description": "Test subject to the recorded constraint. A genuine limitation in the Son's incarnate life qualified by two natures",
+   "selected": [
+    "Q1",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "194f014bca2062a741c21d0a37c70fb419c9b0ad47a7f4086506c9ada8d2938e"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. The commissioned Son depends on the Father's knowledge",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "194f014bca2062a741c21d0a37c70fb419c9b0ad47a7f4086506c9ada8d2938e"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. The Father's greatness concerns the Son's mission and return",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "194f014bca2062a741c21d0a37c70fb419c9b0ad47a7f4086506c9ada8d2938e"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. The comparison establishes an enduring inequality of nature",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "194f014bca2062a741c21d0a37c70fb419c9b0ad47a7f4086506c9ada8d2938e"
+  },
+  {
+   "id": "Review5",
+   "description": "Apply exclusion of Mark's verb literally means that the Son knows and merely withholds disclosure",
+   "selected": [
+    "V5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "194f014bca2062a741c21d0a37c70fb419c9b0ad47a7f4086506c9ada8d2938e"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V5",
+    "Q1",
+    "R1",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "194f014bca2062a741c21d0a37c70fb419c9b0ad47a7f4086506c9ada8d2938e"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V5",
+    "Q1",
+    "R1",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "194f014bca2062a741c21d0a37c70fb419c9b0ad47a7f4086506c9ada8d2938e"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V5",
+    "R2",
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "194f014bca2062a741c21d0a37c70fb419c9b0ad47a7f4086506c9ada8d2938e"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V5",
+    "Q1",
+    "R1",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "194f014bca2062a741c21d0a37c70fb419c9b0ad47a7f4086506c9ada8d2938e"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V5",
+    "Q1",
+    "R1",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "194f014bca2062a741c21d0a37c70fb419c9b0ad47a7f4086506c9ada8d2938e"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V5",
+    "Q1",
+    "R1",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "194f014bca2062a741c21d0a37c70fb419c9b0ad47a7f4086506c9ada8d2938e"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V5",
+    "Q1",
+    "R1",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "194f014bca2062a741c21d0a37c70fb419c9b0ad47a7f4086506c9ada8d2938e"
+  }
+ ]
+}

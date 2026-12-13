@@ -1,0 +1,803 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.FS.006",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.006",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "08f1fbdad29d4f4d22ee96f56114c7b728daf6fabd1c4c8f514420f9165875a1"
+    },
+    "text": "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω",
+    "status": "extant",
+    "editionRef": "PHIL.FS.006 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.006",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "e001d61d54e1fc121b1bd1261b516a3075866a6871fa81e45fd0f29d5bdcb79a"
+    },
+    "text": "Isa 60:11-12 LXX keeps the gates open for nations and their kings while announcing ruin for nations that refuse service. At Rev 21:24 the Textus Receptus adds τῶν σωζομένων, ‘of those being saved’. The SBL and Robinson-Pierpont Byzantine editions lack that qualification. At 22:14 א and A read of washing robes, while 046 and many later copies read of doing the commandments. Both identify a qualification for entry. At 22:15 א has ποιῶν καὶ φιλῶν and A has φιλῶν καὶ ποιῶν in the description of falsehood. At 22:17 א and A read aorist imperative λαβέτω. The Textus Receptus has present imperative λαμβανέτω. Both invite the willing to take water and leave the timing of any change of status open.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.006 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "REV 21:24",
+     "startToken": "66021024001",
+     "endToken": "66021024001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.REV.21.24-27, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "REV 21:1",
+     "startToken": "66021001001",
+     "endToken": "66021001001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.REV.21.1-8, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "REV 22:14",
+     "startToken": "66022014001",
+     "endToken": "66022014001",
+     "sourceHash": "c3496b115ca13d60e360ad02c7ae04625d5c13ff389eecde9fef8693f0f51283"
+    },
+    "text": "μακάριος",
+    "status": "extant",
+    "editionRef": "SRC.NT.CR.REV.22.14-17, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.006",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "55a941875a8c53a4bc5bbabaf21882c752eb0c6dfda6a19df197e0c702fe8fd1"
+    },
+    "text": "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Ruled Out\nOpen gates give unqualified entry while defilement persists\nThe emphatic exclusion in 21:27 is as explicit as the open gates in 21:25, and 22:15 still names those outside.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.006 verdict 1, R.PHIL.FS006.R1, SRC.NT.REV.21.24-27"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.006",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "903465ebdc1d76d022fb0cb29279b07afa56bf3f849970b82494f6bdb887a4ed"
+    },
+    "text": "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Constrained\nFormerly hostile kings enter after judgment\nThe repeated title and reversal of allegiance support a restoration of kingship. Identifying each entrant with an individual judged in 19:19 goes beyond the corporate title.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.006 verdict 2, R.ER.REV21.POST_JUDGMENT_RESTORATION, SRC.NT.REV.21.24-27"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.006",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "292ac22377e0444eb14debea8e4d016c9850802918d33b9c4da030752ae2c470"
+    },
+    "text": "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Admissible\nThe city is secure and the nations entering it are reconciled\nThe absence of night explains the open gates. The Lamb's book in 21:27 supplies the qualification for actual entry.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.006 verdict 3, R.ER.REV21.REDEEMED_NATIONS_BOUNDARY, SRC.NT.REV.21.24-27"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.006",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "e234efd52a6c063eead536e9807595eb62ac3e19633886759c3bda5fcc7ab750"
+    },
+    "text": "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Constrained\nThe invitation can reach those pictured outside\nThe juxtaposition with 22:15 and the unrestricted whoever wills support the proposal. The epilogue also addresses living hearers and gives no timetable for later entry.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.006 verdict 4, R.CR.REV22.OPEN_GATE_POSTJUDGMENT_INVITATION, SRC.NT.CR.REV.22.14-17"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.FS.006",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "3863a89b3e3012cc0dc34e61d8c30a5e0feb89fdd333aaee145ca5c2845e2bba"
+    },
+    "text": "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Admissible\nA final boundary warns those hearing the invitation now\nThe churches addressed in 22:16 can respond to the imperatives in 22:17. A continuing invitation in the hearing community fits the final judicial scene.",
+    "status": "extant",
+    "editionRef": "PHIL.FS.006 verdict 5, R.CR.REV22.PERMANENT_EXCLUSION_PRESENT_CALL, SRC.NT.CR.REV.22.14-17"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. The emphatic exclusion in 21:27 is as explicit as the open gates in 21:25, and 22:15 still names those outside.",
+    "citation": "PHIL.FS.006 verdict 1, R.PHIL.FS006.R1, SRC.NT.REV.21.24-27",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. The repeated title and reversal of allegiance support a restoration of kingship. Identifying each entrant with an individual judged in 19:19 goes beyond the corporate title.",
+    "citation": "PHIL.FS.006 verdict 2, R.ER.REV21.POST_JUDGMENT_RESTORATION, SRC.NT.REV.21.24-27",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω",
+      "senseId": "R.ER.REV21.POST_JUDGMENT_RESTORATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The repeated title and reversal of allegiance support a restoration of kingship. Identifying each entrant with an individual judged in 19:19 goes beyond the corporate title.",
+    "citation": "PHIL.FS.006 verdict 2, R.ER.REV21.POST_JUDGMENT_RESTORATION, SRC.NT.REV.21.24-27",
+    "requires": [
+     "Q2"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω",
+      "senseId": "R.ER.REV21.REDEEMED_NATIONS_BOUNDARY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The absence of night explains the open gates. The Lamb's book in 21:27 supplies the qualification for actual entry.",
+    "citation": "PHIL.FS.006 verdict 3, R.ER.REV21.REDEEMED_NATIONS_BOUNDARY, SRC.NT.REV.21.24-27",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. The juxtaposition with 22:15 and the unrestricted whoever wills support the proposal. The epilogue also addresses living hearers and gives no timetable for later entry.",
+    "citation": "PHIL.FS.006 verdict 4, R.CR.REV22.OPEN_GATE_POSTJUDGMENT_INVITATION, SRC.NT.CR.REV.22.14-17",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω",
+      "senseId": "R.CR.REV22.OPEN_GATE_POSTJUDGMENT_INVITATION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The juxtaposition with 22:15 and the unrestricted whoever wills support the proposal. The epilogue also addresses living hearers and gives no timetable for later entry.",
+    "citation": "PHIL.FS.006 verdict 4, R.CR.REV22.OPEN_GATE_POSTJUDGMENT_INVITATION, SRC.NT.CR.REV.22.14-17",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω",
+      "senseId": "R.CR.REV22.PERMANENT_EXCLUSION_PRESENT_CALL"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The churches addressed in 22:16 can respond to the imperatives in 22:17. A continuing invitation in the hearing community fits the final judicial scene.",
+    "citation": "PHIL.FS.006 verdict 5, R.CR.REV22.PERMANENT_EXCLUSION_PRESENT_CALL, SRC.NT.CR.REV.22.14-17",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Isa 60:11-12 LXX keeps the gates open for nations and their kings while announcing ruin for nations that refuse service. At Rev 21:24 the Textus Receptus adds τῶν σωζομένων, ‘of those being saved’. The SBL and Robinson-Pierpont Byzantine editions lack that qualification. At 22:14 א and A read of washing robes, while 046 and many later copies read of doing the commandments. Both identify a qualification for entry. At 22:15 א has ποιῶν καὶ φιλῶν and A has φιλῶν καὶ ποιῶν in the description of falsehood. At 22:17 א and A read aorist imperative λαβέτω. The Textus Receptus has present imperative λαμβανέτω. Both invite the willing to take water and leave the timing of any change of status open."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "μακάριος"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Open gates give unqualified entry while defilement persists",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Ruled Out\nOpen gates give unqualified entry while defilement persists\nThe emphatic exclusion in 21:27 is as explicit as the open gates in 21:25, and 22:15 still names those outside."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Open gates give unqualified entry while defilement persists",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Ruled Out\nOpen gates give unqualified entry while defilement persists\nThe emphatic exclusion in 21:27 is as explicit as the open gates in 21:25, and 22:15 still names those outside."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Constrained. Formerly hostile kings enter after judgment",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Constrained\nFormerly hostile kings enter after judgment\nThe repeated title and reversal of allegiance support a restoration of kingship. Identifying each entrant with an individual judged in 19:19 goes beyond the corporate title."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test subject to the recorded constraint. Formerly hostile kings enter after judgment",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Constrained\nFormerly hostile kings enter after judgment\nThe repeated title and reversal of allegiance support a restoration of kingship. Identifying each entrant with an individual judged in 19:19 goes beyond the corporate title."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. The city is secure and the nations entering it are reconciled",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Admissible\nThe city is secure and the nations entering it are reconciled\nThe absence of night explains the open gates. The Lamb's book in 21:27 supplies the qualification for actual entry."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. The city is secure and the nations entering it are reconciled",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Admissible\nThe city is secure and the nations entering it are reconciled\nThe absence of night explains the open gates. The Lamb's book in 21:27 supplies the qualification for actual entry."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. The invitation can reach those pictured outside",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Constrained\nThe invitation can reach those pictured outside\nThe juxtaposition with 22:15 and the unrestricted whoever wills support the proposal. The epilogue also addresses living hearers and gives no timetable for later entry."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. The invitation can reach those pictured outside",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Constrained\nThe invitation can reach those pictured outside\nThe juxtaposition with 22:15 and the unrestricted whoever wills support the proposal. The epilogue also addresses living hearers and gives no timetable for later entry."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. A final boundary warns those hearing the invitation now",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Admissible\nA final boundary warns those hearing the invitation now\nThe churches addressed in 22:16 can respond to the imperatives in 22:17. A continuing invitation in the hearing community fits the final judicial scene."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. A final boundary warns those hearing the invitation now",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω\nLinguistically Admissible\nA final boundary warns those hearing the invitation now\nThe churches addressed in 22:16 can respond to the imperatives in 22:17. A continuing invitation in the hearing community fits the final judicial scene."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.FS.006",
+    "hingeOrDomain": "Hinge 4, entry into the renewed city",
+    "title": "The gates stay open and the city has an outside",
+    "sourceIds": [
+     "SRC.NT.REV.21.24-27",
+     "SRC.NT.REV.21.1-8",
+     "SRC.NT.CR.REV.22.14-17"
+    ],
+    "language": "Greek",
+    "originalPhrase": "οἱ βασιλεῖς τῆς γῆς / οὐ μὴ κλεισθῶσιν / ἔξω / ὁ θέλων λαβέτω",
+    "transliteration": "hoi basileis tēs gēs / ou mē kleisthōsin / exō / ho thelōn labetō",
+    "morphologicalAndSyntacticAnalysis": "The kings of the earth gather with the beast for battle in Rev 19:19. After the judgment the same title is nominative in 21:24 and the kings bring their glory into the city. In 21:25 οὐ μή with an aorist passive subjunctive emphatically denies the closing of the gates by day, and there is no night. Verse 27 uses οὐ μή again to exclude entry by anything unclean. Rev 21:8 assigns the second death, and 22:15 locates offenders outside. In 22:17 the thirsty are called to come and ὁ θέλων, whoever wills, is invited to take the water freely.",
+    "secondTempleAndManuscriptEvidence": "Isa 60:11-12 LXX keeps the gates open for nations and their kings while announcing ruin for nations that refuse service. At Rev 21:24 the Textus Receptus adds τῶν σωζομένων, ‘of those being saved’. The SBL and Robinson-Pierpont Byzantine editions lack that qualification. At 22:14 א and A read of washing robes, while 046 and many later copies read of doing the commandments. Both identify a qualification for entry. At 22:15 א has ποιῶν καὶ φιλῶν and A has φιλῶν καὶ ποιῶν in the description of falsehood. At 22:17 א and A read aorist imperative λαβέτω. The Textus Receptus has present imperative λαμβανέτω. Both invite the willing to take water and leave the timing of any change of status open.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.FS006.R1",
+      "readingLabel": "Open gates give unqualified entry while defilement persists",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "The emphatic exclusion in 21:27 is as explicit as the open gates in 21:25, and 22:15 still names those outside."
+     },
+     {
+      "readingId": "R.ER.REV21.POST_JUDGMENT_RESTORATION",
+      "readingLabel": "Formerly hostile kings enter after judgment",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "The repeated title and reversal of allegiance support a restoration of kingship. Identifying each entrant with an individual judged in 19:19 goes beyond the corporate title."
+     },
+     {
+      "readingId": "R.ER.REV21.REDEEMED_NATIONS_BOUNDARY",
+      "readingLabel": "The city is secure and the nations entering it are reconciled",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The absence of night explains the open gates. The Lamb's book in 21:27 supplies the qualification for actual entry."
+     },
+     {
+      "readingId": "R.CR.REV22.OPEN_GATE_POSTJUDGMENT_INVITATION",
+      "readingLabel": "The invitation can reach those pictured outside",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "The juxtaposition with 22:15 and the unrestricted whoever wills support the proposal. The epilogue also addresses living hearers and gives no timetable for later entry."
+     },
+     {
+      "readingId": "R.CR.REV22.PERMANENT_EXCLUSION_PRESENT_CALL",
+      "readingLabel": "A final boundary warns those hearing the invitation now",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "The churches addressed in 22:16 can respond to the imperatives in 22:17. A continuing invitation in the hearing community fits the final judicial scene."
+     }
+    ],
+    "frictionResolutionSummary": "The reversal of the kings' role and the moral boundary both survive the textual variant. To infer the return of every individual from a renewed people would also require continuity for every bearer. The witness states that requirement for universal embodied return.",
+    "formalWitnessTheorem": "DDF.Theology.NewCreationResurrectionAndContinuity.universal_restoration_iff",
+    "witnessModuleName": "DDF.Theology.NewCreationResurrectionAndContinuity",
+    "witnessTypeSignature": "∀ {A : Type u_1} {B : Type u_2} {Event : Type u_3} {Bond : Type u_4} (p : DDF.Theology.NewCreationResurrectionAndContinuity.Passage A B) (e : DDF.Theology.NewCreationResurrectionAndContinuity.EarthlyPhase A Event Bond) (later : B → DDF.Theology.NewCreationResurrectionAndContinuity.Record B Event Bond), Iff (∀ (a : A), ExistsUnique fun b ↦ DDF.Theology.NewCreationResurrectionAndContinuity.Resurrection p e (DDF.Theology.NewCreationResurrectionAndContinuity.renew p e later) a b) p.Total",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.REV.21.24-27",
+     "kind": "Scripture",
+     "title": "Revelation 21:24-27: Kings of the Earth, Ever-Open Gates, and Purity of Entry",
+     "sourceDigest": "5feae137abf28f5921420eb429d8e1b606aa461da6ad056f14986bc16ef0a6c3",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Codex Alexandrinus (02) / Codex Sinaiticus (01) / Codex 046",
+       "variantNote": "In v. 24, the Textus Receptus qualifies the nations with τῶν σωζομένων ('of those being saved'). NA28 and the Robinson-Pierpont Byzantine majority edition lack this phrase. In v. 27, NA28 brackets ὁ before ποιῶν. א includes the article and A omits it.",
+       "stability": "The qualification of the nations in v. 24 depends on the text cited."
+      }
+     ],
+     "blocks": "grc/27-revelation.tlr|REV 21:24-27",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.REV.21.1-8",
+     "kind": "Scripture",
+     "title": "Revelation 21:1-8: New Heaven and New Earth, Dwelling of God, and Vice-List Exclusion",
+     "sourceDigest": "71d51afbe15cde7f480d497d3dce2358a484cfc06532342cfbf682d37a4136de",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Codex Alexandrinus (02) / Codex Sinaiticus (01)",
+       "variantNote": "In v. 3, plural λαοὶ (01, 02, 2053, NA28) is preferred over singular λαὸς (046, 051, Majority), underscoring multi-ethnic inclusion; in v. 6, γέγοναν (02, NA28) varies with γέγονα (01, 046).",
+       "stability": "High stability in 01 and 02"
+      }
+     ],
+     "blocks": "grc/27-revelation.tlr|REV 21:1-8",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.CR.REV.22.14-17",
+     "kind": "Scripture",
+     "title": "Revelation 22:14-17: Washed Robes, Those Outside the Gates, and the Unending Call 'Come'",
+     "sourceDigest": "54808174912f822cc232fbf83baa579fc8509ec15a01fd207717a9be173b46d6",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Codex Alexandrinus (02) / Codex Sinaiticus (01) / Codex 046",
+       "variantNote": "In v. 14, א, A and NA28 read οἱ πλύνοντες τὰς στολὰς αὐτῶν ('those who wash their robes'). The commandments reading is οἱ ποιοῦντες τὰς ἐντολὰς αὐτοῦ. In v. 15, א reads ποιῶν καὶ φιλῶν and A reads φιλῶν καὶ ποιῶν. In v. 17, א and A have the aorist imperative λαβέτω, while the Textus Receptus has the present imperative λαμβανέτω.",
+       "stability": "The qualification for entry, the order of doing and loving falsehood, and the form of the invitation vary. The imperative leaves the timing of the invitation open."
+      }
+     ],
+     "blocks": "grc/27-revelation.tlr|REV 22:14-17",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.FS006.R1",
+     "sourceId": "SRC.NT.REV.21.24-27",
+     "label": "Open gates give unqualified entry while defilement persists",
+     "originalBasis": "The emphatic exclusion in 21:27 is as explicit as the open gates in 21:25, and 22:15 still names those outside.",
+     "formalParameterTag": "philology.ruled_out.fs006.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.REV21.POST_JUDGMENT_RESTORATION",
+     "sourceId": "SRC.NT.REV.21.24-27",
+     "label": "Post-judgment restoration reading: formerly hostile kings and nations enter through gates that never shut",
+     "originalBasis": "The kings of the earth (οἱ βασιλεῖς τῆς γῆς), previously allied with the beast, bring glory into the city whose gates remain open. NA28 leaves the nations unqualified in v. 24.",
+     "formalParameterTag": "finality.new_creation.post_judgment_inclusion_of_nations",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.REV21.REDEEMED_NATIONS_BOUNDARY",
+     "sourceId": "SRC.NT.REV.21.24-27",
+     "label": "Redeemed-nations-only reading: open gates signify absolute security while v. 27 permanently bars the unrepentant",
+     "originalBasis": "v. 27 explicitly restricts entry (οὐ μὴ εἰσέλθῃ πᾶν κοινὸν ... εἰ μὴ οἱ γεγραμμένοι ἐν τῷ βιβλίῳ τῆς ζωῆς), harmonizing with redeemed nations of Rev 5:9",
+     "formalParameterTag": "finality.new_creation.redeemed_nations_strict_boundary",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.REV22.OPEN_GATE_POSTJUDGMENT_INVITATION",
+     "sourceId": "SRC.NT.CR.REV.22.14-17",
+     "label": "Open-gate invitation reading: placing those excluded outside the gates immediately before 'let the one who wishes take the water of life freely' leaves the possibility of later repentance open",
+     "originalBasis": "Juxtaposition of ἔξω οἱ ... (v. 15) with ever-open gates (Rev 21:25) and the Spirit-and-Bride call ὁ θέλων λαβέτω ὕδωρ ζωῆς δωρεάν (v. 17)",
+     "formalParameterTag": "hinge4.restoration.rev22_open_gate_postjudgment_invitation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.CR.REV22.PERMANENT_EXCLUSION_PRESENT_CALL",
+     "sourceId": "SRC.NT.CR.REV.22.14-17",
+     "label": "Final-exclusion and present-call reading: v. 15 states permanent eschatological exclusion while v. 17 urges present hearers to repent now",
+     "originalBasis": "Verbless exclusion boundary ἔξω for persistent deceivers (φιλῶν καὶ ποιῶν ψεῦδος) paired with epistolary-liturgical appeal to Asian churches prior to v. 20's Parousia",
+     "formalParameterTag": "hinge4.judgment.rev22_permanent_exclusion_present_call",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6d590a5cede7a31fa1a0628bab340ae883bd0effaf6650f4b67cd4e12c0836c2"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Open gates give unqualified entry while defilement persists",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6d590a5cede7a31fa1a0628bab340ae883bd0effaf6650f4b67cd4e12c0836c2"
+  },
+  {
+   "id": "Review2",
+   "description": "Test subject to the recorded constraint. Formerly hostile kings enter after judgment",
+   "selected": [
+    "Q2",
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6d590a5cede7a31fa1a0628bab340ae883bd0effaf6650f4b67cd4e12c0836c2"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. The city is secure and the nations entering it are reconciled",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6d590a5cede7a31fa1a0628bab340ae883bd0effaf6650f4b67cd4e12c0836c2"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. The invitation can reach those pictured outside",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6d590a5cede7a31fa1a0628bab340ae883bd0effaf6650f4b67cd4e12c0836c2"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. A final boundary warns those hearing the invitation now",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6d590a5cede7a31fa1a0628bab340ae883bd0effaf6650f4b67cd4e12c0836c2"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6d590a5cede7a31fa1a0628bab340ae883bd0effaf6650f4b67cd4e12c0836c2"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6d590a5cede7a31fa1a0628bab340ae883bd0effaf6650f4b67cd4e12c0836c2"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6d590a5cede7a31fa1a0628bab340ae883bd0effaf6650f4b67cd4e12c0836c2"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6d590a5cede7a31fa1a0628bab340ae883bd0effaf6650f4b67cd4e12c0836c2"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6d590a5cede7a31fa1a0628bab340ae883bd0effaf6650f4b67cd4e12c0836c2"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6d590a5cede7a31fa1a0628bab340ae883bd0effaf6650f4b67cd4e12c0836c2"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "6d590a5cede7a31fa1a0628bab340ae883bd0effaf6650f4b67cd4e12c0836c2"
+  }
+ ]
+}

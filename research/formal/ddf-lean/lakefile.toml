@@ -1,0 +1,58 @@
+name = "ddf_lean"
+version = "1.0.0"
+enableArtifactCache = true
+restoreAllArtifacts = true
+defaultTargets = ["DDF", "DDF.AdversarialChecks", "DDF.FormalTests", "DDF.Audit", "ddf_audit", "ddf_stress", "ddf_compile"]
+
+[[require]]
+name = "textlogic"
+path = "../../docs/research/text-to-logic/lean"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[require]]
+name = "Physlib"
+git = "https://github.com/leanprover-community/physlib.git"
+rev = "0674d615973b4cbc892f1adce0915dc383e94e0d"
+
+[[require]]
+name = "Foundation"
+git = "https://github.com/FormalizedFormalLogic/Foundation.git"
+rev = "1e94c7e77b7a89c9001852a2e0ce1798c0f7cc68"
+
+[[require]]
+name = "cslib"
+git = "https://github.com/leanprover/cslib.git"
+rev = "v4.36.0"
+
+[[require]]
+name = "Duper"
+git = "https://github.com/leanprover-community/duper.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "DDF"
+
+# Finite nine-card research can be built independently of the production audit.
+[[lean_lib]]
+name = "CompactN9"
+srcDir = "../ddf-explorations/ThreeProblems"
+
+[[lean_exe]]
+name = "ddf_audit"
+root = "Main"
+
+[[lean_exe]]
+name = "ddf_stress"
+root = "StressMain"
+
+[[lean_exe]]
+name = "ddf_compile"
+root = "CompileMain"
+
+[[lean_exe]]
+name = "ddf_textlogic"
+root = "TextLogicMain"

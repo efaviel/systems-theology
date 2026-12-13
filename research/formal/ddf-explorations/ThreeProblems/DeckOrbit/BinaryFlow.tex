@@ -1,0 +1,119 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{A sharp faithful degree for nonsplit alternating extensions}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+\begin{theorem}
+For every $t\ge4$ divisible by four, there is a nonsplit extension
+of $A_t$ by an elementary abelian $2$-group with a faithful
+permutation representation of degree $t(t-1)$. For $t>20$ divisible
+by four this is the minimum, over all finite nonsplit extensions of
+$A_t$, of the minimum degree of a faithful permutation representation.
+\end{theorem}
+\begin{proof}
+Let $E=\binom{[t]}2$, $V=\mathbb F_2^E$, and
+$(\partial v)_i=\sum_{e\ni i}v_e$. Its image is the even-total
+subspace of $\mathbb F_2^t$, as the vectors $e_i+e_j$ span that
+subspace. Let $\eta$ be a unit coordinate vector of $\mathbb F_2^t$.
+Inside $V\rtimes A_t$ take
+\[
+ H=\{(v,g):\partial v=\eta-g\eta\}.
+\]
+This is a subgroup by equivariance and the cocycle equation for
+$\eta-g\eta$. Its projection onto $A_t$ is onto and its kernel is
+$\ker\partial$. On points $(e,b)\in E\times\mathbb F_2$ it acts by
+\[
+                  (v,g)(e,b)=(ge,b+v_{ge}) .
+\]
+This action is faithful since the natural action on unordered pairs
+is faithful and all the edge coordinates are recorded. It has degree
+$2\binom t2=t(t-1)$.
+
+Partition the $t$ labels into blocks of four. Let $U=C_2\times C_2$
+act regularly on each block, simultaneously by the same group.
+Its nonidentity elements induce two transpositions per block, so
+$U\le A_t$. Suppose a section over $U$ exists. It gives vectors $s_g$
+with $s_{gh}=s_g+g s_h$ and $\partial s_g=\eta-g\eta$.
+
+Consider separately the coordinates on each $U$-orbit $O$ of edges.
+On this orbit the cocycle defines an affine action on the two-point
+fibres. If the stabilizer of a representative edge acts trivially
+on its fibre, choose one bit there and transport it equivariantly
+to the other fibres in the orbit. Such an invariant choice $w_O$
+gives $s_g|_O=w_O-gw_O$. In particular a cross-block edge has
+trivial stabilizer, so this holds on every cross-block orbit.
+
+Inside a block the three edge orbits are the three perfect matchings,
+each consisting of two edges. On such an orbit its edge stabilizer
+has order two. Orient each matching edge arbitrarily and let $f_g$
+record at each target edge whether $g$ reverses the chosen
+orientation relative to its source. These vectors satisfy the
+cocycle identity. The stabilizing involution swaps both endpoints
+of its edge, so its orientation cocycle acts by the nontrivial
+bit translation there. If the original stabilizer acts nontrivially,
+subtract $f_g$ on this matching. The remaining stabilizer acts
+trivially, and the preceding transported-choice argument now applies.
+
+The divergence of the matching's orientation cocycle is $z_O-gz_O$,
+where $z_O$ indicates the chosen first endpoint of each of the two
+edges. Indeed this difference equals one at both endpoints exactly
+when the matching edge reverses. In particular $z_O$ has even total.
+Adding the orbit calculations, the divergence of $s_g$ has the form
+\[
+                \partial s_g=w-gw
+                \quad(g\in U),\qquad \sum_i w_i=0 .
+\]
+Here the vector $w$ is a sum of matching indicators $z_O$ and the
+divergence of a single edge assignment from the coboundary terms.
+Each divergence has even total. Thus $\eta-w$ is $U$-invariant,
+with odd total. This is impossible since its coordinates must be
+constant on blocks of size four. The extension is already nonsplit
+over $U$.
+
+Finally apply Guralnick and Liebeck, Theorem 1.1, to every nonsplit
+extension at $t>20$. Their lower bound is $t(t-1)$, giving equality
+on the stated subsequence.
+\end{proof}
+
+Their paper suggests immediately after Theorem 1.1 that a uniform
+bound of $\tfrac32t(t-1)$ might hold. The example gives a smaller
+degree for every sufficiently large multiple of four. Its faithful
+action alone does not encode port parity in a binary structure:
+the small-index theorem for two-point kernel orbits in
+\texttt{SimpleFibres.tex} still applies on this raw domain after
+adjoining the ports.
+
+There is also a direct splitting check for the other residue classes
+in this particular model. For odd $t$, $\eta$ differs from a constant
+by an even-total vector $\partial v$, and $v-gv$ supplies a section.
+For $t\equiv2\bmod4$, order the labels from zero, let
+$u_i=i\bmod2$, and let $\epsilon_g$ record inversions on oriented
+edges of the complete graph. At vertex $gi$ the number of reversed
+incident pairs has parity $i+gi$: compare the labels before $i$
+with those mapped before $gi$. Therefore
+$\partial\epsilon_g=u-gu$. The vector $u$ has odd total in this
+residue class. Choose $v$ with $\partial v=\eta-u$; then
+$g\mapsto(v-gv+\epsilon_g,g)$ is a section. Hence this family is
+nonsplit exactly when $4\mid t$ for $t\ge4$.
+
+\texttt{CheckBinaryFlow.py} separately writes the linear equations
+for the two generators of $U$ to admit commuting involution lifts.
+Gaussian elimination over $\mathbb F_2$ returns inconsistency for
+each $t=4,8,\ldots,68$, including the first case $t=24$ above the
+published lower bound's threshold.
+
+\begin{thebibliography}{9}
+\bibitem{GL} R. M. Guralnick and M. W. Liebeck, \emph{Permutation
+representations of nonsplit extensions involving alternating groups},
+Theorem 1.1. \href{https://arxiv.org/pdf/1710.10838}{Paper}.
+\bibitem{Babai} L. Babai, \emph{On the degrees of non-split extensions
+by an alternating group}.
+\href{https://people.cs.uchicago.edu/~laci/papers/17nonsplit.pdf}{Paper}.
+\end{thebibliography}
+\end{document}

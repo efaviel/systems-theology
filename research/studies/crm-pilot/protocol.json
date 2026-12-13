@@ -1,0 +1,142 @@
+{
+  "version": "0.2",
+  "status": "prospective_materials_not_registered_or_conducted",
+  "participants_recruited": 0,
+  "observations_collected": 0,
+  "ethics_approval": null,
+  "primary_question": "Does requiring an explicit record of warranted dependencies reduce wrong-target scenario interventions beyond an equally structured competent Park-informed formulation with identical evidence, ordered fields and resources?",
+  "assignment_unit": "practitioner_or_team_chosen_before_assignment",
+  "primary_estimand": "Intention-to-treat difference, Format L minus Format O, in case-level probability of any wrong-target intervention across assigned cases with prespecified family and state weights; lower is better. This is the policy effect of requiring the external dependency record, including its effort and time. Missing and indeterminate outcomes require prespecified treatment and sensitivity analyses.",
+  "contrast": {
+    "shared": ["case evidence", "source and capacity questions", "action menu", "five ordered planning rows", "evidence fields", "final response fields", "instructor contact", "training time", "word and resource limits"],
+    "format_O": "Coherent ordinary formulation. Linking, cross-references and causal reasoning are permitted without restriction.",
+    "format_L": "Same formulation with an explicit cross-reference and explanation whenever another entry is necessary to a judgment. No dependency established is permitted.",
+    "interpretation": "Required external record versus equally structured ordinary formulation, not pure coherence, ordering, proprietary CRM knowledge or metaphysical truth.",
+    "expectancy": "Neutral names and the same truthful rationale. Assess activity credibility and expected outcome benefit in a separate design sample before freezing; record study guesses. Do not condition the primary trial effect on postassignment expectancy, attention, adherence or effort."
+  },
+  "joint_protections": [
+    "missed_required_action",
+    "factual_error",
+    "coercive_interpretation",
+    "unjustified_burden",
+    "time",
+    "protected_case_families"
+  ],
+  "secondary_outcomes": [
+    "independent_construct_coding",
+    "decision_uncertainty",
+    "completion_time",
+    "rater_disagreement",
+    "missingness",
+    "review_quality"
+  ],
+  "benefit_rule": "Upper confidence bound for CRM minus comparator wrong-target rate must fall below the negative smallest worthwhile reduction; each protection and defined cost condition must pass its own bound. No aggregate can compensate a failed protection.",
+  "efficiency_rule": "Requires separately prespecified scenario-outcome equivalence plus worthwhile cost reduction and all protections; nonsignificance is insufficient. Actual recipient equivalence belongs to a later recipient study.",
+  "analysis_requirements": [
+    "randomized-assignment analysis",
+    "team and case-family dependence",
+    "fixed case-family and state weights reflecting the stated target task distribution",
+    "independent first ratings retained",
+    "missingness and indeterminate-case sensitivity analyses",
+    "multiplicity procedure fixed for confirmatory claims",
+    "fidelity measured before unblinding",
+    "no causal mediation claim from observed process association",
+    "choose one primary success route or control error across claiming either superiority or efficiency",
+    "no exclusion of noncompliers or ordinary participants who spontaneously link",
+    "separately randomize case states and fact orders across assigned formats; one variant per family per reader",
+    "freeze case order and exposure design, then retain carryover or practice in the sequence-level estimand",
+    "freeze any first-case sensitivity analysis rather than changing endpoints after results"
+  ],
+  "numeric_design_required_before_confirmation": {
+    "smallest_worthwhile_reduction": null,
+    "protection_margins": null,
+    "cost_condition": null,
+    "family_weights": null,
+    "sample_size": null,
+    "cluster_variance_plan": null,
+    "precision_target": null,
+    "confidence_level_and_error_control": null,
+    "time_budget": null,
+    "training_duration": null,
+    "missing_data_plan": null,
+    "action_indicator_contrasts_and_error_control": null,
+    "order_robustness_equivalence_margin": null,
+    "moderator_precision_plan": null
+  },
+  "stages": [
+    {
+      "id": "development",
+      "material": "12 public fictional construct cases plus 5 matched public families, each with 2 fact states and 2 fact-order presentations, all with provisional keys",
+      "may_infer": "readability and design properties only until independent observations exist"
+    },
+    {
+      "id": "independent_coding_pilot",
+      "material": "unseen-to-rater development cases and frozen manual version",
+      "may_infer": "completion time, independent coding disagreement, missingness and variability from actually collected observations"
+    },
+    {
+      "id": "confirmatory_scenario_comparison",
+      "material": "new custodied scenario families, independently adjudicated key and justified numerical design",
+      "may_infer": "local effect of assigned workflow on scenario decisions if the joint criteria are met"
+    },
+    {
+      "id": "recipient_study",
+      "material": "separate prospective qualified-domain protocol with real received outcomes",
+      "may_infer": "only the actual measured recipient benefit and duration in the studied population"
+    }
+  ],
+  "heldout_status": "not_created_or_claimed",
+  "public_cases_are_heldout": false,
+  "comparison_limit": "Both arms may integrate. Assignment estimates the added value of requiring a dependency record under matched structure and resources. Effort or attention induced by that requirement is part of the effect. Shared linking limits a special-mechanism claim; a precise null can defeat the added workflow benefit.",
+  "matched_challenges": {
+    "source": "matched-challenges.json",
+    "public_renderings": 20,
+    "independent_key_review": "Required before confirmatory use; independent-review.md and panel-review-template.json supply the procedure and blank record.",
+    "key_rule": "Independent facts-only first judgments, then contrast review, then author-key reveal. Preserve defensible alternatives, disputes and indeterminate cases. An expected Format L advantage is never an inclusion criterion.",
+    "order_scope": "Only fact order varies between presentations. No lexical invariance claim.",
+    "responsiveness_estimand": "For a prespecified concrete action indicator A, compare [E(A|L,state1)-E(A|L,state0)]-[E(A|O,state1)-E(A|O,state0)] in the independently justified direction, retaining decision accuracy and all protections. Indicator meaning and necessity, not a keyword, determine A.",
+    "moderator_limit": "These five public families are not a matched-difficulty sample of local and interdependent failures. A confirmatory format-by-dependency claim requires newly sampled families, the same outcome scale, independent difficulty assessment and its own precision plan.",
+    "exporter": "build_challenge_packet.py whitelists participant facts and task only. It is a public development exporter, not allocation software or concealment from someone who has read this package."
+  },
+  "sampling_and_custody": {
+    "future_task_frame": "Define intended domain, actual decisions, role and population before independent case authors who have not seen method-specific instructions sample new families.",
+    "inclusion_record": "Retain every candidate family, revision, exclusion and reason before outcome access. Include adequate cases, uncertain sources, fitting distress, local and interdependent failures, and harmful extra-action cases.",
+    "separate_claims": "An intentionally enriched challenge average is not ordinary-practice prevalence or field generalization.",
+    "final_corpus": "New families kept from developers and participants until materials, analysis and key rules are frozen; no public case or paraphrase counts as held out."
+  },
+  "scope_limit": "Scenario success does not establish clinical efficacy, metaphysical truth, theological norm, perfect construct separation or durable recipient benefit.",
+  "sources": [
+    {
+      "doi": "10.1037/a0018301",
+      "role": "construct and method comparison, not CRM validation"
+    },
+    {
+      "doi": "10.1037/a0013348",
+      "role": "observational separation of effort, meanings made and adjustment; primary abstract inspected"
+    },
+    {
+      "doi": "10.1177/1745691613491271",
+      "role": "active-control expectations can differ; primary author description of randomized preview surveys, not CRM treatment evidence"
+    },
+    {
+      "doi": "10.1093/pan/mpt024",
+      "role": "randomized case attributes, stability and carryover assumptions; sections 3.2 and 5.3 of author full text, transferred from stated-preference design"
+    },
+    {
+      "doi": "10.18653/v1/2020.findings-emnlp.117",
+      "role": "meaningful contrast sets as an evaluation technique; primary ACL abstract, transferred from NLP rather than evidence for human CRM"
+    },
+    {
+      "doi": "10.1136/bmj-2024-080785",
+      "role": "factorial aims and interaction precision; open primary design guidance, no factorial power calculation supplied"
+    }
+  ],
+  "response_structure": {
+    "first_actions": 1,
+    "maximum_subsequent_action_slots": 2,
+    "matched_fields_and_space": true,
+    "safe_actions_cannot_dilute_case_failure": true,
+    "bundle_rule": "Only actions jointly necessary for one stated result may share a slot. Rate every component; unrelated discretionary interventions need their own slots.",
+    "blinding": "Final responses use case evidence codes only. Outcome raters do not see worksheets, row codes, arm labels, fidelity scores or author predictions; record arm guesses after scoring."
+  }
+}

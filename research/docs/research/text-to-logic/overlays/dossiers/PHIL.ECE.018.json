@@ -1,0 +1,681 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.018",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.018",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "a94a61bbdb11875b015f6e10b30448050f2b9dbd20a352686342898a33018b7b"
+    },
+    "text": "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.018 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.018",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "56ef5561550b180eea3b84d8889d1672be27fd48340835b2e56b0f0c971291d0"
+    },
+    "text": "For Jer 18:1-12, Codex Leningradensis (MT; noting בַּחֹמֶר in v. 4 vs. כַּחֹמֶר in some medieval Hebrew manuscripts), fragmentary 4QJerᵃ (4Q70), and Old Greek LXX (rendering וְנִחַמְתִּי as μετανοήσω in vv. 8 and 10) agree closely on the symmetric conditional clauses. For Jer 31:29-30, English versification matches MT 31:28-29 (since MT 30:25 is English 31:1) and LXX Jer 38:29-30, standing closely beside Ezek 18:2-4 and in canonical dialogue with intergenerational-consequence texts such as Exod 20:5, Exod 34:7, and Lam 5:7. For Ezek 33:10-20, Codex Leningradensis and Old Greek LXX (ζῶ ἐγώ ... οὐ βούλομαι τὸν θάνατον τοῦ ἀσεβοῦς) agree closely across both the sworn oath of v. 11 and the concrete restitution list of v. 15, paralleling Ezek 18:23-32.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.018 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "JER 18:1",
+     "startToken": "240180010011",
+     "endToken": "240180010011",
+     "sourceHash": "6d3868b84ca3655fe32a264e4959a9900c7651c8681f5c89bb85dd5dab89b44c"
+    },
+    "text": "הַ",
+    "status": "extant",
+    "editionRef": "SRC.SE4.JER.18.1-12, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "JER 31:29",
+     "startToken": "240310290011",
+     "endToken": "240310290011",
+     "sourceHash": "6987cc72adc12baa6294277bf9973f804729f89685a9ded5cd3b9f470ea213b6"
+    },
+    "text": "בְּ",
+    "status": "extant",
+    "editionRef": "SRC.SE4.JER.31.29-30, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "EZK 33:10",
+     "startToken": "260330100011",
+     "endToken": "260330100011",
+     "sourceHash": "48b4a0f548db34f6ff30a654eac43badeda354d92d9c3db96a2a9300fae93a8f"
+    },
+    "text": "וְ",
+    "status": "extant",
+    "editionRef": "SRC.SE4.EZEK.33.10-20, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.018",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "816efd29497cb95ce343877301221ee66f05083b93e91976a32b689f07106c5d"
+    },
+    "text": "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם\nLinguistically Admissible\nThe potter reworking clay illustrates conditional prophecy in which both doom and promise depend on a nation's turning\nDirectly anchored in the symmetric conditional syntax of vv. 7-10 linking וְשָׁב to Niphal וְנִחַמְתִּי across MT, fragmentary 4QJerᵃ, and LXX (μετανοήσω).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.018 verdict 1, R.SE4.JER18.CONDITIONAL_PROPHECY_RESPONSIVE_RELENTING, SRC.SE4.JER.18.1-12"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.018",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "d9f2a548684eecef05ac6af0457a5b6241fc401c9ee70a483c0c5f5e0db5b5e6"
+    },
+    "text": "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם\nLinguistically Admissible\nEnding the sour-grapes proverb assigns lethal guilt to each person's own wrongdoing rather than to ancestors\nDirectly reflects MT 31:28-29 and LXX 38:29-30 (כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת), while retaining the future restoration framing בַּיָּמִים הָהֵם.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.018 verdict 2, R.SE4.JER31.INDIVIDUAL_MORAL_ACCOUNTABILITY_SHIFT, SRC.SE4.JER.31.29-30"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.018",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "8909bbd50e4983d88068c66e93c0fc16b9e22cd744722b9adc5338d6275f5a97"
+    },
+    "text": "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם\nLinguistically Admissible\nYHWH's sworn denial of delight in the wicked's death, paired with returning pledges and stolen goods, invites genuine turning\nDirectly grounded in the emphatic negative oath חַי־אָנִי ... אִם־אֶחְפֹּץ, doubled imperative שׁוּבוּ שׁוּבוּ, and concrete restitution (חֲבֹל יָשִׁיב, גְּזֵלָה יְשַׁלֵּם) in MT and LXX, noting that v. 11 addresses the exiles of בֵּית יִשְׂרָאֵל using general indefinite רָשָׁע.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.018 verdict 3, R.SE4.EZEK33.UNIVERSAL_SALVIFIC_DESIRE_AND_RESTITUTION, SRC.SE4.EZEK.33.10-20"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.018",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "3c3a336a86d59baa56cc57decfc78178433a3c8a9712ae0825f80022c76fe198"
+    },
+    "text": "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם\nLinguistically Constrained\nJeremiah 18:1-6's potter-and-clay metaphor teaches unconditional fatalism independent of moral turning\nDetaching v. 6's clay simile from the explicit divine commentary in vv. 7-10 strains against Jeremiah's own immediate explanation, which binds both warning and promise to human turning (וְשָׁב) and divine relenting (וְנִחַמְתִּי).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.018 verdict 4, PHIL.ECE.018.local.4, SRC.SE4.JER.18.1-12, SRC.SE4.JER.31.29-30, SRC.SE4.EZEK.33.10-20"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם",
+      "senseId": "R.SE4.JER18.CONDITIONAL_PROPHECY_RESPONSIVE_RELENTING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly anchored in the symmetric conditional syntax of vv. 7-10 linking וְשָׁב to Niphal וְנִחַמְתִּי across MT, fragmentary 4QJerᵃ, and LXX (μετανοήσω).",
+    "citation": "PHIL.ECE.018 verdict 1, R.SE4.JER18.CONDITIONAL_PROPHECY_RESPONSIVE_RELENTING, SRC.SE4.JER.18.1-12",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם",
+      "senseId": "R.SE4.JER31.INDIVIDUAL_MORAL_ACCOUNTABILITY_SHIFT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly reflects MT 31:28-29 and LXX 38:29-30 (כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת), while retaining the future restoration framing בַּיָּמִים הָהֵם.",
+    "citation": "PHIL.ECE.018 verdict 2, R.SE4.JER31.INDIVIDUAL_MORAL_ACCOUNTABILITY_SHIFT, SRC.SE4.JER.31.29-30",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם",
+      "senseId": "R.SE4.EZEK33.UNIVERSAL_SALVIFIC_DESIRE_AND_RESTITUTION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in the emphatic negative oath חַי־אָנִי ... אִם־אֶחְפֹּץ, doubled imperative שׁוּבוּ שׁוּבוּ, and concrete restitution (חֲבֹל יָשִׁיב, גְּזֵלָה יְשַׁלֵּם) in MT and LXX, noting that v. 11 addresses the exiles of בֵּית יִשְׂרָאֵל using general indefinite רָשָׁע.",
+    "citation": "PHIL.ECE.018 verdict 3, R.SE4.EZEK33.UNIVERSAL_SALVIFIC_DESIRE_AND_RESTITUTION, SRC.SE4.EZEK.33.10-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Detaching v. 6's clay simile from the explicit divine commentary in vv. 7-10 strains against Jeremiah's own immediate explanation, which binds both warning and promise to human turning (וְשָׁב) and divine relenting (וְנִחַמְתִּי).",
+    "citation": "PHIL.ECE.018 verdict 4, PHIL.ECE.018.local.4, SRC.SE4.JER.18.1-12, SRC.SE4.JER.31.29-30, SRC.SE4.EZEK.33.10-20",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם",
+      "senseId": "PHIL.ECE.018.local.4"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Detaching v. 6's clay simile from the explicit divine commentary in vv. 7-10 strains against Jeremiah's own immediate explanation, which binds both warning and promise to human turning (וְשָׁב) and divine relenting (וְנִחַמְתִּי).",
+    "citation": "PHIL.ECE.018 verdict 4, PHIL.ECE.018.local.4, SRC.SE4.JER.18.1-12, SRC.SE4.JER.31.29-30, SRC.SE4.EZEK.33.10-20",
+    "requires": [
+     "Q4"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "For Jer 18:1-12, Codex Leningradensis (MT; noting בַּחֹמֶר in v. 4 vs. כַּחֹמֶר in some medieval Hebrew manuscripts), fragmentary 4QJerᵃ (4Q70), and Old Greek LXX (rendering וְנִחַמְתִּי as μετανοήσω in vv. 8 and 10) agree closely on the symmetric conditional clauses. For Jer 31:29-30, English versification matches MT 31:28-29 (since MT 30:25 is English 31:1) and LXX Jer 38:29-30, standing closely beside Ezek 18:2-4 and in canonical dialogue with intergenerational-consequence texts such as Exod 20:5, Exod 34:7, and Lam 5:7. For Ezek 33:10-20, Codex Leningradensis and Old Greek LXX (ζῶ ἐγώ ... οὐ βούλομαι τὸν θάνατον τοῦ ἀσεβοῦς) agree closely across both the sworn oath of v. 11 and the concrete restitution list of v. 15, paralleling Ezek 18:23-32."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "הַ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "בְּ"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "וְ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. The potter reworking clay illustrates conditional prophecy in which both doom and promise depend on a nation's turning",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם\nLinguistically Admissible\nThe potter reworking clay illustrates conditional prophecy in which both doom and promise depend on a nation's turning\nDirectly anchored in the symmetric conditional syntax of vv. 7-10 linking וְשָׁב to Niphal וְנִחַמְתִּי across MT, fragmentary 4QJerᵃ, and LXX (μετανοήσω)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. The potter reworking clay illustrates conditional prophecy in which both doom and promise depend on a nation's turning",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם\nLinguistically Admissible\nThe potter reworking clay illustrates conditional prophecy in which both doom and promise depend on a nation's turning\nDirectly anchored in the symmetric conditional syntax of vv. 7-10 linking וְשָׁב to Niphal וְנִחַמְתִּי across MT, fragmentary 4QJerᵃ, and LXX (μετανοήσω)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Ending the sour-grapes proverb assigns lethal guilt to each person's own wrongdoing rather than to ancestors",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם\nLinguistically Admissible\nEnding the sour-grapes proverb assigns lethal guilt to each person's own wrongdoing rather than to ancestors\nDirectly reflects MT 31:28-29 and LXX 38:29-30 (כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת), while retaining the future restoration framing בַּיָּמִים הָהֵם."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Ending the sour-grapes proverb assigns lethal guilt to each person's own wrongdoing rather than to ancestors",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם\nLinguistically Admissible\nEnding the sour-grapes proverb assigns lethal guilt to each person's own wrongdoing rather than to ancestors\nDirectly reflects MT 31:28-29 and LXX 38:29-30 (כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת), while retaining the future restoration framing בַּיָּמִים הָהֵם."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. YHWH's sworn denial of delight in the wicked's death, paired with returning pledges and stolen goods, invites genuine turning",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם\nLinguistically Admissible\nYHWH's sworn denial of delight in the wicked's death, paired with returning pledges and stolen goods, invites genuine turning\nDirectly grounded in the emphatic negative oath חַי־אָנִי ... אִם־אֶחְפֹּץ, doubled imperative שׁוּבוּ שׁוּבוּ, and concrete restitution (חֲבֹל יָשִׁיב, גְּזֵלָה יְשַׁלֵּם) in MT and LXX, noting that v. 11 addresses the exiles of בֵּית יִשְׂרָאֵל using general indefinite רָשָׁע."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. YHWH's sworn denial of delight in the wicked's death, paired with returning pledges and stolen goods, invites genuine turning",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם\nLinguistically Admissible\nYHWH's sworn denial of delight in the wicked's death, paired with returning pledges and stolen goods, invites genuine turning\nDirectly grounded in the emphatic negative oath חַי־אָנִי ... אִם־אֶחְפֹּץ, doubled imperative שׁוּבוּ שׁוּבוּ, and concrete restitution (חֲבֹל יָשִׁיב, גְּזֵלָה יְשַׁלֵּם) in MT and LXX, noting that v. 11 addresses the exiles of בֵּית יִשְׂרָאֵל using general indefinite רָשָׁע."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Constrained. Jeremiah 18:1-6's potter-and-clay metaphor teaches unconditional fatalism independent of moral turning",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם\nLinguistically Constrained\nJeremiah 18:1-6's potter-and-clay metaphor teaches unconditional fatalism independent of moral turning\nDetaching v. 6's clay simile from the explicit divine commentary in vv. 7-10 strains against Jeremiah's own immediate explanation, which binds both warning and promise to human turning (וְשָׁב) and divine relenting (וְנִחַמְתִּי)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test subject to the recorded constraint. Jeremiah 18:1-6's potter-and-clay metaphor teaches unconditional fatalism independent of moral turning",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם\nLinguistically Constrained\nJeremiah 18:1-6's potter-and-clay metaphor teaches unconditional fatalism independent of moral turning\nDetaching v. 6's clay simile from the explicit divine commentary in vv. 7-10 strains against Jeremiah's own immediate explanation, which binds both warning and promise to human turning (וְשָׁב) and divine relenting (וְנִחַמְתִּי)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.018",
+    "hingeOrDomain": "Conditional prophecy, responsive relenting, individual culpability, and concrete restitution",
+    "title": "The potter's conditional oracle (Jeremiah 18:1-12), ending sour-grapes guilt (Jeremiah 31:29-30), and restitution (Ezekiel 33:10-20)",
+    "sourceIds": [
+     "SRC.SE4.JER.18.1-12",
+     "SRC.SE4.JER.31.29-30",
+     "SRC.SE4.EZEK.33.10-20"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה / לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר ... כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת / חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... שׁוּבוּ שׁוּבוּ ... חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם",
+    "transliteration": "wəšāb haggôy hahûʾ mērāʿātô ... wəniḥamtî ʿal-hārāʿâ / lōʾ-yōʾmərû ʿôd ʾābôt ʾākəlû bōser ... kî ʾim-ʾîš baʿăwōnô yāmût / ḥay-ʾānî ... ʾim-ʾeḥpōṣ bəmôt hārāšāʿ ... šûbû šûbû ... ḥăbōl yāšîb rāšāʿ gəzēlâ yəšallēm",
+    "morphologicalAndSyntacticAnalysis": "In Jer 18:4 the potter (הַיּוֹצֵר) reworks a spoiled vessel (וְשָׁב וַיַּעֲשֵׂהוּ כְּלִי אַחֵר), and vv. 7-10 explicitly decode that image through two symmetric conditional rules using Qal perfect וְשָׁב ('if that nation turns from its evil') and Niphal perfect 1cs וְנִחַמְתִּי ('I will relent' both of announced disaster upon repentance and of promised good upon wrongdoing). Thus the potter image in Jeremiah 18 illustrates responsive moral conditionality rather than arbitrary fatalism. In Jer 31:29-30 (MT 31:28-29), prefaced by future marker בַּיָּמִים הָהֵם ('in those days'), the oracle terminates the exilic proverb about fathers eating sour grapes (בֹסֶר) setting children's teeth on edge (תִּקְהֶינָה), replacing it with adversative כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת ('rather, each person shall die for his own iniquity'). In Ezek 33:10-20, answering exilic despair ('how then can we live?'), YHWH uses the strongest Hebrew oath syntax, חַי־אָנִי ... אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע (where oath particle אִם conveys emphatic negation: 'as I live, I have no delight in the death of the wicked'), doubles the Qal imperative שׁוּבוּ שׁוּבוּ ('turn back, turn back!'), and in v. 15 operationalizes repentance through material restitution: Hiphil imperfect חֲבֹל יָשִׁיב ('restores a pledge') and Piel imperfect גְּזֵלָה יְשַׁלֵּם ('repays what was robbed'), followed by infinitive absolute חָיוֹ יִחְיֶה ('shall surely live').",
+    "secondTempleAndManuscriptEvidence": "For Jer 18:1-12, Codex Leningradensis (MT; noting בַּחֹמֶר in v. 4 vs. כַּחֹמֶר in some medieval Hebrew manuscripts), fragmentary 4QJerᵃ (4Q70), and Old Greek LXX (rendering וְנִחַמְתִּי as μετανοήσω in vv. 8 and 10) agree closely on the symmetric conditional clauses. For Jer 31:29-30, English versification matches MT 31:28-29 (since MT 30:25 is English 31:1) and LXX Jer 38:29-30, standing closely beside Ezek 18:2-4 and in canonical dialogue with intergenerational-consequence texts such as Exod 20:5, Exod 34:7, and Lam 5:7. For Ezek 33:10-20, Codex Leningradensis and Old Greek LXX (ζῶ ἐγώ ... οὐ βούλομαι τὸν θάνατον τοῦ ἀσεβοῦς) agree closely across both the sworn oath of v. 11 and the concrete restitution list of v. 15, paralleling Ezek 18:23-32.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SE4.JER18.CONDITIONAL_PROPHECY_RESPONSIVE_RELENTING",
+      "readingLabel": "The potter reworking clay illustrates conditional prophecy in which both doom and promise depend on a nation's turning",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly anchored in the symmetric conditional syntax of vv. 7-10 linking וְשָׁב to Niphal וְנִחַמְתִּי across MT, fragmentary 4QJerᵃ, and LXX (μετανοήσω)."
+     },
+     {
+      "readingId": "R.SE4.JER31.INDIVIDUAL_MORAL_ACCOUNTABILITY_SHIFT",
+      "readingLabel": "Ending the sour-grapes proverb assigns lethal guilt to each person's own wrongdoing rather than to ancestors",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly reflects MT 31:28-29 and LXX 38:29-30 (כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת), while retaining the future restoration framing בַּיָּמִים הָהֵם."
+     },
+     {
+      "readingId": "R.SE4.EZEK33.UNIVERSAL_SALVIFIC_DESIRE_AND_RESTITUTION",
+      "readingLabel": "YHWH's sworn denial of delight in the wicked's death, paired with returning pledges and stolen goods, invites genuine turning",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in the emphatic negative oath חַי־אָנִי ... אִם־אֶחְפֹּץ, doubled imperative שׁוּבוּ שׁוּבוּ, and concrete restitution (חֲבֹל יָשִׁיב, גְּזֵלָה יְשַׁלֵּם) in MT and LXX, noting that v. 11 addresses the exiles of בֵּית יִשְׂרָאֵל using general indefinite רָשָׁע."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Jeremiah 18:1-6's potter-and-clay metaphor teaches unconditional fatalism independent of moral turning",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Detaching v. 6's clay simile from the explicit divine commentary in vv. 7-10 strains against Jeremiah's own immediate explanation, which binds both warning and promise to human turning (וְשָׁב) and divine relenting (וְנִחַמְתִּי)."
+     }
+    ],
+    "frictionResolutionSummary": "Jeremiah 18, Jeremiah 31, and Ezekiel 33 reject fatalistic inherited guilt and tie judgment or restoration to personal turning evidenced by material restitution. The formal generational transmission theorem separates inherited environmental vulnerability (which propagates down a lineage) from personal moral guilt (which remains zero for every descendant who did not commit a voluntary wrong).",
+    "formalWitnessTheorem": "DDF.CorruptionAndFormation.GenerationalTraumaAndTransmission.vulnerability_without_inherited_guilt",
+    "witnessModuleName": "DDF.CorruptionAndFormation.GenerationalTraumaAndTransmission",
+    "witnessTypeSignature": "∀ {Event : Type u_1} (p : DDF.CorruptionAndFormation.GenerationalTraumaAndTransmission.Environment) (c : DDF.CorruptionAndFormation.GenerationalTraumaAndTransmission.Conduct Event) (events : Finset Event) {x : Real} {a d : Nat} {e : Event}, DDF.CorruptionAndFormation.GenerationalTraumaAndTransmission.lineage.Pos a d → Real.instLT.lt (Zero.toOfNat0.ofNat 0) (p.risk x a) → c.history.CulpableFor a e → And (Real.instLT.lt p.baseline (p.risk x d)) (And (Eq (c.assessment d e).liability ((instOfNatNat 0).ofNat 0)) (Iff (Eq (c.guilt events d) ((instOfNatNat 0).ofNat 0)) (∀ (f : Event), SetLike.instMembership.mem events f → Eq (c.actor f) d → Not (c.VoluntaryWrong f))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.SE4.JER.18.1-12",
+     "kind": "Scripture",
+     "title": "Jeremiah 18:1-12 (The potter's house and conditional declarations to nations)",
+     "sourceDigest": "06f8c60ed79da048e5327284bef54567bef2bb749bb5e233f1c5b1f4bfd8e046",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Jeremiah 18:4, 6, 8. States a paired conditional rule in vv. 7-10 applying to any nation or kingdom; in v. 4 MT reads baḥōmer ('in/of clay') while some medieval Hebrew manuscripts read kaḥōmer.",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      },
+      {
+       "editionOrManuscript": "4QJer^a and LXX, Jeremiah 18:1-12",
+       "variantNote": "Fragmentary 4QJer^a and LXX match MT's paired conditional clauses (LXX renders niḥamtî as metanoēsō in vv. 8 and 10).",
+       "stability": "Strong agreement across Qumran, Masoretic, and Greek witnesses."
+      }
+     ],
+     "blocks": "hbo/24-Jer.tlr|JER 18:1-12",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE4.JER.31.29-30",
+     "kind": "Scripture",
+     "title": "Jeremiah 31:29-30 (End of the sour-grapes proverb and each dying for his own iniquity)",
+     "sourceDigest": "0f895d7e3ab418bd5331fa78c26c0811c12623e89f37ab9f9431fa26bd4d7785",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "MT Jeremiah 31:28-29 (English Jeremiah 31:29-30). English 31:29-30 corresponds to MT 31:28-29 because MT 30:25 is English 31:1. Opens with the future marker bayyāmîm hāhēm ('in those days') immediately before the new-covenant promise of English 31:31-34.",
+       "stability": "The quoted wording is attested in MT and stands beside Exodus 20:5, Exodus 34:7, and Lamentations 5:7."
+      },
+      {
+       "editionOrManuscript": "LXX, Jeremiah 38:29-30",
+       "variantNote": "Appears at LXX Jeremiah 38:29-30 and agrees closely with MT on ending the proverb and linking each person's teeth to his own eating.",
+       "stability": "Strong wording agreement across MT and LXX."
+      }
+     ],
+     "blocks": "hbo/24-Jer.tlr|JER 31:29-30",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE4.EZEK.33.10-20",
+     "kind": "Scripture",
+     "title": "Ezekiel 33:10-20 (Sworn oath of no delight in the wicked's death and concrete restitution)",
+     "sourceDigest": "f038d7b27f9605332227dd80789155925b7b48d842b638b3fd586381db3afd7d",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT (Codex Leningradensis B19A)",
+       "variantNote": "Ezekiel 33:11, 15. Parallels Ezekiel 18:23-32 while answering the exiles' quotation in v. 10 ('our transgressions are upon us, and we waste away in them') and their complaint in vv. 17 and 20 ('the way of the Lord is not just').",
+       "stability": "The quoted wording is attested in the Leningrad tradition."
+      },
+      {
+       "editionOrManuscript": "LXX, Ezekiel 33:10-20",
+       "variantNote": "Translates the oath closely (zō egō ... ou boulomai ton thanaton tou asebous) and preserves the exact restitution list in v. 15.",
+       "stability": "Strong agreement across Hebrew and Greek witnesses."
+      }
+     ],
+     "blocks": "hbo/26-Ezk.tlr|EZK 33:10-20",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SE4.JER18.CONDITIONAL_PROPHECY_RESPONSIVE_RELENTING",
+     "sourceId": "SRC.SE4.JER.18.1-12",
+     "label": "The potter reworking clay illustrates conditional prophecy in which both doom and promise depend on a nation's turning",
+     "originalBasis": "Verses 7-10 set out parallel conditions: if a warned nation turns (wəšāb) from evil, YHWH relents (wəniḥamtî) of the disaster, and if a promised nation does evil, YHWH relents of the good.",
+     "formalParameterTag": "providence.jer18.conditional_prophecy_and_divine_relenting",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SE4.JER31.INDIVIDUAL_MORAL_ACCOUNTABILITY_SHIFT",
+     "sourceId": "SRC.SE4.JER.31.29-30",
+     "label": "Ending the sour-grapes proverb assigns lethal guilt to each person's own wrongdoing rather than to ancestors",
+     "originalBasis": "MT 31:28-29 announces that people will no longer say 'fathers ate sour grapes and children's teeth are set on edge,' stating instead ʾîš baʿăwōnô yāmût ('each person shall die for his own iniquity').",
+     "formalParameterTag": "ethics.jer31.individual_culpability_over_sour_grapes",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SE4.EZEK33.UNIVERSAL_SALVIFIC_DESIRE_AND_RESTITUTION",
+     "sourceId": "SRC.SE4.EZEK.33.10-20",
+     "label": "YHWH's sworn denial of delight in the wicked's death, paired with returning pledges and stolen goods, invites genuine turning",
+     "originalBasis": "Verse 11 swears ḥay-ʾānî ... ʾim-ʾeḥpōṣ bəmôt hārāšāʿ ('as I live, I have no delight in the death of the wicked') and calls šûbû šûbû ('turn back'), while v. 15 defines turning through returning pledges (ḥăbōl yāšîb) and repaying robbery (gəzēlâ yəšallēm).",
+     "formalParameterTag": "soteriology.ezek33.divine_desire_for_life_and_restitution",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "350f19abb4f5c6f5861bb20f068228fc121e35a701b7b3566f4c7aa919bc63bd"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. The potter reworking clay illustrates conditional prophecy in which both doom and promise depend on a nation's turning",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "350f19abb4f5c6f5861bb20f068228fc121e35a701b7b3566f4c7aa919bc63bd"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Ending the sour-grapes proverb assigns lethal guilt to each person's own wrongdoing rather than to ancestors",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "350f19abb4f5c6f5861bb20f068228fc121e35a701b7b3566f4c7aa919bc63bd"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. YHWH's sworn denial of delight in the wicked's death, paired with returning pledges and stolen goods, invites genuine turning",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "350f19abb4f5c6f5861bb20f068228fc121e35a701b7b3566f4c7aa919bc63bd"
+  },
+  {
+   "id": "Review4",
+   "description": "Test subject to the recorded constraint. Jeremiah 18:1-6's potter-and-clay metaphor teaches unconditional fatalism independent of moral turning",
+   "selected": [
+    "Q4",
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "350f19abb4f5c6f5861bb20f068228fc121e35a701b7b3566f4c7aa919bc63bd"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "350f19abb4f5c6f5861bb20f068228fc121e35a701b7b3566f4c7aa919bc63bd"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "350f19abb4f5c6f5861bb20f068228fc121e35a701b7b3566f4c7aa919bc63bd"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "350f19abb4f5c6f5861bb20f068228fc121e35a701b7b3566f4c7aa919bc63bd"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "350f19abb4f5c6f5861bb20f068228fc121e35a701b7b3566f4c7aa919bc63bd"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "350f19abb4f5c6f5861bb20f068228fc121e35a701b7b3566f4c7aa919bc63bd"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "350f19abb4f5c6f5861bb20f068228fc121e35a701b7b3566f4c7aa919bc63bd"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "350f19abb4f5c6f5861bb20f068228fc121e35a701b7b3566f4c7aa919bc63bd"
+  }
+ ]
+}

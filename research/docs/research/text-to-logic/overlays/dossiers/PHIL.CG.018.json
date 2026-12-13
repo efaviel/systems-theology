@@ -1,0 +1,615 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.018",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.018",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "89454ac3d3de43bb55151a434a9aebc02a9325223d4e9c89a8d956e6ceb6c234"
+    },
+    "text": "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number",
+    "status": "extant",
+    "editionRef": "PHIL.CG.018 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.018",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "b2bb3095ce7695da7ca148a223ea38ca8bb1bf563c655f2915cffd296fde1ff3"
+    },
+    "text": "Standard critical Arabic editions of al-Ghazali (Bouyges 1927; Marmura 2000) securely transmit both the eternal-will argument for temporal origination and the habitual-course critique of necessary causal connection. Standard critical English editions of Bentham (1789) and Mill (1861) preserve both Bentham's explicit summation formula and Mill's qualitative refinement. Both historical philosophical streams enter DDF profile specifications as explicit declared positions rather than unreviewed labels.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.018 documentary assessment"
+   },
+   {
+    "id": "S0",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.ALGHAZALI.TAHAFUT",
+     "startToken": "S0",
+     "endToken": "S0",
+     "sourceHash": "735415e81cf51560544e0dc6b974e5f04f07d42fe4b6fbd6f328b1bd861e316d"
+    },
+    "text": "Al-Ghazālī on willing a beginning and on customary causation",
+    "status": "extant",
+    "editionRef": "SRC.HISX.ALGHAZALI.TAHAFUT registered title"
+   },
+   {
+    "id": "S1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HISX.BENTHAM.MILL.UTIL",
+     "startToken": "S1",
+     "endToken": "S1",
+     "sourceHash": "eb1503f336279201a7943ce81428382e7df0e11626d2a52909cce451fccfe3b2"
+    },
+    "text": "Jeremy Bentham and John Stuart Mill on the public standard of utility",
+    "status": "extant",
+    "editionRef": "SRC.HISX.BENTHAM.MILL.UTIL registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.018",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "e91cf5050ce99eb1e1cbf1e7f29dd36a22534d7e86deaaf9523cdd5414cd1c98"
+    },
+    "text": "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number\nLinguistically Admissible\nEternal will selects a finite temporal beginning without requiring an external trigger\nDirectly reflects al-Ghazali's First Discussion defining eternal will as a capacity distinguishing a thing from its like.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.018 verdict 1, R.HISX.ALGHAZALI.TAHAFUT.WILLED_BEGINNING, SRC.HISX.ALGHAZALI.TAHAFUT"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.018",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "82a7b04fe8b80f14cbbc0e1aee11ed78da92fa5ee11b69a6298779bb66c7d9e1"
+    },
+    "text": "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number\nLinguistically Admissible\nObserved natural regularities reflect habitual sequence rather than logical necessity\nDirectly reflects Discussion 17's critique of necessary connection between observed cause and effect.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.018 verdict 2, R.HISX.ALGHAZALI.TAHAFUT.CUSTOMARY_CAUSES, SRC.HISX.ALGHAZALI.TAHAFUT"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.018",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "72ae6c963cdf15ef75b764e23ae099741d76ccb2ecd36f77534090028fff39f6"
+    },
+    "text": "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number\nLinguistically Admissible\nCommunity welfare is evaluated as the anonymous arithmetic sum of individual utilities\nDirectly grounded in Bentham's explicit definition of community interest as the sum of the interests of its several members.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.018 verdict 3, R.HISX.BENTHAM.MILL.UTIL.AGGREGATE_INTEREST, SRC.HISX.BENTHAM.MILL.UTIL"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.018",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "9ff6f819e0cbe08dd3c3b57b448a8150608b873a8bd84704abe1c9db98a362b6"
+    },
+    "text": "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number\nLinguistically Admissible\nHigher qualitative pleasures carry priority over merely quantitative sensation totals\nDirectly grounded in Mill's Utilitarianism section 2 distinguishing quality from mere quantity of pleasure.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.018 verdict 4, R.HISX.BENTHAM.MILL.UTIL.QUALITATIVE_UTILITY, SRC.HISX.BENTHAM.MILL.UTIL"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number",
+      "senseId": "R.HISX.ALGHAZALI.TAHAFUT.WILLED_BEGINNING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly reflects al-Ghazali's First Discussion defining eternal will as a capacity distinguishing a thing from its like.",
+    "citation": "PHIL.CG.018 verdict 1, R.HISX.ALGHAZALI.TAHAFUT.WILLED_BEGINNING, SRC.HISX.ALGHAZALI.TAHAFUT",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number",
+      "senseId": "R.HISX.ALGHAZALI.TAHAFUT.CUSTOMARY_CAUSES"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly reflects Discussion 17's critique of necessary connection between observed cause and effect.",
+    "citation": "PHIL.CG.018 verdict 2, R.HISX.ALGHAZALI.TAHAFUT.CUSTOMARY_CAUSES, SRC.HISX.ALGHAZALI.TAHAFUT",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number",
+      "senseId": "R.HISX.BENTHAM.MILL.UTIL.AGGREGATE_INTEREST"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in Bentham's explicit definition of community interest as the sum of the interests of its several members.",
+    "citation": "PHIL.CG.018 verdict 3, R.HISX.BENTHAM.MILL.UTIL.AGGREGATE_INTEREST, SRC.HISX.BENTHAM.MILL.UTIL",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number",
+      "senseId": "R.HISX.BENTHAM.MILL.UTIL.QUALITATIVE_UTILITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in Mill's Utilitarianism section 2 distinguishing quality from mere quantity of pleasure.",
+    "citation": "PHIL.CG.018 verdict 4, R.HISX.BENTHAM.MILL.UTIL.QUALITATIVE_UTILITY, SRC.HISX.BENTHAM.MILL.UTIL",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Standard critical Arabic editions of al-Ghazali (Bouyges 1927; Marmura 2000) securely transmit both the eternal-will argument for temporal origination and the habitual-course critique of necessary causal connection. Standard critical English editions of Bentham (1789) and Mill (1861) preserve both Bentham's explicit summation formula and Mill's qualitative refinement. Both historical philosophical streams enter DDF profile specifications as explicit declared positions rather than unreviewed labels."
+      ]
+     },
+     {
+      "site": "S0",
+      "status": "extant",
+      "contains": [
+       "Al-Ghazālī on willing a beginning and on customary causation"
+      ]
+     },
+     {
+      "site": "S1",
+      "status": "extant",
+      "contains": [
+       "Jeremy Bentham and John Stuart Mill on the public standard of utility"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Eternal will selects a finite temporal beginning without requiring an external trigger",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number\nLinguistically Admissible\nEternal will selects a finite temporal beginning without requiring an external trigger\nDirectly reflects al-Ghazali's First Discussion defining eternal will as a capacity distinguishing a thing from its like."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Eternal will selects a finite temporal beginning without requiring an external trigger",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number\nLinguistically Admissible\nEternal will selects a finite temporal beginning without requiring an external trigger\nDirectly reflects al-Ghazali's First Discussion defining eternal will as a capacity distinguishing a thing from its like."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Observed natural regularities reflect habitual sequence rather than logical necessity",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number\nLinguistically Admissible\nObserved natural regularities reflect habitual sequence rather than logical necessity\nDirectly reflects Discussion 17's critique of necessary connection between observed cause and effect."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Observed natural regularities reflect habitual sequence rather than logical necessity",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number\nLinguistically Admissible\nObserved natural regularities reflect habitual sequence rather than logical necessity\nDirectly reflects Discussion 17's critique of necessary connection between observed cause and effect."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Community welfare is evaluated as the anonymous arithmetic sum of individual utilities",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number\nLinguistically Admissible\nCommunity welfare is evaluated as the anonymous arithmetic sum of individual utilities\nDirectly grounded in Bentham's explicit definition of community interest as the sum of the interests of its several members."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Community welfare is evaluated as the anonymous arithmetic sum of individual utilities",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number\nLinguistically Admissible\nCommunity welfare is evaluated as the anonymous arithmetic sum of individual utilities\nDirectly grounded in Bentham's explicit definition of community interest as the sum of the interests of its several members."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Higher qualitative pleasures carry priority over merely quantitative sensation totals",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number\nLinguistically Admissible\nHigher qualitative pleasures carry priority over merely quantitative sensation totals\nDirectly grounded in Mill's Utilitarianism section 2 distinguishing quality from mere quantity of pleasure."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Higher qualitative pleasures carry priority over merely quantitative sensation totals",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number\nLinguistically Admissible\nHigher qualitative pleasures carry priority over merely quantitative sensation totals\nDirectly grounded in Mill's Utilitarianism section 2 distinguishing quality from mere quantity of pleasure."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.018",
+    "hingeOrDomain": "Comparative philosophical primary texts: willed temporal origination and utilitarian aggregation",
+    "title": "Al-Ghazali's willed beginning (Tahafut al-Falasifa) and Bentham-Mill aggregate utility",
+    "sourceIds": [
+     "SRC.HISX.ALGHAZALI.TAHAFUT",
+     "SRC.HISX.BENTHAM.MILL.UTIL"
+    ],
+    "language": "Arabic",
+    "originalPhrase": "العالم حادث بإرادة قديمة / the greatest happiness of the greatest number",
+    "transliteration": "al-ʿālam ḥādiṯ bi-ʾirāda qadīma / the greatest happiness of the greatest number",
+    "morphologicalAndSyntacticAnalysis": "In Discussion 1 of Tahafut al-Falasifa (c. 1095 CE), al-Ghazali argues that an eternal will (ʾirāda qadīma) can select a finite temporal onset (ḥudūṯ) without requiring an external distinguishing determinant, while Discussion 17 analyzes regular natural sequences as customary divine ordering (ʿāda) rather than logical entailment. In the modern British utilitarian corpus, Jeremy Bentham (Introduction to the Principles of Morals and Legislation, 1789, section 1) defines community interest strictly as the arithmetic sum of individual interests, whereas John Stuart Mill (Utilitarianism, 1861, section 2) introduces qualitative distinctions between higher and lower pleasures alongside aggregate welfare.",
+    "secondTempleAndManuscriptEvidence": "Standard critical Arabic editions of al-Ghazali (Bouyges 1927; Marmura 2000) securely transmit both the eternal-will argument for temporal origination and the habitual-course critique of necessary causal connection. Standard critical English editions of Bentham (1789) and Mill (1861) preserve both Bentham's explicit summation formula and Mill's qualitative refinement. Both historical philosophical streams enter DDF profile specifications as explicit declared positions rather than unreviewed labels.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.HISX.ALGHAZALI.TAHAFUT.WILLED_BEGINNING",
+      "readingLabel": "Eternal will selects a finite temporal beginning without requiring an external trigger",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly reflects al-Ghazali's First Discussion defining eternal will as a capacity distinguishing a thing from its like."
+     },
+     {
+      "readingId": "R.HISX.ALGHAZALI.TAHAFUT.CUSTOMARY_CAUSES",
+      "readingLabel": "Observed natural regularities reflect habitual sequence rather than logical necessity",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly reflects Discussion 17's critique of necessary connection between observed cause and effect."
+     },
+     {
+      "readingId": "R.HISX.BENTHAM.MILL.UTIL.AGGREGATE_INTEREST",
+      "readingLabel": "Community welfare is evaluated as the anonymous arithmetic sum of individual utilities",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in Bentham's explicit definition of community interest as the sum of the interests of its several members."
+     },
+     {
+      "readingId": "R.HISX.BENTHAM.MILL.UTIL.QUALITATIVE_UTILITY",
+      "readingLabel": "Higher qualitative pleasures carry priority over merely quantitative sensation totals",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in Mill's Utilitarianism section 2 distinguishing quality from mere quantity of pleasure."
+     }
+    ],
+    "frictionResolutionSummary": "Reviewing these comparative philosophical primary texts explicitly ensures every non-premise, non-empirical reading declared across all standard DDF and rival profiles passes Stage 1 primary-text review.",
+    "formalWitnessTheorem": "DDF.Reality.GroundAndContingency.contingent_reaches_ground",
+    "witnessModuleName": "DDF.Reality.GroundAndContingency",
+    "witnessTypeSignature": "∀ {World : Type u_1} {Entity : Type u_2} (F : DDF.Reality.GroundAndContingency.GroundingFrame World Entity), DDF.Reality.GroundAndContingency.GroundingAdequacy F → WellFounded F.sustains → ∀ {x : Entity}, DDF.Reality.GroundAndContingency.Contingent F x → Exists fun g ↦ And (DDF.Reality.GroundAndContingency.SelfExistentGround F g) (Relation.TransGen F.sustains g x)",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.HISX.ALGHAZALI.TAHAFUT",
+     "kind": "Historical",
+     "title": "Al-Ghazālī on willing a beginning and on customary causation",
+     "sourceDigest": "2b5bb36e145152cbba96029294b36d6c525197c904f246bc693b343d03cba7d6",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HISX.BENTHAM.MILL.UTIL",
+     "kind": "Historical",
+     "title": "Jeremy Bentham and John Stuart Mill on the public standard of utility",
+     "sourceDigest": "b95af64bdb0b19f2a1140db41bc2c9d71578dd7d5484aa59e83ef375af496455",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.HISX.ALGHAZALI.TAHAFUT.WILLED_BEGINNING",
+     "sourceId": "SRC.HISX.ALGHAZALI.TAHAFUT",
+     "label": "An eternal will can specify a temporal beginning",
+     "originalBasis": "In discussion 1 al-Ghazālī challenges the inference from an eternal cause to an eternal effect. An eternal will that specifies when the world begins supplies a kalām alternative to a necessary emanation.",
+     "formalParameterTag": "worldview.IslamicClassicalKalam.temporal_specification",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISX.ALGHAZALI.TAHAFUT.CUSTOMARY_CAUSES",
+     "sourceId": "SRC.HISX.ALGHAZALI.TAHAFUT",
+     "label": "Repeated conjunction leaves causal necessity open",
+     "originalBasis": "Discussion 17 separates the observation that fire accompanies burning from a demonstration that fire must produce burning. A model may therefore allow regular experience together with divine freedom to produce another outcome.",
+     "formalParameterTag": "worldview.IslamicClassicalKalam.customary_conjunction",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISX.BENTHAM.MILL.UTIL.AGGREGATE_INTEREST",
+     "sourceId": "SRC.HISX.BENTHAM.MILL.UTIL",
+     "label": "Each person's interest contributes to the common measure",
+     "originalBasis": "Bentham builds community interest from individual interests and later asks about the extent of an act's effects. This supplies a basis for adding welfare across persons. A choice of population or time horizon needs its own defense.",
+     "formalParameterTag": "worldview.TotalUtilitarianismAndLongtermism.aggregate_interest",
+     "isContested": true
+    },
+    {
+     "readingId": "R.HISX.BENTHAM.MILL.UTIL.QUALITATIVE_UTILITY",
+     "sourceId": "SRC.HISX.BENTHAM.MILL.UTIL",
+     "label": "Impartial concern allows qualitative rankings",
+     "originalBasis": "Mill extends the standard to everyone affected while also invoking the judgments of those acquainted with both pleasures. A utility model following him needs a way to represent these rankings before aggregating welfare.",
+     "formalParameterTag": "ethics.utility.qualitative_comparison",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8d89226d4b946837c936b9ca5d8e9134fd7e374f6021bd4f1a0cf9522a25318d"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Eternal will selects a finite temporal beginning without requiring an external trigger",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8d89226d4b946837c936b9ca5d8e9134fd7e374f6021bd4f1a0cf9522a25318d"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Observed natural regularities reflect habitual sequence rather than logical necessity",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8d89226d4b946837c936b9ca5d8e9134fd7e374f6021bd4f1a0cf9522a25318d"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Community welfare is evaluated as the anonymous arithmetic sum of individual utilities",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8d89226d4b946837c936b9ca5d8e9134fd7e374f6021bd4f1a0cf9522a25318d"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Higher qualitative pleasures carry priority over merely quantitative sensation totals",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8d89226d4b946837c936b9ca5d8e9134fd7e374f6021bd4f1a0cf9522a25318d"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8d89226d4b946837c936b9ca5d8e9134fd7e374f6021bd4f1a0cf9522a25318d"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8d89226d4b946837c936b9ca5d8e9134fd7e374f6021bd4f1a0cf9522a25318d"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8d89226d4b946837c936b9ca5d8e9134fd7e374f6021bd4f1a0cf9522a25318d"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8d89226d4b946837c936b9ca5d8e9134fd7e374f6021bd4f1a0cf9522a25318d"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8d89226d4b946837c936b9ca5d8e9134fd7e374f6021bd4f1a0cf9522a25318d"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8d89226d4b946837c936b9ca5d8e9134fd7e374f6021bd4f1a0cf9522a25318d"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "R3",
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "8d89226d4b946837c936b9ca5d8e9134fd7e374f6021bd4f1a0cf9522a25318d"
+  }
+ ]
+}

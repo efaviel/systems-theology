@@ -1,0 +1,669 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.CG.032",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.032",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "79940954153926359420169d4ff02dead7dfe2482b57538427b84c99741cb71e"
+    },
+    "text": "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ",
+    "status": "extant",
+    "editionRef": "PHIL.CG.032 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.032",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "eecb1423dc0e382ee96c1d3cb02c7ee3bea3eecb2534d7c4cbe8113bcdaaa122"
+    },
+    "text": "At Mark 14:36, primary uncials Sinaiticus (א, 01), Vaticanus (B, 03), Alexandrinus (A, 02), and Bezae (D, 05), together with critical edition NA28, preserve the bilingual invocation αββα ὁ πατήρ stably (P45 is not extant at Mark 14). Both Pauline parallels (Rom 8:15 in א, A, B, D, NA28; Gal 4:6 in P46, א, A, B, D, NA28) likewise retain untranslated αββα beside ὁ πατήρ, showing that an early Aramaic prayer address crossed directly into Greek-speaking congregations before Paul's major letters. Comparative Aramaic evidence surveyed by Barr (1988), including Targumic and Talmudic attestations (e.g., b. Taʿanit 23b), confirms adult filial and respectful usage rather than exclusively juvenile speech.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.032 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "MRK 14:32",
+     "startToken": "41014032001",
+     "endToken": "41014032001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.SYN.MARK.14.32-42, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ROM 8:15",
+     "startToken": "45008015002",
+     "endToken": "45008015002",
+     "sourceHash": "c51475aa7fc253ea0eb059083fbad7321e9460839455f5059957920fe79ceafa"
+    },
+    "text": "γάρ",
+    "status": "extant",
+    "editionRef": "SRC.NT.ROM.8.15, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "GAL 4:4",
+     "startToken": "48004004002",
+     "endToken": "48004004002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.NT.PAUL.GAL.4.4-7, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.032",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "f1507b09a8b94066af15747ec6fcd28b15536a4f541fe2a8841f06575f63a033"
+    },
+    "text": "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ\nLinguistically Admissible\nGethsemane bilingual invocation αββα ὁ πατήρ pairs direct filial petition with submission of will\nDirectly grounded in vocative αββα ὁ πατήρ preceding the imperative παρένεγκε and the closing contrast of wills in Mark 14:36.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.032 verdict 1, R.SYN.MARK.14.32-42.PETITION, SRC.NT.SYN.MARK.14.32-42"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.032",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "888047c90376272e391382771390023266348bdfb404861affdf03235081446c"
+    },
+    "text": "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ\nLinguistically Admissible\nAramaic emphatic ʾabbāʾ functions as an adult reverent-intimate filial address in Spirit-led prayer\nDirectly sustained by the emphatic-as-vocative function of ʾabbāʾ paired with ὁ πατήρ and πνεῦμα υἱοθεσίας in Rom 8:15.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.032 verdict 2, R.ER.ROM8.15.ADOPTION_ABBA_ADDRESS, SRC.NT.ROM.8.15"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.032",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "d446c7496aeb57d337600a1ce02344a4e84b2104addeb5d765e3adefeccf5adf"
+    },
+    "text": "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ\nLinguistically Admissible\nThe Spirit's cry αββα ὁ πατήρ in Galatians 4:6 marks adopted filial standing and heirship\nDirectly reflects Gal 4:6's parallel bilingual invocation linking the sending of the Son and Spirit to sonship and heirship.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.032 verdict 3, R.PAUL.GAL.4.4-7.ADOPTION_AND_HEIRSHIP, SRC.NT.PAUL.GAL.4.4-7"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.CG.032",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "982f513778973b8cf46734a3a7092bc7d6152e3aa7a4d1b33bf5c8f323257901"
+    },
+    "text": "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ\nLinguistically Ruled Out\nAramaic ʾabbāʾ in Mark 14:36, Rom 8:15, and Gal 4:6 is exclusively infant baby-talk meaning 'Daddy'\nRefuted by Aramaic emphatic-to-vocative morphology and documented adult filial and respectful usage of ʾabbāʾ (Barr, JTS 39, 1988); the register is warm, direct adult address rather than exclusively infantile speech.",
+    "status": "extant",
+    "editionRef": "PHIL.CG.032 verdict 4, R.ER.ROM8.15.INFANTILE_DADDY_GLOSS, SRC.NT.ROM.8.15"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ",
+      "senseId": "R.SYN.MARK.14.32-42.PETITION"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in vocative αββα ὁ πατήρ preceding the imperative παρένεγκε and the closing contrast of wills in Mark 14:36.",
+    "citation": "PHIL.CG.032 verdict 1, R.SYN.MARK.14.32-42.PETITION, SRC.NT.SYN.MARK.14.32-42",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ",
+      "senseId": "R.ER.ROM8.15.ADOPTION_ABBA_ADDRESS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by the emphatic-as-vocative function of ʾabbāʾ paired with ὁ πατήρ and πνεῦμα υἱοθεσίας in Rom 8:15.",
+    "citation": "PHIL.CG.032 verdict 2, R.ER.ROM8.15.ADOPTION_ABBA_ADDRESS, SRC.NT.ROM.8.15",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ",
+      "senseId": "R.PAUL.GAL.4.4-7.ADOPTION_AND_HEIRSHIP"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly reflects Gal 4:6's parallel bilingual invocation linking the sending of the Son and Spirit to sonship and heirship.",
+    "citation": "PHIL.CG.032 verdict 3, R.PAUL.GAL.4.4-7.ADOPTION_AND_HEIRSHIP, SRC.NT.PAUL.GAL.4.4-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V4",
+    "action": {
+     "selectWitness": {
+      "site": "decision4",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Refuted by Aramaic emphatic-to-vocative morphology and documented adult filial and respectful usage of ʾabbāʾ (Barr, JTS 39, 1988); the register is warm, direct adult address rather than exclusively infantile speech.",
+    "citation": "PHIL.CG.032 verdict 4, R.ER.ROM8.15.INFANTILE_DADDY_GLOSS, SRC.NT.ROM.8.15",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At Mark 14:36, primary uncials Sinaiticus (א, 01), Vaticanus (B, 03), Alexandrinus (A, 02), and Bezae (D, 05), together with critical edition NA28, preserve the bilingual invocation αββα ὁ πατήρ stably (P45 is not extant at Mark 14). Both Pauline parallels (Rom 8:15 in א, A, B, D, NA28; Gal 4:6 in P46, א, A, B, D, NA28) likewise retain untranslated αββα beside ὁ πατήρ, showing that an early Aramaic prayer address crossed directly into Greek-speaking congregations before Paul's major letters. Comparative Aramaic evidence surveyed by Barr (1988), including Targumic and Talmudic attestations (e.g., b. Taʿanit 23b), confirms adult filial and respectful usage rather than exclusively juvenile speech."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "γάρ"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Gethsemane bilingual invocation αββα ὁ πατήρ pairs direct filial petition with submission of will",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ\nLinguistically Admissible\nGethsemane bilingual invocation αββα ὁ πατήρ pairs direct filial petition with submission of will\nDirectly grounded in vocative αββα ὁ πατήρ preceding the imperative παρένεγκε and the closing contrast of wills in Mark 14:36."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Gethsemane bilingual invocation αββα ὁ πατήρ pairs direct filial petition with submission of will",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ\nLinguistically Admissible\nGethsemane bilingual invocation αββα ὁ πατήρ pairs direct filial petition with submission of will\nDirectly grounded in vocative αββα ὁ πατήρ preceding the imperative παρένεγκε and the closing contrast of wills in Mark 14:36."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Aramaic emphatic ʾabbāʾ functions as an adult reverent-intimate filial address in Spirit-led prayer",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ\nLinguistically Admissible\nAramaic emphatic ʾabbāʾ functions as an adult reverent-intimate filial address in Spirit-led prayer\nDirectly sustained by the emphatic-as-vocative function of ʾabbāʾ paired with ὁ πατήρ and πνεῦμα υἱοθεσίας in Rom 8:15."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Aramaic emphatic ʾabbāʾ functions as an adult reverent-intimate filial address in Spirit-led prayer",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ\nLinguistically Admissible\nAramaic emphatic ʾabbāʾ functions as an adult reverent-intimate filial address in Spirit-led prayer\nDirectly sustained by the emphatic-as-vocative function of ʾabbāʾ paired with ὁ πατήρ and πνεῦμα υἱοθεσίας in Rom 8:15."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. The Spirit's cry αββα ὁ πατήρ in Galatians 4:6 marks adopted filial standing and heirship",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ\nLinguistically Admissible\nThe Spirit's cry αββα ὁ πατήρ in Galatians 4:6 marks adopted filial standing and heirship\nDirectly reflects Gal 4:6's parallel bilingual invocation linking the sending of the Son and Spirit to sonship and heirship."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. The Spirit's cry αββα ὁ πατήρ in Galatians 4:6 marks adopted filial standing and heirship",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ\nLinguistically Admissible\nThe Spirit's cry αββα ὁ πατήρ in Galatians 4:6 marks adopted filial standing and heirship\nDirectly reflects Gal 4:6's parallel bilingual invocation linking the sending of the Son and Spirit to sonship and heirship."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Ruled Out. Aramaic ʾabbāʾ in Mark 14:36, Rom 8:15, and Gal 4:6 is exclusively infant baby-talk meaning 'Daddy'",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ\nLinguistically Ruled Out\nAramaic ʾabbāʾ in Mark 14:36, Rom 8:15, and Gal 4:6 is exclusively infant baby-talk meaning 'Daddy'\nRefuted by Aramaic emphatic-to-vocative morphology and documented adult filial and respectful usage of ʾabbāʾ (Barr, JTS 39, 1988); the register is warm, direct adult address rather than exclusively infantile speech."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Apply exclusion of Aramaic ʾabbāʾ in Mark 14:36, Rom 8:15, and Gal 4:6 is exclusively infant baby-talk meaning 'Daddy'",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ\nLinguistically Ruled Out\nAramaic ʾabbāʾ in Mark 14:36, Rom 8:15, and Gal 4:6 is exclusively infant baby-talk meaning 'Daddy'\nRefuted by Aramaic emphatic-to-vocative morphology and documented adult filial and respectful usage of ʾabbāʾ (Barr, JTS 39, 1988); the register is warm, direct adult address rather than exclusively infantile speech."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.CG.032",
+    "hingeOrDomain": "Aramaic filial invocation (Abba), emphatic-vocative syntax, and Pauline adoption parallels",
+    "title": "Aramaic Abba ho pater in Mark 14:36, Romans 8:15, and Galatians 4:6",
+    "sourceIds": [
+     "SRC.NT.SYN.MARK.14.32-42",
+     "SRC.NT.ROM.8.15",
+     "SRC.NT.PAUL.GAL.4.4-7"
+    ],
+    "language": "Aramaic",
+    "originalPhrase": "αββα ὁ πατήρ, πάντα δυνατά σοι … παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾽ ἐμοῦ / ἐν ᾧ κράζομεν· αββα ὁ πατήρ",
+    "transliteration": "abba ho patēr, panta dynata soi … parenenke to potērion touto ap' emou / en hōi krazomen: abba ho patēr",
+    "morphologicalAndSyntacticAnalysis": "Greek αββα transliterates the Aramaic masculine singular emphatic (determined) noun אַבָּא (ʾabbāʾ, formally 'the father'), which in Late Western / Galilean Aramaic regularly serves the vocative function ('Father' / 'my Father') alongside its Greek articular nominative-for-vocative gloss ὁ πατήρ. Distinguishing emphatic morphology from vocative function clarifies why Mark 14:36 pairs αββα directly with ὁ πατήρ before the direct petition παρένεγκε τὸ ποτήριον τοῦτο ('remove this cup') and submission of will, and why Romans 8:15 and Galatians 4:6 preserve the exact same bilingual cry αββα ὁ πατήρ as the Spirit-enabled prayer of adopted sons and heirs. As James Barr (JTS 39, 1988, 28-47) demonstrated from Aramaic lexical and rabbinic usage, ʾabbāʾ was standard adult family address (used by grown children to fathers and even as a respectful title for senior sages) rather than infant baby-talk; an exclusively infantile 'Daddy' gloss therefore misstates the Aramaic register while obscuring the real filial directness shared across Mark 14:36, Rom 8:15, and Gal 4:6.",
+    "secondTempleAndManuscriptEvidence": "At Mark 14:36, primary uncials Sinaiticus (א, 01), Vaticanus (B, 03), Alexandrinus (A, 02), and Bezae (D, 05), together with critical edition NA28, preserve the bilingual invocation αββα ὁ πατήρ stably (P45 is not extant at Mark 14). Both Pauline parallels (Rom 8:15 in א, A, B, D, NA28; Gal 4:6 in P46, א, A, B, D, NA28) likewise retain untranslated αββα beside ὁ πατήρ, showing that an early Aramaic prayer address crossed directly into Greek-speaking congregations before Paul's major letters. Comparative Aramaic evidence surveyed by Barr (1988), including Targumic and Talmudic attestations (e.g., b. Taʿanit 23b), confirms adult filial and respectful usage rather than exclusively juvenile speech.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SYN.MARK.14.32-42.PETITION",
+      "readingLabel": "Gethsemane bilingual invocation αββα ὁ πατήρ pairs direct filial petition with submission of will",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in vocative αββα ὁ πατήρ preceding the imperative παρένεγκε and the closing contrast of wills in Mark 14:36."
+     },
+     {
+      "readingId": "R.ER.ROM8.15.ADOPTION_ABBA_ADDRESS",
+      "readingLabel": "Aramaic emphatic ʾabbāʾ functions as an adult reverent-intimate filial address in Spirit-led prayer",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by the emphatic-as-vocative function of ʾabbāʾ paired with ὁ πατήρ and πνεῦμα υἱοθεσίας in Rom 8:15."
+     },
+     {
+      "readingId": "R.PAUL.GAL.4.4-7.ADOPTION_AND_HEIRSHIP",
+      "readingLabel": "The Spirit's cry αββα ὁ πατήρ in Galatians 4:6 marks adopted filial standing and heirship",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly reflects Gal 4:6's parallel bilingual invocation linking the sending of the Son and Spirit to sonship and heirship."
+     },
+     {
+      "readingId": "R.ER.ROM8.15.INFANTILE_DADDY_GLOSS",
+      "readingLabel": "Aramaic ʾabbāʾ in Mark 14:36, Rom 8:15, and Gal 4:6 is exclusively infant baby-talk meaning 'Daddy'",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Refuted by Aramaic emphatic-to-vocative morphology and documented adult filial and respectful usage of ʾabbāʾ (Barr, JTS 39, 1988); the register is warm, direct adult address rather than exclusively infantile speech."
+     }
+    ],
+    "frictionResolutionSummary": "Distinguishing Aramaic emphatic form from vocative function across Mark 14:36, Romans 8:15, and Galatians 4:6 rules out the exclusively infantile 'Daddy' caricature while preserving direct filial address and early bilingual continuity between Jesus' prayer and Pauline adoption theology.",
+    "formalWitnessTheorem": "DDF.Reality.GroundAndContingency.personal_identity_does_not_factor_through_nature",
+    "witnessModuleName": "DDF.Reality.GroundAndContingency",
+    "witnessTypeSignature": "∀ {Pole : Type u_1} {Part : Type u_2} [inst : PartialOrder Part] [inst_1 : OrderBot Part] {D : DDF.Reality.GroundAndContingency.OriginDiagram Pole} (U : DDF.Reality.GroundAndContingency.RelationalUnity D Part), Not (Exists fun identify ↦ Eq id (Function.comp identify U.nature))",
+    "witnessAxiomProfile": "propext/Quot"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.SYN.MARK.14.32-42",
+     "kind": "Scripture",
+     "title": "Mark 14:32-42 (Abba and the request that the cup pass)",
+     "sourceDigest": "d3709ec956819a0aa28806dda4be0f260500cdd7e2f33b763127f96e0d445fae",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Vaticanus (03)",
+       "variantNote": "B transmits the Semitic address followed by its Greek equivalent, the acknowledgment of possibility and the imperative asking for the cup's removal.",
+       "stability": "The address and the petition appear in the same prayer."
+      }
+     ],
+     "blocks": "grc/02-mark.tlr|MRK 14:32-42",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.ROM.8.15",
+     "kind": "Scripture",
+     "title": "Romans 8:15: Spirit of Adoption and the Aramaic Cry Abba ho Pater",
+     "sourceDigest": "22a5496f0e4bb3c7531c5fbd9f8c1bfd6e1569e179a76f21593e52996b8a19fe",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 (critical edition); Codex Sinaiticus (01) / Codex Alexandrinus (02) / Codex Vaticanus (03) / Codex Claromontanus (06)",
+       "variantNote": "Early Greek uncials unanimously preserve the bilingual liturgical cry αββα ὁ πατήρ (matching Mark 14:36 and Gal 4:6) without substantive textual divergence.",
+       "stability": "High stability across primary Greek uncials"
+      }
+     ],
+     "blocks": "grc/06-romans.tlr|ROM 8:15",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.PAUL.GAL.4.4-7",
+     "kind": "Scripture",
+     "title": "The sending of Son and Spirit and the status of heirs",
+     "sourceDigest": "9c0edb8288714dc97bba65b472cb35cf271197033089bf05a75a14dc28d3cd5c",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Quoted from 4:5, 4:7. The two purpose clauses of v. 5 are followed in v. 7 by a singular address. Its final phrase identifies God as the source of heirship.",
+       "stability": "NA28 main text"
+      }
+     ],
+     "blocks": "grc/09-galatians.tlr|GAL 4:4-7",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SYN.MARK.14.32-42.PETITION",
+     "sourceId": "SRC.NT.SYN.MARK.14.32-42",
+     "label": "A genuine request for relief coexists with obedience",
+     "originalBasis": "The direct imperative asks for removal of the cup from a Father acknowledged to have power. The closing contrast of wills offers assent while preserving the force of the request.",
+     "formalParameterTag": "prayer.petitionAndObedience",
+     "isContested": false
+    },
+    {
+     "readingId": "R.ER.ROM8.15.ADOPTION_ABBA_ADDRESS",
+     "sourceId": "SRC.NT.ROM.8.15",
+     "label": "Aramaic emphatic ʾabbāʾ functions as an adult reverent-intimate filial address retained in bilingual Spirit-led prayer",
+     "originalBasis": "ἐν ᾧ κράζομεν· αββα ὁ πατήρ pairs transliterated Aramaic emphatic/vocative ʾabbāʾ with Greek articular vocative ὁ πατήρ (parallel to Mark 14:36 and Gal 4:6)",
+     "formalParameterTag": "philology.aramaic.abba_filial_address",
+     "isContested": false
+    },
+    {
+     "readingId": "R.PAUL.GAL.4.4-7.ADOPTION_AND_HEIRSHIP",
+     "sourceId": "SRC.NT.PAUL.GAL.4.4-7",
+     "label": "God's action confers an heir's standing and a filial voice",
+     "originalBasis": "The sending of the Son in v. 4 is matched by the sending of the Son's Spirit in v. 6. The cry to the Father expresses the status that v. 7 calls an inheritance.",
+     "formalParameterTag": "covenant.adoption.heirship",
+     "isContested": false
+    },
+    {
+     "readingId": "R.ER.ROM8.15.INFANTILE_DADDY_GLOSS",
+     "sourceId": "SRC.NT.ROM.8.15",
+     "label": "Aramaic ʾabbāʾ in Mark 14:36, Rom 8:15, and Gal 4:6 is exclusively infant baby-talk meaning 'Daddy'",
+     "originalBasis": "Overclaimed etymological gloss refuted by documented adult Aramaic usage of ʾabbāʾ across family, liturgical, and rabbinic contexts (Barr 1988)",
+     "formalParameterTag": "philology.ruled_out.abba_exclusively_infantile_daddy",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f35ab86d8703a3bce37647ee9a2d7c4bebb0f07dcb4e7414cab7530cb0e0d9f0"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Gethsemane bilingual invocation αββα ὁ πατήρ pairs direct filial petition with submission of will",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f35ab86d8703a3bce37647ee9a2d7c4bebb0f07dcb4e7414cab7530cb0e0d9f0"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Aramaic emphatic ʾabbāʾ functions as an adult reverent-intimate filial address in Spirit-led prayer",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f35ab86d8703a3bce37647ee9a2d7c4bebb0f07dcb4e7414cab7530cb0e0d9f0"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. The Spirit's cry αββα ὁ πατήρ in Galatians 4:6 marks adopted filial standing and heirship",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f35ab86d8703a3bce37647ee9a2d7c4bebb0f07dcb4e7414cab7530cb0e0d9f0"
+  },
+  {
+   "id": "Review4",
+   "description": "Apply exclusion of Aramaic ʾabbāʾ in Mark 14:36, Rom 8:15, and Gal 4:6 is exclusively infant baby-talk meaning 'Daddy'",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f35ab86d8703a3bce37647ee9a2d7c4bebb0f07dcb4e7414cab7530cb0e0d9f0"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f35ab86d8703a3bce37647ee9a2d7c4bebb0f07dcb4e7414cab7530cb0e0d9f0"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f35ab86d8703a3bce37647ee9a2d7c4bebb0f07dcb4e7414cab7530cb0e0d9f0"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f35ab86d8703a3bce37647ee9a2d7c4bebb0f07dcb4e7414cab7530cb0e0d9f0"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f35ab86d8703a3bce37647ee9a2d7c4bebb0f07dcb4e7414cab7530cb0e0d9f0"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f35ab86d8703a3bce37647ee9a2d7c4bebb0f07dcb4e7414cab7530cb0e0d9f0"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f35ab86d8703a3bce37647ee9a2d7c4bebb0f07dcb4e7414cab7530cb0e0d9f0"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "f35ab86d8703a3bce37647ee9a2d7c4bebb0f07dcb4e7414cab7530cb0e0d9f0"
+  }
+ ]
+}

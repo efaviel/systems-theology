@@ -1,0 +1,237 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Alt}{\operatorname{Alt}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\title{Cyclic primary fibre quotients}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+This argument uses the local symmetric action on a class of quotient
+torsors from \texttt{OddCharacters.tex}. It addresses even-order shifts
+by using the inclusions of cyclic subgroups.
+
+\begin{theorem}
+Let $H$ act faithfully on $V$ with $t\ge18$ distinguished ports $P$
+and port image $A_t$. Suppose the kernel $K$ on the ports is abelian.
+Assume its induced group $D_i$ on each fibre $F_i$ has cyclic Sylow
+$2$-subgroup, allowing the trivial group. If
+$|V\setminus P|<C_t=\binom t{\lfloor t/2\rfloor}$, every odd port
+permutation preserves all $H$-orbits on ordered pairs under some lift
+to $V$.
+\end{theorem}
+
+\begin{proof}
+Write $D_i=D_i^{(2)}\oplus D_i^{(o)}$ as its two-primary and odd
+parts. The torsor $F_i$ identifies canonically with the fibrewise
+product of its quotients by these two summands. Each nonsingleton
+index $i$ has a support $S_i$ of size $<\lfloor t/2\rfloor$, because
+an orbit of $C_t/2$ such indices would cost at least $C_t$ auxiliary
+points. As before, exactly the same global symmetric index action is
+used on both primary quotient systems. On fibre groups with a
+trivial primary part this sends their singleton quotient points by
+the indices.
+
+For clarity, write $K_{(2)}$ and $K_{(o)}$ for the Sylow $2$-subgroup
+and the odd part of $K$. The action on the odd quotient torsors alone
+can be considered jointly with the port action and with all the
+fibre indices. Its kernel over $A_t$ is a quotient of $K_{(o)}$.
+Use the proof in \texttt{OddCharacters.tex} on the odd quotient
+torsors, with the supported original indices $i$ retained. Their
+sizes are at most the original fibre sizes. The same argument
+therefore gives a lift $F^{(o)}$ of a prescribed odd $\rho$ with the
+following precise property. For $i,j$ original nonsingleton indices,
+any transposition $\tau$ outside $S_i\cup S_j$, and any $H$-lift $h$
+of $\rho\tau$, the two displacements of $h^{-1}F^{(o)}$ on the
+odd quotient endpoints are attainable by a single member of $K_{(o)}$.
+For a singleton odd quotient, matching its index already establishes the claim. The fibre-character construction
+uses only the odd parts $L_i^{(o)}$ in this application.
+
+For the remaining system use finite abelian duality with values in
+$\mathbb Q/\mathbb Z$. Write $L_i\le K_{(2)}^\vee$ for the dual of
+$D_i^{(2)}$, a cyclic $2$-group. Take the set $\mathcal L$ of all
+nonzero subgroups $L\le L_i$, over all $i$. A nonzero subgroup has
+a unique subgroup of index two. Include the zero subgroup as the
+root common to this forest. Actions on indices and subgroups by
+$A_t$ are the genuine ones induced by $H$.
+
+For each $L$ use the abelian group $L^\vee$ and the quotient torsors
+$Y_{i,L}=F_i/L^\perp$, $i$ ranging over the indices with $L\le L_i$.
+Here $L^\perp$ is the annihilator in $K$ (including $K_{(o)}$).
+Write $Y_L=\bigsqcup_{i:\,L\le L_i}Y_{i,L}$, with the indices
+retained. The point count satisfies
+\[
+  \sum_{L'\in \operatorname{orb}(L)} |Y_{L'}|\le |V\setminus P|
+                      \qquad (L\ne0).
+\]
+Indeed every subgroup in this orbit has the same order, and a
+cyclic $L_i$ contains at most one subgroup of that order. Each
+participating index contributes at most $|F_i|$ points.
+
+The orbit of $L$ has size $<C_t/2$ since each constituent quotient
+torsor has at least two points. Thus $L$ has a small support $S_L$.
+Each index stabilizer fixes the subgroup of a given order in $L_i$.
+This gives $S_L\subseteq S_i$ for $L\le L_i$, and gives
+$S_{L'}\subseteq S_L$ when $L'$ is the parent of $L$.
+Indeed $\Alt(P\setminus S_i)$ fixes $L$, whence its support, whose
+size is less than the size of the complementary alternating orbit.
+The same reasoning applies to the parent. Choose the usual symmetric
+extension on each subgroup orbit. It preserves all incidences
+between indices, subgroups and parents by the ordered pair orbit
+lemma. Put $T_L=P\setminus S_L$. Since
+$|\operatorname{orb}(L)|\ge\binom t{|S_L|}$, the preceding point
+count gives
+\[
+                              |Y_L|< C_{|T_L|}.
+\]
+
+For the stabilizer of $L$ in $A_t$ take its simultaneous lift to
+permutations of $Y_L$ and to the stabilizer of labels. Its kernel
+is the single group $L^\vee$ of uniform translations on every
+constituent torsor. Over $\Alt(T_L)$ this extension is central
+because the conjugation map into $\Aut(L^\vee)$ has abelian target. It has a unique section $s_L$. To prove
+existence, if it were nonsplit then its perfect commutator group
+would be the Schur double cover $2.A_{|T_L|}$, as in the central
+extension argument in \texttt{Nonsplit.tex}. The central involution
+acts nontrivially on $Y_L$, since it is a nonzero uniform translation.
+The orbit it moves would have at least $2C_{|T_L|}$ points
+(\texttt{SimpleFibres.tex}, Lemma 3, with the same orbit argument
+inside the commutator). This contradicts the displayed bound.
+Uniqueness follows from perfectness.
+
+The subgroup $\Alt(P\setminus S_i)$ acting via $s_L$ fixes
+$Y_{i,L}$ pointwise because a translation action of a perfect group
+on an abelian torsor is trivial. Thus $s_L$ extends locally to $\Sym(T_L)$ by the rule
+$v_b^L(y)=s_L(a)y$ on $Y_{i,L}$, where the even $a$ agrees
+with $b$ on $S_i\setminus S_L$. The latter set has size $<|T_L|/2$.
+For a given $\rho$ choose any even $\gamma:\,L\mapsto \rho L$
+and write $\rho=\gamma\tau$ with $\tau$ a transposition outside
+$S_L$ when $\rho$ is odd (choose $\gamma=\rho\tau$). Use the
+canonical local map $v_\tau^L$ followed by any actual lift of
+$\gamma$, allowing a further uniform shift on the target class.
+These allowed maps are independent, modulo uniform shifts, of
+the transposition and actual lift. For two choices $\tau,\sigma$,
+their product is even in $\Alt(T_L)$, and the two induced local
+maps agree modulo the uniform shifts since $v^L$ agrees with the
+actual section on that subgroup. For even $\rho$ these are just
+actual lifts modulo uniform shifts.
+
+We record also a compatibility used below. The inverse of an actual
+lift of $\delta$ followed in reverse order by an allowed $\rho$-map
+is an allowed map over $\delta^{-1}\rho$. Indeed in the definition
+one can first compose the last, actual $\gamma$-lift by this inverse.
+In particular, if $\rho=\delta\tau$, the allowed lifts after such a
+composition on $Y_L$ are $v_\tau^L$ followed by one uniform shift
+whenever $\tau$ is outside $S_L$.
+
+For a parent $L'<L$ the allowed maps on $Y_L$ descend, on the
+indices containing $L$, to the allowed maps on $Y_{L'}$ up to
+a uniform shift. Here are the details. The quotient
+$Y_{i,L}\to Y_{i,L'}$ is equivariant for every actual $H$-map.
+For $a\in\Alt(T_L)$, the sections $s_L(a)$ and $s_{L'}(a)$,
+projected to the common coarser torsors, differ by a uniform
+$L'^\vee$-shift, as comparison with one actual $H$-lift of $a$ shows.
+This difference is a homomorphism $\Alt(T_L)\to L'^\vee$, since
+the sections are homomorphisms and $\Alt(T_L)$ acts trivially on
+the shift values. It vanishes. For a transposition outside $S_L$
+on a specified child fibre take the same even representative in
+$\Alt(T_L)$ in both definitions of $v$. It agrees on
+$S_i\setminus S_L$ by choice and on $S_L\setminus S_{L'}$ because
+both permutations fix that set. Thus the canonical local maps
+descend exactly. Applying a common actual $\gamma$-lift proves the
+assertion for $\rho$. For the zero parent there are only the fibre
+indices and the assertion is immediate.
+
+Now choose the allowed maps for a fixed odd $\rho$ in increasing
+order of subgroup size. For each $L$ choose its map to agree
+exactly with the map already chosen for its parent on all coarser
+quotients above indices containing $L$. This is possible by the
+preceding uniform-shift statement and surjectivity of the restriction
+$L^\vee\to (L')^\vee$. The parent is unique so no previously
+imposed condition conflicts. For each $i$ take at the top subgroup
+$L_i$ the resulting map $F^{(2)}$ on its two-primary torsor.
+Its projection to every subgroup in the chain below $L_i$ is
+the map selected at that subgroup.
+
+Consider a pair in original nonsingleton fibres $i,j$. If
+$L=L_i\cap L_j$ is nonzero, choose any transposition $\tau$
+outside $S_i\cup S_j$. For any actual lift $h$ of $\rho\tau$,
+the induced map of $h^{-1}F^{(2)}$ on their $L$-quotients is the
+same translation since its allowed class map differs from $v_\tau^L$
+by a uniform shift and $v_\tau^L$ fixes both quotient fibres.
+Thus each shared character takes equal values on the two
+displacements. For zero intersection the equality is vacuous.
+By finite abelian duality these equalities characterize exactly
+the image of $K_{(2)}$ on the pair of two-primary torsors.
+This includes $i=j$. The even lift $h$ was the same for both
+primary subsystems. Multiply the two correcting kernel elements
+from $K_{(2)}$ and $K_{(o)}$ to realize the original pair image.
+With an original singleton fibre, the index pair can be matched
+by an even permutation and then at most one endpoint needs a
+correction by $K$. Combining the two primary maps on the canonical
+product torsors gives the claimed odd permutation of $V$.
+\end{proof}
+
+Thus an abelian kernel which improves the sufficient signed-tail
+window at leading order must act on at least one fibre through a
+noncyclic two-primary quotient. Such a quotient has at least four
+elements. A four-point torsor for $C_2\times C_2$ is the first case
+in which the character subgroup diagram has three distinct
+index-two directions and the chain argument does not apply.
+\section*{Independent shared characters}
+The same reasoning narrows the remaining two-bit case. Suppose the
+two-primary parts of $D_i$ are elementary abelian. Call their
+distinct dual spaces $L$ the fibre types, and put
+\[
+ J_L=\{\chi\in L\setminus\{0\}:
+               \chi\in M\text{ for some other type }M\ne L\}.
+\]
+If $J_L$ is linearly independent in $L$ for every type, the conclusion
+of the theorem still holds. The odd primary part is unrestricted.
+
+To prove this claim, form one class of full two-primary quotient torsors
+on indices of each type $L$, and a two-point quotient class on all
+indices containing each shared character $\chi$. A type orbit contributes
+at most $|V\setminus P|$ vertices in total. For a shared character orbit
+the same bound follows because an index of dimension $d$ contributes at most
+$2d\le2^d$ across the orbit by independence. Therefore each class has
+small support $S$ and size $<C_{t-|S|}$ by the same counting argument.
+For a character in a type its support is contained in that type's
+support. Indeed a nontrivial action of $\Alt(P\setminus S_L)$ on $L$
+would have dimension at least
+$h-2$, $h=t-|S_L|\ge10$, by Wagner's characteristic-two theorem.
+This gives $|L|\ge2^{h-2}>C_h$ for $h\ge10$, impossible since
+$|L|$ is the size of a constituent torsor. The numerical inequality
+follows from $C_{10}/2^{10}<1/4$ and monotonicity of $C_h/2^h$.
+Containment of the supports now follows from the transitive
+complement orbit, as above.
+
+The local extension for a type has abelian kernel $L^\vee$, central
+over $\Alt(P\setminus S_L)$ by the preceding linear degree bound.
+The central-cover argument works for any finite abelian central
+kernel because its perfect commutator group either supplies a section or is
+the double cover, whose involution moves a class orbit of forbidden
+size. The character classes likewise admit their unique local
+sections. Construct allowed odd maps as in the proof above.
+Comparing a type map with a chosen shared-character map on its
+constituent quotients yields one uniform discrepancy bit per
+$\chi\in J_L$. This is the same section comparison along
+$\langle\chi\rangle\le L$ as for child and parent. Since $J_L$
+is independent, a single uniform shift in $L^\vee$ realizes any
+prescribed such bits. Adjust each type map to agree with all its
+chosen shared-character maps. Within one type the local map already
+comes from its class extension and acts, after correcting by an even
+lift with the same port incidences, by a single uniform translation.
+Across distinct types every common character now has the same
+quotient map. The pair test proves the claim.
+
+In dimension two, a failure of independence requires all three
+nonzero directions of one type to occur in other types. Repeating
+a fibre with exactly the same dual space does not supply one of
+these external directions. The linear degree result used here is
+A. Wagner, \href{https://doi.org/10.1007/BF01213989}{Mathematische
+Zeitschrift 151 (1976), 127--137}.
+\end{document}

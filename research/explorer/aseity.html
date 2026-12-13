@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aseity and the attributes · Systems Theology</title>
+<link rel="stylesheet" href="./aseity.css">
+<script src="./aseity.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="./library.html"><svg width="32" height="32" viewBox="0 0 44 44" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true"><circle cx="22" cy="22" r="19"/><path d="m22 4 15 18-15 18L7 22Z M22 4v36 M7 22h30"/><circle cx="22" cy="22" r="4.5"/></svg>Systems Theology</a>
+<nav><a href="./library.html">Library</a><a href="./metaphysics.html">Metaphysics</a><a href="./history.html">History map</a><a href="../docs/research/theology/divinity.md">Divinity</a><a href="../tools/research/AseityIndependence.lean">Lean proof ↗</a></nav>
+</div></header>
+<main class="wrap">
+<section class="intro">
+<div><div class="tag">Systems theology &nbsp; / &nbsp; Metaphysics</div>
+<h1>What follows from one source?</h1>
+<p>Keep every fact about dependence fixed. Can two accounts of the same source disagree about its intelligence, intention or goodness?</p></div>
+<figure aria-label="In each world, the same source directly grounds one different creature">
+<svg viewBox="0 0 390 142" role="img" aria-label="One source grounds A in the actual world and B in the other world">
+<path d="M195 44 C195 77 83 50 83 91 M195 44 C195 77 307 50 307 91" stroke="currentColor" fill="none" stroke-width="1.5"/>
+<path d="M77 83 83 91 89 83 M301 83 307 91 313 83" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="137" y="4" width="116" height="40" rx="20" fill="#145953"/><text x="195" y="29" fill="#fff">One source</text>
+<g fill="#182e32"><text x="83" y="110">Creature A</text><text x="307" y="110">Creature B</text></g>
+<g font-size="13" fill="#51635d"><text x="83" y="131">Actual · level 1</text><text x="307" y="131">Other · level 2</text></g></svg></figure>
+</section>
+<section id="margin">
+<div class="tag">01 &nbsp; / &nbsp; Test the inference</div>
+<h2>Does the measuring scale decide the answer?</h2>
+<p class="lede">Choose one quality. The source must account for a creature at level <i>d</i>. See if the source must itself possess the quality at level 1 or higher.</p>
+<div class="paper">
+<div class="controls">
+<label for="demand">Demand to meet</label>
+<select id="demand"><option value="1">Actual creature · level 1</option><option value="2">Both creatures · level 2</option></select>
+<label for="gain">Maximum possible gain <output id="bound" for="gain"></output></label>
+<input type="range" id="gain" value="1" min="0" max="10" step="1">
+<label for="allow">Allowed mismatch <output id="delta" for="allow"></output></label>
+<input type="range" id="allow" value="0" min="0" max="30" step="1">
+<label class="check"><input id="unknown" type="checkbox"> Unknown conversion rate</label>
+<button id="exact">Try exact zero</button>
+</div>
+<div class="read" aria-live="polite">
+<div class="verdicts"><div id="grid"></div><div id="continuous"></div></div>
+<p id="explain"></p><p id="example"></p>
+</div>
+</div>
+<details><summary>What do these numbers mean?</summary>
+<p>The valuation has formal level <i>f</i> and causal capacity <i>K ≥ f</i>. It meets demand when <i>f ≥ d</i> or <i>K &gt; d</i>. The unused causal margin is <i>K − f</i>. A separate intrinsic gap <i>g</i> gives possible gain <i>min(g, 1)</i> from a unit offer. No act of taking is required.</p>
+<p>The extra premise is <i>K − f ≤ a g + δ</i>. The conversion rate <i>a</i> is one unless you allow any positive rate. The mismatch <i>δ</i> is how much unexplained margin you permit. Whole steps apply to <i>f, K</i>. The gain and allowance may always be fractional. A verdict of “Forced” means every valuation meeting these assumptions has <i>f ≥ 1</i>. The illustrated rival has a lower level.</p>
+<p><a href="../docs/research/theology/attribute-independence.md">Derivation and limits ↗</a></p></details>
+</section>
+<section id="cube">
+<div class="tag">02 &nbsp; / &nbsp; Compare six answers</div>
+<h2>Which sets of claims fit together?</h2>
+<p class="lede">This separate test uses whole steps. Try giving the source different ceilings for what it can produce and what it can receive. Watch which claims become possible together.</p>
+<div class="paper">
+<div class="controls" id="claims">
+<label for="relation">Causal and receptive ceilings</label>
+<select id="relation"><option value="shared">Same ceiling</option><option value="split">Independent ceilings</option></select>
+<fieldset><legend>Possessed at level one or higher</legend>
+<label class="check"><input type="checkbox" id="intel">Intelligence</label>
+<label class="check"><input type="checkbox" id="intent">Intention</label>
+<label class="check"><input type="checkbox" id="good">Moral goodness</label></fieldset>
+<fieldset><legend>Transfer and intrinsic gain</legend>
+<label class="check"><input type="checkbox" id="actual" checked>Meets actual demand</label>
+<label class="check"><input type="checkbox" id="both" checked>Meets demand in both worlds</label>
+<label class="check"><input type="checkbox" id="closed">Zero possible gain on every axis</label></fieldset>
+</div>
+<div class="pattern">
+<div><div class="matrix" id="matrix" role="group" aria-label="All 64 combinations"></div>
+<p class="legend" id="key"></p></div>
+<div aria-live="polite" id="witness"></div>
+</div></div>
+<p class="fine">Read triples in checkbox order. Rows give the qualities, columns give the transfer and gain answers. A 1 means yes. The 64 possibilities carry no probability weights.</p>
+</section>
+<footer><a href="../docs/research/theology/aseity-transport.md">Does the source stay the same?</a><a href="../docs/research/theology/fullness-and-gift.md">Why give if nothing is lacking?</a><a href="../docs/research/theology/aseity-connections.md">Follow the wider argument ↗</a></footer>
+</main></body></html>

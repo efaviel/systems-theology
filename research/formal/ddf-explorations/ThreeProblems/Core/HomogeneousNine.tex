@@ -1,0 +1,99 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{All chain and antichain counts from nine-point cards}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+\begin{theorem}
+For \(9\le m\le15\), the ordinary directed nine-deck of an \(m\)-point
+poset determines its numbers of chains and antichains of every size.
+\end{theorem}
+
+Treat one of the two notions of homogeneity at a time. Let
+\(C_P(X)=\sum_j c_j(P)X^j\) count homogeneous sets. Two orders with
+the same nine-deck have \(c_j(P)=c_j(Q)\) for \(j\le9\).
+Write \(t,h\) for their two maximum homogeneous sizes, with \(t\le h\).
+If neither has a nine-set, the claim follows immediately.
+For a largest homogeneous set \(S\), let \(a(B)\) count the members of
+\(S\) simultaneously compatible with an outside homogeneous set \(B\).
+Then
+\[
+ C_P(X)=\sum_B X^{|B|}(1+X)^{a(B)},\qquad
+ \|C_P(Y-1)\|_1\le 3^{m-|S|}.
+\]
+The norm sums the absolute values of the integer coefficients.
+This expansion and the following partition bound are also used for
+arbitrary \(k\) in \texttt{DeckPaths/NearFull.tex}.
+
+Set \(F(Y)=C_P(Y-1)-C_Q(Y-1)\), taking \(P\) to have maximum \(h\).
+It is divisible by \((Y-1)^{10}\), has degree at most \(h\) and
+\[
+ \|F\|_1\le 3^{m-t}+3^{m-h}.
+\]
+For the order with maximum \(t\), Dilworth's or Mirsky's theorem
+partitions its points into \(t\) parts with at most one point of each
+part selectable in a homogeneous set. A part of size \(u\) offers at
+most \(u\le2^{u-1}\) choices when selected. Comparing both counts of
+nine-sets gives \(\binom h9\le\binom t9 2^{m-t}\).
+
+\paragraph{Maximum nine on one side.}
+Here \(h\le11\) since \(\binom{12}{9}>64\). If \(h>9\), then
+\(\|F\|_1\le729+243=972\), so \(F(-1)=0\) by divisibility by
+\(2^{10}\). In the original variable the difference has the form
+\(aX^{10}+bX^{11}\) with nonnegative integer coefficients.
+Evaluation at \(X=-2\) forces \(a=2b\). Every homogeneous eleven-set
+contains eleven ten-sets, and each ten-set can be extended in at most
+five ways. Hence \(11b\le5a\), forcing \(a=b=0\).
+
+\paragraph{Small remaining degrees.}
+If \(t=10\), the partition bound gives \(h\le12\), since
+\(\binom{13}{9}>10\cdot32\). For \(t\ge10\) and \(h=10\) the
+norm bound is at most 486, smaller than the norm \(1024\) of a
+nonzero integral multiple of \((Y-1)^{10}\) of degree ten.
+When \(t\ge10\) and \(11\le h\le12\), the norm is at most 324.
+Once more \(F(-1)=0\), so \(F=P(a+bY)\) for integers \(a,b\), where
+\(P=(Y-1)^{10}(Y+1)\). Its coefficients in increasing order are
+\[
+  (1,-9,35,-75,90,-42,-42,90,-75,35,-9,1).
+\]
+Their symmetry gives \(\|P(a+bY)\|_1=\|P(b+aY)\|_1\). Adding
+or subtracting the two polynomials and using the triangle inequality
+gives the lower bounds
+\[
+   \tfrac12|a+b|\|P(1+Y)\|_1,\qquad
+   \tfrac12|a-b|\|P(1-Y)\|_1.
+\]
+The two fixed norms are 360 and 924. If both coefficients are nonzero,
+one of their sum and difference has absolute value at least two with
+the corresponding lower bound at least 360. If exactly one is nonzero
+the norm is at least \(\|P\|_1=504\). This forces \(F=0\).
+
+\paragraph{Remaining maxima.}
+It remains that \(t\ge11,\ h\ge13\). Here \(\|F\|_1\le81+9=90\).
+For each \(p\in\{2,3,5\}\) reduce in
+\(R=\mathbb Z[Y]/(Y^p-1)\), writing \(T=Y-1\).
+The relation \((1+T)^p=1\) gives \(T^p=-pT H(T)\) for an integral
+polynomial \(H\) with \(H(0)=1\).
+Consequently \(T^{10}\in p^e T^bR\), where
+\(e=\lfloor9/(p-1)\rfloor,\ b=10-e(p-1)\).
+The vector of sums of coefficients in the \(p\) residue classes is
+therefore \(p^e w\), with \(\sum_i w_i=0\), and each sign of \(w\)
+has total mass at most \(\lfloor45/p^e\rfloor\).
+For \(p=2,3\) this is zero. For \(p=5\) it is at most one, and
+\(\sum_i w_iY^i\bmod 5\) is divisible by \(T^2\):
+cancel \(25\) in the free integral module \(R\), then reduce
+modulo 5, where \(Y^5-1=T^5\). If \(w\ne0\), there is one positive
+and one negative entry at distinct positions modulo 5. Their first
+moment cannot vanish, a contradiction. Hence \(Y^p-1\) divides
+\(F\) for all three primes. Together with \((Y-1)^{10}\), their
+distinct nontrivial cyclotomic factors require degree at least
+\(10+1+2+4=17\). This exceeds \(m\), proving the theorem.
+
+The proof uses ordinary cards alone for each of the two counts.
+The order-15 statement also implies the smaller cases by adjoining
+isolated points and cancelling their known contributions.
+\end{document}

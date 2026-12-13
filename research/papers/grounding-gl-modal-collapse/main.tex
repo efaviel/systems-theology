@@ -1,0 +1,925 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\IfFileExists{../../shared/fonts/FreeSerif.otf}{
+  \setmainfont{FreeSerif.otf}[Path=../../shared/fonts/,BoldFont=FreeSerifBold.otf,
+    ItalicFont=FreeSerifItalic.otf,BoldItalicFont=FreeSerifBoldItalic.otf]
+}{\IfFontExistsTF{FreeSerif}{\setmainfont{FreeSerif}}{\setmainfont{Latin Modern Roman}}}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable,array,enumitem}
+\usepackage[hidelinks,unicode,pdfauthor={Elijah Faviel},pdftitle={When does grounding determine a unique source?}]{hyperref}
+\setlist{nosep,topsep=4pt,leftmargin=*}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem*{definition}{Definition}
+\newtheorem*{example}{Example}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Pow}{\mathcal P}
+\newcommand{\GL}{\mathsf{GL}}
+\newcommand{\pres}{\mathsf{present}}
+\newcommand{\ase}{\mathsf{Aseity}}
+\newcommand{\LB}{\Box(\Box p\to p)\to\Box p}
+\newcommand{\pop}{\rho}
+\newcommand{\ind}{\mathbf 1}
+\DeclareMathOperator{\supp}{supp}
+\newcommand{\Index}[3]{\ref{#1} & #2 & \nolinkurl{#3}\\}
+\newcommand{\Module}[2]{#1 & \nolinkurl{#2}\\}
+\setlength{\emergencystretch}{1.2em}
+\raggedbottom
+\title{When does grounding determine a unique source?\\[.45em]\large Fixed points, varying domains and the limits of modal observation}
+\author{Elijah Faviel\\[.2em]\normalsize Systems Theology Research Division}
+\date{\normalsize Working paper, December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A unique solution of a grounding equation can select several sources. Conversely, a population can have exactly one ungrounded member while the equation has no solution. Fix a root in a connected population closed under predecessors. Mark every descendant with an immediate predecessor outside the root's reach. We prove that the proposed singleton fails exactly when an immediate fork across this boundary has no common ancestor or an infinite descent visits marked points indefinitely. If all such forks join, one valuation of Löb's formula tests the singleton. We also locate a limit of first-order description in the language of immediate priority and the named root. Local joining suffices within undirected distance two of the root. At distance bound three, two countable acyclic structures agree on every first-order sentence and give opposite answers, even with a unique root and uniformly short joins. Separate models specify what further premises imply necessary residence, which population changes a modal observer can detect and how far forecasts sharing a baseline can diverge.
+\end{abstract}
+\noindent\textit{MSC 2020.} 03B45, 03F45, 03B35.\quad
+\textit{arXiv.} math.LO, cs.LO.\\
+\textit{Keywords.} Grounding, graph kernels, confluence, first-order definability, provability logic, modal collapse, bisimulation, Rényi divergence.
+
+\section{One solution, how many sources?}
+
+Suppose two independent grounds $r$ and $s$ each explain $x$, and there are no other links. Select a point just when it is present and none of its explanatory ancestors has been selected. With all three points present the rule forces both $r$ and $s$ in and $x$ out. There is exactly one way to make the selection. There are two sources.
+
+Now suppose we already know that $r$ is the only ungrounded point. Does that make $\{r\}$ a solution? Some point might depend on an endless sequence of grounds, none of which depends on $r$. Even connectedness and the ability to reconcile every immediate pair of grounds leave this possibility open. The question is which descents matter for \emph{this} proposed source.
+
+We use a binary relation of explanatory priority. An edge $yRx$ runs from ground to dependent. To seek an explanation one follows edges backwards. This abstraction treats a path as evidence of dependence. If $y$ and $z$ are jointly required for $x$, recording $yRx$ and $zRx$ discards the requirement that they act together. Conclusions about reachability must then be distinguished from claims of explanatory sufficiency. Compare Fine's discussion of ground \cite{fine} and Rabin and Rabern's distinction between a foundation and termination of every descent \cite[Fig.~4 and Definitions 12 and 13]{rabin}.
+
+The main test follows a particular root $r$ through the order. Mark a point if one can trace its dependence back to $r$ but a single choice of predecessor can lose every route to $r$. Theorem~\ref{r:loss} shows how an unsuccessful candidate produces either a pair of immediate grounds that cannot be reconciled or a descent visiting infinitely many marked positions. The descent may pass through unmarked points. A second result, Theorem~\ref{r:radius}, shows why the paths cannot generally be eliminated from the test. Even when two steps suffice to reconcile each immediate fork, the first-order theory of the edges and the named root can leave the answer undetermined.
+
+For systems theology, the point of the test is to locate exactly what the grounding relation supplies. A root in the actual population is one conclusion. Its presence at every possible world needs another premise. Identifying that resident with a Godlike individual needs an account of positive properties. After the grounding results, we give models that make each premise visible. The sections on observation and forecasting then ask how much of a model can be recovered from the questions one is permitted to ask. Section~\ref{sec:verify} distinguishes the Lean proofs from the written extension on first-order expressibility.
+
+\section{The equation for a given population}\label{sec:equation}
+
+Let $R$ be a binary relation on a set $V$ and $P\subseteq V$ the population under study. Write $R^+$ for reachability by nonempty finite paths and $R^*$ for reachability allowing zero steps. Paths may repeat vertices. In particular, a cycle gives $xR^+x$ even if $xRx$ fails. Put $xAy$ when $yR^+x$. The modal operator on this reversed transitive relation is
+\[
+ \Box_A S=\{x\in V:\forall y\,(xAy\Rightarrow y\in S)\},
+ \qquad \Diamond_A S=V\setminus\Box_A(V\setminus S).
+\]
+We use set and formula notation interchangeably, interpreting negation as complement in $V$. Our equation for $S\subseteq V$ and its candidate solution are
+\begin{equation}\label{eq:rule}
+ S=F_P(S),\qquad F_P(S)=P\cap\Box_A\neg S,\qquad M_P=F_P(P).
+\end{equation}
+The members of $M_P$ have no present ancestor on a nonempty path. A \emph{root} is a present point with no immediate predecessor in $V$. A root belongs to $M_P$ since any nonempty path into it would have a last edge. A set $T$ \emph{covers} $P$ if each $x\in P$ has some $t\in T$ with $tR^*x$.
+
+The order of operations matters. We form paths in $V$ before restricting their endpoints to $P$. On $0\to1\to2$ with just $0,2$ present, point $2$ still sees $0$. With just $1,2$ present, $M_P=\{1\}$ although neither present point is a root. Precisely what is needed for $M_P$ to consist of the roots is that every present point with a predecessor have \emph{some} present ancestor on a nonempty path. A useful sufficient condition is \emph{backward preservation}, meaning that $yRx$ and $x\in P$ imply $y\in P$.
+
+The equation describes a kernel of the graph with edges $A$ between members of $P$. No edge has both endpoints in the kernel, and every other present point has an edge to the kernel \cite[Sec.~2]{bezem}. In the opposite orientation, Chang and Chang \cite[pp.~469--470]{chang} prove uniqueness of the stable set in their order setting by transitivity. Their existence theorem imposes an additional chain condition. Substitution gives the exact coverage test below. We give the argument also for relations that admit cycles.
+
+\begin{proposition}[Coverage and a single valuation]\label{r:coverage}
+Every solution of \eqref{eq:rule} equals $M_P$. The following statements are equivalent.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item There exists a solution.
+\item $M_P$ covers $P$.
+\item Löb's formula $\LB$ holds throughout $V$ at the valuation $p=V\setminus P$, with box interpreted by $A$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+A solution $S$ lies in $P$, so every point in $M_P$ belongs to $S$. Suppose $x\in S$ has a present ancestor $y$ with $xAy$. The equation at $x$ excludes $y$ from $S$. The equation at $y$ now gives $yAz$ for some $z\in S$. Transitivity gives $xAz$, a contradiction. Thus $S=M_P$. This candidate already selects each of its own members on the next evaluation. It excludes every other present point precisely when each such point has a member of $M_P$ as an ancestor.
+
+At the stated valuation, contraposition and modal duality rewrite Löb's formula as
+\[
+ \Diamond_A P\ \longrightarrow\ \Diamond_A(P\cap\Box_A\neg P)
+                          .
+\]
+If it holds everywhere then every $x\in P\setminus M_P$ sees a member of $M_P$. Each member of $M_P$ covers itself. Conversely, if $xAy$ and $y\in P$, coverage gives $m\in M_P$ with $mR^*y$. Concatenation gives $xAm$, even when $x$ is absent. This proves the formula throughout $V$.
+\end{proof}
+
+\begin{proposition}[Changing the population]\label{r:scope}
+With $R$ fixed, solvability for every backward-preserved $P$ is equivalent to coverage of $V$ by its predecessor-free points. Solvability for every subset $P$ is equivalent to well-foundedness of $R$, hence to validity of Löb's formula on $(V,A)$ for every valuation.
+\end{proposition}
+\begin{proof}
+For the first claim take $P=V$ for necessity. Conversely, a path ending in a backward-preserved population stays in it, so the covering roots remain available there.
+
+If all populations admit solutions, Proposition~\ref{r:coverage} gives each nonempty subset a member with no predecessor in that subset. This is well-foundedness. Conversely, well-foundedness passes to $R^+$. Indeed, a nonempty subset with no $R^+$-minimal member would yield by dependent choice an infinite sequence of nonempty paths between successive members. Concatenating them in the predecessor direction contradicts well-foundedness of $R$. For each $x\in P$ take an $R^+$-minimal member of $\{y\in P:yR^*x\}$. Any present ancestor of this member would lie in the same set. The chosen member therefore belongs to $M_P$ and covers $x$. Finally, $V\setminus P$ ranges over all valuations of $p$ as $P$ ranges over all subsets.
+\end{proof}
+
+On $\N=\{0,1,\ldots\}$ let $aRb$ mean that $b>0$ and either $a=0$ or $a>b$. Every positive integer has $0$ as a direct ground. The descent $1,2,3,\ldots$ can continue forever, yet $\{0\}$ solves the equation on the full domain. Every nonempty backward-preserved population contains $0$. Taking just the positive integers leaves no member of $M_P$ and no solution. This order gives a binary instance of the distinction in \cite[Fig.~4]{rabin}.
+
+The syntactic fixed-point theorem for provability logic \cite{boolos,sambin} concerns formulas in which every occurrence of the unknown lies under a modal operator. For \eqref{eq:rule} the candidate formula is $P\land\Box_A\neg P$, with extension $M_P$. Proposition~\ref{r:coverage} asks whether this candidate actually works for one interpretation on a given transitive frame, even when other valuations on that frame refute Löb's formula.
+
+\subsection{How soon does evaluation settle?}
+
+Write $\ase=\{x\in P:\forall y\,\neg yRx\}$ for the set of roots, retaining the name of the formal predicate. The condition $x\in\ase$ is equivalent to $x\in P$ and $x\models\Box_A\bot$ since every nonempty path has a last edge.
+
+\begin{proposition}[Evaluation from an arbitrary initial set]\label{r:iterations}
+For every population $P$,
+\[
+ \begin{aligned}
+  M_P\text{ covers }P &\iff \forall S\subseteq V,\quad F_P^3(S)=M_P,\\
+  \ase\text{ covers }P &\iff \forall S\subseteq V,\quad F_P^2(S)=\ase.
+ \end{aligned}
+\]
+\end{proposition}
+\begin{proof}
+The operation reverses inclusion. Starting at a subset $T$ of $P$, we have $M_P\subseteq F_P(T)\subseteq P$. If $M_P$ covers $P$, then $F_P(M_P)=M_P$ by Proposition~\ref{r:coverage}, so $F_P^2(T)=M_P$. Any first iterate is a subset of $P$, proving the first forward implication. Moreover every root belongs to $F_P(S)$ for any $S$. If the roots cover, every present point other than a root sees a root on a nonempty path. The second iterate therefore keeps exactly the roots.
+
+For either converse, suppose $F_P^k(S)=T$ for every $S$ at the indicated step $k$. Applying this to $F_P(S)$ gives $T=F_P(T)$. Every present point outside $T$ therefore sees a member of $T$, giving coverage.
+\end{proof}
+
+On the chain $0\to1\to2$ with $P=\{1,2\}$, starting at $V$ yields $\varnothing$, then $\{1,2\}$, then $\{1\}$. Three evaluations can be necessary. One evaluation may inspect infinitely many ancestors.
+
+\section{A test for one proposed source}\label{sec:single}
+
+For this section assume that $P$ is backward preserved, its undirected graph of immediate edges is connected, and $r$ is a root. No coverage or termination assumption is in force. Write
+\[
+ \begin{aligned}
+ D_r&=\{x\in P:rR^*x\},\\
+ L_r&=\{x\in D_r:\exists b\,(bRx\ \land\ b\notin D_r)\}.
+ \end{aligned}
+\]
+Thus $D_r$ is the set of present descendants of $r$, including $r$. We call the members of $L_r$ \emph{marked points}. An immediate fork $aRx$, $bRx$ at a present $x$ is \emph{mixed} if $a\in D_r$ and $b\notin D_r$, after interchanging the two if necessary. It \emph{joins} if there is a common ancestor $c$ with $cR^*a$ and $cR^*b$. Local joining means that every immediate fork at a present point joins.
+
+\begin{theorem}[Two obstructions to a singleton solution]\label{r:loss}
+The set $\{r\}$ fails to solve \eqref{eq:rule} if and only if at least one of the following occurs.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item A mixed fork has no common ancestor.
+\item There are $x_0,x_1,\ldots\in L_r$ with $x_{i+1}R^+x_i$ for all $i$.
+\end{enumerate}
+Equivalently, $\{r\}$ solves \eqref{eq:rule} if and only if every mixed fork joins and $S=F_{L_r}(S)$ has a solution. In this last test one may replace solvability by truth of Löb's formula everywhere at $p=V\setminus L_r$.
+\end{theorem}
+\begin{proof}
+Because $r$ has no predecessor, $F_P(\{r\})=\{r\}\cup(P\setminus D_r)$. Hence the proposed singleton works precisely when $D_r=P$. This is equivalent to $L_r=\varnothing$. Indeed, if a present point lies outside $D_r$, take an undirected path from $r$ to it in $P$. Its first edge leaving $D_r$ must point \emph{into} $D_r$, since a forward step to a present point preserves membership. The inside endpoint is marked. Conversely a mark exhibits an outside predecessor, which is present by backward preservation.
+
+Take any $x\in L_r$. It differs from $r$. The last edge $aRx$ of a path from $r$ and an edge $bRx$ witnessing the mark form a mixed fork. Suppose it joins at $c$. Then $c\notin D_r$, since otherwise $b$ would belong to $D_r$. On a path from $c$ to $a$, all vertices are present. Let $y$ be its first vertex in $D_r$. Its preceding vertex witnesses $y\in L_r$. Appending the edge $aRx$ gives $yR^+x$, even if $y=a$.
+
+If all mixed forks join, every mark therefore has a marked ancestor along a nonempty path. Starting at any mark, dependent choice gives the sequence in (ii). Conversely (ii) supplies a mark directly, and the vertex of any mixed fork is marked. This proves the first assertion.
+
+With every mixed fork joinable, $M_{L_r}$ is empty by the preceding path argument. By Proposition~\ref{r:coverage}, $F_{L_r}$ then has a solution precisely when $L_r$ is empty, and the single valuation stated in the theorem tests that same condition.
+\end{proof}
+
+The test need not yield a finite search procedure. Determining the marks already requires reachability information. The descent in (ii) stays within $D_r$ and visits points at which a step \emph{could} leave $D_r$. It need never take such a step. In an acyclic graph its marked points are distinct. In the presence of cycles they can recur.
+
+For the opening graph $r\to x\leftarrow s$ one has $L_r=\{x\}$. The equation with this new population has the solution $\{x\}$. The two roots have no common ancestor, so the mixed-fork clause is indispensable. The next two examples explain the other clause.
+
+\subsection{A unique solution with two members}
+
+\begin{proposition}[Alternating roots]\label{r:two-roots}
+An acyclic connected graph can have local joining and coverage by roots while its unique solution contains two roots. For either candidate the marked points admit an infinite descent, although no direct edge joins two marks.
+\end{proposition}
+\begin{proof}
+Use the alternating example from abstract rewriting \cite{alternating}, with arrows reversed to show priority. All points are present. The only edges are $v_{n+1}Rv_n$ for $n\ge0$, together with $eRv_{2j}$ and $oRv_{2j+1}$ for $j\ge0$. In the display each occurrence of $e$ names the same root, as does each occurrence of $o$. Boxes mark $L_e$.
+\begin{equation}\label{eq:alternating}
+\begin{array}{@{}*{13}{c}@{}}
+ e && && e && && e && &&\\[-2pt]
+ \downarrow && && \downarrow && && \downarrow && &&\\
+ v_0 &\leftarrow& \boxed{v_1} &\leftarrow& v_2 &\leftarrow&
+ \boxed{v_3} &\leftarrow& v_4 &\leftarrow& \boxed{v_5} &\leftarrow& \cdots\\
+ && \uparrow && && \uparrow && && \uparrow &&\\[-2pt]
+ && o && && o && && o &&
+\end{array}
+\end{equation}
+No edge enters a root and every horizontal step decreases the index, so there is no cycle. Both roots reach every $v_n$, giving connectedness and coverage. At $v_n$ the parity root also reaches $v_{n+1}$ through $v_{n+2}$, so the fork joins at that root. Proposition~\ref{r:coverage} gives the unique solution $\{e,o\}$.
+
+For $r=e$ the only point outside $D_e$ is $o$, so exactly the odd levels are marked. In \eqref{eq:alternating} the path $v_3\to v_2\to v_1$ relates successive marks by $R^+$. All direct edges between marks disappear if we restrict first. For $r=o$ the even levels play the same role.
+\end{proof}
+
+\subsection{One root and no solution}
+
+\begin{proposition}[An uncovered chain]\label{r:uncovered}
+An acyclic connected graph can have local joining and exactly one root while the equation has no solution.
+\end{proposition}
+\begin{proof}
+Keep the $v$-chain and the even root $e$ in \eqref{eq:alternating}. Replace $o$ by a second chain with $u_{n+1}Ru_n$ for every $n\ge0$. At each odd $n$ replace $oRv_n$ by $u_{n+1}Rv_n$. There are no other edges. Every point remains present.
+
+The only links between the chains point from the $u$-chain into the $v$-chain. Thus the graph is connected and acyclic. An even fork still joins at $e$. At odd $n$ the two predecessors $v_{n+1}$ and $u_{n+1}$ have common ancestor $u_{n+3}$, via $v_{n+2}$ and $u_{n+2}$ respectively. There are no forks with distinct predecessors on the $u$-chain. The only root is $e$, which reaches every $v_n$ and no $u_n$. Hence $M_P=\{e\}$ fails to cover $P$, and Proposition~\ref{r:coverage} excludes a solution.
+\end{proof}
+
+Relative to $e$, the same odd levels are marked in both examples. An infinite descent of marks diagnoses failure of the candidate in each case. To tell whether another set solves the equation one must also ask whether the present minima cover the population.
+
+\section{What confluence adds}\label{sec:join}
+
+Suppose $P$ is nonempty and backward preserved. \emph{Confluence} asks that for every $x\in P$ and every $aR^*x$, $bR^*x$, there be $c$ with $cR^*a$ and $cR^*b$. Reading edges backwards as reductions, roots are normal forms, coverage by roots is weak normalization, and local joining is local confluence \cite{newman,ivanov}. This terminology explains why the length of a fork matters.
+
+\begin{theorem}[Confluence and coverage]\label{r:confluence}
+If the roots cover $P$, there is exactly one root if and only if $P$ is connected and confluence holds. Given connectedness, confluence and even one known root, coverage follows.
+\end{theorem}
+\begin{proof}
+One covering root connects every pair of present points and joins any two ancestors at that root. For the converse take a root $r$. If $rR^*x$ and $aRx$ with $x$ present, confluence gives a common ancestor of $r$ and $a$. The only ancestor of $r$ is $r$ itself. Hence $rR^*a$. Reachability from $r$ now persists in both directions along any undirected present path. Connectedness gives $D_r=P$, which supplies coverage and precludes a second root. Under the original coverage assumption, nonemptiness supplies the starting root.
+\end{proof}
+
+\begin{corollary}[The terminating case]\label{r:unity}
+Assume $R$ is well founded. Then $P$ has exactly one root if and only if it is connected and local joining holds.
+\end{corollary}
+\begin{proof}
+By Proposition~\ref{r:scope}, roots cover $P$. A unique root therefore gives connectedness and confluence. In the other direction pick any root. Local joining excludes the first obstruction in Theorem~\ref{r:loss}, and well-foundedness excludes the second. The root reaches every present point and is unique. This is the terminating case of Newman's lemma \cite{newman} applied to a connected population.
+\end{proof}
+
+\begin{proposition}[The formula under termination]\label{r:fixed}
+Under the hypotheses of Corollary~\ref{r:unity} with connectedness and local joining, let $g$ be the unique root. The equation $p\leftrightarrow\pres\land\Box_A\neg p$ has the unique solution $\{g\}$. The de Jongh--Sambin construction for its right-hand side gives a formula with exactly this extension.
+\end{proposition}
+\begin{proof}
+Interpret $\pres$ by $P$. Propositions~\ref{r:coverage} and~\ref{r:scope} identify the solution with the roots. For the syntactic calculation replace the unique outermost box containing $p$ by a fresh letter $z$ to obtain $\pres\land z$. Set $z=\top$ to give $B=\pres\land\top$. Substituting $B$ for $p$ in the original box argument and restoring the box gives $\pres\land\Box_A\neg B$, the one-box step of the construction \cite{sambin,paperlib}. Its extension is $M_P=\{g\}$.
+\end{proof}
+
+\section{How much can the immediate edges express?}\label{sec:radius}
+
+The equation uses the transitive closure of the priority relation. Could a theory mentioning only immediate priority and the proposed source settle the same question? Endrullis, Klop and Overbeek \cite[Theorems 3.16 and 3.17]{eko} establish first-order inexpressibility of confluence and weak normalization on general abstract rewrite systems. Their examples compare disjoint unions. Here we ask what happens \emph{within} connected orders with a unique named root and uniformly short joins.
+
+Let $P=V$. Work in first-order logic with equality, one binary relation $R$ and one constant $r$. We measure distance from $r$ in the undirected graph. A witness to $rR^*x$ must follow the direction of every edge. Say that a fork $aRx$, $bRx$ \emph{joins within two steps} if some $c$ reaches $a$ and $b$ by directed paths of length at most two each, allowing length zero.
+
+\begin{theorem}[A sharp distance bound]\label{r:radius}
+If $r$ is a root, all immediate forks join and every vertex is within undirected distance two of $r$, then $\{r\}$ solves \eqref{eq:rule}.
+
+At distance bound three there are two countable structures with the same complete first-order theory in $(R,r)$, only one of which has $\{r\}$ as a solution. Both structures are acyclic, have $r$ as their only root, have at most two immediate predecessors per vertex and join every immediate fork within two steps. Consequently neither singleton solvability nor its negation can be defined on that class by any set of first-order sentences in $(R,r)$.
+\end{theorem}
+\begin{proof}
+Any edge incident to $r$ points outwards. At distance two the only possibilities are $r\to a\to x$ and $r\to a\leftarrow x$, where arrows denote $R$. The first gives a directed path. In the second, joining the fork at $a$ gives a common ancestor of $r$ and $x$, necessarily $r$. Thus $r$ reaches every vertex.
+
+For the second claim construct a finite graph for each integer $m\ge1$ with vertices
+\[
+ r,\quad v_0,\ldots,v_{2m},\quad w_0,\ldots,w_{m-1}.
+\]
+The full edge list is
+\begin{equation}\label{eq:blocks}
+\begin{aligned}
+ v_{i+1} R v_i &\quad(0\le i<2m), & r R v_{2j}&\quad(0\le j\le m),\\
+ w_{j+1} R w_j &\quad(0\le j<m-1), & w_j R v_{2j+1}&\quad(0\le j<m),\\
+ r R w_{m-1}. &&
+\end{aligned}
+\end{equation}
+For $m=3$, the following display repeats the label $r$ for the same vertex. The bottom row is the only directed route from $r$ to $w_0$.
+\[
+\begin{array}{@{}*{13}{c}@{}}
+ r && && r && && r && && r\\[-2pt]
+ \downarrow && && \downarrow && && \downarrow && && \downarrow\\
+ v_0 &\leftarrow& v_1 &\leftarrow& v_2 &\leftarrow& v_3 &\leftarrow&
+ v_4 &\leftarrow& v_5 &\leftarrow& v_6\\
+ && \uparrow && && \uparrow && && \uparrow &&\\[-2pt]
+ && w_0 &\multicolumn{3}{c}{\longleftarrow}& w_1
+ &\multicolumn{3}{c}{\longleftarrow}& w_2 &\leftarrow& r
+\end{array}
+\]
+Each graph is acyclic. Edges decrease indices within a chain and can pass only from the $w$-chain to the $v$-chain. The root reaches every vertex. Each $v_{2j}$ is adjacent to $r$, each $v_{2j+1}$ to $v_{2j}$ and each $w_j$ to $v_{2j+1}$. Thus the undirected distance bound is three. Reaching $w_0$ from $r$ requires the whole $w$-chain, a path of length $m$.
+
+Only the $v$-vertices can have two predecessors. At $v_{2j}$ with $j<m$ the predecessors are $r$ and $v_{2j+1}$, and $r$ reaches the latter via $v_{2j+2}$. At $v_{2j+1}$ with $j<m-1$ the predecessors are $w_j$ and $v_{2j+2}$. Their common ancestor $w_{j+1}$ reaches the first in one step and the second via $v_{2j+3}$ in two. For $j=m-1$ the last odd fork joins at $r$ in one step on each side. This also covers $m=1$.
+
+Take one copy of each finite graph, identifying just their roots, to obtain a countable structure $\mathcal A$. No new fork or cycle arises since $r$ has no predecessor. Every vertex is reachable from $r$, so $\{r\}$ solves the equation. The directed distances from $r$ are unbounded.
+
+For each $k\ge0$ let $\delta_k(r,z)$ express existence of a directed path of length at most $k$, a finite disjunction starting with $r=z$. Expand the language by a fresh constant $b$. The theory
+\[
+ \operatorname{Th}(\mathcal A)\ \cup\
+ \{\neg\delta_k(r,b):k\ge0\}
+\]
+is finitely satisfiable in expansions of $\mathcal A$. Interpret $b$ by $w_0$ in a copy with $m$ larger than all indices in the finite part. Compactness and downward Löwenheim--Skolem give a countable model. Forget $b$ to obtain $\mathcal B\equiv\mathcal A$.
+
+The root condition, the predecessor bound, the distance bound and the bounded joining condition are first-order. Acyclicity is a set of first-order sentences excluding closed walks of each positive length. All these conditions transfer to $\mathcal B$. The former interpretation of $b$ is unreachable by any finite directed path from $r$. Thus $\{r\}$ fails in $\mathcal B$, even though every first-order sentence in the original language agrees between the structures.
+\end{proof}
+
+In both structures confluence, root coverage and singleton solvability are equivalent by Theorem~\ref{r:confluence}. For the language of immediate edges the crucial distinction is between a bound on the length of each local join and a bound on directed distances from the root. Only the latter would let us replace $rR^*x$ by a fixed finite disjunction. In $\mathcal B$ the second obstruction of Theorem~\ref{r:loss} must occur, since every immediate fork joins. The example requires an infinite domain. On finite acyclic graphs every point has a root below it. If reachability is itself part of the language, the single assertion $\forall x\, rR^*x$ settles the question when $P=V$ and $r$ is a root.
+
+\section{Frame validity, organizational closure and circulation}
+
+The preceding test used one transitive relation and particular valuations. To compare explanatory priority with other relations, we now quantify over every valuation. Löb's original result concerns provability in arithmetic \cite{lob}. The following standard frame correspondence \cite{boolos} is the part needed here.
+
+For a relation $B$ on a set $W$ write $\Box_B S=\{x:\forall y\,(xBy\Rightarrow y\in S)\}$. Atoms receive arbitrary subsets of $W$, falsity receives the empty set and implication is interpreted pointwise. A frame validates a formula if it holds at every point under every valuation.
+
+\begin{lemma}[The one-letter Löb test]\label{r:loeb}
+A frame $(W,B)$ validates $\LB$ if and only if $B$ is transitive and its converse is well founded. Consequently the reversed transitive frame of $R$ validates this formula exactly when $R$ is well founded.
+\end{lemma}
+\begin{proof}
+Suppose the formula is valid. If $xBy$, $yBz$ and $xBz$ fails, assign $p$ the complement of $\{y,z\}$. At every successor $u$ of $x$, the implication $\Box p\to p$ holds. Indeed $u=z$ is impossible, and if $u=y$, its successor $z$ falsifies $p$. Every other such $u$ satisfies $p$. Validity would give $\Box p$ at $x$, although its successor $y$ falsifies $p$. This proves transitivity.
+
+For well-foundedness, let $P$ be the class generated inductively by the rule that a point belongs to $P$ whenever all its $B$-successors do. This is the accessibility predicate for the converse of $B$. The rule gives $\Box P\to P$ everywhere. Thus its box holds everywhere. Löb validity gives $\Box P$ at each point, and the rule gives $P$ at each point. This is precisely well-foundedness of the converse.
+
+Conversely assume both conditions. Fix $x$ satisfying $\Box(\Box P\to P)$. By well-founded induction on $y$, show $xBy\Rightarrow y\in P$. If $xBy$ and $yBz$, then $xBz$ by transitivity, so induction gives $z\in P$. Hence $y\in\Box P$, and the premise at $x$ gives $y\in P$. This proves $x\in\Box P$ for every $P$.
+
+For the last assertion, $A$ is transitive by concatenation. Well-foundedness passes from $R$ to $R^+$ by induction. At $x$, every predecessor along a nonempty path is either its last immediate predecessor or an ancestor of that predecessor, so induction supplies accessibility for each. In the other direction $R\subseteq R^+$, so accessibility for $R^+$ implies accessibility for $R$.
+\end{proof}
+
+\begin{definition}
+A finite set $S\subseteq V$ is \emph{internally maintained} by $R$ when for each $c\in S$ some $u\in S$ satisfies $uRc$. A debt graph on finite $V$ assigns a nonnegative rational capacity $d_{uv}$ to each ordered pair. Its capacity is supported on $R$ if $d_{uv}>0$ implies $uRv$. A clearing is a rational matrix $f$ with $0\le f_{uv}\le d_{uv}$ and $\sum_u f_{uv}=\sum_u f_{vu}$ at every $v$. Self-edges are included.
+\end{definition}
+
+\begin{theorem}[Finite four-way equivalence]\label{r:four}
+For every relation $R$ on a finite set $V$ the following conditions are equivalent.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $R$ is well founded.
+\item The reversed transitive frame of $R$ validates $\LB$.
+\item No nonempty subset of $V$ is internally maintained by $R$.
+\item For every debt graph supported on $R$, every clearing is identically zero.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+The first two conditions are equivalent by Lemma~\ref{r:loeb}. A well-founded relation supplies a minimal element of each nonempty $S$. That element cannot receive an internal edge, proving (iii).
+
+Suppose (iii) and assume $f_{u_0v_0}>0$ in a clearing. Let $S$ consist of the vertices receiving a positive flow. It contains $v_0$. For $v\in S$ choose $u$ with $f_{uv}>0$. Feasibility and support give $uRv$. The outgoing total at $u$ is positive, since all terms are nonnegative and include $f_{uv}$. Balance makes the incoming total positive as well, so $u$ receives a positive flow. Thus $u\in S$. This constructs an internal predecessor of every member of $S$, contradicting (iii). As all entries are nonnegative this proves (iv).
+
+For the reverse implication consider a nonempty directed walk from $a$ to $b$. Add one unit of flow for each traversal of each directed edge, counting repetitions. For a single edge the incoming total less the outgoing total at $v$ is $\ind_{\{b\}}(v)-\ind_{\{a\}}(v)$. Appending a step replaces the old endpoint by the new one in this expression, since the two contributions at the intermediate endpoint cancel. The sum of all entries is positive. For a closed walk, take these entries themselves as capacities and as the clearing. The net balance vanishes at every vertex and all positive capacities lie on $R$. This contradicts (iv). Hence there is no nonempty directed cycle. If a nonempty subset had no minimal element, choosing predecessors in it for more steps than it has members would repeat a vertex and give just such a cycle. Thus $R$ is well founded.
+\end{proof}
+
+\begin{corollary}[Two relations on one carrier]\label{r:closure}
+Let a maintenance relation $M$ internally maintain a nonempty finite $S$, and let the reversed transitive frame of a priority relation $R$ validate Löb's formula. Then $M$ fails well-foundedness and its own reversed transitive frame fails Löb's formula. The set $S$ contains an $R$-minimal member relative to $S$, and $M\ne R$. The ambient carrier may be infinite.
+\end{corollary}
+\begin{proof}
+The set $S$ itself contradicts well-foundedness for $M$. Apply Lemma~\ref{r:loeb} first to $M$ and then to $R$. The well-foundedness of $R$ supplies a member of $S$ with no $R$-predecessor in $S$. Its $M$-predecessor in $S$ witnesses the difference.
+\end{proof}
+
+The biological reading takes internal maintenance as a graph abstraction of organizational closure in the sense of Montévil and Mossio \cite{mm}. The quantifiers explain which identification fails. A system can have a maintainer for each of its maintained components and still have a minimal explanatory source when the two relations differ. The result tests a proposed identity of relations on the same objects.
+
+\begin{proposition}[Continuum precedence and generation-indexed descent]\label{r:frames}
+On the Minkowski carrier $\R\times E$ of the formalization, with $E$ a normed additive commutative group, strict causal precedence fails the reversed-frame Löb test. A lineage on $\N\times\{0,1\}$ whose steps strictly advance the generation coordinate passes that test. Its reversed transitive frame validates every theorem of $\GL$.
+\end{proposition}
+\begin{proof}
+The causal relation from $(t,z)$ to $(s,y)$ requires $t<s$ and $\|y-z\|^2\le(s-t)^2$. The points $x_n=(-n,0)$ satisfy $x_{n+1}Rx_n$, since the spatial displacement is zero and the time difference is one. Their range has no minimal member. Lemma~\ref{r:loeb} now refutes validity. In the lineage case each step is a subrelation of the inverse image of $<$ on $\N$ under projection to the generation. The least generation of any member of a nonempty subset therefore gives a minimal member. The lemma gives Löb validity for all valuations, hence also for every substitution instance, by taking its truth set for $P$. Transitivity gives $\Box U\to\Box\Box U$ because every successor of a successor is a successor. Propositional axioms hold pointwise, and $\Box(U\to V)\to(\Box U\to\Box V)$ follows by applying the two universal statements at each successor. Modus ponens preserves validity, as do substitution (composition with truth sets) and necessitation (a valid formula holds at each successor). Induction on a $\GL$ derivation gives the last claim.
+\end{proof}
+
+\section{From one population to possible worlds}
+
+Suppose we have found a root that reaches everyone present. How could its presence at a different world follow? The following premise concerns the actual residents who could have been absent. It does not require that all individuals at the other world have an actual counterpart.
+
+\begin{corollary}[A premise for necessary existence]\label{r:necessary}
+Assume $P$ is nonempty, backward preserved and connected, $R$ is well founded and all immediate forks at present points join. Let $D_w$ be sets of residents of worlds $w$ and $a$ a designated world with $D_a=P$. Suppose every $x\in D_a$ missing from some $D_w$ has a strict immediate prior. Then exactly one $g$ is a present root, belongs to every $D_w$, and satisfies $gR^*x$ for every $x\in P$.
+\end{corollary}
+\begin{proof}
+Take the unique root given by Corollary~\ref{r:unity}. It is in $D_a$. Absence at any world would, by the additional premise, supply an edge into it. The root below each present $x$ equals $g$, which gives the required path. Any other witness to the conjunction would already be a present root.
+\end{proof}
+
+The same argument applies under coverage and confluence by Theorem~\ref{r:confluence}. Here necessary existence quantifies over \emph{all} worlds in the family. The premise concerning absent residents is the place where this quantification enters. A terminal point of an explanatory relation initially gives a fact about the one carrier of beings.
+
+\section{Sixteen profiles for positivity and varying domains}
+
+Fix a set of worlds $W$ with accessibility $B$, a designated world $a$, a set of possible individuals $E$, and a domain $D_w\subseteq E$ at each world. Each world has an ultrafilter $U_w$ on $E$, with $D_w\in U_w$. A property is a full intension $X:W\to\Pow(E)$, positive at $w$ when $X(w)\in U_w$. An individual is \emph{actually Godlike} at $w$ when it exists there and has all properties positive there. It is \emph{de re Godlike} at $w$ when it is actually Godlike there and at each successor. A \emph{common} individual means a single $g$ de re Godlike at every world, uniquely so. These predicates formalize a particular positivity semantics \cite{bf}. Their content depends on the permitted intensions.
+
+\begin{definition}
+A profile $(r,e,s,d)$ gives the exact truth values of the following four assertions.
+\begin{align*}
+ r &: \quad X(w)\in U_w,\ wBv\ \Longrightarrow\ X(v)\in U_v
+                      &&\text{for all intensions }X,\\
+ e &: \quad wBv\ \Longrightarrow\ D_w\subseteq D_v
+                      &&\text{(expansion)},\\
+ s &: \quad wBv\ \Longrightarrow\ D_v\subseteq D_w
+                      &&\text{(shrinkage)},\\
+ d &: \quad \exists w,v\ (wBv\ \land\ w\ne v).
+\end{align*}
+A zero bit means the corresponding assertion is false. A profile \emph{forces} a verdict if it is realized and every realization satisfies the verdict. It \emph{allows} a verdict if some realization satisfies it. Necessary creation means that every resident at every base world exists at every successor of that world. Contingent actual creation requires $x\in D_a$ and $aBv$ with $x\notin D_v$.
+\end{definition}
+
+\begin{theorem}[The classifier]\label{r:class}
+A profile is realizable precisely when
+\[
+                     r=1-d,\qquad d=0\ \Longrightarrow\ e=s=1 .
+\]
+Among realizable profiles, those with $r=1$ force global propositional collapse, exactly those with $e=1$ force necessary creation, and exactly those with $e=0$ allow a common Godlike individual together with contingent actual creation. Every realizable profile also has a model without a common Godlike individual.
+\end{theorem}
+\begin{proof}
+A distinct edge $wBv$ refutes rigidity. Take the individual-independent property whose extension is all of $E$ at $w$ and empty elsewhere. It is positive at $w$ and fails positivity at $v$, since every ultrafilter contains the universe and excludes the empty set. With only diagonal edges, every property persists along every edge. This proves $r=1-d$. With only diagonal edges both domain inclusions hold. The same edge test with the proposition $\{w\}$ shows that persistence of every subset of $W$ is equivalent to having only diagonal edges. Necessary creation unfolds to $D_w\subseteq D_v$ on every edge, since the existential identity witness for a resident $x$ can only be $x$ itself.
+
+For sufficiency take two worlds $f,t$, each accessible from itself, with the additional edge $fBt$ just when $d=1$. Actuality is $f$. Use individuals $0,1,2$. Individual $0$ is always present. Individual $1$ is present at $f$ and is present at $t$ just when $e=1$. Individual $2$ is present at $t$ and is present at $f$ just when $s=1$. On the only possible distinct edge, $1$ tests expansion and $2$ tests shrinkage. With no such edge the profile requires both bits to be one. Take both ultrafilters principal at $0$. They are supported on their domains. Every positive property contains $0$ at the relevant world. The singleton property $\{0\}$ is positive there, so no other individual can have all positive properties. This gives one common individual in every constructed model. When $e=0$ the criterion forces $d=1$, and $1$ is an actual resident absent at the accessible world $t$. Conversely any actual loss contradicts expansion. The preceding equivalences and explicit realization also establish both force classifications.
+
+For the last assertion retain these worlds, domains, and edges. Make the ultrafilter principal at $1$ at $f$ and principal at $0$ at $t$. The selected residents exist there. The proof of $r=1-d$ applies unchanged, so the new model still realizes the profile. The singleton properties at the two worlds demand different generators. Thus no single individual is actually Godlike at both worlds, as a common de re witness would have to be.
+\end{proof}
+
+\begin{corollary}[Profile counts]\label{r:counts}
+Of the sixteen Boolean profiles, five are consistent and eleven are inconsistent. One consistent profile is rigid, three are expanding, and two allow the coexistence of a common Godlike individual and contingent actual creation.
+\end{corollary}
+\begin{proof}
+When $d=0$ the only possible profile is $1110$. When $d=1$, $r=0$ and the two domain bits are independent. Of these four profiles two have $e=1$ and two have $e=0$. Table~\ref{tab:profiles} gives the enumeration in the declared bit order.
+\end{proof}
+
+\begin{table}[htbp]\centering
+\caption{All profiles. Entries show realizability and, when realized, the status of domain persistence. The rows fix $(r,d)$ and the columns fix $(e,s)$.}\label{tab:profiles}
+\begin{tabular}{lcccc}\toprule
+$(r,d)\backslash(e,s)$ & $00$ & $01$ & $10$ & $11$\\\midrule
+$00$ & impossible & impossible & impossible & impossible\\
+$01$ & loss allowed & loss allowed & persistence & persistence\\
+$10$ & impossible & impossible & impossible & persistence\\
+$11$ & impossible & impossible & impossible & impossible\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{theorem}[Ordered cardinal budgets for profile $0001$]\label{r:budget}
+With upper budgets of $m$ worlds and $n$ possible individuals, a finite reflexive, transitive, antisymmetric model realizing $0001$ with a common Godlike individual and contingent actual creation exists if and only if
+\[
+            m\ge2,\qquad n\ge2,\qquad (m\ge3\ \lor\ n\ge3).
+\]
+\end{theorem}
+\begin{proof}
+There is a common resident $g$. Failure of expansion yields $aBb$ with $x\in D_a\setminus D_b$. Failure of shrinkage yields $cBd$ with $y\in D_d\setminus D_c$. The endpoints of each edge differ. Neither changing individual equals $g$. Hence there are at least two worlds and two individuals. If $x\ne y$ there are three individuals. If $x=y$ and there are only two worlds, the world where this individual is present must be both $a$ and $d$, and the world where it is absent both $b$ and $c$. The two edges then contradict antisymmetry.
+
+For $(2,3)$ take the two-stage witness in Theorem~\ref{r:class} with $e=s=0$ and $d=1$. Its domains are $\{0,1\}$ and $\{0,2\}$. For $(3,2)$ use the chain $0\le1\le2$ with the middle world designated. One individual is always present and generates all positivity fibers, while the other is present only at stage $1$. The edge $0\le1$ witnesses gain and $1\le2$ witnesses actual loss. The witnesses also meet every larger componentwise budget.
+\end{proof}
+
+\begin{example}
+On the universal two-world frame take the domains $\{g\}$ and $\{g,h\}$, designate the latter, and let $g$ generate both fibers. The edge out of actuality loses $h$, and its reverse gains $h$. This is the two-by-two reversible witness. It locates exactly the use of antisymmetry in Theorem~\ref{r:budget}. The cardinal bound concerns profile $0001$, in which both inclusions fail.
+\end{example}
+
+
+\subsection{When a common individual is the grounding root}
+
+The preceding model speaks of individuals and worlds. To identify its distinguished individual with a present root, equip its individual carrier with the priority relation $R$. Write $C_x=\{y:yR^*x\}$ for the reflexive ancestor cone. Identify $P$ with $D_a$. The additional condition on positivity is
+\begin{equation}\label{eq:cones}
+                    x\in P\ \Longrightarrow\ C_x\in U_w
+                    \qquad\text{for every }w.
+\end{equation}
+The grounding laws in the coupled model include backward preservation. They also require that a proper constitutive principle be prior, that a passive capacity entail such a principle, and that every present being either subsist or have a prior. These clauses specify the sense of simplicity available in the coupled interpretation.
+
+\begin{proposition}[The ancestor-cone condition]\label{r:cone}
+Under the grounding laws and well-foundedness, \eqref{eq:cones} is equivalent to every present root being de re Godlike at every world. In a coupled model with an actually present being, \eqref{eq:cones} identifies a unique such root and a unique common Godlike individual. Every other actual resident has this root as a strict ancestor.
+\end{proposition}
+\begin{proof}
+For a present root $g$, $C_g=\{g\}$, since a nonempty path into $g$ would supply a last immediate predecessor. By \eqref{eq:cones}, $\{g\}\in U_w$ at every world. A proper filter containing this singleton contains exactly the sets containing $g$. All supersets belong by upward closure and any set omitting $g$ would have empty intersection with the singleton. Domain support puts $g$ in every $D_w$. Hence $g$ has every positive property at every world and is de re Godlike at each one.
+
+Conversely, actual Godlikeness at $w$ implies that every member of $U_w$ contains $g$, by testing constant intensions. Every set containing $g$ must then belong to $U_w$, since otherwise its complement would belong and would omit $g$. Thus a de re Godlike root at every world generates all the fibers. For any present $x$ choose a root below it by Proposition~\ref{r:scope} and backward preservation. Since that root belongs to $C_x$, the generator property puts $C_x$ in every $U_w$. This proves \eqref{eq:cones}.
+
+Actual inhabitation supplies at least one present root by the same descent. Two distinct roots cannot both generate the actual fiber, since their singletons are disjoint. Nor can another individual be Godlike throughout, since at actuality it must possess the positive singleton property of the root. Every actual resident has that unique root below it, and the path is nonempty when the endpoints differ.
+\end{proof}
+
+In this coupled model the fixed-point extension of Proposition~\ref{r:fixed} is the singleton of the common individual. To see that its structural hypotheses apply, use the unique-root direction of Corollary~\ref{r:unity}. The grounding laws also give the precise consequences of simplicity here. A proper constitutive principle of $g$ would be a prior of $g$. A passive capacity would supply just such a principle. Finally, the alternative between subsistence and a prior gives subsistence. Each inference uses a separate clause of the grounding laws.
+
+The full coupled model adds two probability measures on one sample space, a reserve weight in $[0,1]$, and histories for two distinct persons. Each person is represented by an actual resident with a predecessor. The measures enter the forecast calculation in Section~\ref{sec:forecast}, and the histories follow the transition rules of Section~\ref{sec:haz}. The next construction checks that these extra requirements preserve every admissible profile.
+
+\begin{corollary}[Coexistence with a well-founded root]\label{r:coupled}
+The profiles realizable in the full coupled models are exactly the five admissible profiles of Theorem~\ref{r:class}. Those admitting a well-founded structure with a common Godlike root and a contingent actual resident are exactly $0001$ and $0011$.
+\end{corollary}
+\begin{proof}
+Projection to the modal model proves necessity. For sufficiency use the same two worlds and the same optional forward edge as before. Use four individuals. Both $0$ and $2$ are always present. Individual $1$ is present at $f$ and also at $t$ if $e=1$, while $3$ is present at $t$ and also at $f$ if $s=1$. Generate both fibers by $0$. The same two tests of inclusion prove realization.
+
+Define the only grounding edges to be $0Rx$ for nonzero actual $x$. Set the proper-principle relation equal to $R$, let all individuals subsist, and ascribe the sole passive capacity exactly to the nonzero actual individuals. Backward preservation holds because $0$ is present. Each passive capacity has the required principle $0$. The other grounding laws follow directly. Every edge strictly increases the natural index. All actual ancestor cones contain $0$, so \eqref{eq:cones} holds. The two distinguished persons in the coupled structure embed as $1$ and $2$, both actually present and grounded.
+
+For completeness the formal witness takes the observation space $\{0,1\}$, baseline and alternative point masses at $0$ and $1$, and reserve $1/2$. Its two-person finality history is the divided world at delay zero. Both have clear, permitted invitations at every occasion and initially decline. At occasion one the first person (the Boolean false) seals and the second assents. The record returns the stipulated facts as its verdict and the exact amounts due at occasion one, while both are still open. The torment predicate is empty, so its two universal conditions hold. The favorable assessment at each occasion records absence of coercion, competence, and understanding of irreversibility. This gives the assessed finality component used by the construction. Its transition rules are described in Section~\ref{sec:haz}. The auxiliary data impose no further restriction on the four Boolean choices. When $e=0$, $d=1$ and the person $1$ is lost across the forward edge, while $0$ remains common. Conversely such a loss refutes expansion. The two profiles follow by enumeration.
+\end{proof}
+
+\section{What population observations can distinguish}
+
+A population model consists of $(W,B)$ and a map $\rho:W\to\Pow(C)$ for a fixed creature carrier $C$. The atom for $c$ holds at $w$ exactly when $c\in\rho(w)$. A \emph{necessary creature} at $w$ is present there and at every successor. A \emph{contingent creature} at $w$ is present there and absent at some successor. This definition of contingency entails an actual witness of absence.
+
+\begin{definition}
+The local population predicates are as follows.
+\begin{description}[style=multiline,leftmargin=2.9em,labelwidth=2em]
+\item[$L_0$] An accessible population is empty, and two accessible nonempty populations differ.
+\item[$L_1$] Some creature is necessary and some creature is contingent at the base world.
+\item[$L_2$] Every accessible population is nonempty.
+\item[$L_3$] Every accessible population equals the population at the base world.
+\end{description}
+The global predicate $L_4$ says $\forall S\subseteq W,\ S\subseteq\Box_B S$ at the level of the whole frame. The indices name five tests with different quantifiers.
+\end{definition}
+
+\begin{lemma}[What population persistence tests]\label{r:pop}
+$L_3(w)$ is equivalent to persistence from $w$ of every predicate of its population. If $\rho$ is injective, then $L_4$ holds exactly when $L_3(w)$ holds for every $w$.
+\end{lemma}
+\begin{proof}
+If every successor has population $\rho(w)$, each $Q\subseteq\Pow(C)$ containing $\rho(w)$ contains every successor population. Conversely choose $Q=\{\rho(w)\}$. For the second assertion, $L_4$ applied to $\{w\}$ forces every successor of $w$ to equal $w$, so $L_3(w)$ follows. If $L_3$ holds everywhere and $\rho$ is injective, $wBv$ implies first $\rho(w)=\rho(v)$ and then $w=v$. All subsets are therefore persistent.
+\end{proof}
+
+\begin{theorem}[Pointed preservation and its failure at $L_4$]\label{r:bisim}
+Between two population models over the same $C$, let $Z$ relate their designated worlds. Suppose related points agree on every creature atom, and every successor on either side can be matched by a related successor on the other. Then the designated worlds agree on every propositional modal formula over $C$, on each creature's necessity and contingency, and on $L_0,L_1,L_2,L_3$. There are models satisfying these hypotheses whose frames disagree on $L_4$.
+\end{theorem}
+\begin{proof}
+Atomic agreement at related points gives equality of their population sets by extensionality. For formulas argue by structural induction. Atoms use the hypothesis, falsity holds nowhere, and implication follows from agreement on its two arguments. For a box true at the first point take any successor of the second. The back condition supplies a related successor of the first, where the argument holds. Apply induction there. The forth condition gives the converse. This proves agreement at every related pair.
+
+For a necessary creature, transfer actual presence at the base and test each successor with the back condition, transferring membership by equality of population sets. For a contingent creature transfer the particular successor witnessing absence with the forth condition. Reverse the two conditions for the reverse implications. Quantifying these statements gives $L_1$. For $L_0$, match the empty-population witness and each of the two nonempty-population witnesses separately. The matched sets are the same sets of creatures as before, so the two nonempty populations still differ. For $L_2$ take any successor and match it to one with nonempty population. For $L_3$ use equality of matched successor populations and of the base populations. Each argument is symmetric in the two models.
+
+For failure at $L_4$, take universal accessibility on $\{0,1\}$ and on $\{*\}$, each with the same constant one-creature population. Designate $0$ and $*$. The total relation is a bisimulation because atoms agree everywhere, and a successor on either side always has a match. Both models satisfy $L_2,L_3$, both fail $L_0$ because there is no empty population, and both fail $L_1$ because no creature is lost. On $\{*\}$ all subsets persist. On $\{0,1\}$, the subset $\{0\}$ contains the designated point and misses its successor $1$. This is a direct countervaluation to $L_4$.
+\end{proof}
+
+\begin{corollary}[An obstruction to the counterexample]\label{r:obstruction}
+At the actuality of a coupled model with a common Godlike individual and contingent actual creation, every pointed-bisimilar population model fails $L_4$.
+\end{corollary}
+\begin{proof}
+Transfer the particular contingent creature by Theorem~\ref{r:bisim}. At the matched point $w$ the creature is present, and at a successor $v$ it is absent. If $L_4$ held, persistence of $\{w\}$ would imply $v=w$. The two membership statements then contradict one another.
+\end{proof}
+
+This obstruction limits the role of the constant-population example. At its designated points every allowed atomic reading stays fixed. Once an actual loss is visible through the same atoms, the distinguishing singleton needed to refute $L_4$ is already forced by a change in population.
+
+\begin{theorem}[The parity bounded morphism]\label{r:parity}
+No set of basic propositional modal formulas defines antisymmetry by frame validity. Even among reflexive transitive frames no such set defines ordered accessibility (reflexivity, transitivity, and antisymmetry). The latter failure persists on frames of the quantified positivity models.
+\end{theorem}
+\begin{proof}
+A map $f:(W,B)\to(W',B')$ is a bounded morphism if it preserves edges and satisfies the back condition that $f(u)B'y$ implies that some $v$ satisfies $uBv$ and $f(v)=y$. For any target valuation $V'$ use inverse images to value the source atoms. Truth at $u$ now agrees with truth at $f(u)$ for every formula. Induction gives the atomic clause by the definition of inverse image, falsity and implication pointwise, and the box as follows. A source box covers each target successor by the back condition. A target box covers the image of each source successor by edge preservation. In each direction apply induction to the argument of the box. If $f$ is surjective, choose a preimage of any target point. Validity of a source formula for all valuations implies its target validity. This is the bounded-image necessity in the Goldblatt--Thomason theorem \cite{gt}.
+
+Take the relation $\le$ on $\N$ and the universal relation on $\{0,1\}$. The map $n\mapsto n\bmod 2$ is onto, with preimages $0$ and $1$. Every source edge maps to an edge. For back, a requested residue is attained at $n$ if it already matches, and otherwise at $n+1$. Both indices are accessible from $n$. The natural order is antisymmetric. The two-point target has edges in both directions between distinct points and is still reflexive and transitive. If any family defined antisymmetry, every member would be valid on the source and hence on the target, a contradiction. Both frames also support a constant singleton individual domain and its principal ultrafilter, with designated point $0$. This gives the same contradiction inside the quantified models.
+\end{proof}
+
+The two failures have different witnesses. Pointed bisimulation fixes the valuation of population atoms and preserves what a designated point can say with them. Bounded-morphic image preservation quantifies over arbitrary target valuations and concerns what every point of a frame validates. The parity construction applies this frame-level preservation result to a pair of reflexive transitive frames.
+
+\subsection{Finite tests for a proposed distinction}
+
+Grounding unity is a structural property. To infer a target distinction from a specified set of numerical observations one needs a different argument. The following alternative makes the obstruction explicit when observations are finite and rational. The word \emph{silhouette} denotes only the vector of supplied readings.
+
+\begin{theorem}[Finite rational silhouette separation]\label{r:farkas}
+Let $X$ be finite, $T\subseteq X$, and $v_x\in\Q^q$ for $x\in X$. Exactly one of the following alternatives holds.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item Some $c\in\Q^q$ and $b\in\Q$ satisfy $c\cdot v_x>b$ on $T$ and $c\cdot v_x\le b$ off $T$.
+\item There are multiplicities $\mu,\nu:X\to\N$ supported on $T$ and $X\setminus T$ respectively, of the same positive total mass, with $\sum_x\mu(x)v_x=\sum_x\nu(x)v_x$. Among such pairs one can choose a pair of least common mass.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Set $u_x=(1,v_x)$ on $T$ and $u_x=-(1,v_x)$ off $T$. Consider the rational inequalities $u_x\cdot h\ge1$ for all $x$. We give the finite elimination argument because the affine coordinate and the positivity of the obstruction are both needed.
+
+For a finite list of rows $a\cdot h\ge b_a$ over $\Q$, eliminate the first variable. Retain each zero-coefficient row, deleting its first coordinate. For every row $p$ whose first coefficient is positive and every row $n$ whose first coefficient is negative, form $(-n_0)p+p_0n$, combining both sides of the inequalities. The first coordinate cancels. To lift a solution of the reduced list, fix the remaining coordinates. Then a positive row gives a lower bound on the first variable and a negative row gives an upper bound. Each combined row says precisely that its lower bound does not exceed its upper bound. Choose the largest lower bound if there are any, the smallest upper bound if there are upper bounds only, and zero otherwise. All choices are rational.
+
+If there are no variables left, either every right-hand side is at most zero, or some row with zero left-hand side has positive right-hand side. In the second case that row with weight one is a contradiction certificate. When lifting a certificate through an elimination step, a retained row keeps its coefficient, and a combined row of weight $\lambda\ge0$ gives weights $\lambda(-n_0)$ and $\lambda p_0$ on its parents. Summing these expansions leaves the left-hand side zero and the right-hand side positive. Induction on the dimension therefore supplies either a solution or nonnegative rational row weights with those two properties.
+
+A solution $h=(h_0,c)$ gives (i) with $b=-h_0$, in fact with strict separation on both sides. In the other case the weights $y_x\ge0$ satisfy $\sum_x y_xu_x=0$ and $\sum_x y_x>0$. Multiply by a common positive denominator. Split the resulting integers into $\mu$ on $T$ and $\nu$ off $T$. The first coordinate of the vector equation gives equal masses, positive because the weights are not all zero. The other coordinates give the required equal moments. The set of attainable positive common masses has a least member in $\N$.
+
+Finally suppose both alternatives hold, with common mass $m$. Summing the separator inequality against $\mu$ gives $mb<\sum_x\mu(x)c\cdot v_x$, strictly because there is positive target mass. Summing against $\nu$ gives $\sum_x\nu(x)c\cdot v_x\le mb$. Equality of the vector moments makes the two middle expressions equal, a contradiction.
+\end{proof}
+
+The witness in (ii) is allowed to use several states on each side. A coincidence between two single-state observations is sufficient for failure of separation, but a separating hyperplane can also fail when equality occurs only after aggregation. The intercept in the first coordinate is what forces the two finite aggregates to have equal size. The rational elimination and denominator-clearing proofs used in the formalization adapt the Apache-2.0 development in \cite{pequal}.
+
+\section{Forecasts for modal observations}\label{sec:forecast}
+
+The population tests above compare the truth of questions at paired worlds. Forecasts add a probability law on the sampled worlds. Even if every paired reading agrees, the two forecasts may assign it different probabilities. We ask how large the discrepancy can be when one forecast retains part of the other.
+
+Let $P$ and $R'$ be probability measures on the same measurable space. A forecast with baseline reserve $0<w\le1$ is
+\[
+                          Q=wP+(1-w)R' .
+\]
+The parameter is a lower bound on the weight assigned to the baseline in this representation. For a measurable observation $o$ in a nonempty finite alphabet with measurable singletons, the panel law is $p(x)=P(o^{-1}\{x\})$. The corresponding law $q$ under $Q$ satisfies $q(x)\ge wp(x)$. This elementary inequality gives the entire order range, including the change of sign in the proof below order one.
+
+\begin{definition}
+For finite laws $p,q$ with $q>0$ on $\supp p=\{x:p(x)>0\}$, let $r_x=p(x)/q(x)$ there. With natural logarithms, put
+\[
+\begin{split}
+ M(s)&=\sum_{x\in\supp p}p(x)r_x^s,\\
+ D_\alpha(p\Vert q)&=\frac{\log M(\alpha-1)}{\alpha-1}\quad(0<\alpha\ne1),\\
+ D_1(p\Vert q)&=\sum_{x\in\supp p}p(x)\log r_x,\qquad
+ D_\infty(p\Vert q)=\log\max_{x\in\supp p}r_x .
+\end{split}
+\]
+The finite kernel expressions sum over the entire alphabet with numerator weights. Zero entries of $p$ contribute zero under Lean's real arithmetic conventions. The maximum is attained at a positive numerator since the ratios there are positive. These definitions agree with the usual finite dominated case \cite{renyi}.
+\end{definition}
+
+\begin{theorem}[All-order reserve cap and sharpness]\label{r:reserve}
+If $q(x)\ge wp(x)$ for all $x$ and $0<w\le1$, then
+\[
+                   D_\alpha(p\Vert q)\le-\log w
+                   \qquad (0<\alpha\le\infty).
+\]
+For $p=(1,0)$ and $q=(w,1-w)$ equality holds for every such order. In particular the sharp cap at reserve $1/2$ is $\log 2$.
+\end{theorem}
+\begin{proof}
+On $\supp p$ we have $0<r_x\le w^{-1}$. This set is nonempty since $p$ has mass one. All moments in the definition are positive. If $s=\alpha-1>0$, raising to $s$, multiplying by $p(x)$ and adding gives $M(s)\le (w^{-1})^s$. Taking logarithms and dividing by $s$ gives the bound. If $s<0$, the power comparison reverses, so $M(s)\ge(w^{-1})^s$. Taking logarithms preserves the inequality and dividing by $s$ reverses it once more. At $\alpha=1$ average $\log r_x\le-\log w$ with weights $p(x)$. At infinity take the maximum before applying the logarithm.
+
+In the two-atom example the only positive numerator is $1$ at the first atom, and its ratio is $1/w$. The moment is $(1/w)^s$, the log average is $\log(1/w)$, and the maximum ratio is $1/w$. This verifies equality in all three expressions, including at $w=1$, where both laws are concentrated on the first atom. Substituting $w=1/2$ gives the stated value.
+\end{proof}
+
+\subsection{Locating the first strict crossing}
+
+Set $H_0=0$, $H_k=\sum_{i=1}^k1/i$, and let $\gamma$ be the Euler--Mascheroni constant. Throughout this section the scalar deadline requires a \emph{strict} crossing and a positive index. The event-specific deadline in Theorem~\ref{r:panel} allows index zero. Keeping these domains explicit matters for the endpoints.
+
+\begin{lemma}[Half-integer harmonic enclosure]\label{r:estimate}
+For $k\ge1$,
+\[
+ 0<H_k-\log(k+\tfrac12)-\gamma<\frac{1}{24k^2}.
+\]
+Moreover $5772/10000<\gamma<5773/10000$.
+\end{lemma}
+\begin{proof}
+Write $d_k=H_k-\log(k+1/2)$ and $b_k=1/(24k^2)$. For $m\ge2$, put $x=1/(2m)$. The odd logarithm series gives
+\[
+ 0<\log\frac{m+1/2}{m-1/2}-\frac1m
+ \le 2\left(\frac{x^3}{3}+\frac{x^5}{1-x^2}\right)
+ =\frac{2m^2+1}{6m^3(4m^2-1)} .
+\]
+Indeed the linear term is $2x=1/m$, the cubic term is positive, and each remaining power has coefficient at most two. The series follows by integrating the geometric series for $2/(1-x^2)$ on $[0,x]$. The right side is strictly less than
+\[
+ b_{m-1}-b_m=\frac{2m-1}{24m^2(m-1)^2}.
+\]
+To check the last inequality, cross-multiply the positive denominators. The difference of the larger and smaller numerators after multiplication is
+$6m^2[2m^2(6m-7)+(9m-4)]>0$.
+The logarithmic difference minus $1/m$ equals $d_{m-1}-d_m$. Thus $d_k$ strictly decreases and $d_k-b_k$ strictly increases. Both tend to $\gamma$ since $\log(k+1/2)$ lies between $\log k$ and $\log(k+1)$, whose difference tends to zero, and $b_k\to0$. Strictness of each step puts the limit strictly between $d_k-b_k$ and $d_k$.
+
+For the rational enclosure take $k=128$ and use
+$\log(128+1/2)=7\log 2+\log(257/256)$. From $\log u\le u-1$, first at $u=257/256$ and then at its inverse,
+\[
+          \frac1{257}\le\log(257/256)\le\frac1{256}.
+\]
+For clarity, the complete finite rational comparisons used here are
+\[
+\begin{split}
+ \frac{5772}{10000}
+ &< H_{128}-7\,\frac{6931471808}{10^{10}}-\frac1{256}
+                      -\frac1{24\cdot128^2},\\
+ H_{128}-7\,\frac{6931471803}{10^{10}}-\frac1{257}
+ &< \frac{5773}{10000}.
+\end{split}
+\]
+They are obtained by substituting $\sum_{j=1}^{128}1/j$ and clearing positive denominators. The constants bound $\log 2$ from above and below, respectively, as in Mathlib's rational exponential bounds. For a direct rational check, the series $-\log(1-1/2)$ places $\log 2$ between $S=\sum_{j=1}^{34}2^{-j}/j$ and $S+2^{-34}$ because the remaining terms sum to less than the geometric tail. These two rational endpoints lie strictly between the quoted lower and upper bounds on $\log 2$. Applying the half-integer enclosure now gives the bounds on $\gamma$.
+\end{proof}
+
+\begin{theorem}[Scalar harmonic deadline]\label{r:deadline}
+For every real $t$, the number $K(t)=\min\{j\ge1:t<H_j\}$ exists, and
+\[
+   e^{-H_{K(t)}}<e^{-t},\qquad
+   K(t)\le\left\lceil e^{\,t-5772/10000}\right\rceil .
+\]
+If $t>\gamma$ and $m=\lfloor e^{t-\gamma}+1/2\rfloor$, then
+\[
+                    K(t)>0,\qquad m-1\le K(t)\le m .
+\]
+\end{theorem}
+\begin{proof}
+Put $j=\lceil e^{t-5772/10000}\rceil\ge1$. Then $\log j\ge t-5772/10000$. Lemma~\ref{r:estimate} gives $H_j>\log(j+1/2)+\gamma>\log j+\gamma>t$. Thus the defining set is inhabited, its minimum has the upper bound claimed, and negating the strict crossing and exponentiating proves the exponential inequality.
+
+For the two-sided bracket, write $x=e^{t-\gamma}>1$. From $m\le x+1/2<m+1$ we get $m\ge1$ and $x<m+1/2$. Thus $H_m>\log(m+1/2)+\gamma>t$, so $K(t)\le m$. For the other side put $k=K(t)$. If $k+2\le m$ then $k+1<x$. The elementary lower sequence for Euler's constant gives $H_k-\log(k+1)<\gamma$ since its increments are $1/(k+1)-\log(1+1/(k+1))>0$ and its limit is $\gamma$. Therefore $H_k<\log(k+1)+\gamma<t$, contradicting $t<H_k$. This proves the lower bound.
+\end{proof}
+
+\begin{theorem}[Transport from related points to forecast bounds]\label{r:panel}
+Take two coupled models on a common individual carrier and a common probability space with equal baseline measures $P$. Let the second forecast be $Q=w_2P+(1-w_2)R'$ with $0<w_2\le1$. At each $n\in\N$ use the same finite list of $k$ modal formulas about creature presence in both models. Suppose their sampled worlds are pointed-bisimilar for each $n$ and each sample $\omega$. Assume the first panel reading is measurable at every $n$. Then the two readings are equal pointwise, their baseline panel laws are equal, and the first baseline law $p_{1,n}$ and second forecast law $q_{2,n}$ satisfy
+\[
+            D_\alpha(p_{1,n}\Vert q_{2,n})\le-\log w_2
+                       \qquad(0<\alpha\le\infty).
+\]
+For any sequence of target subsets of the panel alphabet, let $E_n$ be the event that the panel reading lies in the $n$th target and assume $P(E_n)>0$ for every $n$. Put $t=-\log w_2$. Then $Q(E_n)/P(E_n)\ge w_2$, and the first event crossing
+\[
+        n_{\rm ev}=\min\{n\ge0:e^{-H_n}P(E_n)<Q(E_n)\}
+\]
+exists and satisfies $n_{\rm ev}\le K(t)$. The crossing inequality holds at both indices, using the event at that index. The scalar deadline $K(t)$ obeys Theorem~\ref{r:deadline}.
+\end{theorem}
+\begin{proof}
+Fix $n,\omega$. Every coordinate is the truth value of the same formula at the two related sample points. Theorem~\ref{r:bisim} equates all coordinates, giving equality of the reading maps to $\{0,1\}^k$. Consequently the second is measurable as well, and inverse images of any common target coincide. In particular each singleton reading has the same baseline mass in both models. The measurable singleton fibers partition the sample space, so those masses sum to one. On each such fiber $A$,
+\[
+                 Q(A)=w_2P(A)+(1-w_2)R'(A)\ge w_2P(A).
+\]
+This dominates the first baseline panel law by the second forecast law in the required orientation. Apply Theorem~\ref{r:reserve}. The sharpness example in that theorem establishes the best universal constant for reserve mixtures. Equality is a property of the observed laws, and pointwise bisimilarity alone supplies equality only of the baseline readings and laws.
+
+The same calculation for $E_n$ proves the ratio floor. At $K=K(t)$ the strict scalar inequality gives $e^{-H_K}<w_2$. Multiplying by the positive $P(E_K)$ gives the strict event inequality at $K$. The set of event indices is therefore nonempty, its least member belongs to it, and that member is at most $K$. This argument compares the probabilities on the very same event at each index. No nesting or independence of the events is used.
+\end{proof}
+
+\begin{example}[An opposite-collapse pair at half reserve]
+The coupled constant-roster construction uses the universal one-world and two-world frames, each with all three individuals $0,1,2$ present everywhere. Grounding on these individuals consists of the edges from $0$ to the nonzero individuals. Both models have baseline and alternative point masses at $0$ and $1$ on a two-point sample space, with reserve $1/2$. The first sample map is constant at the sole world, and the second sends the sample to the world of the same index. The total relation matches every sampled pair. The specified one-question panel asks whether individual $1$ is present. Its reading is always true, even though the two frames have opposite $L_4$ verdicts. Both observed forecast and baseline thus assign probability one to the true reading. The bound is $\log 2$ here, while the actual panel divergence is zero. Sharpness in Theorem~\ref{r:reserve} comes from a reading that distinguishes the disjoint mixture components.
+\end{example}
+
+The probability space supplies the common baseline through which equality of logical readings passes to equality of probabilities. No equality of the two reserve weights, or of the alternative laws, enters the proof. The deadline bounds the time when the proposed ceiling $e^{-H_n}P(E_n)$ first falls short of a forecast retaining the baseline mass. It says nothing about the date of a terminal transition of an individual history. That question requires the different probability model below.
+
+\section{Absorbing histories and indefinite non-settlement}\label{sec:haz}
+
+The finality model indexes occasions by $\N$. A life begins open. At an open occasion a clear assent enters the state called communion, and a clear, permitted seal enters cessation. Clarity means that an invitation is offered, discloses the good, and is understood as disclosed. Otherwise the life stays open. Both terminal states absorb all later replies. These names specify a transition system whose infinite trajectories can be classified independently of any choice of population law.
+
+\begin{proposition}[Trichotomy and the voluntary-seal premise]\label{r:fate}
+Every life realizes exactly one of eventual lasting communion, eventual lasting cessation, and remaining open at every occasion. Suppose every effective permitted seal satisfies the assessment of absence of coercion, competence for irreversible cessation, and understanding of irreversibility. Then some life ceases exactly when some open life makes a clear, permitted seal satisfying that assessment.
+\end{proposition}
+\begin{proof}
+A terminal state, once reached, persists by induction on the number of later occasions. Two different terminal tails cannot coexist, since their time intervals overlap. Either tail is incompatible with remaining open everywhere. If there is no terminal tail, any occurrence of a terminal state would create such a tail by persistence. Thus every occasion is open. This proves exhaustiveness and exclusivity.
+
+For the second assertion take the first occasion at which a life is ceased. It is positive because the initial state is open. The preceding state cannot be communion, which is absorbing, or cessation, by minimality. The transition from open to cessation requires exactly a clear, permitted seal. By the assessment premise this seal has the three additional properties. Conversely such a seal actually made while open triggers cessation at the next occasion, after which it persists.
+\end{proof}
+
+\begin{theorem}[The summable-hazard criterion]\label{r:hazard}
+Let $\mu$ be a probability measure on histories of the model, or on a sample space mapped to such histories. Suppose the events $O_t$ of being open at occasion $t$ are measurable. Write $s_t=\mu(O_{t+1}\mid O_t)$ and assume $s_t>0$ for all $t$. Set $a_t=1-s_t$. Then
+\[
+                  \mu\Bigl(\bigcap_{t\ge0}O_t\Bigr)>0
+                  \quad\Longleftrightarrow\quad
+                  \sum_{t=0}^{\infty}a_t<\infty .
+\]
+\end{theorem}
+\begin{proof}
+We have $O_0=\Omega$ and $O_{t+1}\subseteq O_t$ by absorption. The conditional probability multiplication rule gives $\mu(O_{t+1})=\mu(O_t)s_t$. In particular all prefix masses are positive by induction and
+\[
+                 \mu(O_n)=\prod_{t<n}(1-a_t),\qquad 0\le a_t<1 .
+\]
+Continuity from above identifies the limit of the products with the mass $L$ of the intersection. If $L>0$, the elementary bound $1-a\le e^{-a}$ gives
+$L\le\mu(O_n)\le\exp(-\sum_{t<n}a_t)$. The nonnegative partial sums are bounded by $-\log L$ and therefore converge.
+
+Conversely let $A=\sum_t a_t<\infty$. Since $a_t\to0$, all sufficiently late terms are at most $1/2$. The finite initial segment has terms strictly below one. Taking their maximum together with $1/2$ gives $\eta<1$ bounding every term. For $0\le a\le\eta$,
+\[
+                e^{-a/(1-\eta)}\le e^{-a/(1-a)}\le 1-a.
+\]
+The last inequality follows by applying $1+u\le e^u$ to $u=a/(1-a)$ and inverting the two positive sides. Multiplying the inequalities bounds every prefix mass below by $\exp(-A/(1-\eta))>0$. Passing to the limit proves $L>0$. The products are products of conditional stay probabilities, so no independence hypothesis is involved.
+\end{proof}
+
+\begin{corollary}[Identical prefixes and opposite tails]\label{r:tails}
+For any $M\in\N$ and any prescribed stay probabilities $0<p_t\le1$ for $t<M$, put $P_M=\prod_{t<M}p_t$. There are two continuations of this schedule agreeing on every prefix product through $M$ whose limiting products are respectively $0$ and $P_M/2$.
+\end{corollary}
+\begin{proof}
+After the common prefix set the additional hazards at offset $j\ge0$ equal to $1/(j+2)$ and $1/(j+2)^2$, respectively. The first tail product through $N$ additional steps is $\prod_{j<N}(j+1)/(j+2)=1/(N+1)$. For the second,
+\[
+  \prod_{j<N}\left(1-\frac1{(j+2)^2}\right)
+    =\prod_{j<N}\frac{j+1}{j+2}\frac{j+3}{j+2}
+    =\frac{N+2}{2(N+1)}.
+\]
+The formulas include $N=0$. Multiply by the common positive $P_M$ and take limits. Equality of earlier prefix products follows term by term.
+\end{proof}
+
+\begin{proposition}[Sharpness on an actual modal panel]\label{r:joint}
+There is a well-founded coupled realization of $0001$ with a unique root, a contingent actual person, and a one-question modal panel attaining the half-reserve bound $\log 2$ at every positive order, including infinity. There are two choices of finality history with these same grounding, modal, person, and forecast data. In one choice a person makes a voluntary seal and ceases. In the other both persons enter communion.
+\end{proposition}
+\begin{proof}
+Use the four individuals of Corollary~\ref{r:coupled} with $e=s=0$ and $d=1$. The domains at $f,t$ are respectively $\{0,1,2\}$ and $\{0,2,3\}$. The unique root $0$ generates both fibers. The individual $1$, representing the first person, is present at $f$ and absent at $t$. For the sample space $\{0,1\}$ take $P=\delta_0$, $R'=\delta_1$, and $Q=(P+R')/2$. Sample $f$ at $0$ and $t$ at $1$. The one atomic question asks whether individual $1$ is present. Its true event is precisely $\{0\}$ and its false event is $\{1\}$. Matching each sampled point to itself is a pointed bisimulation, so this is a panel of the kind in Theorem~\ref{r:panel}.
+
+In the order true, false, its two observed laws are $p=(1,0)$ and $q=(1/2,1/2)$. All positive numerator mass is on a reading with likelihood ratio $2$. Consequently $M(s)=2^s$, $D_1=\log 2$, and the maximum ratio is $2$. This is equality in the panel bound. For the true event the reverse likelihood ratio is $Q(\{0\})/P(\{0\})=1/2$. The deadline conclusions of Theorem~\ref{r:panel} apply to this event repeated at every index, including the rounded bracket since Lemma~\ref{r:estimate} gives $\gamma<\log 2$.
+
+For the history assignment use first the divided history of Corollary~\ref{r:coupled}. At occasion one the first person gives a clear, permitted seal with the favorable assessment and the second assents. In the second assignment let both assent at that occasion. Earlier both are open, and the transition rule sends each assent into the absorbing communion state. The second assignment contains no seal because the reply schedules prescribe only provisional decline and deliberation outside the assent occasion. Both assignments have the same clear invitations, factual record, and assessment conditions used to construct the coupled structures. The grounding relation, domains, ultrafilters, person embedding and two measures have identical definitions in both. Hence the panel calculation persists across the two choices.
+\end{proof}
+
+\section{Interpretation}
+
+For a fixed population, the equation can determine a set of roots without determining a single source. Under backward preservation a singleton solution requires coverage and exactly one root. For a connected population we can test a proposed root directly by Theorem~\ref{r:loss}. The distance bound in Theorem~\ref{r:radius} shows why a list of first-order laws about immediate priority may leave this test undecided.
+
+The further inferences in systems theology turn on additional premises. Necessary residence follows if every actual resident that could have been absent has a predecessor. Requiring every actual ancestor cone to be positive at every world then puts the singleton of an actual root in every ultrafilter. This is the exact reason a common individual is identified in the coupled models. It leaves room for other residents to be contingent. The term \emph{Godlike} records that individual's possession of the stipulated positive properties. The grounding argument alone says nothing about intellect, will or knowledge of particular creatures.
+
+Lucero \cite{lucero} asks whether a ground of the unrestricted totality of beings can itself be a being. Our source condition quantifies over a specified population. The root reaches itself by a path of length zero and has no strict predecessor there. This permits a source in the population without a step of self-grounding. To extend the conclusion to the unrestricted totality one would have to justify that change of domain and say what explains the population's existence as a whole.
+
+The observation results turn on which distinctions a test is allowed to register. With an injective roster, persistence of every roster at every world already recovers full collapse. With repeated rosters, even all formulas over creature-presence atoms can agree while the full powerset test differs. For finite rational observations the separating functional or its equal-moment witnesses specify exactly what a linear test can recover. For probabilistic panels the retained mass gives an inequality on the forecasts themselves. Finally, the opposite-tail schedules preserve every conditional probability in a specified finite prefix. Together these witnesses delimit the inferences from the stipulated observations. Applying the formal deductions to an intended metaphysical case requires supplying its priority relation, admissible intensions, observational baseline, and transition assumptions.
+
+
+\section{Formal Verification in Lean 4}\label{sec:verify}
+
+The project uses Lean 4.36.0 and Mathlib 4.36.0. Foundation supplies the syntax and proof system for provability logic \cite{foundation}. The project manifest pins the two library revisions below.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+Mathlib & \texttt{fc4f59e577feb1a4956671bc04ac18aaaf8cd842}\\
+Foundation & \texttt{1e94c7e77b7a89c9001852a2e0ce1798c0f7cc68}
+\end{tabular}
+\end{center}
+Theorem~\ref{r:radius}, including the finite family in \eqref{eq:blocks} and its compactness argument, is a written extension. It has no entry in the Lean index. The indexed results on grounding include the kernel calculation, the single-valuation equivalence, both tests for a proposed singleton, the two infinite graphs and the confluence criterion. The formal alternating example treats the even root explicitly. The odd case in the paper follows by inspecting its incoming edges.
+
+For all 72 distinct declarations in Table~\ref{tab:index}, Lean's \texttt{\#print axioms} reports only dependencies drawn from \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. Grounding laws, ultrafilter support, joining, measurability, and positivity of the reserve or stay probabilities occur as hypotheses or structure fields in the relevant statements.
+
+\paragraph{Reproduction.}
+From the repository root the following PowerShell commands build the indexed modules. For a dependency report, import the relevant module in Lean and use \texttt{\#print axioms} followed by the full declaration name.
+\begin{verbatim}
+$paper = Resolve-Path papers/grounding-gl-modal-collapse
+$modules = (Get-Content -Raw (Join-Path $paper metadata.json) |
+            ConvertFrom-Json).leanModules
+Push-Location formal/ddf-lean
+try {
+  lake build @modules
+  if ($LASTEXITCODE -ne 0) { throw 'Lean build failed' }
+} finally { Pop-Location }
+\end{verbatim}
+
+\paragraph{Reading the verification index.}
+Each key in Table~\ref{tab:mods} is an exact module prefix. Append a period and the declaration in Table~\ref{tab:index} to obtain its fully qualified Lean name. Replace the periods in the module prefix with directory separators and add \texttt{.lean} to locate its source below \texttt{formal/ddf-lean}. Multiple rows for a result identify its component claims or an accompanying finite witness. Some source theorems return additional conjuncts. The article uses only the stated projections and specializations. In particular the singleton fixed point combines the structural unity result with the modal fixed-point theorem, while the ordered budget concerns the quantified model before adding the two named persons of the coupled structure.
+
+{\footnotesize
+\begin{longtable}{@{}l p{.92\linewidth}@{}}
+\caption{Module key for the verification index.}\label{tab:mods}\\
+\toprule Key & Exact Lean module\\\midrule\endfirsthead
+\toprule Key & Exact Lean module (continued)\\\midrule\endhead
+\bottomrule\endfoot
+\Module{V}{DDF.Reality.AseityCoverage}
+\Module{A}{DDF.UnifiedReality.MetaphysicsAndTheology.GLAseityAutopoiesisHodgeCantillon}
+\Module{C}{DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDimensionHomologyAndGroundingGL}
+\Module{F}{DDF.Groundings.FoundationModalProvabilityBridge}
+\Module{G}{DDF.UnifiedReality.MetaphysicsAndTheology.GLCooperationAutopoiesisAndAseity}
+\Module{H}{DDF.Hinges.FreeRefusalVsRestorativeGraceHinge}
+\Module{Q}{DDF.FrontierDiscovery.QuantifiedModalOntologyAndHigherOrderCollapse}
+\Module{R}{DDF.UnifiedReality.MindBioAndFormation.ShiftedPacBayesGoodhartAndClinicalShift}
+\Module{S}{DDF.UnifiedReality.MetaphysicsAndTheology.FarkasSilhouetteEngineConleyAndPeierls}
+\Module{T}{DDF.Meta.ModalCollapseMasterTaxonomy}
+\Module{U}{DDF.UnifiedReality.MetaphysicsAndTheology.FourPillarsAndSharedBudgetCoupling}
+\end{longtable}
+\begin{longtable}{@{}l l p{.78\linewidth}@{}}
+\caption{Verification index for formalized results.}\label{tab:index}\\
+
+\toprule Result & Module & Declaration within module\\\midrule\endfirsthead
+\toprule Result & Module & Declaration within module (continued)\\\midrule\endhead
+\bottomrule\endfoot
+\Index{r:coverage}{V}{solves_iff_modal}
+\Index{r:coverage}{V}{solution_eq_minimum}
+\Index{r:coverage}{V}{unique_iff}
+\Index{r:coverage}{V}{guarded_loeb_iff}
+\Index{r:coverage}{V}{detects_of_back}
+\Index{r:coverage}{V}{minimum_eq_aseity_iff}
+\Index{r:coverage}{V}{covers_iff_locate}
+\Index{r:coverage}{V}{dependence_detection_strict}
+\Index{r:scope}{V}{closed_uniform_iff}
+\Index{r:scope}{V}{uniform_iff_wellFounded}
+\Index{r:scope}{V}{uniform_iff_loeb}
+\Index{r:scope}{V}{infinite_scope_separation}
+\Index{r:iterations}{C}{aseity_iff_present_and_box_bot}
+\Index{r:iterations}{V}{two_steps_iff}
+\Index{r:iterations}{V}{three_steps_iff}
+\Index{r:iterations}{V}{missing_source_example}
+\Index{r:loss}{V}{singleton_iff}
+\Index{r:loss}{V}{loss_descends}
+\Index{r:loss}{V}{singleton_obstructions}
+\Index{r:loss}{V}{singleton_by_loss_test}
+\Index{r:loss}{V}{finite_split_example}
+\Index{r:two-roots}{V}{alternating_example}
+\Index{r:two-roots}{V}{alternating_loss_iff}
+\Index{r:two-roots}{V}{alternating_loss_separation}
+\Index{r:uncovered}{V}{Uncovered.unique_without_coverage}
+\Index{r:confluence}{V}{unity_iff_of_covers}
+\Index{r:confluence}{V}{covers_of_root_and_confluence}
+\Index{r:unity}{U}{unity_iff}
+\Index{r:fixed}{C}{deJonghSambin_grounding_fixedPoint}
+\Index{r:fixed}{U}{fourPillar_wellFounded_iff_loeb_and_aseity_unique_fixedPoint}
+\Index{r:loeb}{F}{valid_loeb_iff}
+\Index{r:loeb}{C}{grounding_loeb_correspondence}
+\Index{r:four}{A}{finite_gl_wellFounded_iff_no_autopoiesis_iff_zero_circulation}
+\Index{r:closure}{G}{autopoietic_closure_incompatible_with_gl_grounding}
+\Index{r:frames}{A}{minkowski_causal_frame_refutes_gl}
+\Index{r:frames}{A}{lineage_frame_validates_gl}
+\Index{r:necessary}{U}{one_necessary_source}
+\Index{r:class}{Q}{homl_sixteen_configuration_classification}
+\Index{r:counts}{Q}{configuration_counts}
+\Index{r:budget}{Q}{Size.ordered_mixed_budget_iff}
+\Index{r:budget}{Q}{Size.reversible_two_by_two}
+\Index{r:cone}{U}{ancestorSupport_iff_roots_godlike}
+\Index{r:cone}{U}{fourPillar_wellFounded_iff_loeb_and_aseity_unique_fixedPoint}
+\Index{r:coupled}{U}{fourPillar_sixteen_switch_coupled_classification}
+\Index{r:coupled}{H}{divided_model}
+\Index{r:pop}{T}{CreationModel.l3_iff_population_predicates}
+\Index{r:pop}{T}{CreationModel.l4_iff_all_l3_of_injective}
+\Index{r:bisim}{C}{pointedBisimilar_preserves_l0_to_l3}
+\Index{r:bisim}{C}{bisimulation_curtain_breaks_at_l4}
+\Index{r:obstruction}{U}{contingentCreation_forbids_bisimilar_l4}
+\Index{r:parity}{C}{surjective_boundedMorphism_preserves_frameValid}
+\Index{r:parity}{C}{parityMap_surjective_boundedMorphism}
+\Index{r:parity}{C}{orderedAccess_antisymmetry_modally_undefinable}
+\Index{r:farkas}{S}{FarkasSilhouetteEngine.silhouette_dichotomy}
+\Index{r:farkas}{S}{FarkasSilhouetteEngine.twins_exclude_separator}
+\Index{r:reserve}{R}{Reserve.dominated_orders}
+\Index{r:reserve}{R}{Reserve.disjoint_reserve_saturates}
+\Index{r:estimate}{R}{HarmonicThreshold.estimate}
+\Index{r:estimate}{R}{HarmonicThreshold.gamma_decimal_enclosure}
+\Index{r:deadline}{R}{HarmonicThreshold.crossingBounds}
+\Index{r:deadline}{R}{HarmonicThreshold.harmonic_cap_deadline}
+\Index{r:panel}{U}{modalPanelEval_eq_of_pointedBisimilar}
+\Index{r:panel}{R}{Reserve.reserved_panel_all_orders}
+\Index{r:panel}{U}{fourPillar_constant_roster_opposite_l4_pair}
+\Index{r:panel}{U}{fourPillar_bisimulation_curtain_and_hiddenness_double_lock}
+\Index{r:fate}{H}{exact_trilemma}
+\Index{r:fate}{H}{cessation_iff_voluntary_seal}
+\Index{r:hazard}{H}{openAt_mass}
+\Index{r:hazard}{H}{endless_deliberation_pos_iff_summable_hazard}
+\Index{r:tails}{H}{same_prefix_opposite_tail_twins}
+\Index{r:tails}{H}{harmonic_hazard_prod_exact}
+\Index{r:tails}{H}{square_summable_hazard_prod_exact}
+\Index{r:joint}{U}{fourPillar_constructive_joint_witness}
+\Index{r:joint}{R}{Reserve.disjoint_reserve_saturates}
+\end{longtable}
+}
+
+\paragraph{Proof provenance.}
+The GL frame correspondence, the syntactic fixed-point construction, the general bisimulation argument and the bounded-morphism preservation proof in the grounding module adapt PaperLib's provability and modal logic files. These are Apache-2.0 contributions of the PaperLib contributors and Google LLC \cite{paperlib}. The finite separation module credits the elimination and denominator arguments to \cite{pequal}. The reserve module uses finite power sums from the Open Math Agents entry \texttt{mo-460574} and credits the harmonic estimates to the \texttt{oeis-a226187} formalization by \texttt{@KoaOkano} \cite{oma}. The half-integer estimate and the classical frame-theoretic machinery are used here with these attributions. The specific applications proved in the DDF modules include the profile witnesses, the grounding and population specializations, and the cross-model panel and deadline comparisons.
+
+\section*{Acknowledgments and AI-Assisted Formalization Disclosure}
+The author thanks the Lean, Mathlib, Foundation, PaperLib, Open Math Agents and PEqualNP contributors for their libraries and formalizations. AI assistance was used for proof search, formalization and drafting. OpenAI Codex, including GPT-6.3 Astra in this study, helped compare the manuscript with the Lean declarations, investigate prior work, develop the distance-bound argument, test its finite graphs, revise the text and typeset the diagrams. The Lean kernel checks the formal proof terms. The written compactness argument, the correspondence between prose and declarations, and the mathematical and theological interpretations remain the author's responsibility.
+
+\begin{thebibliography}{99}\raggedright
+
+\bibitem{fine} Fine, K. (2012). Guide to ground. In F. Correia \& B. Schnieder (Eds.), \emph{Metaphysical grounding} (pp.~37--80). Cambridge University Press. \url{https://doi.org/10.1017/CBO9781139149136.002}
+
+\bibitem{rabin} Rabin, G. O., \& Rabern, B. (2016). Well founding grounding grounding. \emph{Journal of Philosophical Logic, 45}(4), 349--379. \url{https://doi.org/10.1007/s10992-015-9376-4}
+
+\bibitem{bezem} Bezem, M., Grabmayer, C., \& Walicki, M. (2012). Expressive power of digraph solvability. \emph{Annals of Pure and Applied Logic, 163}(3), 200--213. \url{https://doi.org/10.1016/j.apal.2011.08.004}
+
+\bibitem{chang} Chang, C., \& Chang, G. J. (1991). An existence theorem for abstract stable sets. \emph{Journal of the Australian Mathematical Society, Series A, 51}(3), 468--472. \url{https://doi.org/10.1017/S1446788700034625}
+
+\bibitem{boolos} Boolos, G. (1993). \emph{The logic of provability}. Cambridge University Press. \url{https://doi.org/10.1017/CBO9780511625183}
+
+\bibitem{sambin} Sambin, G. (1976). An effective fixed-point theorem in intuitionistic diagonalizable algebras. \emph{Studia Logica, 35}(4), 345--361. \url{https://doi.org/10.1007/BF02123402}
+
+\bibitem{alternating} Algorithm contributors. (2026). Local confluence. In \emph{Algorithm}, examples and non-examples. Retrieved December 13, 2026, from \url{https://algorithm.tamnd.com/local-confluence/}
+
+\bibitem{newman} Newman, M. H. A. (1942). On theories with a combinatorial definition of “equivalence.” \emph{Annals of Mathematics, 43}(2), 223--243. \url{https://doi.org/10.2307/1968867}
+
+\bibitem{ivanov} Ivanov, I. (2023). Generalized Newman's lemma for discrete and continuous systems. In \emph{8th International Conference on Formal Structures for Computation and Deduction}, LIPIcs 260, Article 9. \url{https://doi.org/10.4230/LIPIcs.FSCD.2023.9}
+
+\bibitem{eko} Endrullis, J., Klop, J. W., \& Overbeek, R. (2020). Decreasing diagrams for confluence and commutation. \emph{Logical Methods in Computer Science, 16}\eqref{eq:cones}, Article 23. \url{https://doi.org/10.23638/LMCS-16(1:23)2020}
+
+\bibitem{lucero} Lucero, J. C. (2026). The ground of beings cannot be a being: A grounding-theoretic argument. \emph{International Journal for Philosophy of Religion}. \url{https://doi.org/10.1007/s11153-026-10013-9}
+
+\bibitem{bf} Benzmüller, C., \& Fuenmayor, D. (2020). Computer-supported analysis of positive properties, ultrafilters and modal collapse in variants of Gödel's ontological argument. \emph{Bulletin of the Section of Logic, 49}(2), 127--148. \url{https://doi.org/10.18778/0138-0680.2020.08}
+
+\bibitem{pequal} Contributors to \emph{pequalnp-proofs}.
+Rational elimination and denominator clearing, source file
+\nolinkurl{PEqualNP/Outside/L_pcx_676.lean}. Apache License 2.0.
+\url{https://github.com/open-goat/pequalnp-proofs}.
+
+\bibitem{foundation} Formalized Formal Logic contributors.
+\emph{Foundation}, provability logic library for Lean 4.
+\url{https://github.com/FormalizedFormalLogic/Foundation}.
+
+\bibitem{gt} R. I. Goldblatt and S. K. Thomason.
+Axiomatic classes in propositional modal logic.
+In \emph{Algebra and Logic}, Lecture Notes in Mathematics 450,
+163--173. Springer, 1975.
+\href{https://link.springer.com/book/10.1007/BFb0062849}{Publisher's volume record}.
+
+\bibitem{lob} M. H. Löb. Solution of a problem of Leon Henkin.
+\emph{Journal of Symbolic Logic} 20 (1955), 115--118.
+\href{https://doi.org/10.2307/2266895}{doi:10.2307/2266895}.
+
+\bibitem{mm} M. Montévil and M. Mossio. Biological organisation as closure of constraints.
+\emph{Journal of Theoretical Biology} 372 (2015), 179--191.
+\href{https://doi.org/10.1016/j.jtbi.2015.02.029}{doi:10.1016/j.jtbi.2015.02.029}.
+
+\bibitem{oma} Open Math Agents contributors.
+\emph{open-math-agents}, entries \texttt{oeis-a226187} (harmonic bounds) and
+\texttt{mo-460574} (finite power sums). Apache License 2.0.
+\url{https://github.com/lefttosolve2/open-math-agents}.
+
+\bibitem{paperlib} PaperLib contributors and Google LLC.
+\emph{Formal Papers}, library files
+\nolinkurl{PaperLib.Logic.Godel.ProvabilityModalGLTree.TreeFixedPoint},
+\nolinkurl{PaperLib.Logic.Modal.Bisimulation}, and
+\nolinkurl{PaperLib.Logic.Modal.KripkeGoldblattThomason}.
+Apache License 2.0, 2026.
+\url{https://github.com/google-deepmind/formal-papers}.
+
+\bibitem{renyi} van Erven, T., \& Harremoës, P. (2014). Rényi divergence and Kullback--Leibler divergence. \emph{IEEE Transactions on Information Theory, 60}(7), 3797--3820. \url{https://doi.org/10.1109/TIT.2014.2320500}
+\end{thebibliography}
+\end{document}

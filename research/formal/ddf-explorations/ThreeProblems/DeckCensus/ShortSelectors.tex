@@ -1,0 +1,152 @@
+% Standalone section, requiring amsmath and amssymb.
+\section{Rooted selectors and transfer to a competing order}
+\label{sec:short-selectors}
+
+For a vertex \(v\) of a finite strict order, let \(\phi_T(v)\) count
+induced copies of the rooted directed order \(T\) with root \(v\).
+Give this function weight \(|T|-1\). A linear combination of weight
+at most \(d\) uses only types of at most \(d+1\) points. Summing a
+product of functions at a single root is determined by the deck
+through one plus the sum of the weights. Summing over ordered
+comparisons \(x<y\) instead uses at most two plus the sum of the
+weights. To prove each claim, expand the functions as counts of
+tuples of injections, group by the union of their images and sum
+over the induced cards on that union. Overlapping auxiliary points
+are included.
+
+\paragraph{Integer selectors.}
+Let \(C\) be a vertex set in \(P\). Suppose the integer span of
+the rooted features of weight at most \(d\) contains its indicator
+\(f=1_C\). The same formula \(f\) on an order \(Q\) with equal
+decks through \(1+2d\) has integer values and
+\[
+  \sum_v f(v)=\sum_v f(v)^2=|C|.
+\]
+Every integer \(z\) satisfies \(z(z-1)\ge0\), so each value on
+\(Q\) is zero or one, with exactly \(|C|\) ones. For disjoint sets,
+the additional equations \(\sum_v f_i(v)f_j(v)=0\) give disjoint
+sets on \(Q\). If the original sets partition \(P\), the new sets
+partition \(Q\). This argument specifically uses integral
+coefficients. For rational coefficients, the alternative equation
+\(\sum_v (f(v)^2-f(v))^2=0\) costs four times the weight plus one.
+
+Vertices with the same strict past and the same strict future are
+called twins. Their classes are antichains. Between two different
+classes every pair has the same directed relation. If every class
+indicator lies in the integer span of features of weight at most
+three, the directed eight-deck reconstructs \(P\). Indeed, comparison
+counts \(\sum_{x<y}f_i(x)f_j(y)\) transfer and are either zero or
+the whole capacity on every rectangle, which forces each individual
+relation in \(Q\).
+
+At deck order nine, classes of weight four also transfer. All cells
+with one endpoint of weight at most three transfer by the same
+comparison equation. In every selected class, the sums
+\[
+ \sum_v f_i(v)(d(v)-d_i)^2,\qquad
+ \sum_v f_i(v)(u(v)-u_i)^2
+\]
+vanish and transfer, since their support has size at most seven.
+Thus every vertex in a class retains its two constant degrees in
+\(Q\). A comparison must increase the past size and decrease the
+future size. This deletes impossible cells, including all diagonal
+cells. The row and column margins for the remaining comparison
+counts are the corresponding degree times the class size. Any row
+or column with zero residual demand, or residual demand equal to its
+entire capacity, is forced. If iterating these steps fills all cells,
+\(P\) is reconstructed.
+
+\paragraph{An orthogonal certificate.}
+Let \(F_P\) be the vertex-by-feature evaluation matrix of all
+rooted types of weight at most three, including the constant one,
+and let \(A_P(x,y)=1_{x<y}\).
+The nine-deck gives \(F_P^{\mathsf T}F_P\),
+\(F_P^{\mathsf T}A_PF_P\) and, for each rooted feature of weight
+at most two, \(F_P^{\mathsf T}\operatorname{diag}(g_P) F_P\).
+Suppose \(F_P\) has full row rank. Equality of Gram matrices defines
+an orthogonal map \(U\) satisfying \(F_Q=UF_P\), since a linear
+combination of columns has the same squared norm on both orders.
+The constant column gives \(U\mathbf1=\mathbf1\). The two other
+matrix identities and a right inverse of \(F_P\) give
+\[
+ A_Q=U A_P U^{\mathsf T},\qquad
+ \operatorname{diag}(g_Q)=U\operatorname{diag}(g_P)U^{\mathsf T}.
+\]
+Consequently \(U\) maps each simultaneous coordinate eigenspace
+of the weight-two features to the corresponding space on \(Q\).
+On a block of size at most two the orthogonal map fixes the
+all-ones vector and is a permutation between the two blocks.
+On a larger block, if a coordinate unit vector belongs to the
+integer column lattice of the restricted \(F_P\), its image is an
+integer vector of norm one and sum one, hence another coordinate
+unit. Remove every such coordinate and repeat on the residual
+block. If all blocks reduce to size at most two, \(U\) is a
+permutation and the orders are isomorphic.
+
+\paragraph{Checks.}
+\texttt{ShortSelectors.py} constructs the rooted catalogs of sizes
+one through five, with respectively \(1,3,11,47,243\) types. It
+uses unimodular column operations and positive lattice pivots.
+The lattice routine agreed with independent Hermite normal forms
+on 528 signed input matrices and 1,584 membership decisions.
+With the fixed seed 20261207 and 70 orders per row, the following
+deterministic sample restricted to connected, ordinally
+indecomposable orders having at least three middle points.
+\[
+\begin{array}{c|l|rrrr}
+n&\text{generator}&\text{integer four}&\text{orthogonal}&
+  \text{integer five}&\text{open}\\ \hline
+14&\text{forward random edges, closure}&64&4&1&1\\
+14&\text{three random ranks, closure}&63&2&3&2\\
+15&\text{forward random edges, closure}&64&4&1&1\\
+15&\text{three random ranks, closure}&64&2&3&1
+\end{array}
+\]
+The sample gives 275 reconstruction certificates on 280 inputs. It
+does not measure the fraction of unrestricted isomorphism classes.
+For a specific failure, take three ranks of five vertices indexed
+modulo five, join each vertex to its own index and its successor on
+the next rank and close transitively. All fifteen strict
+past/future pairs of sets differ, while the rooted four-feature
+matrix has rank three by cyclic symmetry and the rank indicators.
+The classifier returns open. The program supplies a fourteen-point
+example as well.
+
+\paragraph{Completing the seven individually unresolved inputs.}
+For a fixed target \(P\), compute its complete set \(S\) of
+twin-free nine-card types. Start with every twin-free ten-core all
+of whose twin-free nine-cards belong to \(S\). To obtain the eligible
+larger cores, add one vertex with every allowed past ideal and future
+filter. Require a twin-free result. For each one-vertex deletion,
+its twin quotient of size at least ten must occur on a prior eligible
+list. A nine-point quotient must belong to \(S\). This condition is
+equivalent to all twin-free nine-cards belonging to \(S\), by choosing
+a deleted vertex outside any nine-set. Every eligible core has an
+eligible twin-free parent by the deletion lemma. Finally enumerate
+all positive multiplicities of the desired total on these cores. A
+core with fewer than \(|S|\) nine-subsets cannot realize the target.
+These tests include \emph{all} possible competing orders.
+
+\texttt{TestFixedSelectorCases} applied this procedure to all five
+unresolved sample inputs and both cyclic controls. The following
+columns count the size of the target support, the eligible ten-cores,
+the single-vertex proposals over all levels, and the weight words
+remaining after the elementary support-size bound.
+\[
+\begin{array}{c|l|rrrr}
+n&\text{input}&|S|&\text{ten-cores}&\text{proposals}&\text{weights}\\\hline
+14&\text{growth 39}&128&129&88,971&3,654\\
+14&\text{layers 15}&57&50&61,303&2,124\\
+14&\text{layers 26}&49&40&23,044&6,851\\
+14&\text{cyclic}&97&47&15,273&325\\
+15&\text{growth 59}&639&626&389,574&6,644\\
+15&\text{layers 55}&77&32&10,205&364\\
+15&\text{cyclic}&355&287&116,186&1,408
+\end{array}
+\]
+In every row exactly one weight word had the target's joint degree
+profile, and the final directed isomorphism and exact nine-deck
+checks succeeded. Thus the support set and the joint degree profile
+alone certify all seven examples. After shared catalog initialization
+the individual checks took 0.02 through 0.28 seconds. The combined
+methods cover all 280 sample orders and both cyclic controls.

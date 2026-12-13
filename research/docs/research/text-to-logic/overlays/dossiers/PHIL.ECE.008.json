@@ -1,0 +1,838 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.008",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.008",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "02ee68e321467d17403042d6848b83ffb011a2eae74565d28e00dd10b58117f4"
+    },
+    "text": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.008 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.008",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "972582fbc25c00701b976d34e425326e42ca5fd3d67983ba1333d7ff16fc35e5"
+    },
+    "text": "Fragmentary Qumran Lamentations scrolls do not cover Lam 3:21-33 (3QLam preserves 1:10-12 and 3:53-62; 4QLam preserves chs. 1-2; 5QLamᵃ/ᵇ preserve chs. 4-5). At Lam 3:22 MT reads 1cp תָמְנוּ ('we are not consumed'), whereas Syriac Peshitta and Targum reflect 3cp תַּמּוּ ('his mercies have not ceased'), and major LXX witnesses omit 3:22-24a while preserving 3:31-33 (rendering ענה via homonym ענה I as ἀπεκρίθη, 'answered', rather than 'afflicted'). For Hosea 11, Qumran 4Q82 (4QXIIᵍ) preserves fragmentary verses of Hos 11:2-11 aligned with proto-MT. LXX Hos 11:9 preserves διότι θεὸς ἐγώ εἰμι καὶ οὐκ ἄνθρωπος, ἐν σοὶ ἅγιος, while translating the difficult closing phrase וְלֹא אָבוֹא בְּעִיר ('not come in wrath/terror' or 'into a city') as οὐ μὴ εἰσέλθω εἰς πόλιν.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.008 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "LAM 3:21",
+     "startToken": "250030210011",
+     "endToken": "250030210011",
+     "sourceHash": "abffd9103b45bdd12d86deddd01f374f0abd28b2904b0cba28aaa857097af44e"
+    },
+    "text": "זֹאת",
+    "status": "extant",
+    "editionRef": "SRC.OT.WP.LAM.3.21-33, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "witnessId": "MT",
+     "passageId": "HOS 11:8",
+     "startToken": "280110080011",
+     "endToken": "280110080011",
+     "sourceHash": "993d1c48a3d5131c3f98dbfe38bb2b141412c689cbf5c7b26987d65682074656"
+    },
+    "text": "אֵיךְ",
+    "status": "extant",
+    "editionRef": "SRC.OT.WP.HOS.11.8-9, MACULA macula-hebrew@47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.008",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "71ea8555a2fc89701f61f8057f0bef9357694aaaf1d19336dfa25339abf3a764"
+    },
+    "text": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Ruled Out\nLamentations 3:33 and Hosea 11:9 portray God as delighting in affliction or acting with human-like vindictive fury\nלֹא עִנָּה מִלִּבּוֹ explicitly denies willing delight in human suffering, and כִּי אֵל אָנֹכִי וְלֹא־אִישׁ explicitly defines divine holiness as rejecting mortal destructive vengefulness.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.008 verdict 1, R.PHIL.ECE008.R1, SRC.OT.WP.LAM.3.21-33"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.008",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "4391b8ef512032a65b6ece93b2966b79fe196cec51255dfc78d879466f3f2dee"
+    },
+    "text": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Ruled Out\nHosea 11:8-9 depicts moral capriciousness that cancels covenant accountability\nDivine restraint is grounded in God's stable identity as אֵל ... קָדוֹשׁ rather than arbitrary whim, and the chapter retains real moral accountability for Israel's rebellion (11:5-7).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.008 verdict 2, R.PHIL.ECE008.R2, SRC.OT.WP.HOS.11.8-9"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.008",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "85879b572310d10cddf0b45793b820802f72870f32442daa079d3ba3d69088f8"
+    },
+    "text": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Admissible\nDivine rejection is bounded rather than endless because affliction never proceeds from God's willing heart\nSupported by the universal human object בְנֵי־אִישׁ and the character-grounding כִּי clauses of 3:31-33, though extrapolating to universal final restoration requires further canonical premises.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.008 verdict 3, R.OTWP.LAM3.TEMPORAL_DISCIPLINE_NOT_ENDLESS, SRC.OT.WP.LAM.3.21-33"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.008",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "7761637d6b654828e283343db67ef6b8899cf0c178f7685c9f9102e7008b4919"
+    },
+    "text": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Admissible\nExilic covenant promise that YHWH will not permanently abandon Judah without settling final eschatology\nDirectly fits the 586 BCE destruction context of Lamentations and the collective call to examine and return in 3:40-42.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.008 verdict 4, R.OTWP.LAM3.COVENANT_EXILE_SCOPE, SRC.OT.WP.LAM.3.21-33"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.008",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "3cc73503b5c26a0ffbd91fb6dffce1da70f032a97a81295ff4701f740dcb160c"
+    },
+    "text": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Admissible\nGod genuinely feels parental anguish in which compassion overturns destructive wrath\nDirectly matches the vivid affective Niphal verbs נֶהְפַּךְ ... לִבִּי and נִכְמְרוּ נִחוּמָי in 11:8.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.008 verdict 5, R.OTWP.HOS11.RESPONSIVE_DIVINE_PATHOS, SRC.OT.WP.HOS.11.8-9"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.008",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "db7044a9badc52aa692e402097eb87561f1b58d18f7a49aeb47635d9122baa83"
+    },
+    "text": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Admissible\nAnthropopathic idiom expressing unchanging divine holiness contrasted with volatile human wrath\nDirectly supported by the causal transcendence clause כִּי אֵל אָנֹכִי וְלֹא־אִישׁ in 11:9, setting divine faithfulness apart from reactive mortal passion.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.008 verdict 6, R.OTWP.HOS11.ANTHROPOPATHIC_MERCY_TRANSCENDENCE, SRC.OT.WP.HOS.11.8-9"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. לֹא עִנָּה מִלִּבּוֹ explicitly denies willing delight in human suffering, and כִּי אֵל אָנֹכִי וְלֹא־אִישׁ explicitly defines divine holiness as rejecting mortal destructive vengefulness.",
+    "citation": "PHIL.ECE.008 verdict 1, R.PHIL.ECE008.R1, SRC.OT.WP.LAM.3.21-33",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "V2",
+    "action": {
+     "selectWitness": {
+      "site": "decision2",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. Divine restraint is grounded in God's stable identity as אֵל ... קָדוֹשׁ rather than arbitrary whim, and the chapter retains real moral accountability for Israel's rebellion (11:5-7).",
+    "citation": "PHIL.ECE.008 verdict 2, R.PHIL.ECE008.R2, SRC.OT.WP.HOS.11.8-9",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ",
+      "senseId": "R.OTWP.LAM3.TEMPORAL_DISCIPLINE_NOT_ENDLESS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Supported by the universal human object בְנֵי־אִישׁ and the character-grounding כִּי clauses of 3:31-33, though extrapolating to universal final restoration requires further canonical premises.",
+    "citation": "PHIL.ECE.008 verdict 3, R.OTWP.LAM3.TEMPORAL_DISCIPLINE_NOT_ENDLESS, SRC.OT.WP.LAM.3.21-33",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ",
+      "senseId": "R.OTWP.LAM3.COVENANT_EXILE_SCOPE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly fits the 586 BCE destruction context of Lamentations and the collective call to examine and return in 3:40-42.",
+    "citation": "PHIL.ECE.008 verdict 4, R.OTWP.LAM3.COVENANT_EXILE_SCOPE, SRC.OT.WP.LAM.3.21-33",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ",
+      "senseId": "R.OTWP.HOS11.RESPONSIVE_DIVINE_PATHOS"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly matches the vivid affective Niphal verbs נֶהְפַּךְ ... לִבִּי and נִכְמְרוּ נִחוּמָי in 11:8.",
+    "citation": "PHIL.ECE.008 verdict 5, R.OTWP.HOS11.RESPONSIVE_DIVINE_PATHOS, SRC.OT.WP.HOS.11.8-9",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ",
+      "senseId": "R.OTWP.HOS11.ANTHROPOPATHIC_MERCY_TRANSCENDENCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly supported by the causal transcendence clause כִּי אֵל אָנֹכִי וְלֹא־אִישׁ in 11:9, setting divine faithfulness apart from reactive mortal passion.",
+    "citation": "PHIL.ECE.008 verdict 6, R.OTWP.HOS11.ANTHROPOPATHIC_MERCY_TRANSCENDENCE, SRC.OT.WP.HOS.11.8-9",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "Fragmentary Qumran Lamentations scrolls do not cover Lam 3:21-33 (3QLam preserves 1:10-12 and 3:53-62; 4QLam preserves chs. 1-2; 5QLamᵃ/ᵇ preserve chs. 4-5). At Lam 3:22 MT reads 1cp תָמְנוּ ('we are not consumed'), whereas Syriac Peshitta and Targum reflect 3cp תַּמּוּ ('his mercies have not ceased'), and major LXX witnesses omit 3:22-24a while preserving 3:31-33 (rendering ענה via homonym ענה I as ἀπεκρίθη, 'answered', rather than 'afflicted'). For Hosea 11, Qumran 4Q82 (4QXIIᵍ) preserves fragmentary verses of Hos 11:2-11 aligned with proto-MT. LXX Hos 11:9 preserves διότι θεὸς ἐγώ εἰμι καὶ οὐκ ἄνθρωπος, ἐν σοὶ ἅγιος, while translating the difficult closing phrase וְלֹא אָבוֹא בְּעִיר ('not come in wrath/terror' or 'into a city') as οὐ μὴ εἰσέλθω εἰς πόλιν."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "זֹאת"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "אֵיךְ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Lamentations 3:33 and Hosea 11:9 portray God as delighting in affliction or acting with human-like vindictive fury",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Ruled Out\nLamentations 3:33 and Hosea 11:9 portray God as delighting in affliction or acting with human-like vindictive fury\nלֹא עִנָּה מִלִּבּוֹ explicitly denies willing delight in human suffering, and כִּי אֵל אָנֹכִי וְלֹא־אִישׁ explicitly defines divine holiness as rejecting mortal destructive vengefulness."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Lamentations 3:33 and Hosea 11:9 portray God as delighting in affliction or acting with human-like vindictive fury",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Ruled Out\nLamentations 3:33 and Hosea 11:9 portray God as delighting in affliction or acting with human-like vindictive fury\nלֹא עִנָּה מִלִּבּוֹ explicitly denies willing delight in human suffering, and כִּי אֵל אָנֹכִי וְלֹא־אִישׁ explicitly defines divine holiness as rejecting mortal destructive vengefulness."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Ruled Out. Hosea 11:8-9 depicts moral capriciousness that cancels covenant accountability",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Ruled Out\nHosea 11:8-9 depicts moral capriciousness that cancels covenant accountability\nDivine restraint is grounded in God's stable identity as אֵל ... קָדוֹשׁ rather than arbitrary whim, and the chapter retains real moral accountability for Israel's rebellion (11:5-7)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Apply exclusion of Hosea 11:8-9 depicts moral capriciousness that cancels covenant accountability",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Ruled Out\nHosea 11:8-9 depicts moral capriciousness that cancels covenant accountability\nDivine restraint is grounded in God's stable identity as אֵל ... קָדוֹשׁ rather than arbitrary whim, and the chapter retains real moral accountability for Israel's rebellion (11:5-7)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Divine rejection is bounded rather than endless because affliction never proceeds from God's willing heart",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Admissible\nDivine rejection is bounded rather than endless because affliction never proceeds from God's willing heart\nSupported by the universal human object בְנֵי־אִישׁ and the character-grounding כִּי clauses of 3:31-33, though extrapolating to universal final restoration requires further canonical premises."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Divine rejection is bounded rather than endless because affliction never proceeds from God's willing heart",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Admissible\nDivine rejection is bounded rather than endless because affliction never proceeds from God's willing heart\nSupported by the universal human object בְנֵי־אִישׁ and the character-grounding כִּי clauses of 3:31-33, though extrapolating to universal final restoration requires further canonical premises."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Exilic covenant promise that YHWH will not permanently abandon Judah without settling final eschatology",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Admissible\nExilic covenant promise that YHWH will not permanently abandon Judah without settling final eschatology\nDirectly fits the 586 BCE destruction context of Lamentations and the collective call to examine and return in 3:40-42."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Exilic covenant promise that YHWH will not permanently abandon Judah without settling final eschatology",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Admissible\nExilic covenant promise that YHWH will not permanently abandon Judah without settling final eschatology\nDirectly fits the 586 BCE destruction context of Lamentations and the collective call to examine and return in 3:40-42."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. God genuinely feels parental anguish in which compassion overturns destructive wrath",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Admissible\nGod genuinely feels parental anguish in which compassion overturns destructive wrath\nDirectly matches the vivid affective Niphal verbs נֶהְפַּךְ ... לִבִּי and נִכְמְרוּ נִחוּמָי in 11:8."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. God genuinely feels parental anguish in which compassion overturns destructive wrath",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Admissible\nGod genuinely feels parental anguish in which compassion overturns destructive wrath\nDirectly matches the vivid affective Niphal verbs נֶהְפַּךְ ... לִבִּי and נִכְמְרוּ נִחוּמָי in 11:8."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. Anthropopathic idiom expressing unchanging divine holiness contrasted with volatile human wrath",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Admissible\nAnthropopathic idiom expressing unchanging divine holiness contrasted with volatile human wrath\nDirectly supported by the causal transcendence clause כִּי אֵל אָנֹכִי וְלֹא־אִישׁ in 11:9, setting divine faithfulness apart from reactive mortal passion."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. Anthropopathic idiom expressing unchanging divine holiness contrasted with volatile human wrath",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ\nLinguistically Admissible\nAnthropopathic idiom expressing unchanging divine holiness contrasted with volatile human wrath\nDirectly supported by the causal transcendence clause כִּי אֵל אָנֹכִי וְלֹא־אִישׁ in 11:9, setting divine faithfulness apart from reactive mortal passion."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.008",
+    "hingeOrDomain": "Divine character, reluctant affliction, and compassion overturning wrath",
+    "title": "Not from his heart (lo innah mi-libbo) in Lamentations 3:21-33 and holy restraint in Hosea 11:8-9",
+    "sourceIds": [
+     "SRC.OT.WP.LAM.3.21-33",
+     "SRC.OT.WP.HOS.11.8-9"
+    ],
+    "language": "Hebrew",
+    "originalPhrase": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ / נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ",
+    "transliteration": "kî lōʾ yiznaḥ ləʿôlām ʾădōnāy ... kî lōʾ ʿinnāh millibbô wayyaggeh bənê-ʾîš / nehpak ʿālay libbî yaḥad nikmərû niḥûmāy ... kî ʾēl ʾānōkî wəlōʾ-ʾîš bəqirbəkā qādôš",
+    "morphologicalAndSyntacticAnalysis": "In Lam 3:31-33 three causal כִּי clauses order divine judgment under divine mercy: v. 31 denies permanent casting off (לֹא יִזְנַח לְעוֹלָם אֲדֹנָי, Qal imperfect 3ms), v. 32 contrasts causing grief (הוֹגָה, Hiphil perfect) with compassion (רִחַם, Piel perfect) according to abundant covenant mercies (כְּרֹב חֲסָדָיו, qere plural), and v. 33 states the character ground: כִּי לֹא עִנָּה מִלִּבּוֹ (Piel perfect 3ms of ענה II, 'afflict/humble', negated with מִלִּבּוֹ, 'from his heart / willingly'; cf. Num 16:28 לֹא מִלִּבִּי), paired with וַיַּגֶּה בְנֵי־אִישׁ ('or grieve mortals'). In Hos 11:8-9 YHWH's recoil from destroying Ephraim employs two Niphal perfects, נֶהְפַּךְ עָלַי לִבִּי ('my heart turns over within me') and נִכְמְרוּ נִחוּמָי ('my compassions grow intensely warm', cf. Gen 43:30; 1 Kgs 3:26). Verse 9 grounds refusal to unleash destructive anger directly in divine transcendence: כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ ('for I am God and not a mortal, the Holy One in your midst'), identifying holiness with refusal of vindictive human escalation.",
+    "secondTempleAndManuscriptEvidence": "Fragmentary Qumran Lamentations scrolls do not cover Lam 3:21-33 (3QLam preserves 1:10-12 and 3:53-62; 4QLam preserves chs. 1-2; 5QLamᵃ/ᵇ preserve chs. 4-5). At Lam 3:22 MT reads 1cp תָמְנוּ ('we are not consumed'), whereas Syriac Peshitta and Targum reflect 3cp תַּמּוּ ('his mercies have not ceased'), and major LXX witnesses omit 3:22-24a while preserving 3:31-33 (rendering ענה via homonym ענה I as ἀπεκρίθη, 'answered', rather than 'afflicted'). For Hosea 11, Qumran 4Q82 (4QXIIᵍ) preserves fragmentary verses of Hos 11:2-11 aligned with proto-MT. LXX Hos 11:9 preserves διότι θεὸς ἐγώ εἰμι καὶ οὐκ ἄνθρωπος, ἐν σοὶ ἅγιος, while translating the difficult closing phrase וְלֹא אָבוֹא בְּעִיר ('not come in wrath/terror' or 'into a city') as οὐ μὴ εἰσέλθω εἰς πόλιν.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.ECE008.R1",
+      "readingLabel": "Lamentations 3:33 and Hosea 11:9 portray God as delighting in affliction or acting with human-like vindictive fury",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "לֹא עִנָּה מִלִּבּוֹ explicitly denies willing delight in human suffering, and כִּי אֵל אָנֹכִי וְלֹא־אִישׁ explicitly defines divine holiness as rejecting mortal destructive vengefulness."
+     },
+     {
+      "readingId": "R.PHIL.ECE008.R2",
+      "readingLabel": "Hosea 11:8-9 depicts moral capriciousness that cancels covenant accountability",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "Divine restraint is grounded in God's stable identity as אֵל ... קָדוֹשׁ rather than arbitrary whim, and the chapter retains real moral accountability for Israel's rebellion (11:5-7)."
+     },
+     {
+      "readingId": "R.OTWP.LAM3.TEMPORAL_DISCIPLINE_NOT_ENDLESS",
+      "readingLabel": "Divine rejection is bounded rather than endless because affliction never proceeds from God's willing heart",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Supported by the universal human object בְנֵי־אִישׁ and the character-grounding כִּי clauses of 3:31-33, though extrapolating to universal final restoration requires further canonical premises."
+     },
+     {
+      "readingId": "R.OTWP.LAM3.COVENANT_EXILE_SCOPE",
+      "readingLabel": "Exilic covenant promise that YHWH will not permanently abandon Judah without settling final eschatology",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly fits the 586 BCE destruction context of Lamentations and the collective call to examine and return in 3:40-42."
+     },
+     {
+      "readingId": "R.OTWP.HOS11.RESPONSIVE_DIVINE_PATHOS",
+      "readingLabel": "God genuinely feels parental anguish in which compassion overturns destructive wrath",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly matches the vivid affective Niphal verbs נֶהְפַּךְ ... לִבִּי and נִכְמְרוּ נִחוּמָי in 11:8."
+     },
+     {
+      "readingId": "R.OTWP.HOS11.ANTHROPOPATHIC_MERCY_TRANSCENDENCE",
+      "readingLabel": "Anthropopathic idiom expressing unchanging divine holiness contrasted with volatile human wrath",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly supported by the causal transcendence clause כִּי אֵל אָנֹכִי וְלֹא־אִישׁ in 11:9, setting divine faithfulness apart from reactive mortal passion."
+     }
+    ],
+    "frictionResolutionSummary": "Lamentations 3 and Hosea 11 rule out sadistic affliction and vindictive divine rage while leaving classical impassibility versus responsive pathos open to metaphysical articulation. In the formal classical-attributes model, whenever moral verdicts express a pure, stable divine nature and the divine will acts faithfully to that nature, omnibenevolence follows without arbitrary decree.",
+    "formalWitnessTheorem": "DDF.Theology.ClassicalAttributesCoherence.benevolence_of_faithful_will",
+    "witnessModuleName": "DDF.Theology.ClassicalAttributesCoherence",
+    "witnessTypeSignature": "∀ {W : Type u_1} {Move : Type u_2} {Act : Type u_3} {Entity : Type u_4} (M : DDF.Theology.ClassicalAttributesCoherence.SourceModel W Move Act Entity), DDF.Theology.ClassicalAttributesCoherence.NatureAccount M → M.morals.FaithfulWill → M.morals.Omnibenevolent",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.OT.WP.LAM.3.21-33",
+     "kind": "Scripture",
+     "title": "Lamentations 3:21-33 (Steadfast mercies and reluctant affliction)",
+     "sourceDigest": "4c046aa13bdcf60ba347d5ffce60d4e4ed794162d78319da9bbc20178ee70a3b",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Lamentations 3:22, 31-33. MT Lamentations 3:22 reads first-person plural tāmnû (we are not consumed), while Syriac Peshitta and Targum point to third-person plural tammû (they have not ceased). Verses 31-33 explicitly deny perpetual casting off and willing affliction.",
+       "stability": "Both the denial of endless rejection and the covenant-exile context are clear; whether these words extend beyond Israel's exile to final judgment is contested."
+      },
+      {
+       "editionOrManuscript": "LXX, Lamentations 3:31-33",
+       "variantNote": "Major Greek manuscripts omit the first colon of Lamentations 3:22, while clearly preserving verses 31-33 (ouk eis ton aiōna apōsetai kyrios; ouk apekrithē apo kardias autou).",
+       "stability": "Strong ancient witness to the boundedness of divine rejection and grief."
+      }
+     ],
+     "blocks": "hbo/25-Lam.tlr|LAM 3:21-33",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.OT.WP.HOS.11.8-9",
+     "kind": "Scripture",
+     "title": "Hosea 11:8-9 (Divine compassion overturning wrath)",
+     "sourceDigest": "bbe45787c4a91ac8442e5d280524775a731d28cf90ddf63742c9f0f7f54c7917",
+     "witnesses": [
+      {
+       "editionOrManuscript": "BHS / MT",
+       "variantNote": "Hosea 11:8-9. YHWH defines his deity (for I am God and not a mortal, the Holy One in your midst) precisely as the reason he will not execute burning anger to total ruin.",
+       "stability": "The striking emotional imagery and explicit contrast with human anger are clear in MT; how this emotional language relates to God's unchanging nature is contested."
+      }
+     ],
+     "blocks": "hbo/28-HOS.tlr|HOS 11:8-9",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.ECE008.R1",
+     "sourceId": "SRC.OT.WP.LAM.3.21-33",
+     "label": "Lamentations 3:33 and Hosea 11:9 portray God as delighting in affliction or acting with human-like vindictive fury",
+     "originalBasis": "לֹא עִנָּה מִלִּבּוֹ explicitly denies willing delight in human suffering, and כִּי אֵל אָנֹכִי וְלֹא־אִישׁ explicitly defines divine holiness as rejecting mortal destructive vengefulness.",
+     "formalParameterTag": "philology.ruled_out.ece008.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PHIL.ECE008.R2",
+     "sourceId": "SRC.OT.WP.HOS.11.8-9",
+     "label": "Hosea 11:8-9 depicts moral capriciousness that cancels covenant accountability",
+     "originalBasis": "Divine restraint is grounded in God's stable identity as אֵל ... קָדוֹשׁ rather than arbitrary whim, and the chapter retains real moral accountability for Israel's rebellion (11:5-7).",
+     "formalParameterTag": "philology.ruled_out.ece008.r2",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTWP.LAM3.TEMPORAL_DISCIPLINE_NOT_ENDLESS",
+     "sourceId": "SRC.OT.WP.LAM.3.21-33",
+     "label": "The Lord does not cast off forever because he does not willingly afflict or grieve human beings from his heart",
+     "originalBasis": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי ... כִּי לֹא עִנָּה מִלִּבּוֹ grounds hope in the claim that divine grief-infliction is reluctant and bounded by abundant compassion",
+     "formalParameterTag": "finality.lam3.bounded_discipline_reluctant_affliction",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTWP.LAM3.COVENANT_EXILE_SCOPE",
+     "sourceId": "SRC.OT.WP.LAM.3.21-33",
+     "label": "Covenant-exile scope: promises that the Lord will not permanently abandon exiled Judah without deciding the final state of all people after death",
+     "originalBasis": "Immediate historical setting of Jerusalem's 586 BCE fall and covenantal repentance appeal (Lamentations 3:40-42), leaving final judgment of the impenitent outside its direct scope",
+     "formalParameterTag": "covenant.lam3.historical_exile_restoration_scope",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTWP.HOS11.RESPONSIVE_DIVINE_PATHOS",
+     "sourceId": "SRC.OT.WP.HOS.11.8-9",
+     "label": "Responsive divine pathos: God genuinely feels parental anguish and lets compassion overturn destructive wrath",
+     "originalBasis": "נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי placing stirred compassion at the center of YHWH's declaration as the Holy One in Ephraim's midst",
+     "formalParameterTag": "theology.hos11.responsive_divine_compassion_pathos",
+     "isContested": true
+    },
+    {
+     "readingId": "R.OTWP.HOS11.ANTHROPOPATHIC_MERCY_TRANSCENDENCE",
+     "sourceId": "SRC.OT.WP.HOS.11.8-9",
+     "label": "Human emotional figures express God's steadfast mercy in contrast to changeable human anger",
+     "originalBasis": "כִּי אֵל אָנֹכִי וְלֹא־אִישׁ ('for I am God and not a mortal') sets God's steadfast holiness apart from reactive human wrath",
+     "formalParameterTag": "theology.hos11.immutable_mercy_transcending_human_anger",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Lamentations 3:33 and Hosea 11:9 portray God as delighting in affliction or acting with human-like vindictive fury",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  },
+  {
+   "id": "Review2",
+   "description": "Apply exclusion of Hosea 11:8-9 depicts moral capriciousness that cancels covenant accountability",
+   "selected": [
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Divine rejection is bounded rather than endless because affliction never proceeds from God's willing heart",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Exilic covenant promise that YHWH will not permanently abandon Judah without settling final eschatology",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. God genuinely feels parental anguish in which compassion overturns destructive wrath",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. Anthropopathic idiom expressing unchanging divine holiness contrasted with volatile human wrath",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1",
+    "V2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "1c835bc229d73eaaa62b92a7a9c011264e5de08b0be3fc8d49b12d4a617ac386"
+  }
+ ]
+}

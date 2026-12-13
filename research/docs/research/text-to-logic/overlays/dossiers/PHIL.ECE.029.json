@@ -1,0 +1,540 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.029",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.029",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "445e141e606dd3dc9fa381a3b67f5b389bda3824b9066ba123d0f81022924ccd"
+    },
+    "text": "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.029 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.029",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "cd51733a85dd22c92b2be294d37a94114c32ca5d39828fccc0ecb1c94958c25f"
+    },
+    "text": "At Acts 5:33-42, P45 (extant at 5:30-39), Sinaiticus (א, 01), Alexandrinus (A, 02), and Vaticanus (B, 03) preserve Gamaliel's speech including the mention of Theudas before Judas the Galilean (5:36-37, standing in recognized chronological tension with Josephus Antiquities 20.97-99, which dates Theudas under procurator Fadus c. 44-46 CE). Codex Bezae (D, 05) expands 5:38-39 rhetorically ('without defiling your hands ... neither you nor kings nor tyrants can overthrow them'). At Acts 12:1-24, P45 (extant at 12:1-5, 13-22), א, A, B, and D preserve Peter's escape and Herod's Caesarean death (in 12:24 B reads τοῦ κυρίου where א, A, and D read τοῦ θεοῦ). Externally, Josephus (Antiquities 19.343-350) independently places Herod Agrippa I's sudden fatal illness in Caesarea (44 CE) immediately after crowd acclamation as a god, while differing on circumstantial details (Josephus describes a silver garment, an owl omen, and five days of abdominal pain rather than immediate παραχρῆμα strike and σκωληκόβρωτος).",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.029 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ACT 5:33",
+     "startToken": "44005033002",
+     "endToken": "44005033002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.SE7.ACTS.5.33-42, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "ACT 12:1",
+     "startToken": "44012001003",
+     "endToken": "44012001003",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.SE7.ACTS.12.1-24, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.029",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "9969f17dc82e44da42b64f6888e8337f2b13e693a92f77fe7a8d32c8c4a1638b"
+    },
+    "text": "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν\nLinguistically Admissible\nGamaliel advises the council to leave the apostles alone lest they fight against God\nDirectly anchored in ἐάσατε αὐτούς, the third-class vs. first-class conditional contrast (καταλυθήσεται / οὐ δυνήσεσθε καταλῦσαι), and hapax θεομάχοι across P45, א, A, and B.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.029 verdict 1, R.SE7.ACTS5.GAMALIEL_ANTI_COERCION_RESTRAINT, SRC.SE7.ACTS.5.33-42"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.029",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "87d9e8ae44fd5750b8e0f198bb2803744346e48ffe1e129133c8e96d6b14e152"
+    },
+    "text": "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν\nLinguistically Admissible\nActs links Herod Agrippa I's sudden death in Caesarea to accepting divine acclaim, matching Josephus's outline\nDirectly grounded in Acts 12:22-24 (P45, א, A, B, D) and independent convergence in main 44 CE Caesarean outline with Josephus Antiquities 19.343-350, while honestly registering differences in medical and circumstantial details.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.029 verdict 2, R.SE7.ACTS12.ANTI_APOTHEOSIS_AND_JOSEPHUS_CONVERGENCE, SRC.SE7.ACTS.12.1-24"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.029",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "b70ed60aef0a834e8449ce11fdcf1c14c7a474dcf662f112cb8e16595ea02401"
+    },
+    "text": "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν\nLinguistically Constrained\nGamaliel's conditional in Acts 5:38-39 establishes historical survival as an infallible truth test or fully halted council violence\nGamaliel speaks as a prudent Pharisaic councilor advocating judicial restraint against lethal suppression, not as an omniscient oracle, and v. 40 explicitly records that the Sanhedrin still flogged the apostles immediately afterward.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.029 verdict 3, PHIL.ECE.029.local.3, SRC.SE7.ACTS.5.33-42, SRC.SE7.ACTS.12.1-24"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν",
+      "senseId": "R.SE7.ACTS5.GAMALIEL_ANTI_COERCION_RESTRAINT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly anchored in ἐάσατε αὐτούς, the third-class vs. first-class conditional contrast (καταλυθήσεται / οὐ δυνήσεσθε καταλῦσαι), and hapax θεομάχοι across P45, א, A, and B.",
+    "citation": "PHIL.ECE.029 verdict 1, R.SE7.ACTS5.GAMALIEL_ANTI_COERCION_RESTRAINT, SRC.SE7.ACTS.5.33-42",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν",
+      "senseId": "R.SE7.ACTS12.ANTI_APOTHEOSIS_AND_JOSEPHUS_CONVERGENCE"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in Acts 12:22-24 (P45, א, A, B, D) and independent convergence in main 44 CE Caesarean outline with Josephus Antiquities 19.343-350, while honestly registering differences in medical and circumstantial details.",
+    "citation": "PHIL.ECE.029 verdict 2, R.SE7.ACTS12.ANTI_APOTHEOSIS_AND_JOSEPHUS_CONVERGENCE, SRC.SE7.ACTS.12.1-24",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Gamaliel speaks as a prudent Pharisaic councilor advocating judicial restraint against lethal suppression, not as an omniscient oracle, and v. 40 explicitly records that the Sanhedrin still flogged the apostles immediately afterward.",
+    "citation": "PHIL.ECE.029 verdict 3, PHIL.ECE.029.local.3, SRC.SE7.ACTS.5.33-42, SRC.SE7.ACTS.12.1-24",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν",
+      "senseId": "PHIL.ECE.029.local.3"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Gamaliel speaks as a prudent Pharisaic councilor advocating judicial restraint against lethal suppression, not as an omniscient oracle, and v. 40 explicitly records that the Sanhedrin still flogged the apostles immediately afterward.",
+    "citation": "PHIL.ECE.029 verdict 3, PHIL.ECE.029.local.3, SRC.SE7.ACTS.5.33-42, SRC.SE7.ACTS.12.1-24",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At Acts 5:33-42, P45 (extant at 5:30-39), Sinaiticus (א, 01), Alexandrinus (A, 02), and Vaticanus (B, 03) preserve Gamaliel's speech including the mention of Theudas before Judas the Galilean (5:36-37, standing in recognized chronological tension with Josephus Antiquities 20.97-99, which dates Theudas under procurator Fadus c. 44-46 CE). Codex Bezae (D, 05) expands 5:38-39 rhetorically ('without defiling your hands ... neither you nor kings nor tyrants can overthrow them'). At Acts 12:1-24, P45 (extant at 12:1-5, 13-22), א, A, B, and D preserve Peter's escape and Herod's Caesarean death (in 12:24 B reads τοῦ κυρίου where א, A, and D read τοῦ θεοῦ). Externally, Josephus (Antiquities 19.343-350) independently places Herod Agrippa I's sudden fatal illness in Caesarea (44 CE) immediately after crowd acclamation as a god, while differing on circumstantial details (Josephus describes a silver garment, an owl omen, and five days of abdominal pain rather than immediate παραχρῆμα strike and σκωληκόβρωτος)."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Gamaliel advises the council to leave the apostles alone lest they fight against God",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν\nLinguistically Admissible\nGamaliel advises the council to leave the apostles alone lest they fight against God\nDirectly anchored in ἐάσατε αὐτούς, the third-class vs. first-class conditional contrast (καταλυθήσεται / οὐ δυνήσεσθε καταλῦσαι), and hapax θεομάχοι across P45, א, A, and B."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Gamaliel advises the council to leave the apostles alone lest they fight against God",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν\nLinguistically Admissible\nGamaliel advises the council to leave the apostles alone lest they fight against God\nDirectly anchored in ἐάσατε αὐτούς, the third-class vs. first-class conditional contrast (καταλυθήσεται / οὐ δυνήσεσθε καταλῦσαι), and hapax θεομάχοι across P45, א, A, and B."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Acts links Herod Agrippa I's sudden death in Caesarea to accepting divine acclaim, matching Josephus's outline",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν\nLinguistically Admissible\nActs links Herod Agrippa I's sudden death in Caesarea to accepting divine acclaim, matching Josephus's outline\nDirectly grounded in Acts 12:22-24 (P45, א, A, B, D) and independent convergence in main 44 CE Caesarean outline with Josephus Antiquities 19.343-350, while honestly registering differences in medical and circumstantial details."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Acts links Herod Agrippa I's sudden death in Caesarea to accepting divine acclaim, matching Josephus's outline",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν\nLinguistically Admissible\nActs links Herod Agrippa I's sudden death in Caesarea to accepting divine acclaim, matching Josephus's outline\nDirectly grounded in Acts 12:22-24 (P45, א, A, B, D) and independent convergence in main 44 CE Caesarean outline with Josephus Antiquities 19.343-350, while honestly registering differences in medical and circumstantial details."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. Gamaliel's conditional in Acts 5:38-39 establishes historical survival as an infallible truth test or fully halted council violence",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν\nLinguistically Constrained\nGamaliel's conditional in Acts 5:38-39 establishes historical survival as an infallible truth test or fully halted council violence\nGamaliel speaks as a prudent Pharisaic councilor advocating judicial restraint against lethal suppression, not as an omniscient oracle, and v. 40 explicitly records that the Sanhedrin still flogged the apostles immediately afterward."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. Gamaliel's conditional in Acts 5:38-39 establishes historical survival as an infallible truth test or fully halted council violence",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν\nLinguistically Constrained\nGamaliel's conditional in Acts 5:38-39 establishes historical survival as an infallible truth test or fully halted council violence\nGamaliel speaks as a prudent Pharisaic councilor advocating judicial restraint against lethal suppression, not as an omniscient oracle, and v. 40 explicitly records that the Sanhedrin still flogged the apostles immediately afterward."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.029",
+    "hingeOrDomain": "Civic anti-coercion restraint, anti-apotheosis polemic, and Josephus historical convergence",
+    "title": "Gamaliel's anti-theomachoi restraint (Acts 5:33-42) and Herod Agrippa I's Caesarean death (Acts 12:1-24)",
+    "sourceIds": [
+     "SRC.SE7.ACTS.5.33-42",
+     "SRC.SE7.ACTS.12.1-24"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ἐάσατε αὐτούς· ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται· εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ δυνήσεσθε καταλῦσαι αὐτούς, μήποτε καὶ θεομάχοι εὑρεθῆτε / θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... γενόμενος σκωληκόβρωτος ἐξέψυξεν",
+    "transliteration": "easate autous; hoti ean ēi ex anthrōpōn hē boulē hautē ē to ergon touto, katalythēsetai; ei de ek theou estin, ou dynēsesthe katalysai autous, mēpote kai theomachoi heurethēte / theou phōnē kai ouk anthrōpou ... genomenos skōlēkobrōtos exepsyxen",
+    "morphologicalAndSyntacticAnalysis": "In Acts 5:38-39 the Pharisaic jurist Gamaliel counters the Sanhedrin's lethal rage (5:33) with aorist active imperative ἐάσατε αὐτούς ('leave them alone') grounded in a two-sided Greek conditional asymmetry: third-class ἐὰν ᾖ ('if it should be of human origin') takes future passive καταλυθήσεται ('it will come to nothing'), whereas first-class εἰ δὲ ἐκ θεοῦ ἐστιν ('if it is from God') warns οὐ δυνήσεσθε καταλῦσαι αὐτούς ('you will not be able to overthrow them'), closing with NT hapax legomenon θεομάχοι ('fighters against God', classical Greek motif from Euripides Bacchae and 2 Macc 7:19). Crucially, the narrative immediately notes in v. 40 that even while accepting Gamaliel's restraint against execution, the council flogged (δείραντες) and threatened the apostles before releasing them. In Acts 12:22-24 imperfect ἐπεφώνει reports the Caesarean crowd's acclamation of Herod Agrippa I, θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ('a god's voice and not a human's!'). Accepting divine praise without giving glory to God triggers immediate judgment (παραχρῆμα ... ἐπάταξεν ἄγγελος κυρίου), using compound NT hapax σκωληκόβρωτος ('eaten by worms', compare Antiochus IV in 2 Macc 9:9) and aorist ἐξέψυξεν ('breathed his last'), sharply contrasted in v. 24 with imperfect verbs for God's word: ηὔξανεν καὶ ἐπληθύνετο ('kept growing and multiplying').",
+    "secondTempleAndManuscriptEvidence": "At Acts 5:33-42, P45 (extant at 5:30-39), Sinaiticus (א, 01), Alexandrinus (A, 02), and Vaticanus (B, 03) preserve Gamaliel's speech including the mention of Theudas before Judas the Galilean (5:36-37, standing in recognized chronological tension with Josephus Antiquities 20.97-99, which dates Theudas under procurator Fadus c. 44-46 CE). Codex Bezae (D, 05) expands 5:38-39 rhetorically ('without defiling your hands ... neither you nor kings nor tyrants can overthrow them'). At Acts 12:1-24, P45 (extant at 12:1-5, 13-22), א, A, B, and D preserve Peter's escape and Herod's Caesarean death (in 12:24 B reads τοῦ κυρίου where א, A, and D read τοῦ θεοῦ). Externally, Josephus (Antiquities 19.343-350) independently places Herod Agrippa I's sudden fatal illness in Caesarea (44 CE) immediately after crowd acclamation as a god, while differing on circumstantial details (Josephus describes a silver garment, an owl omen, and five days of abdominal pain rather than immediate παραχρῆμα strike and σκωληκόβρωτος).",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SE7.ACTS5.GAMALIEL_ANTI_COERCION_RESTRAINT",
+      "readingLabel": "Gamaliel advises the council to leave the apostles alone lest they fight against God",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly anchored in ἐάσατε αὐτούς, the third-class vs. first-class conditional contrast (καταλυθήσεται / οὐ δυνήσεσθε καταλῦσαι), and hapax θεομάχοι across P45, א, A, and B."
+     },
+     {
+      "readingId": "R.SE7.ACTS12.ANTI_APOTHEOSIS_AND_JOSEPHUS_CONVERGENCE",
+      "readingLabel": "Acts links Herod Agrippa I's sudden death in Caesarea to accepting divine acclaim, matching Josephus's outline",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in Acts 12:22-24 (P45, א, A, B, D) and independent convergence in main 44 CE Caesarean outline with Josephus Antiquities 19.343-350, while honestly registering differences in medical and circumstantial details."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "Gamaliel's conditional in Acts 5:38-39 establishes historical survival as an infallible truth test or fully halted council violence",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Gamaliel speaks as a prudent Pharisaic councilor advocating judicial restraint against lethal suppression, not as an omniscient oracle, and v. 40 explicitly records that the Sanhedrin still flogged the apostles immediately afterward."
+     }
+    ],
+    "frictionResolutionSummary": "Acts 5:38-39 counsels restraint against violent suppression of rival religious movements lest rulers become θεομάχοι, while Acts 12:22-24 rejects royal self-deification with external outline convergence in Josephus (Antiquities 19.343-350). The formal divided-council theorem proves that neutral harm-floor law permits pluralism across rival views while showing that any positive oath-enforcement penalty violates civic neutrality.",
+    "formalWitnessTheorem": "DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.neutral_harm_floor_pluralism",
+    "witnessModuleName": "DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism",
+    "witnessTypeSignature": "Exists fun fine ↦ And (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Civic.NeutralLaw DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.capacity fine) (And (Ne (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.allocation Bool.false Bool.false).fst (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.allocation Bool.false Bool.true).fst) (And (Eq (fine (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.allocation Bool.false)) ((instOfNatNat 0).ofNat 0)) (And (Eq (fine (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.allocation Bool.true)) ((instOfNatNat 0).ofNat 0)) (And (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Civic.Reachable DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.capacity (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.allocation Bool.false) (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.allocation Bool.true)) (And (∀ (v : DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.Worldview), Eq (fine (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.crowd v)) ((instOfNatNat 1).ofNat 1)) (∀ (c : Bool) (v : DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.Worldview) (t : Nat), instLTNat.lt ((instOfNatNat 0).ofNat 0) t → Not (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Civic.NeutralLaw DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.DividedCouncil.capacity (DDF.LawAndEthics.FreedomOfConscienceAndCivicPluralism.Civic.oathFine fine c v t))))))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.SE7.ACTS.5.33-42",
+     "kind": "Scripture",
+     "title": "Acts 5:33-42: Gamaliel's counsel to the Sanhedrin and the flogging of the apostles",
+     "sourceDigest": "07de7251accfe16986752d469db661889b4ddf95e88d12708d3d98d99c14a0b4",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P45 / Sinaiticus (01) / Alexandrinus (02) / Vaticanus (03)",
+       "variantNote": "P45 (extant 5:30-39) and the primary Alexandrian uncials attest Gamaliel's counsel, including the reference to Theudas before Judas the Galilean in 5:36-37.",
+       "stability": "High stability in Alexandrian witnesses"
+      },
+      {
+       "editionOrManuscript": "Codex Bezae (05 / D) / Laudianus (08 / E)",
+       "variantNote": "Codex Bezae amplifies 5:38-39 ('without defiling your hands... neither you nor kings nor tyrants can overthrow them').",
+       "stability": "Western rhetorical expansion"
+      }
+     ],
+     "blocks": "grc/05-acts.tlr|ACT 5:33-42",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE7.ACTS.12.1-24",
+     "kind": "Scripture",
+     "title": "Acts 12:1-24: Herod Agrippa I's arrest of Peter, acclamation, and death",
+     "sourceDigest": "6fd59e7a8602918bfab7b7038da6b4b56d1881e4a1614f0ce0edb5eed574d903",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P45 / Sinaiticus (01) / Alexandrinus (02) / Vaticanus (03)",
+       "variantNote": "P45 (extant at 12:1-5, 13-22) and the primary uncials preserve both Peter's escape and Herod's Caesarean death; in 12:24 Vaticanus reads τοῦ κυρίου where 01, 02, and D read τοῦ θεοῦ.",
+       "stability": "High stability; minor genitive variation in 12:24"
+      },
+      {
+       "editionOrManuscript": "Codex Bezae (05 / D) / Laudianus (08 / E)",
+       "variantNote": "Codex Bezae adds vivid details to Peter's escape (descending seven steps, 12:10) and Herod's death, independently converging in main historical outline (44 CE, Caesarea) with Josephus, Antiquities 19.343-350.",
+       "stability": "External historical convergence on Herod Agrippa I's 44 CE death"
+      }
+     ],
+     "blocks": "grc/05-acts.tlr|ACT 12:1-24",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SE7.ACTS5.GAMALIEL_ANTI_COERCION_RESTRAINT",
+     "sourceId": "SRC.SE7.ACTS.5.33-42",
+     "label": "Gamaliel advises the council to leave the apostles alone lest they fight against God",
+     "originalBasis": "When the council wants to kill the apostles (5:33), Gamaliel warns ἐάσατε αὐτούς ('leave them alone', 5:38) on a two-sided conditional: a plan of human origin will fail (καταλυθήσεται), whereas one from God cannot be overthrown, μήποτε καὶ θεομάχοι εὑρεθῆτε ('lest you even be found fighting against God', 5:39).",
+     "formalParameterTag": "ethics.liberty.acts5_38_gamaliel_restraint_principle",
+     "isContested": true
+    },
+    {
+     "readingId": "R.SE7.ACTS12.ANTI_APOTHEOSIS_AND_JOSEPHUS_CONVERGENCE",
+     "sourceId": "SRC.SE7.ACTS.12.1-24",
+     "label": "Acts links Herod Agrippa I's sudden death in Caesarea to accepting divine acclaim, matching Josephus's outline",
+     "originalBasis": "Acts 12:22-23 reports that when the Caesarean crowd shouted 'the voice of a god and not of a human' and Herod did not give glory to God, he was struck and died, contrasted with the word of God growing and multiplying (12:24). Josephus (Antiquities 19.343-350) independently places Agrippa I's fatal abdominal collapse in Caesarea in 44 CE immediately after crowd acclamations calling him more than mortal.",
+     "formalParameterTag": "history.theology.acts12_23_herod_hubris_and_josephus_convergence",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a7d1f4f4caaf8e2983b69887da7f72ff1a041543db3fe209f3a52cd85fc6782a"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Gamaliel advises the council to leave the apostles alone lest they fight against God",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a7d1f4f4caaf8e2983b69887da7f72ff1a041543db3fe209f3a52cd85fc6782a"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Acts links Herod Agrippa I's sudden death in Caesarea to accepting divine acclaim, matching Josephus's outline",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a7d1f4f4caaf8e2983b69887da7f72ff1a041543db3fe209f3a52cd85fc6782a"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. Gamaliel's conditional in Acts 5:38-39 establishes historical survival as an infallible truth test or fully halted council violence",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a7d1f4f4caaf8e2983b69887da7f72ff1a041543db3fe209f3a52cd85fc6782a"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a7d1f4f4caaf8e2983b69887da7f72ff1a041543db3fe209f3a52cd85fc6782a"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a7d1f4f4caaf8e2983b69887da7f72ff1a041543db3fe209f3a52cd85fc6782a"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a7d1f4f4caaf8e2983b69887da7f72ff1a041543db3fe209f3a52cd85fc6782a"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a7d1f4f4caaf8e2983b69887da7f72ff1a041543db3fe209f3a52cd85fc6782a"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a7d1f4f4caaf8e2983b69887da7f72ff1a041543db3fe209f3a52cd85fc6782a"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a7d1f4f4caaf8e2983b69887da7f72ff1a041543db3fe209f3a52cd85fc6782a"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "a7d1f4f4caaf8e2983b69887da7f72ff1a041543db3fe209f3a52cd85fc6782a"
+  }
+ ]
+}

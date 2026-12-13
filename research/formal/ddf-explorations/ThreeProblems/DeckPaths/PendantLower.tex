@@ -1,0 +1,261 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newcommand{\conn}{\mathrm{conn}}
+\title{A sharp leading coefficient for causal decks with a fixed number of pendant paths}
+\author{DDF research notes}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+
+Let \(N_k\) count the least total size of a pair of nonisomorphic,
+nondual bounded orders with equal directed induced decks through \(k\)
+and the five Wave 18 profiles. The two bounds count toward the total.
+Let \(N_k^\conn\) additionally require both interiors to be connected
+in their comparability graphs. We give a lower bound when just one
+interior belongs to a specified class. The other interior is unrestricted.
+
+Fix a positive integer \(h_0\) and \(r\ge2\). For a height-two order
+without isolated points, write \(G\) for the undirected comparability
+graph. Write \(G^\ast\) for its bipartite complement between the
+intrinsic lower and upper ranks. In the class \(\mathcal A(h_0,r)\),
+at least one of \(G,G^\ast\) consists of a simple graph \(H\)
+of minimum degree at least two on \(h\le h_0\) vertices, with between
+one and \(r\) pendant paths. A pendant path of length \(a\ge1\)
+introduces \(a\) new vertices in a line and joins the first to a core
+vertex. Different paths may attach to the same core vertex.
+
+\begin{theorem}\label{th:order}
+Let a causal collision at deck size \(k\) have total size \(n\).
+If one interior belongs to \(\mathcal A(h_0,r)\) and \(k\ge h_0+4\), then
+\[
+             n-k\ \ge\ 2+\left\lceil\frac{k-h_0}{r-1}\right\rceil-r .
+\]
+This holds for disconnected cores as well. In the reconstructible
+range the directed decks and the joint degree profile determine the
+order up to isomorphism.
+For every fixed \(r\ge4\), put \(h_r=(r+2)2^r-3\).
+Restricting the causal minimum to pairs with at least one interior in
+\(\mathcal A(h_r,r)\) gives limiting ratio \(r/(r-1)\) to \(k\).
+The same limit holds if both interiors must belong to the class and
+both must be connected.
+\end{theorem}
+
+The underlying graph reconstruction result also gives a smaller card
+bound when one path carries a large proportion of the vertices.
+All deck counts below have multiplicity. Induced graphs are simple.
+
+\begin{theorem}\label{th:graph}
+Suppose \(G\) has the indicated core on \(h\) vertices and exactly
+\(a\ge1\) pendant paths. Write \(S=|V(G)|-h\), and let \(\ell\) be
+the length of a longest pendant path. Put \(s=k-h\). The decks through
+\(k\) determine \(G\) among all graphs of the same order whenever
+\[
+               s\ge4,\qquad S<2s,\qquad s\ge S-\ell+a .
+               \tag{1}
+\]
+\end{theorem}
+
+\begin{proof}
+The core is the unique induced copy of \(H\) in \(G\). Indeed, a
+vertex farthest from the core on any tail used by a putative copy
+has induced degree at most one. Thus a graph \(G'\) with the same
+decks has exactly one copy of \(H\) as well. Call these two copies
+the anchors. Counts of configurations using an anchor and at most
+\(s\) further vertices agree, including specifications that distinguish
+points or sum over embeddings of a labeled \(H\). To compute a count,
+sum the number of the specified configurations inside each card on
+the number of vertices in the configuration. Each occurrence has one
+union and is counted with its prescribed multiplicity.
+
+Every vertex outside the anchor in \(G'\) has degree at most two and
+at most one neighbor in the anchor. Three neighbors of an outside
+vertex would have a witness on the anchor together with at most four
+additional points. Two neighbors in the anchor need just one additional
+point. The first two moments determine the outside degree histogram.
+For \(j=0,1,2\),
+the sums of \(\binom{\deg x}{j}\) over outside \(x\) count marked
+vertices with chosen neighbors using at most three additional points.
+Descending subtraction recovers the three multiplicities. Hence there
+are no isolated outside vertices and exactly \(a\) outside vertices
+of degree one. There are also exactly \(a\) edges from the anchor to
+the outside, by counting them on the one-point extensions.
+
+The outside components are paths or cycles. A cycle has no attachment
+to the anchor. Attachments of a path can only occur at its endpoints,
+and an outside singleton can have only one attachment. Write \(c_i\)
+for the number of paths with \(i\) attachments. Counting attachment
+edges gives \(c_1+2c_2=a\). Counting outside vertices of degree one
+gives \(2c_0+c_1=a\). Therefore \(c_0=c_2\).
+
+A two-attachment component on \(j\le s\) outside vertices would be
+seen together with both attachments in the anchor extensions of size
+\(h+j\). No such path occurs in \(G\). An unattached path component
+on \(2\le j\le s-2\) is also detectable. For every induced outside
+\(j\)-vertex path \(T\) with no edge to the anchor, let \(b(T)\)
+be its number of distinct outside neighbors, excluding \(T\) itself.
+Each endpoint has at most one further neighbor and all internal points
+already have degree two, so \(b(T)\le2\). The expression
+\[
+     \sum_{u=0}^{2}(-1)^u\sum_T\binom{b(T)}{u}
+\]
+counts precisely the unattached path components of size \(j\). Its
+summands use at most \(s\) outside points. It vanishes in \(G\).
+An unattached singleton was already excluded. If \(c_2>0\), the two
+types of component therefore contribute at least \((s+1)+(s-1)=2s\)
+outside vertices. This contradicts (1), so \(c_2=c_0=0\).
+
+Every remaining outside cycle has size greater than \(s\), since a
+smaller one is visible. For \(1\le j\le s\) count the outside induced
+paths on \(j\) vertices with one attachment to the anchor, occurring
+at an endpoint. This counts one initial segment for each pendant path
+of length at least \(j\). Write \(T_j\) for the count. If \(T_s>0\),
+there is a pendant path of length at least \(s\), leaving fewer than
+\(s\) vertices for a cycle. If \(T_s=0\), every pendant path is shorter
+than \(s\) in both graphs. Their combined size is
+\(\sum_{j=1}^{s-1}T_j=S\), again leaving no room for a cycle.
+Consequently \(G'\) also consists exactly of its anchor and \(a\)
+pendant paths.
+
+Label the paths of \(G\) by \(1,\ldots,a\), and denote their lengths
+by \(\lambda_i\), choosing \(\lambda_a=\ell\). Preserve their
+attachment vertices in a labeled copy of \(H\). For positive truncation
+lengths \(b_i\), count the induced injections of this labeled core
+with its \(a\) labeled paths of lengths \(b_i\). In either graph this is
+the number \(E(b)\) of choices of a core isomorphism and a bijection of
+the \(a\) tails respecting the attachments, for which each target
+length is at least \(b_i\). Once the core and the tail bijection are
+chosen, the images of the successive vertices of each initial segment
+are forced. This accounts for every automorphism, including exchanges
+of paths at a common core vertex.
+
+Take \(b_i=\lambda_i\) for \(i<a\), \(b_a=1\).
+For \(J\subseteq\{1,\ldots,a-1\}\) add one to the entries in \(J\).
+Each count \(E(b+\mathbf1_J)\) uses at most
+\(h+S-\ell+1+(a-1)\le k\) vertices. The alternating sum
+\[
+   \sum_{J\subseteq\{1,\ldots,a-1\}}(-1)^{|J|}E(b+\mathbf1_J)
+   \tag{2}
+\]
+counts the bijections for which all of the first \(a-1\) target lengths
+are exactly \(\lambda_i\). A bijection with an excess in any of those
+coordinates contributes zero. The identity contributes in \(G\), so
+(2) is positive in \(G'\). The last target length is now fixed by
+the common number \(S\) of outside vertices. The resulting map
+extends over the entire graph.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:order}]
+First remove the two bounds. At each card size the contributions from
+cards containing a bound are obtained from the smaller interior decks
+by adjoining the selected bounds, so subtraction recovers all interior
+decks. The bounded degree profile gives the interior profile by removing
+two fixed pairs and subtracting one from each remaining coordinate.
+The recovered three-deck excludes an interior chain of size three in
+the mate. The common profile excludes isolates and gives the two rank
+sizes in both interiors.
+
+For both candidate graphs recover counts with the two ranks
+specified, including patterns with isolated vertices. For a labeled
+bipartite pattern, an edge-preserving injection of its nonisolated
+part forces every point to the specified rank by its orientation.
+Count these injections inside the directed cards on that many points.
+Then assign any isolated pattern points to unused vertices of their
+required ranks using the known rank sizes. Inclusion and exclusion over
+optional cross-rank edges gives induced rank-specified counts. Taking
+the cross-rank complement on each such pattern also gives the
+rank-specified missing-graph deck. Forgetting ranks recovers the
+corresponding ordinary graph deck in either case.
+
+Apply the recognition argument of Theorem~\ref{th:graph} to either
+available graph. In (2) use the rank-specified counts \(E(b)\),
+using the colors of the source core. Every injection counted this way
+preserves the core colors, and the colors on each initial path segment
+are determined by its attachment vertex. The same finite difference
+therefore gives a color-preserving isomorphism on the entire order.
+This also prevents independent color reversals on disconnected
+components. In the complement case the isomorphism preserves all
+cross-rank nonedges, which are the order comparisons. It extends
+to the bounds.
+
+Let \(a\le r\) be the actual number of tails, \(s=k-h\) and \(S=n-2-h\).
+If \(S<2s\), a collision requires \(s<S-\ell+a\), so
+\[
+          s < \left\lfloor\frac{(r-1)S}{r}\right\rfloor+r
+\]
+using \(\ell\ge\lceil S/a\rceil\ge\lceil S/r\rceil\).
+If \(S\ge2s\), the same strict inequality holds because \(r\ge2\).
+Integrality gives \((r-1)S\ge r(s-r+1)\), hence
+\[
+      S-s\ge \left\lceil\frac{s}{r-1}\right\rceil-r .
+\]
+Adding the two bounds and using \(h\le h_0\) proves the inequality.
+
+For sharpness, take the subdivided signed-face orders of
+\path{Core/Arms.tex} and \path{DeckPaths/FoldAsymptotic.lean}
+with \(r\) labels and \(L=\lfloor k/(r-1)\rfloor+1\) for \(k\ge r-1\).
+Their missing-comparison graphs have \(r\) pendant paths of lengths
+\(L,L+1,\ldots,L+r-1\). After removal of the paths the subdivided core
+has \(h_r=(r+2)2^r-3\) vertices. Its subdivision vertices have degree
+two and each signed face has degree at least \(r-1\). Every face reaches
+a singleton by deleting labels. The two singleton signs on one label
+are linked, and the two-label faces connect every pair of singleton
+labels. Hence the core is connected. The two interiors are connected,
+match all five profiles and directed decks through \(k\), and are
+neither isomorphic nor dual. Their total size is
+\[
+       h_r+2+r\bigl(\lfloor k/(r-1)\rfloor+1\bigr)+\binom r2 .
+\]
+This proves the matching upper coefficient for both restrictions.
+\end{proof}
+
+\begin{corollary}
+If one interior has \(q\) isolated points and its remaining order belongs
+to \(\mathcal A(h_0,r)\), the lower bound on \(n-k\) increases by \(q\).
+\end{corollary}
+\begin{proof}
+The degree profile supplies the same \(q\) in the mate. In a card
+of size \(j\), choosing \(i\) of these isolated points appends \(i\)
+isolates to an interior card of size \(j-i\) with multiplicity
+\(\binom qi\). Subtract all contributions with \(i>0\) by induction on
+\(j\). The remaining orders have equal decks and degree profiles and
+the same total size \(n-2-q\). The reconstruction proof applies to them,
+and any isomorphism extends over the isolated points and both bounds.
+\end{proof}
+
+\paragraph{A finite window for the signed family.}
+For fixed \(r\ge4,L\ge2\), let \(j\) be the first directed deck size
+separating the two signed orders. Their equal degree profiles are
+already known. The construction and Theorem~\ref{th:graph} give
+\[
+ (r-1)L\ \le j\ \le (r-1)L+h_r+\binom r2+1 .
+\]
+Indeed \(S=rL+\binom r2\) and \(\ell=L+r-1\) make the asserted upper
+card size \(h_r+S-\ell+r\). Here \(S<2(S-\ell+r)\).
+If all smaller directed decks agreed at this size, rank-complement
+recovery would give an isomorphism or duality, contrary to separation.
+
+\paragraph{Scope.}
+The lower bound holds for every choice of core of the specified size
+and all placements and lengths of the tails. Its fixed-\(r\) leading
+coefficient is attained within the class. The unrestricted causal
+minimum can use growing cores and growing numbers of tails.
+
+\paragraph{Checks.}
+\texttt{check\_pendant.py} enumerates all extensions of a fixed
+\(k\)-card for six examples, including a two-deletion instance
+and a disconnected core. All eleven matching extensions are isomorphic
+to their targets. It also separates an independent orientation reversal
+on two four-cycle cores with equal rank-specified degree profiles.
+It separately checks 43,322 combinations of outside path and cycle
+components and card sizes, of which 1,486 have the signatures of
+pendant configurations. It uses exact integers and canonical uncolored
+graph codes. The general reconstruction argument is the proof above.
+The exact-length recovery in (2) has a separate kernel proof in
+\path{PendantFlags.lean}, including the last-length sum and independent
+assignment multiplicities in the two graphs.
+\end{document}

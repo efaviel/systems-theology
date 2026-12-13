@@ -1,0 +1,802 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.ECE.030",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.030",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "0923599c49088b22d8380f694d5ad4c09b4ba340c66293284dc0e29355cbdfe9"
+    },
+    "text": "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.030 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.030",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "2e3fbd04be11cc985c8df41c261f55359a38455402ce74ccf0f30c0f39af245b"
+    },
+    "text": "At 2 Cor 2:5-11, P46, Sinaiticus (א, 01), Alexandrinus (A, 02, fully extant here before its lacuna begins at 2 Cor 4:13), and Vaticanus (B, 03) agree completely on ἱκανόν, ἐπιτιμία, χαρίσασθαι, and κυρῶσαι ἀγάπην. At Phlm 1-7, Sinaiticus (א), Alexandrinus (A), and Claromontanus (D, 06) solidly attest the public house-assembly address and Ἀπφίᾳ τῇ ἀδελφῇ (against later τῇ ἀγαπητῇ; Vaticanus B lacks Philemon and P46 breaks off prior to Philemon; in v. 6 א and D* read ἐν ἡμῖν while A and C read ἐν ὑμῖν). At 3 John 12-15, א, A, and B unanimously preserve Demetrius's threefold commendation and closing greetings. At 1 Pet 3:1-7, P72, א, A, and B unanimously attest the command to honor wives lest prayer be hindered; א and B read dative συγκληρονόμοις (NA28, 'as to co-heirs') whereas P72 and A read nominative συγκληρονόμοι ('as being co-heirs together'), affirming joint inheritance of the grace of life under either grammatical case.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.030 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "2CO 2:5",
+     "startToken": "47002005002",
+     "endToken": "47002005002",
+     "sourceHash": "d6c001e593b85903ce0f88db2e8528129ed3ad14b9128367f84076977144974d"
+    },
+    "text": "δέ",
+    "status": "extant",
+    "editionRef": "SRC.SE8.2COR.2.5-11, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "PHM 1:1",
+     "startToken": "57001001001",
+     "endToken": "57001001001",
+     "sourceHash": "65b92665573570d46dda3d20e39d58bbd96963805b20a46df6bded08ea5b9263"
+    },
+    "text": "Παῦλος",
+    "status": "extant",
+    "editionRef": "SRC.SE8.PHLM.1-7, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "3JN 1:12",
+     "startToken": "64001012001",
+     "endToken": "64001012001",
+     "sourceHash": "a5297a2696851bff51a305a8fa6d256f2b4b479d4e750247484b6ce3fe08421c"
+    },
+    "text": "Δημήτριος",
+    "status": "extant",
+    "editionRef": "SRC.SE8.3JOHN.12-15, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S3B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "1PE 3:1",
+     "startToken": "60003001002",
+     "endToken": "60003001002",
+     "sourceHash": "1ec33db6ed622d77ce5a2d8cb62d7d7d806fc1818708ab855a27b1e80354c06b"
+    },
+    "text": "γυνή",
+    "status": "extant",
+    "editionRef": "SRC.SE8.1PET.3.1-7, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.030",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "31b16187d6daf466b514dff4448fe717aeef520fac1d3e4846b604edb83bf346"
+    },
+    "text": "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Admissible\nOnce majority censure is enough, the assembly must forgive and publicly reaffirm love\nDirectly grounded in ἱκανὸν ... ἡ ἐπιτιμία, χαρίσασθαι, παρακαλέσαι, legal ratification verb κυρῶσαι ἀγάπην, and ἵνα μὴ πλεονεκτηθῶμεν across P46, א, A, and B.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.030 verdict 1, R.SE8.2COR2.RESTORATIVE_BOUND, SRC.SE8.2COR.2.5-11"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.030",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "61d16fd68982ac5d2bf2e4be69de58b5da87131f289a2b6f89730fb8821939d0"
+    },
+    "text": "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Admissible\nAddressing Apphia, Archippus, and the house assembly places the request for Onesimus before the whole congregation\nDirectly follows the explicit epistolary salutation naming Apphia, Archippus, and τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ (vv. 1-2) across א, A, and D.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.030 verdict 2, R.SE8.PHLM1.PUBLIC_ACCOUNTABILITY, SRC.SE8.PHLM.1-7"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.030",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "05e0550534abff9f6ac4df6c129e6b5256dd7a1b5f677b134183441e689c77c9"
+    },
+    "text": "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Admissible\nDemetrius is commended by multiple witnesses, and the elder prefers face-to-face speech and greetings by name\nDirectly anchored in the threefold witness clause of v. 12 (ὑπὸ πάντων, ὑπὸ αὐτῆς τῆς ἀληθείας, ἡμεῖς δὲ μαρτυροῦμεν), στόμα πρὸς στόμα (v. 14), and κατ᾽ ὄνομα (v. 15) in א, A, and B.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.030 verdict 3, R.SE8.3JOHN12.MULTI_WITNESS_TRUST, SRC.SE8.3JOHN.12-15"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.030",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "4f8ad35c70c9dbabf60bb6ed8fff71eb896a8272ca8bec3f4357d78d47e0bd67"
+    },
+    "text": "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Admissible\nHusbands are bound to live with wives according to knowledge and honor them as co-heirs lest prayer be hindered\nDirectly grounded in συνοικοῦντες κατὰ γνῶσιν, hapax ἀπονέμοντες τιμήν, shared συγκληρονόμοις / συγκληρονόμοι χάριτος ζωῆς, and εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν across P72, א, A, and B, while noting the asymmetric household frame of 3:1-6.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.030 verdict 4, R.SE8.1PET3.COHEIR_DIGNITY, SRC.SE8.1PET.3.1-7"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.ECE.030",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "0dc5491beea1c625c89bd0ccc758501ba91511e7a27a2f71ca36ab99bb8a9e34"
+    },
+    "text": "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Constrained\n1 Peter 3:7's phrase ὡς ἀσθενεστέρῳ σκεύει ('as a weaker vessel') asserts moral or spiritual inferiority of women\nThe comparative phrase stands syntactically inside an exhortation to bestow honor (ἀπονέμοντες τιμήν) and is immediately balanced by equal spiritual standing (συγκληρονόμοις χάριτος ζωῆς); reading physical or social vulnerability as spiritual inferiority conflicts with the verse's own co-heir predicate.",
+    "status": "extant",
+    "editionRef": "PHIL.ECE.030 verdict 5, PHIL.ECE.030.local.5, SRC.SE8.2COR.2.5-11, SRC.SE8.PHLM.1-7, SRC.SE8.3JOHN.12-15, SRC.SE8.1PET.3.1-7"
+   }
+  ],
+  "tags": [
+   {
+    "id": "R1",
+    "action": {
+     "selectSense": {
+      "site": "decision1",
+      "lemmaName": "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν",
+      "senseId": "R.SE8.2COR2.RESTORATIVE_BOUND"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in ἱκανὸν ... ἡ ἐπιτιμία, χαρίσασθαι, παρακαλέσαι, legal ratification verb κυρῶσαι ἀγάπην, and ἵνα μὴ πλεονεκτηθῶμεν across P46, א, A, and B.",
+    "citation": "PHIL.ECE.030 verdict 1, R.SE8.2COR2.RESTORATIVE_BOUND, SRC.SE8.2COR.2.5-11",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν",
+      "senseId": "R.SE8.PHLM1.PUBLIC_ACCOUNTABILITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly follows the explicit epistolary salutation naming Apphia, Archippus, and τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ (vv. 1-2) across א, A, and D.",
+    "citation": "PHIL.ECE.030 verdict 2, R.SE8.PHLM1.PUBLIC_ACCOUNTABILITY, SRC.SE8.PHLM.1-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν",
+      "senseId": "R.SE8.3JOHN12.MULTI_WITNESS_TRUST"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly anchored in the threefold witness clause of v. 12 (ὑπὸ πάντων, ὑπὸ αὐτῆς τῆς ἀληθείας, ἡμεῖς δὲ μαρτυροῦμεν), στόμα πρὸς στόμα (v. 14), and κατ᾽ ὄνομα (v. 15) in א, A, and B.",
+    "citation": "PHIL.ECE.030 verdict 3, R.SE8.3JOHN12.MULTI_WITNESS_TRUST, SRC.SE8.3JOHN.12-15",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν",
+      "senseId": "R.SE8.1PET3.COHEIR_DIGNITY"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly grounded in συνοικοῦντες κατὰ γνῶσιν, hapax ἀπονέμοντες τιμήν, shared συγκληρονόμοις / συγκληρονόμοι χάριτος ζωῆς, and εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν across P72, א, A, and B, while noting the asymmetric household frame of 3:1-6.",
+    "citation": "PHIL.ECE.030 verdict 4, R.SE8.1PET3.COHEIR_DIGNITY, SRC.SE8.1PET.3.1-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q5",
+    "action": {
+     "selectWitness": {
+      "site": "decision5",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. The comparative phrase stands syntactically inside an exhortation to bestow honor (ἀπονέμοντες τιμήν) and is immediately balanced by equal spiritual standing (συγκληρονόμοις χάριτος ζωῆς); reading physical or social vulnerability as spiritual inferiority conflicts with the verse's own co-heir predicate.",
+    "citation": "PHIL.ECE.030 verdict 5, PHIL.ECE.030.local.5, SRC.SE8.2COR.2.5-11, SRC.SE8.PHLM.1-7, SRC.SE8.3JOHN.12-15, SRC.SE8.1PET.3.1-7",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν",
+      "senseId": "PHIL.ECE.030.local.5"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "The comparative phrase stands syntactically inside an exhortation to bestow honor (ἀπονέμοντες τιμήν) and is immediately balanced by equal spiritual standing (συγκληρονόμοις χάριτος ζωῆς); reading physical or social vulnerability as spiritual inferiority conflicts with the verse's own co-heir predicate.",
+    "citation": "PHIL.ECE.030 verdict 5, PHIL.ECE.030.local.5, SRC.SE8.2COR.2.5-11, SRC.SE8.PHLM.1-7, SRC.SE8.3JOHN.12-15, SRC.SE8.1PET.3.1-7",
+    "requires": [
+     "Q5"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "At 2 Cor 2:5-11, P46, Sinaiticus (א, 01), Alexandrinus (A, 02, fully extant here before its lacuna begins at 2 Cor 4:13), and Vaticanus (B, 03) agree completely on ἱκανόν, ἐπιτιμία, χαρίσασθαι, and κυρῶσαι ἀγάπην. At Phlm 1-7, Sinaiticus (א), Alexandrinus (A), and Claromontanus (D, 06) solidly attest the public house-assembly address and Ἀπφίᾳ τῇ ἀδελφῇ (against later τῇ ἀγαπητῇ; Vaticanus B lacks Philemon and P46 breaks off prior to Philemon; in v. 6 א and D* read ἐν ἡμῖν while A and C read ἐν ὑμῖν). At 3 John 12-15, א, A, and B unanimously preserve Demetrius's threefold commendation and closing greetings. At 1 Pet 3:1-7, P72, א, A, and B unanimously attest the command to honor wives lest prayer be hindered; א and B read dative συγκληρονόμοις (NA28, 'as to co-heirs') whereas P72 and A read nominative συγκληρονόμοι ('as being co-heirs together'), affirming joint inheritance of the grace of life under either grammatical case."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "δέ"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "Παῦλος"
+      ]
+     },
+     {
+      "site": "S2B0",
+      "status": "extant",
+      "contains": [
+       "Δημήτριος"
+      ]
+     },
+     {
+      "site": "S3B0",
+      "status": "extant",
+      "contains": [
+       "γυνή"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Admissible. Once majority censure is enough, the assembly must forgive and publicly reaffirm love",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Admissible\nOnce majority censure is enough, the assembly must forgive and publicly reaffirm love\nDirectly grounded in ἱκανὸν ... ἡ ἐπιτιμία, χαρίσασθαι, παρακαλέσαι, legal ratification verb κυρῶσαι ἀγάπην, and ἵνα μὴ πλεονεκτηθῶμεν across P46, א, A, and B."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Test reading. Once majority censure is enough, the assembly must forgive and publicly reaffirm love",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Admissible\nOnce majority censure is enough, the assembly must forgive and publicly reaffirm love\nDirectly grounded in ἱκανὸν ... ἡ ἐπιτιμία, χαρίσασθαι, παρακαλέσαι, legal ratification verb κυρῶσαι ἀγάπην, and ἵνα μὴ πλεονεκτηθῶμεν across P46, א, A, and B."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Addressing Apphia, Archippus, and the house assembly places the request for Onesimus before the whole congregation",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Admissible\nAddressing Apphia, Archippus, and the house assembly places the request for Onesimus before the whole congregation\nDirectly follows the explicit epistolary salutation naming Apphia, Archippus, and τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ (vv. 1-2) across א, A, and D."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Addressing Apphia, Archippus, and the house assembly places the request for Onesimus before the whole congregation",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Admissible\nAddressing Apphia, Archippus, and the house assembly places the request for Onesimus before the whole congregation\nDirectly follows the explicit epistolary salutation naming Apphia, Archippus, and τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ (vv. 1-2) across א, A, and D."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Admissible. Demetrius is commended by multiple witnesses, and the elder prefers face-to-face speech and greetings by name",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Admissible\nDemetrius is commended by multiple witnesses, and the elder prefers face-to-face speech and greetings by name\nDirectly anchored in the threefold witness clause of v. 12 (ὑπὸ πάντων, ὑπὸ αὐτῆς τῆς ἀληθείας, ἡμεῖς δὲ μαρτυροῦμεν), στόμα πρὸς στόμα (v. 14), and κατ᾽ ὄνομα (v. 15) in א, A, and B."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test reading. Demetrius is commended by multiple witnesses, and the elder prefers face-to-face speech and greetings by name",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Admissible\nDemetrius is commended by multiple witnesses, and the elder prefers face-to-face speech and greetings by name\nDirectly anchored in the threefold witness clause of v. 12 (ὑπὸ πάντων, ὑπὸ αὐτῆς τῆς ἀληθείας, ἡμεῖς δὲ μαρτυροῦμεν), στόμα πρὸς στόμα (v. 14), and κατ᾽ ὄνομα (v. 15) in א, A, and B."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Husbands are bound to live with wives according to knowledge and honor them as co-heirs lest prayer be hindered",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Admissible\nHusbands are bound to live with wives according to knowledge and honor them as co-heirs lest prayer be hindered\nDirectly grounded in συνοικοῦντες κατὰ γνῶσιν, hapax ἀπονέμοντες τιμήν, shared συγκληρονόμοις / συγκληρονόμοι χάριτος ζωῆς, and εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν across P72, א, A, and B, while noting the asymmetric household frame of 3:1-6."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Husbands are bound to live with wives according to knowledge and honor them as co-heirs lest prayer be hindered",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Admissible\nHusbands are bound to live with wives according to knowledge and honor them as co-heirs lest prayer be hindered\nDirectly grounded in συνοικοῦντες κατὰ γνῶσιν, hapax ἀπονέμοντες τιμήν, shared συγκληρονόμοις / συγκληρονόμοι χάριτος ζωῆς, and εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν across P72, א, A, and B, while noting the asymmetric household frame of 3:1-6."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Constrained. 1 Peter 3:7's phrase ὡς ἀσθενεστέρῳ σκεύει ('as a weaker vessel') asserts moral or spiritual inferiority of women",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Constrained\n1 Peter 3:7's phrase ὡς ἀσθενεστέρῳ σκεύει ('as a weaker vessel') asserts moral or spiritual inferiority of women\nThe comparative phrase stands syntactically inside an exhortation to bestow honor (ἀπονέμοντες τιμήν) and is immediately balanced by equal spiritual standing (συγκληρονόμοις χάριτος ζωῆς); reading physical or social vulnerability as spiritual inferiority conflicts with the verse's own co-heir predicate."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test subject to the recorded constraint. 1 Peter 3:7's phrase ὡς ἀσθενεστέρῳ σκεύει ('as a weaker vessel') asserts moral or spiritual inferiority of women",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν\nLinguistically Constrained\n1 Peter 3:7's phrase ὡς ἀσθενεστέρῳ σκεύει ('as a weaker vessel') asserts moral or spiritual inferiority of women\nThe comparative phrase stands syntactically inside an exhortation to bestow honor (ἀπονέμοντες τιμήν) and is immediately balanced by equal spiritual standing (συγκληρονόμοις χάριτος ζωῆς); reading physical or social vulnerability as spiritual inferiority conflicts with the verse's own co-heir predicate."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.ECE.030",
+    "hingeOrDomain": "Bounded restorative discipline, public house-church accountability, multi-witness trust, and co-heir household honor",
+    "title": "Restorative sufficiency (2 Cor 2:5-11), public house address (Phlm 1-7), multi-witness trust (3 John 12-15), and co-heir honor (1 Pet 3:1-7)",
+    "sourceIds": [
+     "SRC.SE8.2COR.2.5-11",
+     "SRC.SE8.PHLM.1-7",
+     "SRC.SE8.3JOHN.12-15",
+     "SRC.SE8.1PET.3.1-7"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ἱκανὸν τῷ τοιούτῳ ἡ ἐπιτιμία αὕτη ... κυρῶσαι εἰς αὐτὸν ἀγάπην / τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ / Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας ... στόμα πρὸς στόμα / συνοικοῦντες κατὰ γνῶσιν ... ἀπονέμοντες τιμήν, ὡς καὶ συγκληρονόμοις χάριτος ζωῆς εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν",
+    "transliteration": "hikanon tōi toioutōi hē epitimia hautē ... kyrōsai eis auton agapēn / tēi kat' oikon sou ekklēsiai / Dēmētriōi memartyrētai hypo pantōn kai hypo autēs tēs alētheias ... stoma pros stoma / synoikountes kata gnōsin ... aponemontes timēn, hōs kai synklēronomois charitos zōēs eis to mē enkoptesthai tas proseuchas hymōn",
+    "morphologicalAndSyntacticAnalysis": "Four New Testament epistles specify concrete structural accountability inside assemblies and households. In 2 Cor 2:6-11 Paul bounds communal censure using predicate adjective ἱκανόν ('sufficient') with NT hapax ἐπιτιμία ('formal censure/penalty') imposed by the majority (ὑπὸ τῶν πλειόνων), instructing the church to forgive (χαρίσασθαι), console (παρακαλέσαι), and formally ratify love using legal aorist infinitive κυρῶσαι ('confirm by public resolution', v. 8), lest excessive grief swallow the offender and Satan outwit (πλεονεκτηθῶμεν, v. 11) the assembly through punitive unforgivingness. In Phlm 1-2 Paul intentionally widens his appeal regarding Onesimus beyond a private patron-client note by addressing Apphia the sister, Archippus the fellow soldier (συστρατιώτῃ), and τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ ('the assembly in your house'), placing Philemon's conduct under audible communal witness alongside fellowship in faith (κοινωνία τῆς πίστεώς σου, v. 6). In 3 John 12-15, directly countering Diotrephes' unilateral exclusions (vv. 9-10), perfect passive μεμαρτύρηται joins three witnesses for Demetrius (ὑπὸ πάντων, ὑπὸ αὐτῆς τῆς ἀληθείας, and ἡμεῖς δὲ μαρτυροῦμεν), followed by LXX Num 12:8's face-to-face idiom στόμα πρὸς στόμα (v. 14) and personal greetings κατ᾽ ὄνομα ('by name', v. 15). In 1 Pet 3:7, following asymmetric household exhortations to wives (vv. 1-6), husbands are bound by imperatival participles συνοικοῦντες κατὰ γνῶσιν ('living together according to understanding') and NT hapax ἀπονέμοντες τιμήν ('bestowing honor') upon wives named συγκληρονόμοις χάριτος ζωῆς ('co-heirs of the grace of life'), reinforced by the stark consequence clause εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν ('so that your prayers may not be hindered/cut off').",
+    "secondTempleAndManuscriptEvidence": "At 2 Cor 2:5-11, P46, Sinaiticus (א, 01), Alexandrinus (A, 02, fully extant here before its lacuna begins at 2 Cor 4:13), and Vaticanus (B, 03) agree completely on ἱκανόν, ἐπιτιμία, χαρίσασθαι, and κυρῶσαι ἀγάπην. At Phlm 1-7, Sinaiticus (א), Alexandrinus (A), and Claromontanus (D, 06) solidly attest the public house-assembly address and Ἀπφίᾳ τῇ ἀδελφῇ (against later τῇ ἀγαπητῇ; Vaticanus B lacks Philemon and P46 breaks off prior to Philemon; in v. 6 א and D* read ἐν ἡμῖν while A and C read ἐν ὑμῖν). At 3 John 12-15, א, A, and B unanimously preserve Demetrius's threefold commendation and closing greetings. At 1 Pet 3:1-7, P72, א, A, and B unanimously attest the command to honor wives lest prayer be hindered; א and B read dative συγκληρονόμοις (NA28, 'as to co-heirs') whereas P72 and A read nominative συγκληρονόμοι ('as being co-heirs together'), affirming joint inheritance of the grace of life under either grammatical case.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.SE8.2COR2.RESTORATIVE_BOUND",
+      "readingLabel": "Once majority censure is enough, the assembly must forgive and publicly reaffirm love",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in ἱκανὸν ... ἡ ἐπιτιμία, χαρίσασθαι, παρακαλέσαι, legal ratification verb κυρῶσαι ἀγάπην, and ἵνα μὴ πλεονεκτηθῶμεν across P46, א, A, and B."
+     },
+     {
+      "readingId": "R.SE8.PHLM1.PUBLIC_ACCOUNTABILITY",
+      "readingLabel": "Addressing Apphia, Archippus, and the house assembly places the request for Onesimus before the whole congregation",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly follows the explicit epistolary salutation naming Apphia, Archippus, and τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ (vv. 1-2) across א, A, and D."
+     },
+     {
+      "readingId": "R.SE8.3JOHN12.MULTI_WITNESS_TRUST",
+      "readingLabel": "Demetrius is commended by multiple witnesses, and the elder prefers face-to-face speech and greetings by name",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly anchored in the threefold witness clause of v. 12 (ὑπὸ πάντων, ὑπὸ αὐτῆς τῆς ἀληθείας, ἡμεῖς δὲ μαρτυροῦμεν), στόμα πρὸς στόμα (v. 14), and κατ᾽ ὄνομα (v. 15) in א, A, and B."
+     },
+     {
+      "readingId": "R.SE8.1PET3.COHEIR_DIGNITY",
+      "readingLabel": "Husbands are bound to live with wives according to knowledge and honor them as co-heirs lest prayer be hindered",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly grounded in συνοικοῦντες κατὰ γνῶσιν, hapax ἀπονέμοντες τιμήν, shared συγκληρονόμοις / συγκληρονόμοι χάριτος ζωῆς, and εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν across P72, א, A, and B, while noting the asymmetric household frame of 3:1-6."
+     },
+     {
+      "readingId": null,
+      "readingLabel": "1 Peter 3:7's phrase ὡς ἀσθενεστέρῳ σκεύει ('as a weaker vessel') asserts moral or spiritual inferiority of women",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "The comparative phrase stands syntactically inside an exhortation to bestow honor (ἀπονέμοντες τιμήν) and is immediately balanced by equal spiritual standing (συγκληρονόμοις χάριτος ζωῆς); reading physical or social vulnerability as spiritual inferiority conflicts with the verse's own co-heir predicate."
+     }
+    ],
+    "frictionResolutionSummary": "Across 2 Corinthians 2, Philemon 1, 3 John 12-15, and 1 Peter 3:7, epistolary accountability pairs bounded restorative discipline with public house-church transparency, multi-witness corroboration, and direct spiritual consequences for dishonoring co-heirs. The formal independent-charter theorem proves that an institutional charter breaks capture while omitting any single safeguard permits a best-reply failure that suppresses records or civil dispatch.",
+    "formalWitnessTheorem": "DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.independent_charter_and_minimal_failures",
+    "witnessModuleName": "DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture",
+    "witnessTypeSignature": "And DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.independentCharter.BreaksCapture (∀ (d : DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.Defect), Exists fun r ↦ And (DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.BestReply ((DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.omitSafeguard d).payoff DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice (DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.OfficeMove.seal DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice) (instOfNatAtLeastTwo.ofNat 2) (One.toOfNat1.ofNat 1) (instOfNatAtLeastTwo.ofNat 2)) r) (Or (Ne ((DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.omitSafeguard d).processed DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice (DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.OfficeMove.seal DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice) r) DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice.primary) (Ne ((DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.omitSafeguard d).civilSent DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice (DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.OfficeMove.seal DDF.CorruptionAndFormation.InstitutionalSinAndStructuralCapture.firstNotice)) Bool.true)))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.SE8.2COR.2.5-11",
+     "kind": "Scripture",
+     "title": "2 Corinthians 2:5-11: Sufficiency of the majority rebuke and forgiving the offender",
+     "sourceDigest": "5e75ab84b9657dadbba9490c658db97ae814f273a357ea8eb2f8e3cafe373564",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 / Sinaiticus (01) / Alexandrinus (02) / Vaticanus (03)",
+       "variantNote": "Quoted from 2:6-8, 2:11. Alexandrinus (02) is extant here (its lacuna begins at 2 Corinthians 4:13) and agrees with P46, 01, and 03 on the restorative directives.",
+       "stability": "High stability across early papyrus and uncial witnesses"
+      }
+     ],
+     "blocks": "grc/08-2corinthians.tlr|2CO 2:5-11",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE8.PHLM.1-7",
+     "kind": "Scripture",
+     "title": "Philemon 1-7: Address to Philemon, Apphia, Archippus, and the house assembly, with thanksgiving",
+     "sourceDigest": "f619dd3b059902c8116be536ed2b80e1c3700e1157346175cf8cfd369a97d17f",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Sinaiticus (01) / Alexandrinus (02) / Claromontanus (06)",
+       "variantNote": "Quoted from vv. 1-2, 6-7. Vaticanus (03) lacks Philemon. Early uncials support Ἀπφίᾳ τῇ ἀδελφῇ in v. 2 (against later τῇ ἀγαπητῇ) and ἐν ἡμῖν in v. 6 (01, 06* against 02, 04 ἐν ὑμῖν).",
+       "stability": "High stability on the public house-church salutation"
+      }
+     ],
+     "blocks": "grc/18-philemon.tlr|PHM 1:1-7",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE8.3JOHN.12-15",
+     "kind": "Scripture",
+     "title": "3 John 12-15: Witness borne to Demetrius by all, hoping to speak face to face, and greetings by name",
+     "sourceDigest": "fadf57d5c19cde9b9e7e8781b8680dd4ec2e96d0e77e0dcc627572acf26c50c0",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / Sinaiticus (01) / Alexandrinus (02) / Vaticanus (03)",
+       "variantNote": "Quoted from vv. 12, 14-15. All three primary uncials attest the threefold commendation of Demetrius and closing peace greeting.",
+       "stability": "High textual stability"
+      }
+     ],
+     "blocks": "grc/25-3john.tlr|3JN 1:12-15",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.SE8.1PET.3.1-7",
+     "kind": "Scripture",
+     "title": "1 Peter 3:1-7: Wives submitting to unbelieving husbands and husbands honoring co-heirs of life",
+     "sourceDigest": "b305652ca5c00f770715391dcd01b65dc0b65bb3b05d772fa776c4bc5ccce5a2",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P72 / Sinaiticus (01) / Alexandrinus (02) / Vaticanus (03)",
+       "variantNote": "Quoted from 3:1, 3:6-7. In v. 7 Sinaiticus and Vaticanus read dative συγκληρονόμοις (printed by NA28, 'as to co-heirs'), whereas P72 and Alexandrinus read nominative συγκληρονόμοι ('as being co-heirs together'); both affirm shared spiritual inheritance.",
+       "stability": "High stability; case variant in v. 7 preserves equal co-heir status"
+      }
+     ],
+     "blocks": "grc/21-1peter.tlr|1PE 3:1-7",
+     "variantOmitted": "-",
+     "gaps": "-"
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.SE8.2COR2.RESTORATIVE_BOUND",
+     "sourceId": "SRC.SE8.2COR.2.5-11",
+     "label": "Once majority censure is enough, the assembly must forgive and publicly reaffirm love",
+     "originalBasis": "Paul declares the rebuke ἱκανόν ('sufficient', v. 6) and tells the assembly to forgive, console, and ratify love (χαρίσασθαι, παρακαλέσαι, κυρῶσαι ἀγάπην, vv. 7-8) so the offender is not swallowed by grief and Satan does not outwit them (v. 11).",
+     "formalParameterTag": "ecclesiology.discipline.2cor2_restorative_sufficiency",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE8.PHLM1.PUBLIC_ACCOUNTABILITY",
+     "sourceId": "SRC.SE8.PHLM.1-7",
+     "label": "Addressing Apphia, Archippus, and the house assembly places the request for Onesimus before the whole congregation",
+     "originalBasis": "The opening address names Apphia the sister, Archippus, and τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ ('the assembly in your house', v. 2), making Philemon's response a matter heard aloud by the entire gathered church.",
+     "formalParameterTag": "ecclesiology.accountability.phlm1_public_house_church",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE8.3JOHN12.MULTI_WITNESS_TRUST",
+     "sourceId": "SRC.SE8.3JOHN.12-15",
+     "label": "Demetrius is commended by multiple witnesses, and the elder prefers face-to-face speech and greetings by name",
+     "originalBasis": "Verse 12 joins three testimonies for Demetrius (ὑπὸ πάντων, ὑπὸ αὐτῆς τῆς ἀληθείας, and ἡμεῖς δὲ μαρτυροῦμεν), followed by the hope to speak στόμα πρὸς στόμα (v. 14) and greet the friends κατ᾽ ὄνομα (v. 15) in contrast to Diotrephes's exclusions (vv. 9-10).",
+     "formalParameterTag": "ecclesiology.accountability.3john12_multi_witness_trust",
+     "isContested": false
+    },
+    {
+     "readingId": "R.SE8.1PET3.COHEIR_DIGNITY",
+     "sourceId": "SRC.SE8.1PET.3.1-7",
+     "label": "Husbands are bound to live with wives according to knowledge and honor them as co-heirs lest prayer be hindered",
+     "originalBasis": "Verse 7 instructs husbands συνοικοῦντες κατὰ γνῶσιν ('living together according to knowledge'), ἀπονέμοντες τιμήν ('bestowing honor'), naming wives συγκληρονόμοις χάριτος ζωῆς ('co-heirs of the grace of life'), and warning εἰς τὸ μὴ ἐγκόπτεσθαι τὰς προσευχὰς ὑμῶν.",
+     "formalParameterTag": "ethics.marriage.1pet3_coheir_accountability",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": []
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2ae94e9ad2464540c8b80b1da5c853aeec7bf3bcd0c13df1c304176fd923f9ca"
+  },
+  {
+   "id": "Review1",
+   "description": "Test reading. Once majority censure is enough, the assembly must forgive and publicly reaffirm love",
+   "selected": [
+    "R1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2ae94e9ad2464540c8b80b1da5c853aeec7bf3bcd0c13df1c304176fd923f9ca"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Addressing Apphia, Archippus, and the house assembly places the request for Onesimus before the whole congregation",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2ae94e9ad2464540c8b80b1da5c853aeec7bf3bcd0c13df1c304176fd923f9ca"
+  },
+  {
+   "id": "Review3",
+   "description": "Test reading. Demetrius is commended by multiple witnesses, and the elder prefers face-to-face speech and greetings by name",
+   "selected": [
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2ae94e9ad2464540c8b80b1da5c853aeec7bf3bcd0c13df1c304176fd923f9ca"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Husbands are bound to live with wives according to knowledge and honor them as co-heirs lest prayer be hindered",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2ae94e9ad2464540c8b80b1da5c853aeec7bf3bcd0c13df1c304176fd923f9ca"
+  },
+  {
+   "id": "Review5",
+   "description": "Test subject to the recorded constraint. 1 Peter 3:7's phrase ὡς ἀσθενεστέρῳ σκεύει ('as a weaker vessel') asserts moral or spiritual inferiority of women",
+   "selected": [
+    "Q5",
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2ae94e9ad2464540c8b80b1da5c853aeec7bf3bcd0c13df1c304176fd923f9ca"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2ae94e9ad2464540c8b80b1da5c853aeec7bf3bcd0c13df1c304176fd923f9ca"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2ae94e9ad2464540c8b80b1da5c853aeec7bf3bcd0c13df1c304176fd923f9ca"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2ae94e9ad2464540c8b80b1da5c853aeec7bf3bcd0c13df1c304176fd923f9ca"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2ae94e9ad2464540c8b80b1da5c853aeec7bf3bcd0c13df1c304176fd923f9ca"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2ae94e9ad2464540c8b80b1da5c853aeec7bf3bcd0c13df1c304176fd923f9ca"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2ae94e9ad2464540c8b80b1da5c853aeec7bf3bcd0c13df1c304176fd923f9ca"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "2ae94e9ad2464540c8b80b1da5c853aeec7bf3bcd0c13df1c304176fd923f9ca"
+  }
+ ]
+}

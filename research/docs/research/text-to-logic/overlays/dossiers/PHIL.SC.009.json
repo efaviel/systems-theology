@@ -1,0 +1,916 @@
+{
+ "schema": 1,
+ "catalog": {
+  "catalogId": "PHIL.SC.009",
+  "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+  "witnesses": [
+   {
+    "id": "phrase",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.009",
+     "startToken": "phrase",
+     "endToken": "phrase",
+     "sourceHash": "086ed6f5512a1229dba486edcde93bb49837fb073f6e9ec90216fb7983c72f93"
+    },
+    "text": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον",
+    "status": "extant",
+    "editionRef": "PHIL.SC.009 recorded expression"
+   },
+   {
+    "id": "basis",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.009",
+     "startToken": "basis",
+     "endToken": "basis",
+     "sourceHash": "e89ef5565d68a474e07552f9d3f0736c686b161a355cd57933b29a42f7303dbe"
+    },
+    "text": "P46, א, A, B, and D unanimously attest ἀνακεφαλαιώσασθαι τὰ πάντα in Eph 1:10 and neuter τοῦτο … θεοῦ τὸ δῶρον in Eph 2:8. At Eph 1:10, P46, א, B, and D read τὰ ἐπὶ τοῖς οὐρανοῖς, whereas A and the Majority text assimilate to τὰ ἐν τοῖς οὐρανοῖς; both preserve universal heavenly and earthly scope. In early patristic reception, Irenaeus (Against Heresies 3.18.1; 3.21.10) makes Eph 1:10's ἀνακεφαλαίωσις the centerpiece of his recapitulation theology, while John Chrysostom (Homilies on Ephesians 4) reads τοῦτο in 2:8 as embracing the whole saving event including faith conceptually without claiming gendered concord with feminine πίστις.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.009 documentary assessment"
+   },
+   {
+    "id": "S0B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "EPH 1:9",
+     "startToken": "49001009001",
+     "endToken": "49001009001",
+     "sourceHash": "c606ef8c8a690c19142ad0e45b076feb53d0c2c9e0dfa2f7c468a2c416d45cd5"
+    },
+    "text": "γνωρίζω",
+    "status": "extant",
+    "editionRef": "SRC.NT.EPH.1.9-10, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S1B0",
+    "anchor": {
+     "editionId": "macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "witnessId": "MACULA-Greek",
+     "passageId": "EPH 2:1",
+     "startToken": "49002001001",
+     "endToken": "49002001001",
+     "sourceHash": "85ac8331bc52d42bffafe8f8ac6a5562ebb75ca9deb0343429c9a6c3c428a56d"
+    },
+    "text": "καί",
+    "status": "extant",
+    "editionRef": "SRC.NT.PAUL.EPH.2.1-22, MACULA macula-greek@8423afe47b9e8f24b7772e808af45c7159a6fe7e, CC BY 4.0"
+   },
+   {
+    "id": "S2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.P46",
+     "startToken": "S2",
+     "endToken": "S2",
+     "sourceHash": "d762255f585b5b37d0899665501335fa6101bb03c9f200e7a2e52f8d38017a3a"
+    },
+    "text": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.P46 registered title"
+   },
+   {
+    "id": "S3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "SRC.HIS.SINAITICUS.VATICANUS",
+     "startToken": "S3",
+     "endToken": "S3",
+     "sourceHash": "89ba2c92eb7b835d93b35fa7bdb426517fa5f1be096772f2875c3a70e1d2608e"
+    },
+    "text": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+    "status": "extant",
+    "editionRef": "SRC.HIS.SINAITICUS.VATICANUS registered title"
+   },
+   {
+    "id": "decision1",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.009",
+     "startToken": "decision1",
+     "endToken": "decision1",
+     "sourceHash": "64bd22cd96e023cb6c45f1d5dbb3b751ead44439ce492f16c8b4cde8bd9c2911"
+    },
+    "text": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Ruled Out\nNeuter τοῦτο in Ephesians 2:8 agrees grammatically in gender with feminine πίστις as its sole direct lexical antecedent\nτοῦτο is nominative neuter singular, whereas both χάρις and πίστις are feminine nouns. Greek grammatical concord bars treating πίστις alone as the gendered lexical antecedent; neuter τοῦτο instead resumes the whole preceding proposition of salvation by grace through faith.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.009 verdict 1, R.PHIL.SC009.R1, SRC.NT.PAUL.EPH.2.1-22"
+   },
+   {
+    "id": "decision2",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.009",
+     "startToken": "decision2",
+     "endToken": "decision2",
+     "sourceHash": "8daf13253e5f3f9956cdbc9a118ef66dd02e07d2a59f1e30043ed06f4991196c"
+    },
+    "text": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Admissible\nNeuter τοῦτο sums up the entire saving event by grace through faith as God's gift preceding good works\nFollows standard Koine clausal-reference syntax for neuter demonstratives and coheres with οὐκ ἐξ ἔργων (v. 9) and good works as the subsequent prepared path (v. 10).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.009 verdict 2, R.PAUL.EPH.2.1-22.GIFT_GROUNDED_STANDING, SRC.NT.PAUL.EPH.2.1-22"
+   },
+   {
+    "id": "decision3",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.009",
+     "startToken": "decision3",
+     "endToken": "decision3",
+     "sourceHash": "98379eab14af8c89587038868fe1f58360651d38be50bae60ac55c0ba0609d5c"
+    },
+    "text": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Constrained\nBy conceptual inclusion (constructio ad sensum), the gift of the saving event encompasses trusting itself\nAlthough strict gender concord with feminine πίστις fails, a neuter clause-summary can conceptually embrace the response within the saving event. Isolating faith as an unconditionally implanted act independent of free reception requires an extra theological premise.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.009 verdict 3, R.PAUL.EPH.2.1-22.FAITH_AS_GIFT, SRC.NT.PAUL.EPH.2.1-22"
+   },
+   {
+    "id": "decision4",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.009",
+     "startToken": "decision4",
+     "endToken": "decision4",
+     "sourceHash": "c608a72024d9006dfca7412ac4ac5f7bc4041f4483fbf583b9e25d8fbb0c8ee6"
+    },
+    "text": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Admissible\nGrace brings formerly estranged Gentiles and Israel into shared household citizenship\nDirectly sustained by the second-person plural declaration συμπολῖται τῶν ἁγίων καὶ οἰκεῖοι τοῦ θεοῦ in v. 19 grounded in one Spirit (v. 18).",
+    "status": "extant",
+    "editionRef": "PHIL.SC.009 verdict 4, R.PAUL.EPH.2.1-22.SHARED_CITIZENSHIP, SRC.NT.PAUL.EPH.2.1-22"
+   },
+   {
+    "id": "decision5",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.009",
+     "startToken": "decision5",
+     "endToken": "decision5",
+     "sourceHash": "b5e800f060dda5e800a0f1285e1c4ba8682e2fd93b6911769e184bc259621d64"
+    },
+    "text": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Admissible\nCosmic recapitulation culminates in harmonious restoration of all heavenly and earthly beings\nSupported by the unrestricted merism τὰ πάντα … τὰ ἐπὶ τοῖς οὐρανοῖς καὶ τὰ ἐπὶ τῆς γῆς and the unifying sense of ἀνακεφαλαιώσασθαι, while requiring integration with Eph 5:5-6.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.009 verdict 5, R.ER.EPH1.RECAPITULATION_UNIVERSAL, SRC.NT.EPH.1.9-10"
+   },
+   {
+    "id": "decision6",
+    "anchor": {
+     "editionId": "DDF.Stage1",
+     "witnessId": "document",
+     "passageId": "PHIL.SC.009",
+     "startToken": "decision6",
+     "endToken": "decision6",
+     "sourceHash": "8700bebf2f08c4c0a75f96d15232925571ff0bb560b5727ee0ae4e3adf806ca1"
+    },
+    "text": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Admissible\nSovereign headship unites redeemed realms while bringing rebellious powers under final subjection\nSupported by Eph 1:21-22 (all powers placed under Christ's feet) alongside Eph 5:5-6's warning regarding inheritance exclusion.",
+    "status": "extant",
+    "editionRef": "PHIL.SC.009 verdict 6, R.ER.EPH1.RECAPITULATION_SOVEREIGN_ORDER, SRC.NT.EPH.1.9-10"
+   }
+  ],
+  "tags": [
+   {
+    "id": "V1",
+    "action": {
+     "selectWitness": {
+      "site": "decision1",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Apply the exclusion. τοῦτο is nominative neuter singular, whereas both χάρις and πίστις are feminine nouns. Greek grammatical concord bars treating πίστις alone as the gendered lexical antecedent; neuter τοῦτο instead resumes the whole preceding proposition of salvation by grace through faith.",
+    "citation": "PHIL.SC.009 verdict 1, R.PHIL.SC009.R1, SRC.NT.PAUL.EPH.2.1-22",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R2",
+    "action": {
+     "selectSense": {
+      "site": "decision2",
+      "lemmaName": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον",
+      "senseId": "R.PAUL.EPH.2.1-22.GIFT_GROUNDED_STANDING"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Follows standard Koine clausal-reference syntax for neuter demonstratives and coheres with οὐκ ἐξ ἔργων (v. 9) and good works as the subsequent prepared path (v. 10).",
+    "citation": "PHIL.SC.009 verdict 2, R.PAUL.EPH.2.1-22.GIFT_GROUNDED_STANDING, SRC.NT.PAUL.EPH.2.1-22",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "Q3",
+    "action": {
+     "selectWitness": {
+      "site": "decision3",
+      "witnessId": "document"
+     }
+    },
+    "interventionKind": "discourseInterpretation",
+    "justification": "Retain this qualification. Although strict gender concord with feminine πίστις fails, a neuter clause-summary can conceptually embrace the response within the saving event. Isolating faith as an unconditionally implanted act independent of free reception requires an extra theological premise.",
+    "citation": "PHIL.SC.009 verdict 3, R.PAUL.EPH.2.1-22.FAITH_AS_GIFT, SRC.NT.PAUL.EPH.2.1-22",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R3",
+    "action": {
+     "selectSense": {
+      "site": "decision3",
+      "lemmaName": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον",
+      "senseId": "R.PAUL.EPH.2.1-22.FAITH_AS_GIFT"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Although strict gender concord with feminine πίστις fails, a neuter clause-summary can conceptually embrace the response within the saving event. Isolating faith as an unconditionally implanted act independent of free reception requires an extra theological premise.",
+    "citation": "PHIL.SC.009 verdict 3, R.PAUL.EPH.2.1-22.FAITH_AS_GIFT, SRC.NT.PAUL.EPH.2.1-22",
+    "requires": [
+     "Q3"
+    ],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R4",
+    "action": {
+     "selectSense": {
+      "site": "decision4",
+      "lemmaName": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον",
+      "senseId": "R.PAUL.EPH.2.1-22.SHARED_CITIZENSHIP"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Directly sustained by the second-person plural declaration συμπολῖται τῶν ἁγίων καὶ οἰκεῖοι τοῦ θεοῦ in v. 19 grounded in one Spirit (v. 18).",
+    "citation": "PHIL.SC.009 verdict 4, R.PAUL.EPH.2.1-22.SHARED_CITIZENSHIP, SRC.NT.PAUL.EPH.2.1-22",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R5",
+    "action": {
+     "selectSense": {
+      "site": "decision5",
+      "lemmaName": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον",
+      "senseId": "R.ER.EPH1.RECAPITULATION_UNIVERSAL"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Supported by the unrestricted merism τὰ πάντα … τὰ ἐπὶ τοῖς οὐρανοῖς καὶ τὰ ἐπὶ τῆς γῆς and the unifying sense of ἀνακεφαλαιώσασθαι, while requiring integration with Eph 5:5-6.",
+    "citation": "PHIL.SC.009 verdict 5, R.ER.EPH1.RECAPITULATION_UNIVERSAL, SRC.NT.EPH.1.9-10",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   },
+   {
+    "id": "R6",
+    "action": {
+     "selectSense": {
+      "site": "decision6",
+      "lemmaName": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον",
+      "senseId": "R.ER.EPH1.RECAPITULATION_SOVEREIGN_ORDER"
+     }
+    },
+    "interventionKind": "lexicalInterpretation",
+    "justification": "Supported by Eph 1:21-22 (all powers placed under Christ's feet) alongside Eph 5:5-6's warning regarding inheritance exclusion.",
+    "citation": "PHIL.SC.009 verdict 6, R.ER.EPH1.RECAPITULATION_SOVEREIGN_ORDER, SRC.NT.EPH.1.9-10",
+    "requires": [],
+    "conflictsWith": [],
+    "revision": 1
+   }
+  ],
+  "claims": [
+   {
+    "id": "record",
+    "label": "Documented wording, evidence note and bound source locations",
+    "evidence": [
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον"
+      ]
+     },
+     {
+      "site": "basis",
+      "status": "extant",
+      "contains": [
+       "P46, א, A, B, and D unanimously attest ἀνακεφαλαιώσασθαι τὰ πάντα in Eph 1:10 and neuter τοῦτο … θεοῦ τὸ δῶρον in Eph 2:8. At Eph 1:10, P46, א, B, and D read τὰ ἐπὶ τοῖς οὐρανοῖς, whereas A and the Majority text assimilate to τὰ ἐν τοῖς οὐρανοῖς; both preserve universal heavenly and earthly scope. In early patristic reception, Irenaeus (Against Heresies 3.18.1; 3.21.10) makes Eph 1:10's ἀνακεφαλαίωσις the centerpiece of his recapitulation theology, while John Chrysostom (Homilies on Ephesians 4) reads τοῦτο in 2:8 as embracing the whole saving event including faith conceptually without claiming gendered concord with feminine πίστις."
+      ]
+     },
+     {
+      "site": "S0B0",
+      "status": "extant",
+      "contains": [
+       "γνωρίζω"
+      ]
+     },
+     {
+      "site": "S1B0",
+      "status": "extant",
+      "contains": [
+       "καί"
+      ]
+     },
+     {
+      "site": "S2",
+      "status": "extant",
+      "contains": [
+       "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)"
+      ]
+     },
+     {
+      "site": "S3",
+      "status": "extant",
+      "contains": [
+       "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)"
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "record1",
+    "label": "Recorded as Linguistically Ruled Out. Neuter τοῦτο in Ephesians 2:8 agrees grammatically in gender with feminine πίστις as its sole direct lexical antecedent",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Ruled Out\nNeuter τοῦτο in Ephesians 2:8 agrees grammatically in gender with feminine πίστις as its sole direct lexical antecedent\nτοῦτο is nominative neuter singular, whereas both χάρις and πίστις are feminine nouns. Greek grammatical concord bars treating πίστις alone as the gendered lexical antecedent; neuter τοῦτο instead resumes the whole preceding proposition of salvation by grace through faith."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply1",
+    "label": "Apply exclusion of Neuter τοῦτο in Ephesians 2:8 agrees grammatically in gender with feminine πίστις as its sole direct lexical antecedent",
+    "evidence": [
+     {
+      "site": "decision1",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Ruled Out\nNeuter τοῦτο in Ephesians 2:8 agrees grammatically in gender with feminine πίστις as its sole direct lexical antecedent\nτοῦτο is nominative neuter singular, whereas both χάρις and πίστις are feminine nouns. Greek grammatical concord bars treating πίστις alone as the gendered lexical antecedent; neuter τοῦτο instead resumes the whole preceding proposition of salvation by grace through faith."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "V1"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record2",
+    "label": "Recorded as Linguistically Admissible. Neuter τοῦτο sums up the entire saving event by grace through faith as God's gift preceding good works",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Admissible\nNeuter τοῦτο sums up the entire saving event by grace through faith as God's gift preceding good works\nFollows standard Koine clausal-reference syntax for neuter demonstratives and coheres with οὐκ ἐξ ἔργων (v. 9) and good works as the subsequent prepared path (v. 10)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply2",
+    "label": "Test reading. Neuter τοῦτο sums up the entire saving event by grace through faith as God's gift preceding good works",
+    "evidence": [
+     {
+      "site": "decision2",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Admissible\nNeuter τοῦτο sums up the entire saving event by grace through faith as God's gift preceding good works\nFollows standard Koine clausal-reference syntax for neuter demonstratives and coheres with οὐκ ἐξ ἔργων (v. 9) and good works as the subsequent prepared path (v. 10)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R2"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record3",
+    "label": "Recorded as Linguistically Constrained. By conceptual inclusion (constructio ad sensum), the gift of the saving event encompasses trusting itself",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Constrained\nBy conceptual inclusion (constructio ad sensum), the gift of the saving event encompasses trusting itself\nAlthough strict gender concord with feminine πίστις fails, a neuter clause-summary can conceptually embrace the response within the saving event. Isolating faith as an unconditionally implanted act independent of free reception requires an extra theological premise."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply3",
+    "label": "Test subject to the recorded constraint. By conceptual inclusion (constructio ad sensum), the gift of the saving event encompasses trusting itself",
+    "evidence": [
+     {
+      "site": "decision3",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Constrained\nBy conceptual inclusion (constructio ad sensum), the gift of the saving event encompasses trusting itself\nAlthough strict gender concord with feminine πίστις fails, a neuter clause-summary can conceptually embrace the response within the saving event. Isolating faith as an unconditionally implanted act independent of free reception requires an extra theological premise."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R3"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record4",
+    "label": "Recorded as Linguistically Admissible. Grace brings formerly estranged Gentiles and Israel into shared household citizenship",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Admissible\nGrace brings formerly estranged Gentiles and Israel into shared household citizenship\nDirectly sustained by the second-person plural declaration συμπολῖται τῶν ἁγίων καὶ οἰκεῖοι τοῦ θεοῦ in v. 19 grounded in one Spirit (v. 18)."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply4",
+    "label": "Test reading. Grace brings formerly estranged Gentiles and Israel into shared household citizenship",
+    "evidence": [
+     {
+      "site": "decision4",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Admissible\nGrace brings formerly estranged Gentiles and Israel into shared household citizenship\nDirectly sustained by the second-person plural declaration συμπολῖται τῶν ἁγίων καὶ οἰκεῖοι τοῦ θεοῦ in v. 19 grounded in one Spirit (v. 18)."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R4"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record5",
+    "label": "Recorded as Linguistically Admissible. Cosmic recapitulation culminates in harmonious restoration of all heavenly and earthly beings",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Admissible\nCosmic recapitulation culminates in harmonious restoration of all heavenly and earthly beings\nSupported by the unrestricted merism τὰ πάντα … τὰ ἐπὶ τοῖς οὐρανοῖς καὶ τὰ ἐπὶ τῆς γῆς and the unifying sense of ἀνακεφαλαιώσασθαι, while requiring integration with Eph 5:5-6."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply5",
+    "label": "Test reading. Cosmic recapitulation culminates in harmonious restoration of all heavenly and earthly beings",
+    "evidence": [
+     {
+      "site": "decision5",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Admissible\nCosmic recapitulation culminates in harmonious restoration of all heavenly and earthly beings\nSupported by the unrestricted merism τὰ πάντα … τὰ ἐπὶ τοῖς οὐρανοῖς καὶ τὰ ἐπὶ τῆς γῆς and the unifying sense of ἀνακεφαλαιώσασθαι, while requiring integration with Eph 5:5-6."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R5"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   },
+   {
+    "id": "record6",
+    "label": "Recorded as Linguistically Admissible. Sovereign headship unites redeemed realms while bringing rebellious powers under final subjection",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Admissible\nSovereign headship unites redeemed realms while bringing rebellious powers under final subjection\nSupported by Eph 1:21-22 (all powers placed under Christ's feet) alongside Eph 5:5-6's warning regarding inheritance exclusion."
+      ]
+     }
+    ],
+    "routes": [
+     []
+    ],
+    "controls": []
+   },
+   {
+    "id": "apply6",
+    "label": "Test reading. Sovereign headship unites redeemed realms while bringing rebellious powers under final subjection",
+    "evidence": [
+     {
+      "site": "decision6",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον\nLinguistically Admissible\nSovereign headship unites redeemed realms while bringing rebellious powers under final subjection\nSupported by Eph 1:21-22 (all powers placed under Christ's feet) alongside Eph 5:5-6's warning regarding inheritance exclusion."
+      ]
+     },
+     {
+      "site": "phrase",
+      "status": "extant",
+      "contains": [
+       "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον"
+      ]
+     }
+    ],
+    "routes": [
+     [
+      "R6"
+     ]
+    ],
+    "controls": [
+     "record"
+    ]
+   }
+  ],
+  "licenses": [],
+  "binding": {
+   "dossier": {
+    "dossierId": "PHIL.SC.009",
+    "hingeOrDomain": "Cosmic recapitulation, neuter demonstrative concord, and gift-grounded standing",
+    "title": "Ephesians 1:9-10 and 2:1-10: anakephalaiōsasthai and neuter touto in 2:8",
+    "sourceIds": [
+     "SRC.NT.EPH.1.9-10",
+     "SRC.NT.PAUL.EPH.2.1-22",
+     "SRC.HIS.P46",
+     "SRC.HIS.SINAITICUS.VATICANUS"
+    ],
+    "language": "Greek",
+    "originalPhrase": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ … Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον",
+    "transliteration": "anakephalaiōsasthai ta panta en tōi Christōi … Tēi gar chariti este sesōismenoi dia pisteōs; kai touto ouk ex hymōn, theou to dōron",
+    "morphologicalAndSyntacticAnalysis": "In Eph 1:10 ἀνακεφαλαιώσασθαι is aorist middle infinitive of ἀνακεφαλαιόω (‘sum up, gather together under one head’, cognate with κεφάλαιον and resonating with κεφαλή in 1:22). Its object τὰ πάντα (‘all things’) is unpacked by the merism τὰ ἐπὶ τοῖς οὐρανοῖς καὶ τὰ ἐπὶ τῆς γῆς (‘things in the heavens and things on the earth’). In Greco-Roman rhetoric (Aristotle, Rhetoric 3.19; Quintilian, Institutio Oratoria 6.1.1) ἀνακεφαλαίωσις gathers scattered elements into one coherent head; compare Paul's use in Rom 13:9. In Eph 2:8 the periphrastic perfect passive ἐστε σεσῳσμένοι (‘you have been saved [and remain in that state]’) takes feminine dative τῇ χάριτι (‘by grace’) and feminine genitive διὰ πίστεως (‘through faith’). The resumptive demonstrative τοῦτο (‘and this is not from yourselves; it is God's gift’) is neuter singular nominative, disagreeing in grammatical gender with both feminine χάρις and feminine πίστις. In standard Koine syntax a neuter demonstrative sums up the whole preceding clause (‘being saved by grace through faith’), reinforced by v. 9 οὐκ ἐξ ἔργων (‘not from works’) and v. 10 κτισθέντες … ἐπὶ ἔργοις ἀγαθοῖς, where good works are the prepared path of those already created in Christ.",
+    "secondTempleAndManuscriptEvidence": "P46, א, A, B, and D unanimously attest ἀνακεφαλαιώσασθαι τὰ πάντα in Eph 1:10 and neuter τοῦτο … θεοῦ τὸ δῶρον in Eph 2:8. At Eph 1:10, P46, א, B, and D read τὰ ἐπὶ τοῖς οὐρανοῖς, whereas A and the Majority text assimilate to τὰ ἐν τοῖς οὐρανοῖς; both preserve universal heavenly and earthly scope. In early patristic reception, Irenaeus (Against Heresies 3.18.1; 3.21.10) makes Eph 1:10's ἀνακεφαλαίωσις the centerpiece of his recapitulation theology, while John Chrysostom (Homilies on Ephesians 4) reads τοῦτο in 2:8 as embracing the whole saving event including faith conceptually without claiming gendered concord with feminine πίστις.",
+    "readingVerdicts": [
+     {
+      "readingId": "R.PHIL.SC009.R1",
+      "readingLabel": "Neuter τοῦτο in Ephesians 2:8 agrees grammatically in gender with feminine πίστις as its sole direct lexical antecedent",
+      "status": "Linguistically Ruled Out",
+      "grammaticalReason": "τοῦτο is nominative neuter singular, whereas both χάρις and πίστις are feminine nouns. Greek grammatical concord bars treating πίστις alone as the gendered lexical antecedent; neuter τοῦτο instead resumes the whole preceding proposition of salvation by grace through faith."
+     },
+     {
+      "readingId": "R.PAUL.EPH.2.1-22.GIFT_GROUNDED_STANDING",
+      "readingLabel": "Neuter τοῦτο sums up the entire saving event by grace through faith as God's gift preceding good works",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Follows standard Koine clausal-reference syntax for neuter demonstratives and coheres with οὐκ ἐξ ἔργων (v. 9) and good works as the subsequent prepared path (v. 10)."
+     },
+     {
+      "readingId": "R.PAUL.EPH.2.1-22.FAITH_AS_GIFT",
+      "readingLabel": "By conceptual inclusion (constructio ad sensum), the gift of the saving event encompasses trusting itself",
+      "status": "Linguistically Constrained",
+      "grammaticalReason": "Although strict gender concord with feminine πίστις fails, a neuter clause-summary can conceptually embrace the response within the saving event. Isolating faith as an unconditionally implanted act independent of free reception requires an extra theological premise."
+     },
+     {
+      "readingId": "R.PAUL.EPH.2.1-22.SHARED_CITIZENSHIP",
+      "readingLabel": "Grace brings formerly estranged Gentiles and Israel into shared household citizenship",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Directly sustained by the second-person plural declaration συμπολῖται τῶν ἁγίων καὶ οἰκεῖοι τοῦ θεοῦ in v. 19 grounded in one Spirit (v. 18)."
+     },
+     {
+      "readingId": "R.ER.EPH1.RECAPITULATION_UNIVERSAL",
+      "readingLabel": "Cosmic recapitulation culminates in harmonious restoration of all heavenly and earthly beings",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Supported by the unrestricted merism τὰ πάντα … τὰ ἐπὶ τοῖς οὐρανοῖς καὶ τὰ ἐπὶ τῆς γῆς and the unifying sense of ἀνακεφαλαιώσασθαι, while requiring integration with Eph 5:5-6."
+     },
+     {
+      "readingId": "R.ER.EPH1.RECAPITULATION_SOVEREIGN_ORDER",
+      "readingLabel": "Sovereign headship unites redeemed realms while bringing rebellious powers under final subjection",
+      "status": "Linguistically Admissible",
+      "grammaticalReason": "Supported by Eph 1:21-22 (all powers placed under Christ's feet) alongside Eph 5:5-6's warning regarding inheritance exclusion."
+     }
+    ],
+    "frictionResolutionSummary": "Ephesians 2:8-10 separates gift-grounded belonging (οὐκ ἐξ ἔργων) from subsequent entrusted good works (ἐπὶ ἔργοις ἀγαθοῖς), while Eph 1:10 leaves the exact relation between cosmic headship and individual destiny open. The formal witness constructs a community where universal belonging by gift precludes performance-purchased standing while coexisting with real historical omission, differentiated vocation, and strictly monotone growth.",
+    "formalWitnessTheorem": "DDF.Reality.JusticeRedressAndFinality.gift_loss_vocation_and_growth_coexist",
+    "witnessModuleName": "DDF.Reality.JusticeRedressAndFinality",
+    "witnessTypeSignature": "Exists fun c ↦ And (DDF.Reality.JusticeRedressAndFinality.BelongingByGift c) (And (Eq c.gift Set.univ) (And (Not (DDF.Reality.JusticeRedressAndFinality.PerformancePurchasedStanding c)) (And (DDF.Reality.JusticeRedressAndFinality.HistoricalLoss c.history ((instOfNatNat 0).ofNat 0) Bool.false DDF.Reality.JusticeRedressAndFinality.EntrustedService.care) (And (Set.instMembership.mem (c.history.performed ((instOfNatNat 1).ofNat 1) Bool.false) DDF.Reality.JusticeRedressAndFinality.EntrustedService.care) (And (have score := c.history.recognizedService DDF.Reality.JusticeRedressAndFinality.EntrustedService.care ((instOfNatNat 1).ofNat 1); And (instLTNat.lt (score Bool.false) (score Bool.true)) (And (Eq (c.vocation score Bool.false) (Set.instSingletonSet.singleton DDF.Reality.JusticeRedressAndFinality.EntrustedService.welcome)) (And (Eq (c.vocation score Bool.true) (Set.instSingletonSet.singleton DDF.Reality.JusticeRedressAndFinality.EntrustedService.care)) (And (Not (Set.instMembership.mem (c.vocation score Bool.false) DDF.Reality.JusticeRedressAndFinality.EntrustedService.care)) (Exists fun counterfactual ↦ And (Eq counterfactual.entrusted c.history.entrusted) (And (∀ (t : Nat) (q : Bool), Ne { fst := t, snd := q } { fst := (instOfNatNat 0).ofNat 0, snd := Bool.false } → Eq (counterfactual.performed t q) (c.history.performed t q)) (have improved := counterfactual.recognizedService DDF.Reality.JusticeRedressAndFinality.EntrustedService.care ((instOfNatNat 1).ofNat 1); And (instLTNat.lt (score Bool.false) (improved Bool.false)) (And (∀ (q : Bool), Ne q Bool.false → Eq (improved q) (score q)) (Eq (c.vocation improved Bool.false) (Set.instSingletonSet.singleton DDF.Reality.JusticeRedressAndFinality.EntrustedService.care)))))))))) (And (∀ (a b : Bool → Nat) (p q : Bool), Eq (a p) (b q) → Eq (c.vocation a p) (c.vocation b q)) (∀ (p : Bool), And (StrictMono (c.participation p)) (And (∀ (n : Nat), And (Real.instLE.le (One.toOfNat1.ofNat 1) (c.participation p n)) (Real.instLT.lt (c.participation p n) (instOfNatAtLeastTwo.ofNat 2))) (Filter.Tendsto (c.participation p) Filter.atTop (nhds (instOfNatAtLeastTwo.ofNat 2)))))))))))",
+    "witnessAxiomProfile": "Classical"
+   },
+   "sources": [
+    {
+     "id": "SRC.NT.EPH.1.9-10",
+     "kind": "Scripture",
+     "title": "Ephesians 1:9-10: Mystery of God's Will to Sum Up All Things in Christ",
+     "sourceDigest": "bf4a695639625bfba22a2754811cc1a7bc1f27b7b04c6c86edf558430470e056",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28 / P46 (c. 200 CE) / Codex Sinaiticus (01) / Codex Vaticanus (03) / Codex Alexandrinus (02)",
+       "variantNote": "In v. 10, τὰ ἐπὶ τοῖς οὐρανοῖς (P46, 01, 03, 06, NA28) varies with τὰ ἐν τοῖς οὐρανοῖς (02, Majority); ἀνακεφαλαιώσασθαι τὰ πάντα is unanimous.",
+       "stability": "High stability"
+      }
+     ],
+     "blocks": "grc/10-ephesians.tlr|EPH 1:9-10",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.NT.PAUL.EPH.2.1-22",
+     "kind": "Scripture",
+     "title": "The gift of salvation and a common household",
+     "sourceDigest": "e7da92f37c5dc4d2bc7527eeed0740c8d50c37959d20da5d70dd4bd1f2791be4",
+     "witnesses": [
+      {
+       "editionOrManuscript": "NA28",
+       "variantNote": "Quoted from 2:8, 2:10, 2:19. The periphrastic perfect of v. 8 presents a resulting state. The neuter demonstrative τοῦτο in the rest of that verse follows two feminine nouns, grace and faith.",
+       "stability": "NA28 main text"
+      },
+      {
+       "editionOrManuscript": "Vaticanus (03)",
+       "variantNote": "At 2:8 the clause about saving grace is followed by the neuter demonstrative and the noun for gift.",
+       "stability": "Agreement on the demonstrative"
+      }
+     ],
+     "blocks": "grc/10-ephesians.tlr|EPH 2:1-22",
+     "variantOmitted": "-",
+     "gaps": "-"
+    },
+    {
+     "id": "SRC.HIS.P46",
+     "kind": "Historical",
+     "title": "Chester Beatty Papyrus II (P46, Early Pauline Letter Corpus Codex)",
+     "sourceDigest": "06155c33ea9f051cbbf0f4efd1acc976a2dee486d6fbfb4429d981d82a04544b",
+     "witnesses": []
+    },
+    {
+     "id": "SRC.HIS.SINAITICUS.VATICANUS",
+     "kind": "Historical",
+     "title": "Codex Sinaiticus (01 / Aleph) and Codex Vaticanus (03 / B)",
+     "sourceDigest": "3bede6fa2eef39a1f92221652bcf339b8898ebc37ad5a8498626c3bbea5e5920",
+     "witnesses": []
+    }
+   ],
+   "readings": [
+    {
+     "readingId": "R.PHIL.SC009.R1",
+     "sourceId": "SRC.NT.PAUL.EPH.2.1-22",
+     "label": "Neuter τοῦτο in Ephesians 2:8 agrees grammatically in gender with feminine πίστις as its sole direct lexical antecedent",
+     "originalBasis": "τοῦτο is nominative neuter singular, whereas both χάρις and πίστις are feminine nouns. Greek grammatical concord bars treating πίστις alone as the gendered lexical antecedent; neuter τοῦτο instead resumes the whole preceding proposition of salvation by grace through faith.",
+     "formalParameterTag": "philology.ruled_out.sc009.r1",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PAUL.EPH.2.1-22.GIFT_GROUNDED_STANDING",
+     "sourceId": "SRC.NT.PAUL.EPH.2.1-22",
+     "label": "The gift is the whole saving event and precedes good performance",
+     "originalBasis": "The neuter τοῦτο can sum up salvation by grace through faith. Verses 9-10 exclude works as its source and then identify prepared good works as the path for those already created in Christ.",
+     "formalParameterTag": "justification.gift.whole_event",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PAUL.EPH.2.1-22.FAITH_AS_GIFT",
+     "sourceId": "SRC.NT.PAUL.EPH.2.1-22",
+     "label": "The gift includes the very act of trusting",
+     "originalBasis": "On a narrower construal τοῦτο singles out believing as a conceptual act despite the gender of πίστις. God's provision of faith then grounds the standing from which the good works of v. 10 follow.",
+     "formalParameterTag": "justification.gift.faith_specifically",
+     "isContested": true
+    },
+    {
+     "readingId": "R.PAUL.EPH.2.1-22.SHARED_CITIZENSHIP",
+     "sourceId": "SRC.NT.PAUL.EPH.2.1-22",
+     "label": "Grace extends to a common citizenship across a former boundary",
+     "originalBasis": "The address to those once far away in vv. 11-13 culminates in the second-person declaration of v. 19. Shared access in one Spirit in v. 18 explains how they now belong together.",
+     "formalParameterTag": "community.reconciliation.fellow_citizens",
+     "isContested": false
+    },
+    {
+     "readingId": "R.ER.EPH1.RECAPITULATION_UNIVERSAL",
+     "sourceId": "SRC.NT.EPH.1.9-10",
+     "label": "Cosmic recapitulation culminating in harmonious restoration of all heavenly and earthly beings",
+     "originalBasis": "ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ, τὰ ἐπὶ τοῖς οὐρανοῖς καὶ τὰ ἐπὶ τῆς γῆς",
+     "formalParameterTag": "finality.scope.eph1_universal_recapitulation",
+     "isContested": true
+    },
+    {
+     "readingId": "R.ER.EPH1.RECAPITULATION_SOVEREIGN_ORDER",
+     "sourceId": "SRC.NT.EPH.1.9-10",
+     "label": "Sovereign headship uniting all redeemed realms while bringing rebellious powers under final subjection",
+     "originalBasis": "Reading ἀνακεφαλαιώσασθαι alongside Eph 1:21-22 (all powers put under Christ's feet) and Eph 5:5-6 (exclusion of unrepentant idolaters)",
+     "formalParameterTag": "finality.scope.eph1_sovereign_order_recapitulation",
+     "isContested": true
+    }
+   ],
+   "traditionEntries": [
+    {
+     "id": "T01_APOSTOLIC_EARLY_CHURCH",
+     "verdict": "proved_core",
+     "sharedSources": [
+      "SRC.HIS.P46"
+     ]
+    }
+   ]
+  }
+ },
+ "profiles": [
+  {
+   "id": "Raw",
+   "description": "Documentary observations only",
+   "selected": [],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  },
+  {
+   "id": "Review1",
+   "description": "Apply exclusion of Neuter τοῦτο in Ephesians 2:8 agrees grammatically in gender with feminine πίστις as its sole direct lexical antecedent",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  },
+  {
+   "id": "Review2",
+   "description": "Test reading. Neuter τοῦτο sums up the entire saving event by grace through faith as God's gift preceding good works",
+   "selected": [
+    "R2"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  },
+  {
+   "id": "Review3",
+   "description": "Test subject to the recorded constraint. By conceptual inclusion (constructio ad sensum), the gift of the saving event encompasses trusting itself",
+   "selected": [
+    "Q3",
+    "R3"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  },
+  {
+   "id": "Review4",
+   "description": "Test reading. Grace brings formerly estranged Gentiles and Israel into shared household citizenship",
+   "selected": [
+    "R4"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  },
+  {
+   "id": "Review5",
+   "description": "Test reading. Cosmic recapitulation culminates in harmonious restoration of all heavenly and earthly beings",
+   "selected": [
+    "R5"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  },
+  {
+   "id": "Review6",
+   "description": "Test reading. Sovereign headship unites redeemed realms while bringing rebellious powers under final subjection",
+   "selected": [
+    "R6"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  },
+  {
+   "id": "baselineRestorativeDDF",
+   "description": "Local projection of Restorative DDF",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  },
+  {
+   "id": "conditionalistHardeningDDF",
+   "description": "Local projection of DDF Conditionalist Voluntary-Cessation Profile",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  },
+  {
+   "id": "commissionedAgentRival",
+   "description": "Local projection of Commissioned agent reading (zero-bit neutral coding, no Creator double-charge)",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  },
+  {
+   "id": "axiarchicImpersonalRival",
+   "description": "Local projection of Local-restorer scenario with a separate personal-creator comparison",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  },
+  {
+   "id": "selectivePreventionCollapse",
+   "description": "Local projection of Selective prevention with zero reserve",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  },
+  {
+   "id": "staticComplianceGovernance",
+   "description": "Local projection of Safeguarding under the twelve static checks",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  },
+  {
+   "id": "aggregateUtilitarianAllocation",
+   "description": "Local projection of Allocation by anonymous total welfare",
+   "selected": [
+    "V1"
+   ],
+   "grammarHash": "def7e881fffa97cdfa6c839d430c62e3616c0171d1da6098559d7557c055b8dc",
+   "catalogHash": "c37503547eadee039d7cb51a9891d1911ca18d25dadd7b980056b81116df4d56"
+  }
+ ]
+}

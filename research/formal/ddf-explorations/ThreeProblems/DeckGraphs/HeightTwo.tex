@@ -1,0 +1,307 @@
+% Include in a document with amsmath and amssymb.
+\section{Small collisions with a height-two interior}
+\label{sec:height-two-census}
+
+Let \(H_k\) denote the minimum total size when the interior has height at
+most two. Let \(H_k^{\mathrm{conn}}\) impose interior connectedness as
+well. Both sizes include the two global bounds. The computed values are
+\[
+\begin{array}{c|rrrrrr}
+ k &4&5&6&7&8&9\\ \hline
+ H_k=H_k^{\mathrm{conn}}&10&12&14&15&16&18
+\end{array}
+\]
+The lower bounds use an exhaustive computer search in this restricted
+class. The upper examples are connected, so they also give upper bounds
+for both unrestricted minima. The kernel proofs use \texttt{SameDeck}
+together with \texttt{SameFiveInvariants} in their original form.
+
+\paragraph{Explicit orders.}
+Each interior has six lower vertices and \(b\) upper vertices. Both ranks
+are indexed from zero. Bit \(j\) of row \(i\) is one exactly when lower
+vertex \(i\) precedes upper vertex \(j\). Add one global least element
+and one global greatest element.
+\[
+\begin{array}{c|r|l}
+ k&b&\text{row masks}\\ \hline
+ 7&7&(120,102,85,50,25,14)\\
+  & &(120,102,85,50,41,7)\\[2pt]
+ 8&8&(240,204,163,30,73,19)\\
+  & &(240,204,163,30,81,11)\\[2pt]
+ 9&10&(960,816,652,330,166,43)\\
+  & &(960,816,652,330,178,43)
+\end{array}
+\]
+For the 15-event right order the Lean labels use old row indices
+\((2,1,0,3,4,5)\) and old column indices \((3,1,2,0,5,4,6)\) in this
+order. For the 18-event right order they exchange columns 2 and 4.
+Each pair then has identical directed degrees vertex by vertex.
+The ranks have different sizes, excluding time reversal. Both members
+of each displayed pair have trivial automorphism groups.
+
+\paragraph{Why the deck certificates are short.}
+For a chosen rank \(D\), retain a subset \(S\) of that rank and all
+vertices outside \(D\). Match these restrictions by a permutation
+\(e_S\) of the ambient vertex set preserving both ranks and fixing the
+bounds. Record an inverse for \(S\mapsto e_S(S)\). The last two columns
+below count the subsets requiring permutations, including the empty set.
+\[
+\begin{array}{c|cc|rr}
+ k & \text{lower cutoff }a & \text{upper cutoff }c &
+ \sum_{i=0}^a\binom{6}{i} & \sum_{i=0}^c\binom{b}{i}\\ \hline
+ 7&3&3&42&64\\
+ 8&3&4&42&163\\
+ 9&4&4&57&386
+\end{array}
+\]
+For a card of size at most \(a+c+1\), use the lower matching if the
+lower part has size at most \(a\). Otherwise the upper part has size
+at most \(c\), so use the upper matching. The image has the same lower
+cardinality and hence determines which rule was used. The recorded
+inverse recovers the source subset \(S\) in that rank. Applying
+\(e_S^{-1}\) recovers the entire source card. This injection of a finite
+set of cards into itself is a bijection preserving the full directed
+relation. The Lean theorem \texttt{DeckPaths.rankDeck} proves the
+implication, including the conversion to the list-based matrix deck.
+The kernel checks the generated tables entry by entry.
+
+A common chain partition gives the antichain bound in each pair.
+Using the Lean labels, match the six lower vertices in their given
+order to the following upper indices for \(k=7,8,9\), respectively.
+\[
+ (3,1,0,5,4,2),\qquad (4,2,0,3,6,1),\qquad (6,5,3,8,2,0).
+\]
+Leave the remaining upper vertices
+in singleton chains and place both global extrema in the chain of upper
+vertex zero. The deck supplies all antichain counts through \(k\).
+For \(k=9\), a ten-element antichain has to meet every chain. Each
+vertex outside the upper rank is comparable to every member of some
+other chain, so only the full upper rank works. The other four
+invariant families are checked directly in \texttt{Certificates.lean}
+and \texttt{Histograms.lean}. To prove nonisomorphism, check that no
+degree-preserving partial injection can extend a short ordered list
+of source vertices while preserving their directed incidences.
+
+\paragraph{Independent checks.}
+The standard-library program \texttt{verify.py} enumerates every
+subset of each displayed bounded order. For a directed card it
+recursively peels a least element, or a greatest element if no least
+element exists. The remainder has height at most two. The nonisolated
+ranks of that remainder are intrinsic. Permuting the smaller rank and
+sorting the other rank gives an exact isomorphism key, retaining the
+number of isolates. For the three pairs the bounded \(k\)-decks have
+203, 430, and 1,087 distinct classes, respectively. The sums of the
+positive multiplicity differences at the next size are \(12,48,122\).
+For instance, at \(k=7\) the eight-vertex directed card on four lower
+vertices with column masks \((1,3,6,12)\) has counts 31 and 30.
+The second \(k=8\) collision at the same order has row tuples
+\((248,230,209,135,60,43)\) and \((248,230,209,141,58,39)\).
+
+\paragraph{Removing the bounds and isolates.}
+Equality of all bounded decks through \(k\) implies equality of the
+interior decks through \(k\) by induction on card size. Subtract the
+terms using the bottom, the top, or both, determined at smaller sizes.
+The converse uses the same decomposition. Isolated interior points
+are recognized by the global degree pair \((1,1)\). Their common
+number can likewise be removed by subtracting cards containing one or
+more of them. They contribute a common factor \((1+z)^t\) to the
+interior antichain polynomial, where \(t\) is their number.
+Removing them preserves nonisomorphism up to duality. If at most
+\(k\) active vertices remain, the full active order is among the
+recovered cards.
+
+\paragraph{What is enumerated.}
+A nonempty active interior is a binary matrix with \(a\) rows and \(b\)
+columns and no zero rows or columns. Full degree profiles fix the two
+rank sizes and both degree multisets. Reversing both orders allows
+\(a\le b\). We count each orbit under \(S_a\times S_b\) once regardless
+of the automorphism group. Its labeled orbit size is
+\(a!b!/|\operatorname{Aut}(M)|\). When \(a=b\), transposes remain
+separate orbits unless row and column permutations already identify
+them. An explicit transpose test discards dual pairs after deck
+comparison. Every card occurrence is counted once per vertex subset,
+independently of the number of orderings or automorphisms of that card.
+
+For each nonincreasing sequence of positive row weights, order the
+rows lexicographically within each weight class. Sort the columns
+lexicographically in decreasing order for each trial. At every row
+prefix discard a matrix if another weight-preserving row permutation
+followed by column sorting makes that prefix larger. Every greatest
+representative has greatest prefixes, since extending the row permutation
+by the identity preserves the prefix comparison. When appending a row,
+its ones must come first within each block of columns equal on the
+prefix. These choices exhaust the unique greatest matrix of each orbit.
+For one or two rows the column degrees and row sums already fix the
+multiplicities of all nonempty column patterns.
+
+\paragraph{Independent orbit counts.}
+Let \(z_\lambda=\prod_i i^{m_i}m_i!\) for a partition containing \(m_i\)
+parts of size \(i\). The number \(B(a,b)\) of all binary matrix orbits
+is
+\[
+ B(a,b)=\sum_{\lambda\vdash a,\ \mu\vdash b}
+ \frac{2^{\sum_{u\in\lambda,v\in\mu}\gcd(u,v)}}{z_\lambda z_\mu}.
+\]
+Indeed, the product of row and column cycles of lengths \(u,v\) acts
+on their rectangle with exactly \(\gcd(u,v)\) orbits. Deleting one zero
+row or column is reversible at the orbit level. Inclusion and exclusion
+therefore gives the active count
+\(B(a,b)-B(a-1,b)-B(a,b-1)+B(a-1,b-1)\).
+The program \texttt{audit.py} checks every enumerated rank split against
+this independent count. Summing over \(a\le b\) gives
+\[
+\begin{array}{c|rrrrrr}
+ m=a+b&5&6&7&8&9&10\\ \hline
+ \text{orbits}&6&26&54&286&833&6{,}189\\[2pt]
+ m&11&12&13&14&15&\\ \hline
+ \text{orbits}&27{,}095&318{,}411&2{,}282{,}725&46{,}270{,}704&578{,}138{,}874&
+\end{array}
+\]
+
+\paragraph{Exact filtering.}
+The program \texttt{census.cpp} groups by row degrees. The fast test
+uses column degrees and integer linear combinations of homomorphism
+counts of oriented bipartite graphs of order at most \(k\), reduced
+modulo \(2^{64}\). A map into the host contributes to the count
+determined by its image subset and the induced order there. Equal
+directed decks thus force equal tests for every choice of coefficients.
+Modular coincidences only add work. An edge weighted by the endpoint
+degrees raised to powers \(s,t\) gives a double star on \(2+s+t\)
+vertices. For two vertices on the same side, attach \(s,t\) leaves and
+\(r\) common neighbors, giving a product of the two degree powers and
+the \(r\)-th power of the common-neighbor count. Requiring distinct
+roots subtracts the coincident case. Symmetrization precedes summation
+over unordered pairs. The local filter uses rooted patterns of order
+at most four. Squaring their linear combination glues the roots and
+uses at most seven vertices. The additional degree factor attaches
+at most \(k-7\) leaves. Multiplication across an edge uses at most
+eight vertices and is enabled only for \(k\ge8\).
+
+Every surviving pair is compared using exact column degrees, the
+entire antichain histogram and the exact directed \(k\)-deck. The
+matrix of a card is normalized after removing its isolates. Their
+number follows from \(k\) and the sizes of the remaining ranks.
+Keeping the ranks ordered distinguishes opposite directed shapes.
+Lower cards are recovered by counting their occurrences inside the
+\(k\)-cards. In a height-two interior the degree data give all chain
+and interval counts after adding bounds, and the triple counts follow
+from the directed deck.
+
+\paragraph{Coverage and replay.}
+Run \texttt{Replay.ps1} from the research directory. The runs at
+\(k=4,5,6\) cover \(k+1\le m<2k\). The run at \(k=7\) adds
+\(m=12,13\), the run at \(k=8\) checks \(m=13,14\), and the run at
+\(k=9\) adds \(m=15\). A collision through a larger level would also
+collide at every smaller level. The only two \(k=8\) pairs at \(m=14\)
+both split on their nine-cards. This suffices for the stated minima.
+The upper bounds at \(k=4,5,6\) use the existing missing-path construction
+of Wave 18.
+
+The optional switch \texttt{-ExtendNine} replays smaller rank sizes
+one through six at \(m=16\). The six-by-ten split alone contains
+\(779{,}695{,}050\) active types and yields seven collision pairs.
+The two larger splits at this order were unnecessary for minimality
+and are excluded. The switch \texttt{-SkipNine} omits the \(m=15\)
+search while retaining all independent checks of the displayed pairs.
+
+The generator \texttt{generate.py} matches the partial strips and
+recreates \texttt{Tables.lean}. Replay the strict Lean checks in order
+using the parent directory's \texttt{Check.ps1} with \texttt{-Strict -Emit}
+for \texttt{DeckPaths/Rank.lean}, then the modules
+\texttt{Certificates}, \texttt{Histograms}, \texttt{Tables},
+\texttt{DeckProof}, and \texttt{Collisions} in \texttt{DeckGraphs}.
+
+\subsection{A minimal cyclic core for height-two examples}
+\label{sec:height-two-cyclic-core}
+
+Here a core is a bipartite graph with its two color classes distinguished
+and a chosen set of three ports in one class. We require a color-preserving
+automorphism that cycles the ports, and require that no color-preserving
+automorphism acts on them as a transposition. The minimum number of
+vertices under these hypotheses is twelve.
+
+Suppose the graph has fewer than twelve vertices. Raise the given
+automorphism to the factor of its order coprime to three. It still
+cycles the ports and has order a power of three. An orbit of size nine
+would be disjoint from the three ports, so every nontrivial orbit has
+size three. There are at most three such orbits. Index each by
+\(\mathbb Z/3\mathbb Z\) so the automorphism adds one. Between two
+orbits of opposite colors the edges are determined by a subset of the
+three possible index differences. Unless this subset is empty or full,
+it singles out a shift \(d\), either the unique included shift or the
+unique omitted shift. Draw an edge between these orbits in the latter
+two cases. This auxiliary graph is bipartite with at most three
+vertices, hence a forest. Choose constants \(c_A\) on its vertices
+satisfying \(c_B-c_A=2d\) on every edge oriented from orbit \(A\) to
+orbit \(B\) with distinguished shift \(d\). Such constants exist by
+propagation along the forest. The reflections \(i\mapsto c_A-i\)
+preserve every distinguished shift. They also preserve the empty and
+full relations and the incidences with fixed points. Extending them
+by the identity on fixed points gives the prohibited transposition.
+
+For equality take lower triples \(P,Q\) and upper triples \(A,B\).
+The ports are \(P_i\). Use the three matchings \(P_iA_i,P_iB_i,Q_iA_i\)
+and all \(Q_iB_j\) with \(j\ne i+1\) modulo three. The two degrees within
+each color distinguish its two triples. The three matchings force the
+same permutation of indices everywhere, and the omitted shift forces
+it to commute with the three-cycle. This gives exactly the cyclic action.
+
+\paragraph{A uniform family.}
+Use this graph as the \emph{missing} edges of a height-two order.
+Attach alternating paths to the ports, counting their lengths by new
+vertices. Compare the two assignments \((a,b,c)\) and \((a,c,b)\) where
+\(0\le a<b<c\). The two colored missing graphs have the same connected
+induced subgraph counts through size \(a+b+7\).
+
+Indeed, a connected occurrence wholly outside the core lies in a
+single arm and its count depends only on the three lengths. One meeting
+the core consists of a connected core subset \(J\) and prefixes of
+lengths \(t_i\) at its selected ports, with \(t_i=0\) for a port outside
+\(J\). A prefix vector contributes if \(t_i\) is at most its assigned
+length at every port. This condition depends only on which of the
+three ranges \([0,a],(a,b],(b,c]\) contains each \(t_i\).
+Longer prefixes never contribute.
+
+For a fixed colored card type, sum over \(J\) and prefix vectors giving
+that type, averaging each contribution over the three rotations of the
+assigned lengths. Rotation is an automorphism of the core, so averaging
+leaves the total unchanged. If two prefixes are in the same range,
+exchanging those two positions takes the even assignments to the odd
+ones without changing admissibility. Otherwise one prefix is at least
+\(a+1\) and another at least \(b+1\). This leaves at most five vertices
+for \(J\). Two different ports are at distance at least four, so \(J\)
+must be a five-vertex induced path between them. It has no third port.
+Reversing this path exchanges the two nonzero prefix lengths while
+preserving the colored type. Pairing the two vectors therefore again
+equates the two cyclic averages.
+
+Connected induced counts determine all colored induced counts through
+the same order. Multiply the occurrence counts of a connected component
+and the other components of a target card. Terms with overlap have
+smaller union size, and disjoint terms joined by extra edges have fewer
+components. Induction on the number of vertices and then the number of
+components leaves a known positive multiple of the target count.
+Complementing the cross-rank edges, orienting them from lower to upper,
+forgetting colors and then restoring the global extrema preserves the
+equalities.
+
+The colored degrees agree. The missing graph has maximum degree three,
+so every mixed interior antichain has at most six vertices, and pure
+antichain counts depend only on the rank sizes. The other four invariants
+follow from degree and deck agreement. For \(c=b+1\) both ranks have at
+least seven vertices. Two vertices on either rank have a common
+comparison in the opposite rank because at most six vertices are
+forbidden in total. This gives interior connectedness. The rank sizes
+differ because at least one arm length is odd, excluding duality.
+Repeated leaf deletion in the missing graph recovers the twelve-vertex
+core. Its cyclic port action cannot reverse the assignment of distinct
+arm lengths.
+
+For \(k\ge8\), choose \(b=\lfloor(k-7)/2\rfloor+1\),
+\(a=k-7-b\), and \(c=b+1\). The bounded order has size
+\[
+ 14+a+b+c=\left\lfloor\frac{3k+11}{2}\right\rfloor .
+\]
+This proves a uniform bound in the height-two class. The explicit finite
+examples above improve it for \(k=8,9\). The independent checker also
+tests the \(k=9\) member of this family when passed \texttt{--rotor}.
