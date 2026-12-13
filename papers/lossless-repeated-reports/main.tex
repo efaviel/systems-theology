@@ -1,0 +1,216 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\IfFileExists{../../shared/fonts/FreeSerif.otf}
+  {\setmainfont{FreeSerif}[Path=../../shared/fonts/,Extension=.otf,
+     UprightFont=FreeSerif,ItalicFont=FreeSerifItalic,BoldFont=FreeSerifBold,
+     BoldItalicFont=FreeSerifBoldItalic]}
+  {\IfFontExistsTF{FreeSerif}{\setmainfont{FreeSerif}}{}}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable,array,enumitem}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={How many reports preserve a repeated binary decision?},pdfauthor={Elijah Faviel}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\cuts}{F_n}
+\newcommand{\graph}{G_n}
+\newcommand{\alphabet}{M_n}
+\setlength{\emergencystretch}{1.5em}
+\title{How many reports preserve a repeated binary decision?\\[4pt]
+\large An exact vertex-cover formula and arbitrarily many reversals}
+\author{Elijah Faviel\\[2pt]\small Systems Theology Research Division}
+\date{Working paper, posted 13 December 2026\\[3pt]\small At first posting this paper had not been peer reviewed or published elsewhere.}
+\begin{document}
+\maketitle
+\begin{abstract}
+A recorder applies the same deterministic map to each of \(n\) independent observations from one of two finite laws. How small can its alphabet be while preserving the minimum probability of error at equal priors? We show that adjacent likelihood levels give an exact vertex-cover problem. Strict decision changes force individual cuts. A tie can force a choice between two cuts. If the adjacent log-likelihood gaps are distinct and finite, the remaining graph is a subgraph of a path. The minimum alphabet need not increase with the sample size. We give three-symbol laws for which the minimum drops from three to two at arbitrarily many successive odd-to-even transitions before stabilizing at three. We also give finite orders whose six-point observations need exactly two, seven and ten reports at horizons one, two and three or more.
+\end{abstract}
+\noindent\textit{Keywords.} Binary hypothesis testing, decentralized detection, likelihood-ratio quantization, vertex cover, finite orders.
+
+\section{The question}
+
+A sensor can compare a single observation with a decision threshold and send the answer in one bit. A sequence of such answers may discard the strength of the evidence. If we insist on retaining exactly the best error probability with several observations, how many possible messages does the sensor need?
+
+Let \(P,Q\) be probability laws on a finite alphabet, with equal prior probabilities and unit cost for a wrong answer. Under either hypothesis the \(n\ge1\) observations are independent and identically distributed. The recorder sends \(f(X_t)\) on draw \(t\), where \(f\) is deterministic and the same at every draw. The decoder sees the whole message sequence. Let \(\alphabet\) be the smallest image size of such an \(f\) that preserves the full-data Bayes error. The map may be chosen for the specified \(n\). We call it \emph{lossless at \(n\)}. Variable-length coding, feedback and time-dependent maps are outside this model.
+
+This question belongs to decentralized detection \cite{tsitsiklis}. The extremal properties of likelihood-ratio quantizers have a long history \cite{extremal}. Gupta \cite[Section 3.3, especially Theorem 3.4]{gupta} studied lossless product quantization at a fixed Neyman--Pearson threshold by testing which decision regions intersect a cell. We use the corresponding finite Bayes condition, allowing either action on ties. Our question is the \emph{minimum} common alphabet. The role of ties is substantial. Dropping the tie constraints can predict one message even when both decisions are needed.
+
+\section{The boundary graph}
+
+Delete observations null under both laws. Group observations with the same likelihood ratio \(p_i/q_i\), allowing \(0\) and \(+\infty\). Order the distinct levels \(0,\ldots,r-1\) by increasing ratio. Here \(p_i,q_i\) are total masses in a level. Boundary \(i\), for \(1\le i<r\), separates levels \(i-1,i\). A word \(w\) of \(n\) levels has difference
+\[
+ D(w)=\prod_t p_{w_t}-\prod_t q_{w_t}.
+\]
+A word with both products zero is infeasible. A feasible word is negative, tied or positive according to the sign of \(D\). An upward step changes one coordinate from \(i-1\) to \(i\). Use only steps between feasible words.
+
+Make a set \(\cuts\) of forced boundaries and a graph as follows.
+\begin{enumerate}[nosep]
+\item Force boundary \(i\) if some step across \(i\) goes from negative to positive.
+\item At each tied word, take every incoming step across \(i\) and every outgoing step across \(j\). Add the unordered edge \(\{i,j\}\). If \(i=j\), force \(i\).
+\item Remove forced vertices and all edges incident with them. The remaining simple graph is \(\graph\).
+\end{enumerate}
+A vertex cover is a set of vertices meeting every edge. Write \(\tau\) for its minimum size, zero for an edgeless graph. The construction uses only signs. Steps into and out of a tie necessarily come from a negative word and go to a positive word.
+
+\begin{theorem}\label{graph}
+If the supports intersect, then
+\[
+             \boxed{\alphabet=1+|\cuts|+\tau(\graph).}
+\]
+Cutting the likelihood order at the forced boundaries and a minimum cover gives an optimal recorder. If the supports are disjoint then \(\alphabet=2\) for every \(n\).
+\end{theorem}
+
+\begin{proof}
+The full success probability is \(1/2+\sum_w|D(w)|/4\). After pooling, each message cell contributes the absolute value of the sum of its differences in place of the sum of their absolute values. Equality holds exactly when no cell contains both signs strictly. This proves at once that one representative per likelihood level suffices in searching for an optimum. If a map splits a level, send all its observations to the representative's message. A new conflict would give an old conflict by substituting representatives, which preserve the signs and feasibility of words.
+
+We next show that interval cells suffice. Replace each nonempty cell of levels by its interval hull. For any product of these hulls, a feasible negative word implies a negative lower corner, since lowering a ratio preserves negativity and positive \(Q\)-mass. A positive word similarly gives a positive upper corner. Both corners already belonged to the original product. Hence every such box still avoids strict conflicts, even though hulls may overlap. Cover the order by consecutive disjoint intervals subordinate to the hulls. Starting with the first uncovered level, use a hull containing it that reaches farthest right and take its remaining segment. Each step exhausts a different hull. This uses at most the original number of messages.
+
+Now consider an interval partition. A hidden step is an upward step across a boundary that was not cut. A negative-to-positive hidden step gives a conflict, and so do two consecutive hidden steps through a tie. For the converse, suppose a message cell has a conflict. Its extreme corners have opposite strict signs. With positive probabilities they are joined within the cell by an upward path of adjacent steps. If there are pure symbols, first move each zero ratio in the lower corner up to the smallest positive finite ratio. This is possible because there is a common level and the upper corner has no zero. Then move the coordinates to the upper corner. No intermediate word has both a zero and an infinite ratio. On this path the first positive word follows a negative word or a tie. In the latter case the preceding word before the tie is negative, since an upward step between finite positive likelihoods increases their product strictly.
+
+Thus exactly the one-step and two-step crossings must be blocked. This is the stated cover problem. With disjoint supports the full decision is perfect and sending the support label attains it. One message cannot. This case needs its own argument since the two feasible constant words may have no feasible path between them.
+\end{proof}
+
+\begin{corollary}[Independent randomization]
+The same minimum holds when the recorder uses a fixed stochastic kernel with independent randomness on each draw.
+\end{corollary}
+\begin{proof}
+Each raw word contributes its signed difference multiplied by the nonnegative transition probability to each message word. Equality in the absolute-value bound requires sign agreement among all contributions to each message word. Select any one positive-probability message for each symbol. Every word now maps to a message word that previously received a positive transition probability from it, so this deterministic selection preserves the sign condition. Conversely every deterministic recorder is a stochastic kernel.
+\end{proof}
+
+\paragraph{Construction by multiplicities.}
+For a boundary test it suffices to enumerate multisets of \(n-1\) other levels. For a tie test, enumerate multisets of \(n\) levels. A tied multiset contributes the Cartesian product of the possible one-step decreases and one-step increases of its entries, with boundary labels used as endpoints. The same occurrence may be used for both moves. For fixed \(r\), the number of multisets is polynomial in \(n\). With rational probabilities all comparisons can use integer products. The cover is a separate finite optimization over at most \(r-1\) vertices.
+
+\begin{theorem}[Equal gaps]\label{gap}
+Assume both laws are positive on every level. Put \(s_i=\log(p_i/q_i)\) and \(g_i=s_i-s_{i-1}\). Every edge of \(\graph\) either joins successive boundaries or joins boundaries with equal gaps. In particular, if all the \(g_i\) are distinct, a minimum cover is obtained by solving disjoint paths.
+\end{theorem}
+\begin{proof}
+Take an edge from a tied word. If both steps concern one occurrence, they use successive boundaries. Otherwise the two steps commute. At the four corners of the resulting square the sums of log likelihoods are
+\[
+           -g_i,\qquad 0,\qquad g_j-g_i,\qquad g_j .
+\]
+If \(g_j>g_i\), the alternative first step across \(j\) forces \(j\). If \(g_j<g_i\), the alternative second step forces \(i\). Neither vertex would survive in an edge of the reduced graph. Finally, a path with \(k\) vertices has cover number \(\lfloor k/2\rfloor\), witnessed by alternate vertices and bounded below by disjoint edges.
+\end{proof}
+
+For example, one observation with likelihoods below, at and above one has no forced strict step between consecutive levels. The tied middle level produces an edge. Choosing either endpoint gives the correct two messages. At a horizon without ties, simply count the forced strict steps and add one.
+
+\section{How the minimum changes with the horizon}
+
+\begin{theorem}\label{osc}
+For every positive integer \(q\) there are two strictly positive laws on three symbols for which, for \(m\ge0\),
+\[
+ M_{2m+1}=\begin{cases}2&m\le q,\\3&m>q,\end{cases}
+ \qquad
+ M_{2m+2}=\begin{cases}2&m\le 2q,\\3&m>2q.\end{cases}
+\]
+Thus the minimum drops from three to two exactly \(q\) times. It is three for all \(n\ge4q+3\).
+\end{theorem}
+
+\begin{proof}
+Set \(t=2^q\). Divide each of the following rows by \(3t^2-2\).
+\[
+\begin{array}{c|ccc}
+ &0&1&2\\\hline
+ P&3t-2&t(t-1)&2t(t-1)\\
+ Q&t(3t-2)&t-1&t-1
+\end{array}
+\]
+The base-two log likelihoods are \(-q,q,q+1\). The first symbol must have its own report. If it shared with either of the others, constant words would give opposite decisions. Hence there is only one possible two-message partition.
+
+In a cell with \(k\) positive letters, of which \(h\) have the higher likelihood, the log likelihood of the whole word is
+\[
+                    q(2k-n)+h,\qquad 0\le h\le k .
+\]
+For a strict conflict the lower endpoint must be negative, so \(2k<n\). The upper endpoint increases with \(k\), giving the most stringent test at \(k=\lfloor(n-1)/2\rfloor\). Write \(n=2m+r\) with \(r=1\) or \(2\). That upper endpoint is \(m-qr\), and the merger is safe exactly when it is nonpositive. Since all three levels can always be reported, this proves the formula.
+\end{proof}
+
+For \(q=2\), the sequence at horizons five through eleven is \(2,2,3,2,3,2,3\). At seven observations a conflicting cell has three positive letters, with scores from \(-2\) to \(1\). At eight observations the corresponding range is \(-4\) to \(-1\). The cell with four positive letters begins at a tie, so two reports again suffice.
+
+\begin{theorem}[Stabilization]\label{stability}
+Suppose the common support has at least one likelihood ratio below one and at least one above one. Then \(\alphabet=r\) for all sufficiently large \(n\), where \(r\) is the number of distinct ratios including any pure levels.
+\end{theorem}
+\begin{proof}
+Two strictly opposite log likelihoods cannot be merged at any horizon, by constant words. For two finite log likelihoods \(0\le a<b\), take a level with log likelihood \(-c<0\). A conflict is witnessed by \(k\) copies of the merged symbol and \(n-k\) copies of the negative level whenever
+\[
+          \frac{nc}{b+c}< k <\frac{nc}{a+c}.
+\]
+The interval contains an integer once \(nc(b-a)>(a+c)(b+c)\). Negating the scores handles the other same-side pairs. If the higher symbol has infinite likelihood, use one occurrence of it or its finite partner and \(n-1\) copies of the negative level. Eventually the word with the finite partner is negative. The zero-ratio case follows by symmetry. Pure symbols of opposite signs cannot share a message. Take the maximum of the finitely many sufficient horizons.
+\end{proof}
+
+\begin{corollary}[The remaining laws]
+If the common support does not have both strict signs, the minimum is one at every horizon for identical laws and two at every horizon for distinct laws.
+\end{corollary}
+\begin{proof}
+After exchanging the laws if necessary, all common ratios are at least one. Report whether an observation is exclusive to \(Q\). A feasible word containing such a symbol favors \(Q\), and all other feasible words weakly favor \(P\). If the laws differ, the product laws differ by their first marginals, so one message loses information relevant to the decision.
+\end{proof}
+
+When a neutral observation exists, the sequence is nondecreasing. An \(n\)-word conflict remains a conflict after appending that observation to both words, so any lossless recorder for \(n+1\) also works for \(n\). The construction of Theorem~\ref{osc} has no neutral observation. Even the same two-message map can fail at one horizon and recover at the next.
+
+\section{Sampling a finite order}\label{orders}
+
+Here is a concrete instance where the recorder is given a small induced order with all labels removed. In a companion study \cite{orders} two finite orders agree on all their five-point cards. We ask how much of a random six-point card a researcher should retain if the only decision is which of these two orders was sampled.
+
+Use slots \((u,i)\) in two rows \(u=0,1\). For order \(A\) take row intervals \([0,4]\) and \([1,5]\) of integers. For \(B\) take \([1,4]\) and \([0,5]\). Put each even-indexed slot below each odd-indexed slot except when they are in the same row and their indices differ by one. There are no further strict relations. Each order has ten points. A second experiment adjoins a common least point and a common greatest point, with the induced transitive relations. Each observation uses an independent uniform six-element subset, retaining the directed isomorphism class of the induced order.
+
+\begin{theorem}\label{cards}
+In both experiments,
+\[
+ M_1=2,\qquad M_2=7,\qquad M_n=10\quad(n\ge3).
+\]
+\end{theorem}
+\begin{proof}
+For each subset record the least adjacency representation over all relabelings and count the multiplicity of each representation. A faster equivalent convention orders vertices by their numbers of predecessors and successors and minimizes only within tied classes. This ordering is invariant under isomorphism. Pool representations with equal ratios. The resulting integer counts are shown below. The common denominator is \(210\) for ten points and \(924\) for twelve. The entry \(z\) equals \(110\) or \(824\), respectively.
+\[
+\begin{array}{c|rrrrrrrrrr}
+ i&0&1&2&3&4&5&6&7&8&9\\\hline
+ A&0&8&20&8&z&16&5&24&18&1\\
+ B&6&11&26&9&z&14&4&18&12&0
+\end{array}
+\]
+One draw requires both decisions and two messages suffice. For two draws the following six cuts are forced. The bottom row gives the level of the second draw witnessing a strict change at the indicated cut.
+\[
+\begin{array}{c|rrrrrr}
+ i&1&2&3&5&7&8\\\hline
+ \text{second level}&8&7&5&3&2&1
+\end{array}
+\]
+The partition
+\[
+ 0\mid1\mid2\mid3,4\mid5,6\mid7\mid8,9
+\]
+works. One can check the \(28\) unordered pairs of intervals by comparing the products at their two corners, ignoring infeasible words. For three draws all nine boundaries have strict witnesses. In increasing boundary order the two other levels are
+\[
+ (4,8),\ (3,8),\ (2,8),\ (1,8),\ (1,6),\ (1,5),\ (2,4),\ (1,4),\ (1,1).
+\]
+For example at boundary six multiply either \(8/7\) or \(5/4\) by \(64/77\). The first product is below one and the second exceeds one. Copies of level four preserve every strict witness at larger horizons. Apply Theorem~\ref{graph}.
+\end{proof}
+
+An observation can be compressed further if some loss is acceptable. The criterion above answers only the exact question. It does not imply that recording ten symbols has a large practical advantage at every horizon.
+
+\section{Verification and scope}
+The file \path{examples.py} compares the graph formula with direct pooling of integer likelihood differences over unrestricted set partitions of the likelihood levels. It includes 184 small model and horizon comparisons, the alternating family through \(q=7\) at all \(1\le n\le4q+6\), and both order experiments for one to three draws. The extra option \texttt{--cards} reconstructs the tables from the two orders using \path{deck_design.py}. The tables are finite enumerations. All their inputs appear above.
+
+The accompanying Lean 4.36.0 module \path{RepeatedReports.lean} has eight indexed declarations. The following list distinguishes the formal statements from their statistical applications.
+\begin{center}\small
+\begin{tabular}{@{}p{.32\linewidth}p{.61\linewidth}@{}}
+\toprule
+Declaration&Verified statement\\
+\midrule
+\path{no_loss_iff}&Absolute values commute with summation on a cell exactly when it contains no strict conflict.\\
+\path{safe_iff_covers}&For a strictly increasing score graph, all hidden paths avoid conflicts exactly when the single-step and tie requirements hold.\\
+\path{equal_gap}&The alternative route across a commuting square forces one boundary unless the two gaps coincide.\\
+\path{merge_iff}, \path{midpoint}&The three-symbol count test reduces to its two extreme scores and then to the last count below half.\\
+\path{odd}, \path{even}, \path{oscillation}&Exact horizon conditions and the family of alternating failures and recoveries.\\
+\bottomrule
+\end{tabular}
+\end{center}
+For positive probabilities the step score is the sum of log likelihoods. In the presence of pure symbols the feasible-path argument in Theorem~\ref{graph} is given on paper. The interval-hull reduction, the realization of the three likelihood levels by probability laws, the stabilization estimate and the application to sampled orders are also written arguments. In the standalone supplement use \texttt{lake build RepeatedReports} followed by \texttt{lake env lean ReportResults.lean}. The companion file \path{ReportResults.lean} prints the eight statements and their axiom dependencies.
+
+\paragraph{Research assistance.}
+AI assistance was used for mathematical exploration, formalization, literature searches, computation and drafting.
+
+\begin{thebibliography}{9}\raggedright
+\bibitem{orders} E. Faviel, Five-card reconstruction and time reversal in finite orders, companion manuscript (2026).
+\bibitem{gupta} R. Gupta, \href{https://web.eecs.umich.edu/~hero/Preprints/thesis_gupta.pdf}{Quantization strategies for low-power communications}, PhD dissertation, University of Michigan, 2001.
+\bibitem{tsitsiklis} J. N. Tsitsiklis, \href{https://www.mit.edu/~jnt/Papers/B-93-detection.pdf}{Decentralized detection}, in \emph{Advances in Signal Processing}, vol. 2, H. V. Poor and J. B. Thomas, eds., JAI Press, 1993, 297--344.
+\bibitem{extremal} J. N. Tsitsiklis, \href{https://www.mit.edu/~jnt/Papers/J041-93-jnt-extrem.pdf}{Extremal properties of likelihood-ratio quantizers}, \emph{IEEE Transactions on Communications} \textbf{41} (1993), 550--558.
+\end{thebibliography}
+\end{document}

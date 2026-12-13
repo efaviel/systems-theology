@@ -1,0 +1,52 @@
+{
+  "slug": "causal-set-higher-decks",
+  "number": 2,
+  "title": "Five-card reconstruction and time reversal in finite orders",
+  "shortTitle": "Five-card reconstruction",
+  "subtitle": "Sharp ranges, collision minima and induced order invariants",
+  "author": "Elijah Faviel",
+  "affiliation": "Systems Theology Research Division",
+  "date": "2026-12-13",
+  "discipline": "Poset Combinatorics and Discrete Spacetime Geometry",
+  "targetVenues": [],
+  "arxivCategories": [
+    "math.CO",
+    "gr-qc"
+  ],
+  "msc2020": [
+    "06A07",
+    "05C60"
+  ],
+  "keywords": [
+    "Finite posets",
+    "Induced decks",
+    "Causal sets",
+    "Order dimension",
+    "Reconstruction",
+    "Time reversal"
+  ],
+  "abstract": "The multiset of directed five-point suborders recovers every order on five through nine points up to isomorphism. With a least and a greatest point, the upper endpoint is eleven. At every larger size the respective classes contain two orders with the same five-deck that remain nonisomorphic even after reversing one order. In the bounded case the pair can have connected interiors and agree on all chain counts, antichain counts, open-interval abundances, joint degrees and three-point counts. We give a finite census for the positive result and a path construction whose first distinguishing cards have an explicit generating polynomial. For general card size the least size of such a bounded collision, divided by the card size, tends to one. In a separate class of height at most three with two minima and two maxima in disjoint sets, five-point cards detect reversal, and a fourteen-point order shows that four do not suffice.",
+  "keyResults": [
+    "Among bounded orders, chains and intervals first admit a collision up to duality at seven events. Both five-invariant minima are eight through card size three then ten and twelve at card sizes four and five. A separate ten-event pair has equal chain, interval and Möbius data and order dimensions two and three.",
+    "The directed five-deck alone reconstructs all orders on five through nine points, and bounded orders through eleven. Larger sizes admit collisions even modulo reversal. The finite separation is reproducible independently of stored tables.",
+    "The unrestricted and connected minima lie between max(8, k+3) and max(8, 2k+2), and both ratios to k tend to one. Connected witnesses give upper bounds of 15, 16 and 18 at budgets seven, eight and nine. The missing-path pair has an exact first-card separation polynomial.",
+    "For height-at-most-three orders with two minima and two maxima in disjoint sets, every feasible deck size of at least five detects chirality. A fourteen-point witness agrees with its reverse on all decks through four, and three integer readings characterize self-duality in this class."
+  ],
+  "leanModules": [
+    "DDF.FrontierDiscovery.CausalSetGlobalMinimalityAndFourEventInvariants",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalSetUniversalHigherDeck",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.ConnectedFiveInvariantCausalDecks",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.FiveCardReversal",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDimensionHomologyAndGroundingGL",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CombinatorialGovernanceAndEpistemicLimits",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.OpenCombinatoricsCausalDecksAndKemeny",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.DeckFour.Exact",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.DeckGraphs.Collisions",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.DeckPaths.FoldAsymptotic",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.DeckLocal.IdealRigidity"
+  ],
+  "verifiedDeclarationsCount": 45,
+  "pages": 21,
+  "status": "Working paper. At first posting this paper had not been peer reviewed or published elsewhere.",
+  "standaloneProof": false
+}

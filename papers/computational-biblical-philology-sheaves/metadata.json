@@ -1,0 +1,56 @@
+{
+  "slug": "computational-biblical-philology-sheaves",
+  "number": 6,
+  "title": "Formal Non-Interference in Biblical Philology",
+  "shortTitle": "Formal Non-Interference in Biblical Philology",
+  "subtitle": "Whole-Canon Morphological Bounds and Cellular Sheaf Obstructions in Stemmatology",
+  "author": "Elijah Faviel",
+  "affiliation": "Systems Theology Research Division",
+  "date": "2026-12-13",
+  "discipline": "Computational Biblical Philology, Corpus Linguistics, and Algebraic Stemmatology",
+  "targetVenues": [],
+  "arxivCategories": [
+    "cs.CL",
+    "math.CO"
+  ],
+  "msc2020": [
+    "68T50",
+    "55N30"
+  ],
+  "keywords": [
+    "Computational philology",
+    "biblical textual criticism",
+    "morphological annotation",
+    "stemmatology",
+    "cellular sheaves",
+    "formal verification"
+  ],
+  "abstract": "A textual judgement can depend on the edition, the grammatical annotation, and the direction assigned to a variant. Which judgements should survive a change of interpretive weights or the removal of evidence? We answer this question for a formal dossier system, two morphological editions, and a small collation of Jeremiah. Intersection with the complement of the excluded readings defines an interior operator. An authorization procedure preserves linguistic status under arbitrary downstream scores and conflict flags. On a corpus of 53 encoded passages, deletion can remove the grounds for a verdict but cannot reverse a forced polarity. The Hebrew, Aramaic, and Greek census comprises 444,339 tokens in 31,140 verses. Its tabulated indicative and narrative forms outnumber the sum of imperatives and detected prohibitions by approximately 6.88 to one. Two readings of 4Q72a give crossing supports under the initial coding. Reversing either marker permits a tree. Two additional contrasts in the same verses break this symmetry. Six of the sixteen ways to orient all four rows admit a tree. A separate cellular sheaf on three vertices has a crossing minor of determinant minus two and one-dimensional first cohomology over the rationals. Explicit copying models quantify how access to an exemplar preserves contrast and how a shared source limits the evidence of unanimity. Lean verifies the implications and the arithmetic on the encoded records. The philological decisions supplying those records remain open to textual review.",
+  "keyResults": [
+    "Stage 1 status is invariant under downstream restaging. Deleting any subset of 53 encoded passages cannot reverse a forced polarity. A positive invariant survives exactly when a forcing witness remains.",
+    "The 66-book census totals 444,339 tokens. Its 66,314 indicative or narrative forms exceed the combined counts of 5,951 imperatives and 3,693 detected prohibitions by a factor of about 6.88.",
+    "The scored 4Q72a supports exclude a single-parent tree under the initial polarity. A separate crossing sheaf has a determinant of −2 for its incidence minor and one-dimensional rational first cohomology. Anchored copying retains at least the fraction β/(α+β) of initial contrast, and common-source unanimity has likelihood ratio at most t/(cf).",
+    "With two further contrasts from the same alignment, exactly six of sixteen polarity assignments are compatible with a tree. Of the original one-row repairs, only reversing the relative still works."
+  ],
+  "leanModules": [
+    "DDF.Kernel.PhilologyLattice",
+    "DDF.Kernel.TwoStageHermeneuticsAndTensions",
+    "DDF.Kernel.TreebankMorphologyBridge",
+    "DDF.Kernel.LxxQumranMorphologyBridge",
+    "DDF.Kernel.TemporalCovenantAndDivergence",
+    "DDF.Kernel.MultiStudyMetaCalibration",
+    "DDF.UnifiedReality.HingesAndCalibration.PhilologyLatticeAndTranslation",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.SheafCohomologyBraessBorelCantelliAndSpeedLimit",
+    "DDF.History.CanonFormationAndTextualTransmission",
+    "DDF.Kernel.BlindDiscoveryPremises",
+    "DDF.Kernel.ExpandedTextualCorpusSynthesis",
+    "DDF.UnifiedReality.HingesAndCalibration.EmpiricalRealDataCrossLayer",
+    "DDF.History.SecondTempleJudaismMonotheismAndApocalypticContext",
+    "DDF.FrontierDiscovery.TopologicalSegregationAndIteratedLearningBottleneck",
+    "DDF.UnifiedReality.JusticeAndInstitutions.AnchoredTransmissionGatedCommittee"
+  ],
+  "verifiedDeclarationsCount": 48,
+  "pages": 21,
+  "status": "Working paper. At first posting this paper had not been peer reviewed or published elsewhere.",
+  "standaloneProof": false
+}

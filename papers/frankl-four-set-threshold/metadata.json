@@ -1,0 +1,53 @@
+{
+  "status": "Working paper. At first posting this paper had not been peer reviewed or published elsewhere.",
+  "slug": "frankl-four-set-threshold",
+  "number": 7,
+  "title": "The Frankl-complete threshold for four-sets",
+  "shortTitle": "The four-set threshold",
+  "subtitle": "A sharp leading constant and a stability theorem for ordered prefixes",
+  "author": "Elijah Faviel",
+  "affiliation": "Systems Theology Research Division",
+  "date": "2026-12-13",
+  "discipline": "Extremal Set Theory and Combinatorics",
+  "targetVenues": [],
+  "arxivCategories": [
+    "math.CO",
+    "cs.LO"
+  ],
+  "msc2020": [
+    "05D05",
+    "05B05",
+    "68V15"
+  ],
+  "keywords": [
+    "union-closed families",
+    "Frankl-complete families",
+    "stability",
+    "extremal set theory",
+    "Lean"
+  ],
+  "abstract": "We prove FC(4,n) = n²/4 + O(n), answering the four-set case of a limit question of Liu. A single separating certificate orders the points. After O(n) exceptions, each new point completes at most one triple per two earlier points. For a non-forcing family of size at least n²/4 − An, the counts of blocks completed at successive positions j differ from j/2 by O_A(n) in total absolute error. The finite certificates and the bounds are verified in Lean 4.",
+  "keyResults": [
+    "The ratio FC(4,n)/n² tends to 1/4 with absolute error O(1/n).",
+    "One injective ordering controls all prefix counts, and the same linear bound controls the total discrepancy over arbitrary sets of positions.",
+    "The proof gives separate bounds for ties in the separating weights and for the total deficit in the retained families."
+  ],
+  "leanModules": [
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.OpenCombinatoricsCausalDecksAndKemeny",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCAsym.Quadratic",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCProjection.PairDegree",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCAsym.EveryCore",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCDesign.RootedDegree",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCDesign.RootedStars",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.DeckGraphs.LongPathScore",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCDesign.ResidualCases",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCPositive.AmbientCaps",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCProjection.ExceptionalCounts",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCProjection.LocalCharge",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCProjection.QuarterBound",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCProjection.Quarter"
+  ],
+  "verifiedDeclarationsCount": 24,
+  "pages": 9,
+  "standaloneProof": true
+}

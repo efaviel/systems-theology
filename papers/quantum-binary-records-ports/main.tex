@@ -1,0 +1,803 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[no-math]{fontspec}
+\IfFileExists{../../shared/fonts/FreeSerif.otf}{
+  \setmainfont{FreeSerif.otf}[Path=../../shared/fonts/,
+    BoldFont=FreeSerifBold.otf,ItalicFont=FreeSerifItalic.otf,
+    BoldItalicFont=FreeSerifBoldItalic.otf]
+}{\IfFontExistsTF{FreeSerif}{\setmainfont{FreeSerif}}{\setmainfont{Latin Modern Roman}}}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable,array,enumitem}
+\usepackage{tikz}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdftitle={Paired binary quantum records: exact rates, minimal ports, and causal recovery},
+  pdfauthor={Elijah Faviel},pdfsubject={Quantum measurement and relativistic causal access}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem*{definition}{Definition}
+\newtheorem*{example}{Example}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Reg}{Region}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\A}{\mathcal A}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Pp}{\mathcal P}
+\newcommand{\N}[1]{\lVert #1\rVert_\rho^2}
+\newcommand{\rate}[1]{\mathsf{#1}}
+\newcommand{\idx}[3]{\ref{#1}&\textsf{#2}&\nolinkurl{#3}\\}
+\newcommand{\modkey}[2]{\textsf{#1}&\nolinkurl{#2}\\}
+\setlength{\emergencystretch}{1em}
+\linespread{1.055}
+\setlength{\LTpre}{.45\baselineskip}
+\setlength{\LTpost}{.55\baselineskip}
+\raggedbottom
+\title{Paired binary quantum records\\[3pt]
+\large Exact observable rates, minimal real and complex ports, and causal recovery}
+\author{Elijah Faviel\\[3pt]\normalsize Systems Theology Research Division}
+\date{Working paper, posted 13 December 2026\\[3pt]\small At first posting this paper had not been peer reviewed or published elsewhere.}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Two binary pointers can disagree at different rates before and after a coherent sign change. We characterize their possible disagreement rates jointly with their two error rates against a sharp reference. Two sector inequalities are necessary for every finite instrument. A fixed pure qubit and four real scalar Kraus rows suffice for every feasible tuple. In this fixed experiment we determine the minimum number of nonzero rows over both the real and the complex numbers. For errors $a,b$, four complex rows are necessary exactly when the mean disagreement lies strictly between $1/2$ and $a+b-2ab$. Even in the strict interior, where four real rows are necessary, the complex minimum can be two, three or four. A separate model of copied basis records distinguishes the events at which an observer can read a bit from those at which reversible collection can restore coherence. The verification index identifies the results formalized in Lean~4.
+\end{abstract}
+\noindent\textbf{MSC 2020}\quad 81P15, 81P45\qquad
+\textbf{arXiv}\quad quant-ph, math-ph\\
+\textbf{Keywords}\quad quantum instruments, binary records, calibration, real amplitudes,
+which-path information, causal access
+
+\section{Introduction}
+
+Suppose a measuring apparatus reports two bits on each run. Their frequency of disagreement is directly observable. To calibrate either bit against a sharp reference on the input, one can first measure the reference, retain its outcome and run the apparatus on the resulting state. These are two different preparations at the entrance to the apparatus, even when the source is reproduced exactly. A third trial retains the coherence between reference sectors and changes their relative sign. How much freedom remains in its disagreement rate once the first two trials have been performed?
+
+The question belongs to the operational theory of instruments, which keeps both the outcome probability and the operation associated with that outcome \cite{davies}. Ozawa studied the agreement of meters that reproduce a common sharp observable \cite{ozawa}. Perfect calibration is a useful starting point here, since it removes conflicting outcomes at the amplitude level. The four-rate problem allows each pointer to make errors. Even the sign-gated run may produce more disagreement or less disagreement than the direct run. The two restrictions that decide which behavior is possible arise by dividing the \emph{output} ports according to agreement. This division is distinct from the division of the \emph{input} into reference eigenspaces.
+
+Theorem~\ref{th:region} gives the observable region and Theorem~\ref{th:four} realizes it with one real row per joint label. A port here labels a Kraus operator before either pointer is read. Counting nonzero scalar rows fixes the input, reference and residual dimensions. At the center a complex phase reduces the minimum from four to two (Theorem~\ref{th:center}). Theorem~\ref{th:minimum} explains exactly where this reduction persists, where only one row can be saved and where complex phases save nothing. The real-versus-complex network experiment of Renou et al.\ uses independent sources and a different operational test \cite{renou}.
+
+The last question concerns a bit that has already been copied. A copy can supply a perfectly readable record even if another copy, beyond causal reach, still distinguishes the alternatives. Quantum erasure has long related which-path information to the recovery of interference \cite{eraser}. Here the recovery operation is a specified reversible clearing of basis registers followed by an unconditional return test. We derive separate causal criteria for a perfect decoder and a unit return probability, then evaluate them at two detector sites. The finite-instrument and causal-register theorems address distinct experiments. They share the distinction between information accessible in an outcome and phase information retained in unobserved degrees of freedom.
+
+The resource in this question is the number of nonzero scalar rows in a specified experiment. A separation between real and complex row counts gives a cost for that implementation. It cannot by itself exclude a hidden-variable explanation, or an implementation with a larger output space. For a related distinction between visibility tradeoffs and tests of noncontextuality, see Purushothaman, Baranwal and Pan \cite{pbp}.
+
+\section{One instrument, three protocols}\label{sec:protocol}
+
+All input, residual and port sets in the instrument model are finite. Write
+$S$ and $R$ for the input and residual Hilbert spaces with specified orthonormal bases, and $W$ for the port set. A device is a family of complex matrices $K_w:S\to R$ satisfying
+\begin{equation}
+ \sum_{w\in W}K_w^\dagger K_w=I_S. \label{eq:complete}
+\end{equation}
+Each effect is $E_w=K_w^\dagger K_w$. On a density matrix $\rho$, let
+$\langle B\rangle_\rho=\operatorname{Re}\tr(\rho B)$ and $\N{X}=\langle X^\dagger X\rangle_\rho$. Then $p_w=\N{K_w}$ is nonnegative and $\sum_w p_w=1$ by \eqref{eq:complete}. The notation permits a seminorm when $\rho$ has a kernel. A port can refine the recorded outcome. Both binary pointers $f,g:W\to\{0,1\}$ are deterministic functions of that \emph{same} port.
+
+\begin{definition}[Sharp reference and calibration]
+Let $P=(P_0,P_1)$ be orthogonal Hermitian projections with $P_0+P_1=I_S$. Exact calibration of $f$ means that, for each $s$ and every vector $v=P_sv$,
+$\sum_{w:f(w)\ne s}\|K_wv\|^2=0$.
+The reference instrument has Kraus operators $P_s$. Following it by the device gives joint operators $K_wP_s$ and retains the label $(s,w)$.
+\end{definition}
+
+\begin{proposition}[Exact calibration and agreement]\label{prop:cal}
+A pointer is exactly calibrated if and only if $K_w P_s=K_w$ for $s=f(w)$ and $K_wP_s=0$ otherwise. Two pointers exactly calibrated to the same $P$ can differ only at ports with $K_w=0$.
+\end{proposition}
+\begin{proof}
+Every term in the calibration sum is nonnegative. Thus for $f(w)\ne s$ we have $K_wv=0$ throughout $\operatorname{ran}P_s$. Substituting $v=P_su$ for arbitrary $u$ gives $K_wP_s=0$. Summing $K_wP_s$ over $s$ now gives $K_w$ at the matching value by completeness of $P$. Conversely, the stated identities annihilate every wrong branch on a reference eigenvector. If $f(w)\ne g(w)$, apply the identities for both pointers to $K_wP_{f(w)}$. Its value is $K_w$ by the first pointer and zero by the second.
+\end{proof}
+
+For the noisy problem, define $\A=\{w:f(w)=g(w)\}$ and
+$\D=W\setminus\A$. Write $\bar s=1-s$. In a reference run the joint weights and their marginal on $W$ are
+\begin{equation}
+ h_{ws}=\N{K_wP_s},\qquad m_w=h_{w0}+h_{w1},\qquad
+ \sum_w m_w=1. \label{eq:measured}
+\end{equation}
+Indeed, summing the joint effects gives $\sum_sP_s(\sum_w E_w)P_s=I_S$.
+The coherent sign gate is $U=P_0-P_1$. It is Hermitian and $U^\dagger U=I_S$ by orthogonality and idempotence. Hence $K_wU$ also satisfy \eqref{eq:complete}, and the sign-gated port probabilities are $q_w=\N{K_w U}$.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Trial & Port or joint law & Observed rates\\
+\midrule
+Ordinary & $p_w$ & $d=\sum_{w\in\D}p_w$\\[2pt]
+Reference first & $h_{ws}$ & $a=\sum_w h_{w,\bar f(w)},\quad b=\sum_w h_{w,\bar g(w)}$\\[2pt]
+Reference ignored after measurement & $m_w$ & $c=\sum_{w\in\D}m_w$\\[2pt]
+Sign gate first & $q_w$ & $r=\sum_{w\in\D}q_w$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $\bar f(w)=1-f(w)$ and likewise for $g$. The two middle rows use the same reference trials. The rate $c$ requires only dropping the recorded reference column. The sign gate requires coherent control on the input before the pointers are read. The same $\rho,P,K_w,f,g$ occur in all these formulas.
+
+\begin{proposition}[Phase control]\label{prop:mean}
+At each port $p_w+q_w=2m_w$. In particular, the dephased disagreement obeys $2c=d+r$.
+\end{proposition}
+\begin{proof}
+Set $X=K_wP_0$, $Y=K_wP_1$. The direct and gated amplitudes are $X+Y$ and $X-Y$. Adding their squared seminorms cancels the two cross terms and leaves $2(\N{X}+\N{Y})=2m_w$. Sum over $\D$.
+\end{proof}
+
+\section{The exact observable region}\label{sec:region}
+\begin{definition}[Four-rate region]
+For real $a,b,d,r$, let $\Reg(a,b,d,r)$ mean that $0\le d,r\le1$ and
+\begin{align}
+ k_{\A}^{\,2}:=(1-a-b)^2 &\le (1-d)(1-r),\label{eq:agree}\\
+ k_{\D}^{\,2}:=(b-a)^2 &\le dr,\label{eq:dis}
+\end{align}
+where $k_{\A}=1-a-b$ and $k_{\D}=b-a$. This is the full polynomial test. It places no separate input condition on $a$ or $b$.
+\end{definition}
+
+\begin{lemma}[Quadratic test]\label{lem:disc}
+If $Q\ge0$ and $2t k\le P+t^2Q$ for every $t\in\R$, then $k^2\le PQ$.
+\end{lemma}
+\begin{proof}
+When $Q>0$ take $t=k/Q$ and multiply by $Q$. If $Q=0$ and $k\ne0$, the choice $t=(P+1)/(2k)$ gives $P+1\le P$. Thus $k=0$ in this case.
+\end{proof}
+
+\begin{theorem}[Sector necessities]\label{th:necessary}
+Every finite device, density matrix, sharp binary reference and pair of binary pointers satisfy $\Reg(a,b,d,r)$.
+\end{theorem}
+\begin{proof}
+Fix $w$ and order the two input components by the first pointer. Let
+$X=K_wP_{f(w)}$, $Y=K_wP_{\bar f(w)}$ and
+$H_w=\N{X}-\N{Y}$. Then $X+Y=K_w$ and $X-Y$ is $K_wU$ up to sign. For each real $t$, expand a positive squared seminorm to obtain
+\begin{equation}
+ 0\le\N{(X+Y)-t(X-Y)}=p_w-2tH_w+t^2q_w. \label{eq:square}
+\end{equation}
+In the mixed term the contributions of $X^\dagger Y$ and $Y^\dagger X$ cancel upon adding the adjoint. It remains to identify the two signed sums to which \eqref{eq:square} applies.
+
+Write $x_w=h_{w,\bar f(w)}$, $y_w=h_{w,\bar g(w)}$. On $\A$ both errors are $\N{Y}$. There $m_w-x_w-y_w=H_w$ and $y_w-x_w=0$. On $\D$, the second pointer is the complement of the first, so $y_w=\N{X}$ and $x_w=\N{Y}$. There $m_w-x_w-y_w=0$ and $y_w-x_w=H_w$. Consequently
+\begin{equation}
+ \sum_{w\in\A} H_w=1-a-b,\qquad \sum_{w\in\D} H_w=b-a. \label{eq:signed}
+\end{equation}
+The direct and gated laws have unit mass. Their masses on $\A$ are $1-d,1-r$ and on $\D$ are $d,r$. Summing \eqref{eq:square} separately gives
+\[
+  2t(1-a-b)\le 1-d+t^2(1-r),\qquad
+  2t(b-a)\le d+t^2r .
+\]
+All sector masses are nonnegative and $d,r\le1$. Lemma~\ref{lem:disc} applies also if a gated sector has zero mass. Its two conclusions are precisely \eqref{eq:agree} and \eqref{eq:dis}.
+\end{proof}
+
+The converse requires both sector tests to be sufficient \emph{simultaneously}. An arbitrary fit of the probabilities to the three trials would leave open whether one fixed pair of input columns obeys the isometry condition. We first construct such columns by giving each sector a pair of rows for each of two real coordinates. Section~\ref{sec:four} will retain the same signed sums with only two rows per sector.
+
+\begin{lemma}[Real factorization including zero mass]\label{lem:factor}
+Given $P,Q\ge0$ and $k^2\le PQ$, there exist real $x,y,z$ with
+$x^2=P$, $y^2+z^2=Q$ and $xy=k$.
+\end{lemma}
+\begin{proof}
+If $P=0$ then $k=0$, so take $(0,0,\sqrt Q)$. For $P>0$, take $x=\sqrt P$, $y=k/\sqrt P$ and $z=\sqrt{Q-y^2}$. Division of the assumed inequality by $P$ makes the last radicand nonnegative, and substitution gives all three identities.
+\end{proof}
+
+\begin{theorem}[Exact region and constructive qubit witness]\label{th:region}
+A tuple belongs to $\Reg$ if and only if it is realized with the fixed input $\ket{+}=(\ket0+\ket1)/\sqrt2$, the computational reference $Z$, a scalar residual space and the following eight labels. Each label $(j,\ell,s)$ consists of three bits. The first pointer reports $s$. The second reports $s$ for $j=0$ and $\bar s$ for $j=1$. Real entries suffice throughout the region.
+\end{theorem}
+\begin{proof}
+Necessity follows from Theorem~\ref{th:necessary}. For sufficiency apply Lemma~\ref{lem:factor} twice, using the following input data.
+\[
+\begin{array}{c|ccc}
+ j & P_j & Q_j & k_j\\ \hline
+ 0 & 1-d & 1-r & 1-a-b\\
+ 1 & d & r & b-a
+\end{array}
+\]
+Denote the two triples by $(x_j,y_j,z_j)$. For $\ell=0$ put $(X,Y)=(x_j,y_j)$. For $\ell=1$ put $(X,Y)=(0,z_j)$. For each fixed $(j,\ell)$ take two real rows, indexed by $s$, with entries at input bit $i$ given by
+\begin{equation}
+ K_{j\ell s}(i)=
+ \begin{cases}(X+Y)/2,&i=s,\\ (X-Y)/2,&i\ne s.\end{cases} \label{eq:eight}
+\end{equation}
+In the input basis $\ket{+},\ket{-}=(\ket0-\ket1)/\sqrt2$, a row has amplitudes $X/\sqrt2$ and $(-1)^sY/\sqrt2$. On the two rows their column inner product sums to zero. Their squared column norms sum to $X^2$ and $Y^2$ respectively. Over all pairs these become $\sum_j P_j=1$ and $\sum_j Q_j=1$. Thus the stacked columns are orthonormal and the Kraus operators satisfy \eqref{eq:complete}.
+
+The direct input is $\ket{+}$ and the gated input is $\ket{-}$. Only the ports with $j=1$ disagree, so the two rates are $P_1=d$ and $Q_1=r$. It remains to check the calibration data. For a qubit row $K$ in this experiment the joint reference weight with input bit $i$ is $|K(i)|^2/2$. For the two rows in \eqref{eq:eight}, the error of the first pointer sums to $(X-Y)^2/4$. The second pointer has the same error if $j=0$ and error $(X+Y)^2/4$ if $j=1$. Summing the terms with $\ell=0,1$ replaces $X^2+Y^2$ by $P_j+Q_j$ and $XY$ by $k_j$. Since $\sum_j(P_j+Q_j)=2$, the total error rates are
+\[
+ \frac{1-k_0-k_1}{2}=a,\qquad
+ \frac{1-k_0+k_1}{2}=b .
+\]
+This verifies all four target rates using the same complete device. The zero-mass choice in Lemma~\ref{lem:factor} also gives rows for every boundary case.
+\end{proof}
+
+\begin{corollary}[Exact phase interval]\label{cor:interval}
+For $0<d<1$, the sign-gated rate compatible with $a,b,d$ consists of all $r$ in the interval
+\begin{equation}
+  \frac{(b-a)^2}{d}\ \le\ r\ \le\
+  1-\frac{(1-a-b)^2}{1-d}. \label{eq:interval}
+\end{equation}
+If the lower endpoint exceeds the upper one, there is no compatible device. For $d<1$, saturation of $d+(1-a-b)^2=1$ by a realizable tuple forces $r=0$ and $a=b$.
+\end{corollary}
+\begin{proof}
+Divide \eqref{eq:dis} by $d$ and \eqref{eq:agree} by $1-d$. Conversely, \eqref{eq:interval} implies $r\ge0$ and $r\le1$ by nonnegativity of squares. Clearing its positive denominators gives both sector inequalities, so Theorem~\ref{th:region} realizes each such $r$. For the saturation statement use \eqref{eq:agree} alone, valid also at $d=0$. Substitution gives $1-d\le(1-d)(1-r)$, hence $r=0$. Equation~\eqref{eq:dis} then gives $b=a$.
+\end{proof}
+
+At the faces $d=0$ and $d=1$, the undivided inequalities give the test directly. For $d=0$ they read $b=a$ and $(1-2a)^2\le1-r$. For $d=1$ they read $a+b=1$ and $(b-a)^2\le r$. In both cases $0\le r\le1$ remains part of the region. The witnessed converse still applies, including at the endpoints.
+
+\begin{proposition}[Sharp contrast at fixed errors]\label{prop:contrast}
+Put $c=a+b-2ab$ and $B=16a(1-a)b(1-b)$ for $a,b\in[0,1]$. The attainable signed contrasts $z=d-r$ are exactly those satisfying $z^2\le B$. Every realization satisfies
+\[
+             4\big((d+r)/2-c\big)^2\le B-z^2 .
+\]
+\end{proposition}
+\begin{proof}
+Set $S_\A=(1-d)(1-r)-(1-a-b)^2$ and $S_\D=dr-(b-a)^2$. Expansion gives
+\[
+ B-(d-r)^2=(d+r-2c)^2+2(d+r)S_\A+2(2-d-r)S_\D .
+\]
+All terms are nonnegative for a realization. Conversely take $d=c+z/2$ and $r=c-z/2$. The identities $B=4c^2-4(b-a)^2=4(1-c)^2-4(1-a-b)^2$ and $0\le c\le1$ put both rates in the unit interval. Both slacks equal $(B-z^2)/4$, so Theorem~\ref{th:region} applies.
+\end{proof}
+
+The midpoint $c$ agrees with the disagreement probability of independent errors. No independence assumption entered the proof. At this midpoint every attainable contrast has a realization. Corollary~\ref{cor:mid} will also show that three complex ports always suffice there.
+
+\section{Sharp noise ceilings}
+
+Often an experiment reports only the combined calibration error $e=a+b$. This discards the asymmetry $b-a$ and the sign-gated response. Two different upper curves for $d$ then arise depending on the preparation. Both can be attained for every $e\in[0,2]$, even though the underlying devices achieving them are different.
+
+\begin{proposition}[Unrestricted calibration noise]\label{prop:quadratic}
+For every finite device, $d\le 1-(1-e)^2=2e-e^2$. For each $0\le e\le2$, a real three-port device on the fixed plus qubit with reference $Z$ attains this ceiling.
+\end{proposition}
+\begin{proof}
+By \eqref{eq:agree}, $(1-e)^2\le(1-d)(1-r)\le 1-d$. To see sharpness write $v=e/2$, $u=1-v$ and $h=\sqrt{e(1-e/2)}$. Since $0\le v\le1$, $h$ is real and $h^2=2uv$. The three rows in the computational basis and their indicated pairs are
+\[
+\begin{array}{c|cc|c}
+ w & K_w(0)&K_w(1)&(f(w),g(w))\\ \hline
+ 0&u&-v&(0,0)\\
+ 1&-v&u&(1,1)\\
+ *&h&h&(0,1)
+\end{array}
+\]
+Each input column has squared norm $u^2+v^2+h^2=(u+v)^2=1$. Their inner product is $-2uv+h^2=0$. Only the last row disagrees and its direct probability is $(2h)^2/2=2h^2=2e-e^2$. With a measured reference each entry contributes half its square when the corresponding reference bit is wrong. Each pointer makes errors of mass $v^2/2$ at each of the first two rows and $h^2/2$ at the last. Its error is $v^2+h^2/2=v^2+uv=v$. Thus the sum of the two errors is $2v=e$ as specified.
+\end{proof}
+
+\begin{theorem}[Sharp pinch-invariant ceiling]\label{th:pinch}
+Suppose $\Pp(\rho)=P_0\rho P_0+P_1\rho P_1=\rho$. Then
+\begin{equation}
+ d\le \min(e,2-e). \label{eq:pinch}
+\end{equation}
+For every $e\in[0,2]$ equality occurs for a reference-invariant qubit preparation.
+\end{theorem}
+\begin{proof}
+By cyclicity of the trace,
+\[
+ m_w=\sum_s\operatorname{Re}\tr(\rho P_sE_wP_s)
+     =\operatorname{Re}\tr(\Pp(\rho)E_w)=p_w .
+\]
+On a disagreeing port exactly one of the two pointers is wrong for each reference bit. Its two error weights sum to $m_w$. Summing over $\D$ gives $d\le a+b$ since errors on $\A$ are nonnegative. Complementing a pointer changes its error rate from $a$ to $1-a$, because correct and incorrect reference events partition the joint law of total mass one. Complement both pointers. This preserves $\D$ and gives the other bound $d\le(1-a)+(1-b)=2-e$.
+
+To attain the bound for $0\le e\le1$, prepare the diagonal qubit with mass $p=e$ on $1$ and $1-p$ on $0$, and use the device $K_w=P_w$ for $Z$. The measured reference and the device outcome agree because $P_wP_s=0$ unless $w=s$. Take $f(w)=w$ and $g(w)=0$. Then the first pointer has zero error, the second has error $p$, and disagreement occurs exactly at $w=1$. For $1\le e\le2$ use $p=2-e$ and complement both pointers. The errors become $1$ and $1-p$ while disagreement remains $p=2-e$. The diagonal state is fixed by the reference pinch in both constructions.
+\end{proof}
+
+For $e\le1$ the difference between the quadratic upper curve and \eqref{eq:pinch} is $e(1-e)$. For $e\ge1$ it is $(2-e)(e-1)$. Hence the improvement is strict on the two open intervals separated by $e=1$ (Figure~\ref{fig:noise}). An observed violation of \eqref{eq:pinch}, using the same source and downstream device in the calibration and direct trials, rules out invariance of that input under the reference pinch.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=3.35cm,y=2.35cm,>=stealth,font=\small]
+\draw[->] (-.05,0) -- (2.18,0) node[right] {$e$};
+\draw[->] (0,-.07) -- (0,1.23) node[above] {$d$};
+\draw[gray!55,densely dotted] (0,1) -- (1,1) -- (1,0);
+\draw[very thick] (0,0) .. controls ({2/3},{4/3}) and ({4/3},{4/3}) .. (2,0);
+\draw[thick,dashed] (0,0) -- (1,1) -- (2,0);
+\foreach \x in {0,1,2}{\draw (\x,0) -- ++(0,-.035) node[below] {$\x$};}
+\draw (0,1) -- ++(-.025,0) node[left] {$1$};
+\draw[very thick] (.15,-.38) -- (.33,-.38) node[right] {all preparations};
+\draw[thick,dashed] (1.05,-.38) -- (1.23,-.38) node[right] {pinch-invariant};
+\end{tikzpicture}
+\caption{The largest ordinary disagreement at a given total calibration error.
+The upper curve is attained by the coherent three-port family. The dashed
+ceiling is attained throughout by diagonal preparations and a sharp readout.}
+\label{fig:noise}
+\end{figure}
+
+\section{Four real ports and the interior lower bound}\label{sec:four}
+
+The eight-port construction uses a pair of opposite signs to cancel an inner product, and a second such pair to accommodate slack in each sector inequality. We now assign all four joint labels once each. The central point of the construction is that column orthogonality depends on an \emph{unsigned} sum of products, while calibration depends on the \emph{difference} of the same two products. Two real coordinates in each sector suffice to prescribe both.
+
+For this section fix $\rho=\ket{+}\bra{+}$, the computational reference $Z$ and a scalar residual space. For a real row $K_w=(L_w,R_w)$ introduce coordinates
+\begin{equation}
+ u_w=(L_w+R_w)/\sqrt2,\qquad t_w=(L_w-R_w)/\sqrt2,
+ \qquad \sigma_w=(-1)^{f(w)}. \label{eq:had}
+\end{equation}
+Ordinary and sign-gated probabilities are $u_w^2$ and $t_w^2$. The two reference weights are $L_w^2/2$ and $R_w^2/2$. In particular their difference, ordered with $f(w)$ first, is $\sigma_w u_wt_w$. Equation~\eqref{eq:signed} becomes
+\begin{equation}
+  k_{\A}=\sum_{w\in\A}\sigma_w u_wt_w,\qquad
+  k_{\D}=\sum_{w\in\D}\sigma_w u_wt_w. \label{eq:signrows}
+\end{equation}
+The squared norms on the sectors are, respectively, $1-d,1-r$ and $d,r$. This expresses both tests as ordinary real Cauchy--Schwarz inequalities, with the sign attached to either one of the vectors. The inner product required to vanish by \eqref{eq:complete} is $\sum_w u_wt_w$.
+
+\begin{theorem}[Four real ports suffice]\label{th:four}
+For the fixed pure input, reference and scalar residual space, a tuple is in $\Reg$ if and only if a real device realizes it with port set $\{0,1\}^2$ and pointers the two coordinate projections. Each Kraus operator has rank at most one.
+\end{theorem}
+\begin{proof}
+Necessity is Theorem~\ref{th:necessary}. For the converse use the two triples $(P,Q,k)=(1-d,1-r,1-a-b)$ and $(d,r,b-a)$. For either triple we will produce two vectors $u,t\in\R^2$ satisfying
+\begin{equation}
+ \|u\|^2=P,\quad \|t\|^2=Q,\quad u_1t_1+u_2t_2=0,\quad u_1t_1-u_2t_2=k. \label{eq:orth}
+\end{equation}
+If $PQ=0$ then $k=0$, and $u=(\sqrt P,0)$, $t=(0,\sqrt Q)$ work, including when both masses vanish.
+
+Suppose $PQ>0$. Put $m=\sqrt{PQ}$, $s=\sqrt{PQ-k^2}$, so $0\le s\le m$. Define
+\[
+ C=\sqrt{\frac{m+s}{2m}},\qquad
+ B=\epsilon\sqrt{\frac{m-s}{2m}},\qquad
+ \epsilon=\begin{cases}-1& k\ge0,\\ 1&k<0.\end{cases}
+\]
+We have $C^2+B^2=1$ and
+\[
+ C|B|=\frac{\sqrt{(m+s)(m-s)}}{2m}
+      =\frac{\sqrt{m^2-s^2}}{2m}=\frac{|k|}{2m}.
+\]
+Thus $-2mCB=-\epsilon |k|=k$, including $k=0$. Take
+\[
+ u=\sqrt P(C,B),\qquad t=\sqrt Q(-B,C).
+\]
+Their norms have the required squares, their ordinary inner product vanishes, and their signed product difference is $-2\sqrt{P}\sqrt{Q}\,CB=k$. This proves \eqref{eq:orth} with real square roots throughout.
+
+Assign the first pair of vector coordinates to ports $(0,0),(1,1)$ in that order, and the second pair to $(0,1),(1,0)$. Form the four computational-basis Kraus rows by
+\begin{equation}
+  (L_w,R_w)=\big((u_w+t_w)/\sqrt2,\,(u_w-t_w)/\sqrt2\big).
+  \label{eq:fourrows}
+\end{equation}
+The full $u$ and $t$ columns each have norm one by addition of sector masses and have inner product zero by the third identity of \eqref{eq:orth}. The orthogonal change of basis \eqref{eq:fourrows} preserves this Gram matrix, which proves Kraus completeness. The disagreeing sector has squared norms $d,r$, so these two rates are correct. The signs of the first pointer in each ordered pair are $+,-$. Equation~\eqref{eq:signrows} and the fourth identity of \eqref{eq:orth} make the measured rates $a',b'$ satisfy $1-a'-b'=1-a-b$ and $b'-a'=b-a$. Adding and subtracting yields $a'=a$, $b'=b$. Each operator is a single row with two real entries.
+\end{proof}
+
+\begin{proposition}[Saturation with three nonzero rows]\label{prop:three}
+Let a real device have arbitrary finite port labels and arbitrary binary pointers in this pure-qubit, scalar-residual experiment. If at most three Kraus rows are nonzero, then
+\begin{equation}
+ (1-a-b)^2=(1-d)(1-r)\quad\text{or}\quad(b-a)^2=dr. \label{eq:either}
+\end{equation}
+In particular \eqref{eq:either} holds if the entire port set has at most three elements.
+\end{proposition}
+\begin{proof}
+Discard zero rows from the sums. They have $u_w=t_w=0$, hence contribute zero to both sector masses and both signed products. If each of $\A,\D$ had at least two remaining rows, the total would be at least four. One sector therefore contains zero or one remaining row. In the empty case its signed product and both of its squared norms vanish. In the singleton case the identity
+\[
+ (\sigma_w u_wt_w)^2=u_w^2t_w^2
+\]
+identifies the squared signed product with the product of the two sector masses. Substituting \eqref{eq:signrows} gives the first equality in \eqref{eq:either} if this sector agrees and the second if it disagrees. The number of nonzero rows is bounded by the total port count.
+\end{proof}
+
+\begin{corollary}[Exact real minimum on the strict interior]\label{cor:min}
+If both \eqref{eq:agree} and \eqref{eq:dis} are strict at a point of $\Reg$, the least number of nonzero real rows for its realization is four. One can use exactly four ports, each of rank one.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{th:four} gives four labeled rows. If any one were zero, Proposition~\ref{prop:three} would make one of the strict inequalities an equality. Thus all four rows are nonzero and have rank one. The same proposition rules out every realization with at most three nonzero rows, however many labels its device carries.
+\end{proof}
+
+\section{The minimum number of ports}\label{sec:center}
+
+For a complex scalar-output device the direct probability of a row $(L,R)$ on the plus preparation is $|L+R|^2/2$ and the sign-gated probability is $|L-R|^2/2$. The signed imbalance of the two reference weights is still real. For $u=(L+R)/\sqrt2$ and $t=(L-R)/\sqrt2$ one has $(|L|^2-|R|^2)/2=\operatorname{Re}(\bar u t)$. Even on a single complex row the real part can vanish while both $|u|$ and $|t|$ are nonzero. The following device implements exactly this possibility in each sector.
+
+\begin{lemma}[One-port obstruction]\label{lem:one}
+For arbitrary finite input and residual dimensions, every density matrix and every complex device with at most one port, the ordinary disagreement is either zero or one.
+\end{lemma}
+\begin{proof}
+An empty alphabet would give total probability zero, contradicting normalization. With one port its mass is one. The two pointer labels there either agree or disagree, so summing the mass on disagreeing labels gives zero or one.
+\end{proof}
+
+\begin{theorem}[Exact real and complex minima at the center]\label{th:center}
+For the fixed pure plus preparation, reference $Z$ and scalar residual space, the tuple $a=b=d=r=1/2$ has minimum complex port count two and minimum real port count four. Both minima are attained by devices with nonzero rank-one rows.
+\end{theorem}
+\begin{proof}
+Write $\alpha=(1+i)/2$ and $\beta=(1-i)/2$. Stack the two Kraus rows into a matrix, with the output port first,
+\[
+  K=\begin{pmatrix}\alpha&\beta\\ \beta&\alpha\end{pmatrix}.
+\]
+Both columns have squared norm $|\alpha|^2+|\beta|^2=1$. Since $\bar\alpha=\beta$, $\bar\beta=\alpha$, their inner product is $\beta^2+\alpha^2=(-i/2)+(i/2)=0$. Consequently $K^\dagger K=I$. Give the two ports $w=0,1$ the readouts $f(w)=0$, $g(w)=w$. Only port $1$ disagrees. Its direct and gated amplitudes are $(\beta+\alpha)/\sqrt2=1/\sqrt2$ and $(\beta-\alpha)/\sqrt2=-i/\sqrt2$. This gives $d=r=1/2$. Each of the four reference-port joint weights is $1/4$, since projecting the plus input gives amplitude $1/\sqrt2$ and every entry has squared modulus $1/2$. Each pointer is wrong at exactly two of these joint outcomes. Hence $a=b=1/2$.
+
+Lemma~\ref{lem:one} excludes fewer than two complex ports because $d=1/2$. At the center both left sides of \eqref{eq:agree} and \eqref{eq:dis} are zero and both right sides are $1/4$. Corollary~\ref{cor:min} therefore gives the real minimum, including attainment. The displayed complex rows are nonzero as well.
+\end{proof}
+
+\begin{proposition}[Four populated output pairs]\label{prop:support}
+For arbitrary finite dimensions, preparation and complex device, if every binary pair $(i,j)$ has strictly positive ordinary probability, then $|W|\ge4$.
+\end{proposition}
+\begin{proof}
+Its probability is the sum of $p_w$ over $w$ with $(f(w),g(w))=(i,j)$. Positivity implies this fiber is nonempty. The four disjoint fibers thus supply four distinct ports.
+\end{proof}
+
+The center construction populates only $(0,0)$ and $(0,1)$. We now solve the minimum problem for the four aggregate rates, without requiring all four pointer pairs to occur.
+
+\subsection{An exact test for every rate tuple}
+Use the same input, reference and scalar residual space as in Theorem~\ref{th:center}. In each sector $i\in\{\A,\D\}$ record
+\[
+ (P_i,Q_i,k_i)=
+ \begin{cases}
+ (1-d,1-r,1-a-b)& i=\A,\\
+ (d,r,b-a)& i=\D.
+ \end{cases}
+ \qquad M_i=P_iQ_i,\quad S_i=M_i-k_i^2.
+\]
+Here $S_i$ is the slack in the sector inequality. Call a sector occupied if $P_i+Q_i>0$. This definition counts a port that appears in only one of the coherent trials.
+
+\begin{lemma}[Prescribing the overlap of a sector]\label{lem:overlap}
+Let $P,Q\ge0$. Require two columns of squared norms $P,Q$ in one sector, with inner product $z=x+iy$ and signed real overlap $k$ as in \eqref{eq:signrows}. Two complex rows suffice exactly when
+\[
+                  x^2+y^2\le PQ,\qquad k^2+y^2\le PQ .
+\]
+Both inequalities are necessary for any number of rows. For $y=0$ one may use real rows. One row in an occupied sector suffices exactly when $|z|^2=PQ$ and $|x|=|k|$.
+\end{lemma}
+\begin{proof}
+Set $w_j=\bar u_j t_j$. Completeness across the full device will require the two sector overlaps to sum to zero. Within this sector, $\sum w_j=z$ and $\sum\sigma_j\operatorname{Re}w_j=k$. Reflect the real part of each $w_j$ for which $\sigma_j=-1$. The sum becomes $k+iy$ and the individual moduli stay fixed. Both sums have modulus at most $\sum|w_j|\le\sqrt{PQ}$. One row forces the two stated equalities, which also suffice by choosing its phase and sign.
+
+For the converse, use one row of each sign. Their real products must be $c_+=(x+k)/2$ and $c_-=(x-k)/2$. Put $L=|c_+|+|c_-|=\max(|x|,|k|)$. Divide $y$ between the two products in proportion to $|c_+|,|c_-|$, or give it all to the first when $L=0$. Then the two complex products $w_+,w_-$ have
+\[
+            |w_+|+|w_-|=\sqrt{L^2+y^2}\le\sqrt{PQ}.
+\]
+There is an explicit allocation of the squared norms. Put $p=|w_+|$, $q=|w_-|$. If $PQ=0$, both products vanish and the columns can be put on disjoint rows. Otherwise let
+\[
+ X=\tfrac12\left(\sqrt{PQ-(p-q)^2}+\sqrt{PQ-(p+q)^2}\right),\qquad
+ Y=\tfrac12\left(\sqrt{PQ-(p-q)^2}-\sqrt{PQ-(p+q)^2}\right).
+\]
+Then $XY=pq$ and $p^2+q^2+X^2+Y^2=PQ$. The matrix
+\[
+ \begin{pmatrix}p^2&X^2\\Y^2&q^2\end{pmatrix}
+\]
+has rank one. Its row sums divided by $Q$ give the two squared $u$-magnitudes, and its column sums divided by $P$ give the squared $t$-magnitudes. The outer product of these vectors recovers the matrix. Thus the diagonal entries give precisely the squared moduli required. Take each $u$ nonnegative and choose the phase of $t$ to realize the indicated product. A zero product needs no phase choice. For $y=0$ the two products are real and their signs suffice.
+\end{proof}
+
+\begin{theorem}[Exact port counts]\label{th:minimum}
+For a feasible tuple with only one occupied sector, the minimum over either field is two. Otherwise apply the following table from top to bottom. In the second row one may choose either order $(i,j)$ of the sectors. In the real column the extra condition must hold for that same choice.
+\begin{center}
+\begin{tabular}{cll}
+\toprule
+Minimum & Complex test & Additional real requirement\\
+\midrule
+2 & $M_\A=M_\D$ and $S_\A=S_\D$ & $S_\A=S_\D=0$\\
+3 & $M_i\le M_j$ and $S_i\le S_j$ & $S_i=0$\\
+4 & Otherwise & Otherwise\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{theorem}
+\begin{proof}
+Unit column norms hold because the sector masses each sum to one across sectors. Orthogonality is the remaining requirement. The inverse Hadamard change of coordinates therefore gives a complete device whenever the two sector overlaps cancel. The sign of each row determines its first pointer and the sector then determines its second.
+
+Two columns of rank two need at least two rows. If just one sector is occupied, the construction of Theorem~\ref{th:four} uses only two rows there. With two occupied sectors and two rows, each sector has one row. The overlaps must be opposite, so their squared moduli and squared imaginary parts must agree. By Lemma~\ref{lem:overlap} these are $M_i$ and $S_i$. Conversely, when these pairs agree take opposite overlaps with real parts of magnitude $|k_i|$ and imaginary parts of magnitude $\sqrt{S_i}$. Choose the signs to give the required signed real parts.
+
+With at most three rows one sector $i$ must still have one row. Its overlap has squared modulus $M_i$ and squared imaginary part $S_i$. Lemma~\ref{lem:overlap} realizes the opposite overlap in sector $j$ exactly when $M_i\le M_j$ and $S_i\le S_j$. Real rows require $S_i=0$, which also suffices. Theorem~\ref{th:four} supplies the remaining cases.
+\end{proof}
+
+\begin{example}[All three complex minima in the strict interior]
+Set $a=b$ and $d=r$. At the center both products and both slacks equal $1/4$. Now fix $d=r=2/5$. Then $M_\D=4/25<M_\A=9/25$ and $S_\D=4/25$. At $a=b=1/2$ the complex minimum is three. At $a=b=1/4$, $S_\A=11/100<S_\D$ and four complex rows are necessary. All three examples require four real rows.
+\end{example}
+
+The strict inequalities in the last example persist under sufficiently small perturbations. Thus the four-complex-row obstruction holds on an open set. It occurs when the sector with smaller product has larger slack, so the two requirements for placing a single row point to different sectors.
+
+\begin{corollary}[A test using only the mean disagreement]\label{cor:mid}
+Write $m=(d+r)/2$ and $c=a+b-2ab$. With two occupied sectors the complex minimum is
+\[
+ \begin{cases}
+  2 & m=1/2\text{ and }(a=1/2\text{ or }b=1/2),\\
+  4 & \min(c,1/2)<m<\max(c,1/2),\\
+  3 & \text{otherwise}.
+ \end{cases}
+\]
+In particular, varying the contrast $d-r$ at a fixed feasible midpoint and fixed errors preserves the complex minimum.
+\end{corollary}
+\begin{proof}
+The two differences in the table are
+\[
+ M_\A-M_\D=1-2m,\qquad S_\A-S_\D=2(c-m).
+\]
+Opposite strict signs give precisely the interval above. Simultaneous zeros require $m=c=1/2$, and $1-2c=(1-2a)(1-2b)$. If a sector is empty then $m$ is zero or one, so the open interval still detects the four-row case without an occupancy check.
+\end{proof}
+
+\subsection{Relaxing the preparation or the residual dimension}
+
+The lower bound uses precisely one real amplitude for each port and each of the two pure input arms in \eqref{eq:had}. The following two specializations of the source constructions exhibit the role of those hypotheses separately. In both examples the reference remains $Z$ and the classical pointers are exactly those in Theorem~\ref{th:center}, namely $f(w)=0$ and $g(w)=w$.
+
+\begin{example}[Maximally mixed preparation, scalar residual]
+In the four-row formula \eqref{eq:fourrows}, take $(u_1,u_2,t_1,t_2)=(1,0,0,0)$ on $\A$ and $(0,0,0,1)$ on $\D$. Exactly two rows survive, at $(0,0)$ and $(1,0)$. Give them port labels $w=0,1$ and apply the stated pointers to those labels. The rows and the preparation are
+\[
+ K_0=\frac{1}{\sqrt2}(1,1),\qquad K_1=\frac{1}{\sqrt2}(1,-1),
+ \qquad \rho=I_2/2 .
+\]
+Their two effects sum to $I_2$ because the rows form a real orthonormal basis. Each effect has trace one, hence its ordinary probability is $1/2$ on this preparation. For either $s$, the reference outcome has probability $1/2$, and on the resulting basis vector either port has conditional probability $|K_w(s)|^2=1/2$. Thus $h_{ws}=1/4$. Each pointer makes two errors among the four equally weighted joint outcomes, giving $a=b=1/2$. The sign gate preserves $\rho$, so the gated port law agrees with the direct law. Only port one disagrees, giving $d=r=1/2$. Each of these two real rows has rank one.
+\end{example}
+
+\begin{example}[Pure preparation, two residual coordinates]
+Use the real two-coordinate lift of the two single-arm laws. Its amplitude at port $w$ and residual coordinate $i$ on input $b$ is $\sqrt{\pi_b(w)}\,\eta_b(i)$, where the source construction at zero overlap gives $\eta_0=(1,0)$ and $\eta_1=(0,1)$. Set $\pi_b(w)=1/2$ for both bits and ports. This gives
+\[
+ K_0=K_1=I_2/\sqrt2,\qquad \rho=\ket{+}\bra{+}.
+\]
+The effects are each $I_2/2$ and sum to the identity. Their direct and sign-gated probabilities are $1/2$ since the input in either trial has trace one. The probability of the saved bit $s$ is $1/2$, and either effect assigns probability $1/2$ to its conditional basis state. Hence $h_{ws}=1/4$ again. Summing at the wrong reference bit and at the one disagreeing port yields $a=b=d=r=1/2$. Here each port operator has rank two. The two orthogonal residual directions are internal to each port. Lemma~\ref{lem:one} gives minimality of two ports in both examples.
+\end{example}
+
+\section{Reading and coherently clearing separated registers}\label{sec:causal}
+
+A second experiment distributes copies of a bit to specified spacetime events. The apparatus for the return test must be specified as carefully as the instrument for direct readout. In particular the sign-gated trial of Section~\ref{sec:protocol} applies a relative sign before detection. The return test below reverses a controlled coupling \emph{after} copies have been made.
+
+\subsection{What a copied record preserves}
+
+First consider a single primary probe. It starts in $\ket0$. A controlled basis copy maps $\ket b\ket0$ to $\ket b\ket b$. With the plus preparation this produces the vector
+\[
+ \ket{\Phi}=(\ket{00}+\ket{11})/\sqrt2 .
+\]
+Compare its density matrix $B_{\rm coh}$ with the ensemble obtained by a nonselective computational-basis measurement,
+\[
+ B_{\rm meas}=\tfrac12\big(\ket{00}\bra{00}+\ket{11}\bra{11}\big).
+\]
+The return test applies the inverse copy, traces out the primary probe and tests the original system with $\ket{+}\bra{+}$.
+
+\begin{proposition}[Identical pointer records, distinct return probabilities]\label{prop:copy}
+The two preparations have identical computational joint laws and identical reduced states on each subsystem. Their return probabilities are respectively $1$ and $1/2$.
+\end{proposition}
+\begin{proof}
+The two diagonal entries labeled $00$ and $11$ equal $1/2$ in both matrices and the other two vanish. The difference of the matrices is
+\[
+ \tfrac12\big(\ket{00}\bra{11}+\ket{11}\bra{00}\big).
+\]
+Both partial traces of each of these two matrix units vanish because the traced indices are distinct. Thus either subsystem by itself has density $I_2/2$ in both preparations. The inverse copy sends $\ket{bb}$ back to $\ket b\ket0$ for each $b$. It sends $\ket{\Phi}$ to $\ket{+}\ket0$ and the measured ensemble to $(I_2/2)\otimes\ket0\bra0$. Tracing out the probe gives $\ket{+}\bra{+}$ or $I_2/2$. Their expectations in $\ket{+}$ are one and one half.
+\end{proof}
+
+This calculation specifies why even perfect agreement of the two bits leaves the success of an undo operation undecided. To compute its success after several copies have been distributed, one must track which branch distinctions survive the control operation.
+
+\subsection{Reversible control and a return probability}
+
+Let $I$ index finitely many binary registers. When the branch bit is $b$, register $i$ contains $z_b(i)\in\{0,1\}$. Call $i$ distinguishing if $z_0(i)\ne z_1(i)$ and let $J$ be the set of such indices. The tagged preparation is the normalized vector
+\begin{equation}
+ \frac{\ket0\ket{z_0}+\ket1\ket{z_1}}{\sqrt2}.
+ \label{eq:tags}
+\end{equation}
+For a chosen subset $M\subseteq I$ apply controlled exclusive-or with $z_b(i)$ on register $i\in M$ in branch $b$, leaving the other coordinates as they were. Denote by $z_b^M$ the residual string after this operation is applied to $z_b$. It is zero on $M$ and equals $z_b$ elsewhere. Control on an arbitrary input string $y$ maps $(b,y)$ to $(b,y\oplus {\bf1}_M z_b)$. Applying it twice restores $(b,y)$. It is therefore a permutation of the basis and its permutation matrix is unitary.
+
+After the intervention we trace out these registers. In the formalization the test also includes a primary basis-copy probe, initially ready, whose coupling is undone before projecting the qubit onto $\ket{+}$. For any reduced qubit matrix $B$, applying this copy to $B$ and the ready probe and then applying its inverse restores $B$ and the ready probe. The return probability is therefore $\tr(\ket{+}\bra{+}B)$. This fixes which system is coherently controlled and which system is discarded.
+
+\begin{proposition}[Return test after a specified control]\label{prop:return}
+If $J\subseteq M$, the reduced qubit is $\ket{+}\bra{+}$ and the return probability is one. Otherwise the reduced qubit is $I_2/2$ and the return probability is one half.
+\end{proposition}
+\begin{proof}
+Apply the controlled permutation to \eqref{eq:tags}. The branch amplitudes stay $1/\sqrt2$ and the two tag vectors become $\ket{z_0^M}$ and $\ket{z_1^M}$. Taking the partial trace gives diagonal entries $1/2$ and the off-diagonal entry $\langle z_1^M\mid z_0^M\rangle/2$. The two basis vectors have inner product one if their strings coincide and zero if they differ. On masked coordinates the strings coincide at zero. On unmasked coordinates they coincide precisely when $z_0(i)=z_1(i)$. Thus if every distinguishing coordinate is masked, all four matrix entries are $1/2$, and its plus expectation is one. If some distinguishing coordinate remains unmasked, the off-diagonal entries vanish. The plus expectation of $I_2/2$ is $1/2$.
+\end{proof}
+
+\subsection{Which registers can be collected?}
+
+An event is $p=(t_p,\mathbf x_p)\in\R\times\R^3$. We use units in which the speed of light is one. Write $p\prec e$ if $t_p<t_e$ and
+\begin{equation}
+ \|\mathbf x_e-\mathbf x_p\|\le t_e-t_p. \label{eq:cone}
+\end{equation}
+The strict time convention excludes the event at the cone tip and includes positive-time null propagation. Accessibility in the register model uses possible relays between two point events. Each chosen register may be sent along its own path, with independent parallel paths and unrestricted capacity.
+
+\begin{lemma}[Possible relays]\label{lem:relay}
+Let a response at $e$ be a predicate of the input event history. It is sequential in an inertial frame if any two histories that coincide on the strictly earlier events in that frame give the same response at $e$. Some response sequential in every inertial frame can be changed by varying just the input at $p$ if and only if $p\prec e$.
+\end{lemma}
+\begin{proof}
+If altering just $p$ changes the response, $p$ must be strictly earlier than $e$ in every frame. Otherwise the two histories agree on all earlier events in one such frame, contradicting sequentiality. To see what this implies, put $\Delta t=t_e-t_p$ and $\mathbf x=\mathbf x_e-\mathbf x_p$. The rest frame gives $\Delta t>0$. If $\|\mathbf x\|>\Delta t$, choose the boost along $\mathbf x/\|\mathbf x\|$ with velocity $v=\Delta t/\|\mathbf x\|<1$. The transformed time separation is $\gamma(v)(\Delta t-v\|\mathbf x\|)=0$. This contradicts strict precedence, so \eqref{eq:cone} holds.
+
+Conversely, when $p\prec e$ the response that tests whether the history contains any event $q\prec e$ changes between the singleton history $\{p\}$ and the empty history. It is sequential in every frame because for a unit direction $n$ and $|v|<1$, every such $q$ has positive time separation in that frame. Indeed
+\[
+ \Delta t-v\,n\cdot\mathbf x\ \ge\ \Delta t-|v|\|\mathbf x\|
+ \ \ge\ (1-|v|)\Delta t>0
+\]
+with the differences taken from $q$ to $e$. Its truth value is therefore determined by strictly earlier events in that frame. This constructs the requisite possible relay.
+\end{proof}
+
+If register $i$ is imprinted at $p_i$, put $C_e=\{i:p_i\prec e\}$. A control set $M$ is \emph{collectable} if for each $i\in M$ there exists a relay from $p_i$ to $e$ as in Lemma~\ref{lem:relay}. Thus $M$ is collectable exactly when $M\subseteq C_e$. Its definition imposes separate feasibility at each selected index and allows arbitrary parallel collection.
+
+For the alternative reading experiment define the view $V_b(e)$ coordinatewise. At index $i\in C_e$ it contains the tagged value $z_b(i)$ and elsewhere it contains an absence symbol $\bot$ distinct from either bit. An event is \emph{readable} if a single decoder on such views returns $b$ for both possible input branches. It is \emph{recoverable} if a collectable control set gives unit return probability. The former asks for classical identification. The latter requires coherent recovery in every run of the return test.
+
+\begin{theorem}[Existential and universal causal access]\label{th:cones}
+The exact tests at $e$ are
+\begin{align}
+ \rate{Readable}(e)&\quad\Longleftrightarrow\quad
+          \exists i\in J,\ p_i\prec e, \label{eq:read}\\
+ \rate{Recoverable}(e)&\quad\Longleftrightarrow\quad
+          \forall i\in J,\ p_i\prec e. \label{eq:recover}
+\end{align}
+The read criterion also holds for arbitrary index sets. The recovery criterion uses finite registers and the reversible control above. In particular, readout without recovery occurs exactly when one distinguishing site is in causal reach and another distinguishing site is outside it.
+\end{theorem}
+\begin{proof}
+If $i\in J\cap C_e$, decode the view by returning one exactly when coordinate $i$ contains $z_1(i)$. This returns one in branch one and zero in branch zero. If there is no such $i$, both views coincide on accessible indices because their bit values agree there, and on inaccessible indices both contain $\bot$. Equal views cannot yield different values under one decoder. This proves \eqref{eq:read} without using finiteness.
+
+For \eqref{eq:recover}, a successful control set must contain $J$ by Proposition~\ref{prop:return}, since a missed distinguishing register gives probability $1/2$. Collectability also requires $M\subseteq C_e$, so $J\subseteq C_e$ is necessary. If $J\subseteq C_e$, choose $M=J$. Lemma~\ref{lem:relay} supplies a possible relay at each selected site, hence the control is collectable, and Proposition~\ref{prop:return} gives unit return. Finally, \eqref{eq:read} and the negation of \eqref{eq:recover} say precisely that both $J\cap C_e$ and $J\setminus C_e$ are nonempty.
+\end{proof}
+
+An inaccessible register with identical values in both branches is harmless for this return test. If every register has this property then $J$ is empty, the empty control recovers the input and the view contains no information about the branch. The two quantifiers in Theorem~\ref{th:cones} continue to apply in this degenerate case.
+
+\begin{theorem}[Two separated detectors]\label{th:deadline}
+Let the two sites be $p_L=(1,-\mathbf e_1)$ and $p_R=(1,\mathbf e_1)$ with $\mathbf e_1=(1,0,0)$, each storing the branch bit. Readout is possible and recovery impossible at $(3/2,-\mathbf e_1)$. At the source position $\mathbf 0$, recovery at time $T$ is possible if and only if $T\ge2$.
+\end{theorem}
+\begin{proof}
+Both sites distinguish the branches. At the stated left-laboratory event the elapsed time from either imprint is $1/2$. The spatial displacement from the left imprint is zero and from the right imprint is two. Exactly the left imprint satisfies \eqref{eq:cone}, so Theorem~\ref{th:cones} gives readout and failure of recovery there. For a collection event $(T,\mathbf 0)$ both displacements have length one. Each cone condition is $T>1$ and $1\le T-1$, equivalent to $T\ge2$. The universal condition holds at equality by null propagation and fails for every smaller $T$.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=2.12cm,y=1.96cm,>=stealth,font=\small]
+\draw[->] (-1.65,0) -- (1.65,0) node[right] {$x_1$};
+\draw[->] (0,-.08) -- (0,2.4) node[above] {$t$};
+\draw[gray,densely dotted] (-1,0) -- (-1,2.12);
+\draw[gray,densely dotted] (1,0) -- (1,2.12);
+\draw[thick] (-1,1) -- (0,2) -- (1,1);
+\draw[thick,dashed] (-1,1) -- (-1,1.5);
+\foreach \x in {-1,1}{\draw (\x,0) -- ++(0,-.045) node[below] {$\x$};}
+\draw (0,1) -- ++(.04,0) node[right] {$1$};
+\fill (-1,1) circle(1.65pt) node[left] {$p_L$};
+\fill (1,1) circle(1.65pt) node[right] {$p_R$};
+\fill (-1,1.5) circle(1.65pt) node[above left] {read at $3/2$};
+\fill (0,2) circle(1.65pt) node[above right] {recover at $2$};
+\end{tikzpicture}
+\caption{A spatial slice through the two imprints in Theorem~\ref{th:deadline}.
+The dashed segment stays at the left detector. The solid null segments meet
+at the first source-position event with causal access to both imprints.}
+\label{fig:sites}
+\end{figure}
+
+\subsection{Horizon limits on collection}
+
+A delay can also persist along an entire observer trajectory. In the following Minkowski example the null coordinate $x_1-t$ fixes which imprints can ever reach the moving collector. A separate conformal-distance calculation gives the corresponding finite-time distance limit in an exponentially expanding flat slicing.
+
+\begin{proposition}[Two horizon bounds]\label{prop:horizons}
+Let $A>0$ and let the accelerated collector follow
+\[
+ q(\tau)=\big(\sinh(A\tau)/A,\;(\cosh(A\tau)/A)\mathbf e_1\big).
+\]
+An imprint $p$ with $x_{p,1}\le t_p$ lies outside the causal past of $q(\tau)$ for every $\tau$. Separately, in the spatially flat slicing with scale factor $\exp(Ht)$, $H>0$, the comoving light distance from $t_0$ to any finite $T\ge t_0$ is
+\begin{equation}
+ D_H(t_0,T)=\frac{\exp(-Ht_0)-\exp(-HT)}{H}
+       <\frac{\exp(-Ht_0)}{H}. \label{eq:deSitter}
+\end{equation}
+A site at comoving distance at least the right-hand bound cannot relay a signal across that distance by such a $T$.
+\end{proposition}
+\begin{proof}
+The trajectory satisfies $x_{q,1}-t_q=(\cosh(A\tau)-\sinh(A\tau))/A>0$. If $p\prec q$, then $x_{q,1}-x_{p,1}\le\|\mathbf x_q-\mathbf x_p\|\le t_q-t_p$, so $x_{q,1}-t_q\le x_{p,1}-t_p\le0$, a contradiction. For the expanding slicing the comoving light distance is $\int_{t_0}^T\exp(-Hs)\,ds$. Integrating gives the stated expression. Since $\exp(-HT)>0$, the inequality is strict at every finite $T$. The light-distance condition for a relay requires the spatial distance to be at most this integral, which excludes the stated range.
+\end{proof}
+
+The Minkowski conclusion applies directly to \eqref{eq:recover}. Even one distinguishing imprint in the excluded half-space prevents unit return along the displayed trajectory. Reading at any particular event on that trajectory still depends on whether \emph{some} distinguishing imprint has arrived. Equation~\eqref{eq:deSitter} concerns the comoving signal distance in a different geometry. The register recovery equivalence in Theorem~\ref{th:cones} uses the Minkowski relay relation.
+
+\section{Formal Verification in Lean 4}\label{sec:lean}
+
+For the minimum problem, Lean checks the two-product split, allocation of both squared norms, cancellation tests and midpoint comparisons. The assembly of complex amplitudes into a device and the reduction from general row counts to these tests are given in the proof above. The four-real-row realization and the complex two-row center example have device-level formalizations.
+
+The formalization uses Lean 4.36.0 \cite{lean} and Mathlib \cite{mathlib} at release \texttt{v4.36.0}. The manifest pins Mathlib to
+\begin{center}
+\texttt{fc4f59e577feb1a4956671bc04ac18aaaf8cd842}.
+\end{center}
+The source root is \path{formal/ddf-lean}.
+In the verification index, a module key expands to the common prefix
+\begin{center}
+\texttt{DDF.UnifiedReality.QuantumAndRelativity.}
+\end{center}
+followed by the module name in Table~\ref{tab:modules}. Replace the dots by slashes and append \texttt{.lean} to obtain the source path. Appending a dot and the declaration in Table~\ref{tab:index} to the module name \emph{including its prefix} gives the fully qualified Lean name. Several rows for one result identify its separate assertions or construction. For the pinch-invariant theorem we use the rate and attainment conclusions of two declarations which also address a separate loss functional.
+
+\begin{table}[htbp]
+\centering
+\caption{Module keys for the verification index.}\label{tab:modules}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Key & Module name following the common prefix\\
+\midrule
+\modkey{A}{QuantumRecordAgreement}
+\modkey{N}{QuantumRecordNoise}
+\modkey{G}{QuantumRecordRegion}
+\modkey{F}{OneHistoryQuantumContinuity}
+\modkey{C}{CausalAccess}
+\modkey{P}{QuantumPersonalRecords}
+\modkey{H}{ThreePlusOneRelativityAndHorizons}
+\modkey{B}{PhaseContrast}
+\bottomrule
+\end{tabular}
+\end{table}
+
+{\small
+\begin{longtable}{@{}p{.10\linewidth}p{.11\linewidth}p{.72\linewidth}@{}}
+\caption{Verification index for the numbered results.}\label{tab:index}\\
+\toprule
+Result & Module & Declaration within the module namespace\\
+\midrule
+\endfirsthead
+\toprule
+Result & Module & Declaration within the module namespace (continued)\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\idx{prop:cal}{A}{Device.calibration_iff}
+\idx{prop:cal}{A}{Device.Calibrated.agreement}
+\idx{prop:mean}{G}{phase_weight}
+\idx{prop:mean}{G}{phase_control}
+\idx{lem:disc}{G}{discriminant}
+\idx{th:necessary}{G}{local_pair}
+\idx{th:necessary}{G}{necessary}
+\idx{lem:factor}{G}{Realization.factor}
+\idx{th:region}{G}{realizable_iff}
+\idx{cor:interval}{G}{phase_interval_iff}
+\idx{cor:interval}{G}{phase_ceiling}
+\idx{cor:interval}{G}{extremal_prediction}
+\idx{prop:quadratic}{N}{quadratic_bound}
+\idx{prop:quadratic}{N}{Tight.attainable}
+\idx{th:pinch}{N}{reference_unchanged}
+\idx{th:pinch}{N}{incoherent_bound}
+\idx{th:pinch}{F}{imperfect_readers_incoherent_bound}
+\idx{th:pinch}{F}{imperfect_readers_incoherent_bound_sharp}
+\idx{th:four}{F}{four_port_real_exact_realizability_iff}
+\idx{prop:three}{F}{three_nonzero_real_rows_boundary_obstruction}
+\idx{prop:three}{F}{three_port_real_rank1_boundary_obstruction}
+\idx{cor:min}{F}{four_real_rank1_ports_minimal_on_strict_interior}
+\idx{lem:one}{F}{one_port_disagreement_trivial}
+\idx{th:center}{F}{complex_phase_two_port_interior_separation}
+\idx{prop:support}{F}{four_outcome_support_requires_four_ports}
+\idx{lem:overlap}{B}{PortBudget.split_iff}
+\idx{lem:overlap}{B}{PortBudget.allocate}
+\idx{th:minimum}{B}{PortBudget.two_iff}
+\idx{th:minimum}{B}{PortBudget.three_iff}
+\idx{th:minimum}{B}{PortBudget.real_three_iff}
+\idx{cor:mid}{B}{PortBudget.slack_difference}
+\idx{cor:mid}{B}{PortBudget.two_rates_iff}
+\idx{cor:mid}{B}{PortBudget.four_rates_iff}
+\idx{prop:contrast}{B}{slack_identity}
+\idx{prop:contrast}{B}{stability}
+\idx{prop:contrast}{B}{attain}
+\idx{prop:contrast}{B}{contrast_iff}
+\idx{prop:copy}{P}{same_records}
+\idx{prop:copy}{P}{reversal_distinguishes}
+\idx{prop:return}{P}{control_unitary}
+\idx{prop:return}{P}{control_on_ket}
+\idx{prop:return}{P}{recovery_split}
+\idx{lem:relay}{H}{causalFuture31_iff}
+\idx{lem:relay}{H}{earlier_in_every_3d_frame_iff_causal}
+\idx{lem:relay}{C}{possible_relay_iff}
+\idx{th:cones}{P}{read_cone_iff}
+\idx{th:cones}{P}{recovery_cone_iff}
+\idx{th:cones}{P}{read_without_recovery_iff}
+\idx{th:deadline}{P}{near_detector_gap}
+\idx{th:deadline}{P}{two_sites_deadline}
+\idx{prop:horizons}{H}{rindler_and_desitter_horizon_permanent_silence}
+\end{longtable}}
+
+\noindent The two relaxation examples evaluate \textsf{F}.\nolinkurl{fourPortRow}
+on the indicated coordinates with \textsf{F}.\nolinkurl{diagQubitState} at
+$1/2$, and \textsf{F}.\nolinkurl{liftTagLaw} at zero overlap, respectively.
+The accompanying Python audit checks these concrete port and joint weights
+in Lean and applies \textsf{G}.\nolinkurl{phase_weight} to the gated trial.
+These are evaluated instances of the constructors. The source modules state
+the fixed-resource minimum as a named theorem and describe the two
+relaxations in their documentation.
+
+\noindent\begin{minipage}{\linewidth}
+\paragraph{Reproduction.}
+From the source root, with the pinned toolchain and manifest, the following PowerShell commands build each indexed module and the imported computational-reference module. Each invocation runs \texttt{lake build} on one fully qualified module.
+\begin{verbatim}
+$prefix = "DDF.UnifiedReality.QuantumAndRelativity"
+$modules = @(
+  "QuantumRecordAgreement", "ThreePlusOneRelativityAndHorizons",
+  "CausalAccess", "QuantumPersonalRecords", "QuantumHistorySelection",
+  "QuantumRecordNoise", "QuantumRecordRegion",
+  "OneHistoryQuantumContinuity"
+)
+foreach ($module in $modules) {
+  lake build "$prefix.$module"
+  if ($LASTEXITCODE) { throw "Build failed for $module" }
+}
+\end{verbatim}
+\end{minipage}\par\smallskip
+The indexed source modules contain zero \texttt{sorry} placeholders and zero custom axiom declarations. Transitive axiom checks on the indexed constants admit only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The check includes the dependencies of each proof term. The verification index covers the formal assertions, including existence statements with explicit matrix witnesses. Their physical interpretation uses the port labels, success criteria and dimension constraints stated in the respective experiments.
+
+\section*{Acknowledgments and AI-Assisted Formalization Disclosure}
+AI-assisted proof search and formalization pipelines were used in developing the Lean proofs and preparing the exposition. The Lean~4 kernel independently checks every formal mathematical step in the indexed proofs. The author takes full responsibility for the mathematics, the correspondence between the formal statements and their presentation here, and the physical interpretation.
+
+\begin{thebibliography}{9}
+\bibitem{pbp} V. Purushothaman, A. Baranwal and A. K. Pan, Does quantum wave-particle duality relation warrant nonclassicality? \href{https://arxiv.org/abs/2612.17136}{arXiv:2612.17136} (2026).
+\bibitem{davies}
+E.~B. Davies and J.~T. Lewis,
+\href{https://doi.org/10.1007/BF01647093}{An operational approach to quantum probability},
+\emph{Communications in Mathematical Physics} \textbf{17}, 239--260 (1970).
+
+\bibitem{ozawa}
+M.~Ozawa, \href{https://arxiv.org/abs/1911.10893}{Intersubjectivity and value reproducibility of outcomes of quantum measurements},
+\emph{Scientific Reports} \textbf{15}, 36112 (2025), arXiv:1911.10893.
+
+\bibitem{renou}
+M.-O. Renou, D.~Trillo, M.~Weilenmann, T.~P. Le, A.~Tavakoli, N.~Gisin, A.~Acín and M.~Navascués,
+\href{https://doi.org/10.1038/s41586-021-04160-4}{Quantum theory based on real numbers can be experimentally falsified},
+\emph{Nature} \textbf{600}, 625--629 (2021).
+
+\bibitem{eraser}
+M.~O. Scully and K.~Drühl,
+\href{https://doi.org/10.1103/PhysRevA.25.2208}{Quantum eraser: A proposed photon correlation experiment concerning observation and “delayed choice” in quantum mechanics},
+\emph{Physical Review A} \textbf{25}, 2208 (1982).
+
+\bibitem{lean}
+L.~de Moura and S.~Ullrich,
+\href{https://doi.org/10.1007/978-3-030-79876-5_37}{The Lean 4 theorem prover and programming language},
+in \emph{Automated Deduction, CADE 28}, Springer (2021).
+
+\bibitem{mathlib}
+The mathlib Community, \href{https://arxiv.org/abs/1910.09336}{The Lean mathematical library},
+arXiv:1910.09336 (2019).
+\end{thebibliography}
+\end{document}

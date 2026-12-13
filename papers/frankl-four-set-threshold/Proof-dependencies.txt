@@ -1,0 +1,107 @@
+def FourSets.Generators.HasDeficientExtension : {n : ℕ} → Family (Fin n) → Prop :=
+fun {n} G =>
+  ∃ T x x A,
+    (∀ g ∈ G, ∅.disjSum g ∈ A) ∧
+      (∀ u ∈ A, ∀ v ∈ A, u ∪ v ∈ A) ∧ ∀ (x_1 : Fin n), 2 * {s ∈ A | Sum.inr x_1 ∈ s}.card < Finset.card A
+def FourSets.Generators.fcFour : ℕ → ℕ :=
+fun n => Nat.findGreatest (NonFCSize n) (2 ^ n) + 1
+def FCProjection.perPoint : ℕ :=
+12 * (8 * 11289599 + 32) + 48 + 432 * 12288
+def FCProjection.lastCount : {n : ℕ} → Family (Fin n) → (Fin n → ℕ) → Fin n → ℕ :=
+fun {n} G w x => {g ∈ G | x ∈ g ∧ g.erase x ⊆ FCProjection.earlier w x}.card
+FourSets.Generators.fc_four_forcing_threshold (n m : ℕ) :
+  fcFour n ≤ m ↔ ∀ (G : Family (Fin n)), FourUniform G → m ≤ Finset.card G → ¬HasDeficientExtension G
+'FourSets.Generators.fc_four_forcing_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourSets.Generators.deficient_extension_iff_strict_separator {n : ℕ} (G : Family (Fin n)) :
+  HasDeficientExtension G ↔ HasStrictSeparator G
+'FourSets.Generators.deficient_extension_iff_strict_separator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+FourSets.Generators.poonen_nonFC_iff_strict_separator {n : ℕ} (G : Family (Fin n)) :
+  PoonenNonFC G ↔ HasStrictSeparator G
+'FourSets.Generators.poonen_nonFC_iff_strict_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourSets.Generators.frankl_fc_four_threshold_recurrence (n : ℕ) : fcFour n + 2 * n + 1 ≤ fcFour (n + 4)
+'FourSets.Generators.frankl_fc_four_threshold_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCAsym.fcFour_lower (n : ℕ) : n ^ 2 + 4 ≤ 4 * fcFour n + 3 * n
+'FCAsym.fcFour_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.PairDegree.charge {n D : ℕ} {G B : Family (Fin n)} (hu : FourUniform G)
+  (cap : ∀ (x y : Fin n), x ≠ y → {g ∈ G | x ∈ g ∧ y ∈ g}.card ≤ D) (st : StableTest G B) :
+  ∑ v, Finset.card (Sunflower.low B {v}) * FourSets.Deletion.vertexDegree G v ≤
+    12 * D * ∑ j, Finset.card (Sunflower.high B {j})
+'FCProjection.PairDegree.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.PairDegree.linear_bound {n D : ℕ} (G : Family (Fin n)) (hu : FourUniform G) (nf : PoonenNonFC G)
+  (cap : ∀ (x y : Fin n), x ≠ y → {g ∈ G | x ∈ g ∧ y ∈ g}.card ≤ D) : Finset.card G ≤ 12 * D * n
+'FCProjection.PairDegree.linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.PairDegree.light_linear {n : ℕ} {G : Family (Fin n)} (hu : FourUniform G) (nf : PoonenNonFC G) (L : ℕ) :
+  (FourSets.TripleConcentration.light G L).card ≤ 12 * (8 * L + 32) * n
+'FCProjection.PairDegree.light_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCAsym.exists_all_core_order {n : ℕ} {G : Family (Fin n)} (hn : PoonenNonFC G) :
+  ∃ l,
+    (∀ (x : Fin n), 0 < l x) ∧
+      ∀ (T : Finset (Fin n)), T.card = 3 → {x ∈ FCAsym.leafSet G T | ∃ y ∈ T, l y ≤ l x}.card ≤ 48
+'FCAsym.exists_all_core_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCDesign.Rooted.heavy_degree_three {α : Type} [DecidableEq α] [Fintype α] {G H : Family α} (nf : PoonenNonFC G)
+  (tri : ∀ T ∈ H, T.card = 3) (rich : ∀ T ∈ H, 235200 ≤ (FCAsym.leafSet G T).card) (x : α) : FCAsym.deg H x ≤ 3
+'FCDesign.Rooted.heavy_degree_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCDesign.Rooted.heavy_degree_three_star {α : Type} [DecidableEq α] [Fintype α] {G H : Family α} (nf : PoonenNonFC G)
+  (tri : ∀ T ∈ H, T.card = 3) (rich : ∀ T ∈ H, 235200 ≤ (FCAsym.leafSet G T).card) (x : α) (size : FCAsym.deg H x = 3) :
+  FCDesign.Rooted.pairModel.Occurs ({x_1 ∈ H | x ∈ x_1}) ∨ FCDesign.Rooted.matchingModel.Occurs ({x_1 ∈ H | x ∈ x_1})
+'FCDesign.Rooted.heavy_degree_three_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+DeckGraphs.longPathScore (B : Family (Fin 10)) :
+  StableTest (FourSets.FCDual.maskFamily 10 [7, 35, 76, 152, 784]) B →
+    0 ≤
+      ∑ s ∈ B,
+        FourSets.FCStructure.RobustLift.signedCost (FourSets.FCDual.maskFamily 10 [7, 35, 76, 152, 784])
+          (fun i => ↑(FourSets.FCDual.Residual.pointWeight [24, 24, 34, 33, 25, 15, 22, 19, 12, 12] ↑i)) 1 s
+'DeckGraphs.longPathScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCDesign.no_residual_sources {α : Type} [Fintype α] [DecidableEq α] {G H : Family α} (nf : PoonenNonFC G)
+  (rich : ∀ T ∈ H, 11289600 ≤ (FCAsym.leafSet G T).card) (long : FCDesign.LongPathScore)
+  (M : FCProjection.SourceModel) : M ∈ List.take 10 FCProjection.sourceModels → ¬M.Occurs H
+'FCDesign.no_residual_sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCPositive.Ambient.caps {α : Type} [Fintype α] [DecidableEq α] (G : Family α) (nf : PoonenNonFC G)
+  (M : FCProjection.SourceModel) :
+  M ∈ FCProjection.exceptionalModels →
+    ∀ (e : Fin M.width ↪ α), {x | ∀ T ∈ M.family, x ∈ FCAsym.leafSet G (Finset.map e T)}.card ≤ 12288
+'FCPositive.Ambient.caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.exceptionShapes_card {α : Type} [DecidableEq α] (H : Finset (Finset α)) (tri : ∀ T ∈ H, T.card = 3)
+  (degree : ∀ (x : α), FCAsym.deg H x ≤ 3) : (FCProjection.exceptionShapes H).card ≤ H.card * 432
+'FCProjection.exceptionShapes_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.degree_sum_of_obstructions.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] (w : α → α → ℕ)
+  (symm : ∀ (a b : α), w a b = w b a) (diag : ∀ (a : α), w a a = 0) (unit : ∀ (a b : α), w a b ≤ 2)
+  (cap : ∀ (a : α), FCProjection.weightDegree w a ≤ 3) (avoid : FCProjection.ChargeObstructions w) :
+  ∑ x, FCProjection.weightDegree w x ≤ 2 * Fintype.card α
+'FCProjection.degree_sum_of_obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.stability_of_caps {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G) (nf : PoonenNonFC G)
+  (long : FCDesign.LongPathScore) (cyl : FCProjection.CommonCap G 12288) :
+  ∃ l C,
+    (∀ (x : Fin n), C x ⊆ FCProjection.orderedFiber G (FourSets.TripleConcentration.heavy G 11289599) l x) ∧
+      (∀ (x : Fin n), 2 * Finset.card (C x) ≤ (FCProjection.earlier l x).card) ∧
+        4 * Finset.card G + n + FCProjection.tiedPairs l + 2 * ∑ x, FCProjection.deficit l C x ≤
+          n ^ 2 + 4 * FCProjection.finiteError n
+'FCProjection.stability_of_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.nonfc_stability {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G) (extn : HasDeficientExtension G) :
+  ∃ l C,
+    (∀ (x : Fin n), C x ⊆ FCProjection.orderedFiber G (FourSets.TripleConcentration.heavy G 11289599) l x) ∧
+      (∀ (x : Fin n), 2 * Finset.card (C x) ≤ (FCProjection.earlier l x).card) ∧
+        4 * Finset.card G + n + FCProjection.tiedPairs l + 2 * ∑ x, FCProjection.deficit l C x ≤
+          n ^ 2 + 4 * FCProjection.finiteError n
+'FCProjection.nonfc_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.deficit_tail {n : ℕ} (l : Fin n → ℕ) (C : Fin n → Family (Fin n)) (d : ℕ) :
+  {x | d ≤ FCProjection.deficit l C x}.card * d ≤ ∑ x, FCProjection.deficit l C x
+'FCProjection.deficit_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.last_point_profile {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G) (extn : HasDeficientExtension G) :
+  ∃ w,
+    Function.Injective w ∧
+      2 * ∑ x, (2 * FCProjection.lastCount G w x).dist (FCProjection.earlier w x).card + 4 * Finset.card G + n ≤
+        n ^ 2 + 8 * FCProjection.finiteError n
+'FCProjection.last_point_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.fcFour_finite {n : ℕ} : 4 * fcFour n + n ≤ n ^ 2 + 4 * FCProjection.finiteError n + 4
+'FCProjection.fcFour_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.nonfc_quarter {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G) (nf : PoonenNonFC G) :
+  4 * Finset.card G + n ≤ n ^ 2 + 4 * FCProjection.finiteError n
+'FCProjection.nonfc_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.fcFour_linear_error (n : ℕ) (hn : 0 < n) :
+  |4 * ↑(fcFour n) - ↑n ^ 2| ≤ (4 * ↑FCProjection.perPoint + 4) * ↑n
+'FCProjection.fcFour_linear_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.fcFour_tendsto_quarter : Filter.Tendsto (fun n => ↑(fcFour n) / ↑n ^ 2) Filter.atTop (nhds (1 / 4))
+'FCProjection.fcFour_tendsto_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]

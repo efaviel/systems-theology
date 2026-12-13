@@ -1,0 +1,55 @@
+{
+  "slug": "grounding-gl-modal-collapse",
+  "number": 4,
+  "title": "When does grounding determine a unique source?",
+  "shortTitle": "Grounding and a unique source",
+  "subtitle": "Fixed points, varying domains and the limits of modal observation",
+  "author": "Elijah Faviel",
+  "affiliation": "Systems Theology Research Division",
+  "date": "2026-12-13",
+  "discipline": "Modal Logic, Formal Metaphysics, and Epistemic Bounds",
+  "targetVenues": [],
+  "arxivCategories": [
+    "math.LO",
+    "cs.LO"
+  ],
+  "msc2020": [
+    "03B45",
+    "03F45",
+    "03B35"
+  ],
+  "keywords": [
+    "grounding",
+    "provability logic",
+    "modal collapse",
+    "bisimulation",
+    "bounded morphism",
+    "Rényi divergence",
+    "conditional hazard"
+  ],
+  "abstract": "What must a relation of explanatory priority satisfy for a proposed individual to be the sole source of everything present? The equation selecting present beings with no selected ancestor can have a unique solution containing several beings. Fix a candidate root in a connected population closed under predecessors. Mark every point reachable from this root at which an immediate predecessor is unreachable. We prove that the singleton fails to solve the equation exactly when there is an unjoinable fork across this boundary or an infinite descent of marked points. We give an acyclic example in which every immediate fork joins, every being has a root and the unique solution contains two roots. The criterion distinguishes solvability for a fixed population from validity of Löb's law under all valuations. We then compare three further questions in separate models. Which assumptions force an individual to persist across worlds? Which differences can population observations detect? How far can forecasts with a common component diverge? The accompanying Lean formalization records the premises used at each step.",
+  "keyResults": [
+    "For a specified root in a connected population closed under predecessors, failure of its singleton to solve the equation is equivalent to an unjoinable mixed fork or infinite descent through loss points. A connected acyclic counterexample has local joining and a unique solution containing two roots.",
+    "Finite well-founded priority, reversed-frame Löb validity, absence of nonempty internal maintenance, and vanishing of every supported clearing are equivalent. Backward preservation, connectedness, and local joining identify a unique present root under well-foundedness and actual inhabitation.",
+    "Five of sixteen profiles are realizable. Exactly two allow a common Godlike individual and contingent actual creation. For the ordered profile with both gain and loss, the minimal cardinal budgets are (2,3) and (3,2).",
+    "Creature-presence bisimulation preserves L0 through L3 and allows opposite L4 verdicts. A surjective parity bounded morphism shows that antisymmetry is modally undefinable even among reflexive transitive frames.",
+    "A positive reserve of weight w gives the sharp bound −ln(w) at every positive Rényi order, including infinity. The scalar harmonic deadline bounds the first event crossing. With strictly positive conditional stay probabilities, indefinite non-settlement has positive probability exactly when the hazards are summable."
+  ],
+  "leanModules": [
+    "DDF.Hinges.FreeRefusalVsRestorativeGraceHinge",
+    "DDF.Groundings.FoundationModalProvabilityBridge",
+    "DDF.Meta.ModalCollapseMasterTaxonomy",
+    "DDF.UnifiedReality.MindBioAndFormation.ShiftedPacBayesGoodhartAndClinicalShift",
+    "DDF.UnifiedReality.MetaphysicsAndTheology.FarkasSilhouetteEngineConleyAndPeierls",
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDimensionHomologyAndGroundingGL",
+    "DDF.UnifiedReality.MetaphysicsAndTheology.GLAseityAutopoiesisHodgeCantillon",
+    "DDF.UnifiedReality.MetaphysicsAndTheology.FourPillarsAndSharedBudgetCoupling",
+    "DDF.UnifiedReality.MetaphysicsAndTheology.GLCooperationAutopoiesisAndAseity",
+    "DDF.FrontierDiscovery.QuantifiedModalOntologyAndHigherOrderCollapse",
+    "DDF.Reality.AseityCoverage"
+  ],
+  "verifiedDeclarationsCount": 61,
+  "pages": 21,
+  "status": "Working paper. At first posting this paper had not been peer reviewed or published elsewhere.",
+  "standaloneProof": false
+}

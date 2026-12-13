@@ -1,0 +1,41 @@
+{
+  "status": "Working paper. At first posting this paper had not been peer reviewed or published elsewhere.",
+  "slug": "lossless-repeated-reports",
+  "number": 8,
+  "title": "How many reports preserve a repeated binary decision?",
+  "shortTitle": "Lossless repeated reports",
+  "subtitle": "An exact vertex-cover formula and arbitrarily many reversals",
+  "author": "Elijah Faviel",
+  "affiliation": "Systems Theology Research Division",
+  "date": "2026-12-13",
+  "discipline": "Information Theory and Statistical Decision Theory",
+  "targetVenues": [],
+  "arxivCategories": [
+    "cs.IT",
+    "math.ST"
+  ],
+  "msc2020": [
+    "62C10",
+    "62F03",
+    "94A29"
+  ],
+  "keywords": [
+    "likelihood-ratio quantization",
+    "binary hypothesis testing",
+    "vertex cover",
+    "decentralized detection",
+    "finite orders"
+  ],
+  "abstract": "We determine the minimum size of a common deterministic per-observation alphabet preserving full-data Bayes error under two finite laws with equal priors. Strict crossings force individual cuts and ties give a vertex-cover problem. When the finite adjacent log-likelihood gaps are distinct the residual graph is a subgraph of a path. A three-symbol family exhibits arbitrarily many decreases in the minimum alphabet as the number of observations grows. Two finite-order examples need two, seven and ten reports for one, two and at least three draws.",
+  "keyResults": [
+    "An interval partition suffices, and its optimal size is one plus the number of forced cuts and the vertex cover number of the residual graph for overlapping supports.",
+    "Three-symbol experiments can require one more message at an odd horizon than at the following even horizon arbitrarily many times before stabilization.",
+    "Two causal-order experiments have exact lossless report counts 2, 7 and 10. A direct enumeration independently checks all three horizons."
+  ],
+  "leanModules": [
+    "DDF.UnifiedReality.CombinatoricsAndGraphs.CausalDeckLimits.RepeatedReports"
+  ],
+  "verifiedDeclarationsCount": 8,
+  "pages": 6,
+  "standaloneProof": true
+}

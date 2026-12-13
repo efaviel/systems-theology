@@ -1,0 +1,25 @@
+RepeatedReports.no_loss_iff.{u_1} {X : Type u_1} (S : Finset X) (d : X → ℝ) :
+  |∑ x ∈ S, d x| = ∑ x ∈ S, |d x| ↔ ∀ x ∈ S, ∀ y ∈ S, d x < 0 → d y ≤ 0
+'RepeatedReports.no_loss_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RepeatedReports.safe_iff_covers.{u_1, u_2} {X : Type u_1} {I : Type u_2} (score : X → ℝ) (step : X → I → X → Prop)
+  (cut : I → Prop) (up : ∀ (a : X) (i : I) (b : X), step a i b → score a < score b) :
+  RepeatedReports.Safe score step cut ↔ RepeatedReports.Covers score step cut
+'RepeatedReports.safe_iff_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+RepeatedReports.equal_gap.{u_1, u_2} {X : Type u_1} {I : Type u_2} {score : X → ℝ} {step : X → I → X → Prop}
+  {a b c d : X} {i j : I} (lo : score a < 0) (hi : 0 < score c) (zero : score b = 0) (alt₁ : step a j d)
+  (alt₂ : step d i c) (freeI : ∀ (u v : X), step u i v → score u < 0 → score v ≤ 0)
+  (freeJ : ∀ (u v : X), step u j v → score u < 0 → score v ≤ 0) (square : score b + score d = score a + score c) :
+  score b - score a = score c - score b
+'RepeatedReports.equal_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+RepeatedReports.merge_iff (q n : ℕ) : RepeatedReports.mergeSafe q n ↔ ∀ k ≤ n, 2 * q * k < q * n → 2 * q * k + k ≤ q * n
+'RepeatedReports.merge_iff' depends on axioms: [propext, Quot.sound]
+RepeatedReports.midpoint (q m r : ℕ) (hq : 0 < q) (hr : r = 1 ∨ r = 2) :
+  RepeatedReports.mergeSafe q (2 * m + r) ↔ m ≤ q * r
+'RepeatedReports.midpoint' depends on axioms: [propext, Quot.sound]
+RepeatedReports.odd (q m : ℕ) (hq : 0 < q) : RepeatedReports.mergeSafe q (2 * m + 1) ↔ m ≤ q
+'RepeatedReports.odd' depends on axioms: [propext, Quot.sound]
+RepeatedReports.even (q m : ℕ) (hq : 0 < q) : RepeatedReports.mergeSafe q (2 * m + 2) ↔ m ≤ 2 * q
+'RepeatedReports.even' depends on axioms: [propext, Quot.sound]
+RepeatedReports.oscillation (q m : ℕ) (hq : 0 < q) (lo : q < m) (hi : m ≤ 2 * q) :
+  ¬RepeatedReports.mergeSafe q (2 * m + 1) ∧ RepeatedReports.mergeSafe q (2 * m + 2)
+'RepeatedReports.oscillation' depends on axioms: [propext, Quot.sound]

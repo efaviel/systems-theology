@@ -1,0 +1,50 @@
+{
+  "slug": "quantum-binary-records-ports",
+  "number": 3,
+  "title": "Paired binary quantum records",
+  "shortTitle": "Paired binary quantum records",
+  "subtitle": "Exact observable rates, minimal real and complex ports, and causal recovery",
+  "author": "Elijah Faviel",
+  "affiliation": "Systems Theology Research Division",
+  "date": "2026-12-13",
+  "discipline": "Quantum Information Theory and Relativistic Causal Foundations",
+  "targetVenues": [],
+  "arxivCategories": [
+    "quant-ph",
+    "math-ph"
+  ],
+  "msc2020": [
+    "81P15",
+    "81P45"
+  ],
+  "keywords": [
+    "quantum instruments",
+    "binary records",
+    "calibration",
+    "real amplitudes",
+    "which-path information",
+    "causal access"
+  ],
+  "abstract": "Two binary pointers can disagree at different rates before and after a coherent sign change. We characterize their possible disagreement rates jointly with their two error rates against a sharp reference. Two sector inequalities are necessary for every finite instrument. A fixed pure qubit and four real scalar Kraus rows suffice for every feasible tuple. In this fixed experiment we determine the minimum number of nonzero rows over both the real and the complex numbers. For errors a,b, four complex rows are necessary exactly when the mean disagreement lies strictly between 1/2 and a+b-2ab. Even in the strict interior, where four real rows are necessary, the complex minimum can be two, three or four. A separate model of copied basis records distinguishes the events at which an observer can read a bit from those at which reversible collection can restore coherence. The verification index identifies the results formalized in Lean 4.",
+  "keyResults": [
+    "Two sector inequalities and the unit interval constraints characterize the four observable rates exactly. The dephased disagreement is the mean of the ordinary and sign-gated disagreements, and the sharp pinch-invariant ceiling is min(e, 2 - e).",
+    "For the fixed plus input, computational reference and scalar residual, the two sector products and slacks give the exact real and complex row minima. In the strict interior the real minimum is four and all three complex minima occur.",
+    "At fixed errors a,b the attainable signed contrasts satisfy z² ≤ 16a(1−a)b(1−b). Four complex rows are required exactly when the mean disagreement is strictly between 1/2 and a+b−2ab.",
+    "Decoding requires causal access to at least one distinguishing copied register. Unit return under reversible collection requires access to all of them. A read at the left detector at time 3/2 precedes the earliest source-position recovery at time 2."
+  ],
+  "leanModules": [
+    "DDF.UnifiedReality.QuantumAndRelativity.QuantumRecordAgreement",
+    "DDF.UnifiedReality.QuantumAndRelativity.QuantumRecordNoise",
+    "DDF.UnifiedReality.QuantumAndRelativity.QuantumRecordRegion",
+    "DDF.UnifiedReality.QuantumAndRelativity.OneHistoryQuantumContinuity",
+    "DDF.UnifiedReality.QuantumAndRelativity.CausalAccess",
+    "DDF.UnifiedReality.QuantumAndRelativity.QuantumPersonalRecords",
+    "DDF.UnifiedReality.QuantumAndRelativity.QuantumHistorySelection",
+    "DDF.UnifiedReality.QuantumAndRelativity.ThreePlusOneRelativityAndHorizons",
+    "DDF.UnifiedReality.QuantumAndRelativity.PhaseContrast"
+  ],
+  "verifiedDeclarationsCount": 51,
+  "pages": 18,
+  "status": "Working paper. At first posting this paper had not been peer reviewed or published elsewhere.",
+  "standaloneProof": false
+}
