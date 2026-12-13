@@ -1,0 +1,214 @@
+% Compile twice with XeLaTeX and the OUP authoring template.
+% Medium, modern, double column, numbered sections and author-year citations.
+\documentclass[modern,medium,namedate,webpdf,nocrop,noinfo]{oup-authoring-template}
+\usepackage{fontspec}
+\usepackage{booktabs,setspace,xurl}
+\IfFileExists{../../shared/fonts/FreeSerif.otf}{
+  \setmainfont{FreeSerif.otf}[Path=../../shared/fonts/,BoldFont=FreeSerifBold.otf,ItalicFont=FreeSerifItalic.otf,BoldItalicFont=FreeSerifBoldItalic.otf]
+}{\IfFontExistsTF{FreeSerif}{\setmainfont{FreeSerif}}{\setmainfont{Libertinus Serif}}}
+\makeatletter
+% Omit the journal masthead, typesetter's page numbers and publication fields.
+\let\ps@opening\ps@empty
+\def\sectionpunct{.}
+\renewcommand{\@seccntformat}[1]{\csname the#1\endcsname\csname #1punct\endcsname\enspace}
+\renewcommand{\subsecsize}{\sffamily\fontsize{11bp}{13bp}\selectfont\itshape}
+\makeatother
+\setlength{\emergencystretch}{1.4em}
+\urlstyle{same}
+\hypersetup{pdftitle={Which readings fit a tree? Testing the direction of change in Jeremiah 43},pdfauthor={Elijah Faviel}}
+\newcommand{\letters}[1]{\textup{\textsf{#1}}}
+\begin{document}
+\pagestyle{empty}
+\title[The direction of change in Jeremiah]{Which readings fit a tree? Testing the direction of change in Jeremiah 43}
+\author{Elijah Faviel}
+\address{Systems Theology Research Division, working paper, December 2026}
+\abstract{\mdseries\rightskip=0pt\relax
+\textbf{Purpose}\enspace In Jeremiah 43, a Hebrew scroll sometimes agrees with the Greek against the Masoretic Text. Can the treatment of a single relative word decide whether a tree fits those agreements?\\
+\textbf{Design/methodology/approach}\enspace Four contrasts from a published alignment of 4Q72a, the Masoretic Text and Greek Jeremiah are scored twice, first for what each text expresses and then for which state is proposed as an innovation. Every direction of change is tested under a model of one origin and uninterrupted inheritance.\\
+\textbf{Findings}\enspace Six of sixteen assignments fit a tree. From the chosen starting point only reversing the relative works in one step. Counting two shorter phrases as a single decision produces a tie. Withholding the relative from the comparison removes the conflict altogether.\\
+\textbf{Originality}\enspace The worked example identifies the exact cost boundary at which the preferred revision changes and distinguishes a missing score from a change in direction.\\
+\textbf{Contribution to the field of Digital Humanities}\enspace The tables and executable check let editors publish both an inference and the coding decisions sufficient to change it.}
+\keywords{Jeremiah, Dead Sea Scrolls, Septuagint, collation, textual criticism, stemmatology, sensitivity analysis}
+\maketitle
+\raggedbottom
+\doublespacing
+
+\section{One Word at the Entrance}
+
+Jeremiah is told to hide stones at Tahpanhes. In the Masoretic Text of Jer.~43:9 a relative word, \emph{ʾăšer}, introduces the location at the entrance to Pharaoh's house. In the Qumran fragment 4Q72a the relative survives, followed by the entrance and the place name. The description contains no reference to the house. The Greek at 50:9 names the house and gives the location in a series of prepositional phrases. There is no explicit relative at that point.
+
+This small difference poses two questions for an editor. Does the syntax of the translation tell us whether its Hebrew source contained the relative? And if the word varied between Hebrew sources, did one branch add it or did another lose it? A single binary entry in a collation can conceal both decisions. They have different consequences for the family tree.
+
+Earlier, in Jer.~43:6, two expressions identifying men by office or ancestry occur in the Masoretic Text alone. Suppose that each shorter reading arose once and passed to all descendants. The Hebrew fragment and the Greek then group together. Suppose also that the explicit relative arose once. Now the fragment groups with the Masoretic Text. The same leaf would have to belong to two overlapping branches, neither of which contains the other.
+
+Before inferring the use of multiple exemplars, an editor can ask a simpler question. How many editorial decisions would have to change before the evidence fitted a tree? The answer turns out to depend on what counts as one decision. It also matters whether the target of inquiry is a Greek construction or an inferred Hebrew reading.
+
+\section{From Collation to Character}
+
+The textual history of Jeremiah gives good reason to keep these questions open. \citet[pp.~363--4]{tov} discusses the Qumran evidence for a shorter Hebrew edition related to the Greek. \citet[sect.~2.4]{lange} gives 4QJer$^{\mathrm d}$ an intermediate place in a history of reworking. These accounts concern a book and its literary development. A calculation on two verses cannot settle the position of the fragment within that history.
+
+In computer-assisted stemmatology, \citet{buzzoni} compare the grouping of witnesses by several methods with judgements made on textual grounds. \citet{mccollum} explore manuscript transmission using Bayesian phylogenetics. Their approach can attach probabilities to competing reconstructions under an explicit model. The question here comes earlier. Before assigning a probability to any tree, which editorial choices even allow one under a strict inheritance rule?
+
+This article develops the Jeremiah example in a broader working paper posted on 13 December 2026 \citep{working}. That version gives the four-row count. The present treatment separates scores from directions, compares the costs of revising them and tests what remains when one Greek comparison is left open.
+
+\subsection{What Each Column Represents}
+
+The source is the side-by-side display by \citet{naaijer}, especially the sections on surviving text and the full verses. Its Masoretic column uses the ETCBC Hebrew Bible database. The scroll column presents the ETCBC transcription of 4QJer$^{\mathrm d}$ (4Q72a), distinguishing restored signs by brackets. Its Greek column follows Rahlfs. We write \letters{M} for the Masoretic Text, \letters{D} for 4Q72a and \letters{G} for the Greek text. The verse pairs are MT 43:6 and Greek 50:6, then MT 43:9 and Greek 50:9.
+
+Only \letters{D} refers to a single physical fragment. The other columns represent editions. In particular, the Greek column gives no direct access to the exact string in a Hebrew exemplar. The tree test treats all three as terminal labels to make an assumption about inheritance testable. Historical use of that assumption requires a separate argument for comparability at each locus.
+
+\subsection{Four Local Decisions}
+
+Table~\ref{tab:features} gives the transcription decisions in a form that another editor can check. A score of 1 means that the expression is present or has an explicit counterpart. A score of 0 means that it has no such counterpart in the local alignment. An unreadable passage would require a separate symbol. Three negative scores in the scroll rest on consecutive surviving words. The following descriptions use normalized transliterations and report the published alignment, without a new reading of the leather.
+
+\begin{table}[tb]
+\centering
+\caption{Expressions before a direction is chosen}\label{tab:features}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llllccc@{}}
+\toprule
+&MT&Greek&Expression&M&D&G\\
+\midrule
+T&43:6&50:6&Title&1&0&0\\
+R&43:9&50:9&Relative&1&1&0\\
+S&43:6&50:6&Son of Shaphan&1&0&0\\
+H&43:9&50:9&House of Pharaoh&1&0&1\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\emph{T, the title.} The Masoretic text inserts \emph{rab-ṭabbāḥîm} after Nebuzaradan. The scroll goes from his name to \emph{ʾet} before Gedaliah. The Greek follows the name with \emph{\rmfamily μετά} and Gedaliah. The title is missing in both shorter sequences. An office could have been supplied to identify a person already named. Conversely, the name could suffice for an editor shortening the account.
+
+\emph{R, the relative.} Both Hebrew columns have \emph{ʾăšer} before \emph{bəpetaḥ}. The restoration in the scroll ends before the relative itself. The Greek locates the action with expressions including \emph{\rmfamily ἐν πύλῃ}. The 0 in \letters{G} refers narrowly to the absence of an overt relative in this construction. A translator could express a Hebrew relative clause by a prepositional phrase. Section~\ref{sec:uncertain} therefore reopens the score when the comparison concerns the underlying Hebrew.
+
+\emph{S, the ancestry.} In the Masoretic text the genealogy runs from Gedaliah through Ahikam to Shaphan. In the scroll the word after Ahikam is \emph{wəʾet}, introducing Jeremiah. In Greek the name Ahikam is likewise followed by the conjunction and Jeremiah. The contrast concerns the final generation of the genealogy. The reference to Ahikam itself survives in all three.
+
+\emph{H, the house.} The scroll runs from \emph{bəpetaḥ} directly to the place name with its preposition. The Masoretic text inserts \emph{bêt-parʿōh} and the Greek has \emph{\rmfamily τῆς οἰκίας Φαραω}. This is a second contrast within the same location phrase as \letters{R}. It describes the building, a different feature from the construction introducing the location.
+
+These are four selected contrasts. The selection takes the four entries in Naaijer's discussion of surviving readings at verses 6 and 9. It excludes his comparison of a preposition in verse 7 and all gaps filled solely by reconstruction. The two pairs from within a verse make the dependence on the editor's choice of units especially easy to inspect. The sample cannot estimate the frequency of a feature across Jeremiah.
+
+\section{Testing Direction}
+
+A \emph{support} is the set of labels sharing the state designated as new. Let the initial hypothesis treat absence as new for \letters{T}, \letters{S} and \letters{H}, and presence as new for \letters{R}. This deliberately places two competing groupings under test. It implies no preference for the longer or shorter text. The four supports, in the fixed order of Table~\ref{tab:features}, are
+\[
+   \letters{DG},\qquad \letters{MD},\qquad
+   \letters{DG},\qquad \letters{D}.
+\]
+Here \letters{DG} abbreviates the set containing \letters{D} and \letters{G}. Reversing a direction replaces a support by its complement in \letters{MDG}. For example, if the title is an addition to the Masoretic branch, the support of \letters{T} changes from \letters{DG} to \letters{M}. Table~\ref{tab:features} stays exactly the same.
+
+\subsection{A Criterion for Three Labels}
+
+Take a rooted tree with a single parent for each non-root vertex. Each innovation arises once and persists down every branch from its origin. A support is then the set of sampled descendants of that origin. If two supports meet, their origins lie on the path from the root to a shared leaf. One origin must precede or coincide with the other. Hence one support contains the other. This is the nested-or-disjoint condition for rooted binary characters in perfect phylogeny \citep{gusfield}.
+
+On three labels this condition gives a complete test by inspection. Ignore constant characters. A singleton can always be placed on its own terminal branch. Two different pairs, however, must meet in one label while each has one label outside the other. They cannot both occur. Conversely, if a single pair occurs, group its members below one internal node, with the third label on the other branch from the root. Attach every character for that pair to the same internal branch. With only singletons any resolution works. Repeated rows therefore place no new topological restriction when their directions agree.
+
+The first two rows already illustrate the distinction between a score and its direction. The pairs \letters{DG} and \letters{MD} intersect at \letters{D}. Reversing \letters{T} leaves \letters{M} inside \letters{MD}. Reversing \letters{R} instead leaves \letters{G} inside \letters{DG}. Both changes produce a tree. With all four rows, reversing \letters{T} leaves \letters{S} in conflict with \letters{R}.
+
+\subsection{All Compatible Assignments}
+
+Table~\ref{tab:fit} lists every success. To see that the list is complete, choose which pair, if any, is to occur. Only \letters{T} and \letters{S} can produce \letters{DG}, so there are three ways to get that pair at least once. Only \letters{R} can give \letters{MD}, and only \letters{H} can give \letters{MG}. Each of the last two choices fixes all the remaining directions. One further assignment produces only singletons. This accounts for all six.
+
+\begin{table}[tb]
+\centering
+\caption{All six ways to fit the four contrasts to a tree}\label{tab:fit}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rllcccc@{}}
+\toprule
+Code&Reversed&Pair&T&R&S&H\\
+\midrule
+2&R&DG&DG&G&DG&D\\
+3&TR&DG&M&G&DG&D\\
+6&RS&DG&DG&G&M&D\\
+5&TS&MD&M&MD&M&D\\
+15&TRSH&MG&M&G&M&MG\\
+7&TRS&None&M&G&M&D\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The code adds 1 for reversing \letters{T}, 2 for \letters{R}, 4 for \letters{S} and 8 for \letters{H}. In code 2, for instance, the grouping of the scroll with the Greek depends on both shorter expressions in verse 6. In code 5 the scroll groups with the Masoretic Text on the strength of the relative. Code 7 leaves all three resolutions available. Counting successful assignments is therefore different from counting trees. Nothing in the calculation gives these assignments equal historical probability.
+
+\section{Testing Uncertainty}\label{sec:uncertain}
+
+\subsection{One Decision or Two in Verse 6?}
+
+An editor who counts one step per row will select code 2 as the unique nearest compatible assignment. That decision depends on counting both expressions in verse 6 separately. The title expands a name with an office. The genealogy expands another with an ancestor. If both came from one effort to identify the participants more fully, a common direction is an intelligible alternative.
+
+With \letters{T} and \letters{S} constrained to move together, codes 3 and 6 disappear. Four of eight assignments remain. If changing the direction of the two phrases together costs one step, codes 2 and 5 now tie. They favour different groupings. Linking the decisions does more than change a denominator.
+
+The boundary is exact. Give the four reversals arbitrary positive costs $w_T,w_R,w_S,w_H$, added across rows. Only \letters{R} and \letters{TS} restore compatibility without including any dispensable reversal. Every other success in Table~\ref{tab:fit} includes one of these and costs strictly more than that subset. The minimum cost is therefore
+\[
+                 \min\{w_R,\ w_T+w_S\}.
+\]
+A cost for the relative above the sum for the two phrases selects the Masoretic and scroll grouping. A lower cost selects the Greek and scroll grouping. Equality gives a tie. If the phrases form a single block, its cost replaces the sum. These are costs of revising editorial decisions. Estimating rates of scribal change would require additional evidence.
+
+\subsection{What If the Greek Cannot Decide the Hebrew?}
+
+An editor may accept the Greek transcription and decline to score the relative in its Hebrew source. Mark that cell unknown. Its two possible completions answer a different question from reversing the row.
+
+If the Hebrew source lacked the relative, the calculation is unchanged. If it contained the relative, \letters{R} is constant across the three labels and imposes no grouping. The remaining baseline supports are \letters{DG}, \letters{DG} and \letters{D}. They already fit a tree. Thus the starting conflict is possible, yet it fails to hold for every completion.
+
+Leaving the row out entirely makes the result easy to report without counting two directions for a constant character. The two phrases can still produce \letters{DG} in three ways, the house can produce \letters{MG} in one way, and the all-singleton assignment contributes one more. Five of eight assignments fit. Table~\ref{tab:decisions} shows what happens when the two editorial choices are varied together.
+
+\begin{table}[tb]
+\centering
+\caption{Nearest revisions under alternative coding rules}\label{tab:decisions}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}
+\toprule
+Rows&Verse 6&Fit&Nearest reversals\\
+\midrule
+TR&Title only&3 of 4&T or R\\
+TRSH&Separate&6 of 16&R\\
+TRSH&Linked&4 of 8&R or TS\\
+TSH&Separate&5 of 8&None needed\\
+TSH&Linked&3 of 4&None needed\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+One can also keep all sixteen codes for direct comparison. If \letters{R} is constant, each of the five successes appears twice because its direction is immaterial. These ten codes include the six in Table~\ref{tab:fit}. Six assignments therefore work under both completions and ten work under at least one. The four additional codes are 0, 1, 4 and 13. Their status depends on the missing score.
+
+\subsection{What a Further Witness Could Decide}
+
+For \letters{T} and \letters{R} alone the initial states of \letters{M}, \letters{D} and \letters{G} are respectively 01, 11 and 10. The missing combination is 00, a text with the title and without an overt relative. A fourth comparable witness with that combination would rule out every direction for those two rows under this model. Reversing a row permutes the four combinations, so the shared case 11 and both exclusive cases 10 and 01 would always occur. If any combination is absent one can instead reverse rows to make the missing combination 11. The supports are then disjoint. This is the familiar four-gamete test for binary characters with unspecified direction. It offers a precise search criterion for another collation, conditional on being able to score both features there.
+
+\section{Digital Editions}
+
+For the editor of Jeremiah the first priority is the comparison at the entrance. A study of how this translator renders Hebrew relative expressions of place would bear on whether to use the Greek absence as evidence for a Hebrew absence. If that evidence is weak, the proposed conflict can vanish without reversing any direction. If it is strong, the next question concerns the two identifying phrases in verse 6. A study of the distribution of titles and extended genealogies in aligned passages could support or weaken the case for treating them together.
+
+For a digital apparatus, three fields make the reasoning recoverable. Store the local reading and its evidential basis, including any restoration. Record separately which counterparts are being compared across languages, allowing an unknown value. Attach the proposed direction and any linkage to other decisions in the analysis layer. A later editor can then change the treatment of \emph{ʾăšer} without silently editing a transcription.
+
+The difference between the two nearest trees is a concrete reason to preserve those distinctions. An apparatus that offers only one tree obscures how a choice to count two expansions together can leave two groupings equally close. A reader given the small set of assumptions in Table~\ref{tab:decisions} can identify the exact judgement on which the result turns.
+
+\section*{Data availability}
+Table~\ref{tab:features} contains the complete observations. The source alignment is available from \citet{naaijer}. Supplementary file \texttt{jeremiah.py} contains the data and the initial coding. Running \texttt{python jeremiah.py} with Python 3.10 or later prints all sixteen assignments, the conflicting row pairs, the completion sets and the counts in Table~\ref{tab:decisions}. It checks the support test against direct enumeration of the three resolved trees. No additional packages or network access are required.
+
+\section*{AI Disclosure Statement}
+OpenAI Codex (including GPT-6.3 Astra in this revision) assisted with source comparison, drafting and revision, the sensitivity calculations, the Python supplement and preparation of the tables. The author has approved public circulation of this working paper. Verification of the AI-assisted material remains incomplete.
+
+
+
+\begin{thebibliography}{9}
+\bibitem[Buzzoni et~al.(2016)]{buzzoni}
+Buzzoni, M., Burgio, E., Modena, M. and Simion, S. (2016) ‘Open versus closed recensions (Pasquali): Pros and cons of some methods for computer-assisted stemmatology’, \emph{Digital Scholarship in the Humanities}, 31, 652--69. \href{https://doi.org/10.1093/llc/fqw014}{doi:10.1093/llc/fqw014}.
+
+\bibitem[Faviel(2026)]{working}
+Faviel, E. (2026) \emph{Formal Non-Interference in Biblical Philology}. Working paper 6, 13 December. Systems Theology Research Division. \href{https://systemstheology.com/papers/computational-biblical-philology-sheaves/}{Working paper and sources}.
+
+\bibitem[Gusfield(1991)]{gusfield}
+Gusfield, D. (1991) ‘Efficient algorithms for inferring evolutionary trees’, \emph{Networks}, 21, 19--28. \href{https://doi.org/10.1002/net.3230210104}{doi:10.1002/net.3230210104}.
+
+\bibitem[Lange(2023)]{lange}
+Lange, A. (2023) ‘Jeremiah in the Dead Sea Scrolls: The textual history of Jeremiah in light of the Qumran library’, in R.~A. Clements, R.~E. Fuller, A. Lange and P.~D. Mandel (eds), \emph{The Textual History of the Bible from the Dead Sea Scrolls to the Biblical Manuscripts of the Vienna Papyrus Collection}, pp.~43--154. Brill. \href{https://brill.com/downloadpdf/book/9789004511705/front-1.xml}{Chapter abstract, p.~xxiv}.
+
+\bibitem[McCollum and Turnbull(2024)]{mccollum}
+McCollum, J. and Turnbull, R. (2024) ‘Using Bayesian phylogenetics to infer manuscript transmission history’, \emph{Digital Scholarship in the Humanities}, 39, 258--79. \href{https://doi.org/10.1093/llc/fqad089}{doi:10.1093/llc/fqad089}.
+
+\bibitem[Naaijer(n.d.)]{naaijer}
+Naaijer, M. (n.d.) \emph{The Short Edition of Jeremiah at Qumran}. Digital alignment, 4Q72a, Jer.~43:6, 9. \url{https://martijnnaaijer.github.io/mt_dss_jeremiah/} (accessed 13 December 2026).
+
+\bibitem[Tov(1999)]{tov}
+Tov, E. (1999) ‘The literary history of the book of Jeremiah in the light of its textual history’, in \emph{The Greek and Hebrew Bible: Collected Essays on the Septuagint}, pp.~363--84. Brill.
+\end{thebibliography}
+\end{document}

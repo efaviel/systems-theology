@@ -8,11 +8,6 @@
   "affiliation": "Systems Theology Research Division",
   "date": "2026-12-13",
   "discipline": "Machine Learning Theory, AI Oversight, and Combinatorial Mechanism Design",
-  "targetVenues": [],
-  "arxivCategories": [
-    "cs.LG",
-    "cs.GT"
-  ],
   "msc2020": [
     "68T05",
     "05C70",
@@ -20,21 +15,23 @@
   ],
   "keywords": [
     "reward overoptimization",
-    "Gibbs tilting",
-    "comonotonicity",
-    "AI oversight",
+    "exponential tilting",
+    "total positivity",
+    "selective audits",
     "robust matching",
-    "fractional covers",
     "minimax inquiry"
   ],
-  "abstract": "When does pressure on a proxy reward first improve true value and then drive it below its starting point? For Gibbs tilting on a finite policy set, such a reversal occurs for some strictly positive prior exactly when three policies in increasing proxy order have a strict peak in true value. By contrast, a single discordant pair suffices for a decline. We prove necessity by grouping tied scores and examining the curvature at an interior maximum. We then study what public observations can establish about selected audits and the assignment of distinct resources to named recipients. A common assignment exists exactly when the intersections of the eligible sets satisfy Hall's inequalities. We compute the number of universal spares required and give a three-class example in which the location of the random seed changes the minimax cost of one noisy question.",
+  "abstract": "When can an initial gain from optimizing a proxy be followed by a fall below baseline? On a finite table, some full-support exponential tilt exhibits this reversal exactly when three policies in strictly increasing proxy order have a middle value greater than both outer values. We show that three policies also attain the largest positive intermediate gain consistent with a given baseline and minimum final loss. The maximum number of changes of direction depends on the longest alternating sequence of values across proxy levels. Four policies already permit two changes despite strict likelihood-ratio ordering and an increasing log score. We then examine separate decisions about which inputs to audit and how to assign distinct resources under incomplete information. An audit pass rate can improve while deployment error stays constant. A common assignment requires intersecting eligibility sets for each recipient before applying Hall's inequalities. We compute the number of universal spares needed and the exact minimax costs of one noisy question under three rules for sharing randomness.",
   "keyResults": [
-    "A strict interior peak on three distinct proxy levels is necessary and sufficient for some full-support Gibbs tilt to rise and then fall below baseline. The formal proof uses a positive combination of the two outer tilts. A discordant pair alone permits a decline.",
+    "A strict middle peak across three distinct proxy levels characterizes reversal for some full-support prior. A discordant pair suffices for decline. A fixed prior can behave differently even at the same baseline.",
+    "At fixed baseline, the largest positive gain compatible with a specified minimum loss at a later pressure is attained by three policies. The longest alternating value sequence across distinct proxy levels determines the maximum number of turns. These bounds are proved in the text.",
+    "Four policies permit two turns even under strict positivity of the ordered two-by-two minors and an increasing log score. Lean verifies the hypotheses and derivative signs in the positive variable x.",
     "Rank-one affine readouts force truth invariance and flat care to coincide under emotion interventions. In the contaminated retraining model the exact uniform refresh floor is g/(1+g).",
     "Hall inequalities on bearer-wise intersections characterize deterministic public assignments. Worst fiber deficiency prices common spares, fractional cover prices zero-query risk, and the three-class inquiry model has exact failure rates of 2ε/3, ε/(1+ε), and ε for shared, private-decoder, and deterministic protocols."
   ],
   "leanModules": [
     "DDF.FrontierDiscovery.GeneralGoodhartMonotonicityAndLumpableEmergence",
+    "DDF.FrontierDiscovery.FourPolicyTurns",
     "DDF.FrontierDiscovery.SleeperTriggerHardeningAndLatentRoleFactorization",
     "DDF.UnifiedReality.MindBioAndFormation.ShiftedPacBayesGoodhartAndClinicalShift",
     "DDF.UnifiedReality.MindBioAndFormation.GaussianDPTradeoffAndOversightWalls",
@@ -44,8 +41,13 @@
     "DDF.UnifiedReality.JusticeAndInstitutions.UnifiedCrossHingeMinimaxJusticeAndHumility",
     "DDF.UnifiedReality.JusticeAndInstitutions.ExecutionBridgeTraditionQuotientAndRestrictedJustice"
   ],
-  "verifiedDeclarationsCount": 56,
-  "pages": 21,
-  "status": "Working paper. At first posting this paper had not been peer reviewed or published elsewhere.",
-  "standaloneProof": false
+  "verifiedDeclarationsCount": 57,
+  "pages": 27,
+  "status": "Provisional working paper, revision 2. AI-assisted research. Not peer reviewed.",
+  "article": {
+    "title": "When proxy optimization reverses a gain",
+    "source": "article.tex",
+    "pdf": "article.pdf",
+    "pages": 13
+  }
 }

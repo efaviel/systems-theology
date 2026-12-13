@@ -105,3 +105,7 @@ FCProjection.fcFour_linear_error (n : ℕ) (hn : 0 < n) :
 'FCProjection.fcFour_linear_error' depends on axioms: [propext, Classical.choice, Quot.sound]
 FCProjection.fcFour_tendsto_quarter : Filter.Tendsto (fun n => ↑(fcFour n) / ↑n ^ 2) Filter.atTop (nhds (1 / 4))
 'FCProjection.fcFour_tendsto_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.assign_two_points {α : Type} [Fintype α] [DecidableEq α] {A : Finset (Finset α)}
+  (triples : ∀ T ∈ A, T.card = 3) (degree : ∀ (x : α), FCAsym.deg A x ≤ 2)
+  (absent : ∀ M ∈ FCProjection.sourceModels, ¬M.Occurs A) : ∃ f, Function.Injective f ∧ ∀ (z : ↥A × Fin 2), f z ∈ ↑z.1
+'FCProjection.assign_two_points' depends on axioms: [propext, Classical.choice, Quot.sound]

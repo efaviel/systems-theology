@@ -1,4 +1,5 @@
 import FourSets.FCProjection.QuarterBound
+import Mathlib.Combinatorics.Hall.Finite
 import FourSets.FCPositive.AmbientCaps
 import FourSets.DeckGraphs.LongPathScore
 
@@ -146,5 +147,41 @@ theorem last_point_profile {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G)
   have raw := lastCount_total G w
   unfold tiedPairs at total
   omega
+
+open Finset in
+/-- In a cleaned last-point family we can assign two actual points to
+each triple, without reusing a point anywhere in that family. -/
+theorem assign_two_points {α : Type} [Fintype α] [DecidableEq α]
+    {A : Finset (Finset α)} (triples : ∀ T ∈ A, T.card = 3)
+    (degree : ∀ x, FCAsym.deg A x ≤ 2)
+    (absent : ∀ M ∈ sourceModels, ¬ M.Occurs A) :
+    ∃ f : (↥A × Fin 2) → α, Function.Injective f ∧ ∀ z, f z ∈ z.1.val := by
+  classical
+  apply (Finset.all_card_le_biUnion_card_iff_existsInjective'
+    (fun z : ↥A × Fin 2 => z.1.val)).mp
+  intro s
+  let B := s.image (fun z => z.1.val)
+  have sub : B ⊆ A := by
+    intro T ht
+    obtain ⟨z, _, rfl⟩ := mem_image.mp ht
+    exact z.1.property
+  have bound : s.card ≤ 2 * B.card := by
+    have h : s.card ≤ (B ×ˢ (univ : Finset (Fin 2))).card := by
+      apply card_le_card_of_injOn (fun z => (z.1.val, z.2))
+      · intro z hz
+        exact mem_product.mpr ⟨mem_image_of_mem _ hz, mem_univ _⟩
+      · intro z _ w _ eq
+        exact Prod.ext (Subtype.ext (congrArg Prod.fst eq)) (congrArg (fun p : Finset α × Fin 2 => p.2) eq)
+    simpa [card_product, Nat.mul_comm] using h
+  apply bound.trans
+  apply half_of_no_sources (fun T hT => triples T (sub hT))
+  · intro T hT x hx
+    obtain ⟨z, hz, rfl⟩ := mem_image.mp hT
+    exact mem_biUnion.mpr ⟨z, hz, hx⟩
+  · intro x
+    apply le_trans _ (degree x)
+    exact card_le_card (filter_subset_filter _ sub)
+  · intro M hM occ
+    exact absent M hM (M.occurs_mono sub occ)
 
 end FCProjection

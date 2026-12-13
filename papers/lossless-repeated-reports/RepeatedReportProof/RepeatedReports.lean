@@ -157,4 +157,59 @@ theorem oscillation (q m : ℕ) (hq : 0 < q) (lo : q < m) (hi : m ≤ 2*q) :
     ¬mergeSafe q (2*m+1) ∧ mergeSafe q (2*m+2) :=
   ⟨fun h => lo.not_ge ((odd q m hq).mp h),(even q m hq).mpr hi⟩
 
+/-- A surviving two-draw cut cannot contain a reflected score in its interior.
+The third argument is the score of the other observation. -/
+theorem reflected_exclusion {a b t : ℝ} (safe : ¬ (a + t < 0 ∧ 0 < b + t)) :
+    ¬ (a < -t ∧ -t < b) := by
+  rintro ⟨h, k⟩
+  exact safe ⟨by linarith, by linarith⟩
+
+/-- A cut across zero forces either a strict crossing or a loop at a tie. -/
+theorem zero_cut {a b : ℝ} (ha : a < 0) (hb : 0 < b) :
+    (a + a < 0 ∧ 0 < b + a) ∨ (a + b < 0 ∧ 0 < b + b) ∨ a + b = 0 := by
+  rcases lt_trichotomy (a + b) 0 with h | h | h
+  · exact Or.inr (Or.inl ⟨h, by linarith⟩)
+  · exact Or.inr (Or.inr h)
+  · exact Or.inl ⟨by linarith, by linarith⟩
+
+/-- The symmetric grid has odd size. Consecutive and mirror-image cuts
+have opposite colors when a cut is colored by the parity of its index. -/
+theorem cut_parity (i j m : ℕ)
+    (edge : i+1 = j ∨ j+1 = i ∨ i+j = 2*m+1) : i%2 ≠ j%2 := by omega
+
+/-- Pair sums in the quadratic code are unique up to exchange. The two
+bounds keep the sum of squared indices below the radix. -/
+theorem radix_pair (B a b c d : ℤ)
+    (lo : a*a+b*b < B) (hi : c*c+d*d < B)
+    (eq : (B*a+a*a)+(B*b+b*b) = (B*c+c*c)+(B*d+d*d)) :
+    (a=c ∧ b=d) ∨ (a=d ∧ b=c) := by
+  have hB : 0 < B := by nlinarith [sq_nonneg a, sq_nonneg b]
+  have s : a + b = c + d := by
+    rcases lt_trichotomy (a+b) (c+d) with h | h | h
+    · have step := mul_le_mul_of_nonneg_left (show a+b+1 ≤ c+d by omega) hB.le
+      nlinarith [sq_nonneg c, sq_nonneg d]
+    · exact h
+    · have step := mul_le_mul_of_nonneg_left (show c+d+1 ≤ a+b by omega) hB.le
+      nlinarith [sq_nonneg a, sq_nonneg b]
+  have e : a*a+b*b = c*c+d*d := by
+    nlinarith [congrArg (fun x : ℤ => B*x) s]
+  have f : (a-c)*(a-d) = 0 := by
+    nlinarith [congrArg (fun x : ℤ => x*x) s, congrArg (fun x : ℤ => a*x) s]
+  rcases mul_eq_zero.mp f with h | h
+  · exact Or.inl ⟨by omega, by omega⟩
+  · exact Or.inr ⟨by omega, by omega⟩
+
+/-- In a tied triple with two positive block scores, the negative score
+must be an edge threshold with precisely these endpoints. Offset three
+would be a guard. Offsets zero and one pick the two levels of a block. -/
+theorem triple_tie (B H a b c d u v w : ℤ)
+    (lo : a*a+b*b < B) (hi : c*c+d*d < B)
+    (hu : u=0 ∨ u=1) (hv : v=0 ∨ v=1) (hw : w=1 ∨ w=3)
+    (tie : (H+6*(B*a+a*a)+u)+(H+6*(B*b+b*b)+v) =
+           (H+6*(B*c+c*c))+(H+6*(B*d+d*d))+w) :
+    w=1 ∧ u+v=1 ∧ ((a=c ∧ b=d) ∨ (a=d ∧ b=c)) := by
+  have aux : 6*((B*a+a*a)+(B*b+b*b)) + u + v =
+      6*((B*c+c*c)+(B*d+d*d))+w := by linarith
+  exact ⟨by omega, by omega, radix_pair B a b c d lo hi (by omega)⟩
+
 end RepeatedReports

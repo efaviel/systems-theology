@@ -8,11 +8,6 @@
   "affiliation": "Systems Theology Research Division",
   "date": "2026-12-13",
   "discipline": "Spectral Graph Theory and Combinatorics",
-  "targetVenues": [],
-  "arxivCategories": [
-    "math.CO",
-    "math.PR"
-  ],
   "msc2020": [
     "05C81",
     "05C50",
@@ -26,10 +21,11 @@
     "hitting time",
     "extremal graph theory"
   ],
-  "abstract": "Single-bit ascent for the maximum Kemeny constant on connected threshold graphs can stop below the maximum at order five. We prove that adding at most one candidate, a legal left swap of the first dominating vertex, makes every maximal strictly improving walk reach a global maximizer. We give a Lean verification and a separate creation-code proof of the known pineapple classification. After centering and scaling, the maxima have empirical limit law U(1−U) for U uniform on [0,1], with a sharp uniform distribution function error of order N^(−1/4) through order N.",
+  "abstract": "For the simple random walk on the threshold graph with creation code 00101, flipping any single interior bit decreases Kemeny's constant. Swapping the first one with the preceding zero increases the constant by 1/8. We prove that adjoining this one candidate to the single-bit moves suffices to maximize Kemeny's constant over connected threshold graphs of every order n ≥ 4. The swap is available whenever it preserves the boundary bits. Every maximal sequence of strictly improving moves ends at a global maximizer, regardless of the choices along the way. Prefix and suffix sums evaluate all candidate gains in O(n) rational operations per step. The proof pairs two possible moves so that their dependence on the remaining suffix cancels. We give a Lean verification of the ascent theorem and a creation-code proof of the known pineapple classification. We also determine how rounding the optimal clique size affects the maximum. The scaled residual has limiting law U(1−U) for U uniform on [0,1]. Through order N, the uniform distance between the empirical and limiting distribution functions is cN^(−1/4)+O(N^(−1/2)), where we determine c exactly and obtain c ≈ 3.18321.",
   "keyResults": [
-    "Every terminal code under single flips and at most one left swap is globally optimal, independently of the improving moves selected. A five-vertex example requires the additional candidate.",
-    "After centering and scaling, the maximum has limiting mean 1/6 and limiting range [0,1/4]. The uniform error in the empirical distribution is exactly of order N^(−1/4).",
+    "Every maximal strictly improving walk using interior flips and the legal left swap of the first one reaches a global maximum. On five vertices the swap gains 1/8 where every flip loses.",
+    "Prefix and suffix sums evaluate the entire neighborhood in O(n) rational operations per step. This written result gives no polynomial bound on the number of steps.",
+    "The scaled residual converges in distribution to U(1−U) for U uniform on [0,1]. The written proof gives a uniform error profile and a leading coefficient of approximately 3.18321 multiplying N^(−1/4).",
     "The Lean proof reproduces the known pineapple classification, the sole tie at order 21, and the exact rounding formula for n ≥ 247 including its failure at 246."
   ],
   "leanModules": [
@@ -58,7 +54,6 @@
     "DDF.UnifiedReality.CombinatoricsAndGraphs.KemenyAscent.KSearch.SharpMoves"
   ],
   "verifiedDeclarationsCount": 85,
-  "pages": 24,
-  "status": "Working paper. At first posting this paper had not been peer reviewed or published elsewhere.",
-  "standaloneProof": false
+  "pages": 28,
+  "status": "Provisional working paper, revision 2. AI-assisted research. Not peer reviewed."
 }

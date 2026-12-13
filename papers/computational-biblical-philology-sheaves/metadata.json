@@ -3,16 +3,11 @@
   "number": 6,
   "title": "Formal Non-Interference in Biblical Philology",
   "shortTitle": "Formal Non-Interference in Biblical Philology",
-  "subtitle": "Whole-Canon Morphological Bounds and Cellular Sheaf Obstructions in Stemmatology",
+  "subtitle": "Editorial Decisions, Morphological Counts and a Tree Test for Jeremiah",
   "author": "Elijah Faviel",
   "affiliation": "Systems Theology Research Division",
   "date": "2026-12-13",
   "discipline": "Computational Biblical Philology, Corpus Linguistics, and Algebraic Stemmatology",
-  "targetVenues": [],
-  "arxivCategories": [
-    "cs.CL",
-    "math.CO"
-  ],
   "msc2020": [
     "68T50",
     "55N30"
@@ -25,12 +20,13 @@
     "cellular sheaves",
     "formal verification"
   ],
-  "abstract": "A textual judgement can depend on the edition, the grammatical annotation, and the direction assigned to a variant. Which judgements should survive a change of interpretive weights or the removal of evidence? We answer this question for a formal dossier system, two morphological editions, and a small collation of Jeremiah. Intersection with the complement of the excluded readings defines an interior operator. An authorization procedure preserves linguistic status under arbitrary downstream scores and conflict flags. On a corpus of 53 encoded passages, deletion can remove the grounds for a verdict but cannot reverse a forced polarity. The Hebrew, Aramaic, and Greek census comprises 444,339 tokens in 31,140 verses. Its tabulated indicative and narrative forms outnumber the sum of imperatives and detected prohibitions by approximately 6.88 to one. Two readings of 4Q72a give crossing supports under the initial coding. Reversing either marker permits a tree. Two additional contrasts in the same verses break this symmetry. Six of the sixteen ways to orient all four rows admit a tree. A separate cellular sheaf on three vertices has a crossing minor of determinant minus two and one-dimensional first cohomology over the rationals. Explicit copying models quantify how access to an exemplar preserves contrast and how a shared source limits the evidence of unanimity. Lean verifies the implications and the arithmetic on the encoded records. The philological decisions supplying those records remain open to textual review.",
+  "abstract": "A Hebrew fragment of Jeremiah agrees with the Greek against the Masoretic Text on two identifying phrases. It agrees with the Masoretic Text on the presence of a relative word. Does that pattern exclude a single-parent tree? If each proposed innovation arose once and persisted, six of sixteen directions for four selected contrasts fit a tree. From the stated baseline, reversing the relative is the only single-row change that works. Counting the two phrases as one editorial decision produces a tie. Withholding the relative because of translation uncertainty removes the initial conflict. We apply the same question about changes of input to reading dossiers, a propositional corpus and morphological counts. Downstream scores cannot alter a fixed linguistic status. Deleting any subset of 53 encoded passages can release a forced conclusion but cannot reverse it. Across 444,339 word records, a specified verb-form ratio is 6.88 and ranges from 6.73 to 7.24 under single-book deletions. A separate cellular sheaf calculation identifies exactly which extra constraints yield a nonzero obstruction. Lean checks the indexed formal claims on encoded inputs. The choice of textual counterparts and the proposed directions of change remain matters for philological assessment.",
   "keyResults": [
-    "Stage 1 status is invariant under downstream restaging. Deleting any subset of 53 encoded passages cannot reverse a forced polarity. A positive invariant survives exactly when a forcing witness remains.",
-    "The 66-book census totals 444,339 tokens. Its 66,314 indicative or narrative forms exceed the combined counts of 5,951 imperatives and 3,693 detected prohibitions by a factor of about 6.88.",
-    "The scored 4Q72a supports exclude a single-parent tree under the initial polarity. A separate crossing sheaf has a determinant of −2 for its incidence minor and one-dimensional rational first cohomology. Anchored copying retains at least the fraction β/(α+β) of initial contrast, and common-source unanimity has likelihood ratio at most t/(cf).",
-    "With two further contrasts from the same alignment, exactly six of sixteen polarity assignments are compatible with a tree. Of the original one-row repairs, only reversing the relative still works."
+    "For four contrasts in Jeremiah 43:6 and 43:9, six of sixteen orientations fit a rooted tree with one origin and no loss per innovation. Treating two shorter phrases as one decision gives four of eight, with two equally close revisions.",
+    "Withholding the comparison of the relative in Greek Jeremiah 50:9 leaves the initial coding compatible with a tree. Five of eight orientations of the other three rows fit.",
+    "With the linguistic catalogue fixed, downstream scores and conflict flags preserve status. Deleting any subset of 53 encoded passages cannot reverse a forced polarity. A positive invariant survives exactly when a forcing witness remains.",
+    "The 66-book register contains 444,339 word records. Dividing 66,314 selected verb forms by the sum of 5,951 imperatives and 3,693 prohibition detections gives 6.88. Omitting one book gives ratios from 6.73 to 7.24.",
+    "On a separately specified graph the incidence minor has determinant −2 and a fourth edge gives one-dimensional rational first cohomology. The copying models bound retention and unanimity under explicit parameter assumptions."
   ],
   "leanModules": [
     "DDF.Kernel.PhilologyLattice",
@@ -50,7 +46,12 @@
     "DDF.UnifiedReality.JusticeAndInstitutions.AnchoredTransmissionGatedCommittee"
   ],
   "verifiedDeclarationsCount": 48,
-  "pages": 21,
-  "status": "Working paper. At first posting this paper had not been peer reviewed or published elsewhere.",
-  "standaloneProof": false
+  "pages": 24,
+  "status": "Provisional working paper, revision 2. AI-assisted research. Not peer reviewed.",
+  "article": {
+    "title": "Which readings fit a tree? Testing the direction of change in Jeremiah 43",
+    "source": "article.tex",
+    "pdf": "article.pdf",
+    "pages": 7
+  }
 }

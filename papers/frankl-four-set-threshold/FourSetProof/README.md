@@ -9,7 +9,7 @@ lake build FourSets.FCProjection.Quarter
 lake env lean FourSetResults.lean
 ```
 
-The index prints the central definitions, checks 24 statements, and reports their axiom dependencies. The final ratio theorem has no auxiliary counting hypothesis. The indexed results use at most propositional extensionality, classical choice and quotient soundness. No external solver or certificate download is required. Several certificates are large. The source includes their integer data and mathematical verification.
+The index prints the central definitions, checks 25 statements, and reports their axiom dependencies. The final ratio theorem has no auxiliary counting hypothesis. The indexed results use at most propositional extensionality, classical choice and quotient soundness. No external solver or certificate download is required. Several certificates are large. The source includes their integer data and mathematical verification.
 
 ## Source map
 
@@ -21,3 +21,5 @@ The index prints the central definitions, checks 24 statements, and reports thei
 * `FourSets.lean` is a convenience import for the final module.
 
 This standalone extract does not require the main DDF repository, its archive, or the other projects in the research library. The companion manuscript explains the proof and the larger estimate that is actually formalized for the light blocks.
+
+The revised index includes assign_two_points. It proves the local Hall assignment under the degree and configuration exclusions. Assembling all last points and deriving the degree estimates are written arguments.

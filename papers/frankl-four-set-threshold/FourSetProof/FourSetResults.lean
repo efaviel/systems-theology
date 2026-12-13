@@ -56,3 +56,5 @@ open FourSets.Generators
 #print axioms FCProjection.fcFour_linear_error
 #check FCProjection.fcFour_tendsto_quarter
 #print axioms FCProjection.fcFour_tendsto_quarter
+#check FCProjection.assign_two_points
+#print axioms FCProjection.assign_two_points

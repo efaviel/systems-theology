@@ -1,10 +1,13 @@
-"""Exhaust the five-deck reconstruction range directly, without stored order tables.
+"""Exhaust the directed reconstruction ranges without stored order tables.
 
 A tuple records strict predecessor masks in a linear extension. The construction
 never merges two orders on the evidence of a hash or a deck equality alone.
 This file needs only Python 3.10 or newer and its standard library.
+Use --small for the separate census of card sizes 1 through 4.
 """
 
+from argparse import ArgumentParser
+from collections import defaultdict
 from itertools import combinations, permutations, product
 from math import comb
 
@@ -85,7 +88,47 @@ def deck_keys(n):
     return key
 
 
+def small_census():
+    """Use literal sorted tuples of cards and check every repeated deck."""
+    orders = {()}
+    for n in range(1, 8):
+        orders = extend(orders)
+        for k in range(1, 5):
+            if not k <= n <= 2*k - 1:
+                continue
+            groups = defaultdict(list)
+            for past in orders:
+                cards = []
+                for vertices in combinations(range(n), k):
+                    selected = tuple(
+                        sum(1 << j for j, y in enumerate(vertices) if past[x] & (1 << y))
+                        for x in vertices
+                    )
+                    cards.append(canonical(selected))
+                groups[tuple(sorted(cards))].append(past)
+            ties = [sorted(g) for g in groups.values() if len(g) > 1]
+            print(f"k={k}, n={n}, orders={len(orders)}, decks={len(groups)}")
+            if len(ties) != int(k >= 2 and n == 2*k - 1):
+                raise ValueError("Unexpected number of repeated decks")
+            for pair in ties:
+                if len(pair) != 2:
+                    raise ValueError("More than two orders have this deck")
+                a, b = pair
+                transpose = tuple(
+                    sum(1 << j for j, row in enumerate(a) if row & (1 << i))
+                    for i in range(n)
+                )
+                if canonical(transpose) != b:
+                    raise ValueError("The tied orders are inequivalent under duality")
+                print(f"  dual pair: {a}, {b}")
+
+
 def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--small", action="store_true", help="check k=1 through 4 only")
+    if parser.parse_args().small:
+        small_census()
+        return
     orders = {()}
     for n in range(1, 10):
         orders = extend(orders)

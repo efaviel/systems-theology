@@ -23,3 +23,19 @@ RepeatedReports.even (q m : ℕ) (hq : 0 < q) : RepeatedReports.mergeSafe q (2 *
 RepeatedReports.oscillation (q m : ℕ) (hq : 0 < q) (lo : q < m) (hi : m ≤ 2 * q) :
   ¬RepeatedReports.mergeSafe q (2 * m + 1) ∧ RepeatedReports.mergeSafe q (2 * m + 2)
 'RepeatedReports.oscillation' depends on axioms: [propext, Quot.sound]
+RepeatedReports.reflected_exclusion {a b t : ℝ} (safe : ¬(a + t < 0 ∧ 0 < b + t)) : ¬(a < -t ∧ -t < b)
+'RepeatedReports.reflected_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+RepeatedReports.zero_cut {a b : ℝ} (ha : a < 0) (hb : 0 < b) : a + a < 0 ∧ 0 < b + a ∨ a + b < 0 ∧ 0 < b + b ∨ a + b = 0
+'RepeatedReports.zero_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+RepeatedReports.cut_parity (i j m : ℕ) (edge : i + 1 = j ∨ j + 1 = i ∨ i + j = 2 * m + 1) : i % 2 ≠ j % 2
+'RepeatedReports.cut_parity' depends on axioms: [propext, Quot.sound]
+RepeatedReports.radix_pair (B a b c d : ℤ) (lo : a * a + b * b < B) (hi : c * c + d * d < B)
+  (eq : B * a + a * a + (B * b + b * b) = B * c + c * c + (B * d + d * d)) : a = c ∧ b = d ∨ a = d ∧ b = c
+'RepeatedReports.radix_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+RepeatedReports.triple_tie (B H a b c d u v w : ℤ) (lo : a * a + b * b < B) (hi : c * c + d * d < B)
+  (hu : u = 0 ∨ u = 1) (hv : v = 0 ∨ v = 1) (hw : w = 1 ∨ w = 3)
+  (tie :
+    H + 6 * (B * a + a * a) + u + (H + 6 * (B * b + b * b) + v) =
+      H + 6 * (B * c + c * c) + (H + 6 * (B * d + d * d)) + w) :
+  w = 1 ∧ u + v = 1 ∧ (a = c ∧ b = d ∨ a = d ∧ b = c)
+'RepeatedReports.triple_tie' depends on axioms: [propext, Classical.choice, Quot.sound]

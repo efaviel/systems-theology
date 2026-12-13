@@ -8,11 +8,6 @@
   "affiliation": "Systems Theology Research Division",
   "date": "2026-12-13",
   "discipline": "Modal Logic, Formal Metaphysics, and Epistemic Bounds",
-  "targetVenues": [],
-  "arxivCategories": [
-    "math.LO",
-    "cs.LO"
-  ],
   "msc2020": [
     "03B45",
     "03F45",
@@ -20,16 +15,19 @@
   ],
   "keywords": [
     "grounding",
+    "graph kernels",
+    "confluence",
+    "first-order definability",
     "provability logic",
     "modal collapse",
     "bisimulation",
-    "bounded morphism",
-    "Rényi divergence",
-    "conditional hazard"
+    "Rényi divergence"
   ],
-  "abstract": "What must a relation of explanatory priority satisfy for a proposed individual to be the sole source of everything present? The equation selecting present beings with no selected ancestor can have a unique solution containing several beings. Fix a candidate root in a connected population closed under predecessors. Mark every point reachable from this root at which an immediate predecessor is unreachable. We prove that the singleton fails to solve the equation exactly when there is an unjoinable fork across this boundary or an infinite descent of marked points. We give an acyclic example in which every immediate fork joins, every being has a root and the unique solution contains two roots. The criterion distinguishes solvability for a fixed population from validity of Löb's law under all valuations. We then compare three further questions in separate models. Which assumptions force an individual to persist across worlds? Which differences can population observations detect? How far can forecasts with a common component diverge? The accompanying Lean formalization records the premises used at each step.",
+  "abstract": "A unique solution of a grounding equation can select several sources. Conversely, a population can have exactly one ungrounded member while the equation has no solution. Fix a root in a connected population closed under predecessors. Mark every descendant with an immediate predecessor outside the root's reach. We prove that the proposed singleton fails exactly when an immediate fork across this boundary has no common ancestor or an infinite descent visits marked points indefinitely. If all such forks join, one valuation of Löb's formula tests the singleton. We also locate a limit of first-order description in the language of immediate priority and the named root. Local joining suffices within undirected distance two of the root. At distance bound three, two countable acyclic structures agree on every first-order sentence and give opposite answers, even with a unique root and uniformly short joins. Separate models specify what further premises imply necessary residence, which population changes a modal observer can detect and how far forecasts sharing a baseline can diverge.",
   "keyResults": [
-    "For a specified root in a connected population closed under predecessors, failure of its singleton to solve the equation is equivalent to an unjoinable mixed fork or infinite descent through loss points. A connected acyclic counterexample has local joining and a unique solution containing two roots.",
+    "Given a root in a connected population closed under predecessors, its singleton fails the equation precisely when a mixed fork has no common ancestor or a descent visits marked points indefinitely. After excluding the first obstruction, a single valuation of Löb's formula tests the second.",
+    "If every immediate fork joins, undirected distance at most two from the root forces universal reachability. At distance bound three, countable acyclic structures with the same complete first-order theory can disagree even with a unique named root, at most two predecessors and joins within two steps per branch. This compactness proof is a written extension outside the Lean index.",
+    "A fixed population admits a solution exactly when its present minima cover it. Under backward preservation and coverage, a nonempty population has exactly one root if and only if it is connected and confluent. Local joining alone allows either two selected roots or just one root and no solution.",
     "Finite well-founded priority, reversed-frame Löb validity, absence of nonempty internal maintenance, and vanishing of every supported clearing are equivalent. Backward preservation, connectedness, and local joining identify a unique present root under well-foundedness and actual inhabitation.",
     "Five of sixteen profiles are realizable. Exactly two allow a common Godlike individual and contingent actual creation. For the ordered profile with both gain and loss, the minimal cardinal budgets are (2,3) and (3,2).",
     "Creature-presence bisimulation preserves L0 through L3 and allows opposite L4 verdicts. A surjective parity bounded morphism shows that antisymmetry is modally undefinable even among reflexive transitive frames.",
@@ -48,8 +46,13 @@
     "DDF.FrontierDiscovery.QuantifiedModalOntologyAndHigherOrderCollapse",
     "DDF.Reality.AseityCoverage"
   ],
-  "verifiedDeclarationsCount": 61,
-  "pages": 21,
-  "status": "Working paper. At first posting this paper had not been peer reviewed or published elsewhere.",
-  "standaloneProof": false
+  "verifiedDeclarationsCount": 72,
+  "pages": 25,
+  "status": "Provisional working paper, revision 2. AI-assisted research. Not peer reviewed.",
+  "article": {
+    "title": "When does a single root cover a grounding order?",
+    "source": "article.tex",
+    "pdf": "article.pdf",
+    "pages": 8
+  }
 }
