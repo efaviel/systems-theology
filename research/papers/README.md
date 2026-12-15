@@ -14,6 +14,8 @@ Open a topic to see its main results, proof sources and examples.
 | [Testing readings of Jeremiah](computational-biblical-philology-sheaves/README.md) | Which assumptions change whether a set of readings fits a tree? | [PDF](computational-biblical-philology-sheaves/paper.pdf) |
 | [Frankl-complete four-sets](frankl-four-set-threshold/README.md) | How many four-sets force a frequent element? | [PDF](frankl-four-set-threshold/paper.pdf) |
 | [Compressing repeated reports](lossless-repeated-reports/README.md) | Can a sensor keep the best decision with one bit per observation? | [PDF](lossless-repeated-reports/paper.pdf) |
+| [Reconstructing quantum measurements](quantum-panel-reconstruction/README.md) | Which pairs of output bits determine a quantum detector? | [PDF](quantum-panel-reconstruction/paper.pdf) · [IBM data](quantum-panel-reconstruction/ibm-experiment.md) |
+
 ## Reading and reproducing the results
 
 Each directory contains a PDF, editable TeX and the materials specific to the paper. Use XeLaTeX with GNU FreeSerif for typesetting and Python 3.10 or newer for the examples. Run each example from its paper directory. The independent Lean projects include build instructions. For shared results, see the [main Lean project](../formal/ddf-lean/README.md).

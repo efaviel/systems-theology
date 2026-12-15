@@ -2,6 +2,8 @@
 
 What can we recover about a source from the things that depend on it? A precise answer requires us to say what stays visible when we change the proposed source. A grounding relation can determine a set of roots. Two interpretations can agree about every grounding fact and disagree about whether the root knows anything. Even if both interpreters grant a knowing giver, they can disagree about why a creature was given life.
 
+The [grounding reconstruction study](grounding-incidence.md) tests how much of the order survives when we count shared causes. It gives a sharp finite threshold and examines the case of countably many causes.
+
 This review compares the claims in [AseityCoverage](../../../formal/ddf-lean/DDF/Reality/AseityCoverage.lean), [SourceDiscrimination](../../../formal/ddf-lean/DDF/Reality/SourceDiscrimination.lean) and [FullnessAndGift](../../../formal/ddf-lean/DDF/Reality/FullnessAndGift.lean) with their closest antecedents. The papers below already contain the central mathematical ideas. The specific contribution to examine in the Divine Design Framework is how the formalizations connect those ideas and expose the premises needed at each transition.
 
 ## The recursive equation already has a name in graph theory

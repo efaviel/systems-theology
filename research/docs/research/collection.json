@@ -122,7 +122,8 @@
         "K.HIS.019",
         "study:panels",
         "study:coverage",
-        "study:switches"
+        "study:switches",
+        "study:seven-rows"
       ],
       "paper": "grounding-gl-modal-collapse"
     },
@@ -272,6 +273,375 @@
         "tl:ch5:intentional_echo"
       ],
       "paper": "computational-biblical-philology-sheaves"
+    },
+    {
+      "id": "study:seven-rows",
+      "title": "When can two qubit detectors agree on every pair?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.SevenRows",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Seven",
+      "theorem": "seven_row_threshold",
+      "detail": "Pair calibration determines an informationally complete qubit detector with at most six scalar rows. Two seven-row tables agree on every pair but give probabilities 1/16 and zero for the same word on a basis input. The competitor in the uniqueness result has no size limit.",
+      "see": [
+        "study:panel-probe",
+        "study:joint",
+        "study:cuts",
+        "study:detector-interval",
+        "study:detector-stability",
+        "study:detector-instability",
+        "study:detector-check"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:detector-interval",
+      "title": "Which detectors agree with the same calibration?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelInterval",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Table",
+      "theorem": "classification",
+      "detail": "At the first ambiguity allowed by the independent effects, every compatible measurement lies on a single interval. A construction realizes every parameter, including both endpoints.",
+      "see": [
+        "study:seven-rows",
+        "study:detector-check"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:detector-stability",
+      "title": "How much can a small panel error grow?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelStability",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Table",
+      "theorem": "linear_stability",
+      "detail": "A missing answer and a positive rank margin imply a linear estimate. For a four-row qubit detector a pair-answer error of at most δ gives a three-bit answer error of at most 15δ.",
+      "see": [
+        "study:detector-instability",
+        "study:detector-check",
+        "study:seven-rows"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:detector-instability",
+      "title": "When can exact identification fail under tiny errors?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelInstability",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Limit",
+      "theorem": "instability",
+      "detail": "The sharp instability construction uses 2^k + d - 1 rows for d at least two and d² at most 2^k. Two complete, informationally complete detectors can have arbitrarily close panels and disjoint full laws on a common input.",
+      "see": [
+        "study:detector-stability",
+        "study:seven-rows",
+        "study:detector-check"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:detector-check",
+      "title": "Can one unexpected-output counter check a detector?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelCertificate",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Table",
+      "theorem": "certificate",
+      "detail": "For a known list of fewer than 2^(k+1) allowed words, a single aggregate frequency on a uniform mixture of basis inputs and the order-k data control the full distribution on every input. This works without a rank bound.",
+      "see": [
+        "study:sharp-counter",
+        "study:detector-interval",
+        "study:detector-instability",
+        "study:panel-probe"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:sharp-counter",
+      "title": "How much can the pairs and one counter miss?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelCounter",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Seven.Counter",
+      "theorem": "sharp",
+      "detail": "A three-bit qubit detector with one impossible reference word has full error at most 8p + 6δ. The extra rate p is measured on a uniformly mixed input. Two explicit detectors attain both terms together for every positive bound below one.",
+      "see": [
+        "study:detector-check",
+        "study:optimal-probe",
+        "study:panel-rate",
+        "study:seven-rows",
+        "study:detector-stability"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:optimal-probe",
+      "title": "Which state should drive a missing-word counter?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelProbe",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Probe",
+      "theorem": "minimax",
+      "detail": "The uniformly mixed input minimizes the worst total variation for a single missing-word counter. With a positive counter budget and a bound below one, every nonuniform input does worse. A probe with a missing direction can allow complete disagreement even at zero error.",
+      "see": [
+        "study:sharp-counter",
+        "study:panel-rate",
+        "study:panel-probe"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:panel-rate",
+      "title": "How does conditioning affect reconstruction from pairs?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelRate",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Conditioning",
+      "theorem": "general_rate",
+      "detail": "A six-row qubit reference with a lower frame bound τ has worst error at most a constant times (n + 1/τ²)δ for n readers and pair error δ. Only the full reference needs this frame bound. The competitor can have any number of rows.",
+      "see": [
+        "study:panel-balanced",
+        "study:optimal-probe",
+        "study:detector-instability"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:panel-balanced",
+      "title": "Can a well-characterized detector still hide a large parity change?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelBalanced",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Balanced",
+      "theorem": "lower_rate",
+      "detail": "Four symmetric amplitudes and one residual effect give a five-row detector with smallest singular value exactly τ. At τ = 0.1, every pair answer can be within 0.03 while the odd-parity probability changes by 0.5. A separate single-bit flip example explains the cost of long records.",
+      "see": [
+        "study:panel-rate",
+        "study:panel-projection",
+        "study:panel-memory",
+        "study:sharp-counter",
+        "study:seven-rows"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:panel-frame-test",
+      "title": "Can pairs certify the conditioning needed for reconstruction?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelObservable",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.SelfTest",
+      "theorem": "from_pairs",
+      "detail": "For a six-row qubit detector a margin on measured pair responses supplies a lower frame bound. The bound enters the error theorem directly. Sparse scalar responses have a sharp squared-norm bound of 21 times the squared largest cell response.",
+      "see": [
+        "study:panel-projection",
+        "study:panel-rate",
+        "study:panel-memory"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:panel-projection",
+      "title": "How much of the smallest singular value survives projection?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelProjection",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.SelfTest.Symmetry",
+      "theorem": "exact_recovery",
+      "detail": "Three-bit pairs retain at least half the smallest singular value on six active words. The estimate is exact for the symmetric five-row detector throughout the specified range.",
+      "see": [
+        "study:panel-frame-test",
+        "study:panel-balanced",
+        "study:panel-ic-boundary"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:panel-memory",
+      "title": "Can adaptive probes reduce the number of calibration shots?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelMemory",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Memory",
+      "theorem": "optimal",
+      "detail": "For the five-row family against its zero-parameter limit the exact minimum miss probability at zero false alarms is (1 − 4τ²)ⁿ. A fixed input and two pair counts attain it. The overlap bound allows purified controls with quantum memory.",
+      "see": [
+        "study:panel-balanced",
+        "study:panel-frame-test"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:panel-inversion",
+      "title": "What if the readout loses exactly one linear combination?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelInversion",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Inversion",
+      "theorem": "inversion",
+      "detail": "For effects of rank at most one and a single lost direction with no zero coordinates, a weighted matrix identity recovers every effect above dimension two. In dimension two it still gives the traces and pairwise overlaps.",
+      "see": [
+        "study:panel-ic-boundary",
+        "study:panel-four-bit",
+        "study:panel-projection"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:panel-ic-boundary",
+      "title": "When can indistinguishable detectors disagree on state identification?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelBoundary",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Boundary",
+      "theorem": "nine_boundary",
+      "detail": "Two qubit measurements can disagree on informational completeness at eight rows. With all eight words active, the first examples cost nine rows each and also agree on the full maximally mixed output.",
+      "see": [
+        "study:panel-frame-test",
+        "study:panel-inversion",
+        "study:panel-four-bit"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:panel-four-bit",
+      "title": "Can pairs determine all sixteen outcomes of a three-level detector?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelFourBit",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.FourBit",
+      "theorem": "entries",
+      "detail": "A four-bit construction uses three groups of labels. Positivity restricts the five invisible Fourier coefficients of each matrix entry. Explicit weights and interpolation bounds give stability even when the second measurement has no rank limit.",
+      "see": [
+        "study:panel-inversion",
+        "study:panel-photonic",
+        "study:panel-ic-boundary",
+        "study:panel-rate"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:panel-photonic",
+      "title": "Which four pairs determine a photonic measurement?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelDual",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.DualCertificate",
+      "theorem": "bound",
+      "detail": "A dual certificate bounds the hidden correlations by the measured ones. For the ideal four-level SIC of Yan et al., four specific pairs determine the detector. Swapping one permits a different IC detector. The finite certificates are checked by integer arithmetic.",
+      "see": [
+        "study:panel-four-bit",
+        "study:panel-minimum",
+        "study:panel-sensitivity",
+        "study:panel-inversion",
+        "study:panel-ic-boundary"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:panel-minimum",
+      "title": "Can any three pairs identify the ideal four-level SIC?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelCriterion",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Recovery",
+      "theorem": "all_triples",
+      "detail": "Every triple of labels misses a bit or admits one of two kinds of perturbation certificates. Lean checks all 20 cases. The paper translates the certificates into distinct measurements with the same three pair calibrations. Four pairs are minimal for this ordering.",
+      "see": [
+        "study:panel-photonic",
+        "study:panel-margin"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:panel-margin",
+      "title": "When is exact reconstruction stable?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelCriterion",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Recovery",
+      "theorem": "stable_iff",
+      "detail": "Test normalized differences for exact uniqueness and include their limits for linear stability. For finite measurements, compression to the effect kernels identifies those limits. The minimum gain gives the best possible error multiplier.",
+      "see": [
+        "study:panel-minimum",
+        "study:panel-photonic",
+        "study:panel-four-bit"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:panel-sensitivity",
+      "title": "How much accuracy do two more calibrated pairs buy?",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelCriterion",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Recovery",
+      "theorem": "combine",
+      "detail": "Lean combines the signed coordinate bounds. An independent integer check separates the worst-case calibration multipliers of four and six pairs for the fixed ideal SIC.",
+      "see": [
+        "study:panel-margin",
+        "study:panel-minimum",
+        "study:panel-photonic"
+      ],
+      "paper": "quantum-panel-reconstruction"
+    },
+    {
+      "id": "study:panel-probe",
+      "title": "A single probe state for the next order of calibration",
+      "areas": [
+        "PHY",
+        "MAT"
+      ],
+      "module": "DDF.UnifiedReality.QuantumAndRelativity.PanelRowBound",
+      "namespace": "DDF.UnifiedReality.QuantumAndRelativity.PanelRows.Table",
+      "theorem": "one_probe",
+      "detail": "Below 2^(k+1) scalar rows all differences from a given competitor lie along one rank-one direction. With the through-order k calibration fixed, the all-yes probability on each group of k+1 readers for one full-rank input identifies the entire measurement.",
+      "see": [
+        "study:seven-rows",
+        "study:joint",
+        "study:panels"
+      ],
+      "paper": "quantum-panel-reconstruction"
     },
     {
       "id": "study:cuts",

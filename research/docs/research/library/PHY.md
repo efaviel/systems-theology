@@ -20,6 +20,26 @@ These connections are editorial. The proof relationship above comes from the ker
 - [study:cells](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/SignedRecordCells.lean#L162) · An exact common device test with noisy binary records
 - [study:triple](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/ThreeReaderCriterion.lean#L233) · Four intervals decide whether three noisy readers can share a device
 - [study:panels](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelEnvelope.lean#L162) · Four readers can agree where five are impossible
+- [study:seven-rows](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/SevenRows.lean#L142) · When can two qubit detectors agree on every pair?
+- [study:detector-interval](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelInterval.lean#L354) · Which detectors agree with the same calibration?
+- [study:detector-stability](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelStability.lean#L360) · How much can a small panel error grow?
+- [study:detector-instability](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelInstability.lean#L200) · When can exact identification fail under tiny errors?
+- [study:detector-check](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelCertificate.lean#L132) · Can one unexpected-output counter check a detector?
+- [study:sharp-counter](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelCounter.lean#L184) · How much can the pairs and one counter miss?
+- [study:optimal-probe](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelProbe.lean#L425) · Which state should drive a missing-word counter?
+- [study:panel-rate](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelRate.lean#L155) · How does conditioning affect reconstruction from pairs?
+- [study:panel-balanced](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelBalanced.lean#L251) · Can a well-characterized detector still hide a large parity change?
+- [study:panel-frame-test](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelObservable.lean#L150) · Can pairs certify the conditioning needed for reconstruction?
+- [study:panel-projection](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelProjection.lean#L142) · How much of the smallest singular value survives projection?
+- [study:panel-memory](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelMemory.lean#L176) · Can adaptive probes reduce the number of calibration shots?
+- [study:panel-inversion](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelInversion.lean#L81) · What if the readout loses exactly one linear combination?
+- [study:panel-ic-boundary](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelBoundary.lean#L100) · When can indistinguishable detectors disagree on state identification?
+- [study:panel-four-bit](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelFourBit.lean#L147) · Can pairs determine all sixteen outcomes of a three-level detector?
+- [study:panel-photonic](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelDual.lean#L64) · Which four pairs determine a photonic measurement?
+- [study:panel-minimum](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelCriterion.lean#L136) · Can any three pairs identify the ideal four-level SIC?
+- [study:panel-margin](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelCriterion.lean#L75) · When is exact reconstruction stable?
+- [study:panel-sensitivity](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelCriterion.lean#L101) · How much accuracy do two more calibrated pairs buy?
+- [study:panel-probe](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PanelRowBound.lean#L303) · A single probe state for the next order of calibration
 - [study:cuts](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/JointRecordCuts.lean#L212) · One device for a whole panel of quantum records
 - [study:phase](../../../formal/ddf-lean/DDF/UnifiedReality/QuantumAndRelativity/PhaseContrast.lean#L79) · How far can a coherent sign gate move disagreement?
 

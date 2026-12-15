@@ -39,9 +39,9 @@ and then runs a programmatic `run_cmd` metaprogram directly over the live Lean
    directly against `DDF.Kernel.allConclusions_exact_count`.
 2. **Exact Module Reachability, Module-Name Inventory, and Per-Layer Counts:**
    checks every module name rooted at `DDF` against both `expectedLayerCounts`
-   and the exact deterministic module-name list `expectedOwnedModules` (892
+   and the exact deterministic module-name list `expectedOwnedModules` (930
    owned modules during compile-time elaboration before `DDF.Audit` itself is
-   finalized, and 893 owned modules including `DDF.Audit` during
+   finalized, and 931 owned modules including `DDF.Audit` during
    `runRuntimeAudit`). Adding, dropping, or substituting a module within the
    same layer without updating the expected inventory fails the build.
 3. **Zero Custom Global Axioms:** scans every declaration (`data.constNames`),
@@ -132,9 +132,9 @@ def layerOfModule (modName : Name) : String :=
   | _ => "Domains"
 
 /-- Exact expected module counts for every architectural layer in the repository.
-Pass `includeSelf = false` during compile-time `run_cmd` (892 imported owned
+Pass `includeSelf = false` during compile-time `run_cmd` (930 imported owned
 modules before `DDF.Audit` itself finishes compiling) and `includeSelf = true`
-during `runRuntimeAudit` (893 total owned modules including `DDF.Audit`). -/
+during `runRuntimeAudit` (931 total owned modules including `DDF.Audit`). -/
 def expectedLayerCounts (includeSelf : Bool) : List (String × Nat) :=
   [ ("Foundations", 23)
   , ("Physics", 9)
@@ -151,11 +151,11 @@ def expectedLayerCounts (includeSelf : Bool) : List (String × Nat) :=
   , ("DeepReality", 28)
   , ("Hinges", 4)
   , ("FrontierDiscovery", 109)
-  , ("Reality", 24)
+  , ("Reality", 27)
   , ("Meta", 6)
   , ("Rivals", 21)
   , ("Extensions", 16)
-  , ("UnifiedReality", 379)
+  , ("UnifiedReality", 414)
   , ("Sources", 39)
   , ("Kernel", 85)
   , ("Domains", 19)
@@ -166,11 +166,11 @@ def expectedLayerCounts (includeSelf : Bool) : List (String × Nat) :=
   , ("Umbrellas", 25)
   ]
 
-/-- Sum of all expected layer counts (892 when `includeSelf = false`, 893 when `includeSelf = true`). -/
+/-- Sum of all expected layer counts (930 when `includeSelf = false`, 931 when `includeSelf = true`). -/
 def expectedTotalModules (includeSelf : Bool) : Nat :=
   (expectedLayerCounts includeSelf).foldl (fun acc (_, n) => acc + n) 0
 
-/-- Chunked deterministic inventory of the 892 owned `DDF` modules imported by
+/-- Chunked deterministic inventory of the 930 owned `DDF` modules imported by
 `DDF.Audit` (split into small sublists to avoid deep `List.cons` recursion). -/
 private def expectedOwnedModulesBaseChunks : List (List Name) :=
   [
@@ -608,6 +608,9 @@ private def expectedOwnedModulesBaseChunks : List (List Name) :=
     , `DDF.Reality.GoodPrivationAndSuffering
     , `DDF.Reality.GroundAndContingency
     , `DDF.Reality.GroundingObservations
+    , `DDF.Reality.GroundingIncidence
+    , `DDF.Reality.GroundingReconstruction
+    , `DDF.Reality.GroundingWeights
     , `DDF.Reality.HumanBecomingAndDevelopment
     , `DDF.Reality.InstitutionsPowerAndAccountability
     , `DDF.Reality.InverseDivinitySolver
@@ -1077,6 +1080,41 @@ private def expectedOwnedModulesBaseChunks : List (List Name) :=
     , `DDF.UnifiedReality.QuantumAndRelativity.SignedRecordCells
     , `DDF.UnifiedReality.QuantumAndRelativity.ThreeReaderCriterion
     , `DDF.UnifiedReality.QuantumAndRelativity.PanelEnvelope
+    , `DDF.UnifiedReality.QuantumAndRelativity.PairedRecordResponse
+    , `DDF.UnifiedReality.QuantumAndRelativity.CalibratedParity
+    , `DDF.UnifiedReality.QuantumAndRelativity.HiddenDirection
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelReconstruction
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelSharpness
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelRows
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelRowBound
+    , `DDF.UnifiedReality.QuantumAndRelativity.SevenRows
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelTrade
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelInterval
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelStability
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelCertificate
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelCounter
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelProbe
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelCells
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelSeparation
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelOrdinary
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelTriple
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelRestore
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelRate
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelBalanced
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelSparse
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelProjection
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelMemory
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelObservable
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelReflection
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelInversion
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelBoundary
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelFourBit
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelDual
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelThreeCover
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelThreeExact
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelCriterion
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelFrame
+    , `DDF.UnifiedReality.QuantumAndRelativity.PanelInstability
     , `DDF.UnifiedReality.QuantumAndRelativity.PhaseContrast
     , `DDF.UnifiedReality.QuantumAndRelativity.PersonalActuality
     , `DDF.UnifiedReality.QuantumAndRelativity.QuantumAIOversight
@@ -1097,8 +1135,8 @@ private def expectedOwnedModulesBaseChunks : List (List Name) :=
   ]
 
 /-- Deterministic exact list of every owned `DDF` module expected in the
-compiled environment (892 modules when `includeSelf = false` during compile-time
-elaboration, 893 modules including `DDF.Audit` when `includeSelf = true` during
+compiled environment (930 modules when `includeSelf = false` during compile-time
+elaboration, 931 modules including `DDF.Audit` when `includeSelf = true` during
 runtime audit). Enforcing exact module names prevents same-layer module
 substitution where replacing one module by another leaves counts unchanged. -/
 def expectedOwnedModules (includeSelf : Bool) : List Name :=
@@ -1232,7 +1270,7 @@ def reportAndCheck (summary : AuditSummary) (includeSelf : Bool := true) : IO Bo
 -- Compile-time elaboration gate: executes automatically during `lake build`
 -- over the live Lean environment. Throws an elaboration error (failing the
 -- build) if any owned module is missing or extra (`includeSelf = false` expects
--- 892 imported owned modules), if any project assumptions are declared, if any
+-- 930 imported owned modules), if any project assumptions are declared, if any
 -- declaration depends transitively on a proof placeholder or unapproved axiom
 -- under EITHER the canonical shared Tarjan SCC engine OR `Lean.collectAxioms`,
 -- if Tarjan SCC ever misses an axiom reported by `Lean.collectAxioms`,
@@ -1269,7 +1307,7 @@ run_cmd do
   for c in DDF.Kernel.allConclusions do
     DDF.Meta.KernelHygieneAndVacuityAudit.checkNonVacuousDecl c.leanDeclaration
 
-/-- Standalone runtime audit entry point (loads all 893 compiled modules
+/-- Standalone runtime audit entry point (loads all 931 compiled modules
 including `DDF.Audit` itself, prints the full layer-by-layer breakdown plus
 Tarjan cache completeness, `DDF.Audit` `Lean.collectAxioms` differential closure,
 kernel hygiene, and Stage 1 philology isolation results, and returns exit code

@@ -1,0 +1,2885 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in,headheight=15pt,headsep=16pt]{geometry}
+\usepackage[no-math]{fontspec}
+\IfFontExistsTF{FreeSerif}{\setmainfont{FreeSerif}}{\setmainfont{Latin Modern Roman}}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,enumitem}
+\usepackage{tikz,fancyhdr}
+\usepackage[colorlinks=true,unicode]{hyperref}
+\definecolor{ink}{HTML}{142E49}
+\definecolor{teal}{HTML}{00665F}
+\definecolor{rust}{HTML}{953D1E}
+\definecolor{mist}{HTML}{EFF6F6}
+\hypersetup{linkcolor=teal,urlcolor=teal,citecolor=teal,
+  pdftitle={Reconstructing a quantum measurement from binary marginals},
+  pdfauthor={Elijah Faviel},pdfsubject={Identifiability, calibration and shot limits}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Quantum measurements from binary marginals}
+\fancyhead[R]{\small Elijah Faviel}
+\fancyfoot[L]{\footnotesize\color{ink}Working paper \enspace / \enspace Systems Theology Research Division}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1em}
+\setlist{leftmargin=*,itemsep=3pt,topsep=3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\ran}{ran}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\F}{\mathcal F}
+\newcommand{\bits}{\{0,1\}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\labelhead}[1]{{\sffamily\bfseries\color{ink}#1}}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\sffamily\bfseries\color{teal} QUANTUM INFORMATION \quad / \quad WORKING PAPER \hfill 14 DECEMBER 2026}
+\par\vspace{10pt}
+{\LARGE\bfseries\color{ink}\noindent Reconstructing a quantum measurement\\[2pt]from binary marginals\par}
+\vspace{6pt}
+\noindent{\large Elijah Faviel}\quad Systems Theology Research Division
+\par\vspace{10pt}
+\noindent\labelhead{Abstract.}
+A detector outputs several bits per shot. When do their pair
+histograms determine the quantum measurement? For an informationally
+complete (IC) qubit detector, count one row per rank-one component
+in a minimal decomposition. Exact ambiguity first occurs at seven
+rows, but uniform stability already fails at five. At seven rows every
+ambiguous family is a line segment, resolved by one triple frequency.
+For panels through order $k\ge2$ and input dimension $2\le d$ with
+$d^2\le2^k$, the corresponding thresholds are $2^k+d^2-1$ and
+$2^k+d-1$. We give sharp error bounds for one missing word, determine
+the dependence on conditioning and prove a matching shot exponent
+for testing a gap in IC. For a published four-level measurement,
+four well-chosen pairs suffice and every three fail.
+The way counts are stored also matters. For qubits, adding exact
+covariances of matched pair counts on spanning inputs moves the
+first ambiguity from seven rows to nineteen. On IBM Fez the largest
+observed difference on any pair event across six inputs was $1.66$
+percentage points at one setting. A three-bit event differed by
+$43.40$ points. We also give a sharp bound on the cost of unknown
+qubit preparations.
+
+\section{The question and the answer}
+A joint detector records several yes or no answers in a single run. Keeping only
+pair histograms can save space. It also discards some correlations. For instance, a
+uniform draw from $000,011,101,110$ looks uniform on each pair. The other four
+three-bit words have exactly the same property. Can a detector hide this
+difference while its complete output still identifies every input state?
+
+For qubits the answer depends on the number of scalar amplitudes available.
+Table~\ref{tab:threshold} summarizes the sharp distinction. The first detector is
+the one whose size we know. Its competitor may have arbitrarily many rows.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}p{.22\linewidth}p{.71\linewidth}@{}}
+\toprule
+First detector & What every pair determines for an informationally complete qubit detector\\
+\midrule
+Four rows & Exact uniqueness and a uniform error bound for fixed reader count.\\[3pt]
+Five or six rows & Exact uniqueness. Arbitrarily small pair errors can coexist with disjoint full output laws on some input.\\[3pt]
+Seven rows & Either the complete measurement or a single interval of possibilities.
+One calibrated triple resolves the interval.\\[3pt]
+Eight rows & A word difference can have rank two, even when both detectors are informationally complete.\\
+\bottomrule
+\end{tabular}
+\caption{Rows count the ranks of the final effects. The definition permits several rows with the same output word.}
+\label{tab:threshold}
+\end{table}
+
+Sections~\ref{sec:check} and \ref{sec:condition} give calibration bounds.
+For the four-pair design see Sections~\ref{sec:photonic} to \ref{sec:sensitivity}.
+Sections~\ref{sec:measure} and \ref{sec:shots} give a statistical test.
+Sections~\ref{sec:groups} and \ref{sec:ibm} treat matched counts and a hardware experiment.
+
+\newpage
+\section{Measurements, rows and panels}\label{sec:setup}
+Let $I$ be a finite set of readers. For a $d$-dimensional complex Hilbert space
+$\HH$, a measurement $M$ assigns a positive semidefinite operator $M_w$ to each
+word $w\in\bits^I$, with $\sum_w M_w=1_{\HH}$. Its output probability in a
+state $\rho$ is $\tr(\rho M_w)$. Zero effects are allowed. Define
+\[
+ R(M)=\sum_w\rank M_w,\qquad
+ m(M)=\dim_{\R}\operatorname{span}_{\R}\{M_w:w\in\bits^I\}.
+\]
+A scalar row is a complex linear functional $r$ on $\HH$ carrying one fixed
+word. Rows carrying $w$ contribute $\sum_{j:w_j=w}r_j^*r_j=M_w$.
+The minimum row count equals $R(M)$ by rank subadditivity and spectral
+decomposition. The minimal projective dilation has the same dimension
+because the rows form an isometry into the sum of outcome spaces, and any such
+dilation needs at least $\rank M_w$ dimensions for outcome $w$
+\cite{naimark,extreme}. The cost counts a single implementation with
+deterministic readout. External random selection among smaller devices can
+change the resource question.
+
+A measurement is \emph{informationally complete} (IC) if its full word
+probabilities distinguish all density matrices. Equivalently $m(M)=d^2$.
+Indeed, the effects sum to the identity, so any Hermitian operator orthogonal
+to their span in the trace inner product is traceless. If it is nonzero, a
+sufficiently small positive and negative perturbation of $1_{\HH}/d$ along it
+gives two indistinguishable states. The converse follows by testing the
+difference of two states against a spanning set.
+
+For a panel $T\subseteq I$ and answer $a\in\bits^T$, write
+\[
+ M_T(a)=\sum_{w|_T=a}M_w,\qquad
+ \F_k(M)=\{N:N_T(a)=M_T(a)\text{ whenever } |T|\le k\}.
+\]
+Members of $\F_k(M)$ are measurements on the same space and labels.
+Agreement is exact for every input, or equivalently on a tomographically
+spanning family of probes. For a Hermitian matrix $D$, the values
+$x^*D x$ determine $D$ by polarization. Thus comparisons may use unnormalized
+pure vectors $x$, as in the formal proofs.
+
+\begin{theorem}[One direction and a row bound]\label{th:main}
+Let $L=2^k$ and $R=R(M)<2L$. If $\F_k(M)$ contains a measurement different
+from $M$, there is a single rank-one orthogonal projection $P$ such that
+for every $N\in\F_k(M)$ and every word $w$,
+\[
+             M_w-N_w=c_w(N)P,\qquad c_w(N)\in\R.
+\]
+Furthermore $R\ge L+m(M)-1$.
+\end{theorem}
+
+\begin{theorem}[Sharp IC threshold]\label{th:ic}
+For $k\ge2$ and $d^2\le 2^k$, the least row count of an IC measurement with
+a different completion is $2^k+d^2-1$, allowing any finite number of readers.
+Two IC measurements of this cost suffice on exactly $k+1$ readers.
+\end{theorem}
+
+\section{Why a second direction costs another parity class}\label{sec:proof}
+For two measurements write $D_T(a)=M_T(a)-N_T(a)$.
+A \emph{cell} is an answer on a specified panel, and a word is an answer on
+all readers. We first recall the scalar counting argument underlying the
+proof \cite{dfs,kahle}.
+
+\begin{lemma}[First difference]\label{lem:first}
+Suppose a nonzero real table has zero projections onto all panels of size
+at most $k$. It has at least $L$ positive and $L$ negative entries.
+On any smallest panel with nonzero projection the entries alternate
+between $h$ and $-h$ according to parity, for some $h\ne0$.
+This last assertion holds also for operator entries.
+\end{lemma}
+\begin{proof}
+On the smallest panel, summing over either value of any one bit gives zero.
+Thus each bit flip negates the entry. There are at least $k+1$ bits.
+Each strictly positive or negative projected cell needs an original entry of
+the corresponding sign in its disjoint preimage.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+Fix a different $N$ and a smallest panel $T$ on which the two measurements
+differ. Its operator differences are alternately $H$ and $-H$.
+There are at least $2L$ cells and fewer than $2L$ rows on the first side.
+Some cell of $M_T$ is zero, so positivity of $N_T$ fixes the sign of $H$.
+Orient it so $H\ge0$. At least $L$ cells of $M_T$ dominate $H$.
+One of these contains just one row, hence $H=\lambda P$ for some
+$\lambda>0$ and rank-one projection $P$. Also $|T|=k+1$, since any
+larger panel would already require at least $2L$ positive cells.
+
+\smallskip\noindent\labelhead{Count the cells that can see another direction.}
+Suppose on some panel $U\supseteq T$ all the differences are real multiples
+of $P$. Call a cell transverse if its effect in $M_U$ is nonzero when
+compressed to $\ker P$. This definition gives the same cells in $N_U$.
+A positive difference in a transverse cell costs at least two rows since
+$M_U(a)=N_U(a)+cP$ with $c>0$, and the range of a sum of positive matrices
+contains both ranges. Other transverse cells each cost at least one row.
+The $L$ positive cells of $T$ each still have a positive descendant.
+Thus, writing $J_U$ for the number of transverse cells,
+\begin{equation}\label{eq:budget}
+    R\ \ge\ \#\{a:D_U(a)\text{ is a positive multiple of }P\}+J_U
+       \ \ge\ L+J_U,\qquad J_U<L .
+\end{equation}
+
+\smallskip\noindent\labelhead{Add one reader.}
+Each cell divides into two children. Outside the transverse cells all children
+of both devices are supported on $\ran P$, because a positive summand is
+bounded by its parent. If a child difference escaped $\R P$, a real linear
+functional vanishing on $P$ would detect it. Applying that functional to
+the refined table of differences gives a nonzero scalar table with all
+projections through order $k$ zero. It has at most $2J_U<2L$ nonzero entries,
+contradicting Lemma~\ref{lem:first}. Induction reaches the full word table.
+
+At full resolution the nontransverse effects span at most one dimension,
+and there are at most $R-L$ transverse words. This proves the bound.
+Finally suppose two different completions gave distinct rays $P,Q$.
+Their average is a completion. A nonzero linear combination with both
+coefficients nonzero of two distinct rank-one projections has rank two,
+as is seen by restricting to the span of their ranges. If the two changes
+overlap at a word, their average therefore contradicts the rank-one
+conclusion. If their supports are disjoint, the average uses both rays
+on different words, again impossible. This proves uniformity over the fiber.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:ic}]
+The lower bound follows from Theorem~\ref{th:main} for $R<2L$ and from
+$d^2\le L$ otherwise. For the construction take $d^2$ independent rank-one
+effects summing to the identity. Such a family is obtained from the
+projectors of $e_j$, $e_j+e_l$ and $e_j+i e_l$ for $j<l$ (include all
+basis vectors). These span by inspection of the diagonal, real and imaginary
+entries. Conjugate by the inverse square root of their positive definite sum.
+
+Divide the first effect equally among the $L$ even words on $k+1$ bits
+in one device and among the odd words in the other. Place the remaining
+$d^2-1$ effects, unchanged in both, on distinct odd words. At least one
+odd word remains free. Both tables therefore recover the first effect in
+their span, and hence all $d^2$ effects. Each odd overlap adds two independent
+rank-one directions, so both costs are $L+d^2-1$. Parity cancels on
+every proper panel.
+\end{proof}
+
+\paragraph{Two boundaries.}
+At $R=2L$ the rank-one assertion can fail. For three bits, assign the
+four phases $z=1,i,-1,-i$ once each within each parity class.
+For $M$ use the following effects on even and odd words respectively,
+and interchange the two formulas for $N$ without changing the phases. The two effects are
+\[
+ \frac1{20}\begin{pmatrix}4&2z\\2\bar z&1\end{pmatrix},
+ \qquad \frac1{20}\begin{pmatrix}1&2z\\2\bar z&4\end{pmatrix}.
+\]
+Both tables sum to the identity, have eight rank-one effects, and span
+both diagonal directions and both coherences. Their difference alternates
+between $\pm(3/20)\operatorname{diag}(1,-1)$, of rank two.
+
+For more than two possible answers per reader, encode each answer by its
+indicator. Any $k$ indicators involve at most $k$ original readers.
+The binary theorem therefore gives the same lower bound for arbitrary
+finite alphabets with deterministic labels.
+
+\begin{corollary}[One probe for the next order]\label{cor:probe}
+Suppose $R(M)<2L$ and $N\in\F_k(M)$. Fix any full-rank density matrix
+$\rho_0$. If the two detectors also agree on $\rho_0$ on the single
+all-yes answer of each $(k+1)$-reader panel, then $N=M$.
+The detector need not be informationally complete.
+\end{corollary}
+\begin{proof}
+The first differing panel in the proof of Theorem~\ref{th:main} would
+have $k+1$ bits and an all-yes difference $\pm\lambda P$, detected by
+$\rho_0$ because $\tr(\rho_0 P)>0$.
+\end{proof}
+In the eight-row example above every word has the same trace on both sides.
+Even the entire output law on the maximally mixed probe misses that change.
+This proves that the strict budget in Corollary~\ref{cor:probe} is sharp
+for pairs.
+
+\section{Exactly what can be missing at the threshold}\label{sec:fiber}
+The common direction reduces a matrix problem to a scalar one. In this
+section we describe every completion, including ones with more rows
+than the first detector. We then show that a single additional probability
+resolves the ambiguity at the threshold.
+
+\subsection{A scalar description of the whole family}
+For any rank-one orthogonal projection $P$, define
+\[
+    a_w(P)=\max\{t\ge0:M_w-tP\ge0\},\qquad
+    C_w=M_w-a_w(P)P .
+\]
+The maximum exists since the feasible set is closed and bounded by the trace.
+Writing $P=vv^*$ with $v$ unit, $a_w>0$ precisely when $v\in\ran M_w$.
+In that case $a_w=1/(v^*M_w^\dagger v)$, where the dagger denotes the inverse
+on the range and zero on its orthogonal complement. Indeed, conjugating on the
+range by $M_w^{-1/2}$ reduces positivity to that of $1-tuu^*$ with
+$u=M_w^{-1/2}v$. Thus subtracting the maximum lowers the rank by exactly one.
+
+If Theorem~\ref{th:main} supplies $P$, the full set of completions is
+\begin{equation}\label{eq:scalar}
+   N_w=C_w+b_wP,\qquad b_w\ge0,\qquad b_T=a_T\quad(|T|\le k),
+\end{equation}
+where the last equality means equality of every scalar panel sum. This follows
+directly from the definition of $a_w$ and the common ray. Conversely these
+constraints ensure positivity, normalization and all the prescribed data.
+For $S_P=\{w:a_w(P)>0\}$ the residual ranks give
+\begin{equation}\label{eq:capacity}
+  m(M)\le 1+\sum_w\rank C_w=1+R-|S_P| .
+\end{equation}
+Every positive coefficient of $M-N$ belongs to $S_P$. By
+Lemma~\ref{lem:first} there are at least $L$ such coefficients whenever
+$N\ne M$. If $R=L+m(M)-1<2L$, equality is forced throughout, and
+$S_P$ is exactly the positive support, with $L$ words.
+
+\subsection{Why the opposite words are forced}
+A parity cube on $k+1$ bits is an injection from $\bits^{k+1}$ to
+$\bits^I$ obtained by keeping each of the $k+1$ bits somewhere and making
+every other coordinate constant, a copy of a bit or its complement.
+Its two sides are the images of the two parity classes. Minimum-volume
+trades supply the classical context \cite{dfs,trades}. We give the
+one-sided real-weight argument needed here.
+
+\begin{lemma}[One side of minimum size]\label{lem:cube}
+Let $k\ge2$. Suppose a real table $c\ne0$ has zero panel sums through
+order $k$ and exactly $L$ positive entries. Then $c$ is a positive constant
+times the difference of the indicators of the two sides of a parity cube.
+\end{lemma}
+\begin{proof}
+Take a smallest nonzero projection, onto $T$. Lemma~\ref{lem:first} forces
+$|T|=k+1$, with precisely one positive word over each positive cell and
+none over a negative cell. Divide by the positive cell sum to make the
+projection $\chi(a)\in\{1,-1\}$, the parity sign with appropriate orientation.
+
+For an extra bit $j$, set
+\[
+ g(a)=\chi(a)\sum_{w|_T=a,\ w_j=1} c_w
+\]
+using the rescaled table. In sign coordinates $s_i=(-1)^{a_i}$, $g$ is
+affine. Indeed a monomial $\prod_{i\in B}s_i$ with $|B|\ge2$, multiplied
+by $\chi$, is up to sign the monomial on $T\setminus B$. Its sum against
+the $j=1$ slice vanishes since that query uses at most $k$ bits.
+The sign monomials form an orthogonal basis on the cube.
+
+Over a positive cell, if the unique positive word has $j=1$, then the
+other slice is nonpositive and $g\ge1$. Otherwise $g\le0$.
+Over a negative cell, $0\le g\le1$. Consequently
+$\chi(a)g(a)(g(a)-1)\ge0$ everywhere. Orthogonality makes its sum zero since
+the quadratic $g(g-1)$ has degree at most two, below $|T|$. Hence
+$g$ takes values only zero and one. An affine Boolean function on the
+whole cube is constant, a coordinate or its complement. To see this,
+the cross coefficients of $g^2-g$ force at most one variable coefficient
+to be nonzero.
+
+In every cell the slice opposite this prescribed bit has zero sum and
+contains no positive entry. It is therefore identically zero. Doing this
+for all extra bits leaves one word per cell, of weight $\chi(a)$.
+\end{proof}
+
+\begin{theorem}[The first ambiguous fiber]\label{th:segment}
+Let $k\ge2$ and $R=L+m(M)-1<2L$.
+A different completion exists if and only if some rank-one $P$ has $S_P$
+equal to one side $S$ of a parity cube. If so the opposite side $S'$ is
+uniquely determined and all completions are
+\begin{equation}\label{eq:interval}
+  N_w(t)=M_w-t\,(\mathbf1_S(w)-\mathbf1_{S'}(w))P,\qquad
+  0\le t\le \min_{w\in S}a_w(P).
+\end{equation}
+One specified answer on $k+1$ readers, calibrated on the maximally mixed
+state, determines $t$.
+\end{theorem}
+\begin{proof}
+Necessity follows from \eqref{eq:capacity} and Lemma~\ref{lem:cube}.
+For sufficiency every choice in \eqref{eq:interval} is positive, and
+observing $k$ coordinates of the embedded cube fixes at most $k$ source
+bits, so the signed changes cancel. All nonzero changes have the same $P$
+by Theorem~\ref{th:main}, hence the same $S$. If two distinct opposite
+sides were possible, the midpoint would have negative support their union
+and positive support $S$ in $M-N$. This contradicts Lemma~\ref{lem:cube},
+which gives exactly $L$ negative words. The displayed interval now follows
+by positivity. Project onto one copy of each source bit. The probability
+of any specified positive cell changes by $-t\tr(P)/d=-t/d$ on
+$1_{\HH}/d$, giving the final assertion.
+\end{proof}
+
+\paragraph{How many small completions remain?}
+There are exactly $m(M)-1$ nonzero residual effects $C_w$, all of rank one,
+and they are independent modulo $\R P$. Indeed the rank sum in
+\eqref{eq:capacity} is $m(M)-1$ and their span together with $P$ must have
+dimension at least $m(M)$. Since $m(M)-1<L$, each side of the cube contains
+a word with zero residual. Thus $P$ is in the span at every parameter value,
+using $S$ at zero and $S'$ at positive $t$. Every completion retains the
+original span. At an interior point all $L$ words of $S'$ gain one rank and
+no word loses rank. At the far endpoint precisely the words attaining the
+minimum capacity lose one rank. Consequently the only other completion with
+at most $R$ rows occurs when all $L$ capacities on $S$ are equal, and is then
+the far endpoint. For seven-row IC qubit data, every interior measurement
+costs eleven rows.
+
+\paragraph{Choosing a test from the data alone.}
+Suppose the data admit an IC seven-row qubit measurement, without specifying
+which one. For each triple, minimize and maximize its all-yes probability
+on $1_{\HH}/2$ over positive word effects subject to the given pair equations
+and normalization. These are semidefinite programs with linear objectives.
+No rank constraint is needed. If every range has length zero the family is
+a singleton. Otherwise any objective with positive range is injective on
+the segment by linearity. One measured probability then selects the
+completion. Exact feasibility is assumed, and the direct formulation uses a
+variable per word.
+
+The timing of the choice matters. With $n$ readers, a list of triples fixed
+\emph{before} seeing the pair data must include all $\binom n3$ triples to
+work for every seven-row IC detector, if extra measurements are restricted
+to individual triples. Given any omitted triple, put the example of
+Section~\ref{sec:example} on those three bits and make all other bits
+constant. Every listed triple then sees at most two variable bits. Once the pair data are given, a single selected triple suffices.
+
+If the source coordinates of the cube are known, their parity is a more
+sensitive statistic. Write $p(t)$ for the probability of the positive
+parity class on $1_{\HH}/d$. For any two completions in the segment,
+\[
+  |p(t)-p(t')|=L|t-t'|/d,\qquad
+  \sup_\rho\operatorname{TV}\bigl(N(t)[\rho],N(t')[\rho]\bigr)=L|t-t'|.
+\]
+Here $N(t)[\rho]$ denotes the whole output law and total variation is half the
+sum of absolute probability differences. Each of the $2L$ affected words
+changes by $|t-t'|\tr(\rho P)$ in absolute value, maximized on $\ran P$.
+The factor relating the two distances is exactly $d$ when the original
+panel data are exact.
+
+\paragraph{A finite test from a candidate detector.}
+For qubits at seven rows, a candidate direction must appear as the range
+of a rank-one effect. Otherwise the four words carrying that direction
+would each cost two rows. For each such range, form $S_P$ by testing range
+inclusion. Keep only sets of four words. Project onto triples of coordinates
+until the four projections give one parity class. Check that each remaining
+column on those four words is constant, a copied column or a complemented
+column. A passing triple gives both a witness of ambiguity and the additional
+calibration to perform. This second test takes one compatible seven-row IC table as input.
+
+\section{A seven-row qubit pair in full}\label{sec:example}
+Write the input as $(x,y)\in\C^2$. Start with the four amplitudes
+\[
+  \frac{x}{2},\quad \frac{x+y}{2},\quad \frac{x+i y}{2},\quad
+             \frac{x-(1+i)y}{2}.
+\]
+Their squared moduli sum to $|x|^2+|y|^2$. The corresponding four effects
+are independent. In a real linear relation the two off-diagonal coordinates
+force the last three coefficients to be equal. The lower diagonal then
+forces all three to vanish and the upper diagonal forces the first.
+Replace the first amplitude by four copies of $x/4$. Figure~\ref{fig:move}
+shows the only change in the two tables.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]
+\foreach \j/\w/\v in {0/000/111,1/011/100,2/101/010,3/110/001}{
+  \node[fill=teal!8,draw=teal!70,rounded corners=3pt,minimum width=1.38cm,
+        minimum height=.58cm,text=teal] at (2.04*\j,1.55) {\bfseries\w};
+  \node[fill=rust!7,draw=rust!70,rounded corners=3pt,minimum width=1.38cm,
+        minimum height=.58cm,text=rust] at (2.04*\j,0) {\bfseries\v};
+  \draw[->,>=stealth,semithick,color=ink] (2.04*\j,1.19) -- (2.04*\j,.36);
+}
+\node[anchor=east,text=teal] at (-1.0,1.55) {\bfseries $M$ \ \ even};
+\node[anchor=east,text=rust] at (-1.0,0) {\bfseries $N$ \ \ odd};
+\node[anchor=west,align=left,text=ink,font=\sffamily\footnotesize] at (7.25,.78)
+  {Each arrow moves one\\copy of the row $x/4$.\\The other rows stay at\\$001$, $010$ and $100$.};
+\end{tikzpicture}
+\caption{Every pair of bit positions sees each of its four answers once in each colored row.
+The changes are invisible on every pair, for every input.}\label{fig:move}
+\end{figure}
+
+In both devices assign the last three amplitudes, in the order shown, to
+$001,010,100$. In $M$ all seven words are distinct. In $N$ the word $111$
+still carries the first direction by itself and three other words have
+rank two. Both devices are IC and cost seven, although $N$ has just
+four nonzero words. For the input $(1,0)$, the probability of $000$ is
+$1/16$ in $M$ and zero in $N$. The interval \eqref{eq:interval} is
+$0\le t\le 1/16$ with $P=\operatorname{diag}(1,0)$.
+On the maximally mixed input the probability of $000$ is $1/32-t/2$.
+Interior completions cost eleven rows. A proof limited to seven-row
+competitors would miss those devices.
+
+\section{Why exact reconstruction can be unstable}\label{sec:noise}
+For a panel size $j$ define the worst single-answer error
+\[
+ \eta_j=\max_{|T|=j,\ a\in\bits^T}\|M_T(a)-N_T(a)\|_{\rm op}.
+\]
+This is the largest error in any one such probability over all input states.
+For fixed finite $I$ with $|I|>k$, call recovery \emph{uniformly stable}
+on a class of first measurements if $\eta_{|I|}$ tends uniformly to zero
+as $\eta_k$ tends to zero, against unrestricted competitors.
+We can now distinguish the threshold for exact ambiguity from a smaller
+threshold for instability.
+
+\begin{theorem}[Uniform stability threshold]\label{th:stability}
+Let $L=2^k$ and $R=R(M)$. If $R<d+L-1$, then for every
+$k\le j<|I|$, putting $s_j=d+2^j-1-R$, one has
+\[
+   \eta_{j+1}\le\min\left\{1,\sqrt{\frac{2^j}{s_j}}
+             \left(\sqrt{\eta_j}+j\eta_j\right)\right\}.
+\]
+If also $R<2^{j+1}$, then
+\[
+    \eta_{j+1}\le\min\{1,(j+1)(1+2^j/s_j)\eta_j\}.
+\]
+For a qubit with four rows this gives $\eta_3\le15\eta_2$.
+If $2\le d$ and $d^2\le L$, uniform stability fails already at $R=d+L-1$,
+even between two IC measurements of this cost on $k+1$ bits.
+\end{theorem}
+
+\begin{proof}
+Fix $j+1$ readers and group their answers into pairs along the last bit.
+For a $j$-bit prefix $z$ let $S_z$ be its effect for $M$, $P_z$ the range
+projection of $S_z$, and $Q_z=1_{\HH}-P_z$. Since $S_z\le P_z$ and
+$\sum_z S_z=1_{\HH}$, the operator $G=\sum_z P_z-1_{\HH}$ is positive.
+Its trace is at most $R-d$ since grouping outcomes cannot increase total
+rank. Thus $\sum_z Q_z=(2^j-1)1_{\HH}-G\ge s_j1_{\HH}$.
+
+Write $D_a$ for the difference of the effects of a $(j+1)$-bit answer and
+write $M_a,N_a$ for these grouped effects. For each child $a$ of $z$ we
+have $Q_zM_a=0$ and $Q_zN_aQ_z\le\eta_j Q_z$. Since $N_a^2\le N_a$,
+$\|Q_zD_a\|_{\rm op}\le\sqrt{\eta_j}$. From any answer $w$ we can reach
+some child of $z$ in at most $j$ flips. Each flip negates the difference
+up to an operator error of at most $\eta_j$ by the corresponding marginal.
+Therefore $\|Q_zD_w\|_{\rm op}\le\sqrt{\eta_j}+j\eta_j$ for every $z$.
+Apply the lower bound for $\sum_z Q_z$ to $D_wv$ for unit $v$ and sum
+the squared estimates. The bound by one holds for any two effects.
+
+If $R<2^{j+1}$ also, there is an empty answer $a$ on the larger panel.
+For any unit $y\in\ran Q_z$ and any child $b$ of $z$, the scalar
+difference on $y$ lies between $-\eta_j$ and zero. Following at most
+$j$ flips gives $\langle y,N_a y\rangle\le(j+1)\eta_j$ since $M_a=0$.
+For a unit $x$ write $q=\langle x,N_a x\rangle$. Cauchy--Schwarz for
+the positive form $N_a$ gives
+$\|Q_zN_a x\|^2\le q(j+1)\eta_j$. Summing in $z$ shows
+\[
+ s_j q^2\le s_j\|N_a x\|^2\le 2^j q(j+1)\eta_j .
+\]
+Cancel $q$ if it is positive. At most $j+1$ flips take us from $a$
+to any answer. This proves the linear estimate.
+
+\paragraph{Failure at the boundary.}
+Here is the construction used by the formal proof. Index coordinates
+of $\C^d$ from zero. Choose the following $d^2$ linear forms and repeat
+$x_0$ until there are $L$ forms $f_l$.
+\[
+ x_i,\qquad (x_i+x_j)/2,\qquad
+ \big((1-i_{\C})x_i+(1+i_{\C})x_j\big)/2
+       \quad (i<j,\ i_{\C}=\sqrt{-1}).
+\]
+Use $\varepsilon f_l$ once per even word for one detector and once per
+odd word for the other, with $\varepsilon>0$. Put all $d-1$ residual
+rows $x_j-x_0$ ($j>0$) at the same even word in both detectors. Choose
+the word carrying the complex form for $(0,1)$. Equip the common input
+space with the inner product induced by the norm
+\[
+  \|x\|_*^2=\varepsilon^2\sum_l|f_l(x)|^2+
+                      \sum_{j>0}|x_j-x_0|^2 .
+\]
+This is positive definite by the coordinate forms. Transporting both
+tables by the same isometry to the standard space preserves all the
+assertions. Both tables are normalized. At the merged word the residual
+rows kill the vector of ones and the complex form does not, so the
+rank there is $d$. The costs are $L+d-1$.
+
+The first $d^2$ parity words give independent effects in each detector.
+To test a linear relation, evaluate at $e_i+i_{\C} e_j$ and subtract
+the values at the two summands. This isolates the complex form for
+that pair. Real residual coefficients make their cross term zero in
+this test. The coefficient at the merged word is now zero. The test
+with $e_i+e_j$ isolates the real form, and $e_i$ finishes the diagonals.
+
+For $\|x\|_*=1$, both $|\varepsilon f_l(x)|$ and
+$|\varepsilon x_0|$ are at most one. Each $|x_j-x_0|\le1$ gives
+$|f_l(x)-x_0|\le2$. Hence each parity probability differs from
+$\varepsilon^2|x_0|^2$ by at most $4\varepsilon$. The residuals cancel
+and each proper panel contains equally many words of each parity
+in every answer. Thus $\eta_k\le8L\varepsilon$. On the normalized
+vector of ones the full laws are uniform on opposite parities, so
+$\eta_{k+1}\ge1/L$. Appending constant bits preserves this example.
+\end{proof}
+\paragraph{The role of informational completeness.}
+For arbitrary detectors the same $d+L-1$ is the first possible cost of
+\emph{exact} ambiguity. Below it, iterate the bound from $\eta_k=0$.
+To attain it, put $P/L$ on each even word versus each odd word for a
+fixed rank-one projection $P$, and add $1_{\HH}-P$ at one fixed word
+on both sides. This also explains why the instability construction works.
+It approaches an ambiguous measurement along a family of IC detectors.
+For example, in dimension three with four-reader calibration the two IC
+transition costs are $18$ for instability and $24$ for exact ambiguity.
+
+For qubit pairs the two transition costs are therefore five and seven.
+The following explicit instance gives a linear estimate for the approach
+to singularity. For probability laws use $\operatorname{TV}(p,q)=\tfrac12\sum_a|p_a-q_a|$.
+Measure the distance between two measurements by the supremum of this
+quantity over input states. The panel distance takes the maximum of those
+distances over the measured panels.
+
+\begin{proposition}[Five rows and arbitrarily poor conditioning]\label{prop:noise}
+For every $0<\varepsilon\le1/2$ there are two IC qubit measurements of
+cost five whose pair distance is at most $2\varepsilon$ and whose full
+distance is one.
+\end{proposition}
+\begin{proof}
+Take $b_j=0,1,i,-1-i$ and use the four amplitudes
+$(x+\varepsilon b_j y)/2$. Assign them in order to the four even words
+of Figure~\ref{fig:move} for one device and to the four odd words for
+the other. Add the row $\sqrt{1-\varepsilon^2}\,y$ at $000$ in both.
+Normalization follows from $\sum b_j=0$ and $\sum |b_j|^2=4$.
+The new row overlaps the first even row in a second direction, so both
+rank sums equal five. The four odd effects are independent by invertible
+rescaling of the second input. On the even side, the off-diagonal and upper
+entries force the coefficients of any relation to be $(-3c,c,c,c)$.
+The lower entry yields $(4\varepsilon^2-3)c=0$, so the even side is IC too.
+
+For any pair answer, the common row cancels. The difference of the two
+remaining effects has zero upper entry, off-diagonal modulus at most
+$3\varepsilon/4$ and lower-entry modulus at most $\varepsilon^2/2$.
+Its operator norm is at most $\varepsilon$ by the triangle inequality.
+Summing over the four answers gives the pair bound. For $(1,0)$ the
+common row is silent and the full laws have disjoint supports.
+To obtain cost six instead, split the common effect equally between two
+even words. Both measurements remain IC for small positive $\varepsilon$
+since each device has a spanning minor polynomial in $\varepsilon$
+that is nonzero at $\varepsilon=1$.
+\end{proof}
+
+\section{Checking a detector with noisy data}\label{sec:check}
+
+A calibration engineer may know which complete words a detector is
+designed to emit. In that case one simple statistic has an advantage over
+selecting triples. It controls the full law even when all of the original
+calibration data have errors.
+
+\paragraph{What is being compared?}
+Let $\mathcal M$ denote the channel that measures $M$ and returns only
+the classical word. Use
+\[
+ D(M,N)=\tfrac12\|\mathcal M-\mathcal N\|_\diamond.
+\]
+Equivalently maximize the trace distance of the two outputs when an
+arbitrary reference system is retained. In particular this dominates the
+worst total variation on unassisted inputs. To see how we will bound it,
+fix a joint input $\rho$ and write
+$B(F)=\tr_{\HH}[(F\otimes 1)\rho]$. The map $B$ is positive. Moreover
+$\|B(F)\|_1\le\|F\|_{\rm op}$ for Hermitian $F$, by taking the positive
+and negative parts and using $\tr B(1)=1$. The output difference is
+block diagonal with blocks $B(M_w-N_w)$. Its trace norm is the sum of
+their trace norms. This argument only concerns the records and the
+reference. It says nothing about any residual state in the detector.
+
+\begin{theorem}[A single check for unexpected words]\label{th:outside}
+Let $S$ be a known list of $s<2^{k+1}$ words containing the support of
+$M$. Suppose the effect error on every answer through order $k$ is at
+most $\delta$ in operator norm. Measure one extra rate on $1_{\HH}/d$,
+\[
+ p_{\rm out}=\Pr_N\{w\notin S\mid 1_{\HH}/d\}.
+\]
+Then, without any restriction on $N$,
+\[
+  2D(M,N)\le (2^s-1)\delta+2^s d\,p_{\rm out}.
+\]
+There is a choice of at most $s$ individual panel answers from $S$'s
+coordinate pattern for which the same error guarantee suffices.
+\end{theorem}
+
+\begin{proof}
+Given a nonempty set of fewer than $2^{k+1}$ distinct words, there is a
+panel of size at most $k$ whose one answer isolates a word in the set.
+Choose a splitting bit and retain a smaller nonempty half. After at most
+$k$ splits the selected answer isolates a single word. Remove it and
+restart. This is triangular recovery, as in the partial identification
+method of Wigderson and Yehudayoff \cite{partial}.
+
+For any normed vector space, if the sums of vectors supported on $S$
+over the chosen answers have norm at most $b$, their individual norms
+sum to at most $(2^s-1)b$. Indeed the first vector has norm at most
+$b$. After removing it each remaining sum has norm at most $2b$.
+Induct on $s$, starting with sum zero for the empty set.
+
+Apply this estimate to $B(M_w-N_w)$ on $S$. The sum of the norms off
+$S$ is at most $d p_{\rm out}$ because all the omitted blocks are
+negative semidefinite and $\|\sum_{w\notin S}N_w\|_{\rm op}$ is at most
+its trace. Thus the restricted panel sums have norm at most
+$\delta+d p_{\rm out}$. Add back the omitted terms and maximize over
+joint inputs.
+\end{proof}
+
+The support threshold is sharp for a universal statement. With all
+$2^{k+1}$ words allowed, uniform opposite parities pass both checks even
+with zero error. The exponential coefficient is a conservative estimate.
+For a given list one can use the actual inverse of the triangular
+zero-one matrix of the selected queries. In particular the sum of the
+absolute values of its entries can replace $2^s-1$ in the induction
+bound. No rank calculation is required.
+
+\begin{theorem}[A sharp three-bit calibration test]\label{th:counter}
+Suppose the reference qubit detector never emits $111$.
+Let $p$ be an upper bound on the probability of $111$ under $N$
+on $1_{\HH}/2$, and let $\delta$ bound every pair-answer effect error.
+Then
+\[
+                   D(M,N)\le \min\{1,8p+6\delta\}.
+\]
+For every $p,\delta\ge0$ with $0<8p+6\delta<1$ equality is attained
+on a pure input by two IC tables of at most seven rows each. For
+$p>0$ both cost exactly seven. Any missing word works by relabeling.
+\end{theorem}
+\begin{proof}
+The missing effect has norm at most its trace, which is at most $2p$. At Hamming
+distance $j$ from $111$ the effect error is at most $2p+j\delta$ by
+the adjacent-pair identity. Summing over all words and dividing by two
+gives the bound since the eight distances sum to twelve. More generally
+on $k+1$ bits in dimension $d$ this argument gives
+$2^k d p+2^{k-1}(k+1)\delta$ for one missing word and order-$k$ data.
+
+For sharpness put $c=2p$, $q=4c+6\delta$ and
+$P=\operatorname{diag}(1,0)$. At each word of distance $j$ from
+$111$, put $(c+j\delta)P$ in $M$ for odd $j$ and in $N$ for even $j$.
+Each total is $qP$. Complete both tables with identical rows
+\[
+   (sx+y)/2,\qquad(sx+i y)/2,\qquad(sx-(1+i)y)/2,
+      \qquad s=\sqrt{4(1-q)/3},
+\]
+on $011,101,110$, respectively. Their sum of effects is $1-qP$.
+The word $000$ in $M$ and any singleton in $N$ isolate a positive
+multiple of $P$. Subtracting multiples of $P$ at the other words
+recovers the three common effects. These span together with $P$ by
+the calculation in Section~\ref{sec:example}, since $s>0$.
+Each pair answer joins neighbors, so its effect difference is
+$\pm\delta P$. The rate at $111$ on the mixed state is $p$.
+On $(1,0)$ the two probabilities of even parity differ by $q$.
+This also shows that the reference system cannot increase this worst case.
+\end{proof}
+
+\paragraph{Which input should drive the counter?}
+The best single probe for this particular check can be chosen without
+knowing the hidden direction. The answer follows from an exact worst-case
+formula. It applies to a fixed probe used only to count one missing word.
+
+\begin{theorem}[Optimal probe for a missing word]\label{th:probechoice}
+Let $k\ge1$, $L=2^k$ and consider $k+1$ bits in dimension $d$.
+Fix a word $a$ and a full-rank state $\rho$ with smallest eigenvalue
+$\lambda$. Among all $M,N$ with $M_a=0$, $\tr(\rho N_a)\le p$ and
+answer errors at most $\delta$ through order $k$, the supremum of
+$D(M,N)$ is
+\[
+  \min\{1,q\},\qquad q=L\,p/\lambda+\tfrac12 L(k+1)\delta .
+\]
+For $2\le d$ and $d^2\le L$, the same supremum holds if both detectors
+are IC with at most $L+d^2-1$ rows each. In particular $1_{\HH}/d$ is
+minimax. It is the unique minimizing state when $p>0$ and its bound
+is below one. For a singular probe the supremum is one even at
+$p=\delta=0$.
+\end{theorem}
+\begin{proof}
+As $\rho\ge\lambda 1_{\HH}$, we have $\|N_a\|_{\rm op}\le p/\lambda$.
+Use the distance sum in Theorem~\ref{th:counter}. For equality when
+$0<q<1$, choose a rank-one projection $P$ on a least-eigenvalue
+eigenvector. At distance $j$ from $a$, use $(p/\lambda+j\delta)P$
+in $M$ on odd distances and in $N$ on even distances. Each class has
+$L$ words and distance sum $L(k+1)/2$, since fixing one bit leaves
+both parities equally represented. Complete both tables with the same
+positive remainder $1_{\HH}-qP$ away from $a$. Each order-$k$
+difference is $\pm\delta P$. These differences alternate, so all lower
+orders agree. The parity event on a vector in $\ran P$ gives gap $q$.
+
+For the IC assertion take an independent rank-one measurement as in
+Theorem~\ref{th:ic}, rotated so one effect is $bP$. Here $0<b<1$,
+since at $b=1$ the other effects would all be supported on $P^\perp$.
+Conjugate the other $d^2-1$ effects by
+$1_{\HH}-P+\sqrt{(1-q)/(1-b)}P$. They now sum to the required remainder
+and remain independent together with $P$. Put them on distinct words at
+odd distances, one effect per word. Some odd-distance word still
+isolates $P$ in $M$, and an even distance of two isolates it in $N$.
+Both spans are full. Scaling both budgets down gives gaps arbitrarily
+close to one for $q\ge1$. The zero case is immediate by taking identical
+measurements, with a spare label available in the IC regime.
+
+For a singular state put $P$ in its kernel and use any common parity
+weight below $1/L$ in place of $p/\lambda$, with $\delta=0$.
+The maximally mixed state maximizes the least eigenvalue, uniquely at $1/d$.
+\end{proof}
+
+\paragraph{A finite-shot example.}
+Count $111$ before reducing the record to pair histograms.
+At the far endpoint of the exact segment in Section~\ref{sec:example}
+the rate on the mixed state is $1/32$. With independent shots,
+$95$ trials then have probability $1-(31/32)^{95}>0.95$ of detecting it.
+If no unexpected word is seen in $m$ independent trials, the one-sided
+$95\%$ binomial upper limit is $1-0.05^{1/m}$. At $m=10{,}000$ and a
+given pair bound $\delta=10^{-4}$ the resulting distance limit is
+below $0.003$. The confidence statement is conditional on a valid
+pair bound. Separate statistical estimates require a joint confidence
+budget. These are design calculations, without experimental data.
+
+\paragraph{From probe data to an operator bound.}
+For a qubit use the six eigenstates of the three Pauli matrices.
+If the absolute probability discrepancies for an answer are at most
+$e$ on these probes, its effect difference $a1+\mathbf b\cdot
+\boldsymbol\sigma$ satisfies $|a|+|b_i|\le e$ for each $i$. Thus its
+operator norm is at most $\sqrt3\,e$. Probe preparation errors have to be
+included in the input bounds. In particular, calibration of classical bit
+histograms on a single unspecified state does not supply the hypothesis.
+
+
+\paragraph{What would a 95\% end-to-end test cost?}
+Suppose the reference probabilities are specified, the six probes are
+ideal, and the device is stationary with independent shots. Take $m$
+shots per probe, using each word to update all three pair histograms.
+Let $r$ be the largest absolute empirical discrepancy over the
+$6\cdot3\cdot4=72$ pair answers. With probability at least $0.975$,
+\[
+        \delta=\sqrt3\left(r+\sqrt{\frac{\log(144/0.025)}{2m}}\right)
+\]
+is a valid bound. Indeed the two-sided Hoeffding tail for each frequency
+is at most $2\exp(-2m t^2)$ at tolerance $t$. This follows by bounding
+the second derivative of the centered Bernoulli log moment-generating
+function by $1/4$ (a tilted Bernoulli variance), integrating twice,
+and optimizing the exponential Markov bound. A union bound allows
+correlations among the 72 frequency estimates.
+
+Reserve the remaining $0.025$ error probability for the unexpected-word rate.
+With $100{,}000$ shots per probe, $r=0.001$, and no unexpected words in
+$10{,}000$ separate uniform-mixture shots, a joint $95\%$ upper limit
+on $D$ is
+\[
+   8(1-0.025^{1/10000})+
+   6\sqrt3\left(0.001+\sqrt{\frac{\log(5760)}{200000}}\right)
+   <0.082 .
+\]
+This illustrates how much pair estimation can cost. The counter can be
+cheap when a pair calibration is already trusted. If complete words can
+be retained on every probe, a direct full-table estimate is an essential
+benchmark. In three bits it adds only one independent probability per
+probe to the exact pair data. The extra counter here uses a single input
+for that final test and bounds all inputs simultaneously.
+
+\section{How the error depends on conditioning}\label{sec:condition}
+
+The five-row instability example becomes poorly conditioned. We can
+quantify exactly which power of the conditioning parameter is needed.
+On Hermitian matrices define the smallest singular value
+\[
+ \sigma(M)=\min_{\|X\|_{\rm HS}=1}
+       \left(\sum_w |\tr(XM_w)|^2\right)^{1/2}.
+\]
+We have $0<\sigma(M)\le1$ for IC measurements, by injectivity and testing
+a pure state. This number belongs to the reference detector. Section~\ref{sec:measure}
+shows how to bound it from noisy pair measurements.
+
+For $n\ge3$, $0<\tau\le1/4$ and $\delta\ge0$, let $W(n,\tau,\delta)$
+be the supremum of $D(M,N)$ over qubit measurements on $n$ bits with
+$R(M)\le6$, $\sigma(M)\ge\tau$, and effect error at most $\delta$ on
+each answer through order two. There is no promise on $N$.
+
+\begin{theorem}[Sharp dependence for qubit pairs]\label{th:rate}
+Up to absolute multiplicative constants,
+\[
+       W(n,\tau,\delta)\asymp \min\{1,(n+\tau^{-2})\delta\}.
+\]
+The lower bound already holds for ordinary output total variation.
+For three bits the explicit upper bound is
+$D(M,N)\le(12+48/\sigma(M)^2)\delta$.
+\end{theorem}
+
+We first bound every triple using the conditioning of the \emph{whole}
+table. Projecting to a triple can destroy informational completeness, so
+a bound requiring an IC triple would leave a gap.
+
+\begin{lemma}[A local estimate from the full frame]\label{lem:condition}
+With the hypotheses above, $h=\eta_3\le 8\cdot10^6\,\delta/\sigma(M)^2$.
+\end{lemma}
+\begin{proof}
+We give loose constants to make the uniformity explicit. Assume
+$h>12\delta$. Fix a triple attaining $h$ and write $D_z=M_z-N_z$ for its
+eight differences. Here subscripts denote grouped effects. Some cell $a$
+has $M_a=0$. Put $H=N_a$ and $t=\|H\|_{\rm op}$. Each bit flip
+negates the difference up to $\delta$. Therefore $t\ge h-3\delta>3h/4$,
+and each $D_z$ is within $3\delta$ of $H$ or $-H$, with alternating sign.
+Take an orthonormal eigenbasis $x,y$ for $H$, with $Hx=tx$. Write
+$F_{uv}=\langle u,Fv\rangle$.
+
+Call the four cells with sign $+$ positive. Each has
+$(D_z)_{xx}\ge h/2$ and uses at least one row of $M$. Count the rows
+using minimal decompositions at the full words. Mark as exceptional
+each positive cell with more than one row and each negative cell with
+at least one row. There are at most two exceptions. In a positive
+one-row cell, a unit vector $u$ orthogonal to that row's direction satisfies
+\[
+   0\le H_{uu}\le3\delta,\qquad
+   |\langle x,u\rangle|^2\le3\delta/t\le4\delta/h .
+\]
+Such a cell exists, so $H_{yy}\le3\delta$. In every cell,
+$|(D_z)_{yy}|\le6\delta$ and $|(D_z)_{xy}|\le3\delta$.
+
+\paragraph{Splitting an ordinary cell.}
+Consider an event $F$ inside a nonexceptional triple cell $z$, obtained
+by specifying at most two additional bits. Use $D_F$ for its effect
+difference. We claim the following bounds.
+\[
+\begin{array}{c|cc}
+ & |(D_F)_{yy}| & |(D_F)_{xy}|\\ \hline
+ \text{positive one-row cell}&61\delta&24\sqrt{h\delta}\\
+ \text{empty negative cell}&6\delta&\sqrt{6h\delta}
+\end{array}
+\]
+The second row follows from $0\le N_F\le N_z$ and Cauchy--Schwarz.
+For the first row let $U$ be the one of $F,z\setminus F$ that omits
+the only supported word. For each extra bit the value disagreeing with
+that of the supported word has $M$-effect zero within $z$. Every four-bit
+difference has norm at most $4h$. Indeed there is an empty $M$-cell
+on each parity side of any four-bit panel, since $6<8$. From a target
+cell, paths to the two empty cells bound its difference from above and
+below by $4h$ in operator order. Thus $U$ is covered by at most two
+such wrong-bit events and $\|N_U\|_{\rm op}\le8h$.
+
+The null vector $u$ above has $(N_U)_{uu}\le(N_z)_{uu}\le3\delta$.
+Expanding $y$ along $u$ and its orthogonal direction gives
+\[
+ \|N_U^{1/2}y\|\le\sqrt{3\delta}
+                      +2\sqrt{\delta/h}\sqrt{8h}<\sqrt{55\delta}
+\]
+for $\delta>0$, with the non-strict version valid also at zero.
+Consequently $|(N_U)_{xy}|\le\sqrt{440h\delta}$. Combining with the
+whole-cell bounds proves the table.
+
+\paragraph{Finding one nearly aligned word per positive cell.}
+If a positive cell has $r_z$ rows sharing fewer than $r_z$ distinct
+words, simply set aside all its words. Otherwise we will select one
+word whose rank-one direction is close to $x$. We already have this
+for ordinary cells. For an exceptional positive cell, choose at most
+$r_z-1$ additional bits separating its $r_z$ distinct words, by splitting
+a nonsingleton class at each step. Also choose one original triple bit
+to distinguish this cell from the other exception if there is one.
+Together these choices use at most two bits, since only two rows remain
+after charging one per positive cell.
+
+The additional bits partition $z$ into at most four subcells. Some
+subcell $B$ has $(D_B)_{xx}\ge h/8$ and so contains exactly one
+supported word. Its specified additional bits and the chosen original
+bit, if needed, define a measured event. Outside $z$ this event meets
+only ordinary cells, at most three positive and four negative. Subtracting
+their contributions from that measured event gives
+\[
+ |(D_B)_{yy}|\le208\delta,\qquad |(D_B)_{xy}|\le83\sqrt{h\delta}.
+\]
+Let $v$ be a unit null vector of $M_B$ and $\gamma=|\langle x,v\rangle|$.
+Since $(D_B)_{vv}\le0$,
+\[
+    (h/8)\gamma^2\le166\sqrt{h\delta}\,\gamma+208\delta,
+       \qquad \gamma\le1400\sqrt{\delta/h}.
+\]
+This selects the desired word. In every positive cell at most $r_z-1$
+words were set aside. Including all supported negative words, the total
+set aside is at most two.
+
+There is a unit Hilbert--Schmidt Hermitian matrix $X$ orthogonal to
+$xx^*$ and all set-aside effects, by real dimension four. Each selected
+effect is $m_w$ times a rank-one projector at Hilbert--Schmidt distance
+at most $\sqrt{2}\,\gamma$ from $xx^*$, where $m_w=\tr M_w$ and
+$\gamma$ is the corresponding sine. Since $m_w\le1$ on selected words
+and $\sum m_w\le2$ there,
+\[
+ \sigma(M)^2\le\sum_w|\tr(XM_w)|^2
+        \le 4(1400)^2\,\delta/h .
+\]
+For $n=3$ no splitting is needed. Set aside every exceptional word,
+use $\gamma^2\le3\delta/t$ for the rest, and obtain
+$h\le 3\delta+12\delta/\sigma(M)^2$. This also holds when $h\le12\delta$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:rate}]
+On three bits summing the eight output trace norms and dividing by two
+gives $D\le4h$. For more bits we avoid multiplying the conditioning loss
+by the number of readers.
+
+\paragraph{Reducing the number of columns.}
+On the $s\le6$ supported words of $M$, group equal columns up to
+complementation and drop constant columns. Keep one representative of
+each nonconstant class, at most $2^{s-1}-1\le31$ columns. Under $N$,
+any particular dropped bit fails to follow the prescribed rule with
+probability at most $2\delta$, using its pair with the representative
+or its singleton for a constant bit. Restoring these columns
+deterministically from the retained ones therefore costs at most
+$2n\delta$ in trace distance, including with a reference. Indeed
+relabeling a block of trace $p$ changes the trace norm by at most $2p$.
+
+Among retained columns select a set $J$ of at most $s-1\le5$ separating
+the supported words. The same restoration argument bounds the distance
+on the retained bits by the distance on $J$ plus the sum of distances on
+$J\cup\{i\}$ for the other retained bits. For each such $i$ use the
+bit prescribed by the word identified by $J$, with an arbitrary default
+for unseen patterns. The failure event has zero probability under $M$.
+Its probability under $N$ is bounded by the corresponding panel
+distance. Classical restoration itself cannot increase trace distance.
+
+Each of these at most $32$ panels has size at most six. For $4\le j\le6$
+the two empty parity cells give $\eta_j\le j\eta_{j-1}$ as above.
+Thus each answer error is at most $120\max(h,\delta)$.
+A panel with at most six supported answers for $M$ has distance at most
+six times its maximum answer error. The trace norms on supported answers
+sum to at most that quantity. Off support the blocks have one sign and
+their total trace in absolute value is bounded by the same sum.
+Lemma~\ref{lem:condition} now gives the upper bound. These universal
+constants describe a rate and are too large for precision calibration
+on long records.
+
+\paragraph{A five-row detector of exactly known conditioning.}
+Here is an explicit lower bound throughout $0<\tau\le1/4$.
+Order the even words as $000,011,101,110$ and give them amplitudes
+\[
+             \frac{x+2\tau b_j y}{2},\qquad b_j=1,-1,i,-i .
+\]
+At $111$ put the effect $(1-4\tau^2)|y|^2$. This normalized reference
+has five rank-one effects. If $X$ has diagonal entries $a,b$ and
+off-diagonal entry $u+iv$, summing its squared responses gives
+\[
+ \sum_w |\tr(XM_w)|^2 =
+   (a+4\tau^2 b)^2/4 + (1-4\tau^2)^2 b^2 + 2\tau^2(u^2+v^2).
+\]
+The first two terms dominate $\tau^2(a^2+b^2)$. Indeed
+$(a+c)^2\ge a^2/2-c^2$ with $c=4\tau^2 b$, and $4\tau^2\le 1/4$.
+Equality in the full frame inequality holds for any purely off-diagonal
+$X$. Hence $\sigma(M)=\tau$ exactly.
+
+For $1\le r\le 1/(4\tau^2)$ give the competitor even amplitudes
+$(x/\sqrt r+2\tau\sqrt r\,b_j y)/2$, put $(1-1/r)|x|^2/4$ on each
+odd word and add $(1-4r\tau^2)|y|^2$ at $111$. Normalization is
+unchanged. The off-diagonal terms agree word by word. Every proper
+panel answer contains equally many even and odd words, so the
+upper diagonal change cancels. If it contains $s$ even words, the
+remaining change is
+\[
+    (s-4\,\mathbf1_{\{111\text{ in answer}\}})\tau^2(r-1)|y|^2 .
+\]
+The largest operator error is exactly $3\tau^2(r-1)$, attained on a
+pair answer containing $111$. On the first basis input the parity
+event changes by $1-1/r$. Take
+$r=\min\{1/(4\tau^2),1+\delta/(3\tau^2)\}$ to get
+\[
+     W(n,\tau,\delta)\ \ge\
+     \min\left\{1-4\tau^2,\frac{\delta}{\delta+3\tau^2}\right\}.
+\]
+Additional bits can be kept constant. For example, with $\tau=0.1$
+and $r=2$ each pair answer changes by at most $0.03$ on every input,
+while the odd-parity probability rises from zero to $1/2$ on one input.
+
+\paragraph{Why the reader count matters independently.}
+For $n>3$ use the same padded $M$. With probability
+$p=\min(1,(n-3)\delta/2)$ change one uniformly chosen padding bit.
+A pair notices this with probability at most $2p/(n-3)$, while the
+full record notices it with probability $p$. Write $g$ for the larger
+of the two lower bounds. If $g<1/7$, then $(n-3)\delta\le2g$ and
+$\delta/\tau^2\le 3g/(1-g)\le4g$. Since $3\delta\le g$ in this case,
+we obtain, in both cases,
+\[
+         W(n,\tau,\delta)\ge\tfrac17\min\{1,(n+\tau^{-2})\delta\}.
+\]
+\end{proof}
+
+\section{What survives in recorded detector data}\label{sec:hardware}
+
+\paragraph{Reconstructing empirical triples.}
+We used the public readout data of Maciejewski et al.~\cite{ddot},
+with 6,135,808 shots from IBM Melbourne and 504,000 from Rigetti
+Aspen-8. For each prepared string, XOR each recorded output with the
+input, take consecutive disjoint triples in device order and drop the
+last two ungrouped bits on Aspen-8. The same shot contributes to
+several triples. Keep the three pair histograms and hide the original
+eight counts.
+
+Let $c$ be the inferred table with count zero at $111$, allowing negative
+entries. Increasing that count to $t$ adds $t$ at each odd word and
+subtracts $t$ at each even word. Thus $t$ runs from $\max_{\rm odd}(-c_w)$
+to $\min_{\rm even}c_w$. The endpoints give the
+largest possible total variation between compatible tables, four times
+the interval length divided by the shot count. Recording one more count,
+that of $111$, recovered all 7,148 histograms exactly.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& Tables & Ambiguous & Median diameter & Maximum\\
+\midrule
+IBM Melbourne & 3,620 & 3,346 & 0.00732 & 0.15625\\
+Rigetti Aspen-8 & 3,528 & 3,465 & 0.03200 & 0.43600\\
+\bottomrule
+\end{tabular}
+\end{center}
+The widest interval was $[60,169]$ in 1,000 shots. Both endpoints are
+nonnegative integer tables with identical pair counts. The observed
+count was 110 (Figure~\ref{fig:counts}). The diameter measures uncertainty left by the summary.
+It is not an estimate of a physical error rate.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\footnotesize]
+\node[anchor=west,text=ink,font=\sffamily\bfseries] at (-0.05,4.89)
+  {Same three pair histograms, different probabilities of odd parity};
+\node[anchor=west,text=ink] at (-0.05,4.37) {Rigetti Aspen-8 \quad 1,000 shots};
+\fill[teal] (5.00,4.26) rectangle (5.26,4.48);
+\node[anchor=west] at (5.30,4.37) {$111=60$};
+\fill[rust] (7.34,4.26) rectangle (7.60,4.48);
+\node[anchor=west] at (7.64,4.37) {$111=169$};
+\fill[ink] (10.02,4.37) circle (2.1pt);
+\node[anchor=west] at (10.12,4.37) {Recorded};
+\foreach \level in {0,100,200,300} {
+  \draw[ink!18] (0.83,{0.0105*\level}) -- (13.5,{0.0105*\level});
+  \node[anchor=east,text=ink!85] at (0.78,{0.0105*\level}) {\level};
+}
+\foreach \pos/\word/\lo/\obs/\hi in
+ {0/000/153/103/44,1/001/95/145/204,2/010/0/50/109,3/011/109/59/0,
+  4/100/140/190/249,5/101/334/284/225,6/110/109/59/0,7/111/60/110/169}{
+  \begin{scope}[xshift={1.65cm+1.56cm*\pos}]
+  \fill[teal] (-.42,0) rectangle (-.055,{.0105*\lo});
+  \fill[rust] (.055,0) rectangle (.42,{.0105*\hi});
+  \draw[white,line width=1.2pt,fill=ink] (0,{.0105*\obs}) circle (2.6pt);
+  \node[text=ink] at (0,-.31) {\word};
+  \end{scope}
+}
+\end{tikzpicture}
+\caption{Counts of three-bit error words on one preparation. The dots are
+observations. The bars are the two endpoints permitted by the pairs.
+Changing from teal to orange moves 109 counts into each odd word and
+out of each even word. Odd parity rises from $29.5\%$ to $73.1\%$.
+Either table reproduces every recorded pair count.}
+\label{fig:counts}
+\end{figure}
+
+\paragraph{Predicting a second sample.}
+Within each table, randomly split each count binomially with probability
+$1/2$. Compare four estimates from the training half against the held-out
+histogram. The midpoint and maximum-entropy estimates use only the
+training pairs. At an interior entropy maximum the product of the four
+odd probabilities equals the product of the four even probabilities,
+by differentiating along the interval. The extra count recovers the
+training histogram. The blend averages that histogram and the entropy
+estimate with equal weights. Mean held-out total variation over 20
+splits, giving each table equal weight, was as follows.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& Midpoint & Max.\ entropy & Extra count & Blend\\
+\midrule
+IBM Melbourne & 0.013372 & 0.011530 & 0.011563 & 0.011517\\
+Rigetti Aspen-8 & 0.045259 & 0.043786 & 0.044284 & 0.043921\\
+\bottomrule
+\end{tabular}
+\end{center}
+On both devices in all 20 splits the raw count beat the midpoint,
+but maximum entropy beat the raw count in mean error. Exact recovery
+of past counts need not improve prediction. These splits reuse one
+dataset per device and cannot test drift.
+
+\paragraph{Probe comparison.}
+For 89 Melbourne input pairs differing in one bit, keep that bit and
+its next two cyclic neighbors. Treat the two empirical laws as a
+diagonal qubit measurement with ideal outputs $000$ and $100$.
+The bound $8p+6\delta$ for equal mixing fell below one in 25 cases.
+With input weights $(0.1,0.9)$, the corresponding bound did so in 18.
+The ideal outputs are deterministic, so each erroneous triple spoils
+at least two pairs and $3\delta/2$ is already a stronger bound.
+Computational-basis data cannot resolve the off-diagonal effects.
+The file \texttt{hardware.py} reproduces these tables.
+Section~\ref{sec:ibm} reports a separate experiment with coherent
+probes on IBM Quantum hardware.
+
+\section{Which properties survive compression?}\label{sec:one}
+The previous sections asked when the whole measurement is determined.
+A weaker question matters for tomography. Does the full measurement
+distinguish every input state? We first solve a case in which the
+calibrated data leave exactly one unknown operator. The answer will
+also explain why counting the active words can change a threshold.
+
+\begin{theorem}[An explicit inverse for one lost direction]\label{th:inverse}
+Let a known real linear map on outcome labels, including the sum of
+all outcomes, have kernel $\R s$ with $s_i\ne0$ for every label.
+Suppose $d\ge2$ and each true effect has rank at most one.
+The calibrated effects determine every trace and every pairwise
+Hilbert--Schmidt inner product. For $d>2$ they determine every
+effect explicitly.
+\end{theorem}
+\begin{proof}
+Choose any Hermitian solution $C$ of the linear calibration equations.
+It satisfies $\sum_i C_i=I$, but some entries may be indefinite.
+Write $M_i=C_i+s_i H$. Define
+\[
+ Q(X)=X^2-(\tr X)X,\qquad D_s(C)=\sum_i Q(C_i)/s_i .
+\]
+Expand $Q(C_i+s_i H)$ before summing. The quadratic terms in $H$
+cancel since $\sum s_i=0$. The mixed terms sum to
+$IH+HI-dH-(\tr H)I$. Consequently
+\begin{equation}\label{eq:inverse}
+ D_s(C)=D_s(M)+(d-2)H+(\tr H)I .
+\end{equation}
+Each $Q(M_i)$ vanishes. Hence
+\[
+ h=\frac{\tr D_s(C)}{2(d-1)}=\tr H,\qquad
+ H=\frac{D_s(C)-hI}{d-2}\quad (d>2).
+\]
+In every dimension under consideration $t_i=\tr C_i+s_i h=\tr M_i$.
+Using $\tr M_i^2=t_i^2$ and $s_j C_i-s_i C_j=s_j M_i-s_i M_j$ gives
+\[
+ 2s_i s_j\tr(M_iM_j)
+ =s_j^2t_i^2+s_i^2t_j^2-\|s_j C_i-s_i C_j\|_{\rm HS}^2 .
+\]
+These inner products form $FF^*$ for $FX=(\tr M_iX)_i$.
+Its nonzero spectrum and the input dimension $d^2$ determine all
+singular values of $F$, including the number of zeros.
+\end{proof}
+
+For binary words of any length, all panels omitting one bit have
+exactly this kernel, with $s_w=(-1)^{|w|}$. An invisible table changes
+sign under every bit flip. More generally, unequal nonzero weights
+are allowed. The rank promise applies to each candidate in the
+theorem. If it is relaxed, \eqref{eq:inverse} gives the exact bias
+of the inverse. In dimension $d>2$, setting $D_s(M)$ to zero changes
+the recovered $H$ by at most
+\[
+ \frac{1+1/(2d-2)}{d-2}
+ \sum_i\frac{(\tr M_i)^2-\tr(M_i^2)}{|s_i|}
+\]
+in operator norm. Indeed $-Q(M_i)$ is positive semidefinite, so
+both its norm and its absolute trace are bounded by its trace.
+This bound treats rank impurity with exact data. A nearly zero
+weight can make the inverse sensitive to error.
+
+\paragraph{The qubit exception.}
+For $d=2$ the ambiguity among rank-one completions is at most a
+reflection. Write $M_i=a_i I+v_i\cdot\boldsymbol{\sigma}$ in Pauli
+coordinates. The $a_i$ and the lengths $\|v_i\|=a_i$ are known.
+The vectors $v_i/s_i$ have known differences. Any other solution
+translates all of them by a common $u$, and equal lengths force
+$2u\cdot(v_i/s_i)+\|u\|^2=0$. For an IC detector the $v_i$ span
+three dimensions, so their rescaled differences span at least two.
+If the span is three there is no ambiguity. Otherwise the common
+normal component may be reversed. This preserves every singular
+value even if it changes the effects. For example, on three bits take
+\[
+ M_w=\big[I+(\chi_{\{1\}} X+\chi_{\{2\}} Y
+              \mathbin{\pm}\chi_{\{1,2,3\}} Z)/\sqrt3\big]/8 ,
+ \quad \chi_S(w)=(-1)^{\sum_{i\in S} w_i}.
+\]
+Both signs give normalized IC measurements with identical pairs.
+Here and below $X,Y,Z$ inside a Pauli expansion are Pauli matrices.
+
+\begin{theorem}[When state identification can be lost]\label{th:icloss}
+On three bits let both qubit detectors have row cost at most $m$
+and identical pairs. The smallest $m$ allowing just one detector
+to be IC is eight. If every word occurs on both detectors, the
+smallest $m$ is nine. In the latter example even the entire output
+law on $I/2$ agrees.
+\end{theorem}
+\begin{proof}
+With at most seven active words on each side the invisible
+response to any Hermitian input can only be zero if the response
+on the other side vanishes. Indeed a nonzero scalar parity vector
+has eight nonzero entries. Thus the input kernels coincide.
+With all eight labels present and eight rows all effects have
+rank one, so Theorem~\ref{th:inverse} applies.
+
+For the witnesses write $(a,x,y,z)=aI+xX+yY+zZ$. Use the even order
+$000,011,101,110$ and odd order $001,010,100,111$. Let
+$M_w=N_w+(-1)^{|w|}H$. The entries below include the common scale.
+\begin{center}\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+& Eight rows & Nine rows\\
+\midrule
+Scale $b$ & $32$ & $38$\\
+$bH$ & $(3,0,0,3)$ & $(0,4,0,4)$\\
+$bN_w$ on even words & all zero & $(7,-7,0,0),\ (5,-1,0,0),$\\
+&& $(5,-4,3,0),\ (5,-4,-3,0)$\\
+$bN_w$ on odd words & $(8,\pm4,0,0),\ (8,0,\pm4,0)$ & all $(4,4,0,0)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each column sums to $bI$ before division. The eigenvalues of a tuple
+are $a\pm\sqrt{x^2+y^2+z^2}$. In the first column $N$ has four
+rank-two effects and $M$ eight rank-one effects. In the second,
+the unique rank-two effect moves from $011$ to $000$. Each $N$ is
+blind to $Z$. The four rows $000,001,010,100$ of the first $M$ and
+$001,000,101,110$ of the second are linearly independent.
+Parity cancels in each pair, and in the last example $\tr H=0$.
+\end{proof}
+
+\section{A four-bit test that separates two and three levels}\label{sec:four}
+Moving from three bits to four changes the problem. Pairs now
+miss five independent correlations, the four triples and the parity
+of all four bits. The one-direction inverse no longer applies.
+Assume here that all sixteen effects of $M$ are nonzero and rank one.
+The competitor $N$ has no rank restriction. Put
+\[
+ T=\max_w\|N_w-M_w\|_{\rm op},\qquad
+ \delta=\max_{|S|\le2,\,a}\|N_{S,a}-M_{S,a}\|_{\rm op},
+\]
+where $M_{S,a}$ sums the effects agreeing with $a$ on $S$.
+
+\begin{theorem}[Sixteen active words]\label{th:qutrit}
+No two-level reference of this form has a finite constant $K$ with
+$T\le K\delta$ for all competitors. In dimension three there is an
+open set, relative to the normalized rank-one measurements, of IC
+references for which this linear bound holds. In particular, a
+specified reference below admits $K=2000$.
+\end{theorem}
+\begin{proof}
+\emph{Why two levels fail.}
+The tangent space at a nonzero rank-one effect $vv^*$ consists of
+$vu^*+uv^*$ with $u\in\C^d$. Its real dimension is $2d-1$, since the
+redundancy is $u=itv$, $t\in\R$. The sixteen tangent spaces together
+have dimension $48$ for qubits. The constant, single and pair Walsh
+coefficients impose at most $11\cdot4=44$ real linear constraints.
+Choose a nonzero tangent table annihilated by all of them. Replace
+each $v$ by $v+tu$ and normalize the resulting effects by congruence
+with the inverse square root of their sum. That sum is $I+O(t^2)$,
+so the first derivative is unchanged. Hence $T$ has a positive
+linear term in $|t|$ while $\delta=O(t^2)$.
+
+This argument concerns stability. Exact ambiguity can also occur.
+For example, use $(I+v_w\cdot\boldsymbol{\sigma})/16$ with either
+\[
+ v_w=(\chi_{123},\chi_{124},\chi_{134})/\sqrt3
+ \quad\text{or}\quad v_w=(\chi_{123},\chi_{124},0)/\sqrt2 ,
+\]
+abbreviating subsets by their digits. The vectors have unit length
+and sum to zero. Every pair is uniform in both cases. Only the first
+measurement is IC.
+
+\emph{The three-level design.}
+Label the words by the integers $0$ to $15$. Partition them as
+\[
+ G_1=(0,1,2,4,8),\quad G_2=(3,5,6,9,11),\quad
+ G_3=(7,10,12,13,14,15).
+\]
+Write $P_j$ for projection onto the $j$th coordinate.
+Suppose that for each $w\in G_j$ the range projection $R_w$ of $M_w$
+satisfies $\|R_w-P_j\|_{\rm op}\le\epsilon$.
+We will prove
+\begin{equation}\label{eq:qutrit}
+ (1-1008\epsilon)T\le1010\delta .
+\end{equation}
+
+To see that IC examples exist, cycle $j+1$ modulo three.
+For the first four words in each group use the outer products
+of $e_j+tb e_{j+1}$ with $b=1,-1,i,-i$ in that order.
+Divide $2P_j$ equally over the remaining words of that group.
+The sum over all words is $(6+4t^2)I$, giving the normalization factor.
+The remaining words provide all diagonal directions. Opposing phases
+give both real directions on each off-diagonal pair. For $t>0$ this
+is IC and $\epsilon\le t/\sqrt{1+t^2}$. Take $t=1/2048$.
+Then $1010/(1-1008\epsilon)<2000$, with strict slack. Both IC
+and the strict projection bound persist in a neighborhood.
+
+\emph{How positivity controls five missing correlations.}
+Split $N-M=L+H$ into Walsh terms of degrees at most two and above two.
+The constant term is zero. Each unnormalized single coefficient
+has norm at most $2\delta$ and each pair coefficient at most $4\delta$.
+Thus $\|L_w\|\le(4\cdot2+6\cdot4)\delta/16=2\delta$.
+For $w\in G_j$ the compression of $N_w-M_w$ to $I-R_w$ is positive.
+Replacing $R_w$ by $P_j$ costs at most $2\epsilon T$ by expanding
+the difference of the two compressions. In particular
+\[
+ (I-P_j)(H_w+hI)(I-P_j)\succeq0,\qquad h=2\delta+2\epsilon T .
+\]
+Each entry of $H$ is a combination of the five functions
+$f(w)=\chi_{1234}(w)(1,\chi_1(w),\ldots,\chi_4(w))$.
+Here are three rows of weights in word order.
+\[
+\setlength{\arraycolsep}{3pt}
+\begin{array}{c|rrrrrrrrrrrrrrrr|c}
+ &0&1&2&3&4&5&6&7&8&9&10&11&12&13&14&15&\text{sum}\\ \hline
+ a_1&0&0&0&1&0&1&1&3&0&1&1&3&1&3&3&6&24\\
+ a_2&5&1&2&0&1&0&0&1&3&0&1&0&1&1&1&3&20\\
+ a_3&3&3&1&1&2&1&1&0&1&2&0&1&0&0&0&0&16
+\end{array}
+\]
+Each $a_j$ is zero precisely on $G_j$ and $\sum_w a_j(w) f(w)=0$,
+by multiplication. Hence outside $G_j$,
+$0\le(H_w)_{jj}+h\le24h$ since the weighted sum is at most $24h$
+and each positive weight is at least one. For $i\ne j$, choose the
+group distinct from both. On this group the corresponding two by two
+minor gives $|(H_w)_{ij}|\le24h$. Each diagonal entry is likewise
+bounded on a different group.
+
+Finally the $5\times5$ matrices $B_j$ of rows $f(w)$ at the first
+five words of $G_j$ have absolute determinant $16$. Direct inversion
+gives $\max_{j,w}\|f(w)B_j^{-1}\|_1=7$. Lean checks the interpolation
+coefficients and their absolute sums in \texttt{PanelFourBit}. Thus each entry has magnitude at
+most $168h$ everywhere. The row sum bound yields $T\le2\delta+504h$,
+which is \eqref{eq:qutrit}.
+\end{proof}
+
+The role of the three groups is simple. Any two matrix coordinates
+have a third group where both are constrained by positivity. Five
+values there recover every hidden coefficient of that entry.
+The constant is a sufficient bound. This construction certifies
+recovery of the detector from precisely calibrated pairs. As $t$
+shrinks, inferring the input state from the detector can still be
+poorly conditioned. These two inverse problems have different errors.
+
+\section{Which four pairs should an experiment keep?}\label{sec:photonic}
+Yan et al.\ \cite[Supplement, Eqs.~S39--S44]{yan} specify the sixteen
+outcomes of a four-dimensional symmetric informationally complete
+measurement (SIC). They also report a photonic implementation.
+We use their \emph{ideal} vectors and their ordering. Our calculation
+concerns which calibrations would determine that target. We have
+not used their experimental count files.
+
+Write the label $w=4j+k$, with the paper's outcome number $w+1$.
+Number bits $0,1,2,3$ starting at the least significant bit. A pair
+such as $13$ specifies bits $1$ and $3$. A calibrated pair means all
+four cell effects are known from spanning preparations.
+
+\begin{theorem}[Changing one pair]\label{th:photonic}
+Let $M_w=P_w/4$ be the specified ideal SIC, where $P_w$ projects onto
+the corresponding unit vector. Let $N$ be any measurement on the
+same space with these labels. Define $T$ as in Section~\ref{sec:four},
+and bound the retained pair cell errors in operator norm by $\delta$.
+\begin{enumerate}
+\item Keeping $01,12,13,23$ determines $M$ uniquely at zero error.
+More generally $T\le4500\delta$. With all six pairs $T\le850\delta$.
+\item Keeping $01,12,03,23$ permits a distinct IC measurement with
+all effects positive definite, even at zero error. Its full outcome
+law on the second computational basis state differs by more than
+$0.02$ in total variation. On $(1,i,1,-i)^T/2$ it differs by
+more than $0.074$.
+\end{enumerate}
+\end{theorem}
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \x/\a/\b/\lab/\col in {0/1/3/{Unique}/teal,6.4/0/3/{Ambiguous}/rust}{
+ \begin{scope}[xshift=\x cm]
+ \coordinate (p0) at (0,1.25);
+ \coordinate (p1) at (2.3,1.25);
+ \coordinate (p2) at (2.3,0);
+ \coordinate (p3) at (0,0);
+ \draw[ink,line width=1.1pt] (p0)--(p1)--(p2)--(p3);
+ \draw[\col,line width=2.3pt] (p\a)--(p\b);
+ \foreach \i in {0,1,2,3}
+   \node[draw=ink,circle,fill=white,inner sep=2.8pt,font=\small\bfseries] at (p\i) {\i};
+ \node[font=\small\sffamily\bfseries,text=\col] at (1.15,-.64) {\lab};
+ \end{scope}
+}
+\end{tikzpicture}
+
+\small The dark edges are shared. The colored edge is the only change.
+\end{center}
+Both choices have the same number of independent scalar statistics.
+The result depends on the labeling. It makes no assertion that
+every triangle and tail works or every cycle fails.
+
+\begin{proof}
+\emph{A reusable test for arbitrary designs.}
+Let $K$ synthesize an invisible table from its orthonormal Walsh
+coefficients, using columns $\chi_S/4$ for the missing subsets.
+It acts on matrices entrywise. Write $N-M=L+H$ with $H=Kx$ and
+$K^*L=0$. Let
+\[
+ Q_w=I-P_w,\qquad (\mathcal C A)_w=Q_w A_w Q_w,\qquad B=K^*\mathcal C K.
+\]
+Use the square root of the sum of squared Frobenius norms across
+words, denoted $\|\cdot\|_2$. The inner product is the corresponding
+real Hilbert--Schmidt sum. Since $\mathcal C$ is an orthogonal
+projection, a bound $\|B^{-1}\|_{\rm op}\le b^2$ gives
+\[
+ \|H\|_2\le b\|\mathcal C H\|_2 .
+\]
+Indeed $\|\mathcal C Kx\|_2^2=\langle x,Bx\rangle$.
+Suppose we also have a Hermitian table $Y=\mathcal C Y$ with
+$Y_w\succeq cQ_w$, $\|K^*Y\|_2\le e$ and
+$\|Y-\lambda\mathbf I\|_2\le a$, where $\mathbf I$ is the constant
+identity table. Put $U=\mathcal C(N-M)=\mathcal C N$. Its entries are
+positive semidefinite. Since $L$ has zero total,
+\[
+ c\|U\|_2\le c\sum_w\tr U_w\le\langle Y,U\rangle
+   =\langle Y,L+H\rangle\le a\|L\|_2+e\|H\|_2.
+\]
+Consequently, provided $be<c$,
+\begin{equation}\label{eq:visible}
+ \|H\|_2\le\frac{b(1+a/c)}{1-be/c}\|L\|_2 .
+\end{equation}
+This is a sufficient test against all positive competitors. It uses
+a certificate computed from the target before collecting counts.
+
+\emph{Applying the test.}
+For one retained pair the sum of squared Frobenius norms of its
+four cell errors is at most $16\delta^2$. The two singleton and one
+pair Walsh coefficients in $L$ are sums of these cells with signs,
+divided by four. By orthogonality their squared norms sum to at
+most $4\delta^2$. All singletons are covered, so for $m$ retained
+pairs $\|L\|_2\le2\sqrt m\,\delta$. Each row of $K$ has norm
+$\sqrt{11-m}/4$. Therefore
+\[
+ T\le\|L\|_2+\tfrac14\sqrt{11-m}\,\|H\|_2 .
+\]
+Substitute the following bounds in \eqref{eq:visible}.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Pairs & $m$ & $b$ & $c$ & $\lambda$ & $a$ & $e$\\
+\midrule
+All six & 6 & 6 & $1/8$ & 1 & 6 & $10^{-5}$\\
+$01,12,13,23$ & 4 & 9 & $1/160$ & 0 & $9/8$ & $10^{-5}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+These rounded bounds show how the general test works.
+Section~\ref{sec:sensitivity} sharpens them to $34$ and $167$.
+
+\emph{Checking the certificate.}
+The companion program \texttt{check\_photonic.py} uses floating point
+only to propose witnesses. It encloses the fiducial by integer
+interval arithmetic and half-angle formulas, then applies the signed
+permutations and powers of $i$ of the displacement orbit. Global
+phases cancel in the projections. It checks
+$\max_w\|Q_w^0-Q_w\|_F<10^{-9}$ for rounded matrices with entries
+on a $10^{-10}$ grid. The remaining tests use Gaussian integers with
+known denominators. Here is the error propagation so the acceptance
+criteria can be checked independently.
+
+Replacing $Q$ by $Q^0$ changes the compression and $B$ by less
+than $3\cdot10^{-9}$ in operator norm by the two-factor product
+bound. The proposed inverse $R$ has Frobenius norm below $29$ or
+$74$ respectively, with $\|I-RB^0\|_F<10^{-6}$. Thus
+$\|I-RB\|_{\rm op}<2\cdot10^{-6}$ and
+$\|B^{-1}\|_{\rm op}\le\|R\|_{\rm op}/(1-2\cdot10^{-6})<b^2$.
+
+The grid table $Y^0$ satisfies
+$\|K^*Y^0\|_2,\|\mathcal C^0 Y^0-Y^0\|_2<10^{-6}$ and
+$\|Y^0-\lambda\mathbf I\|_2<11/2$ or $11/10$, respectively.
+Thus $Y=\mathcal C Y^0$ differs from $Y^0$ by less than
+$2\cdot10^{-6}$, giving the required $a,e$. For all pairs the
+check $\|(Q_w^0-Y_w^0)^2\|_F<3/4$ implies
+$\|Q_w^0-Y_w^0\|_{\rm op}<\sqrt{3/4}$ by Hermiticity.
+For the four retained pairs the leading principal minors certify
+$Y_w^0+I-Q_w^0\succ I/150$. Restriction to the range of $Q_w$
+and the above errors give the stated lower bounds $c$.
+
+\emph{The competing detector.}
+For the second four-pair choice the code constructs a Hermitian
+perturbation $\Delta$ from the five high characters and the two
+unmeasured pairs $02,13$. It checks the zero sums directly.
+The leading principal minors certify
+$(I-Q_w^0)/4+\Delta_w\succ I/10000$. The rounding bound gives
+$M_w+\Delta_w\succ0$. We have $\|\Delta\|_2<1/8$.
+The Gram matrix of the original SIC effects has diagonal $1/16$
+and off-diagonal $1/80$, so the original smallest singular value
+is $1/\sqrt{20}>1/8$. Thus the competitor is IC as well.
+Finally the exact check $\sum_w|(\Delta_w)_{11}|>1/25$ with
+zero-based matrix indices proves the basis-state claim.
+
+\emph{A probe that detects the change.}
+For $v=(1,i,1,-i)^T/2$ write $d_w=v^*\Delta_w v$.
+The same integer check gives
+\[
+ \tfrac12\sum_w|d_w|>0.074,\qquad
+ \sum_{w:w_1=w_3}d_w>0.042 .
+\]
+On each of the four computational basis states all four cell changes
+of pair $13$ vanish exactly. Testing that pair only on these basis
+states would therefore miss the difference. For $v$ the probability
+that bits 1 and 3 agree is below $0.427$ under $M$ and above $0.469$
+under the alternative. The code allows $2\cdot10^{-9}$ for the
+ideal probability's rounding error over the eight labels.
+\end{proof}
+
+\paragraph{How to check this in the laboratory.}
+Keep the labeling fixed before acquisition. Calibrate the four
+retained pairs on spanning probes, then reserve an independent
+sample of full words. Bound each cell's deviation from the ideal
+target including preparation and sampling error. The resulting
+bound on $T$ applies to the actual detector even if its effects
+have higher rank. Identifying a noisy detector exactly from its
+own pairs is a different question. If every effect is positive
+definite, a sufficiently small invisible Hermitian perturbation
+always preserves positivity. A test on the second basis state
+can distinguish the two full distributions in the ambiguous case.
+To distinguish these two specified detectors using just pair $13$,
+prepare $v$ and classify an agreement frequency above $0.448$ as
+the alternative. With $3{,}500$ independent trials and ideal inputs,
+each error is at most $\exp(-2\cdot3500\cdot0.021^2)<0.05$ by
+Hoeffding's inequality. This is a sufficient budget for this fixed
+comparison, separate from the six-probe calibration below.
+
+\section{Why three pairs always fail}\label{sec:minimum}
+Four pairs suffice in Theorem~\ref{th:photonic}. Could a better
+choice of just three do the same job?
+
+\begin{theorem}[Minimum number of retained pairs]\label{th:minimum}
+For the fixed SIC and ordering in Theorem~\ref{th:photonic}, four is
+the minimum. For each of the twenty triples of pairs there is another
+IC measurement giving exactly the same four cells of every chosen
+pair on every input. There are no extra singleton data.
+\end{theorem}
+
+\begin{proof}
+Four triples form a triangle on three bits. Interchanging two labels
+that differ only in the omitted bit preserves all the data and IC.
+For the other sixteen we construct positive alternatives. Mixing
+any distinct alternative with the target in a sufficiently small
+positive proportion preserves IC by openness. Any smaller selection
+can be extended to a triple.
+
+\emph{Coordinates.}
+Use the unitary $S$ with successive rows
+$(e_0+e_2)^*,(e_0-e_2)^*,(e_1+e_3)^*,(e_1-e_3)^*$ divided by $\sqrt2$.
+Put $u=(1+i)/\sqrt2$, $t=\sqrt{2+\sqrt5}$ and $\lambda=1/(t^2+3)$.
+Write each label uniquely as $\ell+h$ with $\ell=0,1,4,5$ and
+$h=0,2,8,10$. Index these four values of $h$ by $s=0,1,2,3$ in
+order and put $D_s=\operatorname{diag}((-1)^{s\cdot j})_{j=0}^3$,
+where the dot product is binary. Then
+\[
+ S M_{\ell+h}S^*=\tfrac{\lambda}{4}D_s V_\ell D_s,\qquad
+ V_\ell=v_\ell v_\ell^*,\qquad
+ \begin{array}{ll}
+ v_0=(1,\bar u,tu,i)^T, &v_1=(t,-u,\bar u,-i)^T,\\
+ v_4=(1,u,-u,-t)^T, &v_5=(1,-t\bar u,-\bar u,-1)^T.
+ \end{array}
+\]
+To check the change of coordinates, the initial vector is
+$\sqrt{\lambda/2}(1+\bar u,tu+i,1-\bar u,tu-i)^T$.
+Its moduli give \cite[Eq.~S42]{yan} by squaring. The first entry
+has argument $-\pi/8$, and the third is $i(\sqrt2-1)$ times it.
+The second and fourth relative phases have positive difference with
+cosine $(t^2-1)/\sqrt{1+t^4}=2/\sqrt{5+\sqrt5}$ and sum
+$\arg(1+it^2)+\pi/4=\pi/2+\tfrac12\arcsin(2/\sqrt5)$.
+These give the stated fiducial up to global phase. In the new basis
+the unit shift and phase act on $(a,b,c,d)$ as $(c,-d,a,b)$ and
+$(b,a,id,ic)$ respectively. Their squares give the diagonal signs.
+
+\emph{Which sums must vanish?}
+Change $V_\ell$ to $V_\ell+E_\ell$ and extend by the same signs.
+Use decimal masks $3,5,6,9,10,12$ for pairs $01,02,12,03,13,23$.
+Group entries of each $E_\ell$ as $A$ (diagonal), $B$ (01 and 23),
+$C$ (02 and 13) and $F$ (03 and 12). These indices are matrix
+positions. For any group let subscripts $0,1,4,5$ denote sums over
+$\ell$ with signs $++++,+-+-,++--,+--+$ respectively.
+Summing over $h$ selects exactly one group per character, since
+entry $jk$ carries sign $(-1)^{s\cdot(j\mathbin{\oplus}k)}$.
+Normalization and the four singletons require
+$A_0=A_1=A_4=B_0=C_0=0$. The remaining tests are
+\[
+\begin{array}{c|rrrrrr}
+\text{pair mask}&3&5&6&9&10&12\\ \hline
+\text{sum required to vanish}&B_1&A_5&B_4&C_1&F_0&C_4 .
+\end{array}
+\]
+Fourier inversion on two bits now gives equality of all cells.
+
+\emph{Thirteen triples have a positive definite alternative.}
+The ten integer tables in \texttt{PanelThreeCover.lean} specify
+$10^4 E_\ell$. The first handles every triple from $\{3,6,9,12\}$.
+The other nine handle, in order,
+\[
+\begin{array}{lll}
+ (3,5,10)&(3,5,12)&(3,6,10)\\
+ (3,10,12)&(5,6,10)&(5,6,12)\\
+ (5,10,12)&(6,9,10)&(9,10,12).
+\end{array}
+\]
+Each has a nonzero first block and passes the indicated sums.
+For the stored integer approximation $V_\ell^0$ of $10^4V_\ell$,
+the four leading pivots of $V_\ell^0+10^4E_\ell-10I$ are positive.
+Each real and imaginary component of the rounding error is less
+than one, so its operator norm is at most $\sqrt{32}<10$.
+The exact target therefore works. The companion check recomputes
+the error from the enclosed fiducial and tests the actual cell sums.
+
+\emph{Three alternatives on the boundary.}
+For masks $5,9,k$ with $k=3,6,10$, multiply $V_\ell$ entrywise by
+the following correlation matrix, repeating row and column 1 at 3:
+\[
+ R_\ell=
+ \begin{pmatrix}1&A&C&A\\\bar A&1&\bar B&1\\
+ \bar C&B&1&B\\\bar A&1&\bar B&1\end{pmatrix},
+ \qquad (A,B,C)=(1+a_\ell,1+b_\ell,1+c_\ell).
+\]
+The resulting block is $\operatorname{diag}(v_\ell)R_\ell
+\operatorname{diag}(v_\ell)^*$. The tests above reduce to
+$c_4=tc_0$, $c_5=tc_1$ and
+\[
+ ia_0-ta_1+a_4-it a_5=0,\qquad
+ tb_0+ib_1+it b_4+b_5=0,
+\]
+together with the row for $k$ below.
+\[
+\begin{array}{c|ll}
+ k&\multicolumn{2}{c}{\text{extra equations}}\\ \hline
+3 & a_4=-ia_0 & b_4=ib_0\\
+6 & ta_1=ia_0 & b_1=itb_0\\
+10&-ia_0+it a_1-ta_4-a_5=0 & itb_0+ib_1-b_4+tb_5=0 .
+\end{array}
+\]
+
+Here are explicit solutions. Tuple entries follow the order $0,1,4,5$.
+\begin{itemize}
+\item For $k=3$ put $a_0=-(t+i)/4$, $b_0=\bar a_0$ and
+$c_0=i(t+i)^2/[2(t^2+1)]$. Use the row for $3$ and $c_4=tc_0$.
+All increments at labels $1,5$ vanish.
+\item For $k=6$ put $a_0=(-4+3i)/10$, $a_4=(-6-4i)/10$,
+$a_1=ia_0/t$, $a_5=-ia_4/t$, $b_\ell=\bar a_{\ell\oplus 1}$ and
+$c_0=c_1=-3/10$.
+\item For $k=10$ put
+\[
+ 1000(a_0,a_1,b_0,b_1,c_0,c_1)=
+ (-146-6i,-114+68i,-143-i,-89-34i,-13+72i,-101-69i).
+\]
+The four displayed linear equations determine $a_4,a_5,b_4,b_5$.
+The two determinants are $\pm(1+it^2)$.
+\end{itemize}
+For each nonzero row of increments, direct substitution gives
+$1-|A|^2>0$ and
+$1+2\Re(A\bar B\bar C)-|A|^2-|B|^2-|C|^2\ge0$.
+These suffice by the Schur complement of the leading two entries.
+Zero increments give the all-ones matrix. In each triple $a_0\ne0$.
+For a reproducible sign test, clear denominators and reduce powers by
+$t^4=4t^2+1$. For each term in the resulting cubic use the lower
+endpoint for a positive coefficient and the upper endpoint for a
+negative coefficient in
+\[
+ 2.058171027271<t<2.058171027272.
+\]
+The endpoints follow by evaluating the quartic, increasing above 2.
+The checks in \texttt{PanelThreeExact.lean} implement this test.
+In particular, a determinant equal to zero here is accepted by
+algebraic cancellation, without a floating-point tolerance.
+\end{proof}
+
+\section{A criterion for any fixed measurement}\label{sec:criterion}
+Why do positive definite alternatives and boundary alternatives need
+different tests? The distinction is between directions one can take
+and directions one can only approach. We specialize the minimum-gain
+method of convex inverse problems \cite[Section~2]{gain} to a product
+of positive cones with a shared normalization.
+
+Let $M$ be a measurement with $r\ge2$ outcomes on a finite-dimensional
+space. Work in the real vector space of Hermitian tables $D$ with
+$\sum_w D_w=0$. Write $T(D)=\max_w\|D_w\|_{\rm op}$. Let
+$\mathcal A$ be any linear calibration map with a norm on its output.
+Put $Q_w$ equal to the orthogonal projection onto $\ker M_w$ and set
+$C_w(D)=Q_w D_w Q_w$ acting on $\ker M_w$.
+
+\begin{theorem}[Exact and stable recovery]\label{th:criterion}
+Assume all competing measurements are allowed on the same space.
+\begin{enumerate}
+\item Exact recovery fails precisely when some nonzero
+$D\in\ker\mathcal A$ satisfies, for every $w$,
+\[
+ C_w(D)\succeq0,\qquad \ker C_w(D)\subseteq\ker D_w .
+\]
+\item A uniform bound $T(N-M)\le K\|\mathcal A(N-M)\|$ with finite $K$
+fails precisely when some nonzero $D\in\ker\mathcal A$ satisfies
+$C_w(D)\succeq0$ for every $w$. The best multiplier obeys
+\[
+ K_*^{-1}=\min_{T(D)=1,\ C_w(D)\succeq0\ \forall w}
+             \|\mathcal A D\|,\qquad 1/\infty=0.
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+If $M+sD$ is a measurement for $s>0$, compressing to each kernel
+proves the first inequalities. A vector in the compressed nullspace
+has zero quadratic form for $M_w+sD_w$, so positivity forces the
+whole matrix to kill it. Hence $D_w$ also kills it.
+
+Conversely discard that nullspace. On the remaining kernel let
+$\varepsilon>0$ bound $C_w(D)$ below, and on the support let
+$l>0$ bound $M_w$ below. Write $B=\|D_w\|_{\rm op}$. For a vector
+with component lengths $a,b$ in the support and remaining kernel,
+the quadratic form of $M_w+sD_w$ is at least
+\[
+ (l-sB)a^2-2sBab+s\varepsilon b^2 .
+\]
+Completing the square gives positivity for
+$s(B\varepsilon+B^2)\le l\varepsilon$. If either subspace is
+zero only one diagonal inequality remains. There are finitely many
+words, so one positive step works for all of them. This proves part 1.
+
+Now normalize the nonzero feasible differences by $T$. Every limit
+still has positive compressions. For the reverse inclusion replace
+a unit direction with positive semidefinite compressions by
+\[
+ D_w^\eta=D_w+\eta(I/r-M_w),\qquad \eta>0 .
+\]
+The total is still zero, and every nonempty compression is positive
+definite. A small step is feasible by the preceding argument. The
+normalized directions converge to $D$ as $\eta\downarrow0$.
+Here $\mathcal A D^\eta$ need not vanish. This is precisely why the
+second test can detect instability even at a unique solution.
+Continuity and compactness now give the minimum and part 2.
+\end{proof}
+
+For a practical dual test, restrict $D\mapsto(C_w(D))_w$ to
+$\ker\mathcal A$. Part 2 gives finite $K$ exactly when this map
+is injective and its image is orthogonal to a table positive definite
+on every nonempty kernel. Indeed the image must avoid the product
+positive cone except at zero. Strictly separate the image subspace
+from the compact slice of this cone with total trace one. The
+separating functional vanishes on the subspace and is strictly
+positive on each unit rank-one projector in each block. The converse
+follows by taking an inner product. If all kernels are empty, only
+injectivity remains. This also explains the two ingredients in
+\eqref{eq:visible}.
+
+\section{What is a fifth pair worth?}\label{sec:sensitivity}
+For the same ideal SIC let $E$ be the set of pairs kept. Write
+$\delta_E(D)=\max_{e\in E,a}\|D_{e,a}\|_{\rm op}$ over the four
+cells of each retained pair. We charge no separate singleton
+observations. For a tolerance $z\ge0$ put
+\[
+ R_E(z)=\max\{T(N-M):N\text{ a measurement},\ \delta_E(N-M)\le z\},
+ \qquad K_E=\sup_{z>0} R_E(z)/z .
+\]
+For a Hermitian effect difference the operator norm is the largest
+absolute probability change over inputs. Thus $R_E$ concerns a
+single full word on a worst input. The norm here differs from
+total variation of the whole word distribution.
+
+\begin{theorem}[Selecting the pair to drop]\label{th:sensitivity}
+For the fixed ordering of Theorem~\ref{th:photonic}, the following
+bounds hold. All lower and upper endpoints are strict.
+\newcommand{\rangebar}[3]{%
+ \begin{tikzpicture}[x=.025cm,y=1pt,baseline=-2.5pt]
+ \draw[ink!18,line width=.55pt] (0,0)--(170,0);
+ \draw[ink!45,line width=.45pt] (62,-4)--(62,4);
+ \draw[#3,line width=2pt] (#1,0)--(#2,0);
+ \foreach \p in {#1,#2} \draw[#3,fill=white,line width=.8pt] (\p,0) circle[radius=1.5pt];
+ \end{tikzpicture}}
+\begin{center}\small
+\begin{tabular}{@{}lllc@{}}
+\toprule
+Pairs retained & Rule & Bounds on $K_E$ & Range (tick at 62)\\
+\midrule
+Four & Keep $01,12,13,23$ & $83<K_E<167$ & \rangebar{83}{167}{ink}\\
+Four & Any of the fifteen choices & $73<K_E$ & \small Some are ambiguous\\
+\midrule
+Five & Omit $01$ & $20<K_E<49$ & \rangebar{20}{49}{teal}\\
+     & Omit $02$ & $25<K_E<60$ & \rangebar{25}{60}{teal}\\
+     & Omit $03$ & $24<K_E<61$ & \rangebar{24}{61}{teal}\\
+     & Omit $12$ & $63<K_E<166$ & \rangebar{63}{166}{rust}\\
+     & Omit $13$ & $26<K_E<60$ & \rangebar{26}{60}{teal}\\
+     & Omit $23$ & $19<K_E<47$ & \rangebar{19}{47}{teal}\\
+\midrule
+Six & Keep every pair & $12<K_E<34$ & \rangebar{12}{34}{teal}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Dropping $12$ is uniquely worst among five-pair choices.
+Every other five-pair choice beats every four-pair choice in
+worst-case linear sensitivity. Every minimizer among four pairs
+is one of
+\[
+ \{01,12,13,23\},\qquad \{02,12,03,13\},\qquad \{12,03,13,23\}.
+\]
+In particular it must keep both $12$ and $13$. The order among
+these three candidates remains open.
+
+There are also separations at fixed accuracy. For every four-pair $E$,
+\[
+ \begin{aligned}
+ R_E(z)&>34.5z &&(0<z\le10^{-3}),\\
+ R_E(z)&>58z   &&(0<z\le10^{-4}).
+ \end{aligned}
+\]
+These last inequalities still hold if the competitor must be IC.
+\end{theorem}
+
+\paragraph{An example in probability units.}
+Suppose the error in each retained pair cell is at most $0.01$
+percentage point on every input. For every choice of four pairs,
+a different detector can move one full word by more than $0.58$
+percentage point. Keep all pairs except $23$ and the largest possible
+movement falls below $0.47$ point. Keep all six and it is below
+$0.34$ point. Probe calibration must include sampling and preparation
+errors. The comparison alone implies no shot savings.
+
+On common shots, store the four singleton counts and one $11$
+count per pair, since $p_{10}=p_{1\bullet}-p_{11}$ and similarly
+for the other cells. Apart from the total, four, five and six pairs
+need eight, nine and ten counts per input, versus fifteen for the
+full law. Adding $02$ to $01,12,13,23$ gives the bound $60$.
+The choice with bound $47$ also replaces $23$. The tolerance
+applies to reconstructed cells.
+
+\begin{proof}
+\emph{Lower certificates.}
+For each of the fifteen four-pair choices, six five-pair choices
+and the full set, we supply a zero-total Hermitian direction $D$.
+The file \texttt{check\_sensitivity.py} reconstructs the last block by
+subtraction. It verifies $I\pm D_{e,a}\succ0$ for every retained
+cell and $\det(LI\pm D_w)<0$ for at least one sign and word for the
+claimed lower endpoint $L$. Thus $\delta_E(D)<1$ and $T(D)>L$.
+For the last two four-pair candidates displayed above the lower
+endpoints used are $73,92$ respectively. For the twelve choices
+outside that list the test uses $190$, excluding them from optimality.
+
+We use the rounded kernel projections $Q^0$ of
+Theorem~\ref{th:photonic}. For each block the checks give
+\[
+ \|D_w\|_F<1000,\qquad Q_w^0D_wQ_w^0+I-Q_w^0\succ10^{-5}I .
+\]
+Replacing $Q^0$ by $Q$ costs less than $4\cdot10^{-6}$ in operator
+norm. Restriction to $\ker M_w$ gives a strictly positive compression,
+so Theorem~\ref{th:criterion} proves each lower bound.
+
+For the finite statements we use two additional tables per four-pair
+choice. With $(n,L)=(1000,34.5)$ or $(10000,58)$ the same cell and
+determinant checks are supplemented by
+\[
+ (I-Q_w^0)/4+D_w/n\succ10^{-8}I .
+\]
+The enclosure therefore gives a measurement $M+D/n$.
+For $0<z\le 1/n$, convexity gives $M+zD$ with the desired errors.
+The determinant of the effect coordinate matrix along this line
+is a polynomial nonzero at zero. If necessary reduce $z$ in the
+perturbation by an arbitrarily small amount to avoid a root, while
+retaining the strict lower bound for the original tolerance.
+
+\emph{Upper certificates.}
+Work with $D=N-M$ and the orthonormal transform
+$\widehat D_b=\sum_w(-1)^{b\cdot w}D_w/4$. All designs with upper
+bounds cover every singleton. Let $V$ contain the four singleton
+masks and the $m$ retained pair masks. Let $d_b$ count how many
+retained pairs contain the bits of $b$. Parseval on each four-cell
+table and the zero total give
+\[
+ u^2:=\sum_{b\in V}d_b\|\widehat D_b\|_F^2
+ =\tfrac14\sum_{e\in E,a}\|D_{e,a}\|_F^2\le4m\delta_E(D)^2 .
+\]
+Bounds on individual cell Frobenius norms can replace the common
+error bound in the middle expression.
+
+Fix a word $w$. Take the sixteen real orthonormal Hermitian coordinates
+of $D_w$, using the four diagonal positions and $\sqrt2$ times the
+real and imaginary parts above the diagonal. For either sign of
+coordinate $j$ let $J$ be its representing table supported at $w$.
+Choose a positive table $Y$ supported on the kernels. Since
+$\langle Y,D\rangle\ge0$, a signed coordinate is bounded above by
+$\langle J+Y,D\rangle$. We choose a separate table for each sign and
+coordinate to make the invisible coefficients of this sum small.
+
+Specifically, put $S_0=10^{10}$. The file \texttt{sensitivity.json.gz}
+supplies integer candidates $Y^0$ on the $1/S_0$ grid. Let $J^0$
+replace $1/\sqrt2$ by $7071067812/S_0$ in the representing table
+when applicable, and put $Z=J^0+Y^0$. The checked inequalities are
+\[
+ \begin{gathered}
+ Y_w^0+I-Q_w^0\succ10^{-8}I\quad\text{on every block},\qquad
+ \|Y^0\|_2<1000,\qquad
+ \|Y^0-\mathcal C^0Y^0\|_2\le10^{-5},\\
+ \sum_{b\notin V\cup\{0\}}\|\widehat Z_b\|_F^2\le10^{-12}.
+ \end{gathered}
+\]
+Thus $Y=\mathcal C Y^0$ is positive by restriction to the exact
+kernels. Using $\|\mathcal C-\mathcal C^0\|_{\rm op}<3\cdot10^{-9}$
+and $\|J-J^0\|_2<10^{-9}$, discarding the invisible part of $Z$
+and replacing $J+Y$ by $Z$ together cost less than $2\cdot10^{-5}$
+in table norm. The constant coefficient pairs to zero. Since
+$\|D\|_2\le8T(D)$, weighted Cauchy--Schwarz gives
+\[
+ |(D_w)_j|\le a_{wj}u+e T(D),\qquad e=1/5000,\qquad
+ a_{wj}^2=\max_{\pm}\sum_{b\in V}\frac{\|\widehat Z_b\|_F^2}{d_b}.
+\]
+The maximum uses the two sign-specific certificates. Take a block
+attaining $T(D)$, then take the Euclidean norm over coordinates.
+Its Frobenius norm bounds its operator norm, hence
+\[
+ (1-4e)T(D)\le \left(\sum_j a_{wj}^2\right)^{1/2}u .
+\]
+For each asserted upper endpoint $U$ the exact rational test is
+$4m\sum_j a_{wj}^2<U^2(1-4e)^2$. Four words $0,1,4,5$ suffice.
+The two half-shifts act by XOR with $2,8$, preserve the ideal orbit
+up to unitary conjugation and permute cells within each pair.
+Conjugating a competitor and relabeling moves any maximizing block
+to a tested representative without changing either error.
+This proves all upper bounds.
+\end{proof}
+
+\paragraph{How to find certificates for another design.}
+For each signed coordinate minimize the weighted cost over positive
+kernel blocks, imposing zero invisible coefficients on $J+Y$.
+For lower bounds maximize a signed expectation on a fixed vector
+subject to the cell and compression constraints, then repeat with
+an extremal eigenvector. For finite errors constrain the perturbed
+measurement directly. Only the final inequalities need checking.
+
+\section{Estimating conditioning from the retained pairs}\label{sec:measure}
+For qubits the pairs can supply the lower bound on $\sigma(M)$ in
+Section~\ref{sec:condition}. We count distinct active words here.
+Theorem~\ref{th:rate} also requires its separate row budget.
+
+\paragraph{Three bits.}
+Write $P=I-\chi\chi^T/8$ for projection away from parity.
+If $A$ takes a word vector to its pair cells, $P=A^+A$ since
+$\ker A=\R\chi$. We can compute $PF$ from calibrated pairs.
+Let $b=\sigma_{\min}(PF)$. With at most $s$ active words,
+\begin{equation}\label{eq:project}
+   \sqrt{1-s/8}\,\sigma(M)\le b\le\sigma(M).
+\end{equation}
+Indeed $|\chi^T FX|^2\le s\|FX\|^2$ by Cauchy--Schwarz.
+For six active words the true value lies between $b$ and $2b$.
+No knowledge of the labels is required. Even without a support
+bound, a positive $b$ certifies IC.
+
+For the symmetric five-row family of Section~\ref{sec:condition},
+$b=\tau$ exactly. Write $q=\tau^2$ and $a,c$ for the diagonal of a
+Hermitian input. Projection subtracts $(a+(8q-1)c)^2/8$ from the
+squared response. The remaining diagonal block is
+\[
+ \begin{pmatrix}1/8&1/8\\1/8&7/8-6q+12q^2\end{pmatrix}.
+\]
+After subtracting $qI$ its diagonal entries are at least $1/16$
+and $7/16$ for $0\le q\le1/16$, giving a positive determinant.
+The off-diagonal directions still attain the lower bound $q$
+for the squared singular value.
+
+\paragraph{Any number of bits.}
+For a signed vector $z$ supported on at most $s$ words, put
+$h(z)=\max_C|\sum_{w\in C}z_w|$, over cells specifying at most
+two bits, including the total. Put $g=\min_{\|X\|_{\rm HS}=1}h(FX)$.
+In the four real Hermitian coordinates, $g$ is the radius of the
+largest origin-centered ball in the convex hull of the signed cell
+effects $\{\pm M_C\}$. This follows by comparing support functions.
+It can be computed by checking facets, taking zero for a deficient
+span. Any optimization error must be included in a reported bound.
+
+\begin{theorem}[Sharp sparse response constants]\label{th:sparse}
+For $3\le s\le7$ and at most $s$ active words, let
+$c_s=(s-2)^2+s-1$. Then
+\[
+ h(z)\le\sqrt s\|z\|_2,\qquad
+ \|z\|_2^2\le c_s h(z)^2,\qquad
+ g/\sqrt s\le\sigma(M)\le\sqrt{c_s}\,g .
+\]
+The scalar constants $c_s=3,7,13,21,31$ are all sharp.
+\end{theorem}
+\begin{proof}
+Cauchy--Schwarz gives the first inequality. Put $H=h(z)$.
+Call a weight large if its magnitude exceeds $H$. If at most one
+weight is large, use at most two bits to exclude two other words
+from its cell, or all others if fewer. The cell sum has magnitude
+at most $H$ and at most $s-3$ other terms remain. Hence the weight
+has magnitude at most $(s-2)H$, as required. For equality give the
+zero word weight $s-2$ and each of its $s-1$ one-bit neighbors
+weight $-1$. Every cell sum is $0$, $1$ or $-1$.
+
+If two weights are large, a bit separating them leaves at least
+three words on each side. Otherwise a second bit isolates a large
+weight. Within either side, every one-bit cell sum is bounded by $H$.
+On a side of three words at most one weight is large, since a bit
+separating two large weights would isolate one. Its magnitude is
+at most $2H$ by excluding one other word. In fact any subset sum on
+that side has magnitude at most $2H$. For two terms use their individual
+bounds if both are small, and otherwise subtract the remaining small
+weight from the side total. The energy of the side is at most $6H^2$.
+This settles the split into two threes.
+
+Only the split into three and four remains. Globally at most one weight
+can exceed $2H$ in magnitude, since a bit separating two such weights
+would place one on a side of at most three. If none does, $28H^2$
+suffices. Otherwise the exceptional word is on the side of four.
+If every other weight there is small, exclude one by one bit to bound
+the exceptional magnitude by $3H$. If another is large, separate them
+inside the four. Each half has two words. One more bit isolates the
+exceptional word within the four. Its full two-bit cell also contains
+a subset of the three, of total magnitude at most $2H$. Thus the same
+$3H$ bound holds. The energy is at most $(6+9+3\cdot4)H^2$.
+Minimizing the inequalities on unit inputs gives the bounds on $g$.
+\end{proof}
+
+If the response outside six specified words has absolute sum
+at most $\ell$ uniformly on unit inputs, subtract $\ell$ from
+$g$ before using the lower bound. Indeed each cell changes by
+at most $\ell$ under truncation, which only decreases the squared
+norm. The sampling argument below uses exact support.
+
+\paragraph{Finite samples.}
+Use $m$ independent trials on each of the six Pauli eigenstates
+on a stationary detector. Update every pair from the same shot.
+For at most $s$ active words there are at most $2^s$ distinct
+subsets on the support. All events giving the same subset have
+the same true and empirical probabilities. Hoeffding's inequality
+and a union bound over these subsets and the probes give simultaneous
+frequency errors at most
+\[
+ t_m=\sqrt{\log(12\cdot2^s/\alpha)/(2m)}
+\]
+with probability at least $1-\alpha$. No independence between
+different pairs is assumed. For a cell, let $a_j,b_j$ be the
+half-sum and half-difference of the probability errors on axis $j$.
+Reconstruct its identity coefficient by averaging the three
+half-sums and its Pauli coefficients from the half-differences.
+Since $a_j^2+b_j^2\le t_m^2$, the squared Hilbert--Schmidt error
+is $2(\bar a^2+\sum b_j^2)\le6t_m^2$. Hence
+\[
+ |\widehat g-g|\le\sqrt6\,t_m,\qquad
+ \sigma(M)\ge\max(0,\widehat g-\sqrt6\,t_m)/\sqrt s .
+\]
+If $\sigma(M)\ge\tau$, this lower bound is positive on the same
+event when $m>12c_s\log(12\cdot2^s/\alpha)/\tau^2$.
+The coefficient is $252$ for six words and $372$ for seven. This counts shots per probe.
+Storage and processing of all pairs still grow with the number
+of bits. A separate error guarantee for $\delta$ must share the
+failure budget when the conditioning and reconstruction bounds are
+combined.
+
+\paragraph{A sharper three-bit interval.}
+For each of the six probes project its frequency vector by $P$,
+using only its pairs. In the orthonormal Pauli basis
+$(I,Z,X,Y)/\sqrt2$ form the first column of $\widehat F_P$ as the
+sum of the six vectors divided by $3\sqrt2$ and the other columns
+as opposite differences divided by $\sqrt2$. Each independent
+shot contributes $P e_w$ times a row of squared length $5/9$,
+divided by $m$. We have $\|Pe_w\|^2=7/8$ and the mean has squared
+length at least $1/8$ since its entries sum to one. Centering gives
+$\mathbb E\|\widehat F_P-PF\|_F^2\le5/(2m)$.
+Changing one shot alters the Frobenius error by at most
+$\sqrt{10}/(3m)$. Bounded differences and the singular value
+perturbation inequality therefore give, with confidence $1-\alpha$,
+\[
+ |\widehat b-b|\le
+ r_m=\frac{\sqrt{5/2}+\sqrt{(10/3)\log(1/\alpha)}}{\sqrt m},
+ \qquad \widehat b=\sigma_{\min}(\widehat F_P).
+\]
+Thus $\max(0,\widehat b-r_m)$ is a lower bound on $\sigma(M)$.
+For six words an upper bound is $2(\widehat b+r_m)$.
+For the full-record estimator replace $P$ by $I$ and $5/2$ by
+$35/12$ since the centered variance is then at most $7/8$.
+
+\paragraph{Same-shot simulation.}
+For each support size we drew 250 detectors by orthonormalizing
+two independent standard complex Gaussian columns on a random
+subset of labels. We sampled $10{,}000$ shots per probe and gave
+the two estimators the same trials. The table reports the median
+population ratio, median absolute errors relative to the true
+$\sigma$ and counts of strictly positive 95\% lower bounds.
+\begin{center}\small
+\begin{tabular}{@{}rccccc@{}}
+\toprule
+Words & $b/\sigma$ & Pair error & Full error & Pairs positive & Full positive\\
+\midrule
+5&0.893&0.01013&0.00268&206&211\\
+6&0.921&0.00994&0.00218&236&238\\
+7&0.921&0.01130&0.00251&241&244\\
+8&0.926&0.01044&0.00254&242&247\\
+\bottomrule
+\end{tabular}
+\end{center}
+Compression preserved many positive certificates but cost precision.
+For the symmetric family at $\tau=0.05$ the pair bound was positive
+in 92 of 200 trials at this budget and all 200 at $100{,}000$ shots
+per probe. A zero lower bound is inconclusive. These are simulations.
+The recorded data in Section~\ref{sec:hardware} lack the six probes.
+
+\section{The shot limit and a test that attains it}\label{sec:shots}
+A lower bound must allow strategies that an experimenter might use
+instead of the six separate probe settings. Here a detector call
+accepts a qubit and returns the classical word. The caller may
+keep other quantum systems and choose subsequent probes adaptively.
+The post-measurement state and the environment of the detector
+are inaccessible. Calls use the same memoryless device.
+
+\begin{theorem}[Testing a gap in informational completeness]\label{th:gap}
+Fix $n\ge3$, $0<\tau\le1/4$ and $s=6$ or $7$. For detectors with
+at most $s$ active words, testing $\sigma=0$ against $\sigma\ge\tau$
+at fixed error $\alpha\in(0,1/2)$ requires and suffices to use
+$\Theta(\tau^{-2})$ calls, uniformly in $n$. The upper bound uses
+shared-shot pair counts. The lower bound allows full classical
+outputs and adaptive quantum memory.
+
+For the particular two simple hypotheses $M_0$ and $M_\tau$ from
+the symmetric family, the smallest possible miss probability with
+zero false alarms after $N$ calls is exactly $(1-4\tau^2)^N$.
+\end{theorem}
+\begin{proof}
+For the upper bound use the positive lower confidence bound from
+Section~\ref{sec:measure}. For the converse pad the two three-bit
+measurements with constant bits. Their smallest singular values
+are $0$ and $\tau$. Put $r=\sqrt{1-4\tau^2}$. A joint input with a
+memory is represented by two vectors $(x,y)$ in the memory space.
+For $M_\tau$ the four even branches are $x/2+\tau b_j y$
+with $b_j=1,-1,i,-i$, and the last branch at $111$ is $ry$.
+For $M_0$ they are $x/2$ and $y$.
+
+Purify each measurement by copying its label to an inaccessible
+register. Append a second hidden register in the state $(1,0)$
+except on the four even branches of $M_0$, where it is $(r,2\tau)$.
+The vectors are unit and the classical channels are unchanged.
+For possibly different inputs $(x,y)$ and $(x',y')$, the inner
+product after one call, null on the left, is
+\[
+ r\sum_{j=1}^4\langle x/2,x'/2+\tau b_j y'\rangle
+       +\langle y,ry'\rangle
+ =r(\langle x,x'\rangle+\langle y,y'\rangle).
+\]
+The hidden flags equalize the two input directions.
+Purify the initial state, intermediate controls and final binary
+decision by keeping discarded systems. Classical feedback becomes
+control on the recorded history. These common isometries preserve
+the overlap, including all previous hidden registers as spectators.
+A strategy stopping early can pad unused calls and ignore them.
+Thus the final purified overlap is $r^N$.
+
+Let $p$ be the false alarm probability and $q$ the miss probability.
+Cauchy--Schwarz on each decision branch yields
+\[
+ r^N\le\sqrt{(1-p)q}+\sqrt{p(1-q)}.
+\]
+The squared right side is at most $1-(1-p-q)^2$ by subtracting
+the nonnegative square
+$(\sqrt{p(1-p)}-\sqrt{q(1-q)})^2$.
+For $p,q\le\alpha$ this implies
+\[
+ (1-4\tau^2)^N\le4\alpha(1-\alpha),\qquad
+ 4N\tau^2\ge(1-2\alpha)^2 .
+\]
+The last implication uses Bernoulli's inequality.
+
+At $p=0$ we have $q\ge r^{2N}$. Use the second basis input on
+every call. Report the null precisely when every result is $111$.
+Equivalently the $11$ counts on pairs $(1,2)$ and $(2,3)$ must
+both equal $N$. This needs neither a joint histogram nor a time
+sequence. The null always passes and the alternative passes with
+probability $r^{2N}$.
+\end{proof}
+
+At $\tau=0.1$, $74$ calls suffice for a miss probability below
+$5\%$ with no false alarm in this two-detector test, and $73$ do
+not. This shortcut uses the specified null detector. A general
+non-IC detector need not output $111$ on that input.
+
+\paragraph{Sharper error estimates for the same design.}
+For the fixed five-row reference $M_\tau$, let $H=N_{001}$.
+The adjacent words $000$ and $011$ have amplitudes $x/2\pm\tau y$.
+Testing their respective common pair cells with $001$ on the null
+inputs $(\mp2\tau,1)$ and using positivity gives
+\[
+ 4\tau^2 H_{00}+H_{11}\le(1+4\tau^2)\delta .
+\]
+Thus $\|H\|\le\tr H\le(1+4\tau^2)\delta/(4\tau^2)$.
+The proof of Theorem~\ref{th:counter} now gives
+$D(M_\tau,N)\le4\|H\|+6\delta\le(\tau^{-2}+10)\delta$.
+
+One extra row improves the lower example for $W$. Suppose
+$\delta>0$ and $u=\tau+3\delta\le1/4$. Start with $M_u$ and move
+$2\delta |1\rangle\langle1|$ from $111$ to $000$. The new reference
+has six rows and $\sigma\ge u-\sqrt8\delta\ge\tau$ by the norm of
+the frame perturbation. Use the original competitor formula of
+Section~\ref{sec:condition} at $u$ with $r=1+\delta/u^2$.
+It is positive since $4(u^2+\delta)\le1$. The upper diagonal pair
+errors cancel. Lower diagonal changes in units of $\delta$ are
+$-1,1,1,1$ on the even labels and $-2$ at $111$, zero elsewhere.
+Every pair answer therefore changes by exactly $\delta$ in norm.
+The parity gap on the first input is unchanged by the transfer, so
+\[
+ W(n,\tau,\delta)\ge\frac{\delta}{(\tau+3\delta)^2+\delta}.
+\]
+Compared with the five-row lower example this triples the leading
+coefficient as $\delta\downarrow0$ at fixed $0<\tau<1/4$.
+
+\section{What the counts from the same shots can reveal}\label{sec:groups}
+
+A lab saves three pair histograms. Are these the three population
+distributions, one file of integer counts, or many files from matched
+groups of shots? The differences matter. If each panel is measured on
+fresh trials, all its sampling information is already in its marginal.
+If every panel counts the same trials, the counts can fluctuate together.
+
+\paragraph{One file of counts.}
+With fewer than $2^k$ shots, the counts through order $k$ determine the
+full empirical histogram, with no assumptions on the detector.
+Indeed two different integer histograms would have to differ positively
+on at least $2^k$ words by Lemma~\ref{lem:first}. The bound is sharp.
+One copy of each even word on $k+1$ bits and one copy of each odd word
+give identical counts, and any common extra shots preserve the ambiguity.
+This is an integer consequence of the classical support bound
+\cite{dfs,kahle}. For pairs, the first possible collision takes four shots.
+
+\paragraph{Many files.}
+Fix one probe and make independent repetitions of a file of $m\ge1$
+independent, identically distributed shots. Write $C_A$ for how often
+a specified panel answer $A$ occurs. For two answers,
+\[
+   \Pr(A\cap B)=\Pr(A)\Pr(B)+\frac{\operatorname{Cov}(C_A,C_B)}{m}.
+\]
+The $m$ equal-index terms in the product use the intersection.
+The other $m(m-1)$ terms factor. This use of aggregate fluctuations
+has precedents in joint-frequency estimation \cite{aggregate}.
+In particular the covariance of the $11$ counts on pairs $12$ and $23$
+supplies the probability of $111$.
+
+\begin{theorem}[How the choice of probes changes the threshold]\label{th:groups}
+Assume $k\ge2$, $L=2^k$ and a qubit input. All panel probabilities through
+order $k$ are known on spanning inputs. On a specified set of probes
+$\mathcal P$ also retain the joint population moments through degree
+$t\ge2$ of the matched counts, separately on each probe. Let $V$ be
+the real span of those additional density matrices. With arbitrarily
+many readers, the least row count of an IC reference admitting a
+different completion is
+\[
+\begin{array}{ll}
+ L+3 & V\text{ contains no positive definite matrix},\\
+ 2L  & V\text{ contains one but is a proper subspace},\\
+ 2^{kt}+3 & V=\operatorname{Herm}(2).
+\end{array}
+\]
+For pairs and second moments these thresholds are $7,8,19$.
+\end{theorem}
+\begin{proof}
+On each additional probe the moments are equivalent to probabilities
+through order $kt$, or all bits if fewer. Expand a product of $j$ counts
+by grouping factors that use the same shot. A partition into $b$ groups
+contributes $(m)_b$ times a product of $b$ intersection probabilities,
+where $(m)_b$ counts injections into the shots. Only the one-group term
+uses a $j$-fold intersection. Its coefficient is $m$, so induction recovers
+each such probability. Conversely all terms use at most $jk$ bits.
+Any answer on at most $jk$ bits splits into $j$ answers on at most $k$
+bits. This proves the last case by Theorem~\ref{th:ic} at order $kt$.
+
+If $V$ contains no positive definite matrix, the probes have a common
+null vector. Otherwise a finite sum would be positive definite. Rotate
+the construction of Theorem~\ref{th:ic} so its split effect is supported
+on this vector. All extra probabilities then agree, even on full words.
+The lower bound follows from the original theorem.
+
+In the middle case, positive definite data in the span suffice for
+Corollary~\ref{cor:probe} by linearity and normalization. This excludes
+ambiguity below $2L$. To attain equality, proceed as follows.
+
+Choose nonzero $H\perp V$ in the trace inner product. Orthogonality to a
+positive definite matrix makes $H$ indefinite. In its eigenbasis write
+$H=\operatorname{diag}(a,-b)$ for $a,b>0$. On each parity class of
+$k+1$ bits cycle through $z=1,i,-1,-i$ equally often. Set
+\[
+ v^+_z=(\sqrt{1-\eta},z\sqrt{\eta})^T,\qquad
+ v^-_z=(\sqrt{\eta},z\sqrt{1-\eta})^T,\qquad
+ M^\pm_z=v^\pm_z(v^\pm_z)^*/L .
+\]
+Use $+$ on even words and $-$ on odd words. For $0<\eta<1/2$
+the two class sums distinguish the diagonal entries and the phases
+distinguish both coherences. The effects sum to $I$ and have total
+rank $2L$. Put $N^\pm_z=M^\pm_z\mp uH$. The two determinants are
+\[
+  \frac{u}{L}\big((1-\eta)b-\eta a\big)-u^2ab,\qquad
+  \frac{u}{L}\big((1-\eta)a-\eta b\big)-u^2ab .
+\]
+Choose $\eta$ small enough to make both brackets positive, then take
+$u>0$ sufficiently small. Both traces and determinants are positive.
+Parity cancels on every proper panel. Each extra probe even agrees on
+every full word, since $\tr(\rho H)=0$. The competitor can be IC by
+continuity. Only the reference has a row budget.
+\end{proof}
+
+\paragraph{A finite record with no assumption about drift.}
+Theorem~\ref{th:groups} concerns exact moments. Here is a separate way
+to estimate the missing parity of a \emph{fixed} record. On shot $i$ let
+$x_i$ be the product of the first two bit signs and $y_i$ the third sign,
+with $0$ encoded by $+1$. A reader can get the sum of $x_i$ from the
+first pair table and that of $y_i$ from a second pair. Assign $n\ge4$
+recorded shots uniformly at random to equal groups of size $m<n$ dividing
+$n$, using the same assignment for both readers. Keep only their group
+sums $X_g,Y_g$. Put $X=\sum_g X_g$, $Y=\sum_g Y_g$ and $p=(m-1)/(n-1)$.
+
+\begin{proposition}[Estimating the odd fraction from grouped pairs]\label{prop:random}
+For every fixed record the following estimate is unbiased over the
+random partition, and satisfies
+\[
+ \widehat q=\frac12-\frac{\sum_g X_gY_g-pXY}{2n(1-p)},\qquad
+ \operatorname{Var}(\widehat q)\le
+ \frac{(m-1)(n-1)^2}{2n(n-3)(n-m)}.
+\]
+The bound also holds for the mean of the three choices of singleton.
+\end{proposition}
+\begin{proof}
+A shot is always grouped with itself. Two different shots share a group
+with probability $p$. Subtracting $pXY$ leaves expectation
+$(1-p)\sum_i x_i y_i$, giving the claim about the mean.
+
+Index unordered shot pairs by $e$. Let $C$ be the covariance matrix of
+their indicators of sharing a group. Each incident sum is exactly $m-1$,
+so $C$ kills the $n$ vertex incidence vectors. They are independent since
+$c_i+c_j=0$ for every pair forces every $c_i=0$. On their orthogonal
+complement $C$ is scalar. Indeed its entries depend only on the intersection
+size. For a vector $v$ in this complement the entries on pairs meeting
+$e$ in one vertex sum to $-2v_e$, and those on disjoint pairs to $v_e$.
+Dividing the trace $\binom n2 p(1-p)$ by $\binom n2-n$ gives eigenvalue
+$(n-1)p(1-p)/(n-3)$. The random part of $\sum_g X_gY_g$ has coefficients
+$x_i y_j+x_j y_i$ of magnitude at most two. Its variance is at most
+$4\binom n2$ times that eigenvalue. Scaling gives the bound. Convexity
+of squared error gives the final assertion.
+\end{proof}
+
+\section{A direct test on IBM Quantum}\label{sec:ibm}
+
+We implemented the two detectors of Section~\ref{sec:condition} on
+\texttt{ibm\_fez}. In the ideal model the input $Z+=|0\rangle$ gives
+uniform probabilities on the four even words for $M$ and on all eight
+words for $N$ ($r=2$). Every pair is uniform for both. On $Z-=|1\rangle$
+the probability of $11$ on each pair falls by $3\tau^2$. The changes
+on the other three answers are each $\tau^2$ with the opposite sign.
+
+\paragraph{Protocol.}
+We used physical qubits $22,23,16,24$ and one common circuit with
+16 controlled-Z gates. Two angles select the detector and setting.
+Three measured bits give the word directly. The fourth qubit is
+unobserved. We used no postselection or readout correction.
+After a separate 49,152-shot pilot, three jobs each ran all 36 circuits
+in shuffled order, with 8,192 shots per circuit. These are the two
+detectors at three settings on the six Pauli eigenstates, for 884,736
+main shots. Each rate below pools 24,576 shots per detector and input.
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{$11$ drop on $Z-$}&\multicolumn{2}{c}{Largest pair TV}
+&\multicolumn{3}{c}{Odd parity on $Z+$}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-8}
+$\tau$ & Ideal & Mean & $Z+$ & Six inputs & $M$ & $N$ & Gap\\
+\midrule
+0.20 &12.00&10.55&1.61&10.84&5.22&48.67&43.45\\
+0.10 & 3.00& 2.60&1.88& 2.73&5.16&48.14&42.98\\
+0.05 & 0.75& 0.79&1.66& 1.66&4.84&48.25&43.40\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent Rates are percentages and differences are percentage points,
+rounded separately. The mean uses all three pairs. Total variation
+(TV) maximizes the absolute change over \emph{all events} on a pair.
+The last row compares a best pair change of $1.66$ points with a
+$43.40$-point change on a single three-bit event. The latter ranged
+from $42.88$ to $43.90$ points across the three jobs.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=.193cm,y=.61cm,font=\small\sffamily]
+\foreach \v in {0,10,20,30,40,50} {
+ \draw[ink!14] (\v,-.38)--(\v,3.42);
+ \node[below,text=ink!85] at (\v,-.42) {\v};
+}
+\foreach \y/\name/\val/\col in
+ {3/{Bits 1 and 2}/0.57/teal,2/{Bits 1 and 3}/1.66/teal,
+  1/{Bits 2 and 3}/0.67/teal,0/{All three, odd parity}/43.40/rust}{
+ \node[anchor=east,text=ink] at (-.6,\y) {\name};
+ \fill[\col] (0,{\y-.25}) rectangle (\val,{\y+.25});
+ \node[anchor=west,text=\col] at (\val,\y) {\bfseries\val};
+}
+\end{tikzpicture}
+\caption{Change in percentage points on the same $Z+$ input at
+$\tau=0.05$, measured on \texttt{ibm\_fez}. Each pair gets its most
+favorable event. Odd parity occurred in 1,190 of 24,576 shots for $M$
+and 11,857 of 24,576 for $N$. Both calculations use the same records.}
+\label{fig:fez}
+\end{figure}
+
+\paragraph{Second processor.}
+A separate check on \texttt{ibm\_marrakesh} used 4,096 shots on each
+of the 12 circuits at $\tau=0.10$. On $Z+$ the largest pair TV was
+$3.91$ points and the odd rate rose from $6.91\%$ to $48.27\%$,
+a $41.36$-point gap. The corresponding Fez pilot gave $1.68$ and
+$42.90$ points. These are descriptive comparisons. Neither pilot
+enters the main estimates or the confidence calculation.
+
+\paragraph{Uncertainty.}
+For independent trials, Hoeffding's bound for a difference of
+two sample means of scores in $[0,1]$ gives a simultaneous 97.5\% radius of
+$\sqrt{\log(2\cdot384/0.025)/24576}$, or $2.06$ points rounded up.
+There are seven events per pair up to complements, three pairs, six
+inputs and three settings, plus three parity gaps and three mean
+drops. Each shot contributes just one score to the mean drop.
+Thus the last row permits a gap above $41$ points together with a
+pair TV below $3.72$ points on every tested input. This concerns
+shot noise. The physical effects need not have the ideal ranks, and
+the data do not establish a scaling exponent or test the photonic SIC.
+
+\paragraph{Replaying the counts in groups.}
+We randomly regrouped each main record and applied
+Proposition~\ref{prop:random} to its six one- and two-bit sign sums.
+These estimates used no three-bit count. The observed odd rate served
+as the target. This exploratory replay measures loss on the same record.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Shots per group &4&16&64&256&1,024\\
+\midrule
+Groups per circuit &2,048&512&128&32&8\\
+RMS error across 108 records (points)&0.53&1.21&2.38&4.76&11.28\\
+\bottomrule
+\end{tabular}
+\end{center}
+Grouping helps if separate readers can share group labels. If the
+full word is available at acquisition, directly counting parity is simpler
+and exact for the recorded shots.
+
+\subsection*{Can the pairs still distinguish input states?}
+
+A large error in predicting parity might suggest that the pair data tell
+us little about the input state. We can check this directly. In each
+configuration assume repeated independent trials of a single fixed
+detector with a qubit input. A preparation command may produce an
+unknown qubit density matrix. The command reaches the detector only
+through this state. In particular there is no extra level or classical
+side channel carrying the command. We do not assume a support size.
+
+\begin{proposition}[A sharp penalty for unknown qubit preparations]\label{prop:prep}
+Form the projected response matrix as in Section~\ref{sec:measure},
+using the six commanded inputs in place of ideal Pauli eigenstates.
+Write $b_*$ for its population smallest singular value. Then
+\[
+                  \sigma(M)\ge b_*/\sqrt3 .
+\]
+The universal factor $\sqrt3$ cannot be reduced.
+With probability at least $1-\alpha$ one can replace $b_*$ by
+$\max(0,\widehat b_*-r_m)$, with the same radius as for trusted probes.
+\end{proposition}
+\begin{proof}
+Let the two Bloch vectors for command axis $j$ be $a_j\pm c_j$.
+In normalized Pauli coordinates the population matrix is $PFS$, where
+\[
+     S(u,v)=\left(u,\ \tfrac u3\sum_{j=1}^3 a_j+\sum_{j=1}^3 v_j c_j\right).
+\]
+The unit ball gives $\|a_j\|^2+\|c_j\|^2\le1$. Cauchy--Schwarz bounds
+the squared norm of the vector component by $3(u^2/3+\|v\|^2)$.
+Including the scalar component gives $\|S\|\le\sqrt3$.
+If $S$ is singular then $b_*=0$. Otherwise test $PFS$ on the normalized
+inverse image under $S$ of a minimizing unit vector of $F$.
+Projection is contractive, giving $b_*\le\sqrt3\,\sigma(M)$.
+The concentration argument in Section~\ref{sec:measure} uses only
+the six output laws and the fixed coefficients of the estimator.
+
+For sharpness put four effects on the even words, indexed
+by signs $s,t=\pm1$, each equal to
+$(I+s\epsilon Z+tX/2+stY/2)/4$. These sum to $I$ and are positive for
+small $\epsilon>0$. These four columns are orthogonal. The parity projection reduces
+only the identity column, by $1/\sqrt2$. The three traceless
+column norms are $\epsilon/\sqrt2,1/(2\sqrt2),1/(2\sqrt2)$.
+For each command pair use opposite Bloch vectors. Choose the positive
+directions to be
+\[
+   c_j=(\sqrt{1-v^2}\cos\theta_j,\sqrt{1-v^2}\sin\theta_j,v),
+   \qquad \theta_j=2\pi j/3,\quad j=1,2,3 .
+\]
+The three rows of the matrix with columns $c_j$
+are orthogonal, with the $Z$ row of length $\sqrt3\,v$.
+For fixed $0<v<1$ and sufficiently small $\epsilon$ the $Z$ component
+gives the least singular value of $PFS$. Thus $b_*/\sigma(M)=\sqrt3\,v$.
+Now let $v$ tend to one.
+\end{proof}
+
+\noindent\labelhead{Result on the device.}
+We used the seven Walsh coordinates of order at most two, obtainable
+directly from pairs. Rational tests on the Gram matrix bracket each
+reported singular value to $10^{-7}$ before rounding. Allocating
+$0.025/6$ per configuration gives $r_m<0.03736$ at $m=24{,}576$.
+\begin{center}\small
+\begin{tabular}{@{}rcccc@{}}
+\toprule
+& \multicolumn{2}{c}{$\widehat b_*$ from pairs}
+&\multicolumn{2}{c}{Lower bound on $\sigma$, unknown inputs}\\
+$\tau$ & $M$ & $N$ & $M$ & $N$\\
+\midrule
+0.20&0.18621&0.18754&0.0859&0.0867\\
+0.10&0.09705&0.09416&0.0344&0.0328\\
+0.05&0.04833&0.05026&0.0063&0.0074\\
+\bottomrule
+\end{tabular}
+\end{center}
+All six lower bounds, rounded down, are positive. Together with the event
+comparisons, the simultaneous confidence level is at least 95\% under
+the stated model. This inference depends on the physical input
+dimension and stability assumptions \cite{prepare}.
+
+\paragraph{What would ideal preparation add?}
+Under the stronger assumption of exact Pauli probes, the comparison
+also extends to untested qubit states. Write an event difference as
+$H=aI+\sum_j h_j\sigma_j$, with $\sigma_j$ the three Pauli matrices.
+If both inputs on axis $j$ give absolute changes at most $u_j$, then
+$|a|+|h_j|\le u_j$. Consequently
+$\|H\|_{\rm op}=|a|+\|h\|_2\le\|u\|_2$ by squaring.
+Using each axis's largest measured pair TV plus the simultaneous
+radius gives an upper bound of $6.22$ percentage points on every
+pair event for every unassisted qubit input at $\tau=0.05$.
+This extension requires accurate preparations. The positive lower
+bounds in the table do not.
+
+\paragraph{What to save.}
+For a known three-bit detector and accessible complete words, one
+extra counter is enough to recover the empirical joint distribution.
+If the readers must keep their own pair files, match their groups of
+shots. If the goal is only to distinguish input states, the projected
+response gives a third option. On this experiment the pairs retained
+enough information to identify a qubit under the stated model even
+though they gave a poor indication of the change in odd parity.
+
+\section{Related work and scope}\label{sec:related}
+\paragraph{Signed tables.}
+Deza, Frankl and Singhi \cite[Theorem~1]{dfs} proved the support and
+positive-support lower bounds for functions of strength $t$.
+Kahle \cite[Lemma~9]{kahle} gives the real signed statement in the
+language of marginal polytopes. Ghorbani et al.\ \cite{trades} study volumes
+and affine types of trades. Hirao et al.\ \cite{null} treat real-weight
+null designs and switching, including Hamming examples.
+The scalar $2^k$ bound and parity cancellation are established ingredients.
+Our argument uses positivity and a count of transverse cells to force an
+operator table into one scalar direction. We include the proof of
+Lemma~\ref{lem:cube} to make explicit the one-sided equality condition.
+
+\paragraph{Joint measurements.}
+Haapasalo, Heinosaari and Pellonpää \cite{pieces} obtain uniqueness
+from an extremal marginal of a completely positive map.
+Guerini and Terra Cunha \cite{unique} analyze uniqueness by perturbations.
+Heinosaari and Kuramochi \cite{post} order joint observables by
+post-processing. Skrzypczyk et al.\ \cite{complexity} study how many
+outcomes a parent measurement needs. For binary qubit compatibility,
+Grinko and Uola \cite{binary} exploit Boolean Fourier analysis.
+Beneduci et al.\ \cite{mubs} obtain marginal measurements
+by partitioning the outcomes of a SIC. Our comparison in
+Theorem~\ref{th:photonic} holds the SIC and labeling fixed and
+changes which overlapping pairs an observer retains.
+The threshold results specify all overlapping panels through order $k$ on one
+fixed word space. We control a single parent's sum of ranks. The example
+in Section~\ref{sec:example} shows why this count differs from support size.
+
+\paragraph{Tomography.}
+Carmeli, Heinosaari and Toigo \cite{joint} study joint measurements
+capable of state identification. Overlapping tomography
+\cite{overlap} concerns reduced states of a composite system.
+Strict completeness in bounded-rank state tomography
+\cite{strict} also quantifies over unrestricted competitors. Our unknown
+is a labeled family of effects subject to one joint rank budget. The word bits
+describe classical readout. Even complete knowledge of the measurement
+effects leaves the post-measurement state and the underlying instrument
+undetermined.
+
+Readout experiments such as \cite{qdot} use local characterizations and
+test correlated noise models on quantum hardware. The input here may
+be one qubit with several classical output bits. A register of $n$
+measured qubits generally has dimension $2^n$, outside the qubit
+hypothesis. The role of an ancillary system in discrimination has an
+established literature \cite{discriminate}. Our use of trace distance
+bounds the observable consequences of incomplete calibration.
+
+\paragraph{Compression and statistical limits.}
+Gianani et al.\ \cite{gianani} reduce the number of probe states
+needed to certify a measurement. Here the inputs span, and the
+missing data are correlations among output bits. The projected
+least-squares estimator of Zambrano, Ramos-Calderer and Kueng
+\cite{zrk} gives a benchmark for learning a full measurement.
+Das et al.\ \cite{das} study precision through detector Fisher
+information. Ghai and Mitra \cite{ghai} quantify informational
+completeness and study its preservation. We ask whether retained
+pair tables can certify a lower singular value and whether that
+number controls reconstruction. The gap test uses a fixed support
+promise and does not estimate an arbitrary POVM in channel distance.
+
+The overlap method for adaptive strategies is related to the
+relative fidelity of Pereira, Banchi and Pirandola \cite{relative}
+and the channel query bounds of Huang et al.\ \cite{huang}.
+The distinguishing features of Theorem~\ref{th:gap} are the
+scalar overlap for this family and attainment by two counts at
+zero false alarms. Liu et al.\ \cite{liu} show why access to
+post-measurement states must be specified separately.
+
+\section{Verification and reproducibility}
+The companion Lean 4 files use complex linear rows and the functions
+$x\mapsto\sum_{j:w_j=w}|r_jx|^2$. Their independence over $\R$ agrees
+with independence of the Hermitian effects by polarization. The formal
+lower bound works on any complex vector space and requires no normalization.
+The explicit qubit witness uses $\C\times\C$ and verifies normalization
+for every input.
+
+\texttt{Probe.minimax} in \texttt{PanelProbe} proves the minimax statement for unrestricted row
+budgets in spectral coordinates, including singular probes, equality
+and saturation. In Lean a test assigns vectors $v_{wj}$ to each word
+and index, with $\sum_j\|v_{wj}\|^2\le1$ per word and both output laws
+normalized. Its loss is half the sum of the absolute quadratic-form
+differences. This includes a physical test with a reference. Purify
+the input, then for each word measure the reference in an eigenbasis
+of its output difference. The conditional input vectors give just
+such a test and the absolute differences sum to the trace norm.
+The extremizer needs only an ordinary pure input.
+
+\begin{center}\small
+\begin{tabular}{@{}p{.31\linewidth}>{\raggedright\arraybackslash}p{.64\linewidth}@{}}
+\toprule
+Lean file & Scope of the checked statements\\
+\midrule
+\texttt{PanelRows.lean} & Smallest differing panel, simultaneous signs and independent word representatives.\\
+\texttt{PanelRowBound.lean} & \texttt{common\_ray}, \texttt{row\_bound}, \texttt{equality\_support}, \texttt{one\_probe} and \texttt{six\_rows}.\\
+\texttt{SevenRows.lean} & Two normalized IC witnesses attaining the unrestricted lower bound.\\
+\texttt{PanelTrade.lean} & Minimum positive support, forced columns and uniqueness of a signed change up to scale.\\
+\texttt{PanelInterval.lean} & \texttt{classification}, \texttt{from\_cube} and \texttt{calibration}. Every point has a row realization.\\
+\texttt{PanelStability.lean} & \texttt{stability} and \texttt{linear\_stability}, in uniform quadratic-form error.\\
+\texttt{PanelFrame.lean} & Explicit independence after merging, dimension and uniform approximation.\\
+\texttt{PanelInstability.lean} & \texttt{instability} in all stated dimensions, including disjoint output laws.\\
+\texttt{PanelCounter.lean} & \texttt{sharp} constructs two IC tables attaining $8p+6\delta$ jointly on a basis input.\\
+\texttt{PanelCertificate.lean} & Normed-space inversion and single-event bounds on ordinary output laws, including \texttt{missing\_word}.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\texttt{PanelCells}, \texttt{PanelSeparation}, \texttt{PanelOrdinary}
+and \texttt{PanelTriple} derive a bound for every triple from a mass
+floor on three distinct full words for each unit vector. The three
+words may depend on the vector. \texttt{PanelRestore} groups columns
+and bounds loss on complete records. In \texttt{PanelRate}, for each
+orthonormal basis $x,y$, restrict the frame inequality to Hermitian
+matrices with zero $xx$ entry. In the remaining three real coordinates
+the squared norm is $b^2+2u^2+2v^2$. Choosing a nonzero triple of
+coefficients that annihilates two output effects yields the required
+mass floor $\tau^2/40$. The theorem \texttt{general\_rate} then proves
+an upper bound of $\min(1,6n\delta+2\cdot10^{27}\delta/\tau^2)$.
+This proof uses vector inequalities and much looser constants than
+Lemma~\ref{lem:condition}.
+
+\texttt{PanelBalanced} works directly in Hermitian coordinates. It
+checks the five-row family's positivity, normalization, exact frame
+minimum, every pair cell and the parity gap. It also checks the padding
+probabilities and the factor $1/7$ in the combined lower bound.
+The physical interpretations of these coordinate models, rank sums
+from minimal decompositions, the general IC refinement of the optimal
+probe result and the tighter spectral constants are manuscript arguments.
+The Lean results do not assert that a particular laboratory device meets
+the hypotheses.
+
+\texttt{PanelSparse} and \texttt{PanelProjection} check the sparse
+bounds (including $31$ for seven words), the parity projection and
+the exact symmetric minimum.
+\texttt{PanelObservable} proves the Pauli error bound and passes
+deterministic margins to the general rate theorem.
+\texttt{PanelMemory} proves the cross-inner-product identity,
+its iteration under overlap-preserving controls, both testing
+inequalities and the two-count optimum. Purification of a physical
+adaptive protocol, concentration and the statistical interpretation
+are manuscript arguments.
+
+\texttt{PanelReflection} and \texttt{PanelInversion} check the
+overlap identities and the algebraic inverse, including its signed
+bias. \texttt{PanelBoundary} checks positivity, ranks, pairs and
+state separation for the eight- and nine-row witnesses in Pauli
+coordinates. \texttt{PanelFourBit} checks the weight identities,
+interpolation on all words and the entry estimates from the minor
+inequalities. The tangent argument, matrix compression, passage to
+operator norm and six-row sharpening are manuscript proofs.
+\texttt{check\_inversion.py} independently checks the three-level
+construction, the six-row improvement and rational inversions and
+bias identities in dimensions two through six.
+\texttt{check\_conditioning.py} tests 7,405 minimal separating
+families up to column permutations and complementation on labeled
+supports of size at most six, and reproduces the simulations.
+
+In \texttt{PanelDual}, Lean checks the compression energy identity,
+the bound from an inverse, inequality~\eqref{eq:visible} and the
+rounding to $850$ and $4500$ given the norm estimates.
+The finite SIC certificates and the competing measurement in
+Theorem~\ref{th:photonic} use \texttt{check\_photonic.py}.
+\texttt{PanelThreeCover} and \texttt{PanelThreeExact} check the
+integer pivots, algebraic signs and cancellations for
+Theorem~\ref{th:minimum}. The file \texttt{PanelCriterion} combines
+the twenty cases, proves the abstract normalized-direction tests
+and checks the scalar inward-step and coordinate estimates.
+\texttt{check\_minimum.py} independently sums cells using the Lean
+integer tables and the three analytic constructions.
+\texttt{check\_sensitivity.py} checks the finite and dual bounds of
+Theorem~\ref{th:sensitivity} with integers and fractions.
+The identification of the matrices with abstract spaces, kernel
+geometry and propagation of grid error are manuscript arguments.
+
+The independent script \texttt{check\_threshold.py} uses exact arithmetic. It checks the qubit
+examples, 20 joint counter budgets on three probe spectra, the zero-count
+limits and the inverse-square family
+at 24 rational settings, 48 settings of the symmetric family with exact
+singular value, the interval at seventeen parameters and spanning
+constructions for dimensions two through five before the common change
+of basis. For the scalar boundary
+at $k=2$ it examines every four-point candidate positive support on three
+through five bits. A competing nonnegative law must lie in the affine hull
+of the four points, since an affine equation squared is measured by pairs.
+In affine dimension $r$ a projection onto $r$ coordinates is injective on
+the hull. Thus at most eight cube points remain. Testing the constant,
+linear and quadratic moment matrix on them finds respectively $2$ of
+$70$, $40$ of $1{,}820$ and $520$ of $35{,}960$ possible positive supports.
+All coincide with the embedded parity sides. The following count gives an independent target for these tests.
+
+\paragraph{Counting the candidate supports.}
+For $n\ge k+1$ and $k\ge2$ the number of minimum positive supports in
+Lemma~\ref{lem:cube} is $2^{n-k}\,{\left\{\begin{smallmatrix}n+1\\k+2\end{smallmatrix}\right\}}$,
+where the braces denote a Stirling number of the second kind.
+Partition the $n$ named coordinates and one marker into $k+2$ nonempty
+blocks. The marker block contains the constant coordinates. Each other
+block represents one variable, with its first coordinate as reference.
+The $n-k-1$ nonreference coordinates can each be set in two ways,
+either as constants or by choosing a sign within their prescribed block.
+The parity side supplies one more binary choice. The partition is recovered
+from the support by identifying constant columns and grouping the others
+up to complementation, since distinct source bits realize all four pairs.
+Thus there is no overcount.
+
+\paragraph{Hardware and data.}
+We acknowledge the use of IBM Quantum services \cite{ibm} for this work.
+The conclusions are the author's own and do not represent IBM.
+The programs \texttt{ibm\_analysis.py} and \texttt{ibm\_groups.py}
+reproduce Section~\ref{sec:ibm} offline. The matched-count argument
+and the experimental statistics are manuscript results.
+
+\paragraph{Disclosure.}
+AI tools contributed to the arguments, Lean formalization, literature
+search, circuit design, experimental analysis and writing. This working paper has not undergone peer
+review. The author is responsible for its claims.
+
+\begingroup\small\raggedright
+\setlength{\parskip}{0pt}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{1.5pt}\setlength{\parsep}{0pt}
+\bibitem{dfs} M. Deza, P. Frankl and N. M. Singhi.
+\href{https://link.springer.com/article/10.1007/BF02579189}{On functions of strength $t$}.
+\emph{Combinatorica} 3 (1983), 331--339.
+\bibitem{kahle} T. Kahle. Neighborliness of marginal polytopes.
+\arx{0809.0786}.
+\bibitem{trades} E. Ghorbani, S. Kamali, G. B. Khosrovshahi and D. S. Krotov.
+On the volumes and affine types of trades. \arx{1810.02296}.
+\bibitem{null} M. Hirao, K. Imamura, H. Nozaki, M. Sawa and T. Tamaru.
+Null designs and switching in polynomial spaces. \arx{2611.16178}.
+\bibitem{pieces} E. Haapasalo, T. Heinosaari and J.-P. Pellonpää.
+When do pieces determine the whole? Extremal marginals of a completely positive map.
+\arx{1209.5933}.
+\bibitem{unique} L. Guerini and M. Terra Cunha. Uniqueness of the joint measurement
+and the structure of the set of compatible quantum measurements. \arx{1711.04804}.
+\bibitem{post} T. Heinosaari and Y. Kuramochi. Post-processing minimal joint observables.
+\arx{1808.10222}.
+\bibitem{complexity} P. Skrzypczyk, M. J. Hoban, A. Belén Sainz and N. Linden.
+The complexity of compatible measurements. \arx{1908.10085}.
+\bibitem{binary} D. Grinko and R. Uola. On compatibility of binary qubit measurements.
+\arx{2407.07711}.
+\bibitem{naimark} J.-P. Pellonpää, S. Designolle and R. Uola.
+Naimark dilations of qubit POVMs and joint measurements. \arx{2208.13588}.
+\bibitem{extreme} E. Haapasalo and J.-P. Pellonpää. Effective methods for constructing
+extreme quantum observables. \arx{1809.09935}.
+\bibitem{joint} C. Carmeli, T. Heinosaari and A. Toigo.
+Informationally complete joint measurements on finite quantum systems. \arx{1111.3509}.
+\bibitem{overlap} K. Hansenne et al. Optimal overlapping tomography. \arx{2408.05730}.
+\bibitem{strict} C. H. Baldwin, I. H. Deutsch and A. Kalev.
+Strictly-complete measurements for bounded-rank quantum-state tomography.
+\arx{1605.02109}.
+\bibitem{partial} A. Wigderson and A. Yehudayoff.
+\href{https://doi.org/10.1007/s10994-015-5489-9}{Population recovery and partial identification}.
+\emph{Machine Learning} (2015, online).
+\bibitem{ddot} F. B. Maciejewski, F. Baccari, Z. Zimborás and M. Oszmaniec.
+Modeling and mitigation of cross-talk effects in readout noise with
+applications to the Quantum Approximate Optimization Algorithm.
+\arx{2101.02331}. \href{https://github.com/fbm2718/QREM/tree/407a66797360ccbbad61ec817224dab87312645b/QREM/saved_data/mitigation_on_marginals}{Public DDOT counts}.
+\bibitem{qdot} J. Tuziemski et al. Efficient reconstruction, benchmarking
+and validation of cross-talk models in readout noise in near-term
+quantum devices. \arx{2311.10661}.
+\bibitem{discriminate} Z. Puchała, Ł. Pawela, A. Krawiec and R. Kukulski.
+Strategies for optimal single-shot discrimination of quantum measurements.
+\arx{1804.05856}.
+\bibitem{mubs} R. Beneduci et al. An operational link between
+MUBs and SICs. \arx{1306.6002}.
+\bibitem{gain} V. Chandrasekaran, B. Recht, P. A. Parrilo and
+A. S. Willsky. The convex geometry of linear inverse problems.
+\arx{1012.0621}.
+\bibitem{yan} W.-Z. Yan et al. A single programmable photonic
+circuit for universal quantum measurements. \arx{2603.20085}.
+\href{https://journals.aps.org/prl/accepted/10.1103/8x23-v9n2}{Physical Review Letters}.
+\bibitem{gianani} I. Gianani et al. Compressively certifying quantum
+measurements. \arx{2007.14713}.
+\bibitem{zrk} L. Zambrano, S. Ramos-Calderer and R. Kueng.
+Fast quantum measurement tomography with optimal error bounds. \arx{2507.04500}.
+\bibitem{das} A. Das et al. Precision bounds for characterising
+quantum measurements. \arx{2512.20091}.
+\bibitem{ghai} J. Ghai and A. Mitra. Informational completeness of
+qubit measurements and IC preservability of qubit channels:
+Characterization and quantification. \arx{2606.03964}.
+\bibitem{relative} J. L. Pereira, L. Banchi and S. Pirandola.
+Bounding the benefit of adaptivity in quantum metrology using the
+relative fidelity. \arx{2104.11292}.
+\bibitem{huang} Z. Huang, J. J. Meyer, T. Nuradha and M. M. Wilde.
+Query complexities of quantum channel discrimination and estimation:
+A unified approach. \arx{2511.10832}.
+\bibitem{liu} Z. Liu, Q. Ye, Z. Cai and J. Eisert. Exponential speedup
+in measurement property learning with post-measurement states. \arx{2602.22126}.
+
+\bibitem{aggregate} G. Bernstein and D. Sheldon.
+\href{https://proceedings.mlr.press/v51/bernstein16.html}{Consistently estimating Markov chains with noisy aggregate data}.
+\emph{AISTATS}, PMLR 51 (2016).
+\bibitem{ibm} \href{https://quantum.cloud.ibm.com/}{IBM Quantum}, 2026.
+Processors \texttt{ibm\_fez} and \texttt{ibm\_marrakesh}. Qiskit 2.6.3 and Qiskit IBM Runtime 0.52.1.
+\bibitem{prepare} A. Tavakoli. Semi-device-independent certification of independent quantum state and measurement devices. \arx{2003.03859}.
+\end{thebibliography}
+\endgroup
+\end{document}

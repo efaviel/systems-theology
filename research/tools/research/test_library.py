@@ -109,7 +109,23 @@ class CollectionTests(unittest.TestCase):
     def test_paper_sources(self):
         graph = self.lib
         papers = {k for k, n in graph.nodes.items() if n["kind"] == "Paper"}
-        self.assertEqual(len(papers), 8)
+        self.assertEqual(len(papers), 9)
+        threshold = "paper:quantum-panel-reconstruction"
+        self.assertIn(threshold, papers)
+        self.assertEqual(set(graph.nodes[threshold]["areas"]), {"MAT", "PHY"})
+        self.assertEqual(
+            {dst.rsplit(".", 1)[-1] for src, kind, dst, _ in graph.edges
+             if src == threshold and kind == "cites_module"},
+            {
+                "PanelRows", "PanelRowBound", "SevenRows", "PanelTrade", "PanelInterval",
+                "PanelStability", "PanelCertificate", "PanelFrame", "PanelInstability",
+                "PanelCounter", "PanelProbe", "PanelCells", "PanelSeparation",
+                "PanelOrdinary", "PanelTriple", "PanelRestore", "PanelRate", "PanelBalanced",
+                "PanelSparse", "PanelProjection", "PanelMemory", "PanelObservable",
+                "PanelReflection", "PanelInversion", "PanelBoundary", "PanelFourBit",
+                "PanelDual", "PanelThreeCover", "PanelThreeExact", "PanelCriterion",
+            },
+        )
         self.assertEqual({src for src, kind, _, _ in graph.edges if kind == "cites_module"}, papers)
         for key in papers:
             path = library.ROOT / graph.nodes[key]["path"]

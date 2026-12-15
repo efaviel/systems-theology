@@ -8,6 +8,9 @@ This review brings together the Lean comparisons, the original research register
 
 | Question | First place to look | Further reading |
 | :-- | :-- | :-- |
+| Can two quantum states agree on every smaller panel? | [A detector that hides one direction](../physics/panel-reconstruction.md) | [Weighted grounding](grounding-incidence.md#what-changes-if-we-measure-probability) |
+| When do shared causes determine the grounding order? | [Reconstruction and its limits](grounding-incidence.md) | [Aseity](aseity-and-inverse-problems.md) |
+| Which measurement records should we keep? | [The fifth statistic](../physics/fifth-statistic.md) | [Detecting an invisible direction](../physics/calibrated-parity.md) |
 | How large must a causal set be to hide its structure? | [Observation and reconstruction](results.md#a1-reconstruction) | [Higher decks paper](../../../papers/causal-set-higher-decks/main.tex) |
 | Which threshold graphs maximize Kemeny's constant? | [Extremal problems](extensions.md#extremal-problems) | [Kemeny paper](../../../papers/kemeny-conjecture-3-13/main.tex) |
 | When can optimizing a proxy make performance worse? | [Ranking and selection](results.md#ranking-and-selection) | [Goodhart and Hall paper](../../../papers/goodhart-comonotonicity-minimax-hall/main.tex) |

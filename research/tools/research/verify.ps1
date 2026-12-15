@@ -21,6 +21,13 @@ try {
     $env:TEMP = [IO.Directory]::CreateDirectory((Join-Path $root 'build\research')).FullName
     $env:TMP = $env:TEMP
     Invoke-ResearchGate python @('-B','tools/research/check_lean_sources.py')
+    Invoke-ResearchGate python @('-B','papers/quantum-panel-reconstruction/check_threshold.py')
+    Invoke-ResearchGate python @('-B','papers/quantum-panel-reconstruction/check_inversion.py')
+    Invoke-ResearchGate python @('-B','papers/quantum-panel-reconstruction/check_photonic.py')
+    Invoke-ResearchGate python @('-B','papers/quantum-panel-reconstruction/check_minimum.py')
+    Invoke-ResearchGate python @('-B','papers/quantum-panel-reconstruction/check_sensitivity.py')
+    Invoke-ResearchGate python @('-B','papers/quantum-panel-reconstruction/ibm_analysis.py')
+    Invoke-ResearchGate python @('-B','papers/quantum-panel-reconstruction/ibm_groups.py')
     Invoke-ResearchGate python @('-B','papers/lossless-repeated-reports/sensor.py')
     Invoke-ResearchGate python @('-B','papers/lossless-repeated-reports/complexity.py')
     Invoke-ResearchGate python @('-B','papers/computational-biblical-philology-sheaves/jeremiah.py')

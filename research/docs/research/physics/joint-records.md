@@ -26,6 +26,8 @@ $$16a(1-a)b(1-b)-z^2=(d+r-2m)^2+2(d+r)U+2(2-d-r)V.$$
 
 Every summand on the right is nonnegative. A deficit of at most $\eta$ in squared contrast therefore pins the observed midpoint within $\sqrt{\eta}/2$ of $m$. Conversely, $d=m+z/2$ and $r=m-z/2$ realize every permitted value through the qubit construction. Pooling the calibration errors loses information. The pooled squared ceiling $[(a+b)(2-a-b)]^2$ agrees with the exact ceiling only when $a=b$.
 
+If a joint device exists, [how much of it can smaller groups identify?](panel-reconstruction.md) The answer depends on the total rank of the effects and on whether the device or the input state is unknown.
+
 ## The whole panel when ordinary readings agree
 
 Assume $d_{ij}=0$ for every pair. The four-rate inequalities force all $a_i$ to equal one value $a$. Put $v=4a(1-a)$. For each binary coloring $C$ of the readers, let $\delta_C(i,j)$ be one if their colors differ and zero otherwise.
