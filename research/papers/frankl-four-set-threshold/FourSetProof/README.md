@@ -22,4 +22,4 @@ The index prints the central definitions, checks 25 statements, and reports thei
 
 This standalone extract does not require the main DDF repository, its archive, or the other projects in the research library. The companion manuscript explains the proof and the larger estimate that is actually formalized for the light blocks.
 
-The revised index includes assign_two_points. It proves the local Hall assignment under the degree and configuration exclusions. Assembling all last points and deriving the degree estimates are written arguments.
+The inspection file checks 27 declarations. In the FCProjection namespace, `fcFour_subset_profile` uses one order both for the total absolute error and for the signed bounds on every subset. The older `last_point_profile` follows by projection. The theorem `fcFour_parity` sums the integral capacities at each position. The theorem `assign_two_points` proves the local Hall assignment under the degree and configuration exclusions. Assembling all last points and deriving the degree estimates are written arguments.

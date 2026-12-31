@@ -106,17 +106,19 @@ private theorem refinement {n : ℕ} (l : Fin n → ℕ) :
     exact Fin.ext (Nat.add_left_cancel eq)
   · exact ((inc _ _ h).ne eq.symm).elim
 
-/-- One ordering controls the entire sequence of induced prefix sizes.
-The left sum is the absolute error in twice the number of blocks entering
-at each point, relative to its zero-based position. -/
-theorem last_point_profile {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G)
+/-- One decreasing order gives both the total absolute error and the two
+directional bounds for every subset of destinations simultaneously. -/
+theorem fcFour_subset_profile {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G)
     (extn : HasDeficientExtension G) :
     ∃ w : Fin n → ℕ, Function.Injective w ∧
       2*(∑ x, Nat.dist (2*lastCount G w x) (earlier w x).card) + 4*G.card + n
-        ≤ n^2 + 8*finiteError n := by
+        ≤ n^2 + 8*finiteError n ∧
+      ∀ S : Finset (Fin n),
+        2 * (∑ x ∈ S, lastCount G w x) ≤ (∑ x ∈ S, (earlier w x).card) + 2 * finiteError n ∧
+        2 * (∑ x ∈ S, (earlier w x).card) + 4 * G.card + n ≤
+          4 * (∑ x ∈ S, lastCount G w x) + n^2 + 4 * finiteError n := by
   obtain ⟨l,C,sub,half,total⟩ := nonfc_stability G hu extn
   obtain ⟨w,inj,inc⟩ := refinement l
-  refine ⟨w,inj,?_⟩
   have count (x : Fin n) : (C x).card ≤ lastCount G w x := by
     unfold lastCount
     apply card_le_card_of_injOn (fun T => insert x T)
@@ -130,10 +132,12 @@ theorem last_point_profile {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G)
       have a := (mem_filter.mp (mem_filter.mp (sub x ht)).2.1).2.1
       have b := (mem_filter.mp (mem_filter.mp (sub x hU)).2.1).2.1
       simpa only [erase_insert a,erase_insert b] using congrArg (fun S => S.erase x) eq
+  have capacity (x : Fin n) : 2 * (C x).card ≤ (earlier w x).card :=
+    (half x).trans (card_le_card (inc x))
   have step (x : Fin n) :
       Nat.dist (2*lastCount G w x) (earlier w x).card + 4*(C x).card ≤
       2*lastCount G w x + (earlier w x).card := by
-    have h := (half x).trans (card_le_card (inc x))
+    have h := capacity x
     have := count x
     unfold Nat.dist
     omega
@@ -146,7 +150,31 @@ theorem last_point_profile {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G)
   have neww := earlier_sum w
   have raw := lastCount_total G w
   unfold tiedPairs at total
-  omega
+  have covered : G.card ≤ (∑ x, (C x).card) + finiteError n := by omega
+  refine ⟨w, inj, by omega, ?_⟩
+  intro S
+  -- On S use one pointwise bound, and on its complement use the other.
+  rw [← sum_add_sum_compl S] at covered neww raw
+  constructor
+  · have inside := sum_le_sum (s := S) fun x _ => capacity x
+    have outside := sum_le_sum (s := Sᶜ) fun x _ => count x
+    rw [← mul_sum] at inside
+    omega
+  · have inside := sum_le_sum (s := S) fun x _ => count x
+    have outside := sum_le_sum (s := Sᶜ) fun x _ => capacity x
+    rw [← mul_sum] at outside
+    omega
+
+/-- One ordering controls the entire sequence of induced prefix sizes.
+The left sum is the absolute error in twice the number of blocks entering
+at each point, relative to its zero-based position. -/
+theorem last_point_profile {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G)
+    (extn : HasDeficientExtension G) :
+    ∃ w : Fin n → ℕ, Function.Injective w ∧
+      2*(∑ x, Nat.dist (2*lastCount G w x) (earlier w x).card) + 4*G.card + n
+        ≤ n^2 + 8*finiteError n := by
+  obtain ⟨w, inj, bound, _⟩ := fcFour_subset_profile G hu extn
+  exact ⟨w, inj, bound⟩
 
 open Finset in
 /-- In a cleaned last-point family we can assign two actual points to
@@ -183,5 +211,65 @@ theorem assign_two_points {α : Type} [Fintype α] [DecidableEq α]
     exact card_le_card (filter_subset_filter _ sub)
   · intro M hM occ
     exact absent M hM (M.occurs_mono sub occ)
+
+/-- Sum of the integral capacities of the zero-based positions. -/
+private theorem sum_half_positions (n : ℕ) :
+    4 * (∑ j ∈ range n, j / 2) + n + 2 * (n / 2) = n ^ 2 := by
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    rw [sum_range_succ, add_sq, mul_one, one_pow]
+    omega
+
+/-- With ties broken, the earlier-set cardinalities are distinct positions below n. -/
+private theorem integral_capacity {n : ℕ} (w : Fin n → ℕ) (inj : Function.Injective w)
+    (C : Fin n → Family (Fin n)) (half : ∀ x, 2 * (C x).card ≤ (earlier w x).card) :
+    (∑ x, (C x).card) ≤ ∑ j ∈ range n, j / 2 := by
+  let pos := fun x => (earlier w x).card
+  have rev {x y : Fin n} (h : w x < w y) : pos y < pos x := by
+    apply card_lt_card
+    have sub : earlier w y ⊆ earlier w x := fun z hz =>
+      mem_filter.mpr ⟨mem_univ z, h.trans (mem_filter.mp hz).2⟩
+    exact (ssubset_iff_of_subset sub).mpr ⟨y, mem_filter.mpr ⟨mem_univ _, h⟩, by simp [earlier]⟩
+  have distinct : Function.Injective pos := by
+    intro x y eq
+    rcases lt_trichotomy (w x) (w y) with h | h | h
+    · exact ((rev h).ne eq.symm).elim
+    · exact inj h
+    · exact ((rev h).ne eq).elim
+  have within : univ.image pos ⊆ range n := by
+    intro j hj
+    obtain ⟨x, _, rfl⟩ := mem_image.mp hj
+    have sub : earlier w x ⊂ univ :=
+      (ssubset_iff_of_subset (subset_univ _)).mpr ⟨x, mem_univ _, by simp [earlier]⟩
+    simpa only [mem_range, pos, card_univ, Fintype.card_fin] using card_lt_card sub
+  calc
+    _ ≤ ∑ x, pos x / 2 := sum_le_sum fun x _ => by
+      have h := half x
+      unfold pos
+      omega
+    _ = ∑ j ∈ univ.image pos, j / 2 := by rw [sum_image distinct.injOn]
+    _ ≤ _ := sum_le_sum_of_subset within
+
+/-- At every odd position one earlier point is necessarily left unpaired. -/
+theorem fcFour_parity {n : ℕ} :
+    4 * fcFour n + n + 2 * (n / 2) ≤ n ^ 2 + 4 * finiteError n + 4 := by
+  have bound : 4 * fcFour n ≤ 4 * ((∑ j ∈ range n, j / 2) + finiteError n) + 4 := by
+    apply FCAsym.fcFour_scaled_of_nonfc
+    intro G hu nf
+    obtain ⟨l, C, _, half, total⟩ := stability_of_caps G hu nf DeckGraphs.longPathScore
+      (FCPositive.Ambient.caps G nf)
+    have retained : G.card ≤ (∑ x, (C x).card) + finiteError n := by
+      have eq : (∑ x, deficit l C x) + 2 * (∑ x, (C x).card) = ∑ x, (earlier l x).card := by
+        rw [mul_sum, ← sum_add_distrib]
+        exact sum_congr rfl fun x _ => Nat.sub_add_cancel (half x)
+      have order := earlier_sum l
+      unfold tiedPairs at total
+      omega
+    obtain ⟨w, inj, inc⟩ := refinement l
+    have cap := integral_capacity w inj C fun x => (half x).trans (card_le_card (inc x))
+    exact Nat.mul_le_mul_left 4 (retained.trans (Nat.add_le_add_right cap _))
+  have eq := sum_half_positions n
+  omega
 
 end FCProjection

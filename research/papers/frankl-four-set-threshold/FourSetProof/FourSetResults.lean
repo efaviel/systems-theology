@@ -46,8 +46,12 @@ open FourSets.Generators
 #print axioms FCProjection.nonfc_stability
 #check FCProjection.deficit_tail
 #print axioms FCProjection.deficit_tail
+#check FCProjection.fcFour_subset_profile
+#print axioms FCProjection.fcFour_subset_profile
 #check FCProjection.last_point_profile
 #print axioms FCProjection.last_point_profile
+#check FCProjection.fcFour_parity
+#print axioms FCProjection.fcFour_parity
 #check FCProjection.fcFour_finite
 #print axioms FCProjection.fcFour_finite
 #check FCProjection.nonfc_quarter

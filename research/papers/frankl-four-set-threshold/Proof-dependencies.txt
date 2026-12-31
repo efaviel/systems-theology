@@ -89,12 +89,25 @@ FCProjection.nonfc_stability {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G)
 FCProjection.deficit_tail {n : ℕ} (l : Fin n → ℕ) (C : Fin n → Family (Fin n)) (d : ℕ) :
   {x | d ≤ FCProjection.deficit l C x}.card * d ≤ ∑ x, FCProjection.deficit l C x
 'FCProjection.deficit_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.fcFour_subset_profile {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G) (extn : HasDeficientExtension G) :
+  ∃ w,
+    Function.Injective w ∧
+      2 * ∑ x, (2 * FCProjection.lastCount G w x).dist (FCProjection.earlier w x).card + 4 * Finset.card G + n ≤
+          n ^ 2 + 8 * FCProjection.finiteError n ∧
+        ∀ (S : Finset (Fin n)),
+          2 * ∑ x ∈ S, FCProjection.lastCount G w x ≤
+              ∑ x ∈ S, (FCProjection.earlier w x).card + 2 * FCProjection.finiteError n ∧
+            2 * ∑ x ∈ S, (FCProjection.earlier w x).card + 4 * Finset.card G + n ≤
+              4 * ∑ x ∈ S, FCProjection.lastCount G w x + n ^ 2 + 4 * FCProjection.finiteError n
+'FCProjection.fcFour_subset_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
 FCProjection.last_point_profile {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G) (extn : HasDeficientExtension G) :
   ∃ w,
     Function.Injective w ∧
       2 * ∑ x, (2 * FCProjection.lastCount G w x).dist (FCProjection.earlier w x).card + 4 * Finset.card G + n ≤
         n ^ 2 + 8 * FCProjection.finiteError n
 'FCProjection.last_point_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+FCProjection.fcFour_parity {n : ℕ} : 4 * fcFour n + n + 2 * (n / 2) ≤ n ^ 2 + 4 * FCProjection.finiteError n + 4
+'FCProjection.fcFour_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
 FCProjection.fcFour_finite {n : ℕ} : 4 * fcFour n + n ≤ n ^ 2 + 4 * FCProjection.finiteError n + 4
 'FCProjection.fcFour_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
 FCProjection.nonfc_quarter {n : ℕ} (G : Family (Fin n)) (hu : FourUniform G) (nf : PoonenNonFC G) :
