@@ -4,7 +4,7 @@
 
 The threshold grows as one quarter of the square of the ground-set size, up to a linear error. [Build the independent Lean project](FourSetProof/README.md) or [inspect the statements](FourSetProof/FourSetResults.lean). This result concerns a specific forcing question for four-sets.
 
-[Read the paper](paper.pdf) · [TeX source](main.tex) · [aiXiv 2612.13298](https://aixiv.online/abs/2612.13298) · [Cite](../CITATIONS.bib) · [All papers](../README.md)
+[Read the paper](paper.pdf) · [TeX source](main.tex) · [Hexagon 2612.13118](https://hexagonmath.org/2612.13118v1) · [aiXiv 2612.13298](https://aixiv.online/abs/2612.13298) · [Cite](../CITATIONS.bib) · [All papers](../README.md)
 
 **First posted 13 December 2026. Revised 31 December 2026.**
 
