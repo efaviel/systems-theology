@@ -6,7 +6,7 @@ The threshold grows as one quarter of the square of the ground-set size, up to a
 
 [Read the paper](paper.pdf) · [TeX source](main.tex) · [Cite](../CITATIONS.bib) · [All papers](../README.md)
 
-**First posted 13 December 2026. Revised 31 December 2026.** This AI-assisted working paper has not been peer reviewed.
+**First posted 13 December 2026. Revised 31 December 2026.**
 
 ## Abstract
 
