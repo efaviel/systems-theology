@@ -21,7 +21,7 @@ SUPPORT = {
     "grounding-gl-modal-collapse": [],
     "goodhart-comonotonicity-minimax-hall": ["TurnsProof"],
     "computational-biblical-philology-sheaves": ["jeremiah.py"],
-    "frankl-four-set-threshold": ["FourSetProof", "FourSetResults.lean"],
+    "frankl-four-set-threshold": ["FourSetProof", "FourSetResults.lean", "check_four_set_tables.py"],
     "lossless-repeated-reports": [
         "RepeatedReportProof", "ReportResults.lean", "complexity.py",
         "deck_design.py", "examples.py", "sensor.py",
@@ -57,8 +57,12 @@ def select(slug: str, articles: bool, bibliography: list[str]):
     if "article" in data:
         files.extend(["article.tex", "article.pdf"])
 
-    citations = [entry for entry in bibliography if f"/papers/{slug}/" in entry
-                 and ("article.pdf" not in entry or "article" in data)]
+    locations = [f"/papers/{slug}/", *(record["url"] for record in data.get("archives", []))]
+    citations = [
+        entry for entry in bibliography
+        if any(location and location in entry for location in locations)
+        and ("article.pdf" not in entry or "article" in data)
+    ]
     if len(citations) != (2 if "article" in data else 1):
         raise ValueError(f"Check the selected citations for {slug}")
     for item in files:
@@ -100,7 +104,7 @@ def main() -> None:
         guide = (source / "README.md").read_text(encoding="utf-8")
         guide = guide.replace("](../../", f"]({LIBRARY}research/")
         guide = guide.replace("](../CITATIONS.bib)", "](../../CITATIONS.bib)")
-        guide += "\n## Release records\n\n[Previously listed statements](declarations.txt)"
+        guide += "\n## Release records\n\n[Formal statements](declarations.txt)"
         if "Proof-dependencies.txt" in files:
             guide += " · [Proof dependencies](Proof-dependencies.txt)"
         guide += "\n"
