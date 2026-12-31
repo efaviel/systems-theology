@@ -1,0 +1,270 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,enumitem}
+\usepackage[hidelinks,unicode,pdfauthor={Elijah Faviel},pdftitle={When does a single root cover a grounding order?}]{hyperref}
+\setlist{nosep,topsep=4pt,leftmargin=*}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\N}{\mathbb N}
+\newcommand{\LB}{\Box(\Box p\to p)\to\Box p}
+\setlength{\emergencystretch}{1.2em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries When does a single root\\[.2em] cover a grounding order?\par}
+\vspace{6pt}Elijah Faviel\\{\small Systems Theology Research Division}\\[4pt]{\small Working paper, revision 2 \(\cdot\) December 2026}
+\end{center}
+\begin{abstract}
+A rule selects each present point that has no selected explanatory ancestor.
+Even when the selection is unique, it can contain several points.
+Conversely, a population can have just one ungrounded point while the rule has no solution.
+We ask when a given root is the sole member of a solution in a connected population closed under predecessors.
+Mark every descendant of the root that has an immediate predecessor outside the root's reach.
+The proposed singleton fails exactly when some immediate fork across this boundary has no common ancestor or there is an infinite descent through marked points.
+If all such forks join, one valuation of Löb's formula on the ancestor relation tests the singleton.
+We also prove a sharp limit on first-order description using only immediate priority and the named root.
+Local joining suffices within undirected distance two of the root.
+At distance bound three, two countable acyclic structures agree on every first-order sentence but give opposite answers, even with a unique root and uniformly short joins.
+\end{abstract}
+\noindent\textit{Keywords.} Grounding, fixed points, graph kernels, confluence, provability logic, definability
+
+\section{One solution, how many sources?}
+
+Suppose two independent grounds $r$ and $s$ each explain $x$, and there are no other links. Select a point just when it is present and none of its explanatory ancestors has been selected. With all three points present the rule forces both $r$ and $s$ in and $x$ out. There is exactly one way to make the selection. There are two sources.
+
+Now suppose we already know that $r$ is the only ungrounded point. Does that make $\{r\}$ a solution? Some point might depend on an endless sequence of grounds, none of which depends on $r$. Even connectedness and the ability to reconcile every immediate pair of grounds leave this possibility open. The question is which descents matter for \emph{this} proposed source.
+
+We use a binary relation of explanatory priority. An edge $yRx$ runs from ground to dependent. To seek an explanation one follows edges backwards. This abstraction treats a path as evidence of dependence. If $y$ and $z$ are jointly required for $x$, recording $yRx$ and $zRx$ discards the requirement that they act together. Conclusions about reachability must then be distinguished from claims of explanatory sufficiency. Compare Fine's discussion of ground \cite{fine} and Rabin and Rabern's distinction between a foundation and termination of every descent \cite[Fig.~4 and Definitions 12 and 13]{rabin}.
+
+The main test follows a particular root $r$ through the order. Mark a point if one can trace its dependence back to $r$ but a single choice of predecessor can lose every route to $r$. Theorem~\ref{r:loss} shows how an unsuccessful candidate produces either a pair of immediate grounds that cannot be reconciled or a descent visiting infinitely many marked positions. The descent may pass through unmarked points. A second result, Theorem~\ref{r:radius}, shows why the paths cannot generally be eliminated from the test. Even when two steps suffice to reconcile each immediate fork, the first-order theory of the edges and the named root can leave the answer undetermined.
+
+\section{The equation for a given population}\label{sec:equation}
+
+Let $R$ be a binary relation on a set $V$ and $P\subseteq V$ the population under study. Write $R^+$ for reachability by nonempty finite paths and $R^*$ for reachability allowing zero steps. Paths may repeat vertices. In particular, a cycle gives $xR^+x$ even if $xRx$ fails. Put $xAy$ when $yR^+x$. The modal operator on this reversed transitive relation is
+\[
+ \Box_A S=\{x\in V:\forall y\,(xAy\Rightarrow y\in S)\},
+ \qquad \Diamond_A S=V\setminus\Box_A(V\setminus S).
+\]
+We use set and formula notation interchangeably, interpreting negation as complement in $V$. Our equation for $S\subseteq V$ and its candidate solution are
+\begin{equation}\label{eq:rule}
+ S=F_P(S),\qquad F_P(S)=P\cap\Box_A\neg S,\qquad M_P=F_P(P).
+\end{equation}
+The members of $M_P$ have no present ancestor on a nonempty path. A \emph{root} is a present point with no immediate predecessor in $V$. A root belongs to $M_P$ since any nonempty path into it would have a last edge. A set $T$ \emph{covers} $P$ if each $x\in P$ has some $t\in T$ with $tR^*x$.
+
+The order of operations matters. We form paths in $V$ before restricting their endpoints to $P$. On $0\to1\to2$ with just $0,2$ present, point $2$ still sees $0$. With just $1,2$ present, $M_P=\{1\}$ although neither present point is a root. Precisely what is needed for $M_P$ to consist of the roots is that every present point with a predecessor have \emph{some} present ancestor on a nonempty path. A useful sufficient condition is \emph{backward preservation}, meaning that $yRx$ and $x\in P$ imply $y\in P$.
+
+The equation describes a kernel of the graph with edges $A$ between members of $P$. No edge has both endpoints in the kernel, and every other present point has an edge to the kernel \cite[Sec.~2]{bezem}. In the opposite orientation, Chang and Chang \cite[pp.~469--470]{chang} prove uniqueness of the stable set in their order setting by transitivity. Their existence theorem imposes an additional chain condition. Substitution gives the exact coverage test below. We give the argument also for relations that admit cycles.
+
+\begin{proposition}[Coverage and a single valuation]\label{r:coverage}
+Every solution of \eqref{eq:rule} equals $M_P$. The following statements are equivalent.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item There exists a solution.
+\item $M_P$ covers $P$.
+\item Löb's formula $\LB$ holds throughout $V$ at the valuation $p=V\setminus P$, with box interpreted by $A$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+A solution $S$ lies in $P$, so every point in $M_P$ belongs to $S$. Suppose $x\in S$ has a present ancestor $y$ with $xAy$. The equation at $x$ excludes $y$ from $S$. The equation at $y$ now gives $yAz$ for some $z\in S$. Transitivity gives $xAz$, a contradiction. Thus $S=M_P$. This candidate already selects each of its own members on the next evaluation. It excludes every other present point precisely when each such point has a member of $M_P$ as an ancestor.
+
+At the stated valuation, contraposition and modal duality rewrite Löb's formula as
+\[
+ \Diamond_A P\ \longrightarrow\ \Diamond_A(P\cap\Box_A\neg P)
+                          .
+\]
+If it holds everywhere then every $x\in P\setminus M_P$ sees a member of $M_P$. Each member of $M_P$ covers itself. Conversely, if $xAy$ and $y\in P$, coverage gives $m\in M_P$ with $mR^*y$. Concatenation gives $xAm$, even when $x$ is absent. This proves the formula throughout $V$.
+\end{proof}
+
+\begin{proposition}[Changing the population]\label{r:scope}
+With $R$ fixed, solvability for every backward-preserved $P$ is equivalent to coverage of $V$ by its predecessor-free points. Solvability for every subset $P$ is equivalent to well-foundedness of $R$, hence to validity of Löb's formula on $(V,A)$ for every valuation.
+\end{proposition}
+\begin{proof}
+For the first claim take $P=V$ for necessity. Conversely, a path ending in a backward-preserved population stays in it, so the covering roots remain available there.
+
+If all populations admit solutions, Proposition~\ref{r:coverage} gives each nonempty subset a member with no predecessor in that subset. This is well-foundedness. Conversely, well-foundedness passes to $R^+$. Indeed, a nonempty subset with no $R^+$-minimal member would yield by dependent choice an infinite sequence of nonempty paths between successive members. Concatenating them in the predecessor direction contradicts well-foundedness of $R$. For each $x\in P$ take an $R^+$-minimal member of $\{y\in P:yR^*x\}$. Any present ancestor of this member would lie in the same set. The chosen member therefore belongs to $M_P$ and covers $x$. Finally, $V\setminus P$ ranges over all valuations of $p$ as $P$ ranges over all subsets.
+\end{proof}
+
+On $\N=\{0,1,\ldots\}$ let $aRb$ mean that $b>0$ and either $a=0$ or $a>b$. Every positive integer has $0$ as a direct ground. The descent $1,2,3,\ldots$ can continue forever, yet $\{0\}$ solves the equation on the full domain. Every nonempty backward-preserved population contains $0$. Taking just the positive integers leaves no member of $M_P$ and no solution. This order gives a binary instance of the distinction in \cite[Fig.~4]{rabin}.
+
+The syntactic fixed-point theorem for provability logic \cite{boolos,sambin} concerns formulas in which every occurrence of the unknown lies under a modal operator. For \eqref{eq:rule} the candidate formula is $P\land\Box_A\neg P$, with extension $M_P$. Proposition~\ref{r:coverage} asks whether this candidate actually works for one interpretation on a given transitive frame, even when other valuations on that frame refute Löb's formula.
+
+\section{A test for one proposed source}\label{sec:single}
+
+For this section assume that $P$ is backward preserved, its undirected graph of immediate edges is connected, and $r$ is a root. No coverage or termination assumption is in force. Write
+\[
+ \begin{aligned}
+ D_r&=\{x\in P:rR^*x\},\\
+ L_r&=\{x\in D_r:\exists b\,(bRx\ \land\ b\notin D_r)\}.
+ \end{aligned}
+\]
+Thus $D_r$ is the set of present descendants of $r$, including $r$. We call the members of $L_r$ \emph{marked points}. An immediate fork $aRx$, $bRx$ at a present $x$ is \emph{mixed} if $a\in D_r$ and $b\notin D_r$, after interchanging the two if necessary. It \emph{joins} if there is a common ancestor $c$ with $cR^*a$ and $cR^*b$. Local joining means that every immediate fork at a present point joins.
+
+\begin{theorem}[Two obstructions to a singleton solution]\label{r:loss}
+The set $\{r\}$ fails to solve \eqref{eq:rule} if and only if at least one of the following occurs.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item A mixed fork has no common ancestor.
+\item There are $x_0,x_1,\ldots\in L_r$ with $x_{i+1}R^+x_i$ for all $i$.
+\end{enumerate}
+Equivalently, $\{r\}$ solves \eqref{eq:rule} if and only if every mixed fork joins and $S=F_{L_r}(S)$ has a solution. In this last test one may replace solvability by truth of Löb's formula everywhere at $p=V\setminus L_r$.
+\end{theorem}
+\begin{proof}
+Because $r$ has no predecessor, $F_P(\{r\})=\{r\}\cup(P\setminus D_r)$. Hence the proposed singleton works precisely when $D_r=P$. This is equivalent to $L_r=\varnothing$. Indeed, if a present point lies outside $D_r$, take an undirected path from $r$ to it in $P$. Its first edge leaving $D_r$ must point \emph{into} $D_r$, since a forward step to a present point preserves membership. The inside endpoint is marked. Conversely a mark exhibits an outside predecessor, which is present by backward preservation.
+
+Take any $x\in L_r$. It differs from $r$. The last edge $aRx$ of a path from $r$ and an edge $bRx$ witnessing the mark form a mixed fork. Suppose it joins at $c$. Then $c\notin D_r$, since otherwise $b$ would belong to $D_r$. On a path from $c$ to $a$, all vertices are present. Let $y$ be its first vertex in $D_r$. Its preceding vertex witnesses $y\in L_r$. Appending the edge $aRx$ gives $yR^+x$, even if $y=a$.
+
+If all mixed forks join, every mark therefore has a marked ancestor along a nonempty path. Starting at any mark, dependent choice gives the sequence in (ii). Conversely (ii) supplies a mark directly, and the vertex of any mixed fork is marked. This proves the first assertion.
+
+With every mixed fork joinable, $M_{L_r}$ is empty by the preceding path argument. By Proposition~\ref{r:coverage}, $F_{L_r}$ then has a solution precisely when $L_r$ is empty, and the single valuation stated in the theorem tests that same condition.
+\end{proof}
+
+The test need not yield a finite search procedure. Determining the marks already requires reachability information. The descent in (ii) stays within $D_r$ and visits points at which a step \emph{could} leave $D_r$. It need never take such a step. In an acyclic graph its marked points are distinct. In the presence of cycles they can recur.
+
+For the opening graph $r\to x\leftarrow s$ one has $L_r=\{x\}$. The equation with this new population has the solution $\{x\}$. The two roots have no common ancestor, so the mixed-fork clause is indispensable. The next two examples explain the other clause.
+
+\subsection{A unique solution with two members}
+
+\begin{proposition}[Alternating roots]\label{r:two-roots}
+An acyclic connected graph can have local joining and coverage by roots while its unique solution contains two roots. For either candidate the marked points admit an infinite descent, although no direct edge joins two marks.
+\end{proposition}
+\begin{proof}
+Use the alternating example from abstract rewriting \cite{alternating}, with arrows reversed to show priority. All points are present. The only edges are $v_{n+1}Rv_n$ for $n\ge0$, together with $eRv_{2j}$ and $oRv_{2j+1}$ for $j\ge0$. In the display each occurrence of $e$ names the same root, as does each occurrence of $o$. Boxes mark $L_e$.
+\begin{equation}\label{eq:alternating}
+\begin{array}{@{}*{13}{c}@{}}
+ e && && e && && e && &&\\[-2pt]
+ \downarrow && && \downarrow && && \downarrow && &&\\
+ v_0 &\leftarrow& \boxed{v_1} &\leftarrow& v_2 &\leftarrow&
+ \boxed{v_3} &\leftarrow& v_4 &\leftarrow& \boxed{v_5} &\leftarrow& \cdots\\
+ && \uparrow && && \uparrow && && \uparrow &&\\[-2pt]
+ && o && && o && && o &&
+\end{array}
+\end{equation}
+No edge enters a root and every horizontal step decreases the index, so there is no cycle. Both roots reach every $v_n$, giving connectedness and coverage. At $v_n$ the parity root also reaches $v_{n+1}$ through $v_{n+2}$, so the fork joins at that root. Proposition~\ref{r:coverage} gives the unique solution $\{e,o\}$.
+
+For $r=e$ the only point outside $D_e$ is $o$, so exactly the odd levels are marked. In \eqref{eq:alternating} the path $v_3\to v_2\to v_1$ relates successive marks by $R^+$. All direct edges between marks disappear if we restrict first. For $r=o$ the even levels play the same role.
+\end{proof}
+
+\subsection{One root and no solution}
+
+\begin{proposition}[An uncovered chain]\label{r:uncovered}
+An acyclic connected graph can have local joining and exactly one root while the equation has no solution.
+\end{proposition}
+\begin{proof}
+Keep the $v$-chain and the even root $e$ in \eqref{eq:alternating}. Replace $o$ by a second chain with $u_{n+1}Ru_n$ for every $n\ge0$. At each odd $n$ replace $oRv_n$ by $u_{n+1}Rv_n$. There are no other edges. Every point remains present.
+
+The only links between the chains point from the $u$-chain into the $v$-chain. Thus the graph is connected and acyclic. An even fork still joins at $e$. At odd $n$ the two predecessors $v_{n+1}$ and $u_{n+1}$ have common ancestor $u_{n+3}$, via $v_{n+2}$ and $u_{n+2}$ respectively. There are no forks with distinct predecessors on the $u$-chain. The only root is $e$, which reaches every $v_n$ and no $u_n$. Hence $M_P=\{e\}$ fails to cover $P$, and Proposition~\ref{r:coverage} excludes a solution.
+\end{proof}
+
+Relative to $e$, the same odd levels are marked in both examples. An infinite descent of marks diagnoses failure of the candidate in each case. To tell whether another set solves the equation one must also ask whether the present minima cover the population.
+
+\section{What confluence adds}\label{sec:join}
+
+Suppose $P$ is nonempty and backward preserved. \emph{Confluence} asks that for every $x\in P$ and every $aR^*x$, $bR^*x$, there be $c$ with $cR^*a$ and $cR^*b$. Reading edges backwards as reductions, roots are normal forms, coverage by roots is weak normalization, and local joining is local confluence \cite{newman,ivanov}. This terminology explains why the length of a fork matters.
+
+\begin{theorem}[Confluence and coverage]\label{r:confluence}
+If the roots cover $P$, there is exactly one root if and only if $P$ is connected and confluence holds. Given connectedness, confluence and even one known root, coverage follows.
+\end{theorem}
+\begin{proof}
+One covering root connects every pair of present points and joins any two ancestors at that root. For the converse take a root $r$. If $rR^*x$ and $aRx$ with $x$ present, confluence gives a common ancestor of $r$ and $a$. The only ancestor of $r$ is $r$ itself. Hence $rR^*a$. Reachability from $r$ now persists in both directions along any undirected present path. Connectedness gives $D_r=P$, which supplies coverage and precludes a second root. Under the original coverage assumption, nonemptiness supplies the starting root.
+\end{proof}
+
+\begin{corollary}[The terminating case]\label{r:unity}
+Assume $R$ is well founded. Then $P$ has exactly one root if and only if it is connected and local joining holds.
+\end{corollary}
+\begin{proof}
+By Proposition~\ref{r:scope}, roots cover $P$. A unique root therefore gives connectedness and confluence. In the other direction pick any root. Local joining excludes the first obstruction in Theorem~\ref{r:loss}, and well-foundedness excludes the second. The root reaches every present point and is unique. This is the terminating case of Newman's lemma \cite{newman} applied to a connected population.
+\end{proof}
+
+\section{How much can the immediate edges express?}\label{sec:radius}
+
+The equation uses the transitive closure of the priority relation. Could a theory mentioning only immediate priority and the proposed source settle the same question? Endrullis, Klop and Overbeek \cite[Theorems 3.16 and 3.17]{eko} establish first-order inexpressibility of confluence and weak normalization on general abstract rewrite systems. Their examples compare disjoint unions. Here we ask what happens \emph{within} connected orders with a unique named root and uniformly short joins.
+
+Let $P=V$. Work in first-order logic with equality, one binary relation $R$ and one constant $r$. We measure distance from $r$ in the undirected graph. A witness to $rR^*x$ must follow the direction of every edge. Say that a fork $aRx$, $bRx$ \emph{joins within two steps} if some $c$ reaches $a$ and $b$ by directed paths of length at most two each, allowing length zero.
+
+\begin{theorem}[A sharp distance bound]\label{r:radius}
+If $r$ is a root, all immediate forks join and every vertex is within undirected distance two of $r$, then $\{r\}$ solves \eqref{eq:rule}.
+
+At distance bound three there are two countable structures with the same complete first-order theory in $(R,r)$, only one of which has $\{r\}$ as a solution. Both structures are acyclic, have $r$ as their only root, have at most two immediate predecessors per vertex and join every immediate fork within two steps. Consequently neither singleton solvability nor its negation can be defined on that class by any set of first-order sentences in $(R,r)$.
+\end{theorem}
+\begin{proof}
+Any edge incident to $r$ points outwards. At distance two the only possibilities are $r\to a\to x$ and $r\to a\leftarrow x$, where arrows denote $R$. The first gives a directed path. In the second, joining the fork at $a$ gives a common ancestor of $r$ and $x$, necessarily $r$. Thus $r$ reaches every vertex.
+
+For the second claim construct a finite graph for each integer $m\ge1$ with vertices
+\[
+ r,\quad v_0,\ldots,v_{2m},\quad w_0,\ldots,w_{m-1}.
+\]
+The full edge list is
+\begin{equation}\label{eq:blocks}
+\begin{aligned}
+ v_{i+1} R v_i &\quad(0\le i<2m), & r R v_{2j}&\quad(0\le j\le m),\\
+ w_{j+1} R w_j &\quad(0\le j<m-1), & w_j R v_{2j+1}&\quad(0\le j<m),\\
+ r R w_{m-1}. &&
+\end{aligned}
+\end{equation}
+For $m=3$, the following display repeats the label $r$ for the same vertex. The bottom row is the only directed route from $r$ to $w_0$.
+\[
+\begin{array}{@{}*{13}{c}@{}}
+ r && && r && && r && && r\\[-2pt]
+ \downarrow && && \downarrow && && \downarrow && && \downarrow\\
+ v_0 &\leftarrow& v_1 &\leftarrow& v_2 &\leftarrow& v_3 &\leftarrow&
+ v_4 &\leftarrow& v_5 &\leftarrow& v_6\\
+ && \uparrow && && \uparrow && && \uparrow &&\\[-2pt]
+ && w_0 &\multicolumn{3}{c}{\longleftarrow}& w_1
+ &\multicolumn{3}{c}{\longleftarrow}& w_2 &\leftarrow& r
+\end{array}
+\]
+Each graph is acyclic. Edges decrease indices within a chain and can pass only from the $w$-chain to the $v$-chain. The root reaches every vertex. Each $v_{2j}$ is adjacent to $r$, each $v_{2j+1}$ to $v_{2j}$ and each $w_j$ to $v_{2j+1}$. Thus the undirected distance bound is three. Reaching $w_0$ from $r$ requires the whole $w$-chain, a path of length $m$.
+
+Only the $v$-vertices can have two predecessors. At $v_{2j}$ with $j<m$ the predecessors are $r$ and $v_{2j+1}$, and $r$ reaches the latter via $v_{2j+2}$. At $v_{2j+1}$ with $j<m-1$ the predecessors are $w_j$ and $v_{2j+2}$. Their common ancestor $w_{j+1}$ reaches the first in one step and the second via $v_{2j+3}$ in two. For $j=m-1$ the last odd fork joins at $r$ in one step on each side. This also covers $m=1$.
+
+Take one copy of each finite graph, identifying just their roots, to obtain a countable structure $\mathcal A$. No new fork or cycle arises since $r$ has no predecessor. Every vertex is reachable from $r$, so $\{r\}$ solves the equation. The directed distances from $r$ are unbounded.
+
+For each $k\ge0$ let $\delta_k(r,z)$ express existence of a directed path of length at most $k$, a finite disjunction starting with $r=z$. Expand the language by a fresh constant $b$. The theory
+\[
+ \operatorname{Th}(\mathcal A)\ \cup\
+ \{\neg\delta_k(r,b):k\ge0\}
+\]
+is finitely satisfiable in expansions of $\mathcal A$. Interpret $b$ by $w_0$ in a copy with $m$ larger than all indices in the finite part. Compactness and downward Löwenheim--Skolem give a countable model. Forget $b$ to obtain $\mathcal B\equiv\mathcal A$.
+
+The root condition, the predecessor bound, the distance bound and the bounded joining condition are first-order. Acyclicity is a set of first-order sentences excluding closed walks of each positive length. All these conditions transfer to $\mathcal B$. The former interpretation of $b$ is unreachable by any finite directed path from $r$. Thus $\{r\}$ fails in $\mathcal B$, even though every first-order sentence in the original language agrees between the structures.
+\end{proof}
+
+In both structures confluence, root coverage and singleton solvability are equivalent by Theorem~\ref{r:confluence}. For the language of immediate edges the crucial distinction is between a bound on the length of each local join and a bound on directed distances from the root. Only the latter would let us replace $rR^*x$ by a fixed finite disjunction. In $\mathcal B$ the second obstruction of Theorem~\ref{r:loss} must occur, since every immediate fork joins. The example requires an infinite domain. On finite acyclic graphs every point has a root below it. If reachability is itself part of the language, the single assertion $\forall x\, rR^*x$ settles the question when $P=V$ and $r$ is a root.
+
+\section{Interpreting a source}
+
+There are two reasons to specify the population in a claim about a single source. First, a change of population can conceal a dependence. In the three-point chain of Section~\ref{sec:equation}, removing the first point from the population made the second a selected point while leaving its predecessor in the underlying order. Second, even after closure under predecessors has secured the intended meaning of a root, the existence of just one such point leaves open whether the rest of the population descends to it. Theorem~\ref{r:loss} identifies where to look for that failure. Theorem~\ref{r:radius} shows that even the complete first-order theory of immediate priority can leave it unresolved.
+
+The distinction also affects claims about the scope of an explanation. In the present model the root belongs to the population. It covers itself by a path of length zero, which supplies no edge of self-grounding. Lucero \cite{lucero} considers an explanation of there being any beings at all. A proof that each other member of a specified population depends on one of its members leaves that further question open. The model supplies no additional object or fact representing the existence of the population as a whole.
+
+\section*{Statements and Declarations}
+\paragraph{Use of artificial intelligence.}
+AI assistance was used in mathematical exploration and Lean formalization. OpenAI Codex, including GPT-6.3 Astra in this revision, helped check the arguments against the formal statements, investigate prior work, develop the distance-bound argument, draft the text and typeset the diagrams. The proof of Theorem~\ref{r:radius} is a written argument outside the formalization. Responsibility for the claims, references and interpretation rests with the author.
+
+\paragraph{Data availability.}
+All graph constructions and proofs appear in the article.
+
+\begin{thebibliography}{99}\raggedright
+
+\bibitem{fine} Fine, K. (2012). Guide to ground. In F. Correia \& B. Schnieder (Eds.), \emph{Metaphysical grounding} (pp.~37--80). Cambridge University Press. \url{https://doi.org/10.1017/CBO9781139149136.002}
+
+\bibitem{rabin} Rabin, G. O., \& Rabern, B. (2016). Well founding grounding grounding. \emph{Journal of Philosophical Logic, 45}(4), 349--379. \url{https://doi.org/10.1007/s10992-015-9376-4}
+
+\bibitem{bezem} Bezem, M., Grabmayer, C., \& Walicki, M. (2012). Expressive power of digraph solvability. \emph{Annals of Pure and Applied Logic, 163}(3), 200--213. \url{https://doi.org/10.1016/j.apal.2011.08.004}
+
+\bibitem{chang} Chang, C., \& Chang, G. J. (1991). An existence theorem for abstract stable sets. \emph{Journal of the Australian Mathematical Society, Series A, 51}(3), 468--472. \url{https://doi.org/10.1017/S1446788700034625}
+
+\bibitem{boolos} Boolos, G. (1993). \emph{The logic of provability}. Cambridge University Press. \url{https://doi.org/10.1017/CBO9780511625183}
+
+\bibitem{sambin} Sambin, G. (1976). An effective fixed-point theorem in intuitionistic diagonalizable algebras. \emph{Studia Logica, 35}(4), 345--361. \url{https://doi.org/10.1007/BF02123402}
+
+\bibitem{alternating} Algorithm contributors. (2026). Local confluence. In \emph{Algorithm}, examples and non-examples. Retrieved December 13, 2026, from \url{https://algorithm.tamnd.com/local-confluence/}
+
+\bibitem{newman} Newman, M. H. A. (1942). On theories with a combinatorial definition of “equivalence.” \emph{Annals of Mathematics, 43}(2), 223--243. \url{https://doi.org/10.2307/1968867}
+
+\bibitem{ivanov} Ivanov, I. (2023). Generalized Newman's lemma for discrete and continuous systems. In \emph{8th International Conference on Formal Structures for Computation and Deduction}, LIPIcs 260, Article 9. \url{https://doi.org/10.4230/LIPIcs.FSCD.2023.9}
+
+\bibitem{eko} Endrullis, J., Klop, J. W., \& Overbeek, R. (2020). Decreasing diagrams for confluence and commutation. \emph{Logical Methods in Computer Science, 16}(1), Article 23. \url{https://doi.org/10.23638/LMCS-16(1:23)2020}
+
+\bibitem{lucero} Lucero, J. C. (2026). The ground of beings cannot be a being: A grounding-theoretic argument. \emph{International Journal for Philosophy of Religion}. \url{https://doi.org/10.1007/s11153-026-10013-9}
+\end{thebibliography}
+\end{document}

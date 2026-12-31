@@ -1,0 +1,16 @@
+FourPolicyTurns.counterexample :
+  (∀ (x : ℝ), 0 < x → (∀ (i : Fin 4), 0 < FourPolicyTurns.law x i) ∧ ∑ i, FourPolicyTurns.law x i = 1) ∧
+    (∀ (x y : ℝ),
+        0 < x →
+          x < y →
+            ∀ (i j : Fin 4),
+              i < j →
+                FourPolicyTurns.law x i * FourPolicyTurns.law y j - FourPolicyTurns.law x j * FourPolicyTurns.law y i >
+                  0) ∧
+      (∀ (x : ℝ),
+          0 < x →
+            ∀ (i : Fin 4), HasDerivAt (fun t => Real.log (FourPolicyTurns.law t i)) (FourPolicyTurns.score x i) x) ∧
+        (∀ (x : ℝ), 0 < x → StrictMono fun i => deriv (fun t => Real.log (FourPolicyTurns.law t i)) x) ∧
+          (∀ (i : Fin 4), 0 ≤ FourPolicyTurns.reward i ∧ FourPolicyTurns.reward i ≤ 1) ∧
+            0 < deriv FourPolicyTurns.mean 2 ∧ deriv FourPolicyTurns.mean 4 < 0 ∧ 0 < deriv FourPolicyTurns.mean 8
+'FourPolicyTurns.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

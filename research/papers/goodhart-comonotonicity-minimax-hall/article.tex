@@ -1,0 +1,485 @@
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\IfFileExists{../../shared/fonts/FreeSerif.otf}{\setmainfont{FreeSerif.otf}[Path=../../shared/fonts/,BoldFont=FreeSerifBold.otf,ItalicFont=FreeSerifItalic.otf,BoldItalicFont=FreeSerifBoldItalic.otf]}{\IfFontExistsTF{FreeSerif}{\setmainfont{FreeSerif}}{}}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[round,authoryear]{natbib}
+\renewcommand{\bibfont}{\small}
+\setlength{\bibsep}{3pt plus 1pt}
+\usepackage{tikz}
+\definecolor{inkblue}{RGB}{18,65,108}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdfauthor={Elijah Faviel},pdftitle={When proxy optimization reverses a gain}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem*{definition}{Definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\KL}{D_{\mathrm{KL}}}
+\newcommand{\Cov}{\operatorname{Cov}}
+
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\title{When proxy optimization reverses a gain\\[5pt]
+\large Sharp bounds for finite exponential tilts}
+\author{Elijah Faviel\\ \normalsize Systems Theology Research Division}
+\date{\small Working paper, revision 2 \(\cdot\) December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A decision maker increases the weight placed on a proxy score when choosing among finitely many policies. Can an early improvement in the true payoff be followed by a loss below the starting value? Under exponential tilting, some full-support prior produces this reversal exactly when three policies in strictly increasing proxy order have a middle payoff greater than both outer payoffs. Tied proxy scores are allowed. The prior matters even when the starting payoff is known. For a prescribed baseline, two pressures and a minimum final loss, we show that the largest compatible positive intermediate gain is attained on three policies. We give a formula for the sharp bound when the final payoff returns to baseline. We also determine how many changes of direction a fixed score table can support as the prior varies. The answer depends on the longest alternating sequence of payoffs across distinct proxy levels. Four policies suffice for two changes of direction despite strict likelihood-ratio ordering and an increasing log score. This example identifies the limit of a proposed single-extremum criterion for proxy optimization.
+\end{abstract}
+\noindent\textbf{Keywords}\quad Proxy optimization, exponential tilting, decision under uncertainty, reward overoptimization, total positivity.
+
+\section{Introduction}
+
+Suppose three policies receive proxy scores $0,1,2$ and only the middle policy delivers a unit of true payoff. A decision maker starts with probabilities $(4,1,1)/6$. Doubling the relative weight for each extra point of proxy score raises the expected payoff from $1/6$ to $1/5$. Doubling the odds per point again erases the gain. A third doubling brings the payoff down to $2/19$. Swap the probabilities of the two outer policies and the same baseline gives way to immediate decline. The proxy scores, the true payoffs and the starting mean are identical in the two cases.
+
+Three questions arise if the initial probabilities are uncertain. Which score tables allow a gain that later turns into a loss? How large can the gain be if a specified loss is to follow? How often can the direction of change reverse? Throughout, the decision maker reweights fixed alternatives by an exponential function of their proxy scores. This is the optimal distribution when the cost of departing from an initial law is proportional to relative entropy. Expected proxy score then increases with the pressure whenever the occupied scores differ.
+
+A single pair in the wrong order permits an immediate loss. Theorem~\ref{reversal-iff} shows why a gain followed by loss needs three distinct levels. It also shows that finding a peak along \emph{any} path, even one that stays above its starting value, implies that \emph{some} full-support path drops below its own baseline after improving. The two paths may use different priors. Theorem~\ref{maxgain} reduces the sharp gain calculation to triples even for a large table. Theorem~\ref{variation} determines the attainable number of turns. It separates a property of the payoff sequence from properties of the probability law alone.
+
+\subsection{Related work}
+
+\citet{skalse} compare proxy and true returns across policies. \citet{gao} estimate how a reference reward changes under optimization of a learned proxy. \citet{karwowski} study the geometry of proxy optimization in Markov decision processes and give an early stopping method. Our policies are a finite list of alternatives whose scores are given. We compare mixtures linked by a common tilt. This restriction makes the initial distribution a parameter of the decision problem. Neither a score table nor a prior alone specifies the trajectory of an arbitrary training algorithm.
+
+\citet{khalaf} study inference-time selection and the exponential tilt associated with relative-entropy regularization. Their Theorems~1 and~4 propose distributional conditions for a single extremum. Section~\ref{turns} checks the conditions on two examples. The discrete one uses a finite exponential family. The density example takes the largest of independent uniform draws. Both allow more than one turn.
+
+\citet{kvz} treat shape preservation for ratios of transforms. In their \href{https://arxiv.org/abs/2408.01755v2}{preprint}, Theorem~2.5 and the second example in Section~3 cover the exponential kernel. In our notation the coefficient ratios after grouping ties are the conditional mean payoffs. If these means decrease and then increase, the shape-preservation result rules out a strict peak in their transformed mean. This accounts for the necessity direction of the peak test. We give a direct finite proof, construct a positive prior for the converse, and derive a sharp bound on the size of a reversible gain. The count of turns uses the derivative construction of \citet{carnicer} together with a choice of prior that realizes every available change of direction.
+
+\section{Which score tables admit a reversal?}
+
+\begin{definition}
+Let $I$ be a finite nonempty set of policies. Each $i\in I$ has a proxy score $P_i\in\R$ and a true payoff $V_i\in\R$. A prior $\pi$ is a probability law on $I$. It is \emph{strict} if it gives positive mass to every policy. For pressure $\beta\in\R$ define
+\[
+ w_i(\beta)=\pi_i e^{\beta P_i},\qquad
+ Z_\beta=\sum_i w_i(\beta),\qquad q_{\beta i}=\frac{w_i(\beta)}{Z_\beta},
+ \qquad m(\beta)=\sum_i q_{\beta i} V_i .
+\]
+Proxy and value are \emph{comonotone} if $P_i<P_j$ implies $V_i\le V_j$. A proxy tie places no constraint on the two values. Write $D_{ij}=(V_i-V_j)(P_i-P_j)$.
+\end{definition}
+
+We study the positive-pressure path from $q_0=\pi$. A \emph{reversal} means that $m(b)>m(0)>m(d)$ for some $0<b<d$. A \emph{peak comparison} is the weaker requirement $m(b)>\max\{m(a),m(c)\}$ for $0\le a<b<c$. It need not involve a loss below baseline. Neither definition requires that $b$ itself be a stationary point.
+
+\begin{lemma}[Response to Gibbs pressure]\label{cov}
+For any prior, $m$ is differentiable and
+\[
+ m'(\beta)=\Cov_{q_\beta}(V,P)
+ =\frac{1}{2Z_\beta^2}\sum_{i,j}w_i(\beta)w_j(\beta)D_{ij}.
+\]
+\end{lemma}
+\begin{proof}
+At least one weight is positive, so $Z_\beta>0$. Differentiate the numerator and denominator of $m$. Since $w_i'=P_iw_i$, the quotient rule gives $\E_q[VP]-\E_q[V]\E_q[P]$ at $q=q_\beta$. Expand $D_{ij}=V_iP_i+V_jP_j-V_iP_j-V_jP_i$. In the double sum with coefficients $q_iq_j$, the first two terms each sum to $\E_q[VP]$ and the last two each sum to $\E_q[V]\E_q[P]$. This proves the identity, including when some prior coordinates vanish.
+\end{proof}
+
+Applying the lemma with $V=P$ gives $(\E_{q_\beta}P)'=\operatorname{Var}_{q_\beta}(P)$. The proxy mean is strictly increasing whenever at least two distinct scores have positive mass. A drop in $m$ in that case occurs while the proxy continues to improve.
+
+\begin{theorem}[Universal comonotonicity criterion]\label{order}
+The function $\beta\mapsto m(\beta)$ is nondecreasing on $\R$ for every strict prior if and only if $P,V$ are comonotone. If the condition fails, a strict prior already has $m'(0)<0$.
+\end{theorem}
+\begin{proof}
+Comparing $P_i$ and $P_j$ in both orders shows that comonotonicity is equivalent to $D_{ij}\ge0$ for all pairs, with $D_{ij}=0$ at ties. Lemma~\ref{cov} then gives a nonnegative derivative everywhere, so the mean value theorem gives monotonicity.
+
+Conversely, select $a,b$ with $d=D_{ab}<0$. Put $M=\sum_{i,j}|D_{ij}|$ and $\eta=\min\{1,-d/(M+1)\}$. Use unnormalized weights $1$ on $a,b$ and $\eta$ elsewhere. In the double sum at zero the ordered pairs $(a,b),(b,a)$ contribute $2d$. Diagonal terms vanish. Every remaining off-diagonal product of weights is at most $\eta$, so its entire contribution is at most $\eta M\le-d$. The sum is at most $d<0$. Normalization scales its numerator and $Z_0^2$ equally and gives a strict prior. By the definition of a negative derivative the mean at sufficiently small positive pressure is strictly below $m(0)$, which contradicts monotonicity.
+\end{proof}
+
+\begin{corollary}[KL-regularized optimizers]\label{kl}
+For a strict prior $\pi$ and $\rho>0$, maximize over laws $q$ on $I$ the objective
+\[
+ J_\rho(q)=\E_q P-\rho^{-1}\KL(q\Vert\pi).
+\]
+The optimizer has true payoff at least $\E_\pi V$ for every such $\pi,\rho$ if and only if $P,V$ are comonotone.
+\end{corollary}
+\begin{proof}
+Use natural logarithms in $\KL(q\Vert r)=\sum_{i:q_i>0}q_i\log(q_i/r_i)$. Substitution of the tilted mass yields
+$\rho J_\rho(q)=\log Z_\rho-\KL(q\Vert q_\rho)$.
+Gibbs' inequality gives uniqueness of $q_\rho$. Indeed, the bound $\log t\le t-1$ applied on the support of $q$ gives $\KL(q\Vert q_\rho)\ge1-\sum_{q_i>0}q_{\rho i}\ge0$. Equality requires equality of masses on that support and no residual mass. At zero pressure $q_0=\pi$. The forward guarantee now follows from Theorem~\ref{order}. If order consistency fails, its constructed prior and a sufficiently small positive $\rho$ give a maximizing law with strictly smaller true payoff.
+\end{proof}
+
+For the same optimizer, $\KL(q_\beta\Vert\pi)=\beta\E_{q_\beta}P-\log Z_\beta$. Its derivative in $\beta$ is $\beta\operatorname{Var}_{q_\beta}(P)$. Thus for a nonconstant proxy on the support we can also read the positive-pressure comparisons in order of increasing divergence from the prior.
+
+\subsection{From a decline to a reversal}
+\begin{proposition}[Minimum size of a reversal]\label{two}
+On at most two policies and for any law, $m$ is either nondecreasing or nonincreasing on $\R$.
+\end{proposition}
+\begin{proof}
+With one policy the mean is constant. With two, the only potentially nonzero terms in Lemma~\ref{cov} are the two orders of a single pair. They have the same sign at every $\beta$, since only their nonnegative weights change. The derivative thus keeps a weak sign throughout.
+\end{proof}
+
+\begin{theorem}[An interior value peak admits a reversing prior]\label{triple}
+Suppose $P_i<P_j<P_k$ and $V_i<V_j>V_k$. There is a strict prior and there are $0<b<d$ with
+\[
+ m'(0)>0,\quad m'(d)<0,\quad m(b)>m(0),\quad
+ m(d)<\min\{m(0),V_j\}.
+\]
+In particular $m$ is neither nondecreasing nor nonincreasing.
+\end{theorem}
+\begin{proof}
+First give mass only to $i,j,k$. Set $v=(V_j+V_k)/2$. Take unnormalized weights $1,M,\delta$ in proxy order. Since $V_j>v$, a sufficiently large $M\ge1$ gives $V_i+MV_j>(1+M)v$. At $\delta=0$ the half-numerator in Lemma~\ref{cov} at pressure zero is $MD_{ij}>0$. For positive $\delta$ it becomes
+\[
+ MD_{ij}+\delta D_{ik}+M\delta D_{jk}.
+\]
+Both this expression and $V_i+MV_j+\delta V_k-(1+M+\delta)v$ are affine in $\delta$ and strictly positive at zero. Fix a positive $\delta$ small enough to retain both signs. Thus $m(0)>v$ and the initial derivative is positive.
+
+On these three points, division of the half-numerator at $\beta$ by $e^{\beta(P_j+P_k)}$ gives
+\[
+ MD_{ij}e^{-\beta(P_k-P_i)}
+   +\delta D_{ik}e^{-\beta(P_j-P_i)}+M\delta D_{jk}.
+\]
+Its limit is strictly negative. Dividing both parts of the mean by $e^{\beta P_k}$ gives limit $V_k<v$, since the surviving weight is $\delta>0$. Fix a finite $d>0$ where the derivative is negative and the mean is below $v$.
+
+Assign equal weight $\eta$ to every other policy. At the two fixed pressures $0,d$, the means and covariances are continuous in $\eta$ near zero because their numerators and denominators are finite sums and both partition functions are positive at zero added mass. All four strict inequalities persist for sufficiently small $\eta>0$. Normalize the weights. The positive derivative at zero supplies $b\in(0,d)$ with $m(b)>m(0)$. The inequalities at $d$ supply the loss below both $m(0)$ and $V_j$. This last perturbation permits policies outside the triple to have arbitrary scores.
+\end{proof}
+
+\begin{corollary}[A persistent tail]\label{tail}
+Under the hypotheses of Theorem~\ref{triple}, suppose further that $k$ is the unique proxy maximum and $j$ the unique runner-up. A strict prior can be chosen with $m'(0)>0$ such that, eventually, $m'(\beta)<0$ and $m(\beta)<\min\{m(0),V_j\}$. Its limit is $V_k$.
+\end{corollary}
+\begin{proof}
+Use the positive prior constructed above, with $m(0)>v>V_k$. Division by $e^{\beta P_k}$ in the mean now eliminates every coordinate except $k$. In the derivative numerator discard the identically zero diagonal terms. Divide the remaining sum by $e^{\beta(P_j+P_k)}$. Every unordered pair other than $\{j,k\}$ has strictly smaller proxy sum. The finite sum therefore tends to $2\pi_j\pi_k D_{jk}<0$. This gives a strictly negative derivative throughout a tail. Convergence of the mean gives the two strict value comparisons there.
+\end{proof}
+
+\begin{theorem}[Exact criterion for a rise followed by a fall]\label{reversal-iff}
+The following three conditions on a finite set of policies are equivalent.
+\begin{enumerate}
+\item There exist $i,j,k$ with $P_i<P_j<P_k$ and $V_j>\max(V_i,V_k)$.
+\item Some strict prior has $m'(0)>0$, $m'(d)<0$ and $m(d)<m(0)$ at some $d>0$.
+\item Some prior, possibly with zero entries, admits $0\le a<b<c$ with $m(b)>\max(m(a),m(c))$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Theorem~\ref{triple} proves that condition 1 implies condition 2. Under condition 2 choose $a=0$, $c=d$ and any sufficiently small $b>0$ to obtain condition 3. This choice also gives a reversal below baseline.
+
+For necessity, discard policies of zero mass and group the rest by distinct proxy scores $p_1<\cdots<p_s$. Let $v_j$ be the prior mean value within group $j$. Tilting leaves the within-group weights unchanged. If three group means have a strict peak, choose a policy at least as good as the middle mean and policies at most as good as the outer means. These three policies have the required peak.
+
+Suppose therefore that the group means have no such peak. Under the third condition $m$ attains a maximum at some $\beta_*\in(a,c)$. Set $h=m(\beta_*)$ and let $q_j$ now denote the tilted group masses there. Differentiating the finite sums and using stationarity gives
+\[
+ \sum_j q_j(v_j-h)=\sum_j q_jp_j(v_j-h)=0,\qquad
+ m''(\beta_*)=\sum_j q_jp_j^2(v_j-h).
+\]
+The means are nonconstant, so some lie on either side of $h$. The scores with $v_j<h$ form a single interval in the ordered list. A gap would itself exhibit a peak. Choose real cut points $l<u$ strictly bracketing this interval and no other score. Subtraction of the two vanishing moments gives
+\[
+ m''(\beta_*)=\sum_j q_j(p_j-l)(p_j-u)(v_j-h)>0.
+\]
+Each summand is nonnegative and the terms inside the interval are positive. This contradicts the maximum.
+\end{proof}
+
+\paragraph{A second proof of necessity by convexity.}
+Keep the three pressures of condition 3 and put $h=m(b)$, $C_j=\pi_j e^{bP_j}(V_j-h)$ for the original policies. Then $\sum C_j=0$, whereas for $u=a-b<0$ and $v=c-b>0$ the two sums $\sum C_j e^{uP_j}$ and $\sum C_j e^{vP_j}$ are strictly negative. There is at least one value below $h$. Let $l,r$ be the least and greatest proxy scores of all such policies, even those of zero prior mass.
+
+If $l<r$, put
+\[
+ F(x)=(e^{vr}-e^{vl})e^{ux}+(e^{ul}-e^{ur})e^{vx}.
+\]
+The coefficients are positive and $F(l)=F(r)=K$. Convexity places $F$ below or on $K$ inside $[l,r]$ and above or on $K$ outside. When $l=r$ use $F(x)=v e^{vl}e^{ux}-u e^{ul}e^{vx}$, whose minimum $K$ occurs at $l$.
+
+In the absence of a three-policy peak, no policy with $V_j>h$ can have $l<P_j<r$. Therefore every term $C_j(F(P_j)-K)$ is nonnegative. Their sum is a positive linear combination of the two strictly negative sums, a contradiction. This argument uses the original policies directly. It also works after restricting to the support of a given prior.
+
+\paragraph{Finding the three policies.}
+Sort by proxy score and record the minimum and maximum true value at each distinct level. Compute the running minima from the left and from the right. At each interior level compare its maximum with the minimum strictly to its left and the minimum strictly to its right. A peak exists exactly when that maximum exceeds both minima. The scan takes linear time after sorting. For instance, the ordered pairs $(P,V)=(0,0),(1,1),(1,0)$ could appear to give a peak if the tie were broken. There are only two levels, and a tilt preserves the conditional distribution within the tie.
+
+\subsection{The same baseline under two priors}
+
+\begin{example}[Exact peak and return to baseline]\label{peak}
+Take $\pi=(2/3,1/6,1/6)$, $P=(0,1,2)$, and $V=(0,1,0)$. The mean peaks at $\log 2$ and falls below its initial value precisely past $2\log 2$ on the positive-pressure axis.
+\end{example}
+\begin{proof}
+For $x=e^\beta$ the mean and its derivative in $\beta$ are
+\[
+ m=\frac{x}{4+x+x^2},\qquad
+ m'=\frac{x(4-x^2)}{(4+x+x^2)^2}.
+\]
+The sign changes at $x=2$, where $m=1/5$. At $x=1,4$ the mean is $1/6$. The inequality $m<1/6$ is equivalent to $(x-1)(x-4)>0$, and on $x>1$ this means $x>4$. Finally $m\to0$ as $x\to\infty$. The peak and return times here depend on the specified scores and weights.
+\end{proof}
+
+Use the same scores and switch the outer masses to give $\widetilde\pi=(1,1,4)/6$. The baseline remains $1/6$. Now the mean is $x/(1+x+4x^2)$, whose derivative in $\beta$ has the sign of $1-4x^2$. It decreases for every $\beta\ge0$. Figure~\ref{pathfig} compares two full-support priors with the same baseline.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=3.40cm,y=1cm,font=\small,line width=.5pt]
+ \draw[->] (0,0) -- (3.26,0) node[right] {$\beta$};
+ \draw[->] (0,0) -- (0,4.65) node[above] {$m(\beta)$};
+ \foreach \a/\lab in {1/{\log 2},2/{\log 4},3/{\log 8}} {
+   \draw (\a,.06) -- (\a,-.06) node[below] {$\lab$};
+ }
+ \node[below] at (0,-.06) {$0$};
+ \foreach \y/\lab in {4/{1/5},3.333333/{1/6},2.105263/{2/19}} {
+   \draw (.02,\y) -- (-.02,\y) node[left] {$\lab$};
+ }
+ \draw[densely dotted] (0,4) -- (1,4) -- (1,0)
+   (0,3.333333) -- (3.08,3.333333)
+   (2,3.333333) -- (2,0)
+   (0,2.105263) -- (3,2.105263) -- (3,0);
+ \draw[line width=1.15pt,draw=inkblue] plot[domain=0:3,samples=97]
+    (\x,{20*pow(2,\x)/(4+pow(2,\x)+pow(4,\x))});
+ \draw[line width=1.05pt,dashed] plot[domain=0:3,samples=97]
+    (\x,{20*pow(2,\x)/(1+pow(2,\x)+4*pow(4,\x))});
+ \foreach \x/\y in {0/3.333333,1/4,2/3.333333,3/2.105263}
+   \fill[inkblue] (\x,\y) circle (2.1pt);
+ \node[above,text=inkblue] at (1,4.05) {Peak};
+ \node[above right,text=inkblue] at (2,3.38) {Return};
+ \node[right,text=inkblue] at (3,2.105263) {$\pi$};
+ \node[right] at (3,.604) {$\widetilde\pi$};
+\end{tikzpicture}
+\caption{Two priors on the same three policies. Under $\pi=(4,1,1)/6$ the gain at $\log 2$ is $1/30$. The mean returns to $1/6$ at $\log 4$ and reaches $2/19$ at $\log 8$. The dashed curve for $\widetilde\pi=(1,1,4)/6$ falls immediately.}\label{pathfig}
+\end{figure}
+
+\paragraph{A fixed-prior test on three levels.}
+Suppose there are exactly three positive-mass proxy levels $p_1<p_2<p_3$, with masses $\alpha_r$ and conditional values $v_r$. A strict gain followed by a fall below baseline occurs on this path exactly when
+\[
+ v_2>\max(v_1,v_3),\qquad m'(0)>0,\qquad m(0)>v_3 .
+\]
+Indeed, the peak criterion on the grouped table forces the first condition. Under it divide $Z_\beta^2m'(\beta)$ by $e^{\beta(p_1+p_3)}$ in Lemma~\ref{cov}. Writing $A_{rs}=\alpha_r\alpha_s(v_s-v_r)(p_s-p_r)$ gives
+\[
+ A_{12}e^{-\beta(p_3-p_2)}+A_{13}+A_{23}e^{\beta(p_2-p_1)} .
+\]
+This expression decreases strictly from positive infinity to negative infinity since $A_{12}>0>A_{23}$. Its unique zero lies to the right of zero precisely when $m'(0)>0$. After this maximum the mean decreases strictly to $v_3$, and so crosses below baseline precisely when $v_3<m(0)$.
+
+\section{The largest gain compatible with a later loss}\label{size}
+
+Suppose a decision maker knows the baseline $h$, compares two proposed pressures $0<b<d$, and wants to know how much improvement at $b$ is compatible with losing at least $\ell\ge0$ at $d$. Write $m_\pi$ when the prior varies and define
+\[
+ \mathcal F=\{\pi\in\Delta(I):m_\pi(0)=h,\ m_\pi(d)\le h-\ell\},
+ \qquad
+ G=\max_{\pi\in\mathcal F}\bigl(m_\pi(b)-h\bigr)
+\]
+whenever $\mathcal F$ is nonempty. Here $\Delta(I)$ includes laws with zero entries. A positive $G$ measures the largest gain in true value before the specified endpoint loss. It places no restriction on the behavior after $d$.
+
+\begin{theorem}[Three policies attain the largest positive gain]\label{maxgain}
+If $\mathcal F$ is nonempty and $G>0$, some maximizer is supported on exactly three policies $i,j,k$ with
+\[
+ P_i<P_j<P_k,\qquad V_j>\max(V_i,V_k),\qquad
+ m_\pi(d)=h-\ell.
+\]
+Its masses are the unique solution on that triple to
+\begin{equation}\label{extreme}
+ \sum_r\pi_r=1,\qquad
+ \sum_r\pi_r(V_r-h)=0,\qquad
+ \sum_r\pi_re^{dP_r}(V_r-h+\ell)=0 .
+\end{equation}
+The same supremum holds under full support, even with the last equality required. If one requires the strict loss $m_\pi(d)<h-\ell$, the supremum is again $G$.
+\end{theorem}
+\begin{proof}
+The first two equations in \eqref{extreme} and the weak inequality $\le0$ for its last sum describe the feasible simplex slice. All denominators are positive. Compactness gives a maximizer. At the optimum, the linear form
+\[
+          \sum_r \pi_r e^{bP_r}(V_r-h-G)
+\]
+has maximum zero. Its maximizing face contains a vertex of the feasible polytope. This is the finite moment argument underlying support bounds for extremal probability measures \citep{winkler}.
+
+At a vertex, restrict the active equations to its positive coordinates. Their columns must be independent. Otherwise adding and subtracting small multiples of a null vector would give two distinct feasible laws averaging to the vertex. There are at most three equations, and only two if the endpoint constraint is slack. Since $m_\pi(b)>\max\{m_\pi(0),m_\pi(d)\}$, the peak criterion applied to the support forces a strict triple. Thus the vertex has exactly three positive masses, the endpoint constraint binds, and the three columns are independent.
+
+Finally assign a small positive mass to each omitted policy and solve the three equations for the original masses, subtracting the new contributions from the right sides. Invertibility makes the solution continuous and preserves strict positivity for sufficiently small changes. For a strict loss also replace the zero on the right of the last equation by a small negative number. Either way the gain tends to $G$.
+\end{proof}
+
+Thus a finite calculation suffices. Enumerate ordered peak triples, solve the nonsingular systems \eqref{extreme}, and keep strictly positive solutions. If any gain is positive, the largest is $G$. If none is positive, the specified gain and endpoint requirement cannot coexist. This test uses at most a cubic number of triples.
+
+\begin{corollary}[Closed formula at the return to baseline]\label{closed}
+Take $\ell=0$. For each ordered triple with $\max(V_i,V_k)<h<V_j$ put $x_r=e^{dP_r}$, $y_r=e^{bP_r}$ and $\lambda=(x_k-x_j)/(x_k-x_i)$. If such triples exist, then
+\begin{equation}\label{formula}
+ G=\max_{i,j,k}
+ \frac{y_j-\lambda y_i-(1-\lambda)y_k}
+ {\lambda y_i/(h-V_i)+y_j/(V_j-h)+(1-\lambda)y_k/(h-V_k)} .
+\end{equation}
+If there is no such triple, no positive gain at $b$ can be followed by a return to or a fall below $h$ at $d$.
+\end{corollary}
+\begin{proof}
+Put $z_r=\pi_r(V_r-h)$. On a maximizing triple the last two equations in \eqref{extreme} give $\sum z_r=\sum x_rz_r=0$. Their nullspace is spanned by $(-\lambda,1,-(1-\lambda))$ in proxy order. The multiple must be positive because $y_r=x_r^{b/d}$ and strict concavity gives $y_j>\lambda y_i+(1-\lambda)y_k$. Thus the two outer values lie strictly below $h$ and the middle value strictly above. Conversely, for every triple satisfying these comparisons take unnormalized masses
+\[
+ \frac{\lambda}{h-V_i},\qquad
+ \frac{1}{V_j-h},\qquad
+ \frac{1-\lambda}{h-V_k}.
+\]
+They enforce both equalities, and their gain is the displayed quotient. Theorem~\ref{maxgain} proves optimality over all priors.
+\end{proof}
+
+The result also lets us prescribe both observation times. For \emph{any} $0<b<d$ and baseline $h$, a full-support prior with $m(b)>h=m(0)>m(d)$ exists exactly when some ordered triple satisfies $\max(V_i,V_k)<h<V_j$. Necessity follows from Corollary~\ref{closed}. For sufficiency the displayed masses yield a positive gain at $b$. Apply the strict-loss perturbation in Theorem~\ref{maxgain} with $\ell=0$ to keep a positive gain and obtain full support. The prior may depend on both times.
+
+If $h$ itself is unspecified, each triple in \eqref{formula} gives a one-variable optimization. Its numerator is a positive constant. On $\max(V_i,V_k)<h<V_j$ the denominator is strictly convex and diverges at both ends. Its unique minimizer solves
+\[
+ \frac{y_j}{(V_j-h)^2}
+   =\frac{\lambda y_i}{(h-V_i)^2}
+     +\frac{(1-\lambda)y_k}{(h-V_k)^2}.
+\]
+Taking the largest of these optimized gains gives a sharp bound depending only on the table and the two pressures.
+
+\paragraph{Checking the bound on the opening example.}
+For $P=(0,1,2)$, $V=(0,1,0)$, $b=\log 2$ and $d=\log 4$, one has $\lambda=4/5$ and
+\[
+ G(h)=\frac{h(1-h)}{4+h},\qquad 0<h<1 .
+\]
+At $h=1/6$ the largest compatible gain is $1/30$, exactly the increase to $1/5$ in Example~\ref{peak}. Differentiation gives $G'(h)=(4-8h-h^2)/(4+h)^2$. If the baseline may vary, the maximum is $9-4\sqrt5$ at $h=2\sqrt5-4$.
+
+There is also a strict-loss check. Keep $b=\log 2$ and $h=1/6$, set $d=\log 8$, and require a loss of at least $7/114$ so that $m(d)\le2/19$. The baseline fixes the middle mass at $1/6$. Writing $t$ for the top proxy mass, direct substitution gives $m(d)=8/(13+378t)$ and $m(b)=2/(7+18t)$. The constraint is $t\ge1/6$. Thus the same prior maximizes the early gain, this time with a specified positive loss.
+
+\section{How many times can the direction change?}\label{turns}
+
+A strict peak somewhere in a score table need not be the only peak. We begin with the smallest example in which the direction of change can reverse twice under a single exponential tilt.
+
+\subsection{Two changes of direction on four policies}\label{four-level}
+
+Theorem~4 of \citet{khalaf} (\href{https://papers.nips.cc/paper_files/paper/2025/file/590a0cc0306c1c63e2d66a51a407718f-Paper-Conference.pdf\#page=20}{Appendix B.2, p.~20}) concerns positive mass functions on a finite ordered set. Its hypotheses are strict total positivity of order two and a log score strictly increasing in the outcome. Its conclusion would allow at most one sign change of the expected payoff derivative for any bounded nonnegative payoff. The following calculation tests that precise assertion.
+
+\begin{example}[A second change of direction]\label{four}
+Choose scores, payoffs and a prior as follows.
+\[
+ P=(0,1,2,3),\qquad V=(0,1,0,1),\qquad
+ \pi=(64,56,14,1)/135.
+\]
+For $x=e^\beta$ write $D(x)=(x+2)(x+4)(x+8)=64+56x+14x^2+x^3$. Then
+\[
+ m(\beta)=\frac{56x+x^3}{D(x)},\qquad
+ 2D(x)\bigl(m(\beta)-\tfrac12\bigr)=(x-2)(x-4)(x-8).
+\]
+Thus $m'$ has signs $+,-,+$ at $\beta=\log 2,\log 4,\log 8$, respectively. Indeed, at each root only the derivative of its vanishing factor contributes, and $dx/d\beta=x>0$. Both sign changes occur at positive pressure.
+
+To check the hypotheses, for $P_i<P_j$ and $a<b$ we have
+\[
+ \frac{q_{a i}q_{b j}}{q_{a j}q_{b i}}
+   =e^{(b-a)(P_j-P_i)}>1,\qquad
+ \partial_\beta\log q_{\beta i}=P_i-\E_{q_\beta}P .
+\]
+The first identity gives the strictly positive ordered two-by-two minors. The second gives the strictly increasing score. The payoff takes only the values zero and one.
+\end{example}
+
+The proof of the discrete assertion invokes variation diminution for the derivative. Such a theorem controls the sign changes of the transform of a \emph{fixed} signed vector. In the expression
+\[
+ m'(\beta)=\sum_i q_{\beta i}\,V_i\bigl(P_i-\E_{q_\beta}P\bigr),
+\]
+the vector multiplying the probabilities itself varies with $\beta$. Knowing its sign pattern separately at each pressure does not bound the sign changes of the resulting function. Below we use a fixed vector of successive payoff differences.
+
+Figure~\ref{fourfig} magnifies the three crossings of $1/2$ in Example~\ref{four}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=4.25cm,y=1cm,font=\small,line width=.5pt]
+ \draw[->] (.77,-2.1) -- (3.30,-2.1) node[right] {$\beta$};
+ \draw[->] (.77,-2.1) -- (.77,2.25) node[above] {$m(\beta)$};
+ \foreach \a/\lab in {1/{\log 2},2/{\log 4},3/{\log 8}} {
+   \draw[densely dotted] (\a,0) -- (\a,-2.1);
+   \draw (\a,-2.04) -- (\a,-2.16) node[below] {$\lab$};
+ }
+ \foreach \a/\lab in {-2/{0.49},0/{0.50},2/{0.51}}
+   \draw (.78,\a) -- (.76,\a) node[left] {$\lab$};
+ \draw[densely dashed] (.77,0) -- (3.21,0);
+ \draw[draw=inkblue,line width=1.15pt] plot[domain=.8:3.2,samples=121]
+   (\x,{100*(pow(2,\x)-2)/(pow(2,\x)+2)*(pow(2,\x)-4)/(pow(2,\x)+4)*(pow(2,\x)-8)/(pow(2,\x)+8)});
+ \foreach \a in {1,2,3} \fill[inkblue] (\a,0) circle (2.1pt);
+ \node[above left] at (1,0) {$+$};
+ \node[above right] at (2,0) {$-$};
+ \node[above left] at (3,0) {$+$};
+\end{tikzpicture}
+\caption{Four ordered policies with payoffs $0,1,0,1$. The vertical scale is enlarged around $1/2$. The signs give the slope at each marked crossing. The mean has a local maximum between the first two crossings and a local minimum between the last two.}\label{fourfig}
+\end{figure}
+
+\subsection{A sharp bound for a given table}
+
+Discard zero-mass policies and group the remaining policies at proxy levels $p_1<\dots<p_s$. Write $\alpha_j$ for the mass of group $j$ and $v_j$ for its conditional mean payoff. The conditional law within a group is unchanged by a tilt. For a real list $v$ let $S(v)$ count sign changes in the list
+\[
+ v_2-v_1,\ v_3-v_2,\ \ldots,\ v_s-v_{s-1}
+\]
+after deleting zeros. A list with fewer than two nonzero differences has count zero. A \emph{turn} of $m$ is a point where $m'$ changes sign.
+
+\begin{theorem}[Fixed prior and attainable turns]\label{variation}
+If $v$ is nonconstant, $m'$ has at most $S(v)$ real zeros counted with multiplicity. For fixed $p_j,v_j$ one can choose strictly positive group masses so that all $S(v)$ turns occur at positive pressures. If $v$ is constant, $m$ is constant.
+
+For the original table, allow the prior to vary over all full-support laws. Let $L$ be the maximum length of a list of policies, in strictly increasing proxy order, whose successive value differences are nonzero and alternate in sign. The greatest attainable number of turns on $(0,\infty)$ is
+\[
+                         \max\{0,L-2\}.
+\]
+The list may skip proxy levels and may use at most one policy at any level.
+\end{theorem}
+
+The upper bound belongs to the theory of shape preservation. \citet[Theorem~9 and Corollary~10]{carnicer} construct a totally positive derivative basis from derivatives of tail sums. We prove the zero count directly for exponentials, including multiplicities, using the Wronskian criterion from the theory of Chebyshev systems \citep{karlin}. The converse chooses the prior while keeping the given table fixed.
+
+\begin{proof}
+\emph{Step 1. A fixed set of coefficients.}
+Write $w_j=\alpha_j e^{\beta p_j}$, $Z=\sum_jw_j$, $T_k=\sum_{j>k}w_j$, and $G_k=(T_k/Z)'$ for $1\le k<s$. The identity $v_j=v_1+\sum_{k<j}(v_{k+1}-v_k)$ gives
+\[
+ m=v_1+\sum_{k=1}^{s-1}(v_{k+1}-v_k)\frac{T_k}{Z},\qquad
+ m'=\sum_{k=1}^{s-1}(v_{k+1}-v_k)G_k .
+\]
+
+\emph{Step 2. Positivity of the determinants.}
+For functions $f_1,\dots,f_r$ write $W(f_1,\dots,f_r)$ for the determinant with entry $f_j^{(i-1)}$ in row $i$, column $j$. For $k_1<\dots<k_r$,
+\[
+ W(G_{k_1},\dots,G_{k_r})
+ =W(1,T_{k_1}/Z,\dots,T_{k_r}/Z)
+ =\frac{W(Z,T_{k_1},\dots,T_{k_r})}{Z^{r+1}}>0.
+\]
+The first equality expands down the constant column. Multiplying all $r+1$ functions by $Z$ acts on the derivative rows by a lower triangular matrix with diagonal $Z$, giving the second equality. In the numerator subtract each next column from the current one, working from left to right. The resulting functions are sums of weights on successive disjoint nonempty blocks, with cuts at $k_1,\ldots,k_r$. Expand by multilinearity. A choice of one index $j_a$ in each block, $0\le a\le r$, contributes
+\[
+       \prod_{a=0}^r w_{j_a}
+       \prod_{0\le a<b\le r}(p_{j_b}-p_{j_a})>0
+\]
+by the Vandermonde determinant.
+
+\emph{Step 3. Counting zeros.}
+For a nonconstant list group its nonzero differences into $t=S(v)+1$ runs of the same sign. For each run let $H_a$ be the sum of the corresponding $G_k$ with the absolute differences as coefficients. Every initial Wronskian $W(H_1,\dots,H_r)$ is positive by multilinearity and Step~2. The derivative is a sum of the $H_a$ with alternating signs.
+
+For completeness, a nontrivial combination of $t$ analytic functions with positive initial Wronskians has at most $t-1$ zeros counted with multiplicity. For $t=1$ this follows from positivity of the first function. Otherwise divide by $H_1$ and differentiate. The remaining functions $(H_j/H_1)'$, $j=2,\dots,t$, have initial Wronskians $W(H_1,\dots,H_r)/H_1^r$ by the same two determinant identities. If the original combination is a multiple of $H_1$, it never vanishes. Otherwise the differentiated combination is nontrivial, since the last determinant is positive. Apply induction and Rolle's theorem, counting a zero of multiplicity $d$ as at least $d-1$ derivative zeros at the same point. This proves the bound.
+
+\emph{Step 4. Attainment.}
+Fix $c<p_1$. For $A>0$ choose masses proportional to $\exp(-A(p_j-c)^2)$. At $\beta_i=2A(p_i-c)>0$, the ratio of the tilted weights of groups $j$ and $i$ is $\exp(-A(p_j-p_i)^2)$. Hence $m(\beta_i)\to v_i$ as $A\to\infty$. For one sufficiently large finite $A$, all nonzero adjacent differences have their prescribed signs at these sample points. The mean value theorem gives the same ordered signs for the derivative at intermediate points. The upper bound forces exactly $S(v)$ turns, each simple.
+
+\emph{Step 5. Ties.}
+When $S(v)>0$, the endpoints and turning levels of the successive monotone runs give an alternating subsequence of $S(v)+2$ means. At each high end of an inequality choose a policy with value at least its group mean, and at each low end choose one at most its group mean. This preserves every strict comparison. Thus $L\ge S(v)+2$. Conversely, at each level represented in a longest alternating list, concentrate the conditional law sufficiently near the chosen policy, keeping every mass positive. Use any positive conditional law elsewhere. The selected means still alternate. Each difference between consecutive selected means is a sum of adjacent differences, at least one of which has its sign. Thus $S(v)\ge L-2$ for $L\ge2$. Step~4 realizes the bound with full support. The case $L=1$ has no possible turn.
+\end{proof}
+
+In particular, three occupied proxy levels allow at most one turn. Example~\ref{four} is minimal for two turns within this model. The theorem also explains why a rise observed early in one run can give little information about the number of later reversals.
+
+\subsection{A comparison with selection from independent draws}
+
+There is a related issue with the density version in \citet{khalaf}, Theorem~1 (p.~5). Suppose the proxy $u$ is uniform on $(0,1)$ and we select the largest of $n$ independent draws. Its density is $n u^{n-1}$. Extend this expression to real $n>0$. For $n_2>n_1$ the density ratio $(n_2/n_1)u^{n_2-n_1}$ strictly increases in $u$, and the score $1/n+\log u$ is continuous and strictly increasing on the common domain. Give value one on $(1/4,3/4]\cup(31/32,1)$ and zero elsewhere. Expected value equals
+\[
+ f(n)=(3/4)^n-(1/4)^n+1-(31/32)^n.
+\]
+In particular $f(1)=17/32<f(2)=575/1024$, while $f(4)<1/2<f(32)$. The bound at four follows from $(31/32)^4>1-4/32$ and $(3/4)^4<3/8$. At 32 use $(31/32)^{32}<e^{-1}<1/2$. Thus the continuous extension has a local maximum inside $(1,4)$ and a local minimum inside $(2,32)$. The changes of direction are also visible at integer sample sizes.
+
+For this selection rule, Gui et al.\ (2026, \href{https://arxiv.org/abs/2610.34375}{arXiv:2610.34375}, Theorem~3.2) bound sign changes in successive integer-budget gains by changes in the direction of the conditional value as a function of proxy quantile. Our step function has three jumps with signs $+,-,+$, consistent with that bound. These examples address the two stated shape assertions. They do not assess the empirical performance of a tuning algorithm.
+
+\section{What the tests decide}
+
+For a table with unknown prior, the three-policy test decides whether an early gain can ever be reversed. If a baseline and a loss tolerance are known, the constrained calculation in Theorem~\ref{maxgain} gives more information. For example, with the scores in Figure~\ref{pathfig}, a gain strictly above $1/30$ at $\log 2$ from baseline $1/6$ would rule out a loss at $\log 4$. Equality is attained exactly at the return to baseline in that example. Both conclusions depend on the specified tilt and on the true value assigned to each policy.
+
+When the prior is known, a tie in the proxy leaves only the conditional mean at that level relevant for the entire path. The resulting ordered list bounds its number of turns. If the list has more than one change of direction, a first local maximum may leave later gains unexplored. If it has just one change and the path rises and then falls, that peak is global. The general likelihood-ratio order by itself gives no such guarantee.
+
+\section*{Research materials and disclosure}
+
+\paragraph{Data and code.}
+All inputs are explicit finite arrays or elementary probability laws given in the text. No observational data were used. The figures were drawn with TikZ from the displayed functions. The supplementary file \texttt{FourPolicyTurns.lean} in \texttt{TurnsProof} checks Example~\ref{four} in Lean 4.36.0 with Mathlib 4.36.0. Its theorem \texttt{FourPolicyTurns.counterexample} uses the parameter $x>0$. It checks normalization and positivity, strict positivity of the ordered minors, existence of the log derivatives and their strict increase in the outcome, the payoff bounds, and signs $+,-,+$ for the mean derivative at $x=2,4,8$. The chain rule transfers the signs to $\beta=\log x$ in the text. The continuous example, the gain bound, the turn count, and the comparison with the published statements are written arguments.
+
+\paragraph{Relation to the working paper.}
+An earlier \href{https://systemstheology.com/papers/goodhart-comonotonicity-minimax-hall/}{working paper} by the author, first posted on 13 December 2026 under the same title, included the finite peak criterion and the three-policy example alongside separate studies of audits and allocation. This article develops the proxy optimization question on its own. The revised long version shares the results on the size and number of reversals.
+
+\paragraph{Use of artificial intelligence.}
+OpenAI Codex, including GPT-6.3 Astra in this revision, generated the counterexamples and their derivations. It assisted with the mathematical arguments, construction and checking of examples, literature comparisons, the Lean proof of the four-policy example, manuscript preparation and the figures. Elijah Faviel is responsible for the mathematics, interpretation and attribution.
+
+\begin{thebibliography}{99}
+\bibitem[Carnicer et al.(2016)]{carnicer}
+Carnicer, J. M., Mainar, E., \& Pe\~na, J. M. (2016). Greville abscissae of totally positive bases. \emph{Computer Aided Geometric Design, 48}, 60--74. \url{https://doi.org/10.1016/j.cagd.2016.09.001}
+
+\bibitem[Gao et al.(2023)]{gao}
+Gao, L., Schulman, J., \& Hilton, J. (2023). Scaling laws for reward model overoptimization. \emph{Proceedings of Machine Learning Research, 202}, 10835--10866. \url{https://proceedings.mlr.press/v202/gao23h.html}
+
+\bibitem[Karlin and Studden(1966)]{karlin}
+Karlin, S., \& Studden, W. J. (1966). \emph{Tchebycheff systems with applications in analysis and statistics}. Interscience.
+
+\bibitem[Karp et al.(2025)]{kvz}
+Karp, D., Vishnyakova, A., \& Zhang, Y. (2025). Unimodality preservation by ratios of functional series and integral transforms. \emph{Results in Mathematics, 80}, Article 112. \url{https://doi.org/10.1007/s00025-025-02431-4}
+
+\bibitem[Karwowski et al.(2024)]{karwowski}
+Karwowski, J., Hayman, O., Bai, X., Kiendlhofer, K., Griffin, C., \& Skalse, J. (2024). \href{https://proceedings.iclr.cc/paper_files/paper/2024/hash/6ad68a54eaa8f9bf6ac698b02ec05048-Abstract-Conference.html}{Goodhart's law in reinforcement learning}. \emph{International Conference on Learning Representations}.
+
+\bibitem[Khalaf et al.(2025)]{khalaf}
+Khalaf, H., Mayrink Verdun, C., Oesterling, A., Lakkaraju, H., \& du Pin Calmon, F. (2025). Inference-time reward hacking in large language models. \emph{Advances in Neural Information Processing Systems, 38}. \url{https://doi.org/10.52202/085713-2064}
+
+\bibitem[Skalse et al.(2022)]{skalse}
+Skalse, J., Howe, N., Krasheninnikov, D., \& Krueger, D. (2022). Defining and characterizing reward gaming. \emph{Advances in Neural Information Processing Systems, 35}. \url{https://doi.org/10.52202/068431-0687}
+
+\bibitem[Winkler(1988)]{winkler}
+Winkler, G. (1988). Extreme points of moment sets. \emph{Mathematics of Operations Research, 13}(4), 581--587. \url{https://doi.org/10.1287/moor.13.4.581}
+\end{thebibliography}
+\end{document}
