@@ -1,0 +1,77 @@
+\section{Why the construction preserves failure}\label{sec:main-lift}
+
+A witness to non-completeness is a finite union-closed extension
+in which each label of the prescribed support occurs in strictly
+fewer than half the sets. We construct one for a larger family
+from one for a smaller family. Call an individual set a row.
+For counting purposes put
+\[
+ B(n)=\frac{n(n-3)}4,\qquad X(n)=F(n)-1-B(n).
+\]
+The difference $B(t+4)-B(t)=2t+1$ is exactly the number of
+new blocks in Section~\ref{sec:main}. This is why the four-label
+step preserves the excess $X$ as a lower bound. We give two related
+constructions at the same time. The six-label step will show
+how far a near-maximum can lie from every maximum.
+
+\begin{lemma}\label{lem:stablifts}
+For \(t\ge0\) we have
+\[
+\begin{aligned}
+ X(t+4)&\ge X(t),& X(t+6)&\ge X(t)-5/2,\\
+ X(t+1)&\ge X(t)-(t-1)/2,& X(t+3)&\ge X(t)-t/2 .
+\end{aligned}
+\]
+\end{lemma}
+
+\begin{proof}
+The one-point comparison uses an unused label. For the other three
+we give a common proof of the ordered construction, including the
+four-point step of \cite[Lemma~2.2]{faviel}.
+A test on a ground set is a union-closed family stable under adjoining
+any generator. Its balance at a point is the number of rows
+containing that point minus the number omitting it. Non-completeness
+is equivalent to having a multiset of tests with strictly negative
+total balance at each label. Indeed, relabel auxiliary points away
+from the unused labels and slice a witness by the exact trace on
+the auxiliary points. Conversely, give each test a distinct marker.
+At empty marker trace take the family generated under unions,
+including the empty row. At each singleton trace take the indicated
+test and at every larger trace take the full cube. This is
+union-closed by stability. Repeating the multiset sufficiently
+often, always with fresh markers, makes all original balances
+strictly negative.
+
+Take any non-FC family on the old \(t\) labels. For each
+row of the table add \(b\) new points and the indicated internal
+members. Also add the extensions of every listed triple by each
+old label.
+\[
+\begin{array}{c|l|l|l|r}
+ b&\text{triples}&\text{internal members}&
+ \text{multiplicities}&\text{balance}\\ \hline
+ 3&123&\varnothing&(1,1,1)&-1\\
+ 4&123,124&1234&(5,5,2,2)&-2\\
+ 6&123,124,356&1234,3456&(156,156,136,60,63,63)&-12
+\end{array}
+\]
+For each old test use the full old cube above each new trace
+containing a listed triple and the old test elsewhere. This is
+stable under all generators since every new member contains a
+listed triple. Union closure holds since the full-cube traces
+form an up-set. The old balances are multiplied by the positive
+number of other traces.
+
+At each new point \(i\) take the traces omitting \(i\) together
+with those containing some listed triple or internal member
+through \(i\). This is a test on the new points, and taking the
+full old cube above it gives a test of the enlarged family.
+Using these tests with the indicated multiplicities gives the
+last column at every new point, before the factor \(2^t\).
+The column follows by summing \(2\mathbf1_{i\in S}-1\) over
+the indicated traces \(S\), at most 64 per test. The old
+balances of these tests are zero, so sufficiently many copies
+complete the construction. Starting with a maximum, the three
+rows add $t,2t+1,3t+2$ blocks respectively. Subtracting the
+corresponding increments of $B$ proves the comparisons.
+\end{proof}

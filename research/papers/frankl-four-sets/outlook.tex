@@ -1,27 +1,15 @@
-\section{The four residue classes}\label{sec:exact}
-Set
-\[
-  (\Delta_0,\Delta_1,\Delta_2,\Delta_3)=(8,10,10,12),\qquad
-  M(t)=\frac{t(t-3)+\Delta_{t\bmod4}}4 .
-\]
-The normalization makes the four-point lift an equality for the proposed
-threshold, since $M(t+4)-M(t)=2t+1$.
-
-\begin{theorem}[Computer-assisted]\label{thm:exact}
-For every integer $n\ge5$ we have $F(n)=M(n)$.
-The least permanent indices for the four values of $4F(n)-n(n-3)$,
-in residue order $0,1,2,3$, are $8,5,6,7$.
-\end{theorem}
+\section{From four finite bounds to every order}\label{sec:exact}
 
 The lower bound lifts orders five through eight. The upper bound
-propagates orders nine through twelve.
+propagates orders nine through twelve. The two arguments use
+the same difference $M(t+4)-M(t)=2t+1$.
 
-\begin{proof}
+\begin{proof}[Proof of Theorem~\ref{thm:exact}]
 For $n=5,6,7,8,9$ the values $5,7,10,12,16$ are
 known~\cite{morris,mvz,wood,liu}. Lemma~\ref{lem:stablifts} therefore gives
-$F(t)\ge M(t)$ for every $t\ge5$. Orders ten through twelve were
-settled above. We will derive order thirteen again, independently
-of Section~\ref{sec:thirteen}. Suppose the upper bound first fails at $n$ and choose
+$F(t)\ge M(t)$ for every $t\ge5$. Section~\ref{sec:main-small} supplies the
+upper bounds at ten through twelve. The argument below also
+settles thirteen independently of Section~\ref{sec:thirteen}. Suppose the upper bound first fails at $n$ and choose
 \begin{equation}\label{eq:first-failure}
    n\ge13,\qquad
    \G\subseteq \binom{[n]}4\ \text{non-FC},\qquad
@@ -49,7 +37,8 @@ Increasing $n$ by four adds $2i$ in column $i$. Thus all four
 hypotheses of Theorem~\ref{thm:density} hold, a contradiction.
 
 The immediately preceding orders, in residue order, are $4,1,2,3$.
-We have $F(n)=1$ for $n<4$ and $F(4)=2$ by Theorem~\ref{thm:joint}.
+We have $F(n)=1$ for $n<4$ and $F(4)=2$ because a single four-set is non-FC by heredity
+from a five-label maximum.
 Their corrections $4F(n)-n(n-3)$ are $4,6,6,4$, respectively,
 strictly smaller in every case. This proves minimality.
 \end{proof}
@@ -68,4 +57,9 @@ For the sum, the four corrections total $40$, and the four
 quadratic numerators total $4t^2-4$.
 \end{proof}
 
-\input{checks/density/FourthFloor.tex}
+
+The fourth incidence requirement in Theorem~\ref{thm:density}
+is sharp. Even with the other three bounds unchanged,
+$2n-7$ in place of $2n-6$ allows a maximum non-FC family at
+every $n\ge13$ (Corollary~\ref{cor:fourthfloor}). This is precisely
+the cost of deleting the four labels in the construction.

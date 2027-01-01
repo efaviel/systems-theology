@@ -81,9 +81,8 @@ and \(R\) is a core of \(A\) with a leaf in \(R\). There are at most
 \(i\abs R\) of them. Adding the internal and directed bounds proves
 the lemma.
 
-Here are details of the finite verification. The companion files
-\texttt{check\_components.py} and \texttt{components.json} check the
-three facts above using exact arithmetic.
+The script \texttt{check\_components.py} verifies these three facts
+by exact arithmetic using the data in \texttt{components.json}.
 Within each edge the incidences are read in increasing vertex order.
 At a vertex we need only test subsets of the union of its incident
 edges, omitting the vertex itself. Intersecting with this neighborhood
@@ -201,70 +200,7 @@ z &0 & k & 4-r &10&10\\
 This proves the odd cases.
 \end{proof}
 
-The six-point construction below adds as many members as the
-upper bound for deleting a clean six-point component permits.
-We record all the comparisons needed below.
-
-\begin{lemma}\label{lem:stablifts}
-For \(t\ge0\) we have
-\[
-\begin{aligned}
- X(t+4)&\ge X(t),& X(t+6)&\ge X(t)-5/2,\\
- X(t+1)&\ge X(t)-(t-1)/2,& X(t+3)&\ge X(t)-t/2 .
-\end{aligned}
-\]
-\end{lemma}
-
-\begin{proof}
-The one-point comparison uses an unused label. For the other three
-we give a common proof of the ordered construction, including the
-four-point step of \cite[Lemma~2.2]{faviel}.
-A test on a ground set is a union-closed family stable under adjoining
-any generator. Its balance at a point is the number of rows
-containing that point minus the number omitting it. Non-completeness
-is equivalent to having a multiset of tests with strictly negative
-total balance at each label. Indeed, relabel auxiliary points away
-from the unused labels and slice a witness by the exact trace on
-the auxiliary points. Conversely, give each test a distinct marker.
-At empty marker trace take the family generated under unions,
-including the empty row. At each singleton trace take the indicated
-test and at every larger trace take the full cube. This is
-union-closed by stability. Repeating the multiset sufficiently
-often, always with fresh markers, makes all original balances
-strictly negative.
-
-Take a maximum non-FC family on the old \(t\) labels. For each
-row of the table add \(b\) new points and the indicated internal
-members. Also add the extensions of every listed triple by each
-old label.
-\[
-\begin{array}{c|l|l|l|r}
- b&\text{triples}&\text{internal members}&
- \text{multiplicities}&\text{balance}\\ \hline
- 3&123&\varnothing&(1,1,1)&-1\\
- 4&123,124&1234&(5,5,2,2)&-2\\
- 6&123,124,356&1234,3456&(156,156,136,60,63,63)&-12
-\end{array}
-\]
-For each old test use the full old cube above each new trace
-containing a listed triple and the old test elsewhere. This is
-stable under all generators since every new member contains a
-listed triple. Union closure holds since the full-cube traces
-form an up-set. The old balances are multiplied by the positive
-number of other traces.
-
-At each new point \(i\) take the traces omitting \(i\) together
-with those containing some listed triple or internal member
-through \(i\). This is a test on the new points, and taking the
-full old cube above it gives a test of the enlarged family.
-Using these tests with the indicated multiplicities gives the
-last column at every new point, before the factor \(2^t\).
-The column follows by summing \(2\mathbf1_{i\in S}-1\) over
-the indicated traces \(S\), at most 64 per test. The old
-balances of these tests are zero, so sufficiently many copies
-complete the construction. Counting the added members gives the
-three comparisons.
-\end{proof}
+The comparisons between orders are given by Lemma~\ref{lem:stablifts}.
 
 \begin{proof}[Proof of Theorem~\ref{thm:stabilization}]
 Put \(Y(t)=2X(t)\). Apply Proposition~\ref{prop:deletion} to a
@@ -332,4 +268,4 @@ recovers integer multiplicities. This decides \(F(n)\) by the
 argument in Lemma~\ref{lem:stablifts}. Along each residue class
 \(X(n)\) is nondecreasing, so the first occurrence of the last
 tabulated value is the first permanent one. This procedure gives
-a stopping rule independent of the small catalogues. Theorem~\ref{thm:exact} below evaluates the four constants using the small-order results and a different local argument.
+a stopping rule independent of the small catalogues. Theorem~\ref{thm:exact} evaluates the four constants using the small-order results and a different local argument.

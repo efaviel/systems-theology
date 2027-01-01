@@ -1,0 +1,101 @@
+\section{The price of prescribing triples}\label{sec:main-mixed}
+
+On ten labels, a non-FC family can contain nineteen four-sets
+and four triples. Ask for a fifth triple and the maximum number
+of four-sets falls to fifteen. On twelve labels the change is
+smaller and comes earlier. Four triples can coexist with all
+twenty-eight four-sets, a fifth costs one four-set, and a sixth
+costs nothing more.
+
+We prescribe the number of triples and may choose their positions.
+A triple counts only when it is itself a generator.
+
+\subsection*{The exact counts}
+Let \(n\ge5\), and write
+\[
+       m_n=F(n)-1,\qquad T_n=\lfloor n/2\rfloor .
+\]
+These are the separate maxima for four-sets and triples,
+respectively. For each possible number \(t\) of triples,
+the table gives the largest number of four-sets in a non-FC
+family on the same \(n\) labels. All sets of each size are
+distinct.
+\[
+\begin{array}{c|ccc}
+ n\bmod 4 & 0\le t\le T_n-2 & t=T_n-1 & t=T_n\\
+ \hline
+ 0 & m_n & m_n-1 & m_n-1\\
+ 1 & m_n & m_n   & m_n-1\\
+ 2 & m_n & m_n   & m_n-4\\
+ 3 & m_n & m_n   & m_n-2
+\end{array}
+\]
+Every entry is attained. Deleting four-sets preserves failure
+of FC, so every smaller nonnegative count is attained too.
+Thus only the last two columns can affect the four-set bound.
+Theorem~\ref{thm:mixed-profile} in the appendix proves the table
+and gives the maximum of \(q+\lambda t\) for any weight
+\(\lambda\ge0\) on triples, where \(q\) counts the four-sets.
+
+\subsection*{How many triples fit for free?}
+Start with all \(m_n\) four-sets. The classification in
+Theorem~\ref{thm:classification} tells us exactly where to
+look for triples. At each first block \(a,b,x,c\), we can
+include either or both of the triples \(abx,abc\) used to
+construct the block. Every other triple meeting those four
+labels would force abundance. The choices at successive
+blocks are independent.
+
+This reduces the question to the nine seeds on five through
+eight labels. The largest numbers of compatible triples at
+these four orders are \(1,2,2,2\), respectively. The choice
+of seed matters. Of the four six-label seeds, one permits
+two triples and the other three permit none.
+Theorem~\ref{thm:mixed-max-triples} gives the allowed
+collections on each seed and the finite checks that exclude
+all other choices.
+
+Each step back up adds four labels and room for two more
+triples. Consequently the largest number of triples that can
+coexist with \(m_n\) four-sets is \(T_n-1\) unless four divides
+\(n\). In that case the eight-label seeds leave us two triples
+short of \(T_n\).
+
+\subsection*{One new label explains a loss of two four-sets}
+Consider eleven labels. The separate maxima are twenty-four
+four-sets and five triples. The preceding argument rules out
+attaining both together. Could twenty-three four-sets coexist
+with five triples?
+
+Take a union-closed extension witnessing failure, with the
+empty set included. Keep every member and make a second copy
+of each nonempty member with a fresh label \(z\) adjoined.
+The resulting family is union-closed. If there were \(h\)
+nonempty members, every point of the original support occurred
+in at most \(h/2\) of them. After copying, every such point
+and \(z\) occur at most \(h\) times among \(2h+1\) members.
+
+We can now prescribe all five new four-sets \(A+z\), one for
+each triple \(A\), \emph{and keep the five triples}. This would
+give twenty-eight four-sets and five triples on twelve labels.
+We have just seen that twenty-eight leave room for only four
+triples. So on eleven labels the maximum with five triples
+is at most twenty-two.
+
+Whenever $n\equiv3\pmod4$ the same argument costs two four-sets.
+Copying adds $T_n$ four-sets while the maximum grows by only
+$T_n-1$. Keeping the triples costs one further set. For equality,
+start with a triple on three labels and repeatedly add a first
+block with both its triples (Theorem~\ref{thm:mixed-profile}).
+
+The even orders have a different constraint. By Long's
+classification~\cite{longtriples}, a connected component of
+\(j\) triples in a non-FC triple system uses either \(2j\)
+or \(2j+1\) labels. With \(n/2\) triples there is no room
+for the extra label. The component bound of
+Lemma~\ref{lem:double} then favors pairs of triples on four
+labels. When \(n\equiv2\pmod4\), the number of triples is
+odd, so at least one component must use three triples on six
+labels. This is the source of the largest loss in the table.
+Corollary~\ref{cor:mixed-even} describes and counts all
+families attaining the last column at even orders.

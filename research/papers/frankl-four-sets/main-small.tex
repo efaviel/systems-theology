@@ -1,0 +1,138 @@
+\section{The four starting orders}\label{sec:main-small}
+
+We prove
+\[
+       (F(9),F(10),F(11),F(12))=(16,20,25,29).
+\]
+Lifting the maximum sizes $4,6,9,11$ on five through eight
+labels~\cite{morris,mvz,wood,liu} gives $15,19,24,28$ blocks by
+Lemma~\ref{lem:stablifts}. It remains to exclude one more in each case.
+
+\subsection*{What we need from the lists}
+
+Deleting a block removes just that block. Deleting a point removes every block containing it.
+A list on a fixed number of labels \emph{covers} a size
+if every non-FC family of that size occurs up to relabeling.
+Extra entries do no harm. Every subfamily of a non-FC family is
+non-FC on its support, since the same extension witnesses failure.
+Thus absence from a covering list rules out even a partial
+construction, provided we use the list for its current size.
+
+Starting from Liu's seven-label catalogue and the eight-label
+catalogue from size nine~\cite{liu,release}, Lemma~\ref{lem:eleven-bases}
+gives the following numbers of representatives.
+\[
+\begin{array}{c|c|r}
+\text{labels}&\text{blocks}&\text{entries, respectively}\\ \hline
+9&12,13,14,15,16&260,\ 40,\ 5,\ 14,\ 0\\
+10&18,19&31,\ 4
+\end{array}
+\]
+In particular the empty list at sixteen proves the upper bound on
+nine labels. Here is why the eight-label catalogue suffices for
+this step. Sixteen blocks on nine labels have total degree \(64\),
+so some point has degree \(d\le\lfloor64/9\rfloor=7\). Deleting
+a point of minimum degree \(d\) leaves at least nine blocks.
+For each possible remainder, try every link of the deleted point,
+that is, every choice of \(d\) triples to which it can be added
+while maintaining minimum degree \(d\).
+
+For smaller remainders the search grows. When the minimum degree
+is at least four, Lemma~\ref{lem:eleven-weak} allows us to mark a point
+whose link has one of a few forms. Section~\ref{sec:eleven-bases}
+gives the enumeration. It tests \eqref{eq:alloc} on actual
+generators, then uses a refinement in which masses can depend
+on the source row.
+
+\subsection*{One block short on ten and eleven labels}
+
+Suppose every non-FC family of \(m-1\) blocks on the given labels
+has exactly \(b\) points of degree \(d\). In a hypothetical non-FC
+family of \(m\) blocks write \(a_j\) for the number of points of
+degree \(j\). Count pairs consisting of a deleted block and a
+point of degree \(d\) after the deletion. Each of the \(m\)
+deletions gives \(b\) choices. A point of degree \(d\) contributes
+once for each block avoiding it, and a point of degree \(d+1\)
+once for each block containing it. No other point contributes.
+Hence, as in Lemma~\ref{lem:deleteone},
+\[
+                mb=(m-d)a_d+(d+1)a_{d+1}.
+\]
+
+On ten labels all four entries at size nineteen have two points
+of degree thirteen. At size twenty the identity would give
+\(40=7a_{13}+14a_{14}\), impossible modulo seven. This is the
+upper bound in Theorem~\ref{ten:thm:main}.
+
+On eleven labels we need the following fact from the proof of
+Theorem~\ref{thm:unique-eleven}. Up to relabeling the only non-FC
+family of size twenty-four is the four-point construction over the
+nine-block example on seven labels. Its two new points outside the
+common pair have degree eight, and no other point does. At size
+twenty-five the identity would therefore give
+\[
+                50=17a_8+9a_9.
+\]
+It follows that \(a_8\equiv4\pmod9\), whereas \(17a_8\le50\).
+
+Here is how the uniqueness check avoids a search through all
+twenty-four-block families. The ten-label bound forces minimum
+degree at least five. At degree five or six, deleting a minimum
+point leaves one of the four or the thirty-one entries above.
+Restoration and restriction tests leave one orbit at degree five
+and \(760\) at degree six. The single orbit is the displayed
+construction of Section~\ref{sec:unique-eleven}. All \(760\)
+others have FC certificates.
+
+If the minimum degree is at least seven, some point must fail the
+fixed-mass test at unit weights. By Lemma~\ref{lem:eleven-rigid}
+all but at most one of its link triples contain a common pair
+\(a,b\), the anchors. Any exception meets this pair once.
+Deleting the point and either anchor lets us use the
+nine-label lists whenever at least thirteen blocks remain.
+No such placement extends. Thus the point and either anchor meet
+at least twelve blocks together. At most one of these misses that
+anchor, so it has degree at least eleven. Neither anchor can fail
+the unit test, since a failing point has degree at most nine.
+
+Try supporting each failing point by raising its anchors and
+supporting them too. If this succeeds everywhere, take the
+coordinatewise maximum of the offers, as in Lemma~\ref{lem:closure}.
+Thus some failing point must admit no such choice. Completing its
+two anchor links under this restriction leaves $344$ marked
+possibilities. None can be completed on the eight remaining labels.
+
+\subsection*{Deleting a pair on twelve labels}
+
+Suppose that \(29\) blocks on twelve labels are non-FC. Choose
+two labels whose deletion leaves as many blocks as possible,
+say \(s\). We claim \(s\le17\). Otherwise \(s=18\) or \(19\),
+so the same ten-label lists apply. Restore the labels separately
+first. If one restored label brings back \(r\) blocks, each old
+point must now have degree at least \(r\). Indeed, deleting that
+old point instead of the restored label must leave at most \(s\)
+blocks. This holds even partway through the restoration.
+
+Each block using both restored labels is specified by a pair of
+old points. Among the \(45\) possible pairs discard any that
+already force FC with the base, whenever a certificate is
+available. Join two surviving pairs unless their joint addition
+to the base is certified FC. The required pairs form a clique.
+Lemma~\ref{lem:twelve-pair} checks the separate restorations
+and the possible cliques. All \(28\) complete families left by
+the search have FC certificates. This proves the claim.
+
+Every pair therefore meets at least twelve blocks. If a point
+had degree at most five, its deletion would leave at least
+twenty-four blocks, hence the unique family at that size.
+Deleting one of its degree-five points would leave nineteen blocks,
+contrary to \(s\le17\).
+
+The resulting degree and pair bounds let us pay for virtual
+triples simultaneously. For example, if all but at most one block at $x$
+contain $ab$, at least five blocks have the form $xabj$.
+The five leaves have total weight at least $5\cdot12=60$ against
+a cost of at most $15+2\cdot20=55$ for $xab$.
+Section~\ref{sec:twelve} proves that these allocations can be
+made consistently. The next section explains the mechanism at
+general orders.

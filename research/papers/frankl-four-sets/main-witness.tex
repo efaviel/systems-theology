@@ -1,0 +1,113 @@
+\section{The cost of witnessing failure}\label{sec:main-witness}
+
+All six sets in the following family contain the point $5$.
+We write a set by listing its elements.
+\[
+       \G=\{0125,0235,1245,0345,1345,2345\}.
+\]
+Yet there is a finite union-closed extension in which $5$ and
+each of the other five points occur in strictly fewer than half
+the sets. We call such an extension a \emph{witness}. How many
+new labels does it take to produce one?
+
+This is family $6b$ of Theorem~\ref{thm:smallmaxima}. It needs
+exactly \textbf{seventeen auxiliary labels}. Every other maximum
+non-FC family on $n\ge5$ labels needs at most sixteen, including
+the first four-point lift of $6b$ and all its subsequent lifts.
+Theorem~\ref{thm:witness}
+and Proposition~\ref{prop:sixteen} give the constructions.
+The key to a uniform bound is that lifts can reuse the same
+auxiliary labels. Two tests on a common cube can be imposed
+together by intersection. If the sets they omit are disjoint,
+their balances add exactly, since the cube itself is balanced.
+
+\head{Six compulsory families}
+Let $V=\{0,\ldots,5\}$. Slice a witness $\mathcal W$ by its exact
+auxiliary traces $T$ as in Lemma~\ref{lem:stablifts}, writing
+$B_T=\{X\subseteq V:X\cup T\in\mathcal W\}$. Each slice is a test.
+For each $i\in V$ consider the family
+\[
+ C_i=\{X\subseteq V:i\notin X\text{ or } i\in g\subseteq X
+                         \text{ for some }g\in\G\}.
+\]
+The finite calculation in Theorem~\ref{thm:seventeen-lower}
+finds, for each $i$, positive weights on $V$ for which $C_i$
+is the \emph{only} possible slice of negative weighted balance.
+Since the balances of the slices sum to a strictly negative
+vector, all six types must occur. Each contains the empty set,
+so $B_{\varnothing}$ lies in their intersection, the union
+closure $E$ of $\G$ including the empty union. All nonempty
+unions are compulsory. The weights now give explicit lower
+bounds on the number of traces of each type. In order from
+$0$ to $5$ these bounds are
+\[
+             m=(3520,3520,5248,5392,5392,10031).
+\]
+
+\head{Why sixteen labels fall short}
+Traces carrying different types are incomparable. Otherwise
+union with the empty set in the larger slice forces it to
+contain the smaller slice, which a singleton rules out.
+Select $m_i$ traces of type $C_i$. Group types $2,3,4$ in
+$\mathcal A$ and $0,1,5$ in $\mathcal B$, giving sizes
+$a=16\,032$ and $b=17\,071$.
+
+On $q$ auxiliary labels let $u,d$ be the uniform measures of
+the upward and downward closures of $\mathcal A$. Their
+intersection contains $\mathcal A$, while $\mathcal B$ avoids
+both. Harris's inequality for oppositely monotone events gives
+$a/2^q\le ud$ and $b/2^q\le(1-u)(1-d)$. Thus by Cauchy--Schwarz,
+\[
+ \frac{\sqrt a+\sqrt b}{2^{q/2}}
+ \le \sqrt{ud}+\sqrt{(1-u)(1-d)}\le1.
+\]
+The numerator exceeds $256$, forcing $q\ge17$. Conversely,
+the required copies fit in eighteen batches of at most $2^{11}$
+each. Six labels distinguish the batches by distinct triples,
+and eleven distinguish the copies within a batch. Unions
+between batches then use at least four of the first six labels,
+where we can put full cubes without changing the balances.
+
+\head{Minimizing the number of sets}
+There is another cost to having traces $S,T$ of different
+types $C_i,C_j$. Their union carries the entire six-cube,
+since every $X\subseteq V$ is the union of
+$X\setminus\{i\}\in C_i$ and $X\cap\{i\}\in C_j$.
+The smallest witness has just one such full slice, in addition
+to the prescribed copies and $E$. Its size is
+\[
+             13+64+\sum_i m_i|C_i|=1\,380\,353 .
+\]
+If $U$ is the unique full trace, every pair of different types
+must unite to $U$. The complements of their traces within $U$
+are therefore disjoint across types. Type $i$ needs $m_i$
+distinct nonempty complements, requiring at least
+$\lceil\log_2(m_i+1)\rceil$ labels of its own. These six
+requirements sum to \textbf{77}. Corollary~\ref{cor:seventeen-rows}
+shows that this second bound is attained as well.
+
+\head{What a projection loses}
+The loss counts in the projection argument of~\cite{erasure}
+suggest a quantitative question. If we erase auxiliary labels
+until at most sixteen remain, how many sets of $\mathcal W$
+must coalesce?
+
+The same two groups give an answer for \emph{every} witness.
+If two selected traces of different types become comparable,
+their union projects to the larger image. Its full slice
+duplicates every selected slice there. Discard all selections
+at such images, making the comparisons before any discards.
+At each other image of a selection keep one copy of its type. Removing the discarded slices leaves the
+projection unchanged.
+
+The surviving groups again satisfy the square-root inequality,
+so the sum of the square roots of their sizes is at most
+$2^{16/2}=256$. Even $320$ discards cannot suffice. By concavity
+the smallest sum comes from discarding all $320$ from the
+smaller group, and
+\[
+                 \sqrt{15\,712}+\sqrt{17\,071}>256.
+\]
+At least $321$ slices are therefore redundant after projection.
+Each contains at least $40$ sets, so the loss is at least $321\cdot40=12\,840$
+distinct sets, as stated in Corollary~\ref{cor:erase321}.

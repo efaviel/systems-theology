@@ -1,20 +1,30 @@
-\section*{Where the exact formula comes from}
-\noindent A family with as many four-sets as possible while still
-failing to force an abundant point will be called a \emph{maximum} family.
-It has $F(n)-1$ members. The first twelve values of the threshold in
-Theorem~\ref{thm:exact} are
+\clearpage
+\section{The threshold and the families just below it}\label{sec:main}
+
+Call a non-FC family of $F(n)-1$ four-sets a \emph{maximum family}.
+A block is one of its four-sets.
+Set
+\[
+  (\Delta_0,\Delta_1,\Delta_2,\Delta_3)=(8,10,10,12),\qquad
+  M(t)=\frac{t(t-3)+\Delta_{t\bmod4}}4 .
+\]
+
+
+\begin{theorem}[Computer-assisted]\label{thm:exact}
+For every integer $n\ge5$ we have $F(n)=M(n)$.
+In residue classes $0,1,2,3$ the first orders from which
+the formula always holds are $8,5,6,7$, respectively.
+\end{theorem}
 \[
 \begin{array}{c|rrrr|rrrr|rrrr}
 n&5&6&7&8&9&10&11&12&13&14&15&16\\ \hline
 F(n)&5&7&10&12&16&20&25&29&35&41&48&54
 \end{array}
 \]
-Liu's Table~4~\cite{liu} gives $16$ at order nine and, for example,
-bounds of $25$ to $40$ at eleven and $28$ to $59$ at twelve.
-Our formula gives $25$ and $29$, respectively. For the larger orders,
-it suffices to count how many four-sets meet one to four labels.
+
 
 \subsection*{A construction that adds four labels}
+Write $abx$ for $\{a,b,x\}$, and similarly for other sets.
 Start with $t$ old labels. Choose four new ones $a,b,x,c$ and keep the
 old blocks. Add $abxc$ and, for every old label $j$, add $abxj$ and
 $abcj$. The two triples $abx,abc$ describe these blocks.
@@ -36,44 +46,35 @@ $abcj$. The two triples $abx,abc$ describe these blocks.
 \node[text=ink,anchor=west] at (1.75,-.5) {$abxc$};
 \end{tikzpicture}
 \end{center}
-Lemma~\ref{lem:stablifts} proves that the $2t+1$ new blocks preserve
-failure of FC. For instance, starting with eleven blocks on eight
-labels produces 28 on twelve. Thus 28 cannot suffice.
-Section~\ref{sec:twelve} proves that 29 always do.
+Call $a,b,x,c$ a \emph{first block} if the displayed sets are
+exactly the members meeting these four labels. The \emph{anchors}
+$a,b$ and the \emph{tips} $x,c$ are unordered within their respective
+pairs. The construction adds $2t+1$ sets. At equality the
+construction is forced.
 
-\subsection*{How the upper bound catches up}
-Write $M(n)$ for the proposed threshold. Take the least $n\ge13$
-where the upper bound fails, after settling orders nine through
-twelve. Choose a non-FC family with $M(n)$ blocks. Deleting any $j$
-labels, $1\le j\le4$, leaves at most $M(n-j)-1$ blocks. The deleted
-labels therefore meet at least $M(n)-M(n-j)+1$ blocks. At $n=13$
-the four lower bounds are $7,11,16,20$. Theorem~\ref{thm:density}
-shows that these incidences already force FC. The same argument
-works at every larger order.
+\begin{theorem}\label{thm:classification}
+Every maximum non-FC family of four-sets on $n\ge9$ labels has a
+unique first block, including its partition into anchors and tips.
+Its deletion leaves a maximum family on $n-4$ labels. Conversely,
+every maximum at $n-4$ gives a maximum at $n$ by the four-point
+construction. Thus every maximum on at least five labels is obtained
+from exactly one of the nine seeds on five through eight labels in
+Theorem~\ref{thm:smallmaxima}, up to relabeling.
+\end{theorem}
 
-\begin{itemize}
-\item For the shortest route through the proof, start with
-Lemma~\ref{lem:pay} and the four-point construction in
-Lemma~\ref{lem:stablifts}. Then read the small cases from
-Section~\ref{sec:counts} through Section~\ref{sec:twelve}, followed
-by Sections~\ref{sec:all} and~\ref{sec:exact}. The calculation
-on thirteen labels is a separate check of the first induction step.
-\item For the equality cases, Section~\ref{sec:exactprefix} shows
-why the four new labels must appear in any maximum on at least
-thirteen labels. Section~\ref{sec:classification} lowers the cutoff
-to nine and lists the families where the process ends. The earlier
-stabilization argument in Section~\ref{sec:stabilization} can also
-be read independently of the small catalogues.
-\end{itemize}
+The numbers of types up to relabeling on $5,6,7,8$ labels are
+$1,4,1,3$. These counts repeat every four labels. For example,
+the $29\,937\,600$ maximum families on a fixed set of twelve
+labels fall into just three types (Corollary~\ref{cor:labeled}).
+The proofs of the two theorems are on
+pages~\pageref{sec:exact} and~\pageref{sec:class-proof}.
 \clearpage
-
-\section*{What equality tells us}
+\section*{Reading the construction backwards}
 
 \noindent Consider fifteen labels. The threshold is 48. Suppose we
 are given 47 four-sets that fail to force an abundant point.
 How much of the family can we recover from this information alone?
 
-\subsection*{Read the construction backwards}
 Find a triple with every possible fourth point. There must be
 exactly two such triples. Their intersection is the shared pair
 in the picture, and their union gives the first four labels.
@@ -94,29 +95,27 @@ where there are three choices. Even if the sets have been lost,
 knowing how often each pair occurs recovers the labeled family
 (Corollary~\ref{cor:lift-pairs}).
 
-\subsection*{How can one exhibit failure?}
-A witness is a union-closed extension in which every original
-point occurs less than half the time. Its extra labels can be
-abundant. Group the sets by their intersections with the extra
-labels. Each group then gives a family on the original points,
-called a slice. We can count frequencies by adding contributions
-from these slices.
+\subsection*{The argument}
+\newcommand{\route}[2]{\noindent\hyperref[#1]{#2}\nobreak\hfill
+   \textcolor{muted}{\pageref{#1}}\par}
+\route{sec:main-lift}{Constructing larger families that still fail to force abundance}
+\route{sec:pay-main}{Allocating the cost of a missing triple}
+\route{sec:main-small}{The four starting orders and the deletion count}
+\route{sec:main-dense}{The local incidence criterion}
+\route{sec:exact}{Proof of the threshold formula}
+\route{sec:main-first}{Equality, classification and recovery from pair counts}
+\route{sec:main-witness}{The six-label family that needs seventeen extra labels}
+\route{sec:main-mixed}{The exact tradeoff between triples and four-sets}
+\route{sec:verification}{Verification and further questions}
 
-Theorem~\ref{thm:witness} bounds the extra labels needed for every
-maximum family, regardless of the number of original labels.
-One six-label example needs seventeen. For this example, minimizing
-the number of sets instead costs at least 77 extra labels
-(Corollary~\ref{cor:seventeen-rows}). Projecting any witness onto
-the six labels and at most sixteen others loses at least
-$12\,840$ distinct sets (Corollary~\ref{cor:erase321}).
-
-\subsection*{What if we also prescribe triples?}
-On fifteen labels the 47 four-sets can coexist with six triples
-and still fail to force abundance. To include seven triples one
-must give up at least two four-sets, and two suffice. On sixteen
-labels one can keep all 53 four-sets with six triples, or keep 52
-with eight triples. Theorem~\ref{thm:mixed-profile} gives every
-such tradeoff. Here a triple must itself be a member of the family.
-A triple contained in many four-sets has a different role in the
-proof that follows.
+\subsection*{Technical appendices}
+\route{app:local}{Triple replacement, sharpness and pair degrees}
+\route{sec:stabilization}{Stabilization without the small catalogues}
+\route{sec:counts}{Finite searches on nine through twelve labels}
+\route{sec:thirteen-inputs}{A separate check on thirteen labels}
+\route{sec:all}{Simultaneous allocations from thirteen labels onward}
+\route{sec:exactprefix}{The first block and the remaining equality cases}
+\route{sec:witness}{Witness constructions, certificates and projection losses}
+\route{sec:mixed-max}{Mixed families and their extremal counts}
+\route{sec:refs}{References}
 \clearpage

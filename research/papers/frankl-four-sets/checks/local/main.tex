@@ -1,3 +1,4 @@
+\section{Replacing triples by four-sets}\label{app:local}
 \begin{theorem}\label{thm:main}
 Let $\T$ be a nonempty finite triple system on its support $V$. Give each $T\in\T$ a finite set $S_T$ of points outside $T$, and form
 \[
@@ -8,80 +9,7 @@ If $\T$ is FC and $\abs{S_T}\ge7$ for every $T$, then $\G$ is FC. The integer se
 
 For example, the triples $123,124,125$ are FC. Even if the three triples use 21 different new points, the resulting 21 four-sets force an abundant point on their support. With six private points for each triple, the resulting 18 four-sets admit an extension in which every original point is rare.
 
-The question arose from the four-set threshold in \cite{faviel} and the work of Liu \cite{liu} and Long \cite{longuniform,longnote}. Common extensions can be scarce even when each triple has many extensions individually. Our proof uses Long's classification of triple systems \cite{longtriples} and his local allocation inequality \cite{longallocation}. It allows a union with a triple to receive weight even when the union is absent. Each missing set is charged once. Its one-point extensions remain distinct sources of payment.
-
-\section{Charging in an enlarged family}
-
-Consider a nonempty generator family $\G$ with support $W$. A \emph{pattern} $\E$ consists of subsets of $W$ of size at least two. Each $e\in\E$ either belongs to $\G$ or has a specified set of leaves $S_e\subseteq W\setminus e$ such that $e+y\in\G$ for each $y\in S_e$. For every incidence $v\in e$ choose $a_{ve}\ge0$. Put
-\[
- w_v=\sum_{e\ni v}a_{ve},\qquad w(S)=\sum_{v\in S}w_v,\qquad w(W)>0.
-\]
-A set $S\subseteq W\setminus\{v\}$ is admissible at $v$ if no $e-v$ with $v\in e\in\E$ is a \emph{proper} subset of $S$.
-
-\begin{lemma}[Payment for missing unions]\label{lem:pay}
-Suppose that for every $v$ and every admissible $S$ at $v$,
-\begin{equation}\label{eq:alloc}
-  \sum_{e\ni v}(2^{\abs{S\cap e}}-1)a_{ve}\le w(S),
-\end{equation}
-and for every $e\in\E\setminus\G$,
-\begin{equation}\label{eq:price}
-  w(e)\le \sum_{y\in S_e}w_y.
-\end{equation}
-Then $\G$ is FC.
-\end{lemma}
-
-\begin{proof}
-Suppose $\A$ witnesses failure. Call its members actual rows. For $v\in W$, a lower endpoint is a row $X$ with $v\notin X$ and $X+v\notin\A$. An upper endpoint is a row $Y$ with $v\in Y$ and $Y-v\notin\A$. Denote the two counts by $\ell_v,h_v$. Cancelling paired rows $X,X+v$ shows that $\ell_v>h_v$ at every $v\in W$. Points of the extension outside $W$ remain in the rows throughout.
-
-Enlarge the possible receiving rows to
-\[
- \U=\A\cup\{X\cup e:X\in\A,\ e\in\E\}.
-\]
-Call rows of $\U\setminus\A$ missing. For each lower endpoint $(X,v)$ send $a_{vt}$ separately for every incident $t$, to an inclusion-minimal $Y\in\U$ with
-\[
- X+v\subseteq Y\subseteq X\cup t.
-\]
-The upper limit is a candidate, so a choice exists. Ignore payments of zero. We show that the total sent, $\sum_v w_v\ell_v$, is at most $\sum_v w_vh_v$.
-
-\smallskip\noindent\textbf{Grouping arrivals.}
-Fix a receiving row $Y$. An arrival from $(X,v,t)$ has center $v$ and difference $D=Y\setminus X$, with $v\in D\subseteq t$. Every actual subrow $Z\subseteq Y$ containing $v$ contains $D$, since otherwise $X\cup Z$ would be a smaller candidate. Every pattern edge $e\subseteq Y$ containing $v$ also contains $D$, by the same argument using $X\cup e\in\U$.
-
-Group the arrivals by equality of the collections of actual subrows of $Y$ containing their centers. If two differences meet at $j$, the source of each omits $j$ and therefore omits the other center. Thus each difference contains both centers. The preceding implication now shows that the two collections coincide. Consequently the unions of differences of distinct groups are disjoint.
-
-In one group let $L$ be the set of centers, $b=\abs L$, and $R$ the union of differences. Each difference contains $L$, since its source omits its own center and thus all equivalent centers. For $v\in L$, the set $R-v$ is admissible. Indeed, any pattern edge $e\subseteq R$ through $v$ contains the difference of an arrival at $v$, hence all of $L$. Applying the pattern-edge implication to every arrival in the group gives $R\subseteq e$.
-
-\smallskip\noindent\textbf{A bound for one group.}
-For fixed $v,t$, the difference determines the source. It lies between $L$ and $R\cap t$, so at most $2^{\abs{R\cap t}-b}$ choices occur when $t$ contains $L$, and none otherwise. Adding the identity for $w_v$ to \eqref{eq:alloc} at $R-v$ gives
-\[
- \sum_{t\ni v} 2^{\abs{R\cap t}-1}a_{vt}\le w(R).
-\]
-The group therefore receives at most $b\,2^{1-b}w(R)\le w(R)$.
-
-If $Y$ is actual, every $j\in R\setminus L$ is an upper endpoint there. Otherwise $Y-j$ would be an actual subrow containing a center whose difference includes $j$. The same holds for $j\in L$ when $b\ge2$, using a different center. For $L=\{v\}$ the difference $\{v\}$ cannot occur since $X+v$ is missing. We can subtract one choice at every $t\ni v$, leaving exactly the bound $w(R-v)$ from \eqref{eq:alloc}. Thus actual groups are paid by upper endpoints, with the sole center of a one-center group left unused.
-
-\smallskip\noindent\textbf{Missing rows and their leaves.}
-Let $Y=X'\cup e$ be missing, with $X'$ actual and $e\in\E$. Necessarily $e\notin\G$ by union closure. Every actual subrow of $Y$ omits every arriving center, since its union with the source would otherwise be an actual candidate contained in the missing $Y$. All arrivals thus form at most one group. Its centers lie in $e$ since $X'$ omits them. The pattern-edge implication gives $R\subseteq e$, so $w(e)$ bounds the total received.
-
-Choose one such representation per missing $Y$. For each $y\in S_e$, the row $Y+y=X'\cup(e+y)$ is actual. Thus $y\notin Y$ and $(Y+y,y)$ is an upper endpoint. It has not been spent. If an arrival to $Y+y$ with center $v\ne y$ had a difference containing $y$, its source $X$ would be contained in $Y$. Then $Y\in\U$ would be a strictly smaller candidate containing $X+v$. Hence any group using $y$ in its union of differences has sole center $y$, which the actual-row bound leaves unused.
-
-The endpoint determines $Y$ by deleting $y$. Therefore no two missing rows have claimed the same endpoint. Inequality~\eqref{eq:price} pays the entire cost at each missing row. Summation gives $\sum_v w_v\ell_v\le\sum_v w_vh_v$, contrary to strict rarity and $w(W)>0$.
-\end{proof}
-
-
-\subsection{Simultaneous extension of a local certificate}
-
-In applications the masses may already support many four-sets, while other points have too little weight to pay for missing triples. The next lemma removes this difficulty at seven leaves.
-
-\begin{lemma}[Closing the weights]\label{lem:closure}
-Let $\G$ consist of four-sets. Let $\E$ consist of some members of $\G$ and some triples $T$, each with at least seven distinct $y$ for which $T+y\in\G$. If nonnegative incidence masses of positive total weight satisfy \eqref{eq:alloc} on $\E$, then $\G$ is FC.
-\end{lemma}
-\begin{proof}
-Adjoin all members of $\G$ to $\E$ with zero initial masses. This can only remove admissible tests. The feasible weight vectors for \eqref{eq:alloc} with $0\le w_i\le1$ have a greatest member. Indeed the feasible incidence arrays form a compact set, and weights are closed under coordinatewise maxima. At each point take the incidence row attaining its larger weight. Every right hand side weakly increases. Thus any maximizer of $\sum_i w_i$ is greatest, and its total is positive by rescaling the initial masses.
-
-Take this greatest vector. On each designated triple $T=\{i,j,l\}$ we have $w_i,w_j\ge w_l/2$. Otherwise raise each smaller coordinate among $i,j$ to $w_l/2$, leaving the others unchanged. At a raised point put all its mass on $T$. Either mate has weight at least $w_l/2$, and together they have at least $3w_l/2$. These are all the required tests, contradicting maximality.
-
-Consequently the weights on $T$ are within a factor of two. Its smallest weight is at least $w(T)/5$ and every pair has weight at least $w(T)/2$. If an actual leaf $y$ had weight below $w(T)/7$, we could raise its weight to $w(T)/7\le 3/7$ and put all its mass on $T+y$. The preceding inequalities and $7w_y=w(T)$ then verify \eqref{eq:alloc} for every size of $S\cap T$. Again this contradicts maximality. Now seven leaves pay for $T$, and Lemma~\ref{lem:pay} applies.
-\end{proof}
+The proof uses Long's classification of triple systems~\cite{longtriples} and the allocation inequality of Lemma~\ref{lem:pay}.
 
 \section{From triples to four-sets}
 
@@ -96,7 +24,7 @@ For each pattern $\pp$ in Table~\ref{tab:charges} on its own support $V_0$, the 
 \end{equation}
 \end{lemma}
 
-\begin{table}[tb]
+\begin{table}[!htbp]
 \centering
 \small
 \setlength{\tabcolsep}{6pt}

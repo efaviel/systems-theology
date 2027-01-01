@@ -1,0 +1,124 @@
+\section{Why equality forces two full triples}\label{sec:main-first}
+
+In a first block the triples $abx$ and $abc$ each have
+$n-3$ extensions. Their only common block is $abxc$, so the four labels
+meet exactly $2n-7$ members. Could we keep this count by
+substituting a different four-set for one extension?
+
+\subsection*{What one fewer block changes}
+
+For $n\ge13$ retain the notation $d(S)$ for the number of blocks
+meeting $S$, and write $i=|S|$.
+For a hypothetical failure at the threshold the proof used $d(S)\ge F(n)-F(n-i)+1$.
+A maximum family has one fewer member. The same deletion gives
+\[
+ d(S)\ge F(n)-F(n-i),\qquad 1\le i\le4.
+\]
+For example, at thirteen labels the four bounds fall from
+$(7,11,16,20)$ to $(6,10,15,19)$. In general the fourth
+bound falls to exactly $2n-7$. Equality in any of the four
+bounds tells us something more. The family avoiding $S$ is
+itself maximum. In particular, if four labels meet just
+$2n-7$ blocks, every remaining label occurs in at least
+$F(n-4)-F(n-5)\ge4$ blocks avoiding those four.
+
+The proof in Appendix~\ref{sec:exactprefix} follows the local
+criterion of Theorem~\ref{thm:density}. If all points admit
+the ordinary allocations, the family is FC. Choose a tip $x$ whose blocks all contain the same pair
+$a,b$, with at most one exception meeting just one anchor.
+Call the blocks $xabj$ its arms. There are two places where
+equality in the deletion bound becomes decisive.
+
+First suppose at most one block through $a$ avoids $x$.
+The pair bound is at least $n-3$. If $x,a$ meet just
+$n-3$ blocks, at least $n-5$ are arms. With exactly $n-5$ arms
+the exception must be present. This pair count is possible only for
+$n\equiv0,1\pmod4$, and deleting the pair leaves a maximum
+on $n-2$ labels. Its first block is already known by induction,
+starting with the eleven-label family for $n=13$.
+Lemma~\ref{lem:paired-lift} combines its two full triples with
+the nearly full triple $xab$ to force FC. This rules out
+the smaller pair count precisely where the anchor argument
+needs the stronger bound.
+
+\subsection*{Why a missing arm matters}
+
+The second place is the two-star case of the density proof.
+Every block through $a$ contains $abx$ or $abc$. There is at
+most one further block through $b$, and it must meet $x$ or
+$c$. All remaining blocks avoid $a,b,x$. If $\ell$ of the
+$2n-7$ star blocks are missing and $p$ other blocks meet
+$\{a,b,x,c\}$, the four-label count gives
+\[
+               2n-7-\ell+p\ge2n-7,\qquad p\ge\ell.
+\]
+The threshold bound would require $p\ge\ell+1$.
+Now $p=\ell=0$ gives a first block. The local tests must
+still exclude exchanges with $p=\ell>0$.
+
+Here is one substitution in full. Suppose $p=\ell=1$,
+the missing arm is at an exterior label $y$, and the new
+block is $cuvw$ with $u,v,w$ exterior. Let $W$ be the
+exterior labels. The restriction to $W$ is maximum by
+equality, so each of its points has at least four internal
+incidences. We show how the extra block lets us support $c$,
+and how to compensate $y$ for the missing arm.
+
+Use Lemma~\ref{lem:pay} with prices
+\[
+ (w_a,w_b,w_x,w_c)=(54,54,36,72),\qquad
+ w_y=78,\qquad w_j=87\quad(j\in W-\{y\}).
+\]
+Both virtual triples are paid by their exterior leaves alone.
+At each anchor put masses $18,36$ on $abx,abc$ respectively.
+At $a$ the link pairs $bx,bc$ cost $90,126$, exactly their
+prices. The pair $xc$ costs 54 and the singleton tests hold. At $x,c$ put
+36 on the virtual pair $ab$. This leaves 36 to place at $c$
+on $uvw$. Its full cost is
+\[
+                       7\cdot36=252=78+87+87,
+\]
+so even a triple containing $y$ can pay it.
+
+Each exterior point with both arms puts masses $12,20$
+on $abx,abc$ in its link. The triple costs are
+$7\cdot12+3\cdot20=144$ and $3\cdot12+7\cdot20=176$,
+within $144,180$ respectively. At $y$ put 20 on the
+surviving arm. In both cases the largest pair cost is at
+most 96 on $ab$, and the other pairs cost at most 72.
+
+The remaining mass $P$ is 58 at $y$ and 55 elsewhere in
+$W$. Divide it equally among three distinct internal links.
+Their union is disjoint from the arm support. At a
+point other than $y$ the pair cost is at most
+$3P=165=78+87$. At $y$ it is at most $3P=174=87+87$.
+Singletons cost at most $P\le58$. A selected triple costs
+at most $13P/3<252$, since each of the other two links
+meets it in at most two points. All other admissible tests
+on the internal support cost at most $3P$. This proves FC,
+so the substitution is impossible in a maximum family.
+
+The remaining placements also admit simultaneous allocations
+unless a first block occurs. Theorem~\ref{thm:exactprefix} covers odd
+orders from 15 and even orders from 18. Corollary~\ref{cor:shortprefix}
+checks the weaker degree and triple bounds at 13, 14 and 16.
+
+\subsection*{The four remaining transitions}
+
+At nine labels deleting one block from each of fourteen
+candidates leaves just one possible class
+(Theorem~\ref{thm:smallmaxima}). At ten the four distinct
+lifts from six exhaust the list
+(Corollary~\ref{thm:ordered19}). The unique eleven-label
+maximum already displays its first block
+(Theorem~\ref{thm:unique-eleven}).
+
+At twelve we must recognize the genuine examples among
+families of 28 blocks. Lemma~\ref{lem:twelve-equality-pair}
+handles a pair meeting at most ten blocks. In the remaining
+case each anchor has at least two blocks avoiding its tip
+(Lemma~\ref{lem:equal-twelve-one}). Lemma~\ref{lem:equality-double-twelve}
+settles the two-star configurations, and Lemma~\ref{lem:eight-arm}
+rules out eight arms when at least thirteen blocks avoid
+$x,a,b$. Proposition~\ref{prop:first-twelve} uses these exclusions to
+complete the simultaneous allocation argument.

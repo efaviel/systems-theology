@@ -1,0 +1,157 @@
+\subsection{Recovering the first block}\label{sec:class-proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:classification}]
+Existence follows at nine through twelve from
+Theorem~\ref{thm:smallmaxima}, Corollary~\ref{thm:ordered19},
+Theorem~\ref{thm:unique-eleven} and Proposition~\ref{prop:first-twelve},
+respectively. Corollary~\ref{cor:shortprefix} covers all larger orders.
+Only the two triples $abx,abc$ have all $n-3$ possible fourth points.
+Indeed a triple entirely outside the first block cannot extend into
+it, a mixed triple has at most two extensions, and either remaining
+internal triple has one. The union of the two full triples recovers
+the four labels and their intersection recovers the anchors.
+Deleting these four labels costs exactly $2n-7=F(n)-F(n-4)$
+blocks. Conversely Lemma~\ref{lem:stablifts} gives a non-FC lift of
+the required size. Isomorphisms respect the two pairs and restrict
+to isomorphisms on the tail, and every tail isomorphism extends.
+\end{proof}
+
+\begin{corollary}\label{cor:labeled}
+Write $n=h+4k$ with $5\le h\le8$ and $k\ge0$. In order of increasing
+$h$, the numbers of isomorphism types are $1,4,1,3$. The number
+$A(n)$ of maximum families on a fixed labeled ground set is
+\[
+ A(n)=\frac{n!}{4^k h!}A(h),\qquad
+ (A(5),A(6),A(7),A(8))=(5,795,210,10\,080).
+\]
+For a family $\G$ with terminal seed $\G_h$,
+\[
+ \operatorname{Aut}(\G)\cong
+ (S_2\times S_2)^k\times\operatorname{Aut}(\G_h).
+\]
+\end{corollary}
+\begin{proof}
+At each step choose the four labels and then which two are anchors.
+Uniqueness makes the multiplier exactly $6\binom n4$.
+Both swaps within the pairs act independently of every permutation
+preserving the tail. Iterate and use Theorem~\ref{thm:smallmaxima}.
+\end{proof}
+
+For example, eleven labels give $415\,800$ families in one class,
+while twelve give $29\,937\,600$ in three classes. Equivalently,
+\[
+ \sum_{n\ge5}A(n)\frac{z^n}{n!}
+  =\frac{z^5/24+53z^6/48+z^7/24+z^8/4}{1-z^4/4}.
+\]
+
+\subsection{What pair counts remember}
+
+\begin{corollary}[Reconstruction from pairs]\label{cor:lift-pairs}
+Let \(\G\) be any maximum non-FC family on \(n\ge5\) labels. For each
+unordered pair \(\{i,j\}\) let \(c_{ij}\) count the blocks
+containing both labels. Then \((c_{ij})_{i<j}\) determines \(\mathcal G\) among all
+simple four-uniform families on the same labeled set.
+Among maxima, at fixed order, even the single number
+\(p_2=\#\{\{i,j\}:c_{ij}=2\}\) determines the isomorphism type.
+\end{corollary}
+
+\begin{proof}
+The degrees are \(d_i=\tfrac13\sum_{j\ne i}c_{ij}\).
+If all blocks through \(x\) contain \(a,b\), this is forced by
+\(d_x=c_{xa}=c_{xb}\). The blocks through \(x\) are now read
+off from \(c_{xi}\) for \(i\notin\{x,a,b\}\).
+Subtract their contributions and delete \(x\).
+
+In the prefix \(ABXY,ABXi,ABYi\), delete \(X\) this way using
+\(A,B\), then \(A\) using \(B,Y\). The other two prefix points
+are now isolated. Repeat on the tail.
+The seven-point seed and two of the eight-point seeds have
+a pair in every block, so the same rule applies to any other
+point. With labels numbered from one, seed $8a$ consists of
+\(5678,\,i578,\,i678\) for \(1\le i\le4\), together with
+\(1234,2346\). Delete \(5\) using \(7,8\), then \(7\) using \(6,8\).
+Six labels remain.
+On six points the block omitting \(i,j\) has indicator
+\(\lvert\mathcal G\rvert-d_i-d_j+c_{ij}\) in the current
+family, whose size is \(\sum_i d_i/4\). Pad a smaller set
+with isolated points if needed.
+
+A lift from \(n-4\) to \(n\) preserves all old pair counts.
+The new pairs of count two are precisely an anchor with an old
+point. Hence \(4p_2-n(n-4)\) is unchanged. In the seed order of
+Theorem~\ref{thm:smallmaxima} the values are
+\[
+\begin{array}{c|rrrr}
+\text{order}&5&6&7&8\\ \hline
+p_2&6&9,6,4,0&0&14,2,0\\
+4p_2-n(n-4)&19&24,12,4,-12&-21&24,-24,-32 .
+\end{array}
+\]
+The seed order is fixed by the residue, and the values within
+each column are distinct. This proves the second assertion.
+\end{proof}
+
+\noindent
+The reconstruction also works for arbitrary nonnegative real
+weights supported on any subfamily of \(\mathcal G\), among all
+nonnegative weights on four-sets with the same pair totals.
+The degree equalities force any excluded incidence to have
+weight zero, and the same subtractions recover the weights.
+
+
+Even two bits suffice to identify the type at a fixed order.
+Count pairs with $c_{ij}\equiv1\pmod4$ and take the answer modulo
+four. On $6a,6b,6c,6d$ the results are $0,3,1,2$, and on $8a,8b,8c$
+they are $2,3,1$. A lift from an even order $v$ adds $2v$ tip-to-old
+pairs and the tip pair, all with count one. The anchor pair has
+count $2v+1$, and the four anchor-to-tip counts are equal.
+The anchor-to-old counts are two. The statistic therefore increases
+by two modulo four. At odd orders there is only one type.
+The seed calculations are in \texttt{pair\_count.py}.
+
+\subsection{How far from a maximum can a near-maximum family be?}
+
+A family one block short need not sit inside a maximum. On six
+labels take masks $15,53,54,57,58$. There is no common point,
+whereas each six-label maximum has one. With the tests of
+Theorem~\ref{thm:smallmaxima} and multiplicities
+$(7,7,7,7,11,11)$, the balances including the union closure
+are $(-1,-1,-1,-1,-7,-7)$, as checked in \texttt{pair\_count.py}.
+This example lifts to every larger order congruent to two modulo
+four. The proof of Lemma~\ref{lem:stablifts} uses only the negative
+balances of the old family. The two full triples in each lift would
+also be full in a containing maximum, forcing the same first block
+and eventually a containing maximum on six labels.
+
+\begin{proposition}\label{prop:far}
+For each $n\ge13$, put $d=2$ for $n\equiv0,1\pmod4$ and $d=3$
+otherwise. There is a non-FC family $\G$ of size $F(n)-1-d$ with
+\[
+       |\G\mathbin{\triangle}\mathcal H|\ge 2(n-8)+d
+\]
+for every maximum family $\mathcal H$ on the same labels.
+\end{proposition}
+
+\begin{proof}
+Start with a maximum on $n-6$ labels. Apply the six-point step
+of Lemma~\ref{lem:stablifts}, using internal sets $1234,3456$
+and the three triples $123,124,356$ extended by every old label.
+The deficit is $(10+\Delta_{n\bmod4}-\Delta_{(n-6)\bmod4})/4=d$.
+
+In the decomposition of $\mathcal H$, mark the two defining triples
+of each first block. An unmarked triple meeting any such block has
+at most two extensions. To see this, consider the first block it
+meets in deletion order. No earlier block can supply a fourth
+point, and the mixed and internal bounds in the proof of
+Theorem~\ref{thm:classification} apply. An unmarked triple confined
+to the seed has at most five extensions.
+
+The three displayed triples cannot all be marked, since $123,356$
+meet in one point and marked triples meet in zero or two.
+If at least one is marked, connectivity by intersection gives an
+unmarked one meeting a marked one. At least $n-6-2=n-8$ of its
+extensions in $\G$ are absent from $\mathcal H$. If none is
+marked, at least $3(n-11)\ge n-8$ extensions are absent, since
+the three lists of extensions by old labels are disjoint.
+Now $|\mathcal H|-|\G|=d$ gives the asserted bound.
+\end{proof}

@@ -86,11 +86,9 @@ two cores, and retain only the first block with its extensions
 to five outside labels, including all outside labels of the
 triple. Relabel \(a,b,x,c\) as bits \(0,1,2,3\).
 Swapping within each pair and permuting the five outside labels
-gives the six masks \(t\) in the table below. Use \(abx,abc\)
-virtually by Section~\ref{sec:twelve}, together with the actual
-triple \(t\). The same support criterion applies to this actual
-triple, since the argument uses only the availability of its
-union with a source and the link obtained by deleting its center.
+gives the six masks \(t\) in the table below. Apply Lemma~\ref{lem:pay} to the two virtual triples
+\(abx,abc\), the actual triple \(t\) and the actual four-sets.
+Each virtual triple has all six points off it as leaves.
 
 Each digit of the price string gives one price in bit order.
 The remaining points have price \(3/2\). At a point of the
@@ -112,7 +110,7 @@ normalize to its price. All unlisted outside points use \(110\).
 Each core has every point off it as a leaf, so the payment test
 is twice its price at most the total price. The checker verifies
 both payments and \(602\) nonempty admissible inequalities
-\eqref{eq:eleven-masses} across these six rows. Thus every
+\eqref{eq:alloc} across these six rows. Thus every
 other triple meeting the first block gives an FC subfamily.
 Deleting that block preserves non-FC, so this proves the reduction.
 

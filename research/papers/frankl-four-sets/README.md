@@ -4,6 +4,8 @@
 
 [Read the paper](paper.pdf) · [LaTeX](main.tex) · [Run the computational checks](checks/run.ps1) · [Lean proofs](lean/)
 
+**The main argument takes 18 pages.** Page 2 states both main theorems. The example and linked guide on page 3 show how to recover an entire family from its first four labels and its restriction to the remaining labels. Pages 19–99 contain the technical appendices. References are on page 100.
+
 How many distinct four-element sets on $n$ labels guarantee that, in every finite union-closed family containing them, some point from their support occurs in at least half the sets? The extension can use any number of extra labels.
 
 This paper gives a computer-assisted proof of the following formula for $n\ge 5$.
@@ -19,15 +21,15 @@ Here $F(n)$ is one more than the maximum size of a non-Frankl-complete family of
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Threshold | 5 | 7 | 10 | 12 | 16 | 20 | 25 | 29 | 35 | 41 | 48 | 54 |
 
-The recurrence $F(n+4)=F(n)+2n+1$ starts at $n=5$. The first permanent indices for residues 0, 1, 2 and 3 are 8, 5, 6 and 7. The general union-closed sets conjecture remains open.
+The recurrence $F(n+4)=F(n)+2n+1$ starts at $n=5$. In residue classes 0, 1, 2 and 3, the formula starts at 8, 5, 6 and 7 respectively. The general union-closed sets conjecture remains open.
 
 ## Reading the argument
 
-1. [The allocation inequality](checks/local/main.tex) accounts for missing unions when a triple has enough four-set extensions. The sharp universal cutoff is seven. When every triple of a Frankl-complete triple system has at least $k$ extensions and at least $c$ are common to all, the exact guarantee is $3k+2c\ge21$ for $1\le k$ and $0\le c\le k$.
+1. [The allocation inequality](allocation.tex) accounts for missing unions when a triple has enough four-set extensions. The [sharp universal cutoff](checks/local/main.tex) is seven. When every triple of a Frankl-complete triple system has at least $k$ extensions and at least $c$ are common to all, the exact guarantee is $3k+2c\ge21$ for integers $k\ge1$ and $0\le c\le k$.
 2. [Deleting one block](counts.tex) turns smaller lists into short upper-bound proofs. For example, twenty non-FC blocks on ten labels would require $7$ to divide $40$. The [eleven-label classification](unique.tex) leaves one non-FC family of size 24 up to relabeling.
 3. The [twelve-label calculation](checks/twelve/README.md) gives 29. With the nine-, ten- and eleven-label values this suffices for all larger orders. A [second check at thirteen](checks/thirteen/main/thirteen.tex) gives 35 by a different last step.
 4. The [local theorem](checks/density/start.tex) uses four lower bounds. For $n\ge13$, if each choice of one, two, three or four labels meets at least $7,n-2,n+3,2n-6$ blocks respectively, the family is Frankl-complete. The proof uses fixed local allocations and their finite arithmetic checks. [Examples](checks/density/FourthFloor.tex) show the fourth bound is sharp at every such order. The [induction](outlook.tex) applies this theorem to a smallest failure.
-5. The [first-block theorem](checks/structure/density_prefix.tex) and [classification](classification.tex) reduce every maximum family on at least nine labels to [one of nine seeds](checks/structure/small_maxima.tex). A [separate stabilization proof](stabilization.tex) works independently of the small catalogues.
+5. The [first-block theorem](checks/structure/density_prefix.tex) and [small orders](classification.tex) reduce every maximum family on at least nine labels to [one of nine seeds](checks/structure/small_maxima.tex). The [classification proof](reconstruction.tex) also gives reconstruction from pairs. A [separate stabilization proof](stabilization.tex) works independently of the small catalogues.
 6. [Witnesses](witness.tex) need at most seventeen extra labels for every maximum family, with equality only for the [six-label example 6b](checks/structure/seventeen.tex). Its smallest witness by number of sets has 1,380,353 sets and needs at least 77 extra labels. Projecting any witness for 6b onto the original six labels and at most sixteen others loses at least 12,840 distinct sets. The projection question was inspired by [hemdadlani's loss argument](https://github.com/hemdadlani/LeanProofs/blob/f93d858142dd31b0bf35bca39cfb0457699529cd/preprints/Frankl/SevenLosses.md). The proof here uses the structure of the slices of 6b.
 7. The [mixed calculation](checks/mixed/mixed.tex) and [tradeoff theorem](checks/mixed/MixedProfile.tex) give all possible counts of triples and four-sets in a non-FC family. For example, fifteen labels allow 47 four-sets with six triples, or 45 with seven.
 

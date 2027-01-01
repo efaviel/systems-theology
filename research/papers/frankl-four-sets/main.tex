@@ -103,29 +103,48 @@ Our computer-assisted proof classifies all families of $F(n)-1$ four-sets that f
 \noindent{\footnotesize\textit{2020 Mathematics Subject Classification.} 05D05, 05B05, 68V15.\\
 \textit{Keywords.} Union-closed families, Frankl-completeness, extremal set theory, computer-assisted proof.}
 
-\section{Two ways to force a frequent point}\label{sec:intro}
+\section{When do four-sets force an abundant point?}\label{sec:intro}
 
 A finite family of finite sets is \emph{union-closed} if the union of any two members is a member. A point is \emph{abundant} if it occurs in at least half the members. Frankl's conjecture asks whether every finite union-closed family containing a nonempty set has an abundant point. We study what a prescribed part of the family can force on its own support.
 
 Call $\G$ \emph{Frankl-complete} (FC) if every finite union-closed family $\A$ containing $\G$ has an abundant point in $\bigcup\G$. The point can depend on $\A$. An extension witnessing failure may have abundant points outside $\bigcup\G$, so these examples leave Frankl's conjecture open.
 
-One can study how a particular pattern of incidences forces abundance. Or one can forget the pattern and ask how many four-sets suffice in the worst case. We use the extremal convention
+How many four-sets suffice regardless of their arrangement? Put
 \[
  F(n)=1+\max\{|\G|:\G\subseteq \tbinom{[n]}4,\ \G\text{ is non-FC}\}.
 \]
-We allow unused labels. The empty family is non-FC. Adding generators preserves FC, since it enlarges the permitted support and restricts the extensions. Write $X+x=X\cup\{x\}$ and $X-x=X\setminus\{x\}$.
+Unused labels are allowed. The empty family is non-FC. Adding generators
+preserves FC, since it enlarges the permitted support and restricts the
+extensions. Write $X+x=X\cup\{x\}$ and $X-x=X\setminus\{x\}$.
 
-Liu's construction gives the leading lower term $n^2/4$~\cite[Appendix~B]{liu}. Our earlier upper bound~\cite{faviel} matches it up to $O(n)$. Long improved the explicit linear term~\cite{longnote} and proved the leading asymptotic for all fixed ranks at least four~\cite{longuniform}. Here we determine the exact correction $-3n/4+\Delta_{n\bmod4}/4$ and every equality case.
- The key step is local. Seven four-sets extending the same triple allow us to use that triple in a counting argument as if it were itself present. The way distinct triples share fourth points can lower this cost.
-
-\clearpage
-\tableofcontents
-\smallskip
-\subsection*{Proof dependencies}
-The small-order upper bounds use Liu's seven- and eight-label catalogues~\cite{liu,release}. Long's classification~\cite[Theorem~1]{longtriples} enters the seven-leaf result and the mixed counts. The Lean induction assumes the local criterion for $n\ge13$ and the four upper bounds $16,20,25,29$ at orders nine through twelve. Section~\ref{sec:verification} describes the supporting proofs, computations and research methods.
-\clearpage
+Adding four labels to an example on $t$ labels gives room for
+$2t+1$ new four-sets. For the reverse inequality we ask how
+many four-sets disappear when we delete a small set of labels.
+If the formula failed first at an order $n\ge13$, every choice of
+four labels would meet at least $2n-6$ four-sets in the offending family.
+Along with the counts for one, two and three labels, this forces FC.
+At one set below the threshold, $2n-7$ is possible. The classification identifies a group of four labels meeting
+exactly that many sets.
 \input{guide.tex}
-\section{Replacing triples by four-sets}
+\input{lift.tex}
+\input{allocation.tex}
+\input{main-small.tex}
+\input{main-dense.tex}
+\input{outlook.tex}
+\input{main-first.tex}
+\input{reconstruction.tex}
+\input{main-witness.tex}
+\input{main-mixed.tex}
+\clearpage
+\input{verification.tex}
+\clearpage
+\appendix
+\fancyhead[R]{\small\sffamily\color{accent}Technical appendices}
+\let\paperbody\normalsize
+\let\normalsize\small
+\normalsize
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 1pt}
 \input{checks/local/main.tex}
 \input{PairAverage.tex}
 \input{joint.tex}
@@ -134,20 +153,16 @@ The small-order upper bounds use Liu's seven- and eight-label catalogues~\cite{l
 \input{PairStrong.tex}
 \input{PairDegrees.tex}
 \input{PairSeven.tex}
-\clearpage
 \input{stabilization.tex}
 \input{ordered_prefix.tex}
-\clearpage
 \input{counts.tex}
 \input{bases.tex}
 \input{ten.tex}
 \input{unique.tex}
-\clearpage
 \section{Two reductions on twelve labels}
 \input{checks/twelve/pair/pair.tex}
 \input{checks/twelve/stars/double.tex}
 \input{checks/twelve/local/twelve.tex}
-\clearpage
 \input{checks/thirteen/lower/lower.tex}
 \input{checks/thirteen/pair/pair.tex}
 \input{checks/thirteen/stars/double.tex}
@@ -160,27 +175,26 @@ The small-order upper bounds use Liu's seven- and eight-label catalogues~\cite{l
 \input{checks/density/SmallHubs.tex}
 \input{checks/density/MonotoneStars.tex}
 \input{checks/density/main/main.tex}
-\input{outlook.tex}
-\clearpage
+\input{checks/density/FourthFloor.tex}
 \input{checks/structure/density_prefix.tex}
 \input{checks/structure/short_prefix.tex}
-\clearpage
 \input{classification.tex}
-\clearpage
 \input{witness.tex}
-\clearpage
 \input{checks/mixed/mixed.tex}
 \input{checks/mixed/MixedProfile.tex}
 \clearpage
-\input{verification.tex}
-\clearpage
+
+\let\normalsize\paperbody
+\normalsize
+\fancyhead[R]{\small\sffamily\color{accent}Extremal set theory}
+\phantomsection\label{sec:refs}
 
 \begin{thebibliography}{99}
 \small
 \input{bib.tex}
 \bibitem{morris}
 R.~Morris, \href{https://arxiv.org/abs/math/0702348}{FC-families, and improved bounds for Frankl's conjecture}.
-\emph{European J. Combin.} \textbf{27} (2006), 269--282, Theorem~1.
+\emph{European J. Combin.} \textbf{27} (2006), 269--282.
 \bibitem{longtriples}
 C.~D.~Long, \emph{Frankl-complete triple systems and sharp marked frequencies},
 \href{https://hexagonmath.org/2612.06648v2}{Hexagon 2612.06648v2} (2026).

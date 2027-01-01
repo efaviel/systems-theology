@@ -1,0 +1,122 @@
+\section{A local test for the upper bound}\label{sec:main-dense}
+
+Deleting a set of labels removes every block that meets it. This
+makes the following form of the upper bound particularly useful.
+For a family \(\G\) of distinct four-sets on \(n\ge13\) labels put
+\[
+ d(S)=|\{A\in\G:A\cap S\ne\varnothing\}|.
+\]
+Then \(\G\) is FC whenever, for every \(S\) of size one through four,
+\[
+ d(S)\ge D_{|S|},\qquad
+ (D_1,D_2,D_3,D_4)=(7,n-2,n+3,2n-6).
+\]
+In particular the pair condition counts blocks through \emph{either}
+point, counting a block through both just once. The criterion places
+no further restriction on \(|\G|\). Theorem~\ref{thm:density} in Appendix~\ref{sec:all} gives the
+full proof.
+
+\head{Where equal weights fail}
+The link at \(x\) consists of the triples \(A\setminus\{x\}\) for
+blocks \(A\) through \(x\). At first give every label weight one.
+If at every \(x\) we can distribute one unit of mass over its link
+subject to \eqref{eq:alloc}, Lemma~\ref{lem:pay} proves the claim.
+An obstruction occurs when all triples in a link contain
+the same pair \(ab\). Testing on \(ab\) costs three times the entire
+mass, while the pair has weight two.
+
+Lemma~\ref{lem:eleven-rigid} shows how close this example comes to
+describing every failure. Since each degree is at least seven, any
+point where the unit test fails is a \emph{tip}. Its incident blocks
+are \(k\) arms \(xabj\), with the possible addition of one block
+containing exactly one of \(a,b\). We call \(a,b\) the anchors and
+call the tip pure if there is no exception. In particular \(k\ge6\).
+Thus every non-FC family satisfying the bounds has a tip.
+
+The arms suggest a way to pay for the pair. Use the triple \(xab\)
+virtually, so that at \(x\) we can put mass directly on the link
+pair \(ab\). At a pure tip of weight 12 with anchors of weight 18
+each, putting all 12 there costs 12 on either singleton and 36 on
+the pair. These are all the tests on this support. The triple
+itself costs \(12+18+18=48\), easily covered by its leaves \(j\)
+if each has weight at least 12. We must also support weight 18 at each anchor.
+
+\head{What the deletion bounds supply}
+Fix a tip \(x\) of degree \(d\) and order its anchors \(a,b\).
+Let \(s\) count the blocks through \(a\) avoiding \(x\), and let
+\(r\) count those through \(b\) avoiding both \(x,a\). The three
+successive counts of blocks meeting \(x,xa,xab\) give
+\[
+  d\ge7,\qquad d+s\ge n-2,\qquad d+s+r\ge n+3.
+\]
+If \(s\le1\), then \(d\ge n-3\), so at most one of the \(n-3\)
+possible arms is missing. Also \(r\ge4\), since \(d\le n-2\).
+Thus almost every other point has an arm to use, and \(b\) has
+at least four link triples disjoint from \(ax\).
+Lemmas~\ref{lem:all-zero} and~\ref{lem:all-one} turn these facts
+into allocations for the entire family. Hence in a putative
+counterexample \(s\ge2\) at either anchor. This separates the
+roles of tip and anchor. If \(a\) were a tip, at least five arms
+\(xabj\) would contain its defining triple. That triple would
+have to be \(xab\), leaving at most one block through \(a\)
+avoiding \(x\).
+
+We can now start pure and exceptional tips at 12 and 15,
+respectively, anchors at 18 and all remaining points at 16.
+Some links require transferring weight from $18,18$
+to $16,20$ at the anchors. This preserves the sum for a pure tip.
+An anchor used by an exception always gets at least 18.
+
+\head{Two stars on the same anchors}
+Here is the case that explains the fourth incidence bound.
+Suppose all blocks meeting \(a\) or \(b\) extend \(abx\) or \(abc\),
+where \(x\) is pure. There are at most \(2(n-3)-1\) such blocks,
+since the two full stars share \(abxc\). If \(\ell\) of these
+blocks are missing, at least \(1+\ell\) further blocks through
+\(c\) must avoid \(a,b,x\), by the bound on \(d(abcx)\).
+Let \(H\) consist of all blocks avoiding \(a,b,x\).
+Lemma~\ref{lem:small-hubs} gives explicit allocations when at most
+three of its blocks contain \(c\). Otherwise choose four.
+The bound on \(d(abx)\) also gives at least \((n+3)-(n-3)=6\)
+blocks extending \(abc\) but not \(abx\), and likewise with
+\(c,x\) interchanged, using \(d(abc)\) for the second bound. Both triples can be used virtually.
+
+Suppose \(c\) is not an anchor. Offer it weight 24, putting 12
+on the virtual link \(ab\) and 3 on each of four distinct
+\(H\)-link triples. The two supports are disjoint. At $a$ put
+masses 6 and 12 on \(bx,bc\). The two pairs cost \(30,42\),
+respectively, exactly their weights. At \(b\) interchange the
+anchors. On the four triples at \(c\) each singleton costs at
+most 12. A chosen triple costs
+at most \(3(7+3\cdot3)=48\), and any other admissible set of size
+at least three costs at most 36. Each chosen triple weighs at
+least 48. Indeed a tip appearing on an arm brings both anchors
+with it, and a tip appearing in its exception brings an anchor
+of weight at least 18 and a third point of weight at least 15.
+Without tips the three weights are at least 16 each.
+
+A pair in \(j\) chosen triples costs at most
+\(3(3j+4-j)=12+6j\). A pair containing a tip occurs at most twice,
+since \(c\) is not an anchor. Every other pair weighs at least
+32. Thus only a pair common to all four triples can fail.
+If the entire link in \(H\) has no common pair, start with one
+triple and for each of its nonuniversal points choose a triple
+omitting it. Padding to four gives the required choice.
+
+Otherwise let \(yz\) be the common pair. If its weight falls
+short of 36, offer 18 to both points and use \(cyz\) virtually
+to support them. No leaf of \(cyz\) can be a pure tip, since
+then \(y,z\) would already be its anchors of total weight at
+least 36. Four leaves therefore guarantee \(4\cdot15=60\), exactly
+the cost \(24+18+18\).
+
+\head{One assignment for all centers}
+A point may receive several offers. Lemma~\ref{lem:all-double}
+keeps the largest and uses its accompanying allocation. Increasing
+neighbor weights only helps \eqref{eq:alloc}. The separate check
+is \eqref{eq:price}, since an increase on a virtual triple makes
+that triple more expensive. In this stage all weights stay between
+12 and 24, so six leaves always suffice. The four-leaf calculation
+above illustrates why shorter lists need individual attention.
+Section~\ref{sec:all} completes the anchor cases and verifies the
+payments at the final weights. Lemma~\ref{lem:pay} then gives FC.
