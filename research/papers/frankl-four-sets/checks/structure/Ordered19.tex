@@ -1,0 +1,33 @@
+\begin{corollary}\label{thm:ordered19}
+The four maximum non-FC families on ten points, up to isomorphism,
+are precisely the four-point lifts of the six-point maxima.
+There are \(1\,001\,700\) labeled families.
+\end{corollary}
+\begin{proof}
+Apply the construction in Lemma~\ref{lem:stablifts} to each six-point
+row of Theorem~\ref{thm:smallmaxima}. Adjoin \(abcd\) and
+\(abcx,abdx\) for each old point \(x\). Each lift is non-FC with
+\(6+13=19\) blocks. Its new points \(a,b\) are the only points of
+degree thirteen. Removing them from the thirteen blocks through them
+gives a graph whose two degree-seven points are \(c,d\).
+Thus both pairs are intrinsic and the six remaining blocks recover
+the tail. The four lifts are distinct, exhausting the upper list of
+Lemma~\ref{lem:eleven-bases}.
+
+Equivalently the six tail blocks share a point \(f\) and have minimum
+degree at least three. Indeed, on the other five points let \(J\) consist
+of the four pairs which are not complements of tail blocks within the
+six points. A point \(i\ne f\) has tail degree \(2+\deg_J(i)\).
+Thus \(J\) has no isolated point. It is one of the three trees on five
+vertices or a triangle and a separate edge. These give the four small
+rows, with either choice of \(f\) giving a star in the sole case of
+two common points.
+
+There are \(125\) labeled trees and ten choices of the separate edge.
+The star counts each of its fifteen tails twice. Hence the number of
+labeled lifts is
+\[
+             \binom{10}{2}\binom82\big(6(125+10)-15\big)
+               =1\,001\,700 .
+\]
+\end{proof}

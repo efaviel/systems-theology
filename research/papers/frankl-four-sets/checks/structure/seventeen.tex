@@ -1,0 +1,224 @@
+\subsection{A six-label family requiring seventeen auxiliary labels}
+\label{sec:seventeen-lower}
+
+\begin{theorem}\label{thm:seventeen-lower}
+Every union-closed extension of row $6b$ in which all six prescribed
+labels are strictly deficient uses at least seventeen auxiliary
+labels. This bound is attained.
+\end{theorem}
+
+\begin{proof}
+Write $G=\{39,45,54,57,58,60\}$ in decimal masks on labels
+$0,\ldots,5$, and let $E$ be its union closure including the empty
+row. For each $i$ put
+\[
+ C_i=\{X:i\notin X\text{ or some }g\in G\text{ has }i\in g\subseteq X\}.
+\]
+These six union-closed families contain $E$. Their intersection
+is exactly $E$, since membership in all six means that each present
+label is covered by a generator inside the row. Write $b(B)$ for the
+vector of balances $2|\{X\in B:j\in X\}|-|B|$.
+
+We use a small integer check. A test $B$ is any union-closed family
+on the six labels stable under union with each generator, including
+the possibility that $B$ is empty or lacks the empty row. Put
+\[
+ \begin{aligned}
+ m&=(3520,3520,5248,5392,5392,10031),\\
+ a&=(1086,1086,6,1086,1086,6).
+ \end{aligned}
+\]
+The following rows $w_i$ are positive.
+\[
+ \begin{pmatrix}
+ 86358&86316&93939&94574&94571&119460\\
+ 86316&86358&93939&94571&94574&119460\\
+ 711&711&774&779&779&984\\
+ 132222&132219&143895&144910&144871&182991\\
+ 132219&132222&143895&144871&144910&182991\\
+ 1359&1359&1479&1489&1489&1881
+ \end{pmatrix}
+\]
+They satisfy
+\[
+ w_i\cdot b(C_j)=-a_i\mathbf1_{\{i=j\}},\qquad
+ w_i\cdot(b(E)+\mathbf1)=a_i m_i,\qquad
+ w_i\cdot b(B)\ge0\quad\text{for every test } B\ne C_i.       \tag{*}
+\]
+Here is the full verification rule for the last assertion.
+Give each row $X$ cost $c(X)=2w_i(X)-w_i([6])$, where $[6]$
+here denotes the six prescribed labels. Exactly 32 costs are
+negative and every positive cost exceeds $a_i$. No cost vanishes.
+A negative test contains the closure $P$ of its negative rows under
+union and adjoining generators. We enumerate these closures first. Once their minimum is seen
+to be $-a_i$, any additional row has cost greater than $a_i$
+and makes the total positive.
+
+Process the negative rows in increasing cost order, breaking ties
+by mask. Start with $P=\varnothing$. At a row $X$ already in $P$
+advance. Otherwise branch on exclusion or inclusion. Inclusion
+replaces $P$ by
+\[
+                   P\cup\{X\cup Y:Y\in P\cup E\}.
+\]
+This is the exact new closure, since $P\cup E$ is union-closed.
+No later choice can force an earlier excluded row, since every
+strict superset has larger cost. Prune if the sum of the costs in
+$P$ plus all still undecided negative costs outside $P$ is
+nonnegative. The numbers of visited nodes, including pruned nodes,
+are $4988,4988,5048,5050,5050,5058$. For each $i$ the only
+negative leaf is $C_i$, with cost $-a_i$. This verifies $(*)$.
+The integer replay is \texttt{seventeen.py}.
+
+Slice a deficient extension by its exact auxiliary traces.
+Every slice is a test. Since each $w_i$ is strictly positive,
+$(*)$ forces every $C_i$ to occur. Each $C_i$ contains the empty
+row, so union with that row forces the slice on the empty
+auxiliary trace to lie in every $C_i$. It is therefore $E$ or
+$E\setminus\{\varnothing\}$, as all nonempty unions of generators
+are compulsory. Its $w_i$-cost is at least $w_i\cdot b(E)$.
+Write $\mathcal W$ for the extension and $N_i$ for the number
+of its traces carrying $C_i$. Every original balance is an integer
+at most $-1$. Summing $(*)$ over the slices therefore gives
+\[
+ -w_i\cdot\mathbf1\ \ge\ w_i\cdot b(\mathcal W)
+       \ \ge\ w_i\cdot b(E)-a_i N_i .
+\]
+Hence $a_iN_i\ge w_i\cdot(b(E)+\mathbf1)=a_im_i$.
+
+Traces carrying distinct types $C_i,C_j$ are incomparable.
+Otherwise union with the empty row in the larger trace would force
+one type to contain the other, contradicted by a singleton.
+Group the traces of types $2,5$ into $\mathcal A$ and those of
+the four remaining types into $\mathcal B$. Their sizes are at
+least $15279$ and $17824$. For uniform measure on $q$ auxiliary
+bits put $u=\mu(\uparrow\mathcal A)$ and $d=\mu(\downarrow\mathcal A)$.
+By Harris's inequality for an increasing and a decreasing event,
+\[
+ \mu(\mathcal A)\le ud,\qquad
+ \mu(\mathcal B)\le(1-u)(1-d).
+\]
+Indeed $\mathcal B$ avoids both closures. To see the inequality,
+condition on the last bit in a product of fair bits. By induction
+an increasing and a decreasing event have joint probability at
+most the product of their probabilities on each slice. The mean
+of these products is at most the product of the means, since
+the two conditional probabilities move in opposite directions.
+Apply this argument also to the complements of the two closures. Hence $|\mathcal A||\mathcal B|\le 2^{2q}/16$, whereas
+$15279\cdot17824=272332896>2^{28}$. This proves $q\ge17$.
+
+For attainment, $b(E)+\sum_i m_i b(C_i)=-\mathbf1$.
+Split each multiplicity into batches of at most $2048$, requiring
+$2,2,3,3,3,5$ batches respectively. Assign these to distinct triples
+of six selector labels. Use eleven further labels to give a batch
+of size $r$ the last $r$ binary masks, with its indicated $C_i$
+over each. Use $E$ at the completely empty trace and a full cube
+over every trace with at least four selectors. All other fibers are
+empty. Masks within a batch are closed under union, distinct
+selector triples unite to a larger trace, and $E\subseteq C_i$.
+This gives the required union-closed extension.
+\end{proof}
+
+\begin{corollary}\label{cor:seventeen-rows}
+Among all deficient extensions of $6b$ the minimum number of rows
+is $1\,380\,353$. Among extensions attaining this minimum the
+smallest number of auxiliary labels is $77$.
+\end{corollary}
+
+\begin{proof}
+A trace of type $C_i$ and one of type $C_j$, $i\ne j$, unite
+to a trace carrying the full six-cube. Indeed any prescribed
+row $X$ is the union of $X\setminus\{i\}\in C_i$ and
+$X\cap\{i\}\in C_j$. Thus the forced traces above require
+at least
+\[
+ |E|+64+\sum_i m_i|C_i|
+ =13+64+(40,40,41,41,41,44)\cdot m=1\,380\,353
+\]
+rows. Omitting the empty row from $E$ strictly increases
+its cost for every $w_i$, forcing more than $m_i$ traces of
+each type and more than compensating for that one row.
+
+Equality requires precisely one full trace $U$. All pairs
+of different types must unite to $U$. Consequently every
+type trace is a proper subset of $U$, and its nonempty
+complement within $U$ is disjoint from all complements of
+other types. The six types therefore need disjoint supports
+for their complements, of sizes at least
+$\lceil\log_2(m_i+1)\rceil$, respectively. These are
+$12,12,13,13,13,14$, with sum $77$.
+
+Conversely partition $U$ into six parts of those sizes.
+For type $i$ use the traces $U\setminus W$, where $W$
+runs over masks $1,\ldots,m_i$ within its part. An intersection
+of two masks from one part is either another listed mask or
+empty. Masks on different parts meet in the empty set.
+Put the full cube at $U$ and $E$ at the empty trace.
+Use no other rows. This gives a union-closed extension with
+exactly the asserted counts and all six balances $-1$.
+\end{proof}
+
+
+
+\subsection{What erasing labels must cost}\label{sec:erasure}
+
+The preceding obstruction shows that a projection onto the six
+original labels and sixteen others cannot still be a witness.
+How many distinct sets must the projection lose? The question
+comes from the loss counts in the projection argument
+of~\cite{erasure}. We use only the forced slices just proved,
+with no minimality assumption on the extension.
+
+\begin{corollary}\label{cor:erase321}
+Let $\mathcal W$ be any witness for $6b$. Let $\pi$ erase
+auxiliary labels, retaining all six original labels and at most
+sixteen others. Counting projected sets without repetition,
+\[
+                   |\mathcal W|-|\pi\mathcal W|\ge 12\,840 .
+\]
+\end{corollary}
+
+\begin{proof}
+Select exactly $m_i$ auxiliary traces carrying $C_i$ for
+each $i$ as in Theorem~\ref{thm:seventeen-lower}. Put types
+$2,3,4$ in group $A$ and types $0,1,5$ in group $B$.
+The selected counts are $a=16\,032$ and $b=17\,071$.
+
+Make all comparisons using the original selections. If selected
+traces $S,T$ of different types satisfy $\pi(T)\subseteq\pi(S)=Y$,
+discard every selection over $Y$.
+Otherwise retain just one selection there if any are present.
+Write $a',b'$ for the numbers retained. We claim that
+\[
+ |\mathcal W|-|\pi\mathcal W|\ge40\big((a-a')+(b-b')\big).
+\]
+In the first case the union of the two original traces also
+projects to $Y$ and already carries a full cube by the proof of
+Corollary~\ref{cor:seventeen-rows}. This full trace is distinct
+from every selection. It duplicates the projected rows of all
+the discarded selections. In the second case all selections at
+$Y$ have the same type, so the retained copy suffices. Thus deleting all discarded slices
+leaves the projection unchanged. These slices are disjoint and
+each contains at least $40$ sets.
+
+The retained projected traces in opposite groups are incomparable
+by the discard rule. On $s\le16$ remaining auxiliary labels, let
+$u,d$ be the measures of the upward and downward closures of the
+retained group $A$. The two Harris bounds used above and
+Cauchy--Schwarz give
+\[
+ \frac{\sqrt{a'}+\sqrt{b'}}{2^{s/2}}
+     \le \sqrt{ud}+\sqrt{(1-u)(1-d)}\le1.
+\]
+If at most $320$ selections were discarded, then
+\[
+ 256\ \ge\ \sqrt{a'}+\sqrt{b'}
+       \ \ge\ \sqrt{15\,712}+\sqrt{17\,071}\ >\ 256 .
+\]
+Indeed concavity puts the minimum at an endpoint, and removing
+all $320$ from the smaller group gives the smaller sum. The
+strict inequality follows by squaring twice, since
+$4(15\,712)(17\,071)>(65\,536-15\,712-17\,071)^2$.
+Hence at least $321$ selections are discarded, costing at least
+$40\cdot321$ distinct sets.
+\end{proof}

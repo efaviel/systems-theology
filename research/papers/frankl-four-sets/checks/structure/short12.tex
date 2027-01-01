@@ -1,0 +1,502 @@
+\subsection*{Maximum families on twelve labels}
+
+We show that every non-FC family of 28 four-sets on twelve labels
+has a first block. By Lemma~\ref{lem:twelve-equality-pair} it
+suffices to treat families without a first block in which each
+point has degree at least five and every pair meets at least
+eleven blocks. At most one point can have degree five.
+The thresholds at orders nine and eight imply that every
+three or four labels meet at least thirteen or seventeen blocks,
+respectively.
+
+Use the tips and partners of Section~\ref{sec:twelve} and the
+notation of Section~\ref{sec:all}. For an ordered choice of tip
+\(x\) and anchors \(a,b\), let \(L\) be the other nine labels.
+There are \(k\) arms \(xabj\), with degree \(d=k\) or \(k+1\).
+In particular \(4\le k\le9\). Write \(J\) for the graph of
+the \(t\) pairs \(ij\) in \(L\) with \(abij\) present, and
+\(U,R\) for the triples in \(L\) occurring with \(a,b\),
+respectively. Write \(s=t+|U|,\ r=|R|\) and \(h\) for the
+number of blocks in \(L\). Thus
+\[
+       d+s\ge11,\qquad 13\le d+s+r=28-h .
+\]
+We use the mixed support criterion of Section~\ref{sec:twelve},
+including \eqref{eq:twelve-leaves}. The next three lemmas give
+the local exclusions needed for the simultaneous weights.
+
+\begin{lemma}\label{lem:equal-twelve-one}
+Let $\mathcal G$ be a non-FC family of 28 four-sets on twelve
+labels. Assume every pair meets at least eleven blocks.
+For a tip $x$ with anchors $a,b$, at least two blocks through
+$a$ avoid $x$.
+\end{lemma}
+\begin{proof}
+Suppose at most one such block exists. A tip has at most nine
+arms and one exception. The pair bound forces all nine arms,
+one exception, and one further block through $a$ avoiding $x$.
+Make $xab$ virtual. Each of $x,a$ has at least one incident
+block other than its arms. Choose one such extra at each.
+Call the seventeen blocks avoiding $x,a$ old. By the bounds
+of fifteen and eleven blocks on nine and eight points,
+respectively, each old point meets at least two old blocks,
+and each pair of old points meets at least six. If some point
+has old degree two, all other old points have at least four
+old incidences avoiding it.
+
+Use equal mass on any indicated number $l$ of old link triples
+at a center. For total old mass $P$ the costs on a singleton,
+a pair and a chosen triple are at most $P,3P,(3+4/l)P$.
+All other admissible tests cost at most $3P$.
+
+If $b$ has old degree two, give $x,a,b$ weights $24,24,34$,
+and every other point $30$. Each of $x,a$ puts $17$ on its
+virtual pair and $7$ on its extra link. At $b$ put $16$ on
+$xa$ and $18$ on the two old links. Each other point gives
+$10$ to $xab$ and $20$ to three old links avoiding $b$.
+These last supports are disjoint.
+
+Otherwise give $x,a,b$ weights $13,13,18$ and every other
+point $14$, except for a possible old degree-two point $u$
+of weight $11$. Each of $x,a$ gives $9$ to its virtual pair
+and $4$ to its extra link. At $b$ give $26/3$ to $xa$ and
+$28/3$ to three old links avoiding $u$ if present.
+At an ordinary arm leaf put $5$ on $xab$ and $9$ on three
+old links avoiding $u$ if present. At $u$ put $3$ on $xab$
+and $8$ on its two old links.
+For either arm mass $p$, the test $xab$ itself costs at most
+$7p+P\le44$. For any other admissible test reserve $p$ at
+$b$ for the arm. This covers its partial tests since $2p\le13$.
+The old links retain at least $13$ at $b$ and $14$ elsewhere,
+enough by the bounds above.
+
+The only extra-link tests at $x,a$, up to interchange, use
+$ab$ together with $aui,bui$ or $uij$ at $x$, allowing the
+lowest available weight at $u$. All pass in both assignments,
+as checked by \texttt{EqTwelve.py}. The virtual triple is paid
+by at least eight regular leaves in either case. Thus every point has
+support, contradicting non-FC.
+\end{proof}
+
+\subsection*{Double stars at equality on twelve labels}
+
+\begin{lemma}\label{lem:equality-double-twelve}
+Let a non-FC family of 28 four-sets on twelve labels have
+minimum degree at least five. Suppose it consists of \(q\)
+sets containing \(abx\) or \(abc\), at most one further set
+through \(b\) avoiding \(a\) and meeting \(\{x,c\}\), and sets
+on the complement of \(a,b,x\). Then \(a,b,x,c\) form a first
+block.
+\end{lemma}
+
+\begin{proof}
+Write \(d=17-q\) for the number of omissions, counting \(abxc\)
+once, and \(r=0,1\) for the number of further sets through \(b\).
+Let \(H\) be the restriction off \(a,b,x\), and \(K\) its
+restriction to the eight exterior points off \(a,b,x,c\).
+Put \(p=d_H(c)\). Then
+\[
+             h=|H|=11+d-r\le15,\qquad |K|=h-p\le11 .
+\]
+An exterior point is covered if it has at least one of the two
+arms. The uncovered set \(U\) has size at most \(\lfloor d/2\rfloor\).
+We use the local allocation test with \(abx,abc\) virtual.
+Mass splits on the restrictions use the following small calculation.
+
+For a restriction \(J\), prescribe credits \(g_i\) and seek
+prices \(v_i\) with the usual local inequalities in \(J\),
+but with the mass at \(i\) summing to \(v_i-g_i\).
+Use at most four distinct incident links at each point, splitting
+that mass equally among the selected links. For a selection
+\(\mathcal L\) and admissible test \(S\) the required comparison is
+\[
+ (v_i-g_i)\sum_{L\in\mathcal L}(2^{|S\cap L|}-1)
+                 \le |\mathcal L|v(S).
+\]
+Here admissibility uses all links of \(J\), including links of
+zero mass. In the finite calculation start every price at
+its stated upper bound. Simultaneously decrease each to the
+largest value on the stated grid no greater than its current
+price supported in this way against the current neighbors.
+Zero residual mass is allowed. This terminates on the finite
+grid. We check the lower bounds throughout. At a fixed point
+each selected split passes all tests. We use the eight-label
+lists assumed in Lemma~\ref{lem:eleven-bases} and the
+nine-label lists it gives.
+
+\paragraph{At least thirteen sets in \(H\).}
+Use \(J=H\), with credit one off \(U\) including at \(c\),
+and zero on \(U\). On the grid of sixths the upper bound is
+four and the lower bound is three off \(U\), two on \(U\).
+This succeeds on each nine-label list for every choice of
+\(U\) of size at most \(\lfloor(h-10)/2\rfloor\) with each
+of its points of \(H\)-degree at least three. Indeed in our
+application \(d=h-11+r\) and an uncovered point has at least
+four such incidences. The calculation needs no mark for \(c\).
+The numbers tested are
+\[
+\begin{array}{c|rrr}
+h& |U|=0&|U|=1&|U|=2\\ \hline
+13&40&349&0\\
+14&5&45&180\\
+15&14&126&504
+\end{array}
+\]
+Give \(a,b,x\) prices \(3,3,2\), and keep the calculated
+prices on \(H\) except for increasing \(c\) to \(v_c+1\).
+At each anchor use masses one and two on \(abx,abc\),
+respectively. At \(x,c\) use mass two on the virtual pair
+\(ab\). The mass at \(c\) now sums to \(v_c+1\) as required.
+Each covered exterior point uses mass one on any available
+arm. If it uses \(abc\), reserve one unit at \(c\) for this
+arm, leaving \(v_c\) for \(H\). On \(abc\) itself the arm
+contributes seven and the \(H\)-links contribute at most
+\(v_c\) by their singleton test, for a total at most
+\(7+v_c=w_a+w_b+w_c\). Each outer triple has
+at least \(9-d\ge4\) leaves. At most one is interior.
+Exterior leaves have price at least three and an interior leaf,
+if present, has price at least two. Each sum is at least eleven.
+
+\paragraph{At most twelve sets in \(H\) and no extra set.}
+Here \(d\le1\), so every exterior point is covered.
+If \(p=0\) then \(d=0\), giving the first block.
+If \(p\ge3\), give \(a,b,x,c\) prices \(3,3,2,4\) and
+the exterior points price three. Use the same anchor and arm
+allocations as above, and at \(c\) and each exterior point use
+mass \(2/3\) on each of three \(H\)-links. These exist by
+minimum degree and the assumption on \(p\). The available
+prices in \(H\) are at least three, paying six on a pair
+and at most \(26/3\) on a selected triple.
+
+For \(p=1,2\) use the prices \((9,9,6,12)/D\) at \(a,b,x,c\),
+with \(D=14,10\) respectively. At both anchors use masses
+\(3/D,6/D\) on \(abx,abc\), and at \(x,c\) use \(6/D\)
+on \(ab\). Distribute the other \(6/D\) at \(c\) equally
+over its \(p\) links in \(H\). As in
+Lemma~\ref{lem:thirteen-double}, these fit with exterior
+prices at least one.
+
+Use the finite calculation on \(J=K\) with prices from one
+to three in steps of \(1/18\). All points have positive
+\(K\)-degree, since at most \(2+p\le4\) sets through one of
+them lie outside \(K\). For \(p=2\) take credit \(1/3\) at
+every point and use it on any available arm. For \(p=1\) take
+credit \(1/3\) split equally between both arms. If \(p=d=1\),
+mark the point having only one arm, choosing any point if
+necessary. At the mark use credit \(2/9\) on one arm.
+These arm tests use no label of \(K\).
+In order \((p,d)=(1,0),(1,1),(2,0),(2,1)\) the calculation
+succeeds on all \(13,24,51,13\) inputs respectively, including
+all eight choices of the mark when it is used. Each outer
+triple has at least seven exterior leaves of price at least
+one, more than sufficient.
+
+\paragraph{At most twelve sets in \(H\) and one extra set.}
+Now \(d\le2\), and an exterior point with \(j\) arms has
+\(H\)-degree at least \(4-j\).
+If \(p=0\), then \(d\le1\). Orient \(x,c\) so the extra set
+uses \(x\). Use the two no-incidence assignments of
+Lemma~\ref{lem:thirteen-double}, with exterior price one.
+An exterior point with one arm uses \(1/3\) on it and
+\(2/9\) on each of three \(H\)-links. With two arms use
+\(1/5\) each and \(3/10\) on each of two \(H\)-links.
+The latter two cost at most three on a selected triple.
+The supports are disjoint and the outer prices are at least
+\(1,1,1,13/16\), respectively.
+
+If \(p>0\), use the table with one extra set and one incidence
+through \(c\) in Lemma~\ref{lem:thirteen-double}, pricing the
+possible uncovered point at two and all other exterior points
+at three. The outer prices are at least \(3,3,2,4\),
+respectively. Each virtual triple has at least six exterior
+leaves of price three, enough for its cost of at most 17.
+An uncovered point uses \(2/3\) on each of three \(H\)-links.
+A point with one arm implies there is no uncovered point.
+Use one unit on that arm and \(2/3\) on each of three
+\(H\)-links as before. With two arms put \(3/4\) on each
+using only \(3/2\) of the price of \(c\) for the arm tests.
+Put \(3/4\) on each of two \(H\)-links. For the latter the
+two smallest possible neighbor prices are \(2,5/2\), paying
+the pair cost \(9/2\). The selected triple cost is at most
+\(15/2\), paid by \(2+5/2+3\).
+All constructions except the first block thus give FC.
+\end{proof}
+
+Run \texttt{python -B Double12.py} with the path to
+\texttt{checks/bases/data} as argument. The replay uses
+only integer comparisons and the standard library, with
+101 eight-label tests and 1,263 nine-label tests.
+
+\subsection*{Eight arms on twelve labels}
+
+\begin{lemma}\label{lem:eight-arm}
+Let \(L\) have nine labels and let \(x,a,b\) be distinct labels
+outside \(L\). A four-uniform family on \(L\cup\{x,a,b\}\) is FC
+if it contains
+at least thirteen blocks on \(L\), at least eight arms \(xabj\)
+with \(j\in L\), and at least two blocks through each
+of \(a,b\) avoiding \(x\).
+\end{lemma}
+
+\begin{proof}
+Retain thirteen blocks on \(L\), eight arms and the indicated
+blocks through the anchors. Suppose this family is non-FC. Its restriction to
+\(L\) must appear up to relabelling among the forty thirteen-block
+rows of Lemma~\ref{lem:eleven-bases}. There are nine choices of
+the point omitted by the arms. The anchor links will be handled
+independently of these choices.
+
+Set \(w_a=w_b=21\) and \(w_x=14\). Use the same finite calculation
+as in Lemma~\ref{lem:equality-double-twelve} on the thirteen
+blocks of \(L\). Give the omitted point credit zero and the
+eight covered points credit eight each. Take the grid with
+step \(4/3\), lower bound 28 and upper bound 64.
+For all \(40\cdot9\) choices of old row and omitted point,
+\texttt{Double12.py} obtains prices \(w_j\ge28\) on \(L\).
+The smallest price obtained is \(88/3\).
+Their old link masses sum to \(w_j-8\) at a covered point
+and \(w_j\) otherwise.
+
+At a covered \(j\) put the remaining eight on its actual link
+\(xab\). This costs at most \(8,24,56\) on one, two and three
+points, respectively. These costs add to those of the old
+links on disjoint supports. The virtual triple \(xab\) is
+paid by \eqref{eq:twelve-leaves}. At \(x\) give \(ab\) mass
+fourteen. If fewer than two graph blocks \(abij\) with
+\(i,j\in L\) are present, each anchor has a block with three
+points of \(L\). At \(a\) put mass eleven on \(bx\) and ten
+on such an outside triple. The costs on the pair and triple
+are 33 and 70, covered by 35 and at least 84, respectively.
+The supports are disjoint and the same argument applies at \(b\).
+
+Otherwise choose distinct graph blocks \(abuv,abwz\).
+At \(a\) give \(bx,buv,bwz\) mass seven each, and
+interchange \(a,b\) for the other anchor. These tests need only
+the price floor \(28\) on \(L\). For instance the graph triples
+cost at most \(7(7+3+1)=77\), and a pair through \(b\) on both
+graph triples costs \(7(3+3+1)=49\).
+The checker verifies the two graph types at the anchor, the
+virtual pair at \(x\), and the arm allocation at \(j\) on
+\(76\) nonempty admissible subsets in all. Every point now has
+support, a contradiction.
+\end{proof}
+
+\begin{proposition}\label{prop:first-twelve}
+Every maximum family on twelve labels has a unique first block.
+Its removal gives a maximum family on eight labels. Conversely
+every four-point construction on such an eight-label family
+gives a maximum on twelve labels.
+\end{proposition}
+
+\begin{proof}
+Suppose that a non-FC family of 28 blocks has no first block.
+We are in the situation above. At every tip in both orders,
+\(s\ge2\) by Lemma~\ref{lem:equal-twelve-one}.
+No tip can be an anchor. Indeed if \(a\) were a tip, at least
+three of the arms of \(x\) would be arms of \(a\). Two distinct
+triples can lie together in at most one block, so the defining
+triples must agree. This would give \(s\le1\). No marked pair
+from Theorem~\ref{thm:density} occurs, by
+Lemma~\ref{lem:equality-double-twelve}. Consequently the marked
+weight increases are unnecessary. Also
+\[
+             h\ge13\quad\Longrightarrow\quad k\le7
+\]
+by Lemma~\ref{lem:eight-arm}, since both anchors have at least
+two blocks avoiding \(x\).
+
+\paragraph{Choosing the weights.}
+We follow the simultaneous assignment of Theorem~\ref{thm:density}.
+Give pure and exceptional tips prices \(12,15\), respectively,
+ordinary points \(16\) and anchors initially \(18\).
+Retain the two additional raises and Rules 2 and 3 of that proof.
+A blocked anchor has a unique partner, since all its blocks
+contain that partner and any other associated tip would require
+at least four arms. Give a blocked anchor price \(16\) and its
+partner price \(20\), using Rule 1 first where applicable.
+
+Take Rule 1 to mean \(t\le4\), with the following modification.
+Where every block through \(a\) contains \(b\), write \(r=|R|\)
+and suppose
+\[
+             t=4,\qquad r\le2,\qquad h\ge13.
+\]
+If the graph is a star use Rule 2 instead. Otherwise leave both
+anchors at \(18\). To justify this, every point of \(L\) lies in
+at least \(h-11\ge2\) blocks internal to \(L\), by the eight-label
+threshold. Thus any tip in \(L\) has both anchors in \(L\).
+Consequently neither \(a\) nor \(b\) has an associated tip other
+than \(x\). There is no competing additional raise, since the
+residual degrees at both anchors are at least four. If the reverse
+orientation also has every block through its first anchor containing
+its partner, \(x\) is pure and \(r=0\), so the modification agrees
+in both orders.
+
+In this four-edge configuration each graph edge has endpoint
+price sum at least \(32\). Indeed,
+an endpoint that is a tip must use the graph block as an exception,
+with the other endpoint its shared high anchor. In particular a
+point of graph degree at least two is not a tip. For a nonstar,
+at either anchor give the virtual link through \(x\) mass six.
+For maximum degree at most two give each graph triple mass three.
+At degree three take a center \(c\), and mark two of its arms,
+including all arms touched by the extra edge. Give the marked
+arms mass two each, the third arm four and the extra edge four.
+The incident graph mass is eight at \(c\) and at most six elsewhere.
+For every edge the two incident masses plus its own mass total
+at most sixteen. Both graph inequalities of
+Section~\ref{sec:twelve} follow. In the star case \(abc\) has
+four nonpure graph leaves, paying at least \(60\) against a price
+of at most \(16+20+20\). Thus the usual blocked-star argument
+applies. The same payment is automatic for stars on five or
+more graph edges, regardless of \(k\).
+
+\paragraph{Consistency.}
+Two partners cannot both be blocked. Otherwise every block
+through either contains both, and \(x\) is pure. A cause under
+Rule 1 gives \(13\le k+t\le9+4\), so \(k=9,\ t=4,\ h=15\),
+contrary to Lemma~\ref{lem:eight-arm}. Rule 2 gives a marked
+pair. Under Rule 3 the two pure tips and the extra edge account
+for every block meeting the four distinguished labels. There
+are at least seventeen such blocks, so at most one of the
+seventeen possible star blocks is absent. Use the second
+preliminary exclusion of Section~\ref{sec:twelve}, with both
+tips at two and all other points at three. Every outside point
+on two arms has at least two internal incidences as required.
+A point on just one arm has at least three internal incidences,
+since it occurs on at most one extra edge. Use mass one on its
+arm and \(2/3\) on each of three internal links. These disjoint
+supports pass. Both virtual tip triples have at least eight
+leaves, so both are paid.
+
+For either additional raise at \(b\) with \(a\) unchanged we
+have \(s=2\), or \(s=3,\ t=2\) with \(x\) pure. In either
+case \(d+s\ge11\) forces \(k\ge8\), while \(d+s\le12\).
+Thus \(h\le12\) by the eight-arm exclusion, giving
+\(r=28-h-d-s\ge4\). There is no other associated tip at \(a\).
+Such a tip needs at least four arms, at most one through \(x\)
+since \(x\) is not an anchor. This would force \(s=3\)
+and the use of an arm through \(x\). Since \(x\) is then
+pure, that arm must contain \(a,b\), so the remaining three
+give at least three graph edges instead of two.
+
+As in Theorem~\ref{thm:density}, neither anchor can be blocked
+in these cases, since each has blocks missing the other.
+The increase cannot run in reverse since \(t+r>3\).
+Together with the modification at \(t=4\), this ensures
+consistency. Each partner pair totals at least 36, every
+lowered anchor brings its raised partner into every incident
+block, and each shared anchor of an exception weighs at least 18.
+
+\paragraph{Payment for four leaves.}
+Five leaves pay at least 60, enough for any tip triple.
+If \(x\) has only four leaves, its degree is five and it is
+exceptional. No other point has degree five by the pair bound.
+Each of the four leaves has degree at least seven, since the
+pair consisting of that leaf and \(x\) meets at least eleven
+blocks. A pure leaf must have anchors \(a,b\).
+
+Three pure leaves are impossible. Retain just the arms of three
+such tips. Give the anchors weight three each, the three tips two
+each and every other label of this subfamily \(8/7\). Each
+projected tip triple has at least seven leaves paying its weight
+eight. At either anchor give its three virtual pairs mass one
+each. A selected pair costs five, the common anchor three, and
+sets missing that anchor cost at most their size. At the tips
+give \(ab\) mass two. At each other label use a single actual
+arm link with mass \(8/7\), costing at most \(8/7,24/7,8\)
+on one, two and three points. This would make the subfamily FC.
+
+Hence the four leaves pay at least \(2\cdot12+2\cdot15=54\).
+Only two pure leaves and two anchors both of weight 20 could
+leave a deficit. In that case raise one pure leaf to 13 and
+give its virtual link \(ab\) all 13 units, since \(39\le40\).
+Its own triple is paid by at least seven leaves, and the four
+leaves now pay at least 55. Any requested virtual triple through
+the raised pure tip has at least three leaves and therefore
+coincides with its defining triple. The other local tests can
+still use 12 as a lower bound at this point.
+
+
+\paragraph{Tips, ordinary points and unchanged anchors.}
+Support each remaining tip as in Section~\ref{sec:twelve}.
+At an ordinary point use that section's five-link argument,
+including its source-dependent tests when needed. It applies
+at degree five as well. The full link is then the selected
+five and lacks the tip property. For larger degrees use the
+same single replacements to obtain five without the tip
+property. The neighbor restrictions hold at the original
+prices, with a pure tip costing at least 12.
+
+At an anchor priced 18 use the allocations of
+Theorem~\ref{thm:density}, except in the modified four-edge
+case already treated. In particular, in the first additional
+raise the outside triple \(P\in U\) weighs at least 48.
+A regular occurrence of a tip brings both its anchors since
+\(x\) is the only associated tip at \(a\). An exceptional
+occurrence brings its shared high anchor. With only such
+exceptional occurrences the price is at least
+\(15+15+18\), and with no tips it is at least \(3\cdot16\).
+At the increased \(b\) in either additional raise, the
+second-partner test or the three-outside-triple test
+applies since \(r\ge4\).
+
+\paragraph{Remaining blocked and graph cases.}
+For the remaining instances of Rule 1 use the usual support at
+the lowered \(a\) in Theorem~\ref{thm:density}. Even for \(t=2\)
+the endpoint sums are at least \(28\), since a pure endpoint
+cannot have graph degree high enough for anchors \(a,b\) and
+therefore needs the other endpoint as anchor. At \(b\) the same
+proof applies with a second partner or with \(r\ge3\). In the
+second-partner argument at most two graph edges meet its tip
+\(y\), one to the second partner and one possible exception,
+as before.
+
+Suppose \(r\le2\). Now \(s=t\), and
+\[
+ d+t\ge11,\quad 13\le d+t+r=28-h,\quad d\le10 .
+\]
+If \(t=4\), the modification leaves only \(h\le12\), forcing
+\(d=10,\ r=2,\ h=12\). Thus \(x\) is exceptional. Each of the
+two outside triples misses some graph edge, by \(t=4\).
+Use the two-triple calculation of Section~\ref{sec:twelve}.
+
+If \(t=2,3\), we have \(h\ge13\), so Lemma~\ref{lem:eight-arm}
+gives \(k\le7\). The displayed counts force
+\(t=3,\ k=7,\ d=8,\ r=2,\ h=15\).
+Again \(x\) is exceptional and the same two-triple calculation
+applies. If one outside triple contains every graph edge,
+the graph on it is a triangle. No vertex of this triangle
+is a tip, by the internal degree argument above. Hence that
+triple has price at least \(48\), precisely the stronger bound
+needed in this case.
+
+All graphs with \(t\ge5\) now follow the argument in
+Theorem~\ref{thm:density}. In particular its star plus one edge
+test for a non-tip center uses four graph arms and the extra
+edge without using virtual \(abc\), so imposes no lower bound
+on \(k\) when \(t=5\). In the graph selections of
+Section~\ref{sec:twelve}, a pure vertex with anchors \(a,b\)
+has graph degree at least four. At most one such vertex can
+have degree four, since it would have total degree five and
+two points of degree five violate the pair bound. When two
+pure centers are used, take two arms at the smaller-degree
+center avoiding the other center, then two at the latter
+avoiding the three already chosen vertices. For one pure
+center, four arms suffice to choose three avoiding the possible
+common endpoint of two edges off the center. All required
+selections therefore remain available.
+
+This supplies all the simultaneous allocations, including when
+there is no tip and every point uses the ordinary test. Every
+virtual triple used is either a paid tip triple or one of the
+paid star triples \(abc\). The mixed criterion now contradicts
+non-FC. Thus a first block exists. It meets exactly 17 blocks,
+leaving a non-FC family of eleven blocks on eight labels,
+which is maximum. Conversely the four-point construction
+of Lemma~\ref{lem:stablifts} attains 28 blocks from each such
+family. The only triples having all nine leaves are the two
+of the first block. No old triple has a new leaf, a mixed triple
+has at most two leaves, and every other triple inside the block
+has one. Thus the block and its common pair are unique.
+\end{proof}

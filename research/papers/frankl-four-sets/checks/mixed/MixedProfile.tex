@@ -1,0 +1,189 @@
+\subsection{The full tradeoff between triples and four-sets}
+\label{sec:mixed-profile}
+
+Write \(m_n=M_4(n)=F(n)-1\), \(T_n=\lfloor n/2\rfloor\) and
+\(r=n\bmod 4\). The shortfall in triples is \(s=T_n-t\).
+Both ranks count distinct generators.
+Triples are members of the family, irrespective of how many
+four-sets contain them.
+
+\begin{theorem}\label{thm:mixed-profile}
+For \(n\ge5\), a non-FC family of \(t\) triples and \(q\)
+four-sets on \(n\) labels exists exactly when
+\(0\le t\le T_n\) and \(0\le q\le m_n-L_r(T_n-t)\),
+where
+\[
+\begin{array}{c|rrr}
+r&L_r(0)&L_r(1)&L_r(s),\ s\ge2\\ \hline
+0&1&1&0\\
+1&1&0&0\\
+2&4&0&0\\
+3&2&0&0
+\end{array}
+\]
+In particular, put \(a=(2,1,1,1)\), \(b=(1,1,4,2)\)
+with indices starting at zero. For each real \(\lambda\ge0\),
+\[
+ \max_{\text{non-FC}}(q+\lambda t)
+   = m_n+\lambda T_n-\min\{a_r\lambda,b_r\}.
+\]
+\end{theorem}
+
+\begin{proof}
+Set \(T=T_n\). By Long's classification~\cite{longtriples},
+as in Corollary~\ref{cor:forest}, the triples alone have
+components \(P_j,D_j\), with isolated labels counted as \(P_0\).
+Thus \(t\le T\). Theorem~\ref{thm:mixed-max-triples} gives
+\(q=m_n\) for every \(t\le T-a_r\), and rules out this value
+for all larger \(t\).
+
+Suppose \(n\) is even and \(t=T\). Every component must then
+be a \(D_j\), since every path uses one label more than twice
+its number of triples. Write their triple counts as \(j_i\).
+The proof of Lemma~\ref{lem:double} applies directly to these
+components. Indeed its finite exclusions use only the designated
+triples and actual four-sets. Here all those triples are present,
+so Lemma~\ref{lem:pay} applies with no missing rows. No other
+triples need be designated. With \(R\) empty the bound for
+members meeting component \(i\) is
+\(2j_i(T-j_i)+u_{2j_i}\), where \((u_4,u_6,u_8)=(1,2,1)\).
+Apply the same bound after deleting that component, successively
+until none remain. This uses the local exclusions also at orders
+below nine, where they require no external leaves. It gives
+\[
+ q\le\sum_i u_{2j_i}+2\sum_{i<k} j_i j_k
+     = T^2-\sum_i(j_i^2-u_{2j_i}).
+\]
+For \(j=2,3,4\), the cost \(j^2-u_{2j}\) exceeds \(3j/2\)
+by \(0,5/2,9\), respectively. If \(T\) is odd at least one
+\(j_i\) equals three. Substitution of the exact formula for
+\(m_n\) gives \(q\le m_n-1\) for \(r=0\) and
+\(q\le m_n-4\) for \(r=2\).
+
+For \(r=3\) we use one fresh label. In any non-FC family of
+the two ranks one can retain all generators and add \(A+z\)
+for every triple \(A\), with \(z\) new. Indeed, take a witnessing
+extension \(\mathcal W\) containing the empty set and avoiding
+\(z\), and form
+\[
+  \{\varnothing\}\ \cup\
+  \{X\cup J:X\in\mathcal W,\ X\ne\varnothing,\
+                            J\subseteq\{z\}\}.
+\]
+This family is union-closed. If \(|\mathcal W|=m+1\), each
+original support point belongs to at most \(m/2\) nonempty
+rows of \(\mathcal W\). Each original point and \(z\) thus
+occurs at most \(m\) times among \(2m+1\) rows. For \(t=T\)
+the enlarged family of generators has \(q+T\) four-sets and
+still has \(T=T_{n+1}-1\) triples. Since \(n+1\) is divisible
+by four, Theorem~\ref{thm:mixed-max-triples} gives
+\(q+T\le m_{n+1}-1\). Now \(m_{n+1}-m_n=T-1\),
+so \(q\le m_n-2\).
+
+To attain every stated bound at \(t=T\), use the following
+initial families. We now concatenate labels starting at one,
+so \(123=\{1,2,3\}\). Apply the four-label construction of
+Lemma~\ref{lem:stablifts} as many times as needed. At each step
+keep all old generators and include both cores of the new block.
+\[
+\begin{array}{c|c|l|l}
+r&\text{initial order}&\text{triples}&\text{four-sets}\\ \hline
+0&4&123,124&1234\\
+1&1&\varnothing&\varnothing\\
+2&6&123,124,356&1234,3456\\
+3&3&123&\varnothing
+\end{array}
+\]
+The same test construction proves non-completeness with the
+triples present. In the tests lifted from the old labels,
+every trace containing a listed triple carries the full old
+cube. The tests at new labels are already stable under the
+listed triples. The old generators may have either rank.
+For the initial orders \(3,4,6\), take the corresponding row of
+that lemma on no old labels. At order one start with the empty set
+as the only row, so the unused label has negative balance. Each four-label step from order
+\(v\) adds \(2\) triples and \(2v+1\) four-sets. These counts
+give exactly \(m_n-b_r\) at all \(n\ge5\).
+Deleting one triple also attains \(m_n-1\) for \(r=0,\ t=T-1\).
+
+Deletion preserves non-completeness, giving every smaller
+\(q\). For the weighted assertion only the two endpoints
+\(t=T-a_r,T\) need comparison, since in the sole intermediate
+case \(r=0,\ t=T-1\), the same four-set count is attained at
+\(T\). This proves the formula.
+\end{proof}
+
+\begin{corollary}\label{cor:mixed-even}
+For \(n\ge5\) even, among non-FC families with \(n/2\)
+triples and the most possible four-sets, the numbers of
+isomorphism types and labeled families are
+\[
+\begin{array}{c|cc}
+n&\text{types}&\text{labeled families}\\ \hline
+4m&1& n!/4^m\\
+4m+2&3m&5m\, n!/4^m
+\end{array}
+\]
+\end{corollary}
+
+\begin{proof}
+Equality in the cost comparison gives only \(D_2\) components
+for \(4m\), and one \(D_3\) and \(m-1\) copies of \(D_2\)
+for \(4m+2\). Choose any component as the first deletion.
+Its incident bound in Lemma~\ref{lem:double} must be tight.
+In that proof any positive sum of pair deficits \(z_{AD}\)
+would give strict inequality. Hence all internal counts are
+attained, each pair has exactly one full direction, and no
+other four-sets occur. A full direction extends every triple
+of one component by every label of the other.
+The tournament is acyclic by the cycle allocation in the proof
+of Theorem~\ref{thm:orderedprefix}. It uses only the initial
+two triples of each component on a cycle and actual extensions
+from the predecessor, so applies at every order here.
+The components thus have an intrinsic total order.
+
+Inside \(D_2\) the sole four-set is forced. In \(D_3\) write
+the triples as \(123,124,356\). One of the two four-sets
+must be \(1234\), since that union of generators could otherwise
+be added without changing the extensions. The triple system
+admits the two independent swaps of \(1,2\) and \(5,6\).
+Modulo these, the second four-set \(E\) has seven possibilities.
+Here are incidence masses on the four excluded cases in
+increasing point order, with zero on \(1234\).
+\[
+\begin{array}{c|cccc}
+ E&123&124&356&E\\ \hline
+ 1345&(4,4,5)&(3,4,5)&(2,3,3)&(2,2,2,2)\\
+ 1256&(2,2,2)&(0,0,0)&(2,2,2)&(1,1,1,1)\\
+ 1356&(8,10,12)&(7,7,12)&(6,9,9)&(4,0,0,0)\\
+ 1456&(2,2,2)&(1,1,2)&(2,2,2)&(1,1,1,1)
+\end{array}
+\]
+For \(1256\), label 4 receives zero mass. Lemma~\ref{lem:pay}
+allows zero weights with positive total, so the same test applies.
+For each remaining \(E\), form the tests of Lemma~\ref{lem:stablifts}
+anew. At \(i\) take the sets omitting \(i\) together with the
+supersets of any of \(123,124,356,1234,E\) containing \(i\).
+The following multiplicities give the displayed balances.
+\[
+\begin{array}{c|c|c}
+ E&\text{multiplicities}&\text{balances}\\ \hline
+1235&(29,29,22,10,9,8)&(-2,-2,-10,-8,-2,-6)\\
+1245&(55,55,37,21,16,14)&(-2,-2,-2,-16,-2,-2)\\
+3456&(34,34,30,13,14,14)&(-1,-1,-5,-1,-5,-5)
+\end{array}
+\]
+Running \texttt{python -B MixedProfile.py} verifies all seven
+orbits, the 546 admissible tests of the first table and the
+three balance vectors of the second. Every allowed internal
+member contains a listed triple, so the same construction
+extends each case over any later components. Build the
+components in reverse order.
+
+Every automorphism respects the total order. The choices on
+distinct components are independent, since all forward
+extensions occur. Each \(D_2\) has four automorphisms, and
+the three allowed \(D_3\) cases have respectively \(2,2,4\).
+There are \(m\) positions for the latter component when it
+occurs. The counts follow by orbit-stabilizer.
+\end{proof}

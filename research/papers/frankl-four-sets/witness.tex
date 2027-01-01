@@ -1,0 +1,39 @@
+\section{How many auxiliary labels does a witness need?}\label{sec:witness}
+
+For a non-FC family $\G$ on its support, call a finite union-closed
+extension a \emph{witness} if each point of $\bigcup\G$ occurs in
+strictly fewer than half its members. Write $q(\G)$ for the least
+number of labels outside $\bigcup\G$ used by such an extension.
+The number of sets in a witness is a second measure of its size.
+
+\begin{theorem}[Auxiliary labels]\label{thm:witness}
+For every maximum non-FC family on $n\ge5$ labels,
+\[
+                         q(\G)\le17.
+\]
+Equality holds precisely for the six-label family $6b$ of
+Theorem~\ref{thm:smallmaxima}, up to relabeling. Every other maximum
+has a witness with at most sixteen auxiliary labels.
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{thm:classification} it suffices to handle nine
+small families and their iterated four-point lifts.
+In the table~\eqref{eq:seed-balances}, all rows except $6b$ use
+at most $7\,638$ tests, counting multiplicity. Put the union
+closure at the empty auxiliary trace. Put the copies on distinct
+eight-element subsets of sixteen auxiliary labels, since
+$\binom{16}8=12\,870$. Use full cubes at larger traces and
+leave all other traces vacant. This realizes the tabulated balances.
+Theorem~\ref{thm:seventeen-lower} handles $6b$ and
+Proposition~\ref{prop:sixteen} handles all positive numbers
+of lifts, including those starting from $6b$.
+\end{proof}
+
+For family $6b$ the two measures of size lead to different witnesses.
+Seventeen auxiliary labels suffice, whereas a witness with the
+fewest sets requires at least 77. We first show why
+a large number of different traces is compulsory.
+
+\input{checks/structure/seventeen.tex}
+\input{checks/structure/sixteen.tex}

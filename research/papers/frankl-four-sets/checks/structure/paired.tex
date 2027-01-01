@@ -1,0 +1,98 @@
+\subsection*{An ordered family after deletion of two labels}
+
+\begin{lemma}\label{lem:paired-lift}
+Let \(V\) have \(n\ge11\) labels. Fix distinct \(x,a,b\) and
+four distinct labels \(u,v,y,t\) outside \(\{x,a\}\).
+Suppose the family contains \(uvyt\) and all
+\(uvyj,uvtj\) with \(j\) in the remaining set
+\(W=V\setminus\{x,a,u,v,y,t\}\). Assume the restriction to
+\(W\) has minimum degree at least three. The label \(b\)
+belongs to \(\{u,v,y,t\}\cup W\).
+
+Suppose all but at most two of the \(n-3\) arms \(xabj\)
+are present. If \(b\) is an old tip and the two omitted arms
+are at \(u,v\), assume in addition that the family has an
+\(xapq\) or \(xbpq\), with \(p,q\) outside \(x,a,b\).
+Then the family is FC.
+\end{lemma}
+
+\begin{proof}
+Use the mixed support criterion of Section~\ref{sec:twelve}.
+Make \(xab,uvy,uvt\) virtual. Every point of \(W\) other than
+\(b\) has weight 60. We specify weights by giving the actual
+masses at each center. We write \(P:m\) for mass \(m\) on
+the link member \(P\).
+
+At \(j\in W\) other than \(b\) use \(uvy:20\), with \(uvt\)
+instead if \(b=y\). If \(b=u\), the notation \(uvy\) means
+\(bvy\). Give \(40/3\) to each of three link triples in \(W\).
+The old arm is disjoint from the union of these three triples.
+It costs at most
+\(20,60,140\) on singletons, pairs and its whole triple. Its
+prices below have minimum 40 and sum at least 140. On the
+three triples every price is at least 60. The corresponding
+costs are at most \(40,120,13\cdot40/3\), and all other
+admissible sets of size at least three cost at most 120.
+
+Unless specified otherwise, at \(x,a\) use \(ab:45,xb:45\),
+respectively. At \(b\) start with \(xa:30\) and add 60 as
+specified below. Thus initially \(w_x=w_a=45,\ w_b=90\).
+
+\paragraph{The point \(b\) lies in \(W\).}
+At \(b\) add the same 60 as at the other points of \(W\).
+At least two of \(u,v,y,t\) have their \(xab\)-arms. Choose
+two, exchanging \(u,v\) or \(y,t\) as needed. Use the row
+indexed by the chosen pair.
+\begingroup\small\setlength{\arraycolsep}{3pt}
+\[
+\begin{array}{c|llll}
+ &u&v&y&t\\\hline
+ yt&vy:30,vt:30&uy:30,ut:30&uv:40,xab:20&uv:40,xab:20\\
+ uv&vy:20,vt:20,xab:20&uy:20,ut:20,xab:20&uv:40&uv:40\\
+ vt&vy:24,vt:30&uy:18,ut:24,xab:24&uv:40&uv:40,xab:20
+\end{array}
+\]
+\endgroup
+
+\paragraph{The point \(b\) is an old anchor.}
+Take \(b=u\). At \(b\) add \(vy:30,vt:30\). Use
+\(by:36,bt:36\) at \(v\) and \(bv:54\) at each of \(y,t\).
+No arm of \(xab\) at a specified old point is needed.
+
+\paragraph{The point \(b\) is an old tip.}
+Take \(b=y\). If an old anchor has its arm, name it \(u\).
+At \(b\) add \(uv:60\). At \(t\) use \(uv:60\). At \(u,v\)
+use respectively
+\[
+ (vb:40,vt:35,xab:20),\qquad (ub:50,ut:35).
+\]
+These give \(u,v\) weights \(95,85\).
+
+Otherwise both omitted arms have been accounted for, so
+\(xabt\) is present. At \(u,v\) use \(vb:30,vt:30\) and
+\(ub:30,ut:30\), respectively. At \(t\) use \(uv:40,xab:20\).
+Override the initial prescriptions at \(x,a,b\) by the row
+corresponding to the additional block.
+\[
+\begin{array}{c|lll}
+ &x&a&b\\\hline
+ xapq&ab:40,apq:20&xb:40,xpq:20&xa:40,uv:40\\
+ xbpq&ab:30,bpq:20&xb:40&xa:30,uv:40
+\end{array}
+\]
+The positions \(p,q\) have price 60 whether they belong to
+\(W\) or to \(\{u,v,t\}\). Only at \(x\) and possibly \(a\)
+do we use the extra block. The other link member chosen at
+either such center avoids \(W\cup\{u,v,t\}\).
+Thus the two rows apply to every placement.
+
+In all seven rows the support inequalities on the indicated
+links are verified by \texttt{paired.py} using 596 admissible
+subsets and integer arithmetic. At \(b\in W\) the extra
+\(40\) on three tail links uses the disjoint-support bound
+above. All prices lie between 40 and 95. The \(n-5\) or more
+leaves of \(xab\) pay at least \(6\cdot40=240\) against its
+cost of at most 200. The leaves in \(W\) pay at least
+\(5\cdot60=300\) for each old triple, against cost at most
+\(3\cdot95=285\). This proves the assertion.
+\end{proof}

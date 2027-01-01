@@ -1,0 +1,39 @@
+\begin{lemma}\label{lem:twelve-equality-pair}
+A non-FC family of \(28\) distinct four-sets on twelve labels
+either has a first block or every pair meets at least eleven
+members. In the latter case the minimum degree is at least five.
+\end{lemma}
+\begin{proof}
+The minimum degree is at least four by \(F(11)=25\).
+If a point has degree four, deleting it leaves the unique
+eleven-label maximum of Theorem~\ref{thm:unique-eleven}.
+A point of degree five in that restriction forms a pair
+meeting just nine members together with the deleted point.
+
+Suppose some pair meets at most ten members. Choose a pair
+meeting as few as possible. Its complement contains \(s=18\)
+or \(19\) members, by \(F(10)=20\). Use the restoration
+in Lemma~\ref{lem:twelve-pair}. The same ten-label
+representatives, single-label choices \(A,B\), and graphs
+of possible common pairs apply. Indeed their tests use only
+the upper lists, the maximum \(s\) on ten labels, the maximum
+24 on eleven labels and verified FC obstructions. Require
+\[
+   c=28-s-|A|-|B|\ge0,\qquad c+\min(|A|,|B|)\ge4,
+\]
+and replace five by four in the degree tests of the recursion.
+
+The replay visits \(1\,412\,626\) states and reaches \(3\,586\)
+completions. For each, first test for two triples with all nine
+leaves each and two points in common, such that every member
+meeting their union contains one of the triples. These give a
+first block. For every remaining completion, compare the full
+relabeled family with one of 124 certified FC families. The
+comparison orders points by the multisets of incident color
+patterns, refining ties and trying individualizations until
+all colors are distinct. It always compares actual lists of
+members after permutations. The final certificates pass
+\(1\,754\,688\) integer inequalities in \eqref{eq:eleven-masses}.
+This proves the lemma. The files \texttt{eq28.cpp} and
+\texttt{hits28.proofs} accompany the earlier pair verifier.
+\end{proof}

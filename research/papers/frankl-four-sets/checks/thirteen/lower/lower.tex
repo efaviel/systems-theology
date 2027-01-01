@@ -13,10 +13,10 @@ Use the labels \(V=\{0,\ldots,12\}\), grouped in order into
  \quad\{8,9,10,11\},\quad\{12\}.
 \]
 Encode a subset by the sum of the corresponding powers of two.
-Take the two blocks \(15,240\). Extend each of \(7,11\) by each
-label from \(4\) to \(12\), and each of \(112,176\) by each label
-from \(8\) to \(12\). Finally take \(12\) together with any three
-of \(8,9,10,11\). This gives \(2+18+10+4=34\) blocks.
+Take the blocks with masks \(15,240\). Extend each triple with
+mask \(7\) or \(11\) by each label from \(4\) to \(12\), and each
+with mask \(112\) or \(176\) by each label from \(8\) to \(12\).
+Finally adjoin label \(12\) to each three-subset of \(\{8,9,10,11\}\). This gives \(2+18+10+4=34\) blocks.
 
 Let \(\mathcal E\) be all unions of blocks, including the empty
 union. For \(i\in V\) form \(\mathcal B_i\) from all sets missing

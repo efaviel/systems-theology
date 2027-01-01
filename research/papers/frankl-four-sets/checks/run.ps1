@@ -60,7 +60,18 @@ try {
     foreach ($test in @('zero/check', 'one/check', 'HubCases', 'MonotoneStars', 'main/check', 'FourthFloor')) {
         Invoke-PaperCheck 'density' python @('-B', "$test.py")
     }
-    Write-Output 'PASS  All computational checks for the working paper.'
+    foreach ($test in @('paired','check_prefix','check_short','small_maxima','ordered19','EqTwelve','sixteen','seventeen','pair_count')) {
+        Invoke-PaperCheck 'structure' python @('-B', "$test.py")
+    }
+    Invoke-PaperCheck 'structure' python @('-B','Double12.py','../bases/data')
+    $exe = Join-Path $build 'eq28.exe'
+    Invoke-PaperCheck 'twelve\pair' $env:CXX @('-std=c++20','-O3','eq28.cpp','-o',$exe)
+    Invoke-PaperCheck 'twelve\pair' $exe @()
+    $exe = Join-Path $build 'mixed_flow.exe'
+    Invoke-PaperCheck 'mixed' $env:CXX @('-std=c++20','-O2','mixed_flow.cpp','-o',$exe)
+    Invoke-PaperCheck 'mixed' python @('-B','mixed.py',$exe)
+    Invoke-PaperCheck 'mixed' python @('-B','MixedProfile.py')
+    Write-Output 'PASS  All computational checks for the paper.'
 } finally {
     $env:TEMP = $oldTemp
     $env:TMP = $oldTmp

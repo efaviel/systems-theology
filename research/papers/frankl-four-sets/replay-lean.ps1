@@ -12,7 +12,7 @@ try {
     $libraries = @($dest, "$ddf\.lake\build\lib\lean")
     $libraries += @(Get-ChildItem -Directory -Path "$ddf\.lake\packages\*\.lake\build\lib\lean" | ForEach-Object { $_.FullName })
     $env:LEAN_PATH = $libraries -join [IO.Path]::PathSeparator
-    $modules = @('TripleRules', 'DeletionSlots', 'PaperConditions', 'TripleData', 'SharpSeven', 'CommonPrice', 'PooledPrice', 'TailSeeds', 'Cylinder', 'PrivateLeaves', 'CommonExclusivity', 'Transfer', 'ResidueTransfer', 'FourValues', 'BySize', 'Paper7Threshold', 'Paper7Window', 'Paper7Deletion', 'Stabilization', 'DensityTransfer', 'FourSetBridge', 'UniversalThreshold', 'CriticalThreshold')
+    $modules = @('TripleRules', 'DeletionSlots', 'PaperConditions', 'TripleData', 'SharpSeven', 'CommonPrice', 'PooledPrice', 'TailSeeds', 'Cylinder', 'PrivateLeaves', 'CommonExclusivity', 'Transfer', 'ResidueTransfer', 'FourValues', 'BySize', 'Paper7Threshold', 'Paper7Window', 'Paper7Deletion', 'Stabilization', 'DensityTransfer', 'FourSetBridge', 'UniversalThreshold', 'CriticalThreshold', 'OrderedCount', 'OrderedIso', 'OrderedClasses', 'OrderedSize', 'OrderedBounds', 'OrderedEleven', 'OrderedSeed', 'PairRecovery', 'PairSeed', 'PairLift', 'PairCounts')
     foreach ($m in $modules) {
         Write-Output "Checking $m"
         & elan run $toolchain lean -j1 -DwarningAsError=true -R $src -o "$dest\$m.olean" "$src\$m.lean"

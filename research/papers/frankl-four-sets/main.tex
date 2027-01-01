@@ -9,12 +9,12 @@
 \definecolor{accent}{HTML}{046862}
 \definecolor{muted}{HTML}{496373}
 \usepackage[colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
-  pdftitle={The exact Frankl-complete threshold for four-sets},
-  pdfauthor={Elijah Faviel},pdfsubject={Working Paper, Systems Theology Research Division}]{hyperref}
+  pdftitle={The exact Frankl-complete threshold for four-sets and all extremal families},
+  pdfauthor={Elijah Faviel},pdfsubject={Extremal set theory, Systems Theology Research Division}]{hyperref}
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small\color{muted}Elijah Faviel \quad\textit{Frankl-complete families of four-sets}}
-\fancyhead[R]{\small\sffamily\color{accent}Working Paper}
+\fancyhead[R]{\small\sffamily\color{accent}Extremal set theory}
 \fancyfoot[L]{\footnotesize\color{muted}Systems Theology Research Division}
 \fancyfoot[R]{\footnotesize\color{muted}31 December 2026\qquad\textbf{\thepage}}
 \renewcommand{\headrulewidth}{0.35pt}
@@ -67,55 +67,65 @@
     \endgroup
   \fi}
 \makeatother
-\begin{document}
+\title{The exact Frankl-complete threshold for four-sets and all extremal families}
+\author{Elijah Faviel}
+\date{31 December 2026}
+\renewenvironment{abstract}{\par\noindent\textbf{Abstract.}\enspace\ignorespaces}{\par}
+\makeatletter
+\renewcommand{\maketitle}{%
 \thispagestyle{opening}
-\noindent{\sffamily\bfseries\color{accent}Working paper}\hfill
-{\small\color{muted}31 December 2026}\par
+\noindent{\sffamily\bfseries\color{accent}Extremal set theory}\hfill
+{\small\color{muted}\@date}\par
 \vspace{5pt}
 {\color{accent}\hrule height 1pt}
-\vspace{16pt}
+\vspace{13pt}
 \noindent{\fontsize{24}{28}\selectfont\bfseries\color{ink}The exact Frankl-complete threshold\\[1pt]
-for four-sets\par}
-\vspace{10pt}
-\noindent{\large\bfseries Elijah Faviel}\par
-\vspace{1pt}
-\noindent{\color{muted}Systems Theology Research Division}\par
-\vspace{12pt}
-
-\noindent\textbf{Abstract.}
-How many distinct four-sets on $n$ labels force a point of their support to occur in at least half the members of every finite union-closed extension? With the extremal convention below, our answer for $n\ge5$ is
+for four-sets and all extremal families\par}
+\vspace{9pt}
+\noindent{\large\bfseries\@author}\hspace{1em}%
+{\small\href{https://orcid.org/0009-0003-0554-5958}{ORCID 0009-0003-0554-5958}}\par
+\vspace{2pt}
+\noindent{\color{muted}Systems Theology Research Division}\hfill
+{\small\href{https://github.com/efaviel/systems-theology/issues}{Correspondence and corrections}}\par
+\vspace{11pt}}
+\makeatother
+\begin{document}
+\maketitle
+\begin{abstract}
+How many distinct four-sets on $n$ labels ensure that every finite union-closed family containing them has a point of their support in at least half its members? For $n\ge5$ we prove that the threshold is
 \[
    F(n)=\frac{n(n-3)+\Delta_{n\bmod4}}4,\qquad
    (\Delta_0,\Delta_1,\Delta_2,\Delta_3)=(8,10,10,12).
 \]
-The proof is computer-assisted. A local criterion involving sets of at most four labels propagates the upper bounds at orders nine through twelve to all larger orders. The lower examples extend in steps of four. We also prove uniqueness of the extremal family on eleven points, determine the sharp replacement rule for triples, and show how to recover every sufficiently large extremal family from one on at most 32 labels.
+Our computer-assisted proof classifies all families of $F(n)-1$ four-sets that fail to force such a point. From nine labels onward, repeatedly removing a uniquely determined group of four labels reduces every example to one of nine seeds. The number of sets containing each labeled pair determines the entire family. We also determine every possible combination of triple and four-set counts in a family that fails to force abundance. To witness failure for a maximum family, seventeen extra labels always suffice. One six-label seed needs all seventeen. Projecting any witness for this seed onto the six labels and at most sixteen others loses at least $12\,840$ distinct sets.
+\end{abstract}
+\smallskip
+\noindent{\footnotesize\textit{2020 Mathematics Subject Classification.} 05D05, 05B05, 68V15.\\
+\textit{Keywords.} Union-closed families, Frankl-completeness, extremal set theory, computer-assisted proof.}
 
 \section{Two ways to force a frequent point}\label{sec:intro}
 
+A finite family of finite sets is \emph{union-closed} if the union of any two members is a member. A point is \emph{abundant} if it occurs in at least half the members. Frankl's conjecture asks whether every finite union-closed family containing a nonempty set has an abundant point. We study what a prescribed part of the family can force on its own support.
 
-A finite family of finite sets is \emph{union-closed} if the union of any two members is a member. A point is \emph{abundant} in a family if it occurs in at least half the members. Call a family $\G$ \emph{Frankl-complete} (FC) if every finite union-closed family $\A$ containing $\G$ has an abundant point in the support $\bigcup\G$. The distinction between this support and the larger ground set of $\A$ matters in the examples below. Write $X+x=X\cup\{x\}$ and $X-x=X\setminus\{x\}$.
+Call $\G$ \emph{Frankl-complete} (FC) if every finite union-closed family $\A$ containing $\G$ has an abundant point in $\bigcup\G$. The point can depend on $\A$. An extension witnessing failure may have abundant points outside $\bigcup\G$, so these examples leave Frankl's conjecture open.
 
-
-How much can one learn from the four-sets in an extension? One can keep the incidences and ask whether a particular pattern already forces abundance. Or one can discard the incidences and ask how many distinct four-sets suffice in the worst case. Write
+One can study how a particular pattern of incidences forces abundance. Or one can forget the pattern and ask how many four-sets suffice in the worst case. We use the extremal convention
 \[
  F(n)=1+\max\{|\G|:\G\subseteq \tbinom{[n]}4,\ \G\text{ is non-FC}\}.
 \]
-We allow unused labels. The empty generator family is non-FC. Adding generators preserves FC, since it enlarges the permitted support for the abundant point and reduces the class of extensions.
+We allow unused labels. The empty family is non-FC. Adding generators preserves FC, since it enlarges the permitted support and restricts the extensions. Write $X+x=X\cup\{x\}$ and $X-x=X\setminus\{x\}$.
 
-Our earlier estimate $F(n)=n^2/4+O(n)$~\cite{faviel} left a linear error. Theorem~\ref{thm:exact} evaluates it at every order. The key local observation is that seven four-sets extending the same triple let us use that triple in an allocation as if it were present. Shared fourth points can reduce the number required. This observation leads both to an independent proof of stabilization and to the simultaneous weights in the proof of the exact formula.
-\smallskip
-\noindent{\footnotesize\color{muted}\textbf{Scope and assistance.}
-Auxiliary points are unrestricted. Failures of FC can have abundant auxiliary points and leave Frankl's conjecture open. OpenAI Codex contributed mathematical arguments, counterexample searches, computational proofs and drafting under the author's direction.}
+Liu's construction gives the leading lower term $n^2/4$~\cite[Appendix~B]{liu}. Our earlier upper bound~\cite{faviel} matches it up to $O(n)$. Long improved the explicit linear term~\cite{longnote} and proved the leading asymptotic for all fixed ranks at least four~\cite{longuniform}. Here we determine the exact correction $-3n/4+\Delta_{n\bmod4}/4$ and every equality case.
+ The key step is local. Seven four-sets extending the same triple allow us to use that triple in a counting argument as if it were itself present. The way distinct triples share fourth points can lower this cost.
 
 \clearpage
 \tableofcontents
-\medskip
-\subsection*{Guide to the computations}
-The seven-leaf result uses Long's triple classification~\cite{longtriples}. The local criterion in Theorem~\ref{thm:density} uses direct allocation tests. The small-order upper bounds assume the stated coverage of Liu's seven- and eight-point catalogues~\cite{liu,release}. Descriptions of the tests accompany the corresponding proofs. The supplement supplies exact verifiers and reference outputs. Selected auxiliary results have Lean proofs. The combinatorial arguments and the large enumerations remain external to Lean.
+\smallskip
+\subsection*{Proof dependencies}
+The small-order upper bounds use Liu's seven- and eight-label catalogues~\cite{liu,release}. Long's classification~\cite[Theorem~1]{longtriples} enters the seven-leaf result and the mixed counts. The Lean induction assumes the local criterion for $n\ge13$ and the four upper bounds $16,20,25,29$ at orders nine through twelve. Section~\ref{sec:verification} describes the supporting proofs, computations and research methods.
 \clearpage
 \input{guide.tex}
 \section{Replacing triples by four-sets}
-
 \input{checks/local/main.tex}
 \input{PairAverage.tex}
 \input{joint.tex}
@@ -151,7 +161,19 @@ The seven-leaf result uses Long's triple classification~\cite{longtriples}. The 
 \input{checks/density/MonotoneStars.tex}
 \input{checks/density/main/main.tex}
 \input{outlook.tex}
-
+\clearpage
+\input{checks/structure/density_prefix.tex}
+\input{checks/structure/short_prefix.tex}
+\clearpage
+\input{classification.tex}
+\clearpage
+\input{witness.tex}
+\clearpage
+\input{checks/mixed/mixed.tex}
+\input{checks/mixed/MixedProfile.tex}
+\clearpage
+\input{verification.tex}
+\clearpage
 
 \begin{thebibliography}{99}
 \small
@@ -169,6 +191,9 @@ C.~D.~Long, \emph{Sharp leading constants for Frankl-complete uniform families},
 C.~D.~Long, \href{https://github.com/long-mathematics/frankl-union-closed-sets/blob/015c273b971ed0a51c577d5409a70694ca3b2e44/research/four-sets/README.md}{\emph{A smaller linear error for the Frankl-complete four-set threshold}}, research note (2026).
 \bibitem{tenpre}
 E. Faviel, \href{https://github.com/efaviel/systems-theology/tree/11128f9dacdde8e888fe9a3e9ca6765e323a172a/research/papers/frankl-four-sets-ten-points}{\emph{The Frankl-complete threshold for four-sets on ten points}}.
-Preliminary working paper (2026).
+Preliminary manuscript (2026).
+\bibitem{erasure}
+\texttt{hemdadlani}, \href{https://github.com/hemdadlani/LeanProofs/blob/f93d858142dd31b0bf35bca39cfb0457699529cd/preprints/Frankl/SevenLosses.md}{\emph{At least five base losses and eight combined losses}}.
+LeanProofs, research note, December 31, 2026.
 \end{thebibliography}
 \end{document}

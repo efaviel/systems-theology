@@ -1,0 +1,207 @@
+\subsection{Completing the reduction at thirteen, fourteen and sixteen}
+
+\begin{corollary}\label{cor:shortprefix}
+The first-block description of Theorem~\ref{thm:exactprefix}
+holds for every \(n\ge13\). Thus the remaining orders are \(9,10,11,12\).
+\end{corollary}
+
+\begin{proof}
+It remains to handle \(13,14,16\), in that order. We give the
+changes to the preceding argument. The four lower bounds are
+\[
+\begin{array}{c|rrrr}
+n& D_1&D_2&D_3&D_4\\\hline
+13&6&10&15&19\\
+14&6&12&16&21\\
+16&6&13&19&25
+\end{array}
+\]
+In all three cases \(m(n-4)-m(n-5)=4\). Thus an exact four-set
+deletion guarantees four internal incidences per remaining point.
+
+\paragraph{Ordinary points.}
+The ordinary calculation of Section~\ref{sec:twelve} applies
+also at degree six with these larger ground sets. Choose five link
+triples without the tip property at a non-tip, as there.
+If three of the five meet pairwise in at most one point, mass
+\(1/3\) each meets the fixed unit tests. Otherwise take a maximal
+subcollection with that intersection property. It has at most
+two triples and each other triple adds at most one point to
+their union. Hence the support has size at most nine, within
+the original verification. Consequently a tip exists and
+every tip has at least five arms.
+
+\paragraph{At most one residual block.}
+A pair with \(s\le1\) meeting \(n-3\) blocks is possible
+only at 13 or 16. Use Lemma~\ref{lem:paired-lift} as before.
+At 13 the restriction is the unique eleven-label family of
+Theorem~\ref{thm:unique-eleven}, whose displayed description
+has a first block. At 16 use the case 14 just proved.
+The tails of orders seven and ten have minimum degree at
+least three and four respectively.
+
+For \(s=0\) the minimum old degree is at least
+\(D_3-(n-2)\ge4\). This suffices in Lemma~\ref{lem:all-zero}
+and its modification in Theorem~\ref{thm:exactprefix}.
+In particular four leaves priced at least 112 pay 400 on
+\(bcd\), and the modification requires only three incidences
+inside the four-point complement.
+
+For \(s=1\) we have \(r\ge3\), and \(r\ge4\) if a leaf
+is omitted. The codegrees two and three with \(x,a\)
+still prevent their use as anchors by a tip of \(L\).
+At \(b\) of weight 20 the three triples of total mass ten
+may use prices at least 15 throughout. A pure omitted \(y\)
+with both anchors in \(L\) occurs in at most one triple of
+\(R\), so three missing \(y\) are available. For pure \(y\)
+with anchor \(b\), use the previous alternatives, again
+needing just three incidences in the four-point complement.
+Five leaves at price at least 12 pay every tip triple used
+in this case. Indeed the indicated triples have weight at
+most \(16+23+20=59\). This completes both exclusions.
+
+\paragraph{Small hubs.}
+Return to \(a,b,x,c,W,H,\ell,r,d\) of Lemma~\ref{lem:small-hubs}.
+Write \(K\) for the restriction to \(W\). For \(d\le3-r\)
+we have
+\[
+ \ell\le d+r,\qquad
+ |K|=m(n-4)+\ell-d-r,\qquad
+ \delta(K)\ge4+\ell-d-r.
+\]
+The case \(d=r=0\) gives a first block. Use the modified
+allocations in Theorem~\ref{thm:exactprefix} for the other
+cases, now allowing fewer than \(d+r\) omissions.
+When \(r=0,\ d=1,2\), designate extra single-arm points
+as needed. The only shortfall of internal links can be at
+\(d=2,\ell=0\). There give every point of \(W\) weight
+\(7/2\), use both arms as in the table and divide the
+remaining \(17/10\) equally between two links in \(K\).
+The pair and selected triple bounds are \(51/10,17/2\).
+
+For \(r=0,d=3\) or \(r=1,d>0\) with an uncovered point,
+\(\ell\ge2\) gives \(\delta(K)\ge3\), as required by
+the earlier allocations. When all points are covered in these
+cases, use price three on \(W\). Take one arm of mass one
+and three \(H\)-links of total uniform mass two at every
+point of \(W\). There are at least \(6-2-r\ge3\) such links.
+If the arm uses \(c\), reserve one at \(c\) for proper
+traces of the arm. At least three remain there for the
+\(H\)-links. The whole arm costs at most \(7+2\le10\)
+when it uses \(c\) and just seven otherwise.
+For \(r=1,d=0\) all points are covered and
+\(\delta(K)\ge3\), so the former test applies directly.
+In each case the two virtual triples have at least
+\(n-4-\ell\ge6\) leaves in \(W\), all covered and priced
+at least three, paying every cost up to 16.
+
+\paragraph{Marked pairs and receipts.}
+Since \(s\ge2\) throughout, tips and anchors are disjoint.
+In a marked pair there are at least \(D_3-r\ge n+2-r\)
+pair blocks. Thus both outer triples have at least \(6-r\)
+leaves. The other triples meeting \(a,b,x\) have at most
+three occurrences. As before \(c\) cannot be a tip since
+\(d\ge4-r\), and neither anchor can have another partner.
+An exterior leaf on either outer triple cannot be pure.
+Such a leaf would need at least one of \(a,b\) as an anchor,
+whereas its own triple would have at least five occurrences.
+So even five leaves pay \(12+4\cdot15=72\).
+The offers of Lemma~\ref{lem:all-double}, including the
+modified test at \(z\), now apply. Its four-leaf inner
+test still works, since the two common points are non-tips.
+
+In these offers no tip finishes above 15. At the end raise
+each pure tip whose anchors total at least 45 to price 15,
+using its virtual pair alone. Every five-arm tip now has
+sufficient receipts. Indeed if its anchors total at most
+45, the cost is at most 60. Otherwise every pure leaf
+shares those same anchors, since the tip cannot itself be
+an anchor. Thus all five leaves pay at least 15 each.
+This final increase preserves all lower bounds, and a
+six-arm tip still costs at most \(15+24+24\).
+
+\paragraph{Unmarked pairs.}
+In the second direct exclusion three internal links suffice
+and are available by minimum degree six. Double blocking by
+Rule 1 still gives at most \(n+1<D_3\) blocks.
+When \(s\le3\), no second tip can use \(a\) as an anchor.
+Of its five or more arms at most one could contain \(x\),
+which is itself a tip. This supplies the uniqueness used
+for the extra raises and the price 48 on a nested triple.
+A pure graph point with anchors \(a,b\) has graph degree at
+least five, sufficient in Section~\ref{sec:twelve}.
+These observations cover the remaining cases at 16, where
+\(D_3=n+3\).
+
+At 13 and 14 put \(r=|R|\) in the unmarked calculation.
+Whenever \(h=m(n-3)\), every point of \(L\) has at least
+four internal incidences. A tip in \(L\) must therefore have
+both anchors there. In particular no covered point is a tip,
+and an incidence with a graph edge must be an exception,
+with the shared high anchor at its other endpoint. Thus
+every graph edge has endpoint sum at least 32.
+
+For either additional raise, \(r\le2\) forces
+\(d+s=n,\ r=2,\ h=m(n-3)\). In each of its three cases
+the star is full. Leave both anchors at 18 and use the
+nested or two-edge tests at full stars from
+Section~\ref{sec:twelve}. Indeed all points of \(L\)
+cost at least 16, no other tip uses either anchor,
+and each anchor has a block missing the other.
+
+Under Rule 1 suppose \(r\le2\). Put \(e=d-k\),
+\(j=n-3-k\). Then
+\[
+ m(n-3)-h=t+e+r-j-5\ge0,\qquad
+ 2\le t\le5,\qquad t=5\ \Longrightarrow\ j\ge3 .
+\]
+Discard full stars with \(t\ge3\) and deficiency at most
+one, since three internal incidences per point remain for
+the first direct exclusion. For \(e=1,r=2\) use the
+two-triple test of Section~\ref{sec:twelve}. Each triple
+misses some edge if \(t\ge4\). At \(t=2,3\) we have
+\(j=t-2,\ h=m(n-3)\). A triple containing every edge
+weighs at least 48, since at \(t=2\) the star is full,
+and at \(t=3\) the edges form a triangle whose vertices
+cannot be tips.
+
+Otherwise \(e+r\le2\), so \(t=3,4\) and \(j\le t-3\).
+The full-star exclusion leaves only
+\(t=4,\ j=1,\ e+r=2,\ h=m(n-3)\).
+No other tip uses either anchor. If the maximum graph
+degree is at most three, leave both anchors at 18.
+Use mass six on the virtual pair at each. For maximum
+degree at most two give each graph triple mass three. At degree
+three mark two arms of the center \(c\), including every
+arm touching the extra edge away from \(c\). Give these
+two mass two each and the other edges mass four each.
+In the graph test the center has incident mass eight and
+is not a tip. Other incident masses are at most six and
+\(D_i+D_j+r_{ij}\le16\) on every edge, sufficient by the
+endpoint sums.
+
+For a four-edge star keep the initial prices \(16,20\)
+and use the blocked-star tests. If \(xabc\) occurs,
+the five leaves of \(abc\) pay at least
+\(12+15+3\cdot16=75\), since only one point of \(L\)
+is uncovered. Otherwise \(c\) is that point and all four
+leaves have price at least 16. Their 64 suffice whenever \(a\)
+stays at 16. If both anchor prices increase, neither
+needs this virtual triple. If \(b\) stays at 20, then
+\(a\) cannot increase. Indeed every triple through \(a\)
+with two or more extensions contains \(b\), since every
+block through \(a\) does. For \(a\) to be a marked second
+center would thus make \(b\) a marked anchor. A common-pair
+increase at \(a\) would require \(b\) to be the hub, then
+priced 24, or the other endpoint, already totaling 36
+with \(a\). This accounts for the last receipt.
+
+The same simultaneous support contradiction now proves
+existence. Uniqueness and deletion
+follow as before.
+\end{proof}
+
+The supplementary \texttt{check\_short.py} checks the
+deletion arithmetic, 15 count profiles, the three degree-three
+graph patterns, five local allocations and three uniform
+split bounds.

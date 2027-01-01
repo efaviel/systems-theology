@@ -1,12 +1,12 @@
-# The exact Frankl-complete threshold for four-sets
+# The exact Frankl-complete threshold for four-sets and all extremal families
 
-**Working paper** · Elijah Faviel · Systems Theology Research Division · 31 December 2026
+**Preprint** · Elijah Faviel · Systems Theology Research Division · 31 December 2026
 
 [Read the paper](paper.pdf) · [LaTeX](main.tex) · [Run the computational checks](checks/run.ps1) · [Lean proofs](lean/)
 
 How many distinct four-element sets on $n$ labels guarantee that, in every finite union-closed family containing them, some point from their support occurs in at least half the sets? The extension can use any number of extra labels.
 
-This working paper gives a computer-assisted proof of the following formula for $n\ge 5$.
+This paper gives a computer-assisted proof of the following formula for $n\ge 5$.
 
 $$
 F(n)=\frac{n(n-3)+\Delta_{n\bmod4}}4,
@@ -27,23 +27,38 @@ The recurrence $F(n+4)=F(n)+2n+1$ starts at $n=5$. The first permanent indices f
 2. [Deleting one block](counts.tex) turns smaller lists into short upper-bound proofs. For example, twenty non-FC blocks on ten labels would require $7$ to divide $40$. The [eleven-label classification](unique.tex) leaves one non-FC family of size 24 up to relabeling.
 3. The [twelve-label calculation](checks/twelve/README.md) gives 29. With the nine-, ten- and eleven-label values this suffices for all larger orders. A [second check at thirteen](checks/thirteen/main/thirteen.tex) gives 35 by a different last step.
 4. The [local theorem](checks/density/start.tex) uses four lower bounds. For $n\ge13$, if each choice of one, two, three or four labels meets at least $7,n-2,n+3,2n-6$ blocks respectively, the family is Frankl-complete. The proof uses fixed local allocations and their finite arithmetic checks. [Examples](checks/density/FourthFloor.tex) show the fourth bound is sharp at every such order. The [induction](outlook.tex) applies this theorem to a smallest failure.
-5. A [separate proof of stabilization](stabilization.tex) and the [ordered construction](ordered_prefix.tex) describe maximum families. From 33 labels onward each maximum has a unique first four-label part. Removing such parts reduces classification to the four orders 29 through 32. The paper gives the resulting count and automorphism group formula. The four lists themselves are still to be classified.
+5. The [first-block theorem](checks/structure/density_prefix.tex) and [classification](classification.tex) reduce every maximum family on at least nine labels to [one of nine seeds](checks/structure/small_maxima.tex). A [separate stabilization proof](stabilization.tex) works independently of the small catalogues.
+6. [Witnesses](witness.tex) need at most seventeen extra labels for every maximum family, with equality only for the [six-label example 6b](checks/structure/seventeen.tex). Its smallest witness by number of sets has 1,380,353 sets and needs at least 77 extra labels. Projecting any witness for 6b onto the original six labels and at most sixteen others loses at least 12,840 distinct sets. The projection question was inspired by [hemdadlani's loss argument](https://github.com/hemdadlani/LeanProofs/blob/f93d858142dd31b0bf35bca39cfb0457699529cd/preprints/Frankl/SevenLosses.md). The proof here uses the structure of the slices of 6b.
+7. The [mixed calculation](checks/mixed/mixed.tex) and [tradeoff theorem](checks/mixed/MixedProfile.tex) give all possible counts of triples and four-sets in a non-FC family. For example, fifteen labels allow 47 four-sets with six triples, or 45 with seven.
+
+## How many largest examples are there?
+
+Pick one of the nine seeds. A step adds four new labels $a,b,x,c$, the set $abxc$, and both $abxj$ and $abcj$ for each old label $j$. The two triples with every possible fourth label identify the last step uniquely. Thus each row below also counts the types at every order obtained by adding multiples of four.
+
+| Seed order $h$ | Types up to relabeling | Labeled families $A(h)$ |
+| --- | --- | --- |
+| 5 | 1 | 5 |
+| 6 | 4 | 795 |
+| 7 | 1 | 210 |
+| 8 | 3 | 10,080 |
+
+At $n=h+4k$ the labeled count is $n!A(h)/(4^k h!)$. Pair counts determine every block on the labeled set. At fixed order, just the number of pairs occurring exactly twice distinguishes the types.
 
 ## Computational evidence and dependencies
 
-Run the following command in PowerShell from the directory containing this README. It uses Python 3.10 or later, a C++20 compiler (default `clang++`, configurable with `CXX`), and standard libraries. Leave Python assertions enabled. It checks the shared inputs and rebuilds all five C++ verifiers. Temporary files stay in this checkout.
+Run the following command in PowerShell from the directory containing this README. It uses Python 3.10 or later, a C++20 compiler (default `clang++`, configurable with `CXX`), and standard libraries. Leave Python assertions enabled. It checks the shared inputs and rebuilds all seven C++ verifiers. Temporary files stay in this checkout.
 
 ~~~powershell
 pwsh -NoProfile -File checks/run.ps1
 ~~~
 
-The supplement replays the integer certificates and the finite enumerations offline. In particular it checks the [upper lists on eight to ten labels](checks/bases/README.md), the [unique 24-block family](checks/replay/README.md), the [two-star calculation](checks/twelve/stars/README.md), and the [local allocations for propagation](checks/density/). The scripts do not prove the written reductions or validate the completeness of the starting catalogues.
+The supplement replays the integer certificates and the finite enumerations offline. In particular it checks the [upper lists on eight to ten labels](checks/bases/README.md), the [unique 24-block family](checks/replay/README.md), the [two-star calculation](checks/twelve/stars/README.md), the [local allocations for propagation](checks/density/), the [twelve-label equality search](checks/twelve/pair/eq28.tex), the [seed and witness calculations](checks/structure/), and the [mixed-rank certificates](checks/mixed/). The scripts do not prove the written reductions or validate the completeness of the starting catalogues.
 
-The small cases use the seven-label classification and the eight-label classification from nine blocks onward in [M. Liu's paper](https://hexagonmath.org/pdf/2612.04284v2). The 309 and 68 input rows are taken from [Liu's certificate index](https://github.com/michaeliu4/frankl-complete-four-sets/blob/17002022f9bb033fb6b40e7b5d1484e78ceb0ac2/fc49/certificate_index.json). Liu's license accompanies the data. To check the extraction separately, supply that index to `python -B checks/compare_liu.py path/to/certificate_index.json checks/bases/data --copies checks`. The seven-leaf theorem uses [Long's classification of triples](https://hexagonmath.org/2612.06648v2). The paper identifies the separate inputs for each proof.
+The small cases use the seven-label classification and the eight-label classification from nine blocks onward in [M. Liu's paper](https://hexagonmath.org/pdf/2612.04284v2). The 309 and 68 input rows are taken from [Liu's certificate index](https://github.com/michaeliu4/frankl-complete-four-sets/blob/17002022f9bb033fb6b40e7b5d1484e78ceb0ac2/fc49/certificate_index.json). Liu's license accompanies the data. To check the extraction separately, supply that index to `python -B checks/compare_liu.py path/to/certificate_index.json checks/bases/data --copies checks`. The seven-leaf and mixed results use [Long's classification of triples](https://hexagonmath.org/2612.06648v2). The paper identifies the separate inputs for each proof.
 
 ## Lean coverage
 
-The Lean component verifies selected local inequalities and constructions, deletion and lift arguments, and the final induction with explicit hypotheses. In [CriticalThreshold.lean](lean/CriticalThreshold.lean), `seeds13` takes the four incidence criterion and the four upper bounds at 9 through 12 as hypotheses. It derives the exact formula and its least starting indices for the DDF definition of the threshold. [UniversalThreshold.lean](lean/UniversalThreshold.lean) gives a separate route from 10 through 13. The paper and the finite verifiers supply the hypotheses externally. There is no end-to-end Lean proof in this release.
+The 34 Lean modules verify selected local inequalities and constructions, deletion and lift arguments, and the final induction with explicit hypotheses. In [CriticalThreshold.lean](lean/CriticalThreshold.lean), `seeds13` takes the four incidence criterion and the four upper bounds at 9 through 12 as hypotheses. It derives the exact formula and its least starting indices for the DDF definition of the threshold. [UniversalThreshold.lean](lean/UniversalThreshold.lean) gives a separate route from 10 through 13. The paper and the finite verifiers supply the hypotheses externally. [OrderedClasses.lean](lean/OrderedClasses.lean) derives the transfer of isomorphism classes given a first-block classification. [PairLift.lean](lean/PairLift.lean) and [PairCounts.lean](lean/PairCounts.lean) handle weighted recovery and the pair-count recurrence for ordered lifts. There is no end-to-end Lean proof in this release.
 
 Use the pinned toolchain in [the DDF Lean project](../../formal/ddf-lean/). From the paper directory run
 
@@ -56,6 +71,6 @@ pwsh -NoProfile -File replay-lean.ps1
 
 ## Manuscript
 
-Compile `main.tex` with pdfLaTeX three times, with the job name `paper`. Run from this directory to resolve the included files. The [published Paper 7](https://hexagonmath.org/2612.13118v1) and the preliminary [local](../frankl-four-set-local-thresholds/) and [ten-point](../frankl-four-sets-ten-points/) papers remain available separately. This working paper combines and extends those results.
+Compile `main.tex` with pdfLaTeX three times, with the job name `paper`. Run from this directory to resolve the included files. The [published Paper 7](https://hexagonmath.org/2612.13118v1) and the preliminary [local](../frankl-four-set-local-thresholds/) and [ten-point](../frankl-four-sets-ten-points/) papers remain available separately. This paper combines and extends those results.
 
 OpenAI Codex contributed mathematical arguments, counterexample searches, computational proofs and drafting under the author's direction.

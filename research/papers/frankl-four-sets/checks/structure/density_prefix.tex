@@ -1,0 +1,185 @@
+\section{The extremal families and their first four labels}
+\label{sec:exactprefix}
+
+Write \(m(n)=F(n)-1\). Call \(a,b,x,c\) a \emph{first block}
+when the members meeting these four labels are precisely \(abxc\)
+and both \(abxj,abcj\) for every other \(j\). The anchors
+\(a,b\) and tips \(x,c\) are unordered within their pairs.
+
+\input{checks/structure/paired.tex}
+
+\subsection*{The recursive step}
+
+\begin{theorem}\label{thm:exactprefix}
+Every maximum family at odd \(n\ge15\) or even \(n\ge18\)
+has a unique first block. Deleting it leaves a maximum family.
+Conversely the four-point construction on any maximum family
+of order \(n-4\) gives such a family.
+\end{theorem}
+
+\begin{proof}
+We use the exact formula of Theorem~\ref{thm:exact}. For every
+set of \(i\) labels the number of members it meets is at least
+\(m(n)-m(n-i)\), since the restriction is non-FC. In particular
+we have the bounds
+\[
+                  7,\quad n-3,\quad n+3,\quad 2n-7
+                  \qquad (i=1,2,3,4).
+\]
+The pair bound improves to \(n-2\) for \(n\equiv2,3\pmod4\).
+If a four-set meets exactly \(2n-7\) members, the complementary
+family is maximum of order \(n-4\), hence has minimum degree
+at least \(m(n-4)-m(n-5)\ge5\).
+
+We argue by induction over the indicated orders. Suppose there
+is no first block. We follow the proof of Theorem~\ref{thm:density},
+retaining its notation, and detail every change needed for the
+two weaker bounds.
+
+\paragraph{Pairs meeting only \(n-3\) members.}
+For any ordered tip and anchors \(x,a,b\), suppose
+\(s\le1\) and \(d(x)+s=n-3\). Here \(n\equiv0,1\pmod4\), so
+\(n-2\) is again an indicated order, starting at 15 or 18.
+The restriction off \(x,a\) is maximum, hence has a first
+block by induction. Removing that block leaves a maximum on
+\(n-6\ge11\) points, of minimum degree at least three.
+Since \(d(x)\le k+1\), at most two arms of \(xab\) are missing. If two are missing
+then \(k=n-5\), so \(s=1\) and \(x\) has an exception, of the form \(xapq\) or \(xbpq\).
+Lemma~\ref{lem:paired-lift} gives FC. Thus the old pair bound
+\(d(x)+s\ge n-2\) still holds whenever \(s\le1\).
+
+\paragraph{No residual block.}
+In Lemma~\ref{lem:all-zero} the only change is for \(xbuv\)
+when every triple of \(\mathcal R\) contains \(cd\).
+If \(c,d\) each have an incidence in \(H\), use that proof.
+Otherwise suppose \(c\) has none. Then \(r=n-5\), since
+\(x,a,b,c\) meet \(n-2+r\) blocks. By equality, \(d\) has
+at least five incidences in \(H\), all avoiding \(c\).
+Retain the weights of that proof with \(w_c=112,\ w_d=140\).
+The sum on \(cd\) stays 252, so the allocation at \(b\) still
+works. At \(c\) give \(bd,xab\) masses \(76,36\). At \(d\)
+give \(bc,xab\) masses \(68,32\) and distribute 40 equally
+over three \(H\)-links on a disjoint support. Every remaining
+point of \(L\) still has all old neighbor prices at least 112
+except for the same reservation at \(b\). Both virtual triples
+are paid as before.
+
+\paragraph{One residual block.}
+In Lemma~\ref{lem:all-one} a pure omitted tip \(y\) with
+anchors \(z,t\) still has at least two blocks through \(z\)
+missing \(y\). Indeed \(d(y)\le n-4\), so otherwise the
+improved pair bound for residual degree at most one would
+fail. The only other change arises for pure \(y\) with anchors
+\(b,z\) when all of \(R\) uses \(y\). Then \(x,a,b,y\)
+meet \(n-2+r\) blocks, forcing \(r=n-5\). Again equality
+gives at least five incidences through \(z\) off these four
+points. Set \(w_b=21,\ w_y=12,\ w_z=19\) and retain the
+other prices. At \(b\) give \(ax,yz\) masses \(32/3,31/3\).
+At \(z\) use \(by\) with mass 10 and three of the indicated
+links with mass 3 each. At \(y\) use \(bz\) alone.
+Where the proof uses the special low pair \(12,16\) at
+\(x\) or \(a\), now use \(ab,byz\) with masses \(21/2,11/2\)
+at \(x\), and interchange \(x,a\) at \(a\).
+All other tests use only the earlier lower bounds.
+
+\paragraph{Two stars.}
+In Lemma~\ref{lem:small-hubs} we now have \(d\ge\ell-r\).
+If \(d\ge1+\ell-r\) use the original proof. Suppose
+\(d=\ell-r\) and \(d\le3-r\). The four distinguished points
+meet exactly \(2n-7\) blocks. Thus every point of \(W\) has
+at least five links entirely inside \(W\). There are at most
+three missing arms, so at most one point of \(W\) is uncovered.
+All virtual triples below are paid, since each has at least
+\(n-4-\ell\ge8\) leaves in \(W\) of weight at least two,
+and the triple prices are at most 16.
+
+For \(r=1\) keep the table and prices of that lemma.
+When \(d=0\) we may again interchange the hubs to put \(x\)
+in \(B\), and all points of \(W\) are covered. At each use
+one arm with mass 1 and three internal links of total mass 2.
+When \(d>0\) give an uncovered point three internal links of
+total mass 2. At every covered point use one arm with mass
+\(4/3\) and three internal links of total mass \(5/3\).
+Indeed the table then gives both anchors at least \(31/8\)
+and each hub at least \(11/4\). The internal links have
+neighbor price at least three except at the uncovered point,
+whose weight is two. All splits on internal links are uniform.
+
+For \(r=0\), the case \(d=0\) is precisely a first block.
+Otherwise give \(a,b,x,c\) weights \(3,3,2,4\) and use the
+original virtual masses. At \(c\) split the remaining 2
+uniformly on its \(d\) links in \(H\). For \(d=3\) with every
+point covered use price three on \(W\), one arm of mass 1
+and three internal links of total mass 2. In the other cases
+use the following prices. A point with just one designated
+arm must have that arm present. We may designate only one arm
+at a doubly covered point to fill the indicated places.
+\[
+\begin{array}{c|ccc}
+d&\text{uncovered }p&\text{one arm}&\text{two arms}\\\hline
+1& &13/3&29/6\\
+2& &13/4\ \text{(two points)}&7/2\\
+2&5/2&&15/4\\
+3,\ p\text{ missing from some }H\text{-link at }c
+    &13/6&3&7/2\\
+3,\ p\text{ in every }H\text{-link at }c
+    &11/4&13/4&19/5
+\end{array}
+\]
+Use mass \(8/7\) on a single arm and masses \(13/20,23/20\)
+on both arms in the order \(x,c\). Split the remaining demand
+uniformly on three internal links. The exception is \(p\)
+in the last row. Use six links there, three internal and
+the three through \(c\). A pair not containing \(c\) occurs
+in at most one of the latter three links, so every pair has
+multiplicity at most four among the six.
+
+For clarity, on \(k\) distinct triples of total uniform mass
+\(m\), a singleton costs at most \(m\), a pair of multiplicity
+\(j\) at most \(m(1+2j/k)\), and a selected triple at most
+\(m(3+4/k)\). Other admissible tests cost at most \(3m\).
+These bounds fit the smallest available neighbor prices in
+each row. At \(c\) in the fourth row only pairs through \(p\)
+can cost more than their price using the crude bound \(3m\),
+and those have \(j\le2\).
+
+\paragraph{Simultaneous offers.}
+The proof of Lemma~\ref{lem:all-double} works with the preceding
+modification for small hubs. Its pair count for the offer
+\(w_z=21\) needs one further adjustment. In that case every
+\(H\)-block containing \(c\) contains \(cyz\), and
+\(d(y)\le n-5\). Thus at least two blocks through \(z\)
+miss \(y\). If two miss both \(c,y\), keep the original allocation.
+Otherwise one is \(abcz\). In that case use \(cy,abc,T\) at \(z\) with masses \(57/5,24/5,24/5\),
+where \(T\) is the link of the other block missing \(c,y\).
+Either \(T=abx\) or it is disjoint from \(a,b,c,x,y\).
+Both tests pass at the offered weights.
+
+\paragraph{Remaining cases.}
+The second direct exclusion in the conclusion of
+Theorem~\ref{thm:density} now allows one missing arm in
+addition to the extra \(abuv\). Every exterior point still
+has at least one arm and at least four internal incidences.
+Keep the prices and tests at the four distinguished points.
+At each exterior point use one arm with mass 1 and three
+internal links of total uniform mass 2, as above. These supports are disjoint, with the arm costing at most seven against a triple price of eight.
+In the small blocked graph argument with \(t\le4,\ |R|\le2\)
+the lower bound for internal incidences becomes
+\((2n-7)-(n-2)-4-2=n-11\ge3\), sufficient for the first
+direct exclusion. All remaining arguments use the unchanged
+single and triple bounds. This supplies the simultaneous
+support contradicting non-FC.
+
+We have proved existence. In a family with a first block the
+only triples with \(n-3\) leaves are \(abx,abc\). Triples
+entirely outside it have no leaf in it, mixed triples have at
+most two leaves, and the other two triples on the first block
+have just one. Thus the block and both pairs are intrinsic.
+Its \(2n-7\) incidences give a maximum restriction. The
+converse follows from the four-point construction and
+\(m(n)-m(n-4)=2n-7\).
+\end{proof}
+
+The additional tests in \texttt{check\_prefix.py} verify
+15 allocations on 209 nonempty admissible subsets and 22
+uniform split bounds using exact arithmetic.

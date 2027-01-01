@@ -1,0 +1,121 @@
+\subsection{Sixteen auxiliary labels after a positive number of lifts}
+\label{sec:sixteen-tags}
+
+\begin{proposition}\label{prop:sixteen}
+Take any one of the nine seeds on five through eight labels
+in the small maximum table. Every positive number of iterated
+four-point lifts of this seed has a deficient extension using
+at most sixteen auxiliary labels.
+\end{proposition}
+
+\begin{proof}
+We must keep the number of auxiliary labels bounded as we add
+four-label blocks. The idea is to reuse a trace for several tests.
+We arrange that their missing rows are disjoint, so that the
+balances add even when the tests use the same trace.
+
+Use $E,B_i,m_i$ from \eqref{eq:seed-balances}. For a seed on $t$ labels let $m_i=13u_i+r_i$ with
+$0\le r_i<13$, $p_i=1-|B_i|/2^t$, $H=\sum u_i p_i$ and
+$J=\sum r_i p_i$. Counting on at most $256$ subsets gives
+\[
+ \sum_i(u_i+r_i)\le2599,\qquad
+ 13H+J\le11600,\qquad 3H+J\le2700,\qquad H+J\le920 .
+\]
+
+List the new blocks from last added to first added. Within each,
+$1,2$ are anchors and $3,4$ tips. The suffix of a block consists of the
+later blocks in this list and the seed labels. The active traces are
+$123,124,1234$. Over the empty auxiliary trace take $E$ with
+all blocks blank and every row whose first nonblank block
+is active, with arbitrary suffix. This gives a union-closed
+family containing all required generators.
+
+For each $i$ take $u_i$ tests retaining $B_i$ if the last
+block in this list is inactive and all earlier ones are blank.
+Also take $r_i$ tests retaining $B_i$ when all blocks are blank.
+Use the full seed cube elsewhere. Both tests are union-closed
+and contain the empty-trace family, since the full-cube
+conditions are increasing and hold for every active block.
+Their combined balances at each seed label are those of the
+$m_i$ copies.
+
+Use a block test at position $i$ forbidding precisely the rows
+where the block contains $i$ and is inactive, its predecessor
+if present is inactive, and all blocks still earlier are blank.
+This is a positive bit intersected with a down-set, so its
+complement is union-closed. Each test contains the empty-trace
+family. Use $x$ copies per anchor and $y$ per tip, taking
+\[
+\begin{array}{c|rr|rr}
+ & x& y&\text{anchor deficit}&\text{tip deficit}\\ \hline
+ \text{only block}&4992&1820&2704&936\\
+ \text{front of two or more}&4992&1920&2304&1536\\
+ \text{each later block}&432&164&2704&1560
+\end{array}
+\]
+Here all balances at a block are divided by the size of its
+full suffix cube, $2^{t+4r}$ when $r$ blocks follow it.
+Counting the sixteen local traces gives deficits
+$2x-4y$ and $6y-2x$, multiplied by $13$ if a predecessor is
+present. No earlier block test contributes at a later label.
+
+The empty trace costs at most $(3,1)$ per anchor and tip.
+At the last block the seed tests cost $(3H+J,H+J)$, since
+inactive traces have balances $(-3,-1)$. This gives combined
+costs at most $(2703,921)$. At any earlier block the seed
+tests cost at most $(13H+J)/16$ per label, so together with
+the empty trace the costs are at most $730$ each.
+Each later block has $10x+12y=6288$ missing local traces with
+multiplicity. The next block thus costs $6288(3,1)/16$.
+More distant blocks cost at most
+$6288\cdot13\sum_{j\ge2}16^{-j}=6288\cdot13/240$ per label,
+since those missing rows are blank here. Altogether the earlier
+costs are at most $(11248/5,7318/5)$. These comparisons prove
+strict deficits at all blocks. The block tests do not affect
+the seed labels.
+
+It remains to place the copies on actual auxiliary traces.
+Reserve two groups among the subsets of $\{1,\ldots,16\}$.
+\begin{itemize}
+\item For the first front anchor take all subsets of
+$\{1,\ldots,14\}$ of size at least eight omitting at least one
+of $12,13,14$. There are $4990$, including $2541$ of size eight.
+\item For the second front anchor take $\{15,16\}$ together
+with either seven of the first twelve labels or $13$ and six
+of the first ten labels. Include also all eight-subsets of
+these $1002$ nine-subsets. There are $3180$ distinct eight-subsets,
+giving $4182$ traces.
+\end{itemize}
+The groups are disjoint, and each carries only the indicated
+front test, identical throughout the group. Every subset of a
+group member having size at least eight is in that same group.
+
+There remain $\binom{16}8-2541-3180=7149$ ordinary eight-subsets.
+For one block the remaining front tests use $4452$ of them and
+the seed tests use at most $2599$ more. With at least two blocks
+the remaining front tests use $4652$. Number the blocks from one.
+Reserve a fixed $1192$ of these $4652$ positions for reuse by
+each subsequent odd block. For every even block reuse a second group of $1192$
+positions chosen outside all $4652$ front positions. Place
+the seed tests at distinct ordinary positions avoiding the
+$1192$ used by the last block. This is possible since
+$7149-1192>2599$.
+
+Within each ordinary position take the intersection of its
+assigned tests, with the full cube for an unused position.
+Missing rows of the assigned tests are pairwise disjoint.
+A missing block row is nonblank on its own block and blank
+two or more positions earlier. Missing seed rows are blank
+on all blocks except possibly the last. Thus intersection
+adds the balances exactly, by subtracting disjoint complements
+from the full cube. It also preserves closure and containment
+of the empty-trace family.
+
+Use full cubes on all remaining traces of size greater than
+eight, and no rows on sizes one through seven. If a union enters
+a reserved group, each nonempty input trace must already lie
+in that same group. Every other union is allowed by closure
+within its trace, the action of the empty trace or a full cube.
+This constructs the desired extension. All tabulated arithmetic
+is checked in \texttt{sixteen.py}.
+\end{proof}

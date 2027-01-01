@@ -1,0 +1,113 @@
+\subsection{Maximum families on five through nine labels}
+\label{sec:smallmaxima}
+
+Number the labels from $0$ to $n-1$ and write a set $S$ as its
+decimal mask $\sum_{i\in S}2^i$. Let $L_n$ be the four-point
+construction on the last four labels with the last two as the
+common pair, counting only its new sets. Thus $L_n$ contains
+the last four labels as one block and both triples through the
+common pair on these labels extended by every earlier label.
+
+\begin{theorem}\label{thm:smallmaxima}
+Up to relabeling, the maximum non-FC families on five through nine
+labels are exactly the following ten families. A string of digits
+in the group column denotes the full symmetric group on those
+labels, with independent factors separated by spaces. The entry
+for $6b$ instead gives the generator of a group of order two.
+Write $H$ for the automorphism group.
+\begingroup
+\small
+\[
+\setlength{\arraycolsep}{3pt}
+\begin{array}{c|l|c|r|r}
+ &\text{masks}&H& |H| & n!/|H|\\ \hline
+5 & 23,27,29,30 & 0123&24&5\\
+6a& 45,46,53,54,57,58&01\ \ 234&12&60\\
+6b& 39,45,54,57,58,60&(01)(34)&2&360\\
+6c& 43,53,54,57,58,60&01&2&360\\
+6d& 51,53,54,57,58,60&0123\ \ 45&48&15\\
+7 & 101,102,105,106,108,113,114,116,120&01\ \ 234\ \ 56&24&210\\
+8a& L_8\cup\{15,46\}&123\ \ 67&12&3360\\
+8b& L_8\cup\{202,204\}&12\ \ 45\ \ 67&8&5040\\
+8c& (L_8\setminus\{216\})\cup\{201,202,204\}&012\ \ 34\ \ 67&24&1680\\
+9 & L_9\cup\{23,27,29,30\}&0123\ \ 56\ \ 78&96&3780
+\end{array}
+\]
+\endgroup
+The labeled counts are $5$, $795$, $210$, $10\,080$, $3\,780$, respectively.
+Only the last row is a four-point lift. Its first block is unique.
+\end{theorem}
+
+\begin{proof}
+An unused label does not affect FC. Restrict Liu's seven-label
+list~\cite{liu,release} to rows supported on at most $n$ labels,
+for $n=5,6,7$, and use the eight-label list from size nine for
+$n=8$. The largest sizes are $4,6,9,11$, with $1,4,1,3$
+rows respectively.
+
+On nine labels Lemma~\ref{lem:eleven-bases} gives an upper list of
+fourteen candidates of size fifteen and rules out size sixteen.
+One deletion per candidate suffices. For a family with degrees $d_i$
+put $Q=\sum_i\binom{d_i}{2}$. On the five rows of
+\texttt{roots14.txt} the set of values is
+$\{165,166,178,229\}$. Remove the largest decimal mask from each
+row of \texttt{roots15.txt}. The resulting values in file order are
+\[
+157,157,168,158,157,207,168,168,165,167,158,157,158,225 .
+\]
+Every subfamily of a non-FC family is non-FC. Since $Q$ is
+invariant under relabeling, only row nine remains possible.
+
+To obtain the displayed representatives, put the labels in increasing
+order of degree, allowing every order within ties. Choose the
+lexicographically least sorted list of masks. This gives the same list
+exactly for isomorphic families. On each representative the orders
+recovering that list are precisely the automorphisms, giving the
+groups in the table. Orbit-stabilizer gives the last column.
+
+Let $E$ denote the union closure of a row in the table, including
+the empty set. For each label $i$ form a test family $B_i$ by taking
+all sets missing $i$ and all supersets of the blocks through $i$.
+Include supersets of the following additional masks in the indicated
+tests, using the same type of test as in~\cite{release}.
+For both $8a$ and $8b$ add $208$ at $4$, $224$ at $5$, and both
+$208,224$ at $6$ and $7$. For $8c$ add $224$ at $5$ and
+$200,208,224$ at $6$ and $7$. Each $B_i$ is union-closed and
+contains $E$.
+
+Let $b_j(B)$ be the number of sets of $B$ containing $j$ minus
+the number omitting it. For each seed the following multiplicities
+make every entry of the vector $b(E)+\sum_i m_i b(B_i)$ strictly
+negative. The last column gives its largest entry, by direct
+counting on at most 256 subsets.
+\begin{equation}\label{eq:seed-balances}
+\begin{array}{c|l|r}
+  & (m_0,\ldots,m_{n-1}) & \text{largest balance}\\\hline
+5 & 3,3,3,3,5 & -1 \\
+6a & 244,244,352,352,352,671 & -1 \\
+6b & 3520,3520,5248,5392,5392,10031 & -1 \\
+6c & 34,34,36,53,73,101 & -1 \\
+6d & 3,3,3,3,10,10 & -4 \\
+7 & 28,28,47,47,47,209,209 & -3 \\
+8a & 5,21,21,21,63,76,172,172 & -6 \\
+8b & 0,26,26,77,131,131,610,610 & -2 \\
+8c & 20,20,20,497,497,528,3028,3028 & -1 \\
+\end{array}
+\end{equation}
+To realize these sums, put $E$ at the empty auxiliary trace, one
+copy of a test at each of $\sum_i m_i$ distinct singleton traces,
+and the full original cube at all larger traces. Unions of rows
+with different singleton traces land in a full cube. This proves
+non-FC. The nine-label row now follows by Lemma~\ref{lem:stablifts}.
+
+Finally, every row uses all its labels. At $n=5,6,7,8$ the largest
+possible sizes of a four-point lift are $3,5,7,10$, respectively.
+In row $9$ the only triples extending to every possible fourth point
+are $416$ and $448$. Their union recovers the block of four and their
+intersection the common pair. Deleting this block leaves row $5$.
+Although $8a$ and $8b$ each contain $L_8$, they have additional
+sets meeting its four labels.
+
+The integer checks in \texttt{small\_maxima.py} use just the two
+Liu tables and the two upper lists in \texttt{checks/bases/data}.
+\end{proof}

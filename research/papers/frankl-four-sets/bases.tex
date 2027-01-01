@@ -15,7 +15,8 @@ following form of Long's allocation argument~\cite{longallocation} specifies exa
 the integer certificates prove.
 
 \begin{lemma}\label{lem:eleven-static}
-Let \(V=\bigcup\mathcal G\) and let \(w_i>0\) for \(i\in V\), with
+Let \(\G\) be a nonempty family of four-sets. Put
+\(V=\bigcup\mathcal G\) and let \(w_i>0\) for \(i\in V\), with
 \(w(Z)=\sum_{i\in Z}w_i\). Suppose that at each \(i\) there are
 nonnegative masses \(m_{iT}\) on \(T\in L_i\) of sum \(w_i\),
 such that for every admissible \(Z\subseteq V\setminus\{i\}\),
@@ -26,7 +27,7 @@ Then \(\mathcal G\) is FC.
 \end{lemma}
 
 \begin{proof}
-This is Lemma~\ref{lem:pay} for actual generators alone, with $a_{i,T+i}=m_{iT}$. We retain the terminology of its proof. At a receiving row $Y$, a center $i$ forces every point of its difference $D$ in all actual subrows containing $i$. Write $C$ for the centers of one group and $R$ for the union of its differences.
+This is Lemma~\ref{lem:pay} for actual generators alone, with $a_{i,T+i}=m_{iT}$.
 \end{proof}
 
 \begin{lemma}\label{lem:eleven-weak}
@@ -53,7 +54,10 @@ such that every \(T\in J\) inside \(y\) contains \(S\),
 If these distributions exist at every center, send unit mass as in
 Lemma~\ref{lem:eleven-static}, now with probabilities
 \(p(X\cap U,T)\). The trace is eligible since otherwise adjoining
-a generator gives \(X+i\). For one center \(i\in C\) set
+a generator gives \(X+i\). Use the grouping of Lemma~\ref{lem:pay}.
+At a receiving row $Y$, every actual subrow containing the center
+$i$ contains its difference $D$. Let $C$ be the centers of one group
+and $R$ the union of its differences. For one center \(i\in C\) set
 \(y=Y\cap U\), let \(S\) be the union of its own differences
 with \(i\) removed, and take \(B=C\setminus\{i\}\).
 Then \(B\subseteq S\subseteq y\). A generator \(T+i\) inside \(Y\)
@@ -151,7 +155,9 @@ At size thirteen, positive records reduce the \(38\,541\) initial
 orbits to 38. For minimum degree at least five use the point of
 Lemma~\ref{lem:eleven-weak} with degree \(5,6\) or \(7\) over
 \(4\,322,9\,201\) or \(4\,085\) bases, respectively. The point need
-not have minimum degree. The link lists used here may include extra
+not have minimum degree. The $63\,608$ and $4\,085$ counts use
+initial lists, whereas $4\,322$ and $9\,201$ use retained covers.
+Using a larger list only adds cases to check. The link lists used here may include extra
 shapes. The corresponding orbit counts are \(293\,540,178\,548,77\).
 Require every eight-label restriction of size seven or eight to
 belong to the corresponding retained cover. The union of the three

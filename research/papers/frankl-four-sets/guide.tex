@@ -11,8 +11,8 @@ F(n)&5&7&10&12&16&20&25&29&35&41&48&54
 \]
 Liu's Table~4~\cite{liu} gives $16$ at order nine and, for example,
 bounds of $25$ to $40$ at eleven and $28$ to $59$ at twelve.
-The decisive step for the large orders is to rule out a smallest
-counterexample using only counts of blocks meeting one to four labels.
+Our formula gives $25$ and $29$, respectively. For the larger orders,
+it suffices to count how many four-sets meet one to four labels.
 
 \subsection*{A construction that adds four labels}
 Start with $t$ old labels. Choose four new ones $a,b,x,c$ and keep the
@@ -38,16 +38,18 @@ $abcj$. The two triples $abx,abc$ describe these blocks.
 \end{center}
 Lemma~\ref{lem:stablifts} proves that the $2t+1$ new blocks preserve
 failure of FC. For instance, starting with eleven blocks on eight
-labels produces 28 on twelve. A twenty-ninth block must therefore be
-needed in the worst case.
+labels produces 28 on twelve. Thus 28 cannot suffice.
+Section~\ref{sec:twelve} proves that 29 always do.
 
 \subsection*{How the upper bound catches up}
-For $n\ge13$, suppose we had a non-FC family with exactly the
-claimed threshold number of blocks. Delete a few labels, losing all
-blocks that meet them. The remaining family is still non-FC.
-Minimality of $n$ tells us how many blocks must have disappeared.
-Theorem~\ref{thm:density} proves that meeting all four of those lower
-bounds already forces FC. This gives a contradiction.
+Write $M(n)$ for the proposed threshold. Take the least $n\ge13$
+where the upper bound fails, after settling orders nine through
+twelve. Choose a non-FC family with $M(n)$ blocks. Deleting any $j$
+labels, $1\le j\le4$, leaves at most $M(n-j)-1$ blocks. The deleted
+labels therefore meet at least $M(n)-M(n-j)+1$ blocks. At $n=13$
+the four lower bounds are $7,11,16,20$. Theorem~\ref{thm:density}
+shows that these incidences already force FC. The same argument
+works at every larger order.
 
 \begin{itemize}
 \item For the shortest route through the proof, start with
@@ -56,10 +58,65 @@ Lemma~\ref{lem:stablifts}. Then read the small cases from
 Section~\ref{sec:counts} through Section~\ref{sec:twelve}, followed
 by Sections~\ref{sec:all} and~\ref{sec:exact}. The calculation
 on thirteen labels is a separate check of the first induction step.
-\item For the structure of the extremal families, the path and
-component estimates in Section~\ref{sec:stabilization} first give
-a recurrence without any small catalogues. Once we know the exact
-values, each maximum at order 33 and above arises from the picture
-in precisely one way. Corollary~\ref{cor:labeled} counts the choices.
+\item For the equality cases, Section~\ref{sec:exactprefix} shows
+why the four new labels must appear in any maximum on at least
+thirteen labels. Section~\ref{sec:classification} lowers the cutoff
+to nine and lists the families where the process ends. The earlier
+stabilization argument in Section~\ref{sec:stabilization} can also
+be read independently of the small catalogues.
 \end{itemize}
+\clearpage
+
+\section*{What equality tells us}
+
+\noindent Consider fifteen labels. The threshold is 48. Suppose we
+are given 47 four-sets that fail to force an abundant point.
+How much of the family can we recover from this information alone?
+
+\subsection*{Read the construction backwards}
+Find a triple with every possible fourth point. There must be
+exactly two such triples. Their intersection is the shared pair
+in the picture, and their union gives the first four labels.
+Delete all sets touching them. Theorem~\ref{thm:classification}
+lets us do the same again.
+\[
+\begin{array}{r@{\qquad}r@{\qquad}l}
+\thdr{labels}&\thdr{sets}&\thdr{next step}\\ \midrule
+15&47&\text{remove }2\cdot11+1=23\text{ sets}\\
+11&24&\text{remove }2\cdot7+1=15\text{ sets}\\
+7&9&\text{read the unique seven-label family}
+\end{array}
+\]
+The seven-label family consists of all four-sets through a
+fixed pair except one. Thus there is only one possible answer up
+to relabeling. At sixteen labels the process ends at eight,
+where there are three choices. Even if the sets have been lost,
+knowing how often each pair occurs recovers the labeled family
+(Corollary~\ref{cor:lift-pairs}).
+
+\subsection*{How can one exhibit failure?}
+A witness is a union-closed extension in which every original
+point occurs less than half the time. Its extra labels can be
+abundant. Group the sets by their intersections with the extra
+labels. Each group then gives a family on the original points,
+called a slice. We can count frequencies by adding contributions
+from these slices.
+
+Theorem~\ref{thm:witness} bounds the extra labels needed for every
+maximum family, regardless of the number of original labels.
+One six-label example needs seventeen. For this example, minimizing
+the number of sets instead costs at least 77 extra labels
+(Corollary~\ref{cor:seventeen-rows}). Projecting any witness onto
+the six labels and at most sixteen others loses at least
+$12\,840$ distinct sets (Corollary~\ref{cor:erase321}).
+
+\subsection*{What if we also prescribe triples?}
+On fifteen labels the 47 four-sets can coexist with six triples
+and still fail to force abundance. To include seven triples one
+must give up at least two four-sets, and two suffice. On sixteen
+labels one can keep all 53 four-sets with six triples, or keep 52
+with eight triples. Theorem~\ref{thm:mixed-profile} gives every
+such tradeoff. Here a triple must itself be a member of the family.
+A triple contained in many four-sets has a different role in the
+proof that follows.
 \clearpage

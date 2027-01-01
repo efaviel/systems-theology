@@ -170,8 +170,9 @@ meet at most \(B(n)-B(n-a)-\lambda_a(n)/2\) members, where
 \end{proposition}
 
 \begin{proof}
-If Lemma~\ref{lem:double} applies, the loss is \(B(a)-u_a\),
-giving the even cases. Otherwise Lemma~\ref{lem:m15} forces
+The upper bound in Lemma~\ref{lem:double} equals
+\(B(n)-B(n-a)-(B(a)-u_a)\), giving
+\(\lambda_a(n)=2(B(a)-u_a)\) in the even cases. Otherwise Lemma~\ref{lem:m15} forces
 a path \(C=P_j\) with fewer than the required number \(m\) of
 members meeting \(C\) and containing no core of \(C\).
 Let \(z\) be a lower bound on the number of omitted extensions of
@@ -200,9 +201,8 @@ z &0 & k & 4-r &10&10\\
 This proves the odd cases.
 \end{proof}
 
-The bound has the useful feature that the deletion of a double
-component of size six costs exactly as much as a six-point
-construction can restore, at the level of the two inequalities.
+The six-point construction below adds as many members as the
+upper bound for deleting a clean six-point component permits.
 We record all the comparisons needed below.
 
 \begin{lemma}\label{lem:stablifts}

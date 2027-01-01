@@ -1,8 +1,10 @@
-# Pair deletion for 29 four-sets on twelve labels
+# Pair deletion on twelve labels
+
+## Families of 29 blocks
 
 [The proof](pair.tex) establishes that every pair of labels meets at least twelve members of a non-FC family with these parameters. The calculation excludes every case where some pair deletion leaves at least eighteen sets. It makes no claim about the other cases.
 
-## Running the check
+### Running the check
 
 Use a C++20 compiler and its standard library. From the directory containing [verify.cpp](verify.cpp) and [data](data/) run
 
@@ -47,3 +49,10 @@ For each record the family row is followed by one weight per label and then the 
 **Both labels in each added set.** The function `buildCommon` tests the base with one or two common edges modulo permutations preserving that base. It considers 11,511 representatives. Every unexcluded choice is expanded under the full group, leaving a graph of compatible pairs for each base.
 
 **Combining the choices.** The function `Restore12::solve` enumerates 74,680 unordered pairs of retained sides including repetitions. There are 61,467 calls to the clique search and 904,948 recursive states in all. The second 35 progress rows give cumulative counts after each base. Every final family must have a verified allocation on its exact labelled row. The program also requires every supplied allocation to have been used.
+
+
+## Families of 28 blocks
+
+The [equality case](eq28.tex) uses the same preliminary tables. A pair meeting at most ten blocks gives 3,586 completions after the degree and restriction checks. Each has a first block or matches an integer FC certificate in [hits28.proofs](hits28.proofs). The remaining argument for families with every pair meeting at least eleven blocks is in [short12.tex](../../structure/short12.tex).
+
+Run the [paper-wide check](../../run.ps1) or compile [eq28.cpp](eq28.cpp) with the same flags as above and run it from this directory. It includes the preliminary verifier directly.

@@ -796,6 +796,7 @@ int main() {
         common.finish();
         finalRows.finish();
         cout << "PASS every pair meets at least 12 sets" << endl;
+        return 0;
     } catch (exception &ex) {
         cerr << ex.what() << endl;
         return 1;

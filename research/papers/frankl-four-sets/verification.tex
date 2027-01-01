@@ -1,0 +1,57 @@
+\section{Verification and further questions}\label{sec:verification}
+
+The exact formula and classification rest on three kinds of evidence.
+Separating them lets a reader check one part without repeating the
+whole computation.
+
+\paragraph{Inputs from earlier work.}
+We use Long's classification of non-FC triples~\cite[Theorem~1]{longtriples}
+and Liu's catalogues~\cite{liu,release}. For the latter we use the
+seven-label list and the eight-label list from nine blocks onward.
+The supplement compares the $309$ and $68$ input rows with Liu's
+published index. This checks transcription. Completeness of these
+lists is an input to the proof.
+
+\paragraph{Finite computations.}
+The \href{https://github.com/efaviel/systems-theology/tree/main/research/papers/frankl-four-sets}{public supplement}
+contains the inputs, proofs, source files and replay instructions.
+Run \texttt{pwsh -NoProfile -File checks/run.ps1} in the paper
+directory. Python and C++ programs check the local inequalities
+and finite searches using integer or rational arithmetic.
+For instance, the twelve-label pair search at equality reaches
+$3\,586$ completions. Of these, $22$ have a first block and the
+other $3\,564$ fall into $124$ certified FC classes.
+The last step in the mixed calculation excludes $98$ minimal
+forbidden orbits over ten small families. The reductions explaining
+why these computations suffice are given in the preceding proofs.
+
+\paragraph{Formalization.}
+The \href{https://github.com/efaviel/systems-theology/tree/main/research/papers/frankl-four-sets/lean}{34 Lean modules}
+use Lean 4.36.0 with the dependencies pinned in the repository.
+After building the three dependencies listed in the supplement, run
+\texttt{pwsh -NoProfile -File replay-lean.ps1}. The declaration
+\texttt{seeds13} in \texttt{CriticalThreshold.lean}
+proves the induction and the least permanent indices from the local
+criterion of Theorem~\ref{thm:density} and four numerical upper bounds.
+Those five hypotheses are established outside Lean.
+Other modules verify selected local estimates, counting identities,
+transport of isomorphism classes given a first-block decomposition,
+and weighted pair recovery for ordered lifts. The finite catalogues, allocation
+searches and full classification require the separate evidence above.
+
+\paragraph{Research and writing.}
+Elijah Faviel directed the research. OpenAI Codex generated much
+of the manuscript and contributed to the mathematical arguments,
+literature searches, counterexample searches, certificate generation,
+Lean proofs and revision. Separate review passes checked the
+twelve-label search, the witness construction and the exposition.
+
+\paragraph{Further questions.}
+Which features of an extremal family persist in every family one
+block below maximum? Proposition~\ref{prop:far} shows why the answer can change
+within just a few blocks. For the seed $6b$, we know the two
+minima for the size of a witness, but they require different
+constructions. How few sets are possible with exactly
+seventeen extra labels? How much must one lose when projecting such
+a witness to sixteen? Corollary~\ref{cor:erase321} gives a lower
+bound, and the sharp value is still to be determined.

@@ -115,7 +115,8 @@ per unit. Thus the second line pays every missing row from any one
 of its causes, as required.
 
 \smallskip\noindent\textbf{Coverage.}
-The accompanying data give six binary trees. A node tests one interior
+There are six binary trees, one in each \texttt{strong\_*.json}
+file. Run \texttt{strong\_check.py} in \texttt{checks/local} to verify them. A node tests one interior
 four-set and adds it to $A$ in the first child or to $B$ in the second.
 Each tree has one leaf using the original weights with $A$ empty.
 Every other leaf supplies a certificate of the preceding kind.
@@ -154,8 +155,9 @@ guarantee are
 \end{array}
 \]
 Both answers at $k=5,6$ are strict, even if all choices are exterior.
-For an arbitrary FC triple system it suffices to require at least $c$
-choices shared by each pair, including interior choices, whenever
+For an arbitrary FC triple system and integers $k\ge1$ and
+$0\le c\le k$, it suffices to require at least $k$ choices per
+triple and at least $c$ choices shared by each pair, including interior choices, whenever
 $3k+2c\ge21$. This last condition is also necessary for a universal
 guarantee at integral $0\le c\le k$.
 \end{corollary}

@@ -1,0 +1,173 @@
+\section{Triples alongside a maximum family of four-sets}
+\label{sec:mixed-max}
+
+Call two collections compatible if their union is non-FC.
+Write \(M_4(n)=F(n)-1\), and call \(abx,abc\) the two cores
+of a first block on \(a,b,x,c\). We use the four-set classification
+above, including the first-block reduction at every order \(n\ge9\).
+Number mask bits from zero. In this section we ask how many
+actual triples a family can contain without giving up any four-sets.
+The next subsection gives the full tradeoff.
+
+\begin{theorem}[Computer-assisted]\label{thm:mixed-max-triples}
+For \(n\ge5\) the largest possible number of triples compatible
+with \(M_4(n)\) distinct four-sets on the same labels is
+\[
+ \left\lfloor n/2\right\rfloor-1-\mathbf 1_{\{4\mid n\}} .
+\]
+Every smaller nonnegative number occurs. In particular the maximum
+number of four-sets remains \(M_4(n)\) if one prescribed triple
+is required.
+
+More precisely, peel off the successive first blocks until five
+to eight labels remain. At each step one may independently take
+any subset of the two cores. All other triples must lie entirely
+in the remaining family. On the terminal labels the following
+table gives the four-sets and a largest compatible collection
+\(T\) of triples. The allowed collections are exactly all subsets
+of images of \(T\) under automorphisms of that row of four-sets.
+The representatives at orders five and six use different labelings
+from Theorem~\ref{thm:smallmaxima}. We include order four for completeness.
+{\small
+\[
+\begin{array}{c|c|l|l}
+ \text{row}&n&\text{four-sets}&T\\\hline
+ 0&4&15&7,11\\
+ 1&5&15,23,27,29&7\\
+ 2&6&23,29,30,51,58,60&\varnothing\\
+ 3&6&27,29,30,53,58,60&\varnothing\\
+ 4&6&15,23,30,39,46,54&7,14\\
+ 5&6&23,30,39,46,53,60&\varnothing\\
+ 6&7&101,102,105,106,108,113,114,116,120&100,104\\
+ 7&8&15,46,209,210,212,216,225,226,228,232,240&208,224\\
+ 8&8&202,204,209,210,212,216,225,226,228,232,240&208,224\\
+ 9&8&201,202,204,209,210,212,225,226,228,232,240&200,224
+\end{array}
+\]}
+\end{theorem}
+
+\begin{proof}
+A family of generators with support \(N\) is non-FC if and only if a
+multiset of stable families on \(N\) has strictly negative
+total balance in every coordinate. Here a stable family is
+union-closed and closed under adjoining each generator.
+For the forward implication take slices of a deficient extension
+at each outside trace. Conversely use the union closure of the
+generators at the empty trace, assign a distinct singleton trace
+to each copy of each stable family, and put the full cube at all
+larger traces. Repeat the multiset sufficiently often to dominate
+the empty trace.
+
+\paragraph{Lifting with both cores.}
+For a new block \(a,b,x,c\), lift an old stable family by using
+it over every trace on the new block except \(abx,abc,abxc\),
+where the full old cube is used. This is stable under both new
+cores, all their one-point extensions and every old generator,
+including old triples. Each old balance is multiplied by thirteen.
+For each new point \(i\) add a stable family using the full
+old cube over all new traces missing \(i\) and all traces
+containing a core through \(i\), with no other rows. These
+families have zero old balances. In order \(a,b,x,c\) their
+new balances divided by the old cube size satisfy
+\[
+ (5,5,2,2)
+ \begin{pmatrix}
+ -5&3&1&1\\3&-5&1&1\\2&2&-6&0\\2&2&0&-6
+ \end{pmatrix}
+ =(-2,-2,-2,-2).
+\]
+Enough copies in these proportions make every new balance
+negative. Thus each choice of permitted triples on the old labels
+lifts together with both cores.
+
+\paragraph{A triple meeting the new block.}
+Conversely, take any triple meeting that block other than its
+two cores, and retain only the first block with its extensions
+to five outside labels, including all outside labels of the
+triple. Relabel \(a,b,x,c\) as bits \(0,1,2,3\).
+Swapping within each pair and permuting the five outside labels
+gives the six masks \(t\) in the table below. Use \(abx,abc\)
+virtually by Section~\ref{sec:twelve}, together with the actual
+triple \(t\). The same support criterion applies to this actual
+triple, since the argument uses only the availability of its
+union with a source and the link obtained by deleting its center.
+
+Each digit of the price string gives one price in bit order.
+The remaining points have price \(3/2\). At a point of the
+first block the three digits of its allocation are mass ratios
+on \(abx,abc,t\). At an outside point \(j\) they are ratios
+on \(abxj,abcj,t\). Remove the center, omit zero entries and
+normalize to its price. All unlisted outside points use \(110\).
+\[
+\begin{array}{c|c|cccccc}
+ t&\text{prices}&a&b&x&c&4&5\\\hline
+ 13&3333&110&110&101&011&&\\
+ 19&33222&111&111&100&010&001&\\
+ 21&43323&345&110&101&010&012&\\
+ 28&33333&110&110&201&021&112&\\
+ 49&432233&314&110&100&010&112&112\\
+ 52&334233&210&210&101&010&012&012
+\end{array}
+\]
+Each core has every point off it as a leaf, so the payment test
+is twice its price at most the total price. The checker verifies
+both payments and \(602\) nonempty admissible inequalities
+\eqref{eq:eleven-masses} across these six rows. Thus every
+other triple meeting the first block gives an FC subfamily.
+Deleting that block preserves non-FC, so this proves the reduction.
+
+\paragraph{The terminal calculation.}
+At order four the only four-set is the entire ground set.
+For orders five through eight, \texttt{mixed.py} compares the
+nine rows with Theorem~\ref{thm:smallmaxima} up to relabeling.
+For each of the ten rows use the displayed triples and take,
+at each point \(i\), the stable family consisting of sets
+missing \(i\) and supersets of any generator through \(i\).
+In row 9 also use mask \(208\) as a trigger at bits 6 and 7.
+The positive integer multiplicities in \texttt{mixed.py} give
+largest total balance in each row, respectively,
+\[
+ -2,-12,-3,-3276,-52,-4,-104,-13552,-5408,-48 .
+\]
+The checker verifies stability and these strict inequalities
+by enumerating masks. Relabeling and taking subsets proves
+compatibility for all the stated choices.
+
+Enumerate the automorphisms directly, then list the
+inclusion-minimal collections outside this downward-closed
+list. They have size at most \(1+|T|\). Up to those same
+automorphisms the numbers in row order are
+\[
+                  1,3,12,14,3,6,8,17,21,13 .
+\]
+For each of the \(98\) resulting families the record in
+\texttt{positive.json} gives nonnegative integer weights \(w_i\)
+of positive sum. We verify that every stable family has
+nonnegative share, the sum of \(c(S)=2w(S)-w(N)\) over its
+members. This suffices by the multiset criterion.
+
+Here are details of the exact verification. Use a vertex for
+every \(S\subseteq N\), and put \(D=\sum_S\max(0,-c(S))\).
+For negative costs add an arc from the source of capacity
+\(-c(S)\), and for positive costs an arc to the sink of
+capacity \(c(S)\). Every implication \(S\Rightarrow S\cup G\)
+for a generator \(G\) is enforced by an arc of capacity \(D\).
+A family of negative share respecting the implications would
+give a cut of capacity less than \(D\), with the family on the
+source side. Thus a flow of value \(D\) excludes that branch.
+Otherwise, if two masks on the reachable side have union outside
+it, branch on the membership of one such mask \(A\).
+Rejection adds an arc from \(A\) to the sink of capacity \(D\).
+Acceptance forces \(A\) from the source and adds all implications
+\(S\Rightarrow S\cup A\), again with capacity \(D\).
+This covers every union-closed possibility. The integer replay
+in \texttt{mixed\_flow.cpp} visits \(92\,182\) nodes and closes
+every branch by flow.
+
+The largest terminal counts at orders five through eight are
+\(1,2,2,2\). Each preceding block contributes two, giving the
+claimed formula. Subsets give all smaller counts, and any chosen
+single triple can be moved to a prescribed one by relabeling.
+No mixed family can have more four-sets than the four-set bound
+because non-FC passes to subfamilies.
+\end{proof}

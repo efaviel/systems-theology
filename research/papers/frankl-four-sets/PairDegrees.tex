@@ -14,7 +14,7 @@ presence of arbitrary further four-sets.
 \begin{theorem}\label{pair:bound}
 For $r\ge5$ the maximum $m$ in a non-FC link is $2r-1=2n-5$.
 More generally, impose $d_i\le D$ for every $i$, where
-$7\le D\le r-1$. Put $k=r-D$. The exact maximum is
+$D$ is an integer with $7\le D\le r-1$. Put $k=r-D$. The exact maximum is
 \[
  M(r,D)=2D+\phi(k),\qquad
  \begin{array}{c|ccccc}
@@ -220,8 +220,9 @@ degrees $r-2$ or $r-1$.
 
 \subsection{When two vertices force a cover}
 
-From here on $D\ge7$, $k=r-D\ge3$, and we consider
-$m\ge M(r,D)$. We show that any non-FC link in this range
+For the rest of the proof of Theorems~\ref{pair:bound}
+and~\ref{pair:equality}, assume $\Delta(H)\le D$ with integer
+$D\ge7$, $k=r-D\ge3$ and $m\ge M(r,D)$. We show that any non-FC link in this range
 has a three-vertex cover with a deficient score at the third
 vertex.
 
@@ -514,8 +515,9 @@ The degree cap holds and the edge count is $M(r,D)$.
 This completes both theorems.
 
 \begin{corollary}\label{pair:light}
-Fix a pair and retain only the four-sets for which each triple
-has degree less than $K$ in the original non-FC family.
+Call a four-set \emph{light} if each of its triples has degree
+less than $K$ in the original non-FC family. Fix a pair and
+retain only light four-sets through it.
 For $K\ge8$ and $n\ge K+2$ the exact maximum number retained
 at this pair is
 \[
