@@ -4,7 +4,7 @@
 
 Manuscript dated 31 December 2026. Posted on Hexagon and aiXiv on 1 January 2027.
 
-[Read the paper](paper.pdf) · [Hexagon 2701.00259v1](https://hexagonmath.org/2701.00259) · [aiXiv 2701.00051](https://aixiv.online/abs/2701.00051) · [LaTeX](main.tex) · [Run the computational checks](checks/run.ps1) · [Lean proofs](lean/)
+[Read the paper](paper.pdf) · [Hexagon 2701.00259v1](https://hexagonmath.org/2701.00259) · [aiXiv 2701.00051](https://aixiv.online/abs/2701.00051) · [LaTeX](main.tex) · [Run the computational checks](checks/run.ps1) · [Lean proofs](lean/) · [Check the five inputs to `seeds13`](SEEDS13.md)
 
 **The main argument takes 18 pages.** Page 2 states both main theorems. The example and linked guide on page 3 show how to recover an entire family from its first four labels and its restriction to the remaining labels. Pages 19–99 contain the technical appendices. References are on page 100.
 
@@ -62,7 +62,9 @@ The small cases use the seven-label classification and the eight-label classific
 
 ## Lean coverage
 
-The 34 Lean modules verify selected local inequalities and constructions, deletion and lift arguments, and the final induction with explicit hypotheses. In [CriticalThreshold.lean](lean/CriticalThreshold.lean), `seeds13` takes the four incidence criterion and the four upper bounds at 9 through 12 as hypotheses. It derives the exact formula and its least starting indices for the DDF definition of the threshold. [UniversalThreshold.lean](lean/UniversalThreshold.lean) gives a separate route from 10 through 13. The paper and the finite verifiers supply the hypotheses externally. [OrderedClasses.lean](lean/OrderedClasses.lean) derives the transfer of isomorphism classes given a first-block classification. [PairLift.lean](lean/PairLift.lean) and [PairCounts.lean](lean/PairCounts.lean) handle weighted recovery and the pair-count recurrence for ordered lifts. There is no end-to-end Lean proof in this release.
+The [verification table](SEEDS13.md) links each of the five hypotheses of `seeds13` to its proof and the relevant checks. In [CriticalThreshold.lean](lean/CriticalThreshold.lean#L198-L200), the final induction takes one incidence criterion and four upper bounds for 9 through 12 labels. Lean derives the exact threshold and its least starting indices from those inputs. The paper and the finite computations establish the inputs outside Lean.
+
+The 34 Lean modules also cover selected local inequalities and constructions, deletion and lift arguments. [UniversalThreshold.lean](lean/UniversalThreshold.lean) gives a separate route from 10 through 13 with its own explicit hypotheses. [OrderedClasses.lean](lean/OrderedClasses.lean) derives the transfer of isomorphism classes given a first-block classification. [PairLift.lean](lean/PairLift.lean) and [PairCounts.lean](lean/PairCounts.lean) handle weighted recovery and the pair-count recurrence for ordered lifts. There is no end-to-end Lean proof in this release.
 
 Use the pinned toolchain in [the DDF Lean project](../../formal/ddf-lean/). From the paper directory run
 
