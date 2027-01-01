@@ -1,0 +1,831 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1.03in,top=1.00in,bottom=1.00in,headheight=14pt,headsep=18pt,footskip=27pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{lmodern}
+\usepackage{booktabs,microtype,xcolor,fancyhdr,titlesec}
+\usepackage{tikz}
+\definecolor{ink}{HTML}{153243}
+\definecolor{accent}{HTML}{046862}
+\definecolor{muted}{HTML}{496373}
+\usepackage[colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
+  pdftitle={The Frankl-complete threshold for four-sets on ten points},
+  pdfauthor={Elijah Faviel},pdfsubject={Working Paper, Systems Theology Research Division}]{hyperref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{muted}Elijah Faviel \quad\textit{Four-sets on ten points}}
+\fancyhead[R]{\small\sffamily\color{accent}Working Paper}
+\fancyfoot[L]{\footnotesize\color{muted}Systems Theology Research Division}
+\fancyfoot[R]{\footnotesize\color{muted}31 December 2026\qquad\textbf{\thepage}}
+\renewcommand{\headrulewidth}{0.35pt}
+\fancypagestyle{opening}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection}{.68em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{ink}}{\thesubsection}{.65em}{}
+\titlespacing*{\section}{0pt}{13pt plus 2pt minus 2pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 1pt minus 1pt}{4pt}
+\renewcommand{\proofname}{Proof}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\F}{\mathcal F}
+\newcommand{\G}{\mathcal G}
+\newcommand{\B}{\mathcal B}
+\newcommand{\C}{\mathcal C}
+\newcommand{\Lk}{\mathcal L}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\FC}{\operatorname{FC}}
+\newcommand{\head}[1]{\par\smallskip\noindent\textbf{#1.}\enspace}
+\newcommand{\files}[1]{\texttt{\small #1}}
+\newcommand{\thdr}[1]{\textcolor{ink}{\textbf{#1}}}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1em}
+\setlength{\abovedisplayskip}{7pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{7pt plus 1pt minus 1pt}
+\widowpenalty=9000
+\clubpenalty=9000
+\raggedbottom
+\begin{document}
+\thispagestyle{opening}
+\noindent{\sffamily\bfseries\color{accent}Working Paper}\hfill
+{\small\color{muted}31 December 2026}\par
+\vspace{5pt}
+{\color{accent}\hrule height 1pt}
+\vspace{16pt}
+\noindent{\fontsize{24}{27}\selectfont\bfseries\color{ink}The Frankl-complete threshold for\\[1pt]
+four-sets on ten points\par}
+\vspace{10pt}
+\noindent{\large\bfseries Elijah Faviel}\par
+\noindent{\color{muted}Systems Theology Research Division}\par
+\vspace{12pt}
+\noindent\textbf{Abstract.}
+Twenty distinct four-element subsets of a ten-point set force an original point
+to occur in at least half the members of every finite union-closed extension.
+Nineteen can fail. We give a computer-assisted proof of this threshold.
+A local allocation test restricts a possible obstruction of minimum degree
+at least seven to a pair of points shared by almost an entire link. A second
+deletion, selected by counting pairs among the other seven points, reduces
+the hardest case to 35 nine-point families. The computation starts from
+Liu's seven- and eight-point catalogues and checks 10,168 integer
+certificates. We give an explicit extension for Liu's nineteen-block example.
+
+\section{The threshold}
+A finite family of finite sets is \emph{union-closed} if it contains the union
+of every two members. A point is \emph{abundant} if at least half the members
+contain it. We call the prescribed four-sets \emph{blocks}, and the members
+of an extension \emph{rows}. A family \(\G\) of blocks is \emph{Frankl-complete}
+(FC) if every finite union-closed family containing \(\G\) has an abundant
+point in \(\supp\G=\bigcup\G\). The extension can use arbitrarily many
+additional points. Define \(F(n)\) to be one plus the maximum size of a
+non-FC family of distinct blocks on \(n\) points, allowing unused points.
+
+\begin{theorem}[Computer-assisted]\label{thm:main}
+The threshold on ten points is \(F(10)=\FC(4,10)=20\).
+\end{theorem}
+
+The same equality appears in an earlier DDF research note \cite{earlier}.
+That computation reduced the upper bound to 75 ten-point families.
+Here we give a different reduction using Long's local allocation criterion
+\cite{long}. The upper bound uses the small catalogues in Liu's proof
+of \(F(9)=16\) \cite{liu,release}. The checker also recovers the upper
+bound on nine points from those data. Poonen~\cite{poonen} developed
+the local weight criterion. Pulaj and Wood~\cite{wood} established
+the thresholds on seven and eight points.
+
+A non-FC family has a witnessing extension in which every point in its
+support is below half. The same witness works for every subfamily.
+Thus it suffices to exclude exactly twenty blocks. Throughout, deleting
+a point removes every block containing it. The point may still occur in
+the witnessing extension. When necessary we rename auxiliary points
+so that an unused ambient point remains absent.
+
+The central difficulty is the case in which every point belongs to at
+least seven blocks. The allocation criterion then singles out a point
+with a very restricted link. If deleting that point leaves too many
+high degrees to use the short lists, the same restriction forces a
+different deletion into one of those lists.
+
+\smallskip
+\noindent{\footnotesize\color{muted}\textbf{AI assistance.}
+OpenAI Codex assisted with the mathematical arguments, programming,
+computational checks and preparation of this manuscript.}
+
+\clearpage
+\section{Nineteen blocks with no abundant marked point}\label{sec:lower}
+Number the marked points \(0,\ldots,9\) and represent a set \(X\) by the
+integer \(\sum_{j\in X}2^j\). The nineteen blocks in Liu's example
+\cite[Appendix D]{liu}, \cite{release} are
+\[
+\begin{aligned}
+\G=\{&15,23,27,39,43,71,75,135,139,240,\\
+     &263,267,368,432,519,523,624,688,848\}.
+\end{aligned}
+\]
+We construct the extension explicitly. Let \(V\) denote the ten marks and
+let \(\C\) consist of the unions of subfamilies of \(\G\), including the
+empty union. For \(i<4\) take \(K_i\) to be the sets of masks 7 and 11
+that contain \(i\). For \(i\ge4\) let \(K_i\) consist of the blocks through
+\(i\). Put
+\[
+ B_i=\{X\subseteq V:i\notin X\text{ or }K\subseteq X
+                       \text{ for some }K\in K_i\}.
+\]
+Each \(B_i\) is union-closed. A row containing \(i\) retains its required
+subset under union. The displayed blocks show that every block through
+\(i\) contains a member of \(K_i\), so \(\C\subseteq B_i\).
+
+For a family \(B\) on \(V\) set \(b_j(B)=2|\{X\in B:j\in X\}|-|B|\).
+The table gives all inputs for the count. To reproduce it, start at
+\(\{\varnothing\}\) and for each block \(g\) replace the current family
+\(A\) by \(A\cup\{X\cup g:X\in A\}\) to obtain \(\C\).
+For \(B_i\) use the defining test on masks 0 through 1023.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{4.1pt}
+\begin{tabular}{@{}crr*{10}{r}@{}}
+\toprule
+ & & &\multicolumn{10}{c}{\thdr{Balance at each marked point}}\\
+\cmidrule(l){4-13}
+\(B\)&\(|B|\)&Copies&0&1&2&3&4&5&6&7&8&9\\
+\midrule
+\(\C\)&202&1&178&178&52&52&12&10&6&4&4&4\\
+\(B_0\)&704&286&$-320$&192&64&64&0&0&0&0&0&0\\
+\(B_1\)&704&286&192&$-320$&64&64&0&0&0&0&0&0\\
+\(B_2\)&640&104&128&128&$-384$&0&0&0&0&0&0&0\\
+\(B_3\)&640&104&128&128&0&$-384$&0&0&0&0&0&0\\
+\(B_4\)&764&44&60&60&20&20&$-260$&104&78&52&52&52\\
+\(B_5\)&738&32&66&66&22&22&130&$-286$&52&52&26&26\\
+\(B_6\)&725&23&69&69&23&23&117&65&$-299$&13&39&39\\
+\(B_7\)&699&16&75&75&25&25&91&91&13&$-325$&13&13\\
+\(B_8\)&712&15&72&72&24&24&104&52&52&26&$-312$&26\\
+\(B_9\)&712&15&72&72&24&24&104&52&52&26&26&$-312$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Add thirteen fresh points. A \emph{tag} is the trace of a row on these
+points. On the empty tag use \(\C\). Assign the 925 copies of the
+\(B_i\) in the table to different tags of size eight, possible since
+\(\binom{13}{8}=1287\). On each tag of size greater than eight use
+all of \(2^V\). Use no other rows. Two distinct size-eight tags unite to
+a larger tag. Equal tags use union closure of their slice, and an empty
+tag acts on every slice since \(\C\subseteq B_i\). Thus the extension
+is union-closed and contains \(\G\).
+
+The 1,093 full cubes have zero balance. Including them gives \(1,761,693\)
+rows. The vector of marked balances is
+\[
+ (-107,-107,-43,-43,-1,-55,-7,-165,-61,-61).
+\]
+The largest marked frequency is \(880,846\), strictly below half.
+Consequently \(F(10)\ge20\). The auxiliary points play no role in this
+inequality.
+
+\clearpage
+\section{An allocation criterion for the upper bound}\label{sec:alloc}
+
+For \(i\) in the support \(V\) of \(\G\), write
+\(\Lk_i=\{g\setminus\{i\}:i\in g\in\G\}\) for its \emph{link}.
+A set \(S\subseteq V\setminus\{i\}\) is admissible at \(i\) if no
+\(T\in\Lk_i\) is a \emph{proper} subset of \(S\). In particular all link
+triples are admissible. We give the four-set version of Long's test
+\cite[Sections 1 and 2]{long}, with a proof for actual extensions.
+
+\begin{lemma}[Local allocation]\label{lem:alloc}
+Suppose \(V\ne\varnothing\), \(w_i>0\) and \(w(S)=\sum_{j\in S}w_j\).
+At each \(i\), let \(p_{iT}\ge0\) for \(T\in\Lk_i\), with
+\(P_i=\sum_T p_{iT}>0\). If for every \(i\) and admissible \(S\),
+\begin{equation}\label{eq:allocation}
+ w_i\sum_{T\in\Lk_i}p_{iT}\big(2^{|T\cap S|}-1\big)\le P_iw(S),
+\end{equation}
+then \(\G\) is FC.
+\end{lemma}
+
+\begin{proof}
+Write \(a_{iT}=w_i p_{iT}/P_i\), so \(\sum_T a_{iT}=w_i\).
+In a finite union-closed extension \(\F\), pair rows differing only at \(i\).
+An unpaired omission is a row \(X\) missing \(i\) with \(X\cup\{i\}\notin\F\).
+An unpaired occurrence is a row \(Y\) containing \(i\) with
+\(Y\setminus\{i\}\notin\F\). For each unpaired omission and each \(T\),
+send \(a_{iT}\) to one inclusion-minimal \(Y\in\F\) with
+\[
+                 X\cup\{i\}\subseteq Y\subseteq X\cup T\cup\{i\}.
+\]
+The upper endpoint is present by union closure with a prescribed block.
+The difference \(D=Y\setminus X\) contains \(i\) and at least one further
+point. Every \(Z\in\F\) inside \(Y\) containing \(i\) must contain \(D\).
+Indeed \(X\cup Z\) is an eligible row contained in \(Y\), hence equals \(Y\).
+
+Fix \(Y\). Call the sending points \(i\) its centers. Group centers for
+which the families of subrows of \(Y\) containing them are identical.
+If two differences intersect, each source omits a point forced by the
+other center. Thus it omits that center, which lies in its difference.
+The two centers then force each other and belong to the same group.
+Consequently the unions \(R\) of differences in different groups are
+disjoint. Within a group with center set \(C\), every difference contains
+\(C\), since its source omits every equivalent center.
+
+For \(i\in C\), the set \(R\setminus\{i\}\) is admissible. If a block
+through \(i\) lies in \(R\), it is a subrow of \(Y\), so contains each
+difference at \(i\). It therefore contains \(C\) and then every difference
+in the group. The block equals \(R\). Also every \(j\in R\) forced by
+a distinct center is an unpaired occurrence at \(Y\).
+
+When \(C=\{i\}\), at most \(2^{|T\cap R|}-1\) arrivals at \(i,T\)
+are possible, since \(D\setminus\{i\}\) is nonempty and determines \(X\).
+By \eqref{eq:allocation} the total is at most \(w(R\setminus\{i\})\).
+When \(c=|C|\ge2\), all points of \(R\) are unpaired occurrences.
+For each \(i,T\) admitting an arrival, the other \(c-1\) centers are
+required in \(D\), so there are at most \(2^{|T\cap R|}/2^{c-1}\)
+choices. The same upper bound holds trivially if there are no arrivals.
+Using \eqref{eq:allocation} and adding \(\sum_Ta_{iT}=w_i\) gives a
+cost at most \(w(R)/2^{c-1}\) per center. Since \(c\le2^{c-1}\), the
+whole group costs at most \(w(R)\).
+
+Thus total weight of unpaired omissions cannot exceed total weight of
+unpaired occurrences. If all marks were below half, cancellation of the
+paired rows would give the opposite strict inequality at every mark.
+\end{proof}
+
+\head{Finding certificates}
+The normalized variables \(a_{iT}\) make the search linear.
+Set \(w_i=\sum_T a_{iT}\), impose \(w_i\ge1\) by scaling, and use
+\(\sum_T a_{iT}(2^{|T\cap S|}-1)\le w(S)\) for every admissible \(S\).
+Rational solutions can be cleared of denominators. The verification
+uses only the displayed inequalities, so it does not depend on the
+algorithm that found the weights.
+
+\clearpage
+\section{What a failed link must look like}\label{sec:links}
+
+Call a link \emph{bad} if \eqref{eq:allocation} has no solution there when
+all point weights equal one. A non-FC family with nonempty support has a
+bad link. At unit weights normalize the link masses \(p_T\) to sum to one.
+Only pairs and link triples need testing. Sets of size at most one satisfy
+the bound directly. All other admissible sets of size at least three
+apart from the link triples meet every triple in at most two points.
+A pair passes if the mass through it is at most \(1/2\), since the two
+possible upper bounds on the coefficient are 3 and 1. For \(T\) in the link,
+the exact test is
+\begin{equation}\label{eq:triple}
+ 4p_T\le 2\!\!\sum_{|U\cap T|=1}p_U
+             +3\!\!\sum_{U\cap T=\varnothing}p_U .
+\end{equation}
+
+\begin{lemma}\label{lem:shape}
+A link of \(m\ge7\) distinct triples is bad precisely when a fixed pair
+belongs to all its triples except possibly one, and any exception contains
+exactly one point of the pair.
+\end{lemma}
+
+\begin{proof}
+On the triples form the graph joining two when they intersect in at most
+one point. A cycle supplies a feasible distribution uniform on its vertices.
+A pair of points occurs on an independent set, hence on at most half the
+cycle. At every cycle vertex its two neighbors suffice in \eqref{eq:triple}.
+Thus a bad link gives a forest.
+
+A largest independent set \(A\) has size \(k\ge\lceil m/2\rceil\ge4\)
+by bipartition. Its triples meet pairwise in two points. Starting with
+\(abc,abd\), any other triple contains \(ab\) or equals \(acd\) or \(bcd\).
+In the latter cases no \(abx\) outside these four points is possible.
+Thus \(A\) is a star on a fixed pair or the four triples on four points.
+Each outside triple has at least \(k-2\) neighbors in \(A\). For a star it
+cannot contain both core points by maximality, and can meet two points
+of a star triple only by using one core point and the corresponding leaf.
+In the four-point case it contains at most two of the four points, and
+their pair occurs twice. Counting forest edges gives
+\[
+             (m-k)(k-2)\le m-1,\qquad (m-k)(k-3)\le k-1.
+\]
+If \(k\ge6\), there is at most one outsider. If it misses both core
+points, choose two star triples disjoint from it. Give the outsider mass
+\(4/10\) and each chosen triple \(3/10\). The core pair costs \(18/10\),
+every other pair has mass at most \(4/10\) through it, and
+\eqref{eq:triple} holds since \(16\le18\) and \(12=12\).
+
+If \(k=5\), then \(m=7\). Both outsiders have three neighbors in \(A\)
+and use all six forest edges. Each contains one core point and two leaves.
+Their leaf pairs must be disjoint, since a shared leaf leaves at least
+two common neighbors and gives a cycle. But then the outsiders are
+adjacent, impossible.
+
+If \(k=4\), again \(m=7\). The six edges go from the three outsiders,
+each of degree two, to \(A\). Suppressing the outsiders gives a tree on
+four vertices. Two disjoint tree edges would force adjacent outsiders.
+For a star, each outsider uses the two leaves complementary to the edge's
+endpoints and one core point. For the four-point family, label each
+vertex by its omitted point. An outsider uses the two endpoint labels
+and one exterior point. In either case the two outsiders would meet in at
+most one point. Thus the tree is a star.
+
+
+\smallskip
+\noindent\begin{minipage}[c]{.21\linewidth}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  every node/.style={circle,font=\small\bfseries,draw=accent,inner sep=1.7pt,fill=white}]
+\node[fill=accent,text=white] (a) at (0,0) {3};
+\foreach \y/\i in {-.83/1,0/2,.83/3}{
+  \node (b\i) at (1.15,\y) {2};
+  \node (c\i) at (2,\y) {1};
+  \draw[accent,thick] (a) -- (b\i) -- (c\i);
+}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{.77\linewidth}
+In the original tree give the center weight 3, its three leaves
+weight 1 each and the subdividing vertices weight 2 each. Divide by
+12. Each vertex has neighbors of twice its weight in total, proving
+\eqref{eq:triple}. An independent set containing the center has weight
+at most 6. One avoiding it gets at most 2 from each arm. This proves
+the pair bounds.
+\end{minipage}
+
+Conversely a full star fails the core pair test. With one exception
+meeting the pair once, that test forces mass at least \(1/2\) on the
+exception, while \eqref{eq:triple} gives at most \(1/3\).
+\end{proof}
+
+\clearpage
+\section{The finite ingredients}\label{sec:ingredients}
+\subsection{Six triples on eight points}
+A single smaller link calculation will be needed. With masks for the
+eight points other than the center, every bad six-triple link is a
+permutation of one of the rows below. The proof only needs coverage.
+
+\begin{center}
+\small
+\begin{tabular}{@{}r@{\quad}rrrrrr@{\qquad}r@{\quad}rrrrrr@{}}
+\toprule
+&\multicolumn{6}{c}{\thdr{Triple masks}}&&\multicolumn{6}{c}{\thdr{Triple masks}}\\
+\cmidrule(lr){2-7}\cmidrule(lr){9-14}
+1&88&168&176&200&208&224&5&161&194&196&200&208&224\\
+2&112&168&176&200&208&224&6&168&176&196&200&208&224\\
+3&148&168&176&200&208&224&7&176&194&196&200&208&224\\
+4&152&168&176&200&208&224&8&193&194&196&200&208&224\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+If every two triples meet in two points, the argument of
+Lemma~\ref{lem:shape} gives a pair star, represented by row 8.
+Otherwise choose a pair meeting in one point or none. A permutation
+makes their masks \(7,25\) or \(7,56\), respectively. For each choice,
+take the remaining four triples from the other 54 of the 56 masks.
+This gives \(2\binom{54}{4}=632,502\) cases, with possible repetition
+up to relabeling.
+
+The checker first tries the cycle argument of Lemma~\ref{lem:shape}.
+Failing that, it seeks nonnegative integer masses, with a positive total,
+and checks the pair and link-triple inequalities after multiplication by
+that total. It retains all cases without such a certificate. There are
+165 retained cases in this enumeration. Every one belongs to the full
+permutation list of the eight rows displayed above. A failure to find
+masses never justifies discarding a candidate.
+
+\subsection{The two catalogue inputs}
+We use the following classification results of Liu
+\cite[Section 6, especially equation (6.8)]{liu}, with the data in
+\cite{release}. Every nonempty non-FC family on seven points occurs
+on the seven-point list up to relabeling. On eight points every non-FC
+family with at least nine blocks occurs on the eight-point list.
+Their sizes and the counts after expanding permutations are as follows.
+
+\begin{center}
+\small\setlength{\tabcolsep}{5.2pt}
+\begin{tabular}{@{}crrr@{\qquad}crrr@{}}
+\toprule
+\thdr{Points}&\thdr{Blocks}&\thdr{Types}&\thdr{Labeled}&
+\thdr{Points}&\thdr{Blocks}&\thdr{Types}&\thdr{Labeled}\\
+\midrule
+7&1&1&35&7&7&16&24,465\\
+7&2&3&595&7&8&3&1,365\\
+7&3&10&6,545&7&9&1&210\\
+7&4&38&52,360&8&9&52&389,480\\
+7&5&126&302,561&8&10&13&68,460\\
+7&6&111&276,885&8&11&3&10,080\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Thus the two lists contain 309 and 68 types. Unused points are included
+in the permutations. In particular one eight-point type with nine blocks
+uses only seven points. The lists give the upper bounds 9 and 11 on the
+sizes of non-FC families on seven and eight points. They also imply the
+upper bound 6 on six points. All sixteen seven-block types in the first
+list use all seven points, whereas an obstruction of size seven on six
+points could be padded with a seventh point. This last bound also follows
+from the verified classification of Mari\'c, Vu\v{c}kovi\'c and
+\v{Z}ivkovi\'c \cite{mvz}.
+
+
+\clearpage
+\section{Enumerating the possible deletions}\label{sec:search}
+A list \emph{covers} a class of families if it contains a relabeling of
+every non-FC family in that class. A family on a covering list may itself
+be FC. We need only this one direction of implication.
+
+\subsection{Ordinary augmentation}
+Let the target have \(m\) blocks on \(n\) points. Delete a point of minimum
+degree \(d\), retaining a base of \(m-d\) blocks. The degree sum is \(4m\),
+so \(d\le\lfloor4m/n\rfloor\). For each base \(\B\) in a covering list on \(n-1\)
+points, use \(d=m-|\B|\), skipping out-of-range values. Label the new
+point \(n-1\). The blocks to be added are obtained by choosing \(d\)
+different triples on the old points. Every old degree must finish in
+\([d,4m-(n-1)d]\). The upper limit follows by reserving degree \(d\)
+for each other point.
+
+The search considers new blocks in increasing mask order. With \(h\)
+blocks still to choose, let \(c_i\) be the current degree of an old point.
+Reject the node if a degree exceeds the upper limit, if \(c_i+h<d\)
+for any \(i\), or if
+\[
+                \sum_{i<n-1}\max(0,d-c_i)>3h .
+\]
+A point with \(c_i+h=d\) must occur in every remaining block. A point
+already at the upper limit must be avoided. Apply these checks to each
+prospective block along with the following restrictions.
+
+\head{Restriction tests}
+For each affected set of seven points keep the blocks wholly inside it.
+Reject ten or more, and for four through nine require membership in the
+labeled seven-point list. On eight points reject twelve or more, and
+for nine through eleven require membership in the labeled eight-point
+list. On nine points reject sixteen or more, using the separate nine-point
+calculation in Section~\ref{sec:small}. Only proper restrictions are
+tested, so the nine-point calculation uses only seven and eight points.
+It suffices to check restrictions containing the restored point.
+Ignoring others can only increase the candidate list.
+
+Every rejection is permanent. In particular, if adding a block now
+would violate a restriction, adding it after further choices would
+give a family containing that same excluded subfamily. Recurse on
+each remaining choice, passing only its later compatible choices, and
+stop if fewer than \(h\) remain. An increasing list of blocks of any
+true obstruction survives along its unique branch. Any relabeling of
+the base transports the corresponding triples, so one representative
+per base suffices.
+
+\subsection{Augmentation at a specified link}
+Sometimes the restored point has prescribed link shape and degree \(k\),
+while the target minimum degree need only be at least \(s\). Then every
+old point must finish in \([s,4m-k-(n-2)s]\). Try every assignment of
+the \(n-1\) link labels to the base, including labels absent from the
+link, subject to these bounds. Order the images of labels whose
+transposition preserves the link. Such transpositions generate the
+full symmetric group in each class, so every image is retained. Test
+the resulting blocks in increasing order as before. This step does
+not assume any automorphism of the base.
+
+\head{Why these lists suffice}
+For example, ordinary augmentation on ten points starts with
+\(\binom93=84\) possible new blocks. A specified link of degree seven
+can instead be restored by assigning its nine old labels. In both
+procedures an isomorphism carrying a true deletion to its representative
+also carries the missing blocks to one of the choices tried. Identifying
+isomorphic completed families preserves the covering property at each
+stage.
+
+\clearpage
+\section{Nine-point bases and the two low degrees}\label{sec:small}
+
+For eight points and eight blocks the minimum degree is at most four.
+The required seven-point bases therefore have four through eight blocks.
+There are 294 types at these sizes. For nine points we first restrict to
+deletions leaving at least nine blocks. All such bases are covered by the
+68 eight-point types in Section~\ref{sec:ingredients}. The table records
+the ordinary augmentations. A leaf is a complete choice before identifying
+permutations. The final column counts distinct canonical representatives.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrcrrr@{}}
+\toprule
+\thdr{Points}&\thdr{Blocks}&\thdr{Minimum degree covered}&
+\thdr{Nodes}&\thdr{Leaves}&\thdr{Types}\\
+\midrule
+8&8 & all &352,192&285,254&63,608\\
+9&16& all &139,591&0&0\\
+9&15& all &256,844&62&14\\
+9&14& at most 5 &310,178&2,279&419\\
+9&13& at most 4 &384,908&175,539&38,541\\
+9&12& at most 3 &236,837&196,296&49,463\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For sixteen or fifteen blocks on nine points the degree sum forces a
+minimum at most seven or six, respectively. Thus the deletion leaves
+at least nine blocks. The empty output for sixteen blocks establishes
+the upper bound used by the ten-point search. In particular, a non-FC
+family of twenty blocks on ten points must have minimum degree at least
+five.
+
+\subsection{Fourteen blocks on nine points}
+Suppose the minimum degree is at least six and the family is non-FC.
+Pick a bad link by Lemma~\ref{lem:alloc}. If it has at least seven triples,
+Lemma~\ref{lem:shape} allows at most six star triples on its eight
+neighbors, so there are six and an exception. Write \(v\) for the
+center of the link and \(a,b\) for the core pair, with \(a\) in the
+exception. Then \(v,a\) both have degree at least seven. The excess
+above degree six is \(56-9\cdot6=2\). Hence both degrees equal seven
+and \(b\) has degree six. These three points use all their incidences in
+the seven blocks through \(v\). The other seven blocks lie on six points,
+contradicting Section~\ref{sec:ingredients}.
+
+The bad link must therefore have six triples. Deleting its center leaves
+eight blocks on eight points. For each of the 63,608 bases, try the eight
+shapes of Section~\ref{sec:ingredients} with \(k=s=6\). There are 8,476
+degree-compatible assignments and 1,530 leaves giving 1,389 types. All
+have certificates under Lemma~\ref{lem:alloc}. Among the 419 types of
+minimum degree at most five, certificates remove 414. The five remaining
+types thus cover all possible fourteen-block obstructions on nine points.
+
+\subsection{Restoring a point of degree five or six}
+For twenty blocks on ten points, degree five uses the fourteen
+fifteen-block bases. Ordinary augmentation visits 18,022 nodes and
+gives 282 leaves of 81 types. Degree six uses the five remaining
+fourteen-block bases, giving 37,052 nodes and 29 leaves of four types.
+The checker verifies an allocation for each of the \(81+4\) types.
+This excludes both minimum degrees.
+
+
+\clearpage
+\section{Minimum degree at least seven}\label{sec:high}
+Suppose a non-FC family \(\G\) has twenty blocks on ten points and
+minimum degree at least seven. Choose a bad link at \(v\). By
+Lemma~\ref{lem:shape} its blocks have the form
+\[
+             vabx\quad(x\in P),\qquad
+             \text{possibly also }vayz .
+\]
+Here \(a,b\) form the core pair of the link and \(U\) is the set of
+seven points outside \(\{v,a,b\}\). We call all points of \(U\) leaves,
+even if \(P\subsetneq U\). In the exception \(y,z\) are distinct leaves.
+Put \(p=|P|\), let \(e\in\{0,1\}\) indicate the exception and write
+\(d=p+e\) for the degree of \(v\). The only possibilities are
+\((p,e)=(7,0),(6,1),(7,1)\). In the middle case the single omitted
+leaf may or may not occur in the exception. Thus there are three link
+shapes of degree seven and one of degree eight.
+
+\subsection{When deletion of the center suffices}
+Let \(\B=\G-v\). If its minimum degree is at most \(11-d\), its
+\(20-d\) blocks fall in the last two rows of the table in
+Section~\ref{sec:small}. Restore \(v\) with one of the prescribed shapes,
+using \(k=d\) and \(s=7\). The search gives the following counts.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+\thdr{Degree \(d\)}&\thdr{Bases}&\thdr{Shapes}&
+\thdr{Degree-compatible assignments}&\thdr{Leaves of search}\\
+\midrule
+7&38,541&3&198,079&0\\
+8&49,463&1&1,664&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Finding a better point to delete}
+Assume instead that the minimum degree of \(\B\) is at least \(12-d\).
+Then \(a,b\) have degrees at least \(12,12-e\), respectively, in \(\G\).
+Write \(D\) for the sum of the degrees in \(\G\) over \(U\). Thus
+\[
+             49\le D\le 80-d-12-(12-e)=56-p.
+\]
+In particular either every leaf has degree seven, or there is exactly
+one of degree eight and all others have degree seven.
+
+\begin{lemma}\label{lem:leaf}
+There is a degree-seven leaf \(w\) such that deleting \(w\) reduces
+another leaf to degree at most four.
+\end{lemma}
+\begin{proof}
+Count unordered pairs of leaves in blocks, with multiplicity, and call
+the result \(Q\). A block of \(\B\) containing \(j\) leaves contributes
+\(\binom j2\ge3j-6\). The blocks through \(v\) use \(p+2e\) leaf
+incidences and contribute \(e\) pairs. Hence
+\[
+ Q\ge3(D-p-2e)-6(20-d)+e=3D-120+3p+e.
+\]
+If the conclusion fails, no two degree-seven leaves occur together in
+more than two blocks. Any pair involving a degree-eight leaf occurs
+together at most three times, by deleting the other leaf. Thus
+\(Q\le 2\binom72+6(D-49)\). For \(D=49\) this gives at most 42
+against at least 46. For \(D=50\) one must have \(p=6,e=1\), giving
+at most 48 against at least 49.
+\end{proof}
+
+\clearpage
+\section{Restoring the deleted leaf}\label{sec:final}
+Choose \(w\) as in Lemma~\ref{lem:leaf}. Now \(H=\G-w\) has
+thirteen blocks on nine points and minimum degree at most four.
+It therefore appears among the 38,541 types in Section~\ref{sec:small}.
+A block of the form \(vabx\) is lost at most once. If \(p=7\) exactly
+one is lost. At most one exception is lost. It follows that in \(H\)
+the degree of \(v\) is between five and seven, every block through \(v\)
+contains \(a\), and five or six of these blocks contain \(b\) as well.
+At most one misses \(b\).
+
+\head{Selecting the bases}
+The checker keeps every type admitting an ordered triple of distinct
+points \((v,a,b)\) with those properties. Of the 38,541 types, 8,315
+pass this test. Integer certificates remove 8,280, leaving 35 types.
+The next search considers every possible marking on those types.
+In particular, it need not commit to the marking used to retain a base.
+
+\head{Selecting the blocks}
+For each ordered triple take \(r=\deg_H(v)\) and let \(t\) be the
+number of blocks of \(H\) containing \(vab\). Require \(5\le r\le7\),
+every block through \(v\) to contain \(a\), and \(t\ge5\).
+For each of the three possibilities for \((p,e)\), the numbers of
+missing star blocks and missing exceptions are
+\[
+                     u=p-t,\qquad z'=e-(r-t).
+\]
+Both must lie in \(\{0,1\}\). The seven new blocks all contain \(w\).
+Keep every such block avoiding \(v\). A block containing \(v\) may be
+\(wvab\) if \(u=1\), or \(wvax\) with \(x\notin\{w,v,a,b\}\) if
+\(z'=1\). Allowing all these options during the search can only add
+candidates.
+
+\head{Enforcing degrees}
+In the restored family the pointwise lower bounds are
+\[
+ \lambda_v=d,\qquad \lambda_a=12,\qquad \lambda_b=12-e,\qquad
+                    \lambda_x=7\quad(x\in U).
+\]
+Reject if even seven new occurrences cannot meet the bound at \(a\)
+or \(b\). The total slack is \(80-\sum_i\lambda_i=7-p\).
+Hence no final degree may exceed its own lower bound by more than
+\(7-p\). To apply the ordinary recursion, subtract
+\(\lambda_i-7\) from each current old degree and use the common
+interval \([7,\,7+(7-p)]\) for the shifted degrees. Each new block still
+increases precisely three old degrees, so all the deficit tests apply.
+
+\head{Final count}
+There are 176 choices of base, marking and shape parameters after these
+initial checks. The search visits 818,576 nodes and reaches no complete
+choice. The number of candidate block tests is 6,431,780.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:main}]
+A smaller minimum degree is impossible by Section~\ref{sec:small}.
+For minimum degree at least seven either deleting \(v\) gives one of
+the two empty searches in Section~\ref{sec:high}, or deleting \(w\)
+gives a completion in the empty search just described. Thus every
+twenty-block family is FC. Section~\ref{sec:lower} gives the matching
+lower bound.
+\end{proof}
+
+\head{Certificate count}
+The five sections of the certificate file occur in the following order.
+Each row of the table describes a separate list before the indicated
+certificates are applied.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\thdr{Family being tested}&\thdr{Candidates}&\thdr{Certified FC}&\thdr{Retained}\\
+\midrule
+Twenty blocks, minimum five&81&81&0\\
+Fourteen blocks, specified six-triple link&1,389&1,389&0\\
+Fourteen blocks, minimum at most five&419&414&5\\
+Twenty blocks, minimum six&4&4&0\\
+Thirteen blocks, admitted marking&8,315&8,280&35\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+
+\clearpage
+\section{Checking the computation}\label{sec:replay}
+
+\subsection{Representing and comparing families}
+In each restriction, compress the retained labels in increasing order
+and number the possible four-sets by increasing mask, from zero.
+For a nonempty family whose indices are \(j_1<\cdots<j_s\), the key is
+\[
+                 16\sum_{\ell=1}^{s}\binom{j_\ell}{\ell}+s .
+\]
+The sum counts earlier \(s\)-subsets in colexicographic order. Indeed,
+\(\binom{j_s}{s}\) counts all earlier subsets with smaller maximum,
+after which one ranks the first \(s-1\) entries. Thus for a fixed size
+the rank is injective. All stored sizes are at most eleven. The low
+four bits distinguish sizes and zero is reserved for an empty hash slot.
+A hash match requires equality of the whole key.
+
+Compression preserves the relative mask order of blocks wholly inside a
+restriction. Inserting blocks in increasing order therefore appends one
+term to the rank in each affected restriction, and backtracking removes
+that term. At most \(\binom96+\binom97+\binom98=129\) proper restrictions
+of the sizes tested contain the restored point. For nine-point
+restrictions only the count is used. The maximum stored key is below
+\(16\binom{70}{11}<2^{45}\). Even the auxiliary binomial table through
+\(\binom{70}{13}\) fits in 46 bits.
+
+For a completed family form the matrix of pair degrees, using vertex
+degrees on the diagonal. Sort the entries within each row and order the
+points by the resulting vectors. Exhaust all permutations within tied
+classes and take the lexicographically least sorted list of block masks
+thus obtained. Isomorphism preserves the vectors, and every comparison
+is between actual relabelings. This proves that the final lists identify
+exactly the isomorphic families.
+
+\subsection{Integer checks}
+The file \files{positive.txt} gives each section's record count. A record
+gives the block count and increasing masks, then the point weights in
+label order, then the link masses in center order and increasing incident
+block order. The checker must remove each subject exactly once from the
+regenerated set of representatives. It requires positive weights and
+nonnegative masses with positive total at each point. It checks
+\eqref{eq:allocation} by direct enumeration of subsets, then checks the
+section sizes and the end of the file. The weights and masses are at
+most \(10^6\). The two sides are bounded by \(20\cdot7\cdot10^{12}\)
+and \(20\cdot10\cdot10^{12}\), respectively, within signed 64-bit range.
+
+The separate six-triple search may try up to 100 pivots to find a vector
+of masses. The tableau has six variables, six triple inequalities and
+28 pair inequalities. Entries and denominators have absolute value at
+most \(10^9\), with positive pivot denominators, and a difference of
+two products has absolute value at most \(2\cdot10^{18}\). Every returned
+vector is tested afresh with integers. All other cases require explicit
+membership in the permutation list or the cycle argument. In particular
+there is no reliance on a conclusion of numerical infeasibility.
+
+\clearpage
+\section{Reproduction and scope}
+
+The computational supplement contains the C++20 checker
+\files{ten.cpp}, its inputs \files{ten\_input7.txt},
+\files{ten\_input8.txt} and \files{positive.txt}, and a reference log
+\files{verification.log}. From the directory containing these files,
+the following commands compile and run the upper-bound computation on
+Windows with Clang.
+\begin{verbatim}
+clang++ -std=c++20 -O3 ten.cpp -o verify.exe
+.\verify.exe
+\end{verbatim}
+The checker requires only the C++ standard library. It regenerates the
+families and checks the certificates locally. To verify the count in
+Section~\ref{sec:lower} with Python, run \mbox{\files{python -B lower.py}}
+in the directory containing that script. The table in that section
+specifies the construction without code.
+
+The two catalogue files come from the following revision of Liu's
+release~\cite{release}.
+\begin{center}
+\files{17002022f9bb033fb6b40e7b5d1484e78ceb0ac2}
+\end{center}
+\noindent
+The seven-point input decodes the family masks of the negative
+foundation records, indexing the 35 four-sets by increasing mask.
+The eight-point input is the released eight-point catalogue.
+The optional \files{rebuild\_inputs.py} fetches the pinned public data
+and reconstructs the two files. The included files suffice offline.
+
+The external mathematical input is coverage by the two small
+catalogues of Section~\ref{sec:ingredients}. The checker expands their
+permutations and checks counts. Completeness of those classifications
+relies on Liu's work. The proof here is computer-assisted. It settles
+the marked threshold on ten points, with no inference about eventual
+equality of bounds in higher orders or about unrestricted abundance.
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{4pt}
+\bibitem{earlier}
+DDF research notes.
+\href{https://github.com/efaviel/systems-theology/blob/15eab954b6401687de78fbd405a3409b7679a2e9/research/formal/ddf-explorations/ThreeProblems/FCSearch/TwentyProof.tex}{\emph{The twenty-block boundary for Frankl-complete four-sets}}.
+Note dated 7 December 2026, Systems Theology repository, revision
+\files{15eab954b640}.
+\bibitem{liu}
+M. Liu.
+\href{https://hexagonmath.org/pdf/2612.04284v2}{\emph{Frankl-complete configurations and Morris's asymptotic conjecture}}.
+Hexagon 2612.04284v2 (2026), Theorem 1.4, Section 6 and Appendix D.
+\bibitem{release}
+M. Liu.
+\href{https://github.com/michaeliu4/frankl-complete-four-sets/tree/17002022f9bb033fb6b40e7b5d1484e78ceb0ac2/fc49}{\emph{Frankl-complete four-sets}, certificate release}.
+See also the
+\href{https://github.com/michaeliu4/frankl-complete-four-sets/blob/17002022f9bb033fb6b40e7b5d1484e78ceb0ac2/finite_bounds/nonfc_n10_19blocks.json}{nineteen-block example on ten points} (2026).
+\bibitem{long}
+C. D. Long.
+\href{https://github.com/long-mathematics/frankl-union-closed-sets/blob/015c273b971ed0a51c577d5409a70694ca3b2e44/research/feedback/links/README.md}{\emph{A local allocation test exact for triple systems}}.
+Research draft dated 23 December 2026, Sections 1 and 2.
+\bibitem{mvz}
+F. Mari\'c, B. Vu\v{c}kovi\'c and M. \v{Z}ivkovi\'c.
+\href{https://arxiv.org/abs/1902.08765}{\emph{Fully automatic, verified classification of all Frankl-complete (FC(6)) set families}}.
+arXiv:1902.08765 (2019).
+\bibitem{poonen}
+B. Poonen.
+\href{https://doi.org/10.1016/0097-3165(92)90068-6}{Union-closed families}.
+\emph{J. Combin. Theory Ser. A} \textbf{59} (1992), 253--268.
+See the \href{https://math.mit.edu/~poonen/papers/errata.pdf\#page=2}{correction to Theorem 1, condition 2}.
+\bibitem{wood}
+J. Pulaj and K. Wood.
+\href{https://doi.org/10.1080/10586458.2024.2410964}{Local configurations in union-closed families}.
+\emph{Experimental Mathematics} \textbf{34} (2025), 719--727.
+\end{thebibliography}
+\endgroup
+\end{document}
