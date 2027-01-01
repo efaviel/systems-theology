@@ -1,8 +1,10 @@
 # The exact Frankl-complete threshold for four-sets and all extremal families
 
-**Preprint** · Elijah Faviel · Systems Theology Research Division · 31 December 2026
+**Preprint** · Elijah Faviel · Systems Theology Research Division
 
-[Read the paper](paper.pdf) · [LaTeX](main.tex) · [Run the computational checks](checks/run.ps1) · [Lean proofs](lean/)
+Manuscript dated 31 December 2026. Posted on Hexagon and aiXiv on 1 January 2027.
+
+[Read the paper](paper.pdf) · [Hexagon 2701.00259v1](https://hexagonmath.org/2701.00259) · [aiXiv 2701.00051](https://aixiv.online/abs/2701.00051) · [LaTeX](main.tex) · [Run the computational checks](checks/run.ps1) · [Lean proofs](lean/)
 
 **The main argument takes 18 pages.** Page 2 states both main theorems. The example and linked guide on page 3 show how to recover an entire family from its first four labels and its restriction to the remaining labels. Pages 19–99 contain the technical appendices. References are on page 100.
 

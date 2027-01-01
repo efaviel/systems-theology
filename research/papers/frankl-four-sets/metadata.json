@@ -1,0 +1,85 @@
+{
+  "status": "AI-assisted preprint.",
+  "slug": "frankl-four-sets",
+  "number": 10,
+  "title": "The exact Frankl-complete threshold for four-sets and all extremal families",
+  "shortTitle": "The exact four-set threshold and all extremal families",
+  "subtitle": "",
+  "author": "Elijah Faviel",
+  "affiliation": "Systems Theology Research Division",
+  "date": "2027-01-01",
+  "manuscriptDate": "2026-12-31",
+  "discipline": "Extremal Set Theory and Combinatorics",
+  "msc2020": [
+    "05D05",
+    "05B05",
+    "68V15"
+  ],
+  "keywords": [
+    "union-closed families",
+    "Frankl-completeness",
+    "four-sets",
+    "extremal families",
+    "pair reconstruction"
+  ],
+  "abstract": "How many distinct four-sets on n labels ensure that every finite union-closed family containing them has a point of their support in at least half its members? For n ≥ 5 we prove that the threshold is F(n) = (n(n − 3) + Δᵣ)/4, where r is the remainder of n divided by 4 and (Δ₀, Δ₁, Δ₂, Δ₃) = (8, 10, 10, 12). Our computer-assisted proof classifies all families of F(n) − 1 four-sets that fail to force such a point. From nine labels onward, repeatedly removing a uniquely determined group of four labels reduces every example to one of nine seeds. The number of sets containing each labeled pair determines the entire family. We also determine every possible combination of triple and four-set counts in a family that fails to force abundance. To witness failure for a maximum family, seventeen extra labels always suffice. One six-label seed needs all seventeen. Projecting any witness for this seed onto the six labels and at most sixteen others loses at least 12,840 distinct sets.",
+  "keyResults": [
+    "For every n ≥ 5 the formula gives the smallest number of distinct four-sets that forces a point of their support to appear in at least half the sets of every finite union-closed extension.",
+    "Every largest family that falls short of this guarantee arises from one of nine small families by repeatedly adding four labels. The construction can be reversed uniquely.",
+    "Knowing how often each pair of labels occurs suffices to recover every four-set in a largest exception.",
+    "The paper also determines which counts of triples and four-sets can occur together without forcing a frequent point.",
+    "For any largest exception, a union-closed extension witnessing failure needs at most seventeen extra labels. One family on six labels requires all seventeen."
+  ],
+  "leanSource": "paper",
+  "leanModules": [
+    "BySize",
+    "CommonExclusivity",
+    "CommonPrice",
+    "CriticalThreshold",
+    "Cylinder",
+    "DeletionSlots",
+    "DensityTransfer",
+    "FourSetBridge",
+    "FourValues",
+    "OrderedBounds",
+    "OrderedClasses",
+    "OrderedCount",
+    "OrderedEleven",
+    "OrderedIso",
+    "OrderedSeed",
+    "OrderedSize",
+    "PairCounts",
+    "PairLift",
+    "PairRecovery",
+    "PairSeed",
+    "Paper7Deletion",
+    "Paper7Threshold",
+    "Paper7Window",
+    "PaperConditions",
+    "PooledPrice",
+    "PrivateLeaves",
+    "ResidueTransfer",
+    "SharpSeven",
+    "Stabilization",
+    "TailSeeds",
+    "Transfer",
+    "TripleData",
+    "TripleRules",
+    "UniversalThreshold"
+  ],
+  "verifiedDeclarationsCount": 187,
+  "pages": 100,
+  "standaloneProof": false,
+  "archives": [
+    {
+      "name": "Hexagon",
+      "id": "2701.00259v1",
+      "url": "https://hexagonmath.org/2701.00259"
+    },
+    {
+      "name": "aiXiv",
+      "id": "2701.00051",
+      "url": "https://aixiv.online/abs/2701.00051"
+    }
+  ]
+}

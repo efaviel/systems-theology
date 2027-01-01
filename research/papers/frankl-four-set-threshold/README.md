@@ -8,6 +8,8 @@ The threshold grows as one quarter of the square of the ground-set size, up to a
 
 **First posted 13 December 2026. Revised 31 December 2026.**
 
+The [follow-up paper](../frankl-four-sets/README.md) gives the exact threshold for every $n\ge5$ and classifies all extremal families.
+
 ## Abstract
 
 How many four-element subsets of an n-point set force every finite union-closed extension to have a point of the original support in at least half its members? We prove that the threshold is n²/4+O(n), matching the leading term in Liu's lower bound. The upper bound comes from a packing. In any family that fails to force such a point, we can order the points and discard O(n) sets so that each remaining set receives two of its own pairs meeting at its last point. No pair is used twice. For families within O(n) of the threshold, the numbers of sets ending at successive positions j differ from j/2 by O(n) in total absolute error. This controls every prefix of the order and gives two-sided bounds on point degrees. We supply finite certificates and a Lean 4 proof of the threshold and the last-point estimate.
