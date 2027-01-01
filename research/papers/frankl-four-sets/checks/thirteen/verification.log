@@ -1,0 +1,56 @@
+Both ten-label tables match
+Checking lower
+base 1634 [1434, 1434, 412, 412, 90, 90, 28, 28, 6, 6, 6, 6, 8]
+grouped balance matrix, columns are classes of traces
+-1024 2048 960 1152 1872 429
+1024 -3072 320 384 624 143
+0 0 -832 1664 1872 429
+0 0 832 -2496 624 143
+0 0 0 0 -1014 507
+0 0 0 0 2704 -1859
+total rows 15891321 balances [-127, -127, -791, -791, -703, -703, -791, -791, -501, -501, -501, -501, -161]
+Checking pair
+Checking pair
+arms 6 marked 201 FC 180
+arms 7 marked 138 FC 130
+arms 8 marked 71 FC 69
+arms 9 marked 25 FC 25
+arms 10 marked 5 FC 5
+first 440 FC 409 inequalities 13054873
+additions 5115 nine-label exclusions 105 orbits 1833 FC 1822 inequalities 56636937
+remaining labelled additions 14
+arms 6 possible additions 0 markings 15
+arms 6 possible additions 2 markings 6
+arms 7 possible additions 0 markings 7
+arms 7 possible additions 2 markings 1
+arms 8 possible additions 0 markings 2
+PASS
+Checking stars
+18 edges, rows 31 pure tips of degree at least six 62
+19 edges, rows 4 pure tips of degree at least six 8
+unit 18 allocations 150 admissible sets 19213
+unit 19 allocations 21 admissible sets 2777
+inner allocations 8 admissible sets 266
+R and U allocations 104 admissible sets 1995
+R only allocations 8 admissible sets 90
+basic allocations 10 admissible sets 84
+PASS 301 allocations, 24425 integer inequalities
+Checking main
+Ordinary links: size 2 generated 3 remaining after fixed tests 3
+Ordinary links: size 3 generated 12 remaining after fixed tests 7
+Ordinary links: size 4 generated 50 remaining after fixed tests 11
+Ordinary links: size 5 generated 111 remaining after fixed tests 12
+Adaptive: links 8 weight vectors 8101 certificates 45 integer inequalities 47458
+Local: certificates 268 integer inequalities 24017
+s1 shared 6 224
+s1 center 2 26
+s1 one U 1 23
+full pure 2 36
+nested one 3 69
+nested two 3 69
+pure lowered 2 68
+two graph exception 189 11114
+second partner 1 11
+Additional certificates 209 integer inequalities 11640
+All local thirteen-point checks passed.
+PASS  All four thirteen-label checks

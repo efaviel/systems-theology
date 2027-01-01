@@ -1,0 +1,60 @@
+\section{Three reductions for thirteen labels}\label{sec:thirteen-inputs}
+
+\subsection*{A family with 34 members}
+
+\begin{lemma}\label{lem:thirteen-lower}
+There is a non-FC family of \(34\) four-sets on thirteen labels.
+\end{lemma}
+
+\begin{proof}
+Use the labels \(V=\{0,\ldots,12\}\), grouped in order into
+\[
+ \{0,1\},\quad\{2,3\},\quad\{4,5\},\quad\{6,7\},
+ \quad\{8,9,10,11\},\quad\{12\}.
+\]
+Encode a subset by the sum of the corresponding powers of two.
+Take the two blocks \(15,240\). Extend each of \(7,11\) by each
+label from \(4\) to \(12\), and each of \(112,176\) by each label
+from \(8\) to \(12\). Finally take \(12\) together with any three
+of \(8,9,10,11\). This gives \(2+18+10+4=34\) blocks.
+
+Let \(\mathcal E\) be all unions of blocks, including the empty
+union. For \(i\in V\) form \(\mathcal B_i\) from all sets missing
+\(i\) and all supersets of a trigger containing \(i\), where the
+triggers are the blocks and the four triples \(7,11,112,176\).
+This gives union-closed families containing \(\mathcal E\).
+For \(j\in V\) put
+\(b_j(\mathcal A)=2|\{A\in\mathcal A:j\in A\}|-|\mathcal A|\).
+The balance of \(\mathcal E\) at one point of each class is
+\((1434,412,90,28,6,8)\).
+
+For a point \(j\) in the row class, sum \(b_j(\mathcal B_i)\)
+over all \(i\) in the column class. Direct counts on the \(2^{13}\)
+sets, verified by running \verb|python -B verify.py| in
+\texttt{lower}, give
+\[
+ M=\begin{pmatrix}
+ -1024&2048&960&1152&1872&429\\
+ 1024&-3072&320&384&624&143\\
+ 0&0&-832&1664&1872&429\\
+ 0&0&832&-2496&624&143\\
+ 0&0&0&0&-1014&507\\
+ 0&0&0&0&2704&-1859
+ \end{pmatrix}.
+\]
+On twelve additional labels assign to each point of the six
+classes respectively \(159,58,27,10,2,3\) different six-subsets,
+all distinct across the assignment. This uses
+\(519\le\binom{12}{6}\) subsets. Put \(\mathcal E\) at the
+empty trace, \(\mathcal B_i\) at every trace assigned to \(i\),
+and \(2^V\) at every trace of size at least seven. Use no other
+rows. Distinct six-subsets unite into a larger trace, so this is
+a union-closed extension. The full cubes contribute zero balance.
+Adding \(M(159,58,27,10,2,3)^{\mathsf T}\) to the initial
+balances gives
+\[
+ (-127,-791,-703,-791,-501,-161).
+\]
+The extension has \(15\,891\,321\) rows, and every original point
+occurs in strictly fewer than half of them.
+\end{proof}

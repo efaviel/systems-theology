@@ -1,0 +1,189 @@
+\subsection*{An anchor with one further block}
+
+\begin{lemma}\label{lem:all-one}
+If $x$ is a tip with anchors $a,b$, then at least two blocks
+through $a$ avoid $x$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:all-zero} it remains to exclude \(s=1\).
+Call the sole block through \(a\) avoiding \(x\) the block \(A\).
+Write \(d=d(x)\) and let \(k\) count the arms \(xabj\).
+On \(L=V\setminus\{x,a,b\}\) let \(R\) consist of the triples
+occurring with \(b\), and write \(r=|R|\).
+By the two- and three-point deletion bounds,
+\[
+ n-3\le d\le n-2,\qquad k\ge n-4,\qquad
+ d+1+r\ge D_3\ge n+3.
+\]
+Thus \(r\ge4\), and \(r\ge5\) if \(k=n-4\), since then
+\(d=n-3\). In that case let \(y\) denote the unique point
+of \(L\) missing its arm.
+
+Call \(j\in L\) covered if \(xabj\) is present. Each point
+of \(L\) occurs at most twice with \(x\) and at most three
+times with \(a\). Neither can be an anchor of a tip in \(L\),
+as every tip has at least six arms. In particular, for any
+covered tip \(j\) the block \(xabj\) must be its exception.
+Its anchors are \(b,p\) for some \(p\in L\).
+
+Use the support criterion of Section~\ref{sec:twelve}, making
+\(xab\) and the corresponding triples of all tips in \(L\)
+virtual. In all assignments below every weight lies between
+12 and 23. Thus six leaves pay each virtual triple by
+\(6\cdot12>3\cdot23\). We give mass ratios in the order of the
+listed link members, normalizing to the center weight. The
+short local tests are checked at the end of the proof.
+
+\paragraph{Pure \(x\).}
+Here the star is full. If \(b\in A\), then \(a\) is a tip
+with anchors \(x,b\) and exception \(A\). Every block through
+\(x\) contains \(a\), contradicting Lemma~\ref{lem:all-zero}.
+Otherwise use
+\[
+ (w_x,w_a,w_b)=(13,18,21),\qquad w_j=16\quad(j\in L).
+\]
+At \(x\) use \(ab\) alone, costing 39 on the pair.
+At \(a\) take \(bx,A\setminus\{a\}\) in ratio \(5:3\).
+At a tip in \(L\) take \(bp,xab\) in ratio \(5:3\).
+At \(b\) put mass \(31/3\) on \(ax\) and \(32/9\) on
+each of three distinct triples of \(R\). The pair costs
+31, and the disjoint three-triple support costs at most
+\(32/3,32,416/9\) on singletons, pairs and selected triples.
+All other admissible tests on that support cost at most 32.
+At the remaining points the only possible low neighbor is
+\(x\), occurring once with \(a,b\). Use the ordinary-point
+test of Lemma~\ref{lem:all-ordinary} with lower bounds
+\(12,18,20\) on \(x,a,b\) and 16 elsewhere.
+
+\paragraph{Exceptional \(x\).}
+Write \(E\) for its exception. Give \(x\) weight 16 and
+\(a\) weight 17 if \(a\in E\), otherwise 16. The table specifies
+the remaining weights, with default 16. Named anchors \(z,t\)
+of the omitted tip lie in \(L\) and are covered.
+\[
+\begin{array}{l|rrrr}
+ \text{Omitted point }y & b&y&z&t\\\hline
+ \text{No omission or not a tip}&20&16&16&16\\
+ \text{Exceptional, anchors }b,z\text{ sharing }b&20&16&16&16\\
+ \text{Exceptional, anchors }b,z\text{ sharing }z&21&16&17&16\\
+ \text{Pure, anchors }b,z&23&12&16&16\\
+ \text{Exceptional, anchors }z,t&20&15&18&18\\
+ \text{Pure, anchors }z,t&20&12&18&18
+\end{array}
+\]
+Here the shared anchor is the one occurring in the exception
+of \(y\).
+
+\paragraph{Support at \(x,a\).}
+In a block containing two of \(x,a,b\) and two points of \(L\),
+the latter pair has weights at least \(16,16\), with two possible
+exceptions up to order.
+\begin{itemize}
+\item If \(y\) has anchors \(z,t\), such a block through \(y\)
+must be its exception, giving bounds \(15,18\).
+\item If \(y\) is pure with anchors \(b,z\), such a block
+through \(y\) must contain \(b,z\), giving bounds \(12,16\)
+with \(w_b=23\).
+\end{itemize}
+At \(x\) take \(ab,E\setminus\{x\}\). For \(a\in E\) the
+second exception to the bounds is impossible and the ratio is
+\(21:11\). For \(b\in E\) use \(5:3\) at either of the bounds
+\(16,16\) or \(15,18\), and \(2:1\) at \(12,16\).
+
+If \(a\notin E\), take \(bx,A\setminus\{a\}\) at \(a\).
+When \(b\in A\) use the same ratios as for \(b\in E\) at \(x\),
+according to the bounds for the two points of \(A\) in \(L\).
+Otherwise take \(2:1\), using lower bounds \(12,16,16\) on
+the triple disjoint from \(bx\).
+
+If \(E=axuv\), use \(bx,xuv,A\setminus\{a\}\) at \(a\)
+in ratio \(5:2:2\). For the lower bounds \(16,16\) at \(u,v\),
+allow one further position of weight 12 and three fresh positions
+of weight 16. The last triple uses any three of these four
+positions and \(b,u,v\). For bounds \(15,18\) at \(u,v\),
+it uses any three of \(b,u,v\) and three fresh positions of
+weight 16. These \(\binom73+\binom63=55\) tests cover every
+overlap and use \(w_b\ge20\).
+
+\paragraph{Support at \(b\).}
+For \(w_b=20\) give \(ax\) mass 10 and three triples of \(R\)
+mass \(10/3\) each. Choose them missing \(y\) if \(w_y<16\).
+In that case \(y\) has anchors \(z,t\) in \(L\). At most one
+arm of \(y\) and at most one exception use \(b\), while \(r\ge5\).
+The pair costs 30, and the three-triple bounds used for pure
+\(x\) apply with smaller masses.
+
+For \(w_b=21\) use \(ax,yz\) with masses \(32/3,31/3\).
+The disjoint pairs cost 32 and 31 respectively, and the
+singleton costs are at most \(32/3\).
+
+For \(w_b=23\) the omitted \(y\) is pure with anchors \(b,z\).
+All blocks inside \(L\) miss \(y\), so the four-point bound gives
+\[
+ r\ge D_4-(d+1)=(2n-6)-(n-2)=n-4.
+\]
+At most \(n-5\) members of \(R\) use \(y\), since each must
+then contain \(yz\). Take \(T\in R\) missing \(y\) and use
+\(ax,yz,T\) in ratio \(6:4:3\), testing both possibilities
+for \(z\in T\).
+
+\paragraph{Support at an omitted tip and its other anchors.}
+For pure \(y\), use its virtual pair alone. It weighs at least
+36, with each neighbor of weight at least 12. For exceptional
+\(y\), use its virtual pair and the exception with \(y\) removed.
+The ratio is \(5:3\) when the shared anchor is \(b\), by
+the earlier test with \(b\) of weight 20. In the other two
+exceptional cases use \(2:1\), with anchor weights \(17,21\)
+or \(18,18\), shared anchor first.
+
+Suppose the anchors are \(b,z\). If \(y\) shares \(b\) with
+its exception, leave \(z\) to the covered-point rules below.
+For an exception \(yzuv\) through \(z\), use \(by,xab,yuv\)
+at \(z\) in ratio \(4:2:1\). The four checks distinguish
+\(uv\cap ax\). For pure \(y\) use \(by,xab\) at \(z\) in
+ratio \(19:13\).
+
+For anchors \(z,t\) in \(L\), support \(z\) as follows and
+interchange \(z,t\) to support \(t\).
+If \(y\) is exceptional take \(yt,xab\) in ratio \(3:2\).
+If \(y\) is pure, \(yztx\) is impossible because every block
+through \(x\) meets \(ab\). Hence \(d(y)\le n-4\) and at
+least two blocks through \(z\) miss \(y\) by the pair bound.
+One is \(xabz\). From another take the link triple \(T\)
+and use \(yt,xab,T\) in ratio \(3:2:1\). Test any triple
+on \(a,b,x,t\) and three fresh positions except \(xab\)
+itself, giving \(\binom73-1=34\) possibilities.
+
+\paragraph{Remaining points.}
+At a remaining covered tip \(j\) take \(bp,xab\) in ratio
+\(5:3\). Indeed \(w_p\ge16\). Otherwise \(p=y\) would be
+a low tip occurring with \(bj\) at least six times, forcing
+its anchors to be \(b,j\). In the only low case with these
+anchors, \(j=z\) has already been supported. Thus the test
+with shared anchor \(b\) of weight 20 applies.
+
+All remaining points are non-tips of weight 16. The only possible
+low neighbor is \(y\). If pure it occurs at most once with both
+anchors, using lower bounds \(12,16,20\) or \(12,18,18\).
+If exceptional of weight 15 it occurs at most twice and both
+anchors have weight 18. Any repeated pair involving it therefore
+weighs at least 33 and each triple at least 48. In both cases
+the anchors of a low \(y\) were treated separately. With lower
+bounds 16 elsewhere these are the ordinary-point tests of
+Lemma~\ref{lem:all-ordinary}.
+
+\paragraph{Replay.}
+Run \verb|python -B check.py| in the accompanying \texttt{one}
+directory. For each ordered sublink \((D_i)\) at center \(v\)
+with ratio vector \((q_i)\) the check is
+\[
+ w_v\sum_i q_i(2^{|S\cap D_i|}-1)
+ \le \Bigl(\sum_i q_i\Bigr) w(S)
+\]
+for every subset \(S\) of the support properly containing no
+\(D_i\). These are the integer tests of \eqref{eq:eleven-masses}.
+All 107 local assignments pass all \(4359\) admissible tests.
+Together with the bounds above they support every point
+simultaneously, contradicting non-FC.
+\end{proof}

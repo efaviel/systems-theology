@@ -1,0 +1,63 @@
+\begin{corollary}\label{cor:fourthfloor}
+For every \(n\ge13\) the last bound \(D_4=2n-6\) in
+Theorem~\ref{thm:density} is sharp with the other three bounds
+unchanged. There is a maximum non-FC family meeting the first
+three bounds and attaining \(2n-7\) at the fourth.
+\end{corollary}
+
+\begin{proof}
+Write \(\delta_i\) for the minimum number of blocks meeting
+an \(i\)-set of labels, with \(\delta_0=0\).
+On \(t=5,6,7,8\) labels use the following seeds.
+At five take the four blocks through a fixed point.
+At six and seven take \(123,124,125\), each extended by
+every point outside it. At eight use the eleven masks \(t\)
+in the lower bound of Theorem~\ref{thm:twelve}, before multiplication
+by \(16\). Their counts are
+\[
+\begin{array}{c|r|rrrr}
+ t & \text{blocks}&\delta_1&\delta_2&\delta_3&\delta_4\\ \hline
+ 5&4&3&4&4&4\\
+ 6&6&3&5&6&6\\
+ 7&9&3&6&8&9\\
+ 8&11&3&6&8&10
+\end{array}
+\]
+All four seeds are non-FC. At five use the tests from the proof of
+Lemma~\ref{lem:sharp} with all incident blocks as triggers, in
+multiplicities three at the fixed point and two elsewhere.
+The balances are \(-1\) there and \(-3\) elsewhere.
+At six and seven the scores in Theorem~\ref{thm:paircover} are
+\(2+24/25\) and \(2+48/25\), respectively.
+At eight the seed is a subfamily of the twelve-point example
+after relabeling.
+
+Apply the four-point construction of Lemma~\ref{lem:stablifts}.
+From \(t\) labels to \(t+4\) the new minima are exactly
+\[
+ \delta_i'=\min\{\delta_i+2i,\ t+i+\delta_{i-1},\ 2t+1\}
+ \qquad (1\le i\le4).
+\]
+Indeed old labels gain two blocks each, with no overlap.
+One new tip and \(i-1\) old labels meet \(t+i\) new blocks.
+Every other choice containing a new point meets all \(2t+1\)
+new blocks, attained without old blocks by using new points only.
+
+Starting with \(t_0\) labels, after \(j\ge1\) steps at order
+\(n=t_0+4j\) we obtain
+\[
+ \delta_i(n)=\delta_i(t_0)+2ij\quad(1\le i\le3),
+ \qquad \delta_4(n)=2n-7.
+\]
+For \(i\le3\) the first candidate is minimal at the initial step
+and its increment \(2i\) is at most the other increments
+\(4+2(i-1)\) and \(8\). For \(i=4\) the third candidate starts
+minimal and increases by \(8\), compared with \(8\) and \(10\).
+This proves the formulas by induction. In particular the
+eight-point seed gives \((3+2j,6+4j,8+6j,9+8j)\).
+From the second step onward the first three bounds hold,
+covering every order from thirteen onward. The examples
+remain maximum by Theorem~\ref{thm:exact} and the increment
+\(2t+1\). In particular the twice-extended five-point seed
+has 34 blocks on thirteen labels and minima \((7,12,16,19)\).
+\end{proof}

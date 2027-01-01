@@ -1,0 +1,80 @@
+Source-dependent unit certificates 15 inequalities 102214
+triple count 2 extensions 3 direct 0 inherited 0 uncovered 3
+triple count 3 extensions 12 direct 8 inherited 0 uncovered 4
+triple count 4 extensions 37 direct 3 inherited 28 uncovered 6
+triple count 5 extensions 84 direct 4 inherited 76 uncovered 4
+link4.txt required 6 supplied 11
+link5.txt required 4 supplied 4
+link6.txt required 3 supplied 3
+link7.txt required 1 supplied 1
+wide5.txt required 4 supplied 12
+wide6.txt required 3 supplied 8
+wide7.txt required 1 supplied 1
+ten7.txt required 3 supplied 3
+ten8.txt required 1 supplied 1
+Checking bundled tables and ../replay/data
+Beginning exhaustive augmentation
+labelled n=7 1=35 2=595 3=6545 4=52360 5=302561 6=276885 7=24465 8=1365 9=210
+labelled n=8 9=389480 10=68460 11=10080
+matched ten_input7.txt orbits=309 copies=2
+matched ten_input8.txt orbits=68 copies=2
+n=8 m=8 bases=294 nodes=352192 leaves=285254 distinct=63608
+n=8 m=7 bases=291 nodes=97645 leaves=81966 distinct=21444
+n=8 m=6 bases=285 nodes=17434 leaves=15682 distinct=4085
+n=9 m=16 bases=68 nodes=139591 leaves=0 distinct=0
+n=9 m=15 bases=68 nodes=256844 leaves=62 distinct=14
+n=9 m=14 bases=68 nodes=310178 leaves=2279 distinct=419
+n=9 m=13 bases=68 nodes=384908 leaves=175539 distinct=38541
+n=9 m=12 bases=68 nodes=236837 leaves=196296 distinct=49463
+n=9 m=11 bases=68 nodes=42930 leaves=40327 distinct=12380
+n=9 m=14 mind=6 k=6 bases=63608 patterns=8 arrangements=8476 tries=554105 leaves=1530 distinct=1389
+certified n=9 generated=1389 FC=1389 retained=0
+certified n=9 generated=419 FC=414 retained=5
+certified n=9 generated=38541 FC=38503 retained=38
+certified n=8 generated=63608 FC=59286 retained=4322
+certified n=8 generated=21444 FC=12243 retained=9201
+matched pre7_need.txt orbits=9201 copies=2
+matched pre8_need.txt orbits=4322 copies=2
+n=9 m=13 mind=5 k=5 bases=4322 patterns=12 arrangements=1859076 tries=8496572 leaves=517723 distinct=293540
+filtered 13-set bases=293540 cumulative distinct=8196
+n=9 m=13 mind=5 k=6 bases=9201 patterns=8 arrangements=570123 tries=3266478 leaves=214199 distinct=178548
+filtered 13-set bases=178548 cumulative distinct=11956
+n=9 m=13 mind=5 k=7 bases=4085 patterns=1 arrangements=136 tries=25452 leaves=104 distinct=77
+filtered 13-set bases=77 cumulative distinct=11996
+certified n=9 generated=11996 FC=11994 retained=2
+matched roots13.txt orbits=40 copies=2
+matched roots14.txt orbits=5 copies=2
+matched roots15.txt orbits=14 copies=2
+n=10 m=19 bases=14 nodes=24920 leaves=4991 distinct=1514
+certified n=10 generated=1514 FC=1514 retained=0
+n=10 m=19 bases=5 nodes=50437 leaves=3002 distinct=120
+certified n=10 generated=120 FC=116 retained=4
+n=10 m=19 bases=38 nodes=2002017 leaves=78662 distinct=8193
+certified n=10 generated=8193 FC=8193 retained=0
+n=10 m=19 bases=2 nodes=393689 leaves=16752 distinct=1399
+certified n=10 generated=1399 FC=1399 retained=0
+n=10 m=19 mind=7 k=7 bases=49463 patterns=3 arrangements=1562 tries=600090 leaves=0 distinct=0
+n=10 m=19 mind=7 k=8 bases=12380 patterns=1 arrangements=0 tries=136180 leaves=0 distinct=0
+matched c19.rem orbits=4 copies=2
+all size-19 representatives attain maximum degree 13 twice
+n=8 m=5 bases=174 nodes=2670 leaves=2392 distinct=610
+direct n=8 generated=4085 FC=242 retained=3843
+filtered 12-set bases=49463 cumulative distinct=12726
+n=9 m=12 mind=4 k=4 bases=4322 patterns=11 arrangements=29209921 tries=109156619 leaves=743622 distinct=303988
+filtered 12-set bases=303988 cumulative distinct=265255
+n=9 m=12 mind=4 k=5 bases=9201 patterns=4 arrangements=8880313 tries=42295349 leaves=242341 distinct=161918
+filtered 12-set bases=161918 cumulative distinct=370732
+n=9 m=12 mind=4 k=6 bases=3843 patterns=3 arrangements=684395 tries=3967372 leaves=50620 distinct=29583
+filtered 12-set bases=29583 cumulative distinct=391887
+n=9 m=12 mind=4 k=7 bases=610 patterns=1 arrangements=4246 tries=32123 leaves=2217 distinct=1292
+filtered 12-set bases=1292 cumulative distinct=392797
+direct n=9 generated=392797 FC=392537 retained=260
+n=10 m=18 bases=59 nodes=3185066 leaves=1453874 distinct=143111
+direct n=10 generated=143111 FC=143080 retained=31
+matched c18.strict.txt orbits=31 copies=2
+n=10 m=18 d=6 bases=260 matching=827 nodes=45124260 tries=155992459 leaves=300835 distinct=40466
+retained after deletion=0
+n=9 m=10 bases=65 nodes=2655 leaves=2603 distinct=1162
+n=10 m=18 mind=7 k=7 bases=12380 patterns=3 arrangements=0 tries=136180 leaves=0 distinct=0
+n=10 m=18 mind=7 k=8 bases=1162 patterns=1 arrangements=0 tries=11620 leaves=0 distinct=0
+PASS  Ten-point upper covers have 31 size-18 and 4 size-19 orbits.

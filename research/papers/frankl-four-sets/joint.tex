@@ -1,0 +1,129 @@
+\section{The first support on which replacement can fail}\label{sec:joint}
+
+Count only points used by the prescribed four-sets. An extension witnessing failure may still use any finite number of auxiliary points. This distinction allows a precise answer even when the leaves of different triples overlap or are themselves points of other triples.
+
+\begin{theorem}[Minimum support, computer-assisted]\label{thm:joint}
+Let $k\ge1$ and $0\le c\le k$ be integers. Among all replacements of an FC triple system with at least $k$ distinct leaves at each triple and at least $c$ leaves common to the whole system, let $N(k,c)$ be the least support size for which the resulting four-sets can be non-FC. Then
+\[
+\begin{array}{c|rrrrrrr}
+ &\multicolumn{7}{c}{c}\\
+ k&0&1&2&3&4&5&6\\ \hline
+1&4&5\\
+2&5&5&6\\
+3&6&6&7&8\\
+4&7&7&7&8&9\\
+5&11&11&12&\infty&\infty&\infty\\
+6&15&15&\infty&\infty&\infty&\infty&\infty
+\end{array}
+\]
+For $k\ge7$ every entry is infinite. In particular the guarantee holds on at most $n$ points exactly when $n<N(k,c)$.
+\end{theorem}
+
+Five extensions always suffice through ten points, and six always suffice through fourteen. The first failure with six leaves occurs on fifteen points even with one common leaf. Take $123,124,125$, include $1245$, extend $123$ by each of $6,\ldots,11$ and both other triples by each of $11,\ldots,15$. The common leaf is $11$. The verification below gives a strict deficit at all fifteen points.
+
+\subsection{The finite tests}
+
+It suffices to consider each of the seventeen patterns $\pp$ in Table~\ref{tab:charges}. Indeed, restricting to such a pattern preserves the lower bounds on all leaf counts and cannot increase support. Conversely each pattern is FC. We may use every available leaf $y$ with $T+y\in\G$, since including an additional incidence creates no new generator in this case.
+
+Write $V_0=\bigcup\pp$, $m=\abs{V_0}$, and $u=n-m$. Call extensions inside $V_0$ interior. For a branch of the computation specify disjoint lists $A,B$ of interior four-sets required to be present and absent, respectively, in the generator family. An absence says nothing about the containing union-closed family. Assign incidence masses to $\pp\cup A$ and verify \eqref{eq:alloc} for every admissible subset of $V_0$. At those points all other incidences have mass zero. Adjoining the remaining actual generators then preserves each test.
+
+The proof of Lemma~\ref{lem:pay} lets us replace the cost $w(T)$ of a missing row caused by $T$ by
+\[
+ C_T=\max_{v\in T}\sum_{\substack{t\in\pp\cup A\\v\in t}}
+          2^{\abs{t\cap T}-1}a_{vt}\le w(T).
+\]
+Indeed, all differences lie in $T$ and contain the same $b\ge1$ centers. The multiplicity bound gives $b2^{1-b}C_T\le C_T$. The last inequality in the display uses admissibility of $T-v$ at $v$.
+
+An exterior point has profile $P\subseteq\pp$ consisting of the triples it extends. For every nonempty $Q\subseteq P$, give it masses $b_t$ on $t+y$, $t\in Q$, and no others. Check
+\[
+ \sum_{t\in Q}(2^{\abs{S\cap t}}-1)b_t\le w(S)
+\]
+on all $S\subseteq\bigcup Q$ containing no member of $Q$ properly. This suffices by restriction of any admissible test. The checker uses the largest feasible equal masses and, where given, a second rational allocation. Write $p(P)$ for the largest total mass obtained over all these choices. The point can attain this price independently of the other exterior points. In particular $p$ is nondecreasing under inclusion.
+
+For a target $T$ let $I_T$ be the interior leaves required by $A$ and $J_T$ those allowed by $B$. We select $k$ leaves including $I_T$ in the tested cases, where $\abs{I_T}\le k$. For each possible exterior count
+\[
+ \max(0,k-\abs{J_T})\le r\le\min(u,k-\abs{I_T})
+\]
+the interior weight is at least $w(I_T)$ plus the sum of the $k-r-\abs{I_T}$ smallest weights in $J_T\setminus I_T$. At least
+\[
+ d_U=\max(0,r+k-u-\abs{J_U})
+\]
+of the selected exterior leaves must also extend $U$ for each $U\in\pp\setminus\{T\}$. Indeed at most $u-r$ exterior points lie outside the selection.
+
+By monotonicity we can discard surplus incidences for this estimate. The least price for the remaining demands is $D_T(r,d)$, computed by
+\[
+ D_T(0,0)=0,\qquad D_T(r,d)=\min_L
+   \bigl[p(\{T\}\cup L)+D_T(r-1,d-\mathbf 1_L)\bigr].
+\]
+Here $L$ ranges over subsets of the other triples such that $0\le d-\mathbf1_L\le r-1$ coordinatewise. The recurrence simply chooses the profile of the first remaining point. For every $T$ and $r$ the sum of this minimum and the interior bound must reach $C_T$. The price is chosen once per point. Minimizing over possible profiles in the proof does not require assigning different weights to the same point.
+
+\subsection{Five leaves on ten points and six on fourteen}
+
+We record the complete test for coverage, since a successful allocation in each listed case would be insufficient if the list omitted a possible pattern of interior leaves. The variables are the distinct interior four-sets extending any triple in $\pp$. The same variable is used whenever two triples give the same set. A valid assignment must give each triple at least $k-u$ interior leaves. A checked allocation covers any assignment containing its required sets and avoiding its excluded sets.
+
+Starting with the empty assignment, stop a branch when some triple has too few possible leaves or an allocation already covers the whole branch. Otherwise split on a remaining variable in an uncontradicted allocation and try both values. An uncovered feasible assignment would cause failure. This gives a finite check independent of the method used to find the allocations.
+
+At $(n,k)=(10,5)$ the pattern P has eleven points and is absent. At $(14,6)$, for M1 through M5, T1 and T2 we first enumerate every assignment of the interior variables, at most twelve binary choices per pattern. With $r_T$ equal to six minus the number of interior leaves of $T$, the preceding demand from $U$ is $(r_T+r_U-u)_+$, where $x_+=\max(0,x)$. The original masses settle all but 34 of 4,922 assignments. We supply separate allocations for the remaining 34. The following totals include these allocations. The first-pass enumeration for the seven small patterns is separate.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$(n,k)$ & Allocations & Interior tests & Exterior tests & Price bounds & Tree nodes\\
+\midrule
+$(10,5)$ & 52 & 34,413 & 40,439 & 475 & 214\\
+$(14,6)$ & 219 & 329,508 & 415,530 & 4,283 & 3,006\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every branch is covered. For example, in X on fourteen points the triple $789$ must have a leaf in its nine-point pattern. The unique arm containing that leaf must also have an interior leaf. The six choices in each step give 36 cases. The computation checks coverage without requiring this particular order.
+
+\subsection{The extra constraint of two common leaves}
+
+For $(k,c)=(5,2)$ it remains to exclude failure on eleven points. Use the original table and allow the price $5\max_T w(T)/21$ for a full profile by the pooling proof of Theorem~\ref{thm:mixed}. Whenever this improves the price, as it does on M1, M2 and M3, use it at \emph{every} point of full profile. Pooling still works because an arrival at any other exterior center has difference supported inside $V_0$ together with that other center. At interior centers only the original triple masses are used.
+
+Three patterns have fewer than two exterior points available. Nine others pass the price test on every $T$ using two full profiles and three further leaves at $w(T)/7$ each. For M1, M2, M3, M4 and T1 there are respectively $2,8,16,256,32$ interior assignments. Let $r_T$ now denote five minus the number of interior leaves. All $r_T$ are at least two. Use all these interior leaves and two common exterior leaves. Among the other $r_T-2$ exterior choices for $T$, the demand from $U$ is at least $(r_T+r_U-u-2)_+$. Apply the same recurrence with these demands.
+
+Of these 314 cases, only five for M3 and one for T1 require separate incidence masses. They pass the general test above without using the common leaves. Thus $N(5,2)\ge12$.
+
+\subsection{The two small flow certificates}\label{sec:flows}
+
+Every example needs at least $\max(k+3,4+c)$ points. Attaining $4+c$ requires M1, the only pattern on four points. At $(3,2)$ on six points this forces both common leaves and $1234$. At $(3,3),(4,3),(4,4)$ on $4+c$ points it gives at least three common leaves. To rule out these cases it suffices to prove FC for M1 with two common leaves and $1234$, and for M1 with three common leaves. In increasing label order on the original pattern followed by its exterior leaves, the weights are respectively
+\[
+ (19,15,15,16,8,14),\qquad (15,12,12,12,8,8,8).
+\]
+These weights come from Liu's positive records~\cite{release}. We verify them directly.
+
+Fix the trace on auxiliary points. The resulting rows on the $n$ original points form a union-closed family stable under adjoining any generator. We prove their total cost is nonnegative for row costs $2w(X)-w([n])$. Summing over traces then excludes simultaneous strict deficits. For each negative cost insert a source arc of capacity its absolute value. For each positive cost insert a sink arc of that capacity. Let $M$ be the sum of the source capacities. Use capacity $M$ for every constraint forcing a row in or out, and for implications $X\to X\cup g$ for every generator or forced-in row $g$.
+
+A valid selection of negative total cost would give a cut of capacity below $M$, with selected rows on the source side. An integral flow of value $M$ therefore closes the branch. Otherwise the source-reachable residual cut selects a negative-cost family satisfying the current implications. If two selected rows have missing union, branch on including or excluding one of the two rows. It is undecided since a forced-in row would already imply this union. These branches exhaust all possibilities. Every terminal node closes by flow in the two trees, which have respectively 143 and 1,687 nodes.
+
+\subsection{Attaining every finite entry}
+
+Use the following twelve systems. For M1 take $123,124,134$ and for M2 take $123,124,125$, always in the given order. Each of the last three leaf columns lists exterior leaves, with $a,b,c,d,e,f$ denoting $10,\ldots,15$. In the interior column $I=1234$, $J=1235$, $K=1245$. A dot means an empty list. A listed interior set serves every triple it contains. In each case $s$ is the maximum signed balance $2\deg(v)-|\A|$ on the original points of the extension.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrllcccr@{}}
+\toprule
+$k$&$c$&$n$&Pattern&Interior&First&Second&Third&$s$\\
+\midrule
+1&0&4&M1&$I$&.&.&.&$-4$\\
+2&0&5&M2&$I,J,K$&.&.&.&$-2$\\
+2&1&5&M1&$I$&5&5&5&$-4$\\
+2&2&6&M1&.&56&56&56&$-5$\\
+3&1&6&M2&$I,J,K$&6&6&6&$-10$\\
+4&2&7&M2&$I,J,K$&67&67&67&$-5$\\
+4&3&8&M2&$J,K$&678&678&678&$-13$\\
+4&4&9&M2&.&6789&6789&6789&$-4$\\
+5&0&11&M2&$I,J,K$&678&$9ab$&$9ab$&$-56$\\
+5&1&11&M2&$I,J$&$89b$&$67ab$&$89ab$&$-123$\\
+5&2&12&M2&$K$&$6789a$&$9abc$&$9abc$&$-260$\\
+6&1&15&M2&$K$&$6789ab$&$bcdef$&$bcdef$&$-3342$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For each point $v$ form a test consisting of all sets missing $v$ and all supersets of one of a list of actions containing $v$. Include every incident generator as an action. The file \files{examples.py} supplies the additional actions and integer multiplicities. Every test contains all generators and is union-closed. Enumerate its cube directly and add the resulting signed balances with the given multiplicities. They are all negative. Scale the multiplicities to dominate the balances of the generator unions, then apply the equal-rank tag construction of Lemma~\ref{lem:sharp}. This gives the final column. The last example has $40,734,522,288$ rows, counted by slices.
+
+\begin{proof}[Proof of Theorem~\ref{thm:joint}]
+The infinite entries follow from Theorem~\ref{thm:mixed}. The elementary support bounds and the two flow certificates settle necessity through $k=4$. The three larger computations prove the remaining necessary bounds. Each example also applies to any smaller requirements on $k,c$. Reading down the list gives all nineteen finite minima.
+\end{proof}

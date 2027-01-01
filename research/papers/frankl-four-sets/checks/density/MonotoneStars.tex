@@ -1,0 +1,105 @@
+\begin{lemma}\label{lem:all-double}
+Let a non-FC four-uniform family on \(n\ge13\) labels meet the
+lower bounds \(7,n-2,n+3,2n-6\) on the numbers of blocks meeting
+any one, two, three or four labels, respectively. Suppose no tip
+is an anchor. Mark every pair \(a,b\) in the situation of
+Lemma~\ref{lem:small-hubs}, retaining the corresponding \(x,c,H,r\).
+Give pure and exceptional tips initial weights 12 and 15, respectively,
+and all other points weights in \(\{16,18,20\}\). Assume each marked
+pair has weights \(18,18\), each pair of partners totals at least 36,
+and the shared anchor of each exceptional block has weight at least 18.
+
+Weights can be increased, all remaining at most 24, so that every
+marked anchor and every point whose weight increases has a valid
+local allocation. All virtual triples used in these allocations
+have sufficient leaf payments at the final weights.
+\end{lemma}
+
+\begin{proof}
+In a marking \(a,b,x,c\) at least \(n+3-r\) blocks extend
+\(abx\) or \(abc\), by the bound on blocks meeting \(a,b,x\).
+Each of these triples has at least \(n+3-r-(n-4)\ge6\) leaves.
+Any other triple meeting \(abx\) occurs at most once on each star,
+and possibly on the extra block \(B\). Thus \(x\) is a tip with
+anchors \(a,b\), and neither anchor can have another partner.
+Also \(c\) cannot be a tip, since its defining triple would have
+to be \(abc\), whereas \(d_H(c)\ge4-r\) by
+Lemma~\ref{lem:small-hubs}. The marking at \(x\) is determined
+up to exchange of \(a,b\) when \(r=0\), and different markings
+have disjoint triples \(abx\). Their second hubs may coincide.
+
+Each allocation below gives an offer at a point. Keep the largest
+of its initial weight and all offers, using a maximizing allocation
+when needed. In particular an offer equal to a marked anchor's initial
+weight supplies support there. The right sides of all local tests
+can only increase. We use \(abx,abc\) virtually, as well as defining
+triples of tips as needed. Each has at least six leaves of weight
+at least 12, covering the maximum triple weight 72.
+
+For \(r=1\), offer \(18,20,20\) at \(a,b,c\) respectively.
+At \(a\) give \(bx,bc\) masses \(7,11\).
+At \(b\) give \(ax,ac,B-b\) masses \(13/2,9,9/2\),
+independently of which hubs belong to \(B\).
+At \(x\) the initial weight is 15 if \(x\in B\), and 12 otherwise.
+At \(c\) give \(ab\) mass 12 and three \(H\)-links mass \(8/3\)
+each. Their support is disjoint from \(ab\). The respective
+bounds on singleton, pair and triple costs on these links
+are \(8,24,104/3\), paid even at weights 12.
+
+For \(r=0\), offer \(18,18,24\) at \(a,b,c\), respectively.
+At each anchor give the virtual triples \(abx,abc\) masses
+\(6,12\), respectively. At \(c\) give \(ab\) mass 12.
+It remains to support 12 at \(c\) within \(H\).
+
+Suppose first \(c\) anchors a tip \(y\) with other anchor \(z\).
+If some \(H\)-link at \(c\) misses at least one of \(y,z\),
+use mass 8 on \(yz\) and 4 on this link, valid for \(y,z\) of
+weights at least \(12,16\). Otherwise all \(H\)-blocks through
+\(c\) contain \(cyz\). Offer 15 to \(y\) and 21 to \(z\).
+At \(c\) take mass 12 on \(yz\), at \(y\) mass 15 on \(cz\),
+and at \(z\) mass 13 on \(cy\) and 4 on each of two actual links
+missing \(c,y\). Indeed at most \(n-6\) blocks contain \(cyz\)
+since the leaves avoid \(a,b,x\). At most one further block
+contains \(y\), and only \(abcz\) can contain \(c,z\) but omit
+\(y\). Thus the bound \(n-2\) for the pair \(y,z\) supplies
+both required links. Each has weight at least 40. If it contains
+a pure tip it also contains at least one of its anchors. Otherwise
+each point costs at least 15. This pays the singleton, pair and
+triple bounds \(8,24,40\).
+
+Now suppose \(c\) is not an anchor. Each \(H\)-link at \(c\)
+has weight at least 48. A pure tip needs both anchors in it.
+An exceptional tip appears with both anchors or with its shared
+high anchor. Two tips in a link must both use their exceptions
+with the same high anchor, and three are impossible.
+A tip occurs in at most two such links.
+
+Choose four \(H\)-links at \(c\) and give each mass 3.
+A singleton costs at most 12, a full link at most 48, and any
+other test at most 36. A pair in \(j\) links costs at most
+\(12+6j\). A pair containing a tip has \(j\le2\).
+Thus only a pair shared by all four links could fail.
+If the whole link has intersection of size at most one, choose
+four with the same intersection by taking one triple and a
+witness excluding each nonuniversal point in it, padding to
+four if necessary.
+
+Otherwise every \(H\)-link at \(c\) contains a common pair \(y,z\).
+Neither point is a tip. Process all such pairs after the previous
+offers. If the price sum is at least 36, the four-link test already
+works. Otherwise \(y,z\) have weights in \(\{16,18\}\).
+Offer 18 at both and use \(cyz\) virtually. No leaf can be a pure
+tip, since then \(y,z\) would be its anchors and would already total
+at least 36. Thus four leaves of weight at least 15 pay the final
+triple weight 60, since this last stage raises points only to 18.
+
+At \(y\), if a link avoids \(c,z\), use it with mass 4 and \(cz\)
+with mass 14. Otherwise at least two links meet just one of
+\(c,z\), since \(y\) is not a tip. Give these links mass 3 each
+and \(cz\) mass 12. The same argument works at \(z\).
+The local checks here use weights \(24,18\) on \(c\) and the other
+point of the pair, and 12 elsewhere. The companion
+\texttt{MonotoneStars.py} verifies the finite tests, including
+all overlaps in the two-link choice, with 31 allocations and
+475 nonempty admissible inequalities.
+\end{proof}

@@ -1,0 +1,136 @@
+\section{An exact criterion for three triples with a fixed pair}
+
+For $123,124,125$ one can decide FC even when the numbers of choices
+are unrelated. A shortfall at one triple cannot be repaired by giving
+the other two arbitrarily many private choices.
+
+\begin{theorem}\label{thm:paircover}
+Fix two points $A,B$ and a simple graph $H$ on other points with a
+vertex cover $U$ of size three. Write $Y=V(H)\setminus U$ and put
+$\G=\{\{A,B,i,j\}:ij\in E(H)\}$. For $i\in U$ let
+$h_i=\abs{N(i)\cap U}$. Define
+\[
+ q_r=\frac{3(2^r-1)+r}{3\cdot2^r+1},\qquad
+ (q_1,q_2,q_3)=\left(\frac47,\frac{11}{13},\frac{24}{25}\right).
+\]
+Then $\G$ is FC if and only if
+\[
+             h_i+\sum_{y\in N(i)\cap Y} q_{\deg(y)}
+                        \ \ge\ 4\qquad(i\in U).
+\]
+\end{theorem}
+
+\begin{proof}
+Discard isolated points of $Y$. Write $T_i=\{A,B,i\}$ and call
+$A,B$ the centers and the three points of $U$ the tips.
+The choices at $T_i$ are precisely its tip's neighbors.
+
+\smallskip\noindent\textbf{Sufficiency.}
+Use half the M2 masses in Table~\ref{tab:charges}, with weights
+$3/2$ at the centers and $1$ at each tip.
+Each missing row costs at most $4$ by Lemma~\ref{lem:pay}.
+An interior choice pays $1$. At a leaf $y\in Y$ of degree $r$ assign
+mass $q_r/r$ to each incident four-set at $y$.
+We verify this price by pooling.
+
+In the proof of Theorem~\ref{thm:mixed}, for each fixed $y$ use
+$V_y=\{A,B\}\cup N(y)$ in place of $V_0$.
+At an actual receiving row $Z$ put $R=Z\setminus(V_y\cup\{y\})$.
+Use the points in $V_y\cap Z$ forced by $y$ in actual subrows of $Z$
+and omitted by some actual $X$ between $R$ and $Z$. Call this set $S$.
+The same disjointness proof applies since $R$ still contains every
+other exterior leaf of $Z$, and sources at $y$ contain $R$.
+Every incident $T_i\subseteq Z$ contains $S$.
+
+Write $a=\abs{S\cap\{A,B\}}$ and $b=\abs{S\cap N(y)}$.
+Counting possible differences, the available weight less the amount
+charged at $y$ is at least
+\[
+ L_r(a,b)=\frac32a+b-\frac{q_r}{r}
+            \big((r-b)(2^a-1)+b(2^{a+1}-1)\big).
+\]
+If $a=2$ then $b\le1$. Otherwise $0\le b\le r$.
+For $r=1$ all values are nonnegative. The remaining values are bounded
+by direct substitution as follows.
+\[
+\begin{array}{c|cccc}
+ r&q_r/r&-L_r(2,1)& L_r(2,0)&
+ \min_{a<2,\ a+b>0}L_r(a,b)\\
+ 2&11/26&3/13&6/13&15/26\\
+ 3&8/25&4/25&3/25&27/50
+\end{array}
+\]
+
+An over-budget row at fixed $y,R$ must be $R\cup T_i+y$.
+An additional tip of $N(y)$ would force $S$ into the intersection
+of two triples. The excess is less than one incidence payment.
+All possible differences counted at the row must therefore occur,
+including $T_i+y$ itself. Its source is $R$, so $R$ is actual and
+$R+y$ is absent.
+
+The family of $D\subseteq V_y$ with $R\cup D+y$ actual now contains
+all incident triples, is union-closed and omits the empty set.
+At each such row, $S$ is the intersection of the subrows in this
+family, since $R$ witnesses omission and can be united with any
+actual subrow containing $y$.
+If a member misses a center, a minimal such member is its own
+nonempty $S$. The last column of the table pays the excess at all
+$r$ possible triples. Otherwise the $2^r-r-1$ unions of at least
+two incident triples have $S=\{A,B\}$. Their combined slack is
+exactly $r(-L_r(2,1))$. This pays all excess in either case.
+The three assumed inequalities now pay for every missing row.
+
+\smallskip\noindent\textbf{Necessity.}
+Suppose the inequality fails at tip $i$. The following tests single
+out just this tip. As in Lemma~\ref{lem:sharp}, a test at a point
+contains the half cube missing it and all supersets of its designated
+actions. Normalize local balances by dropping the free cube factor.
+Each center uses the three triples as actions, with coefficient $a$
+per center. Each tip $j\ne i$ uses just $T_j$, with coefficient $b_j$.
+Its local balance at $j$ is $-3$ and it contributes $1$ to each center.
+
+Tip $i$ and all exterior leaves use their incident four-sets.
+For such a vertex $v$ of degree $d$, its own balance is
+$-(3\cdot2^d+1)$, each center gains $2^d-1$ and each neighbor gains
+one. Indeed the half containing $v$ requires both centers and a
+nonempty set of neighbors. This calculation also works at degree
+zero by using only the absent half.
+Write $D=\deg(i)$, $r_y=\deg(y)$ and $e_y=\mathbf1_{\{y\in N(i)\}}$.
+Give tip $i$ coefficient one. For a sufficiently small positive
+rational $\epsilon$ take
+\[
+ z_y=\frac{e_y+\epsilon}{3\cdot2^{r_y}+1},\qquad
+ 3b_j=2a+\mathbf1_{\{j\in N(i)\}}+
+          \sum_{y\in N(j)\cap Y}z_y+\epsilon ,
+\]
+where $z_y$ is the coefficient of the test at $y$.
+All these exterior and other tip balances are $-\epsilon$.
+
+The remaining balances at a center and at tip $i$ are respectively
+\[
+\begin{aligned}
+ &-2a+2^D-1+\sum_{j\ne i} b_j+\sum_{y\in Y}(2^{r_y}-1)z_y ,\\
+ &2a-(3\cdot2^D+1)+\sum_{y\in Y}e_y z_y .
+\end{aligned}
+\]
+After substitution both are negative precisely when
+\[
+\begin{aligned}
+ 2a &> 3(2^D-1)+h_i+2\epsilon
+             +\sum_{y\in Y}\big(3(2^{r_y}-1)+r_y-e_y\big)z_y ,\\
+ 2a &< 3\cdot2^D+1-\sum_{y\in Y}e_y z_y .
+\end{aligned}
+\]
+As $\epsilon$ decreases to zero, the length of this interval tends to
+$4-h_i-\sum_{y\in N(i)\cap Y}q_{r_y}>0$.
+A positive rational $a$ therefore exists. Restore the free cube factors,
+clear denominators and use the equal-size tags of Lemma~\ref{lem:sharp}.
+The resulting witness has strict deficits at all generator points.
+\end{proof}
+
+\begin{corollary}\label{cor:privatepair}
+With only exterior choices on M2, a private leaf counts $1/7$, a leaf
+shared by two triples counts $11/52$, and a common leaf counts $6/25$
+at each of its incident triples. The extended system is FC exactly
+when every triple earns at least one.
+\end{corollary}

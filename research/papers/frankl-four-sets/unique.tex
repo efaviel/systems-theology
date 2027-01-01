@@ -1,0 +1,435 @@
+\section{The unique extremal family on eleven labels}\label{sec:unique-eleven}
+
+Partition \(V=\{0,\ldots,10\}\) into five classes
+\[
+ P=\{0,1\},\quad Q=\{2,3\},\quad R=\{4,5\},\quad
+ S=\{6,7,8\},\quad T=\{9,10\}.
+\]
+Put \(W=R\cup S\cup T\).  Define
+\begin{align*}
+ \mathcal H={}&\{P\cup Q\}
+ \ \cup\ \{P\cup\{q,w\}:q\in Q,\ w\in W\}\\
+ &{}\cup\left\{T\cup D:D\in\binom{R\cup S}{2},\ D\ne R\right\}.
+\end{align*}
+The three parts have sizes \(1,14,9\).  The degrees on the five
+classes, in order, are \(15,8,5,6,11\).
+
+\begin{theorem}\label{thm:unique-eleven}
+Up to relabeling, \(\mathcal H\) is the only non-FC family of
+\(24\) distinct four-sets on eleven labels.  Moreover \(F(11)=25\).
+\end{theorem}
+
+\subsection*{A deficient extension}
+
+Write \(b_j(\mathcal A)=2|\{A\in\mathcal A:j\in A\}|-|\mathcal A|\).
+We construct a finite union-closed extension of \(\mathcal H\) with
+\(b_j<0\) for every \(j\in V\).  Let \(\mathcal E\) consist of all
+unions of members of \(\mathcal H\), including the empty union.  For
+each \(i\in V\) put
+\[
+ \begin{aligned}
+ \mathcal D_i&=
+ \begin{cases}
+  \{P\cup\{q\}:q\in Q\},& i\in P,\\
+  \{P\cup\{i\}\},& i\in Q,\\
+  \{H\in\mathcal H:i\in H\},& i\in W.
+ \end{cases}\\
+ \mathcal B_i&=2^{V\setminus\{i\}}\cup
+ \{X\subseteq V:\exists D\in\mathcal D_i,\ D\subseteq X\}.
+ \end{aligned}
+\]
+Each \(\mathcal B_i\) is union-closed.  Every member of \(\mathcal H\)
+through \(i\) contains a member of \(\mathcal D_i\), so
+\(\mathcal E\subseteq\mathcal B_i\).
+
+Take thirteen auxiliary labels.  For \(i\) in class \(C\), assign
+\(m_C\) distinct seven-subsets of the auxiliary labels to \(i\), with
+no subset assigned twice.  The table gives \(m_C\), the size of an
+individual \(\mathcal B_i\), and the five values of
+\(\sum_{i\in C}b_j(\mathcal B_i)\) for \(j\) in the indicated column.
+Permutations within each class preserve these sums.
+\[
+\begin{array}{c|r|r|rrrrr}
+ C&m_C&|\mathcal B_i|&P&Q&R&S&T\\ \hline
+ P&484&1408&-256&256&0&0&0\\
+ Q&176&1280&512&-768&0&0&0\\
+ R&12 &1398&300&100&-650&52&364\\
+ S&20 &1411&441&147&39&-611&585\\
+ T&89 &1541&234&78&78&130&-182
+\end{array}
+\]
+These entries follow by testing membership on the \(2^{11}\)
+subsets of \(V\).  Starting with \(\{\varnothing\}\) and replacing
+the current family \(\mathcal A\) by
+\(\mathcal A\cup\{X\cup H:X\in\mathcal A\}\) once for each
+\(H\in\mathcal H\) gives \(|\mathcal E|=408\) and balances
+\((356,102,4,6,26)\).
+
+The assignment uses \(\sum_C |C|m_C=1582\le\binom{13}{7}=1716\)
+subsets.  Over the empty auxiliary trace put \(\mathcal E\), over a
+trace assigned to \(i\) put \(\mathcal B_i\), and over every trace
+of size at least eight put \(2^V\).  All other layers are empty.
+Distinct seven-element traces have union of size at least eight.
+Together with \(\mathcal E\subseteq\mathcal B_i\) this proves union
+closure.  The full cubes contribute zero balance.  Adding the balance
+of \(\mathcal E\) to the sum of the last five entries of each table
+row multiplied by \(m_C\) gives
+\[
+                 (-190,-80,-74,-20,-104).
+\]
+Thus all eleven original labels occur in strictly fewer than half of
+the \(7\,080\,662\) members of this extension.
+
+\subsection*{Failure at unit weights}
+
+For a family \(\mathcal G\) on \(V\), put
+\(L_i=\{G\setminus\{i\}:i\in G\in\mathcal G\}\).
+Say that \(i\) is \emph{supported} at positive point weights \(w\)
+if there are nonnegative masses \(p_A\) on \(L_i\), of positive
+total mass, satisfying
+\begin{equation}\label{eq:eleven-support}
+ w_i\sum_{A\in L_i}p_A(2^{|Z\cap A|}-1)
+ \ \le\ \left(\sum_{A\in L_i}p_A\right)\sum_{j\in Z}w_j
+\end{equation}
+for every \(Z\subseteq V\setminus\{i\}\) containing no \(A\in L_i\)
+as a proper subset.  Lemma~\ref{lem:eleven-static} gives FC if all
+points are supported at a common \(w\).  Support persists on adding
+triples to a link, by assigning them zero mass.  It also persists
+on increasing any weights other than \(w_i\).
+
+Call \(i\) \emph{bad} if it lacks support at the all-ones vector.
+The distinction between the fixed masses in
+\eqref{eq:eleven-support} and the source-dependent test of
+Lemma~\ref{lem:eleven-weak} matters here.  The argument below uses
+the following fixed-mass assertion.
+
+\begin{lemma}\label{lem:eleven-rigid}
+If \(i\) is bad and \(|L_i|\ge7\), some pair lies in every member
+of \(L_i\) with at most one exception.  An exception contains exactly
+one point of the pair.
+\end{lemma}
+
+\begin{proof}
+Write \(L=L_i\), \(m=|L|\), and normalize the masses to sum to one.
+At unit weights the empty set and singleton tests are automatic.
+Any \(Z\) of size at least three containing no member of \(L\)
+has every coefficient at most three.  For a pair it suffices that
+the total mass through the pair be at most \(1/2\), since the other
+coefficients are at most one.  For \(A\in L\) the required test is
+\begin{equation}\label{eq:eleven-triple}
+ 4p_A\ \le\
+ 2\sum_{B\in L:\,|B\cap A|=1}p_B+
+ 3\sum_{B\in L:\,B\cap A=\varnothing}p_B .
+\end{equation}
+
+Join two members of \(L\) in a graph if they meet in at most one
+point.  Members through a given pair are independent.  On a cycle,
+uniform mass on its vertices passes every pair test, and each vertex
+has two neighbors to give \eqref{eq:eleven-triple}.  Thus the graph
+is a forest.  A largest independent set \(I\) has size
+\(k\ge\lceil m/2\rceil\ge4\).  Its triples meet pairwise in two
+points.  Starting with \(abc,abd\), every further triple of \(I\)
+contains \(ab\) or is \(acd\) or \(bcd\).  Either of the latter
+precludes any \(abu\) with \(u\notin\{c,d\}\).  Hence \(I\) consists
+of triples through a pair, called a star, or is the collection of
+all four triples on four points.
+
+Each triple outside \(I\) is adjacent to at least \(k-2\) members
+of \(I\).  For a star, maximality rules out containing the pair, and
+a triple meeting only one point of the pair can use at most two
+leaves.  For the four triples on four points, an outsider contains
+at most two of the four points, and any pair occurs twice.  Hence
+\[
+              (m-k)(k-2)\le m-1,\qquad
+              (m-k)(k-3)\le k-1 .
+\]
+If \(k\ge6\) there is at most one outsider.  If it misses both
+points of the pair, choose two star triples disjoint from it.
+Use masses \(4,3,3\), respectively, divided by ten.  The core pair
+has left side \(18/10\) in \eqref{eq:eleven-support}, every other
+pair lies in mass at most \(4/10\), and \eqref{eq:eleven-triple}
+holds by \(16\le18\) and \(12=12\).  This leaves only the claimed
+possibilities.
+
+For \(k=5\) the bounds force \(m=7\).  All six graph edges cross
+from the two outsiders to \(I\), three per outsider.  Each outsider
+therefore uses a core point and two star leaves.  Their pairs of
+leaves must be disjoint, since otherwise they have two common
+neighbors, forming a cycle.  But disjointness makes the outsiders
+adjacent, a contradiction.
+
+For \(k=4\) again \(m=7\).  There are six edges, all crossing from
+the three outsiders to \(I\), two per outsider.  Suppressing the
+degree-two outsiders in this tree gives a tree on \(I\).  Two
+disjoint edges of that tree would give adjacent outsiders.  Indeed,
+in the star case each outsider uses a core point and the leaves
+complementary to the endpoints of its edge.  In the four-point case
+label each triple of \(I\) by its omitted point.  Each outsider uses
+its two endpoint labels and one exterior point.  In either case
+disjoint edges give intersection of size at most one.
+
+Thus the tree on \(I\) is a star.  Give its center mass three, the
+other three vertices of \(I\) mass one each, and the three outsiders
+mass two each, all divided by twelve.  At each vertex the neighbor
+mass is twice its own, giving \eqref{eq:eleven-triple}.  An independent
+set containing the center has mass at most \(6/12\).  One avoiding
+the center has at most \(2/12\) from each outsider and its
+corresponding leaf together.  This proves the pair tests and
+contradicts badness.
+\end{proof}
+
+\subsection*{The finite checks}
+
+Suppose \(\mathcal G\) is non-FC and consists of \(24\) four-sets
+on \(V\).  Every subfamily is non-FC on its support, since the same
+deficient extension works.  On deleting labels we retain just the
+sets avoiding those labels.  In particular the tests below apply at
+every partial construction, including restrictions with isolated
+points.
+
+The inputs from Lemma~\ref{lem:eleven-bases} are upper lists.  Only
+coverage is required.  The first three tests expand each list under
+all permutations of the indicated labels and check membership of
+the entire restricted family.  A bit position stands for a four-set
+in increasing order of its numerical mask.  Compressing a label set
+to consecutive positions in increasing order preserves that order.
+\[
+\begin{array}{c|c|r}
+ \text{labels}&\text{number of sets tested}&\text{labeled entries}\\ \hline
+ 7&\ge5 &665\,021\\
+ 8&\ge9 &468\,020\\
+ 9&\ge13&2\,618\,280
+\end{array}
+\]
+The nine-label list used here has \(40,5,14\) representatives with
+\(13,14,15\) sets, respectively.  In particular this proof does not
+need the exact classification at those sizes.
+
+Two further tests use an invariant.  For each member \(A\) of a
+restriction, record the histogram of \(|A\cap B|\) as \(B\) varies
+over the restriction.  A hash of the multiset of histograms must
+occur among the corresponding hashes in the upper list.  We use
+this test on eight labels at sizes seven and eight, with \(9201\)
+and \(4322\) input rows, and on ten labels at sizes \(18\) and
+\(19\), with \(31\) and four input rows.  A hash collision can only
+retain extra cases.  On adding a four-set, the checker tests the
+newly affected seven-, eight- and nine-label restrictions.  The
+ten-label test is used at the end of the low-degree search.
+
+Orbit comparisons use the full family.  Sort labels by degree and
+then by the multiset of pairs consisting of a label's degree and its
+codegree with the given label, including the diagonal.  Distinguish
+marked labels individually and keep them fixed.  Within each tied
+class permute the labels in all ways and minimize the sorted list of
+four-set masks lexicographically.  Permuting unused labels among
+themselves makes no change.  The classes are invariant under
+isomorphism, and equality of the resulting lists exhibits an actual
+relabeling.  When extending a marked family, every extension can be
+carried along the permutation to its representative.
+
+Several steps fill a prescribed number \(r\) of remaining positions
+from a pool of four-sets.  Let the deficit of a label be the positive
+part of its required degree minus its present degree.  Each deficit
+must be at most \(r\), and their sum on a specified set of labels
+at most \(cr\) if each available four-set meets it in at most \(c\)
+places.  For \(r>0\), every label at deficit \(r\) must occur in
+every choice.  Remove choices failing that requirement or a current
+restriction test.  If some deficit is positive, order the remaining
+pool with all choices through a label of largest deficit first.
+Branch on each of these choices in turn, passing just the subsequent
+pool to that branch.  With no deficit branch over the whole pool in
+the same way.  Every completion has a first choice in this order,
+necessarily in the initial group when a deficit is positive.  This
+proves coverage even when the pool is reordered recursively.
+
+\subsection*{Deleting a point of minimum degree}
+
+By \(F(10)=20\) the minimum degree \(d\) is at least five.  For
+\(d=5,6\), delete a point of degree \(d\) and start from each
+ten-label representative of size \(24-d\).  Restore the deleted
+point using \(d\) choices from the \(\binom{10}{3}=120\) triples on
+the old labels.  Require final degree at least \(d\) there, with
+\(c=3\) in the deficit bound.  The counts before and after testing
+the remaining ten-label restrictions are
+\[
+\begin{array}{c|r|r|r|r}
+ d&\text{bases}&\text{completions}&\text{passing}&\text{orbits}\\ \hline
+ 5&4&16&4&1\\
+ 6&31&5882&3838&760
+\end{array}
+\]
+The single orbit is that of \(\mathcal H\).  For each of the \(760\)
+other orbits the checker verifies a common positive weight vector and
+masses satisfying \eqref{eq:eleven-support} at every point.  These
+\(4\,634\,656\) inequalities prove FC by
+Lemma~\ref{lem:eleven-static}.
+
+\subsection*{Deleting a bad point and an anchor}
+
+Assume from now on that \(d\ge7\).  There is a bad point \(x\) by
+Lemma~\ref{lem:eleven-static}.  By Lemma~\ref{lem:eleven-rigid},
+the four-sets through any such \(x\) have the form
+\[
+    \{x,a,b,j\}\quad(j\in J), \qquad
+    \text{possibly also }\{x,a,y,z\}.
+\]
+Call \(a,b\) the anchors and the eight other labels outside
+\(\{x,a,b\}\) the leaves.  The set \(J\) and the two distinct
+exceptional labels \(y,z\) are drawn from the leaves.  They may
+overlap.  Write \(e\in\{0,1\}\) for the number of exceptions,
+\(s=|J|+e\) for the degree of \(x\).  Thus \(7\le s\le9\).
+
+First suppose deleting some such \(x\) and either anchor retains
+\(m\ge13\) sets.  Use each nine-label base of size \(m\), choose the
+surviving anchor in all nine ways, and place all \(s\) sets through
+\(x\).  Try every \(J\) of the required size.  With an exception
+try both roles of the surviving anchor and all \(\binom82\) pairs
+of leaves.  This gives
+\[
+       59\cdot9\left(\binom8s+56\binom8{s-1}\right)
+\]
+placements for each \(s\).  The remaining \(24-m-s\) sets must each
+consist of the restored anchor and a triple of old labels.  Fill
+them by the preceding search, imposing degree seven on the old
+labels with \(c=3\).  Omitting any final degree test on the restored
+anchor only enlarges the search.
+\[
+\begin{array}{c|r|r|r}
+ s&\text{placements}&\text{passing at placement}&\text{completions}\\ \hline
+ 7&836\,856&18\,382&0\\
+ 8&238\,419&434&0\\
+ 9&29\,736&0&0
+\end{array}
+\]
+
+It follows that for every bad \(x\), deleting \(x\) together
+with either anchor retains at most twelve sets.  All sets through
+\(x\) contain \(a\), and exactly \(e\) avoid \(b\).  Hence
+\begin{equation}\label{eq:eleven-anchor}
+                 d(a)\ge12,\qquad d(b)\ge12-e .
+\end{equation}
+In particular no anchor of a bad point is bad, since every bad
+point has degree at most nine.
+
+\subsection*{Combining changes of weights}
+
+For a bad point \(x\) call a vector \(w\) a \emph{proposal} if it
+is obtained from the unit weights by increasing only weights at
+its anchors and if it supports \(x\) and every point whose weight
+has been increased.  Suppose every bad point has a proposal.
+Take the coordinatewise maximum of these proposals.  At any point
+of increased weight use a proposal attaining the maximum there.
+Its support persists since all other weights have only increased.
+Every bad point still has weight one by \eqref{eq:eleven-anchor},
+so it can use its own proposal.  Every remaining point retains its
+unit support.  Lemma~\ref{lem:eleven-static} now contradicts the
+choice of \(\mathcal G\).  Fix, therefore, a bad point \(x\)
+admitting no proposal.
+
+When \(e=0\), assigning both anchors weight \(3/2\) supports \(x\)
+with equal masses on its \(s\) triples.  Indeed the pair \(ab\)
+has coefficient three, each other pair belongs to at most one
+triple, and on a link triple the mean coefficient is \(3+4/s\le4\).
+All remaining tests follow as in Lemma~\ref{lem:eleven-rigid}.
+At least one anchor fails at these weights.  Name such an anchor
+\(a\).  When \(e=1\) retain the convention that \(a\) is the anchor
+in the exception.
+
+The next search uses a finite table of supports.  In each record
+the checker verifies \eqref{eq:eleven-support} for one center among
+\(a,b,x\), enumerating all admissible \(Z\).  After division by the
+weight of \(x\), every leaf has weight one and both anchor weights
+are at least one.  The key consists of the center, its incident
+sets up to a permutation fixing \(a,b,x\), and the normalized
+weights.  This is enough because the other sets play no role in
+\eqref{eq:eleven-support}.  Different centers can use different
+permutations of the leaves, all of which preserve the weight vector.
+
+Discard a partial family if these records supply a proposal, using
+one common choice of weights.  In the case \(e=0\) also discard
+a partial family supporting \(a\) at the balanced weights \(3/2\)
+on both anchors.  Every such exclusion persists on adding sets.
+A missing record causes no exclusion.  In all, \(4602\) records
+give \(2\,669\,336\) checked inequalities.
+
+\subsection*{Completing the two anchor links}
+
+Mark \(a,b,x\) individually.  Start with all sets through \(x\),
+choosing \(J\) up to leaf permutations and trying every pair
+\(y,z\) when \(e=1\).  Work in increasing order of family size,
+retaining one representative per marked orbit.  Apply the support
+tests and the restriction tests above.  Use degree targets from
+\eqref{eq:eleven-anchor} at the anchors and seven elsewhere, with
+\(c=4\) in the deficit bound.
+
+First add arbitrary new four-sets containing \(a\) and avoiding
+\(x\), one at a time.  At each step where \(d(a)\ge12\), record
+the possibility that the link of \(a\) is complete.  Continue
+the search from the same step as well.  Starting from each recorded
+possibility, repeat with sets through \(b\) avoiding \(a,x\).
+At this stage one can stop when \(d(b)\ge12-e\) and at least
+thirteen sets have been placed, because at most eleven further
+sets can lie on the eight leaves by the eight-label list.
+
+Each completed family decomposes into precisely the initial sets
+through \(x\), the two successive groups just described, and the
+sets on the leaves alone.  Recording all possible stopping points
+therefore suffices.  The resulting numbers of marked orbits are
+\[
+\begin{array}{cc|r|r}
+ e&s&\text{first link complete}&\text{both links complete}\\ \hline
+ 0&7&124&279\\
+ 0&8&30&42\\
+ 1&7&11&15\\
+ 1&8&6&8\\
+ 1&9&0&0
+\end{array}
+\]
+
+For each of the \(344\) possibilities in the last column let \(h\)
+be the number of sets still required.  If \(9\le h\le11\), try
+every labeled eight-point catalogue entry of size \(h\).  There
+are \(16\,559\,900\) assignments without an exception and
+\(465\,360\) with one.  Only \(9256\) meet the degree bounds, all
+in the first group, and all fail the restriction tests.  If \(h<9\),
+fill the remaining positions from the \(\binom84=70\) four-sets of
+leaves by the deficit search.  There are \(86\,260\) recursive
+calls and no completion.  This excludes minimum degree at least
+seven.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:unique-eleven}]
+The searches leave only \(\mathcal H\) up to relabeling, and the
+deficient extension proves it is non-FC.  If a family of size
+\(25\) were non-FC, deleting any one member would give a copy of
+\(\mathcal H\).  Since $\mathcal H$ has two points of degree eight, Lemma~\ref{lem:deleteone} would give
+\[
+          50=17a_8+9a_9.
+\]
+This forces $a_8\equiv4\pmod9$, although $a_8\le2$. This proves $F(11)=25$.
+\end{proof}
+
+\subsection*{Reproducing the finite checks}
+
+In the eleven-label replay directory, with the supplied
+\texttt{data} subdirectory, compile and run the standalone C++20
+program, for example with
+\begin{verbatim}
+clang++ -std=c++20 -O3 verify.cpp -o verify.exe
+.\verify.exe
+\end{verbatim}
+The small input lists require the coverage statement of
+Lemma~\ref{lem:eleven-bases}.  The remaining inputs are checked in
+this replay.  A subset \(A\) is encoded as \(\sum_{i\in A}2^i\).
+The file \texttt{lift11.txt} records \(\mathcal H\).
+In \texttt{positive.txt} each family is followed by its eleven
+weights and the masses for each link in point order.  In
+\texttt{local.txt} the center and the eleven weights precede the
+family and the masses at that center.  Masses follow the order of
+the incident sets in the record.  Both files use integer data.
+For full certificates the weights and masses are at most \(10^6\).
+For local certificates they are at most \(360\) and \(10^8\),
+respectively.  In \eqref{eq:eleven-support} each side is bounded by
+ten times the largest weight times the sum of at most \(24\) masses.
+This is below \(2^{49}\) in either case.  The verification uses
+signed 64-bit arithmetic for these inequalities and requires no
+optimization software.

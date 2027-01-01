@@ -1,0 +1,79 @@
+\section{Average overlap with the other triples}
+
+The choices shared by one pair of triples may be quite different from those
+shared by another pair. We can count these overlaps separately.
+
+\begin{theorem}\label{thm:pairaverage}
+Suppose $\T$ contains a pattern $\pp$ in Table~\ref{tab:charges}.
+Put $V_0=\bigcup\pp$ and $m=\abs\pp$. For each $T\in\pp$ define
+\[
+ d_T=\abs{S_T},\qquad
+ b_T=\frac{1}{m-1}\sum_{U\in\pp\setminus\{T\}}
+       \abs{(S_T\cap S_U)\setminus V_0}.
+\]
+If $3d_T+2b_T\ge21$ at every $T\in\pp$, then $\G$ is FC.
+\end{theorem}
+
+\begin{proof}
+Use the weights of Lemma~\ref{lem:tables}. As in the proof of
+Theorem~\ref{thm:mixed}, it suffices to consider the generators arising
+from $\pp$. A leaf $y$ outside $V_0$ has profile
+$P=\{T\in\pp:y\in S_T\}$. We will give it a single price $p(P)$ such that
+\begin{equation}\label{eq:profilebound}
+ 21(m-1)p(P)\ \ge\
+ \big(3(m-1)+2(\abs P-1)\big)\max_{T\in P}w(T).
+\end{equation}
+The case $P=\pp$ uses exactly the pooling argument of
+Theorem~\ref{thm:mixed}, at price $5\max_T w(T)/21$.
+That argument is valid for every such leaf concurrently.
+The other centers still have all positive incidences supported on $V_0$
+together with at most the center itself.
+
+For a nonempty proper profile take the largest of the following prices,
+using just the corresponding incidence masses at $y$.
+Each $T\in P$ offers $w(T)/7$ on $T+y$ by \eqref{eq:seven}.
+For each distinct pair $T,U\in P$ put $h=2^{\abs{T\cap U}}-1$ and take
+\[
+ x_T=\frac{7w(T)-h w(U)}{49-h^2},\qquad
+ x_U=\frac{7w(U)-h w(T)}{49-h^2}.
+\]
+Assign these masses to $T+y,U+y$ respectively. The pair price is
+\[
+ x_T+x_U=\frac{w(T)+w(U)}{7+h}.
+\]
+The two equations $7x_T+h x_U=w(T)$ and
+$h x_T+7x_U=w(U)$ give equality on the two triple tests.
+
+Here are the remaining finite checks by substitution from
+Table~\ref{tab:charges}. Each $x_T,x_U$ is nonnegative. For each nonempty
+$J\subseteq T\cup U$ with neither $T$ nor $U$ a proper subset of $J$, check
+\[
+ (2^{\abs{J\cap T}}-1)x_T+(2^{\abs{J\cap U}}-1)x_U\le w(J).
+\]
+This gives \eqref{eq:alloc} at $y$ by intersecting its test set with
+$T\cup U$. Other incident generators can only remove tests.
+For each nonempty proper profile take the maximum of the singleton and pair
+prices above and check \eqref{eq:profilebound}.
+The accompanying integer checker performs both loops.
+No optimization over incidence masses is needed.
+
+Each interior leaf of $T$ contributes at least $w(T)/7$ by
+\eqref{eq:seven}. Each exterior leaf contributes at least this amount
+plus $2(\abs P-1)w(T)/(21(m-1))$. Summing the latter bonuses counts
+each overlap with $T$ once. Thus the leaves of $T$ pay at least
+$(3d_T+2b_T)w(T)/21\ge w(T)$, as required in Lemma~\ref{lem:pay}.
+\end{proof}
+
+\begin{corollary}\label{cor:pairoverlap}
+For all FC triple systems, require at least $k$ choices per triple
+and at least $c$ choices outside the original triple support in common
+to each pair of triples, where $0\le c\le k$. The exact condition for a
+universal FC guarantee is $3k+2c\ge21$.
+\end{corollary}
+
+\begin{proof}
+Choose a pattern by Long's classification. Every $b_T$ in
+Theorem~\ref{thm:pairaverage} is at least $c$.
+The examples for necessity in Theorem~\ref{thm:mixed} have $c$ choices
+common to the whole system, hence to each pair.
+\end{proof}

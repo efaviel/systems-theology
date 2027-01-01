@@ -1,0 +1,97 @@
+\begin{lemma}\label{lem:small-hubs}
+Let \(n\ge13\), with distinguished points \(a,b,x,c\) and remaining
+points \(W\). Start with \(abxc\) and the two arms \(abxi,abci\)
+for each \(i\in W\), omitting \(\ell\) of these sets. Allow \(r=0,1\)
+further sets, the one such set \(B\), when present, containing
+\(b\), avoiding \(a\), and meeting \(\{x,c\}\). Add a family \(H\)
+on \(W\cup\{c\}\). Suppose the resulting four-uniform family has
+minimum degree at least seven and at least \(2n-6\) sets meeting
+the four distinguished points. If it is non-FC then
+\(d_H(c)\ge4-r\).
+\end{lemma}
+
+\begin{proof}
+Put \(d=d_H(c)\). We have \(d\ge1+\ell-r\).
+Suppose \(d\le3-r\), so \(\ell\le2\).
+At most one point of \(W\) has neither arm. Call it uncovered.
+Use the virtual triples \(abx,abc\), each with at least
+\(n-4-\ell\ge7\) leaves in \(W\) priced at least 3, paying the triple
+prices of at most 16 below. When mass \(M\) is divided uniformly
+among \(k\) actual links the bounds on a singleton, a pair in
+\(j\) links and a full link are
+\(M,(1+2j/k)M,(3+4/k)M\), respectively. All other admissible
+tests cost at most \(3M\).
+
+First take \(r=0\). Price \(a,b,x,c\) at \(3,3,2,4\).
+At each anchor give the virtual triples masses \(1,2\) in order.
+At \(x,c\) give the respective virtual triple mass 2.
+This leaves demand 2 at \(c\). A covered point of \(W\) can
+use one arm of mass 1, reserving 1 at \(c\) if that arm uses
+\(c\), or both of mass \(3/4\) each, reserving \(3/2\) at \(c\).
+We subtract the reservation before the test on \(H\).
+All splits among the selected \(H\)-links below are uniform.
+
+For \(d=1\), all arms are present. Price \(W\) at \(14/3\).
+The sole \(H\)-link at \(c\) costs 14 on its triple. At each
+point in \(W\) use masses \(13/20,23/20\) on the \(x,c\) arms.
+The triple costs are 8 and 10. Put the remaining \(43/15\)
+on three links of \(H-c\), available by degree seven, on disjoint
+support from the arms. Their pair and triple bounds are
+\(43/5,559/45\).
+
+For \(d=2\), price the at most one point with a single arm at
+3 and all other points of \(W\) at \(7/2\). Use both \(H\)-links
+at \(c\) for the remaining 2, with triple bound 10. Each point of
+\(W\) uses its one or two arms as above and four \(H\)-links for
+the remaining 2. The triple bound is 8. The only pair with
+residual price below 6 consists of \(c\) and the single-arm point.
+It occurs at most twice, so costs at most 4.
+
+For \(d=3\) with every point covered, price \(W\) at 3, use
+one arm per point and use three \(H\)-links for the remaining 2
+at each point, including \(c\). The pair and triple bounds
+are \(6,26/3\). If \(y\) is uncovered, give it weight \(12/5\)
+and all others in \(W\) weight \(18/5\). Again use three \(H\)-links
+at \(c\), since every pair has weight at least 6 and every
+triple at least \(48/5\). At \(y\) use three \(H\)-links with
+pair and triple bounds \(36/5,52/5\) and neighbors of weight
+at least \(18/5\). Every other point in \(W\) has both arms
+and uses them at masses \(13/20,23/20\) as for \(d=1\).
+At least two of its five or more \(H\)-links avoid \(c\).
+Give two such links mass \(9/10\) each. Their pair and triple
+bounds are \(27/5,9\).
+
+Now take \(r=1\). Price \(W\) at 3 except for an uncovered
+point of price 2 if present. For \(d>0\) take any \(D\in H\)
+containing \(c\). For \(d=0\), omit \(D\) and swap \(x,c\) if
+necessary so that \(x\in B\), possible since \(H\) avoids both
+and all arms are present. The table gives masses at each
+distinguished point on \(abx,abc,B,D\) in order, omitting
+nonincidences. Divide each row by the indicated denominator
+\(m\). Prices are the sums of the masses.
+\[
+\begin{array}{ccr|cccc}
+d&B\cap\{b,x,c\}&m&a&b&x&c\\ \hline
+>0&bx &4 &(8,9)&(6,9,4)&(10,4)&(12,4)\\
+>0&bc &16&(26,36)&(26,28,16)&44&(41,9,14)\\
+>0&bxc&3 &(7,8)&(6,7,3)&(9,4)&(9,3,3)\\
+0&bx &16&(30,24)&(21,24,18)&(33,18)&39\\
+0&bxc&29&(51,51)&(42,42,27)&(60,33)&(60,33)
+\end{array}
+\]
+The prices dominate \(3,3,2,4\) when \(d>0\), and \(3,3,2,2\)
+otherwise. When every point is covered and \(d>0\), use one arm
+and three \(H\)-links for the remaining 2 at each point in \(W\).
+In all other cases each covered point has both arms, so use them
+at \(3/4\) each, then four \(H\)-links for \(3/2\), available by
+degree seven. The pair bound \(9/2\) fits even with an uncovered
+point and the reservation at \(c\). When \(d=0\) no \(H\)-link
+involves \(c\). The uncovered point, if present, uses three
+\(H\)-links for its 2.
+
+The companion \texttt{HubCases.py} checks the finite local tests
+on arms and on the table, covering all overlaps of \(B,D\) outside
+the distinguished points and all positions of the lower price.
+It verifies 139 allocations and \(2\,474\) nonempty admissible
+inequalities. This gives the required FC certificates.
+\end{proof}

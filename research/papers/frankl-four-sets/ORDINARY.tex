@@ -1,0 +1,371 @@
+\subsection{Allocations on paths}
+
+\begin{lemma}[Path components]\label{lem:ordinary}
+Suppose each double component meets a member of \(\G\) meeting
+\(R\) and containing no core of a double component.
+For each path \(C=P_j\) suppose we can choose \(m\) members
+meeting \(C\) and containing no core of \(C\), where
+\[
+\begin{array}{c|ccccc}
+ C & P_0 & P_1 & P_2 & P_3 & P_4 \\ \hline
+ m & 13 & 16+\min(k,2) & m(r)&16&7
+\end{array}
+\]
+Here \(k\) counts the missing extensions of the unique core of
+\(P_1\), and \(r\) counts the internal members containing a core of
+\(P_2\), with \((m(0),\ldots,m(4))=(16,15,14,12,12)\).
+Then \(\G\) is FC.
+\end{lemma}
+
+\begin{proof}
+Designate all the cores. We construct prices and masses satisfying
+\eqref{eq:alloc}, so Lemma~\ref{lem:closure} suffices. At each
+point take the maximum of its price offers and the masses of one
+attaining offer. A check of any offer needs only lower bounds on
+the other prices, since the right sides increase with these prices.
+Our offers supporting higher prices use only already specified
+lower bounds. We check the starting prices on the paths against
+the full collection of offers at the end.
+
+Call the \(m\) chosen members for each path its selected sets.
+At an isolate \(v\) we first make a possible adjustment. Of the
+13 traces \(E-v\), if one meets at least 11 others in two points,
+discard that trace and use \(m=12\). In either case each remaining
+trace meets at most \(m-3\) others in two points. To see this
+after a discard, any two distinct traces have at most eight
+traces meeting both in at least two points. For instance, for
+\(abc,abd\) at most six traces contain \(ab\), since \(vab\)
+is not a core, and only \(acd,bcd\) are left. With one common
+point the bound is four, and with none it is zero. At least
+12 traces met the discarded trace in at least two points, counting
+that trace itself. Hence at most nine traces can meet any other
+one in at least two points.
+
+For a path \(C\) and \(v\in C\), let \(d_y\) count selected sets
+through \(v,y\) for \(y\ne v\). Any triple through \(v\) occurs
+in at most six selected sets. Indeed a seventh occurrence would
+give a core of \(C\), excluding all its occurrences from selection.
+
+\smallskip\noindent
+\textit{Prices on double components.}
+All points of \(R\) will have price at least three.
+Call a member meeting both \(R\) and a double component and
+containing no triple of a double component a crossing.
+For each crossing take its actual set and the triples of the double
+components touched. Using price three on its points in \(R\),
+the first finite check gives prices at least one on these double
+components and at least two on their points in the crossing.
+It takes the one, two or three points outside \(R\), partitions
+them by component, and tries each trace avoiding triples.
+Within a component the two initial twins and the two terminal
+twins may independently be swapped, and components of equal
+trace size may be sorted by type and trace.
+This gives 852 arrays. Maximum prices cover all double components
+by hypothesis.
+
+We next guarantee, for every \(v\in C\) and every \(y\ne v\),
+\[
+   w_y\ge b(d_y),\qquad
+   b(d)=
+   \begin{cases}
+    1& d\le2,\\
+    2& d=3,\\
+    3& d\ge4 .
+   \end{cases}
+\]
+Only \(y\) in a double component \(D\) needs attention.
+Of its \(d_y\) incidences at most \(r\) are not crossings, where
+\(r\le2\) is the number of triples of \(D\) through \(y\).
+Indeed such an incidence consists of \(v\) and one of those triples.
+This proves the middle bound. For the last one use \(4-r\) crossings
+through \(v,y\), expressed as \(vyij\). Use price three on \(v\),
+two on the other points outside \(D\), and allow assignments within
+\(D\) on its triples and on these actual sets.
+A second finite check always gives an offer of at least three at \(y\),
+possibly using just a subset of the crossings.
+
+Here are details of the enumeration for this check. Fix the type
+of \(D\) and \(y\) up to the twin swaps. Starting from the empty
+graph, adjoin a pair \(ij\) on old points or up to two new points,
+excluding repetitions and sets \(vyij\) containing a triple of \(D\).
+Fix \(D,v\) and canonically relabel the remaining points by trying
+all permutations. Skip any graph having a one-edge deletion
+already certified, since that offer still works. For all others
+check the supplied candidate and carry every unsuccessful case
+to the next size. No case remains at size \(4-r\). Including
+additional unused checks with \(v\) inside the component, the
+table contains \(257,22,2\) candidates at the three sizes.
+
+\smallskip\noindent
+\textit{Path prices.}
+Use the cores of \(C\). For \(P_2\) also use \(\min(r,3)\)
+of its \(r\) internal members containing cores. Up to relabeling,
+the extra members are none, \(1234\), either \(1234,1235\) or
+\(1234,1345\), or \(1234,1235,1345\).
+
+For each selected set \(E\) put \(P=E\cap C\). The third check
+supplies prices \(w_i^E\ge3\) on \(C\) and masses \(a^E\)
+on the cores, extra members and trace \(P\). It takes every
+nonempty trace of size at most four avoiding cores of \(C\).
+The counts are \(1,6,24,83,227\) in path order, with a further
+\(4\cdot24\) cases for the extra members.
+For \(\abs P<4\) the test at \(i\) allows proper supersets of
+\(P-i\) unless forbidden by a core or extra member. In this case
+the mass \(\delta_{iP}=a^E_{iP}\) on the trace at \(i\in P\)
+is at most four. At \(P_0\) it equals three, and for \(P_2\)
+with one, two or three extra members it is at most
+\(42/13,12/5,17/30\), respectively. Write \(\delta\) for the
+applicable bound.
+
+Transfer each trace mass to its actual member \(E\) and average
+the \(m\) assignments. This gives the provisional path prices.
+For an admissible test \(S\) at \(v\), put \(Y=S\cap C\),
+\(Z=S\setminus C\). For \(E\) through \(v\) write
+\(\ell=\abs{P\cap Y}\), \(h=\abs{E\cap Z}\). Compared to the
+verified test on \(Y\), the extra cost before averaging is
+\(\delta_{vP}2^\ell(2^h-1)\), zero when \(h=0\).
+A full hit \(\ell+h=3\) requires \(S=E-v\), so occurs at most once.
+
+\smallskip\noindent
+\textit{Additional exterior offers.}
+Suppose the provisional price of \(v\) is at least \(W\ge3\).
+For \(x\in Z\) and \(d=d_x\ge4\) the \(d\) sets through \(v,x\)
+give a simple graph on their other two points with maximum degree six.
+A point of graph degree \(k\) has price at least \(b(k)\ge k/2\).
+Define the available price at \(x\) by
+\[
+ Q_d(W)=\max\left(3,\min\left\{
+ \frac d3,\ W,\ \frac{W+d/2}{3},\
+ \frac{d(W+b(i)+b(j))}{d+2(i+j+1)}
+   \ \bigg|\ 1\le i\le j\le6,\ i+j-1\le d
+ \right\}\right).
+\]
+Here the index restriction applies to the last terms only.
+If the price exceeds three, put the same mass \(Q_d(W)/d\)
+on each of the \(d\) sets at \(x\).
+Without \(v\), a test costs the sum of the selected graph degrees
+plus the induced edge count, multiplied by this mass. The induced
+count is at most half the degree sum, and the mass is at most
+one third. With \(v\) and independent graph points of degree sum
+\(r\le d\), the cost \(Q_d(W)(1+2r/d)\) is at most \(W+r/2\)
+by the two endpoint comparisons. With \(v\) and a graph edge,
+admissibility forces just these three points. The last terms
+give exactly this check for endpoint degrees \(i,j\).
+
+For the path \(P_1=T\), if \(T+x\) is present we may include
+it in the graph at \(x\) to obtain \(Q_{d+1}(W)\).
+The degrees of the two other points of \(T\) stay at most six,
+since otherwise a different core through \(v\) would occur.
+Both points have price at least three.
+
+\smallskip\noindent
+\textit{The two long paths.}
+For \(P_3,P_4\) divide each extra cost equally among its
+\(h>0\) tested exterior points. At \(x\in Z\) sum the resulting
+fees \(c=\delta_{vP}2^\ell(2^h-1)/h\) over the \(d=d_x\)
+incidences, giving \(L\), and put \(I=\sum (w_v^E-3)\) on
+these incidences. The provisional price at \(v\) is at least
+\(3+I/m\). If \(L\le m b(d)\), the point is paid.
+Otherwise the check gives \(d\ge4\) and \(L-BI\le mA\)
+for every affine term \(A+B(W-3)\) inside the minimum for
+\(Q_d(W)\). Thus the offer pays \(L/m\).
+
+For clarity, the finite comparisons maximize \(c-B(w_v^E-3)\)
+over the projected arrays and intersection sizes. Without a full hit
+take \(d\) times the maximum for \(\ell+h\le2\). With one, add the
+maximum for \(\ell+h=3\), at most \(\min(10,d-1)\) copies of the
+maximum for \(\ell+h\le2\), and fill the remaining slots using
+\(\ell+h=1\). Indeed the two other points of the full hit each
+occur at most six times with \(v,x\), using two slots in that hit.
+The same calculation with \(B=0\) checks the first alternative.
+
+\smallskip\noindent
+\textit{Removing points of small degree.}
+On \(P_0,P_1,P_2\) we have \(m\ge4\delta\). Remove first
+from \(Z\) the points of degree \(d\le3\) and price at least
+two. The decrease of the extra cost per removal is at most
+\(2(d+1)\delta\le2m\) before averaging, since only in the full
+hit can one incidence cost more than \(2\delta\).
+
+A remaining point of degree below four has degree at most two,
+and occurs with \(v\) only in sets consisting of \(v\) and a
+double-component core. Without a full hit through it, removal
+costs at most \(4\delta\le m\). A full hit through it means the
+test is just such a core. If one core point has price at least
+three, offer its other two points \(3/2\) simultaneously, entirely
+on the core. These offers support each other, since the two other
+prices sum to at least \(9/2\) and each is at least \(3/2\).
+A first removal now costs at most \(6\delta\le3m/2\).
+Otherwise remove all three points together. Besides the full hit
+there are at most three further incidences, all on other cores of
+that double component with leaf \(v\). At most one such core
+meets the given core twice. The total cost is therefore at most
+\((7+4)\delta\le3m\), as required.
+
+Write \(Z\) for the remaining exterior points and \(s=\abs Z\).
+All now have \(4\le d_x\le m\) and price at least three.
+For \(s=0\) the internal checks suffice. For \(s\ge4\) no full hit
+is possible and the extra cost per set is at most twelve.
+
+At an isolate a single point costs at most \(3m\) and two cost
+at most \(3(m+12)\le6m\), since they occur together at most six
+times. Three without a full hit cost at most \(9m\).
+With a full hit, at most \(m-3\) other traces meet the full trace
+in two points. This gives cost at most \(3(m+6+2(m-3))=9m\).
+
+\smallskip\noindent
+\textit{Counting the remaining hits.}
+We are left with \(P_1,P_2\) and \(1\le s\le3\).
+Put \(\eta=\abs Y\), and count all selected sets through \(v\)
+meeting \(Z\), according to
+\[
+\begin{array}{c|rrrr}
+ \text{count} & f & a & b & t\\ \hline
+ (\ell,h) & (\eta,s),\ \eta+s=3 & (1,1) & (0,2) & (0,1).
+\end{array}
+\]
+Thus \(f\) counts full hits, allowed only when \(\eta+s=3\).
+The bounds used are
+\[
+\begin{gathered}
+ f\le1,\qquad a\le(6-f)\eta s,\qquad
+ b\le(6-f)\binom{s}{2},\qquad f+a+b+t\le m,\\
+ 4s\le D=\sum_{x\in Z}d_x=sf+a+2b+t\le ms .
+\end{gathered}
+\]
+The bounds on \(a,b\) use the six occurrences per pair with \(v\).
+For \(P_1\) we have \(\eta\le1\) since \(s>0\).
+If \(m=16,17\), use also \(a\le\eta(5s+m-16-2f)\).
+Indeed for all but at most \(m-16\) points \(x\in Z\), the
+extension \(T+x\) is present and consumes one of the six slots.
+
+From each counted extra cost subtract the slack in its verified
+internal test on \(Y\), replacing negative results by zero.
+Let \(L\) be the sum of these fees, and \(W\) a lower bound
+on the provisional price at \(v\). It suffices that
+\[
+ L\le m\min\left\{\sum_{i=1}^s Q_{d_i}(W)
+         \ \bigg|\ 4\le d_i\le18,\quad \sum_i d_i=D'\right\}.
+\]
+Here \(D'=D\), except at \(P_1\) with \(m=16,17\) where we
+include the additional extension at \(s-(m-16)\) eligible points,
+giving \(D'=D+s-(m-16)\).
+We give the finite calculation below. Every case requiring more
+than this comparison has \(s=3\), or \(s=2,\eta=1\).
+
+\smallskip\noindent
+\textit{Offers from pairs.}
+For \(s=3\) take the three exterior points as a triangle, and
+for \(s=2,\eta=1\) use the two exterior points and the point of
+\(Y\). On each triangle pair count the selected sets through \(v\)
+meeting the triangle in just this pair. Exclude full hits.
+Fix an exterior point \(x\) of the triangle, and call the other
+two points \(p,q\), of prices at least \(A,B\), respectively.
+Use the two lists of lengths \(u,r\) counted on \(xp,xq\).
+The sets are \(vxpy\) and \(vxqy\), respectively, with \(y\)
+outside the triangle and distinct within each list.
+Each such last point has price at least two. This is automatic
+on \(R\) and on crossings. Otherwise the three points besides
+\(v\) form a double-component core. The two triangle points have
+price at least three each and support price two on their core at
+the last point.
+
+Offer \(Q=uH+rK\) at \(x\) using mass \(H\) on each set of
+the first list and \(K\) on each of the second. Put \(l=\min(u,r)\).
+With \(0\le H,K\le1\), sufficient inequalities for \(i,j=0,1\) are
+\[
+\begin{aligned}
+ i uH+j rK+l\big((1+i)H+(1+j)K-2\big)_+ &\le iA+jB,\\
+ Q+2i uH+2j rK+\mathbf1_{i=j=0}l(2H+2K-2)_+ &\le W+iA+jB,\\
+ Q+2(uH+2H+K)&\le W+A+2\quad(u>0),\\
+ Q+2(rK+2K+H)&\le W+B+2\quad(r>0).
+\end{aligned}
+\]
+Here \(z_+=\max(z,0)\), and \(i,j\) indicate tested partners.
+Without \(v\) a last point in only one list costs at most two
+and at most \(l\) last points occur in both lists. This gives
+the first line. With \(v\) but no partner tested together with
+its last point, a common last point can occur only if both
+partners are absent, giving the second line. Otherwise the test
+is exactly \(v\), one partner and one last point, giving the last
+two lines.
+
+If both lists occur take \(uH/Q\) successively equal to
+\(1/4,1/2,3/4\) and maximize \(Q\) subject to these inequalities.
+An empty list has mass zero and the other carries the whole offer.
+For \(P_1\) where \(T+x\) is included in \(D'\), we can instead
+use just the sublists meeting \(T\) only at \(v\), replace \(W\)
+by \(W-1\) and add unit mass on \(T+x\). The two mates of \(v\)
+in \(T\) are unused by these sublists. Their prices of at least
+three each, together with the unit at \(v\), pay every test
+on this additional set.
+
+For \(s=3\) split \(b\) over the triangle pairs in sorted order.
+For \(s=2\) use \(b\) on the exterior pair and split \(a\)
+in sorted order over the other two pairs. Each pair count is
+at most \(6-f\), reduced to \(5-f\) on mixed pairs with the
+additional extension. Try each choice of the point skipped
+for \(m=17\) on \(P_1\). Begin with price three on each
+exterior point, using the internal bound \(V\) below if
+\(s=2\). Make three passes through the exterior points in
+order, taking the maximum with each new offer. We check that
+their final sum covers \(L/m\). For \(P_1\) try the ordinary
+lists first. When necessary also use the sublists, trying
+every distribution of their prescribed total over the pairs.
+
+\smallskip\noindent
+\textit{Short-path arithmetic.}
+For \(P_1\), a singleton trace gives masses \(4,2\) on the
+trace and core at its point. A two-point trace gives masses
+\(3,3/2\) at each of its points. Other points have mass
+three on the core. Let \(j,k'\) be the numbers of singleton
+traces among the \(b,t\) hits respectively. Substitution yields
+\[
+\begin{aligned}
+ W &= 3+\frac{3}{2m}\big(a+b+t+f+j+k'+(1-\eta)f\big),
+ & V &= 3+\frac{3}{2m}(a+f),\\
+ L &=
+ \begin{cases}
+ 28f+9b+3t+3j+k' &\eta=0,\\
+ 18f+6a+(15b+3t+7j+3k')/2 &\eta=1 .
+ \end{cases}
+\end{aligned}
+\]
+For example a singleton trace hitting twice outside when
+\(\eta=1\) costs \(12-(3-2)=11\). Trying all the count choices
+including \(0\le j\le b,\ 0\le k'\le t\) gives
+\(51\,641,65\,409,81\,532\) comparisons at \(m=16,17,18\).
+
+For \(P_2\) fix \(v,Y,s\). Discard \(Y\) containing a core
+or extra member minus \(v\) incident at \(v\), since \(s>0\).
+For each projected array with \(v\in P\) and each
+\(1\le h\le\min(s,4-\abs P)\) record in the appropriate hit
+class the pair
+\[
+ \left(
+ \left(\delta_{vP}2^\ell(2^h-1)-w^E(Y)
+      +\sum_{U\ni v}(2^{\abs{U\cap Y}}-1)a^E_{vU}\right)_+,
+ \quad w_v^E-3\right).
+\]
+For each count choice add \(f,a,b,t\) pairs from the respective
+classes, with repetition. At any stage discard a sum if another
+has at least its first coordinate and at most its second.
+Indeed for a total \((L,I)\) the price bound is \(W=3+I/m\)
+and all available offers increase weakly with \(W\).
+At \(s=2,\eta=1\) write \(Y=\{y\}\) and use
+\[
+ V=3+\frac{a M_1+f M_2}{m},\qquad
+ M_h=\min\{w_y^E-3:\{v,y\}\subseteq P,\ \abs P+h\le4\},
+\]
+omitting unused terms. The retained sums suffice even if the
+trace choices maximizing fees and minimizing this price differ.
+
+The companion \texttt{ordinary.py} checks all comparisons over
+integers and rationals using \texttt{ordinary\_data.json}.
+For \(P_2\), after skipping cases paid by the separate maximum
+fees at price three, it checks \(326\,220\) sums with no extra
+member and \(4\,786\) with one. With two or three extra members
+the separate bounds suffice. This finishes the exterior tests
+and hence verifies all provisional offers. Taking the attaining
+masses at every point proves the lemma.
+\end{proof}

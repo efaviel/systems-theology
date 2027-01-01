@@ -1,0 +1,114 @@
+\subsection*{Two stars with the same pair}
+
+\begin{lemma}\label{lem:twelve-double}
+Fix four distinct labels \(a,b,x,c\) among twelve and let \(Y\)
+consist of the nine labels outside \(a,b,x\). Consider 29 distinct
+four-sets consisting of
+\begin{itemize}
+ \item \(q\) of the 17 sets containing \(abx\) or \(abc\),
+ \item \(r\in\{0,1\}\) sets through \(b\) avoiding \(a\) and
+       meeting \(\{x,c\}\), and
+ \item a family \(H\) of \(h=29-q-r\) sets in \(Y\).
+\end{itemize}
+This family is FC.
+\end{lemma}
+
+\begin{proof}
+Suppose otherwise. By Lemma~\ref{lem:twelve-pair} each pair meets
+at least twelve members. Every point has degree at least six.
+Indeed, deleting a point of degree at most five would leave at
+least 24 sets. By Theorem~\ref{thm:unique-eleven} this means exactly
+24, with a further point of degree five, contrary to the pair bound.
+By Lemma~\ref{lem:eleven-bases} we have \(h\le15\). Thus \(q\ge13\).
+Each of \(abx,abc\) has at least \(q-8\ge5\) leaves.
+
+We use the virtual triple rule proved in Section~\ref{sec:twelve},
+with leaf condition \eqref{eq:twelve-leaves}. Give unit weight to
+each point of \(Y\setminus\{c\}\). Call such a point covered if it
+occurs in a selected star set. Each lies in at least three members
+of \(H\), since at most two star sets and one other set use it.
+
+First suppose all eight points are covered. Use the following
+assignments on the four distinguished labels, whenever applicable.
+The masses refer to incident generators before the center is
+removed.
+
+\begin{itemize}
+\item For \(r=0\) and \(d_H(c)\ge3\), use weights
+\((1,1,2/3,4/3)\) in order \(a,b,x,c\). At either anchor \(a,b\)
+use \(1/3,2/3\) on \(abx,abc\), respectively. At \(x\) put all
+its weight on \(abx\). At \(c\) put \(2/3\) on \(abc\) and
+\(2/9\) on each of three incident members of \(H\). The virtual
+pair \(ab\) there has disjoint support from the three triples.
+The latter cost at most \(2/3\) on a singleton, 2 on a pair,
+\(26/9\) on a selected triple and 2 on every other admissible
+subset. The pair alone costs at most 2 on its full support and
+\(2/3\) on either point. These bounds add on disjoint supports.
+The tests at the other three points follow immediately on the
+indicated pairs. Each virtual triple has price at most \(10/3\)
+and has at least four unit leaves.
+
+\item For \(r=1\), denote the extra member by \(R\). If
+\(d_H(c)>0\), take any \(U\in H\) through \(c\). Use the four
+generators \(abx,abc,R,U\). The intersection of \(R\) with the
+four labels is \(bx,bc\) or \(bxc\). Its number of outside points
+in common with \(U\) ranges from zero to two in the first two
+cases, and from zero to one in the last. The eight allocations
+in \texttt{prices.py} give \(w_a,w_b,w_x\ge1\), \(w_c\ge4/3\)
+and \(w_a+w_b+\max(w_x,w_c)\le5\).
+
+\item For \(r=1\) and \(d_H(c)=0\) we have \(h\le11\), so
+\(h=11,q=17\) and both stars are full. Exchange \(x,c\) if
+necessary so that \(R\) contains \(x\). The two remaining
+allocations in \texttt{prices.py} use just \(abx,abc,R\) and give
+\(w_a,w_b,w_x\ge1\), \(w_c\ge13/16\). Both triples cost at most
+four and have eight unit leaves each.
+\end{itemize}
+
+At each covered point choose its \(abx\) arm if possible,
+otherwise its \(abc\) arm. Put mass \(1/3\) on this arm and
+\(2/9\) on each of three incident members of \(H\). In the first
+case the supports are disjoint. The chosen arm costs at most
+\(1/3,1,7/3\) on one, two, three of its points, respectively.
+The preceding three-triple bounds apply on \(Y\), since a point
+of weight below one there cannot occur in a selected \(H\)-link.
+In the second case the only possible overlap is \(c\), of weight
+at least \(4/3\). A pair through \(c\) and outside \(abc\)
+costs at most \(1/3+2=7/3\). A pair in \(abc\) costs at most
+\(1+2/3\). A selected triple in the tail costs at most
+\(26/9+1/3\) if it contains \(c\), and \(26/9\) otherwise.
+The arm triple costs at most \(7/3+2/3\). All remaining singleton,
+pair and larger tests are bounded by one, two and three,
+respectively. This proves the local exclusions.
+
+For the finite complement, \(r=1\) with \(h\le12\) is already
+covered, since at most one star set is missing. For \(r=0,h=12\)
+the stars are full. If \(d_H(c)<3\), the sets avoiding \(c\)
+in \(H\) form a ten- or eleven-set family on eight labels.
+Use each such representative from Liu's list, then every choice
+of the remaining one or two triples at \(c\).
+
+For \(13\le h\le15\) use each of the \(40,5,14\) representatives
+respectively from Lemma~\ref{lem:eleven-bases}. Mark \(c\) in
+all nine ways and remove any \(h+r-12\) of the 17 star sets.
+Retain the cases with an uncovered point or with \(r=0\) and
+\(d_H(c)<3\). In every search require minimum degree six and
+the pair bound. For \(r=1\) ask only that some allowed \(R\)
+could meet both requirements, trying each \(b\) plus three points
+of \(Y\cup\{x\}\) that include \(x\) or \(c\).
+Then certify the 28-set subfamily without \(R\). The numbers of
+positive records are
+\[
+\begin{array}{c|rrrr}
+ &h=12&13&14&15\\ \hline
+ r=0&3&0&22&707\\
+ r=1&0&183&818&19\,499
+\end{array}
+\]
+Every remaining family passes Lemma~\ref{lem:eleven-static}.
+\end{proof}
+
+From \texttt{stars} run \verb|python -B check.py| using Python
+3.10 or later and a C++20 compiler. This verifies the ten local
+assignments on four centers by 669 inequalities and all \(21\,232\)
+positive records by \(298\,104\,041\) integer tests.

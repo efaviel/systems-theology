@@ -1,0 +1,88 @@
+\section{The threshold on ten labels}\label{ten:sec:main}
+
+\begin{theorem}[Computer-assisted]\label{ten:thm:main}
+The threshold on ten labels is $F(10)=20$.
+\end{theorem}
+\begin{proof}[Upper bound]
+Each of the four representatives of size nineteen in Lemma~\ref{lem:eleven-bases} has exactly two points of degree thirteen. By Lemma~\ref{lem:deleteone}, a non-FC family of twenty blocks would satisfy
+\[
+ 40=7a_{13}+14a_{14}.
+\]
+The right hand side is divisible by seven, a contradiction.
+\end{proof}
+
+An earlier DDF note~\cite{earlier} already gave the same threshold. A second proof in the preliminary ten-point paper~\cite{tenpre} selects a second deletion by counting pairs. The present argument uses the lists needed for eleven labels, which give the short divisibility test above.
+
+\subsection{Nineteen blocks with no abundant marked point}\label{ten:sec:lower}
+Number the marked points \(0,\ldots,9\) and represent a set \(X\) by the
+integer \(\sum_{j\in X}2^j\). The nineteen blocks in Liu's example
+\cite[Appendix D]{liu}, \cite{release} are
+\[
+\begin{aligned}
+\G=\{&15,23,27,39,43,71,75,135,139,240,\\
+     &263,267,368,432,519,523,624,688,848\}.
+\end{aligned}
+\]
+We construct the extension explicitly. Let \(V\) denote the ten marks and
+let \(\C\) consist of the unions of subfamilies of \(\G\), including the
+empty union. For \(i<4\) take \(K_i\) to be the sets of masks 7 and 11
+that contain \(i\). For \(i\ge4\) let \(K_i\) consist of the blocks through
+\(i\). Put
+\[
+ B_i=\{X\subseteq V:i\notin X\text{ or }K\subseteq X
+                       \text{ for some }K\in K_i\}.
+\]
+Each \(B_i\) is union-closed. A row containing \(i\) retains its required
+subset under union. The displayed blocks show that every block through
+\(i\) contains a member of \(K_i\), so \(\C\subseteq B_i\).
+
+For a family \(B\) on \(V\) set \(b_j(B)=2\abs{\{X\in B:j\in X\}}-\abs{B}\).
+The table gives all inputs for the count. To reproduce it, start at
+\(\{\varnothing\}\) and for each block \(g\) replace the current family
+\(A\) by \(A\cup\{X\cup g:X\in A\}\) to obtain \(\C\).
+For \(B_i\) use the defining test on masks 0 through 1023.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{4.1pt}
+\begin{tabular}{@{}crr*{10}{r}@{}}
+\toprule
+ & & &\multicolumn{10}{c}{\thdr{Balance at each marked point}}\\
+\cmidrule(l){4-13}
+\(B\)&\(\abs{B}\)&Copies&0&1&2&3&4&5&6&7&8&9\\
+\midrule
+\(\C\)&202&1&178&178&52&52&12&10&6&4&4&4\\
+\(B_0\)&704&286&$-320$&192&64&64&0&0&0&0&0&0\\
+\(B_1\)&704&286&192&$-320$&64&64&0&0&0&0&0&0\\
+\(B_2\)&640&104&128&128&$-384$&0&0&0&0&0&0&0\\
+\(B_3\)&640&104&128&128&0&$-384$&0&0&0&0&0&0\\
+\(B_4\)&764&44&60&60&20&20&$-260$&104&78&52&52&52\\
+\(B_5\)&738&32&66&66&22&22&130&$-286$&52&52&26&26\\
+\(B_6\)&725&23&69&69&23&23&117&65&$-299$&13&39&39\\
+\(B_7\)&699&16&75&75&25&25&91&91&13&$-325$&13&13\\
+\(B_8\)&712&15&72&72&24&24&104&52&52&26&$-312$&26\\
+\(B_9\)&712&15&72&72&24&24&104&52&52&26&26&$-312$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Add thirteen fresh points. A \emph{tag} is the trace of a row on these
+points. On the empty tag use \(\C\). Assign the 925 copies of the
+\(B_i\) in the table to different tags of size eight, possible since
+\(\binom{13}{8}=1287\). On each tag of size greater than eight use
+all of \(2^V\). Use no other rows. Two distinct size-eight tags unite to
+a larger tag. Equal tags use union closure of their slice, and an empty
+tag acts on every slice since \(\C\subseteq B_i\). Thus the extension
+is union-closed and contains \(\G\).
+
+The 1,093 full cubes have zero balance. Including them gives \(1,761,693\)
+rows. The vector of marked balances is
+\[
+ (-107,-107,-43,-43,-1,-55,-7,-165,-61,-61).
+\]
+The largest marked frequency is \(880,846\), strictly below half.
+Consequently \(F(10)\ge20\). The auxiliary points play no role in this
+inequality.
+
+
+The script \files{checks/ten/lower.py} verifies the full table, counts and strict deficits.

@@ -1,0 +1,161 @@
+\section{Exterior choices on bounded support}
+
+Write $L=\bigcup_{T\in\T} S_T$. In this section $L\cap V=\varnothing$,
+where $V=\bigcup\T$. The number of original points is $\abs{V\cup L}$.
+The points a witnessing extension may add are unrestricted.
+For a pattern on at least five points, the overlap bound just proved
+will suffice. The four-point pattern admits a stronger calculation.
+
+\begin{lemma}[A bound on each trace]\label{lem:trace}
+Fix a triple system $\pp$ on $V_0$ with exterior choices and give
+each core point $i\in V_0$ weight $w_i\ge0$, with positive total weight.
+For every exterior leaf $y$ choose nonnegative numbers $x_{yT}$ on its
+incident triples, put $p_y=\sum_T x_{yT}$, and assume
+\[
+ \sum_{T:y\in S_T}(2^{\abs{J\cap T}}-1)x_{yT}\le w(J)
+\]
+for $J\subseteq V_0$ containing no incident triple as a proper subset.
+
+For every union-closed $B\subseteq 2^{V_0}$ put
+\[
+ I_B(X)=\bigcap_{\substack{Z\in B\\Z\subseteq X}} Z\quad(X\in B),\qquad
+ D(B)=\sum_{X\in B}\big(w(V_0)-2w(X)+w(I_B(X))\big).
+\]
+For each $Y\subseteq V_0$ outside $B$, let
+$C_B(Y)=\{T\in\pp:Y=X\cup T\text{ for some }X\in B\}$.
+If every such $B$ satisfies
+\begin{equation}\label{eq:tracepayment}
+ D(B)\le\sum_{Y\notin B}\ \sum_{y\in\bigcup_{T\in C_B(Y)}S_T}p_y ,
+\end{equation}
+then the four-sets obtained from $\pp$ are FC.
+\end{lemma}
+
+\begin{proof}
+Fix a union-closed extension $\A$. For a trace $R$ outside $V_0$
+take $B=\{X\subseteq V_0:R\cup X\in\A\}$. This family is union-closed.
+At $R\cup X$ reserve the upper endpoints in $I_B(X)$.
+They are upper endpoints since deleting one of those points produces
+a smaller row with the same trace that cannot be actual.
+
+From a lower endpoint $(Z,y)$ of positive price send $x_{yT}$ to a
+minimal actual row between $Z+y$ and $Z\cup T+y$.
+At the receiving row $R\cup X$ the difference with $y$ removed is a
+nonempty subset of $T$. Every actual subrow containing $y$ must contain
+this difference, by taking its union with $Z$. Thus every point in the
+difference belongs to $I_B(X)$.
+Differences at distinct exterior centers are disjoint after removing
+their centers. Indeed a source at the other center contains $y$ and
+would omit a point forced by $y$.
+At a fixed center let $J$ be the union of these differences with $y$
+removed. If an incident triple lies in $J$, the corresponding generator
+is an actual subrow containing $y$, forcing $J$ into that triple.
+For fixed $T$ at most $2^{\abs{J\cap T}}-1$ arrivals are possible,
+since the difference determines the source. The assumed inequality
+therefore pays all exterior lower endpoints out of the reservations.
+
+For every term on the right of \eqref{eq:tracepayment},
+$R\cup Y$ is absent while $R\cup Y+y$ is actual by a generating
+four-set. Hence $y\notin R$. The resulting upper endpoint determines
+$y,R,Y$, so it is counted only once. Summing \eqref{eq:tracepayment}
+over traces and using the reservations gives
+\[
+ \sum_{i\in V_0} w_i(\ell_i-h_i)+\sum_{y\in L}p_y\ell_y
+ \le \sum_{y\in L}p_y h_y .
+\]
+This rules out strict rarity of every point of the generators.
+\end{proof}
+
+\begin{lemma}\label{lem:fourcore}
+Five exterior choices per triple suffice for M1, on any number of points.
+\end{lemma}
+
+\begin{proof}
+Use core weights one on $123,124,134$.
+Price a private leaf at $3/7$ and a leaf shared by two or three triples
+at $4/7$. For the latter choose any two incident triples and send $2/7$
+on each. This is allowed by the pair tests in
+Theorem~\ref{thm:pairaverage} after rescaling the M1 weights to one,
+since the equal split there gives $3/10\ge2/7$ per incidence.
+
+For the trace calculation label the three triples by $1,2,3$.
+Record the nonempty cause sets $C_B(Y)$ with multiplicity.
+Call a list exceptional if it is $\{i\},\{j\},\{i,j\}$ for distinct
+$i,j$ in any order. The following is a direct count on a four-point cube.
+\[
+\begin{array}{c|rrrrrr}
+ \text{number of nonempty cause sets} &0&1&2&3\text{ ordinary}&3\text{ exceptional}&4\\
+ \text{number of traces} &1593&1879&972&181&228&107\\
+ \max D(B)&0&2&4&6&8&8
+\end{array}
+\]
+To reproduce the count, loop over all $2^{16}$ subfamilies $B$ of the
+cube and discard each having $X,Z\in B$ with $X\cup Z\notin B$.
+For each $X\in B$ add $4-2\abs X+\abs{I_B(X)}$ to the deficit,
+intersecting all subrows of $X$ in $B$ to obtain $I_B(X)$.
+For each of the three triples $T$ insert its index into the entry at
+$X\cup T$ if this row is absent. Count the nonempty entries.
+
+Each nonempty entry pays at least $15/7>2$.
+In an exceptional list the three entries pay for $S_i,S_j,S_i\cup S_j$,
+where $S_i,S_j$ are the two choice sets.
+A point in just one set occurs twice at price at least $3/7$.
+A point in both sets occurs three times at price $4/7$.
+The combined payment is therefore at least
+$6(\abs{S_i}+\abs{S_j})/7\ge60/7>8$.
+This proves \eqref{eq:tracepayment}, and Lemma~\ref{lem:trace} applies.
+\end{proof}
+
+\begin{theorem}\label{thm:exteriorsupport}
+Among FC triple systems extended using only exterior choices, let
+$N_{\rm ext}(k,c)$ be the least original support size allowing a non-FC
+extension by four-sets, with at least $k$ choices per triple and $c$
+common to all triples, where $0\le c\le k$. The same answer holds if
+only $c$ common choices per pair are required.
+For $3k+2c\ge21$ the answer is infinity. Otherwise it is
+\[
+\begin{array}{c|rrrrrr}
+ k&1&2&3&4&5&6\\
+ N_{\rm ext}(k,c)&5&6&8&9&13&16 .
+\end{array}
+\]
+\end{theorem}
+
+\begin{proof}
+The infinite entries follow from Corollary~\ref{cor:pairoverlap}.
+Every FC system contains a pattern on at least four points, so the
+support has size at least $4+k$. Equality requires the four-point
+pattern M1 and $k$ choices common to all triples. We show below that
+three common choices on M1 force FC. This gives the lower bounds
+$8,9$ for $k=3,4$.
+
+For $k=5,6$, M1 is excluded by Lemma~\ref{lem:fourcore}.
+A system on at least five points with original support at most $12$
+for $k=5$, or $15$ for $k=6$, has at most $7$ or $10$ exterior
+points respectively. Every pair of choice sets therefore shares at
+least $3$ or $2$ points respectively, so Corollary~\ref{cor:pairoverlap}
+proves FC.
+
+The three-common-leaf calculation for M1 was given in Section~\ref{sec:flows}. It uses $1,687$ branch nodes on the seven-point cube.
+
+\smallskip\noindent\textbf{Realizations.}
+For $k=1,2$ take M1 with $k$ common choices.
+For each point use the test consisting of the half cube missing that
+point and all supersets of its incident generators. The multiplicities
+per point, in the order of the center $1$, each of $2,3,4$, and each
+exterior point, are $(2,1,2)$ and $(143,75,52)$ respectively.
+The resulting balances per point in the same order are
+$(-7,-3,-7)$ and $(-3,-1,-1)$.
+The equal-size tags of the sharpness construction realize these strict
+balances in an ordinary union-closed extension after sufficient repetition.
+
+For $k=3,4$ use M2 with $k$ common choices as in Lemma~\ref{lem:sharp}.
+For $k=5,6$ take the three M2 choice sets
+\[
+ C\cup D,\quad C\cup E,\quad C\cup E ,
+ \qquad C,D,E\text{ pairwise disjoint},\qquad
+ (\abs C,\abs D,\abs E)=(2,3,3)\ \text{or}\ (1,5,5)
+\]
+respectively. These give original support sizes $13,16$.
+At the first tip in Theorem~\ref{thm:paircover}, the score is
+$2(24/25)+3(4/7)<4$ or $24/25+5(4/7)<4$, respectively. Hence both families are non-FC.
+\end{proof}

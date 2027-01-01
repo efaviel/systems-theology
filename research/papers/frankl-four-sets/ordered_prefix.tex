@@ -1,0 +1,133 @@
+\subsection{An ordered prefix in every maximum family}
+\label{sec:orderedprefix}
+
+Here a maximum family on \(n\) labels means a non-FC family of
+\(F(n)-1\) distinct four-sets. We retain the labels, including
+any unused ones. Call a double component \emph{clean} if it meets
+no crossing, in the terminology of Lemma~\ref{lem:ordinary}.
+Thus the clean components are exactly those to which
+Lemma~\ref{lem:double} applies. Write \(B\to A\) when every core
+of \(B\) extends to every point of \(A\).
+
+\begin{theorem}\label{thm:orderedprefix}
+Every maximum family on \(n\ge50\) labels admits the following
+reduction. While at least 50 labels remain, there is a unique
+double component \(A\) such that the members meeting \(A\) are
+precisely
+\begin{enumerate}
+\item the \(u_a\) internal members present on \(A\), and
+\item all sets \(T\cup\{x\}\) with \(T\) a core of \(A\) and
+\(x\) any remaining label outside \(A\).
+\end{enumerate}
+Here \(a=\abs A\) is four or six and \(u_4=1,\ u_6=2\).
+Deleting \(A\) leaves a maximum family on the remaining labels.
+At most one step has size six. The final family has between
+44 and 49 labels.
+\end{theorem}
+
+\begin{proof}
+By the strictness at the end of the proof of
+Theorem~\ref{thm:stabilization}, the odd deletion in
+Proposition~\ref{prop:deletion} is impossible in a maximum
+family at these orders. Its proof therefore supplies a clean
+component.
+
+For every clean \(A\), Lemma~\ref{lem:double} bounds its incident
+count by \(a(n-a)/2+u_a\). Its complement supports a non-FC
+family. For \(a=8\), two successive four-point constructions in
+Lemma~\ref{lem:stablifts} would add \(4(n-8)+10\) members to
+a maximum on that complement, exceeding the bound. For \(a=4,6\)
+the corresponding construction attains the bound. Hence equality
+holds and the restriction to the complement is maximum.
+
+In particular all internal and path counts in
+Lemma~\ref{lem:double} are attained. Every core of \(A\) extends
+to every point of \(R\). Moreover \(\sum_{D\ne A}z_{AD}=0\),
+since the bound on additional members uses at most half this sum.
+Thus each other double component \(D\) satisfies exactly one of
+\(A\to D\) and \(D\to A\), and no further members meet \(A\).
+
+We show that \(B\to A\) with \(A\) clean forces \(B\) clean.
+The following local assignment will also exclude directed cycles.
+Write \(123,124\) for the initial cores of \(A\) and \(abc,abd\)
+for those of \(B\). Given prices at least one on \(a,b,c,d\),
+offer prices
+\[
+                (27,27,21,21)/5
+\]
+on \(1,2,3,4\). At each of \(1,2\) put mass \(12/5\) on each
+initial core of \(A\), and at \(3,4\) put \(18/5\) on the
+respective core. At each of the four points \(x\) add \(3/10\)
+on each of \(abc\cup\{x\}\) and \(abd\cup\{x\}\).
+
+In \eqref{eq:alloc} the costs on \(A\) and \(B\) use disjoint
+prices. At \(1\) the three singleton costs within \(A\) are
+\(24/5,12/5,12/5\), and the pair costs are \(48/5,48/5,24/5\)
+in lexicographic order. At \(3\) the two relevant singleton costs
+are \(18/5\) each and the pair costs \(54/5\). Symmetry covers
+\(2,4\). On \(B\) the maximum costs on one, two or three of the
+four indicated labels are respectively \(3/5,9/5,3\).
+All these costs are covered. Larger intersections with the
+respective incident neighborhoods are inadmissible.
+
+If \(B\) meets a crossing, take the assignment for that crossing
+from the proof of Lemma~\ref{lem:ordinary}. It gives price at
+least one throughout \(B\), uses no point of \(A\), and requires
+prices three on the points of the crossing in \(R\). Use the
+preceding assignment on the first four points of \(A\). At each
+required \(y\in R\) put \(3/2\) on each of
+\(123\cup\{y\},124\cup\{y\}\). The maximum singleton and pair
+costs are three and nine. A triple equal to either core costs
+fifteen, exactly its price, and another triple costs at most nine.
+This supplies the required prices. Give zero to all remaining
+points. Lemma~\ref{lem:closure} gives a contradiction, proving
+the implication.
+
+The clean components form a tournament. A directed cycle would
+allow the same local assignment simultaneously at each component
+on the cycle, using its predecessor. The four prices at every
+step exceed one, so all the tests hold. Giving zero elsewhere
+again contradicts Lemma~\ref{lem:closure}. This nonempty acyclic
+tournament has a unique source. Every predecessor of a clean
+component is clean, so the source sends a full direction to every
+other double component. The incident count already proved gives
+the two stated properties. Conversely any double component with
+these properties is clean and must be that source.
+
+Repeat on the restricted family, recomputing the components.
+A four-point step preserves \(X\) and a six-point step raises
+\(X\) by \(5/2\) on passage to the smaller family. Two sixes
+with any intervening fours would therefore contradict
+monotonicity of \(X\) along a residue class. The final size
+bounds follow from the stopping rule.
+\end{proof}
+
+The ordered parts are determined as sets of labels. The theorem
+does not prescribe the internal pair of members at a six-point
+step or classify the remaining small maximum families.
+
+\begin{corollary}\label{cor:orderedexact}
+Suppose \(X(t)=e_t\) for every \(t\ge24\).
+For \(n\ge33\), let \(h\in\{29,30,31,32\}\) be congruent to
+\(n\) modulo four. Up to relabeling, the maximum families on
+\(n\) labels correspond bijectively to those on \(h\) labels
+by successive four-point constructions.
+\end{corollary}
+
+\begin{proof}
+At \(n\ge33\) every odd loss in Proposition~\ref{prop:deletion}
+exceeds \(2e_{n-a}-2e_n\). Indeed the difference is at most
+two, and the only loss as small as two occurs at \(n=33\)
+with \(a\equiv3\pmod4\), when the difference is zero.
+The six-point loss of five is also strict. All comparisons use
+orders at least 24. Hence the preceding proof applies down to
+33 with only four-point steps. Conversely each four-point
+construction preserves maximality by the assumed equality and
+periodicity of \(e_t\). In the enlarged family of order \(n\)
+the two listed triples on the new labels have at least \(n-4\)
+leaves each. Each other triple on those four labels has at most
+one leaf, and a triple meeting both parts has at most two.
+The new labels therefore form a \(D_2\) component, necessarily
+the source. Since an isomorphism preserves the unique source,
+successive deletions recover the original isomorphism class.
+\end{proof}

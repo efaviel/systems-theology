@@ -1,0 +1,16 @@
+\section{Small orders and a deletion identity}\label{sec:counts}
+
+A four-set in the prescribed family will also be called a \emph{block}. The degree of a point is the number of blocks containing it. We first give a test for the situation in which an enumeration at one size makes the next size unnecessary.
+
+\begin{lemma}[Deleting one block]\label{lem:deleteone}
+Suppose every non-FC family of $m-1$ blocks on $n$ labels has exactly $b$ points of degree $d$. If there is a non-FC family of $m$ blocks on these labels then
+\[
+             mb=(m-d)a_d+(d+1)a_{d+1}
+\]
+for nonnegative integers $a_d,a_{d+1}$.
+\end{lemma}
+\begin{proof}
+Let $a_j$ count the points of degree $j$ in the larger family. Each of its $m$ one-block deletions is non-FC. A degree-$d$ point survives at that degree on deleting any block avoiding it, and a degree-$(d+1)$ point drops to degree $d$ on deleting any incident block. These are the only possibilities.
+\end{proof}
+
+Both $F(10)$ and $F(11)$ will follow from this identity. The four candidates at size nineteen on ten labels have the same number of points of degree thirteen. On eleven labels we find a unique family at size twenty-four, and its points of degree eight suffice. Thus the computations stop at the examples just below the asserted thresholds. The key step is to prove that the smaller lists cover every way a family could fail to be FC.

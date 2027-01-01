@@ -1,0 +1,72 @@
+\subsection*{Deleting a tip and an anchor}
+
+\begin{lemma}\label{lem:thirteen-pair}
+Suppose a non-FC family of \(35\) distinct four-sets on thirteen
+labels has a tip \(x\) with anchors \(a,b\). Thus its blocks
+through \(x\) are \(k\) arms \(xabj\), with at most one
+exception meeting \(ab\) in exactly one point. Then at least
+\(12\) blocks meet \(\{x,a\}\), and likewise for \(\{x,b\}\).
+\end{lemma}
+
+\begin{proof}
+Let \(d\) be the degree of \(x\), and \(s\) the number of
+blocks through \(a\) avoiding \(x\). Every subfamily is non-FC
+on its support, since the same deficient extension witnesses it.
+Theorem~\ref{thm:twelve} gives minimum degree at least seven,
+so \(6\le k\le10\). By Theorem~\ref{thm:unique-eleven},
+\(d+s\ge11\). If equality holds, deleting \(x,a\) gives
+the unique family \(\mathcal H\) of size \(24\) on the eleven
+remaining labels \(W\). We show that the number of possible
+blocks through \(a\) avoiding \(x\) is then strictly less than
+\(10-k\), although
+\[
+ s=11-d\ge10-k.
+\]
+
+We give the exhaustive calculation. First mark \(b\in W\)
+and a \(k\)-subset \(D\) of \(W\setminus\{b\}\). Form
+\[
+ \mathcal J=\mathcal H\cup\{xabj:j\in D\}.
+\]
+Only these blocks are needed at this stage, regardless of
+the possible exception. Use the group of \(96\) independent
+permutations within the five classes defining \(\mathcal H\)
+in Theorem~\ref{thm:unique-eleven}. Each preserves the base.
+To identify markings, minimize the joint image of \((b,D)\)
+over this group in a fixed order. Equal minima give an
+actual relabeling, so it suffices to retain one marking per orbit.
+A positive record for \(\mathcal J\) certifies FC by
+Lemma~\ref{lem:eleven-static}, ruling out the marking.
+The counts are
+\[
+\begin{array}{c|rrrrr|r}
+ k&6&7&8&9&10&\text{total}\\\hline
+ \text{markings}&201&138&71&25&5&440\\
+ \text{positive records}&180&130&69&25&5&409\\
+ \text{remaining}&21&8&2&0&0&31
+\end{array}
+\]
+
+For each remaining marking test all \(165\) additions
+\(aU\) with \(U\in\binom W3\). Reject an addition if four
+labels in \(W\) are avoided by it and by at least \(15\)
+blocks of \(\mathcal J\). This would give at least \(16\)
+blocks on nine labels, contrary to Lemma~\ref{lem:eleven-bases}.
+This removes \(105\) of the \(5\,115\) additions.
+The remaining additions give \(1\,833\) orbits under the
+respective stabilizers of \(b,D\), with \(D\) fixed setwise.
+Of these, \(1\,822\) have positive records for
+\(\mathcal J\cup\{aU\}\). Counting all members of each
+uncertified orbit gives \(14\) possible additions in total.
+Six markings at \(k=6\) and one at \(k=7\) have two each,
+and the remaining markings have none. Thus each marking has
+fewer than \(10-k\) possible additions. This is the required
+contradiction, and either anchor can be named \(a\).
+
+The accompanying integer verifier generates the marked families
+and the additions. At each positive record it normalizes the
+integer masses at every point to sum to its weight, and checks
+\eqref{eq:eleven-masses} for every admissible subset by clearing
+the denominator. The two stages check \(13\,054\,873\) and
+\(56\,636\,937\) inequalities respectively.
+\end{proof}

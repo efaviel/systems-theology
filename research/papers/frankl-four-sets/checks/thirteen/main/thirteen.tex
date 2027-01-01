@@ -1,0 +1,260 @@
+\section{The threshold on thirteen labels}\label{sec:thirteen}
+
+\begin{theorem}[Computer-assisted]\label{thm:thirteen}
+We have \(F(13)=35\).
+\end{theorem}
+
+The lower bound is Lemma~\ref{lem:thirteen-lower}. Suppose that a
+non-FC family \(\mathcal G\) consists of \(35\) distinct
+four-sets on thirteen labels. Every point has degree at least
+seven by Theorem~\ref{thm:twelve}. Use the terminology of
+Section~\ref{sec:twelve} and its mixed support criterion including
+\eqref{eq:twelve-leaves}. All finite local tests here are replayed
+by \texttt{verify13.py}.
+
+At a tip \(x\) with anchors \(a,b\), write \(k\) for the number
+of arms \(xabj\) and \(d\) for its degree. Thus \(6\le k\le10\)
+and \(d=k\) or \(k+1\). The anchors are unique since distinct
+triples through \(x\) occur together in at most one block.
+On the ten remaining labels \(L\) take the graph \(H\) of
+pairs \(ij\) with \(abij\in\mathcal G\). Put \(t=|H|\), let
+\(U,R\) be the triples on \(L\) occurring with \(a,b\)
+respectively, and let \(h\) count blocks in \(L\). The degree
+of \(a\) after removing \(x\) is \(s=t+|U|\).
+By Lemma~\ref{lem:thirteen-pair} and the ten-label bound,
+\begin{equation}\label{eq:thirteen-count}
+   d+s\ge12,\qquad 35=d+s+|R|+h,\qquad h\le19 .
+\end{equation}
+The same applies with the anchors interchanged.
+
+\paragraph{Ordinary points with twelve neighbors.}
+The ordinary-point calculation of Section~\ref{sec:twelve}
+allows twelve neighbors. Its fixed probability argument does
+not use the size of the support. Repeating the generation of
+unresolved links with up to twelve positions still gives
+\(3,12,50,111\) types at sizes \(2,3,4,5\), leaving the same
+eight ordinary five-triple types for the weighted source tests.
+Thus the same \(45\) certificates cover the same \(8101\)
+weight vectors. We will also use this calculation at non-tips
+when every neighbor can be given the lower bound \(16\), or
+when just one neighbor has smaller weight, occurs once, and
+its two companions have weights at least \(18,20\) respectively.
+In the latter case use lower bounds \(12,18,20\) there and
+\(16\) elsewhere. These satisfy all the incidence and weight
+conditions of the ordinary-point calculation.
+
+
+\subsection*{Full stars with small residual degree}
+
+First take \(s=1\), forcing \(d=11,k=10\), or \(s=2,\ k=10\)
+with \(x\) pure and \(U\ne\varnothing\). Here \(|R|\ge4\).
+Every \(y\in L\) co-occurs at most twice with \(x\) and at most
+four times with \(a\), too few to be anchored at either. If \(y\) is a tip,
+its \(xaby\) is therefore its exception and its anchors are \(b,z\)
+for \(z\in L\). Use virtual \(xab\) and all such \(ybz\).
+In both assignments below each of these triples weighs at most
+\(63\), covered by six leaves of weight at least \(13\) each.
+
+For \(s=1\) give all points weight 16 except \(b\) of weight 20 and
+\(a\) of weight 17 if the \(x\)-exception uses \(a\).
+
+\begin{itemize}
+\item At \(b\) take \(ax\) with mass 10 and three triples from \(R\)
+  of mass \(10/3\) each. On the disjoint supports the pair costs
+  30 and the three-triple bounds are \(10,30,130/3\) on a
+  singleton, pair and selected triple. Other admissible sets cost
+  at most 30 on those triples.
+\item At \(x\) use \(ab\) and the exception with \(x\) removed.
+  The two checks distinguish which anchor the exception uses.
+  A tip \(y\in L\) uses \(bz\) and \(xab\), the same test with
+  the shared anchor of weight \(20\).
+\item If the exception uses \(b\), at \(a\) take \(bx\) with the one
+  other triple. This is either the same center check if the triple
+  uses \(b\), or the disjoint one-\(U\) check. Otherwise use
+  \(bx\), the exceptional link \(xuv\), and the one other triple
+  at \(a\). That triple uses \(b\) or not, and meets \(u,v\) in
+  zero, one or two points, giving the six shared checks.
+\item All other points have weight \(16\) with every neighbor at least \(16\).
+  Use the ordinary-point test above. This permits tips also to
+  be anchors.
+\end{itemize}
+
+For \(s=2,\ k=10\) with \(x\) pure and \(U\ne\varnothing\) give
+\(x,a,b\) weights \(13,18,21\) and all others 16. Use \(ab\) at
+\(x\), and at \(a\) take \(bx\) and one outside triple in \(U\).
+Use \(bz,xab\) at each tip \(y\in L\). Both checks pass.
+At \(b\) use \(ax\) with mass \(31/3\) and three triples of \(R\)
+at \(32/9\) each. This costs 31 on \(ax\), and on the three triples
+the previous bounds become \(32/3,32,416/9\).
+At a remaining ordinary point the only weight below 16 is \(x\),
+appearing just once with \(a,b\). The lower bounds in the
+ordinary-point test above apply, as required.
+
+\subsection*{The simultaneous weights}
+
+Now \(s\ge2\) for every ordered choice \(x,a,b\). If \(a\) were
+also a tip, its own triple would occur on at least five arms \(xabj\).
+Thus that triple is \(xab\), forcing \(s\le1\). For
+\(k=10,h\ge18,t\ge3\), use the full-star direct
+exclusion in Section~\ref{sec:twelve}.
+It needs a full star, three graph edges and three blocks inside
+\(L\) through each leaf, available since \(h-15\ge3\).
+
+Use the same weights of 12 for pure tips, 15 for other tips, 16
+for ordinary points and initially 18 for anchors. Where every edge
+through \(a\) contains \(b\), block \(a\) if one of these holds.
+
+\begin{enumerate}
+\item \(t\le4\), or \(t=5,\ k\le7\).
+\item \(H\) is a star centered at \(c\).
+\item \(H\) is a star centered at \(c\) plus one extra edge, and
+   \(x,c\) are pure tips with anchors \(a,b\).
+
+\end{enumerate}
+Choose one such cause for each blocked anchor, giving Rule 1
+priority. There is no four-edge modification here.
+A blocked anchor has weight \(16\) with its
+unique partner at 20. Uniqueness follows from at least six arms and
+disjointness of anchors and tips. Two partners cannot both be blocked.
+Otherwise every edge touching either contains both. Rule 1 gives at
+most \(\max(10+4,7+5)+19=33\) edges. Rule 2 is excluded by
+Lemma~\ref{lem:thirteen-double}. In Rule 3 there are at most 20 pair edges and 15 others,
+so equality forces both stars full. The two-pure-tip exclusion of
+Section~\ref{sec:twelve} applies since every
+other point has at least two incidences on the remaining nine labels.
+A raised partner may choose any one of its blocked anchors.
+
+Every anchor pair weighs at least 36 and the shared anchor of an
+exception at least 18. Six leaves at weight 12 pay any virtual \(xab\).
+Thus the tip allocations of Section~\ref{sec:twelve} still work.
+At each ordinary point a pure tip occurs once at most with
+both its anchors. An exceptional tip occurs at most twice, any
+repeated pair using it includes its high shared anchor, and two
+tips in one triple must share a high anchor in their exceptions.
+Every triple thus weighs at least \(48\). Every triple using a
+lowered anchor contains its raised partner. These are exactly the
+conditions of the ordinary-point calculation.
+
+\subsection*{Anchors of weight eighteen}
+
+If \(a\) has two partners take two disjoint virtual pairs of mass
+nine. Otherwise let \(b\) be its unique partner of weight at least
+18 and put \(V=bx\). An outside triple in \(U\) weighs at least 45
+since any pure tip needs both its anchors in it. Two such triples,
+or one and a graph edge not contained in it, work by
+the local tests of Section~\ref{sec:twelve}. If there is one triple and
+all graph edges are inside it, \(1\le t\le3\). For three edges,
+or two with exceptional \(x\), use the local tests of Section~\ref{sec:twelve}.
+
+\paragraph{One or two nested graph edges.}
+
+There remain \(t=1\), and \(t=2\) with pure \(x\). In the
+first \(d\ge10\) and \(x\) is exceptional by the earlier exclusion
+of a full pure star with \(s=2\) and \(U\ne\varnothing\). In the second \(d=k\ge9\). Thus \(k\ge9\) in both.
+Every actual \(xab\)-leaf \(j\) has codegrees at most two with \(x\)
+and at most \(s+2\le5\) with \(a\). If a tip, its exception must
+therefore be \(xabj\) and its shared partner \(b\). Thus no such
+leaf in the triple of \(U\) is a tip. At most one omitted point is
+left. Give that point weight floor 12 at \(t=1\). At \(t=2\) the
+graph covers the triple, so an omitted point in it cannot be pure.
+The only possible common anchor pair from its outside edge and
+graph edge uses \(a\), impossible by codegree. Give it floor 15.
+The two nested checks in \texttt{verify13.py} exhaust all
+three placements.
+
+\paragraph{No outside triple and the exception uses the anchor.}
+
+Write \(xij\) for the exceptional link at \(a\). Neither \(i\) nor \(j\)
+can be pure, since \(x\) cannot be an anchor and \(a\) has only
+partner \(b\). At \(t\ge3\) use the local tests of Section~\ref{sec:twelve}.
+At \(t=2\) we have \(d\ge10,\ k\ge9\). As above every actual
+\(xab\)-leaf has weight at least 15, rising to 16 if in \(i,j\)
+since its extra occurrence misses \(b\).
+
+If an omitted point \(y\) belongs to \(ij\) and is a tip, its
+\(xij\) incidence is exceptional. Neither \(x\) nor \(a\) can
+be its anchor by codegree. Thus its other endpoint is its shared
+high anchor worth at least 18. If \(y\) is elsewhere allow weight
+12, with one refinement. When the two graph edges form a path
+with endpoint \(y\), and the middle point \(v\) belongs to \(i,j\),
+a pure \(y\) needs \(b,v\) as anchors. Then \(v\) cannot be blocked
+since it occurs in \(axij\) without \(b\). Thus either \(y\) has
+weight at least 15 or \(v\) at least 18. The 189 two-graph
+exception tests try adjacent and disjoint edges, every placement
+of \(i,j\) on old vertices and two fresh positions, and the
+omitted point on those vertices or a new one.
+
+\paragraph{Every block through \(a\) contains \(b\).}
+
+We have \(t\ge5\) and \(k\ge8\) when \(t=5\). The graph is not
+a star. Use the graph allocations in Section~\ref{sec:twelve}.
+A pure graph vertex with anchors \(a,b\) has graph degree at least
+six, so the arm selections there all apply. If \(H\) is a star
+centered at \(c\) plus one extra edge, use the extra-edge case of
+the same proof. Four leaves of \(abc\) arise only when \(t=5\)
+and \(c\) is omitted from \(xab\). Then at most one other point
+is omitted. A pure leaf of \(abc\) needs anchors \(b,c\) by the
+unique partner at \(a\) and its graph degree at most two, so it
+too is omitted. Payment is at least 57. If \(b,c\) both have
+weight 20, skip the virtual triple and use the four-arm test of
+Section~\ref{sec:twelve}. Otherwise payment suffices. The
+other subcases have at least five leaves.
+
+\subsection*{Blocked anchors and their partners}
+
+Under Rule 1 use \(V=bx\) and any three graph triples at \(a\)
+as in Section~\ref{sec:twelve}. With two edges and exceptional
+\(x\), the adjacent and disjoint cases there still apply.
+If \(t=2\) and \(x\) pure then \(k=10\) and all graph endpoints
+have weight at least 15 by the codegree argument of the nested case.
+The same two graph types at these new weights pass.
+
+If \(b\) has another partner \(z\) with tip \(y\), at most two graph
+edges touch \(y\), one using \(z\) and one exception. If any misses
+\(y\), use its graph triple at \(b\) and the virtual pairs \(ax,yz\)
+as at order twelve. Otherwise \(t=2\) with \(y\) exceptional. Also \(xaby\)
+is absent since it too would be an exception for \(y\). Thus
+\(k=9,d=10\) and \(x\) exceptional. Each disjoint pair weighs at
+least 31 and may receive mass ten.
+
+With no second partner put \(r=|R|\), so \(r\ge16-d-t\).
+For \(r\ge3\) use the three-triple calculation of
+Section~\ref{sec:twelve}.
+The same weight floors hold, 45 on each triple, 32 on a repeated
+pair and 47 on a triple containing such a pair.
+
+\begin{itemize}
+\item At \(t=2\) or \(t=5,\ k\le7\), we have \(d+t\le13\).
+\item At \(t=3,\ r\le2\) necessarily \(d=11,\ h=19\), contrary to the
+  full-star exclusion.
+\item At \(t=4,\ r\le2\) we have \(d\ge10,\ h\ge18\), again excluding
+  a full star. Only \(k=9,\ d=10,\ h=19,\ r=2\) remains.
+  Use the two-triple test of Section~\ref{sec:twelve}
+  with one graph edge escaping each outside triple. Four graph
+  edges guarantee both choices, allowing them to coincide.
+
+\end{itemize}
+Under Rules 2 and 3 apply the blocked-star argument of
+Section~\ref{sec:twelve}.
+The virtual \(abc\) has at least five leaves, or is already a paid
+tip triple. A second partner at \(b\) suffices, as does a \(b\)-only
+edge missing \(x,c\). If all \(b\)-only edges touch \(x,c\), Rule 3
+gives no such edges by purity, a case excluded above. In Rule 2,
+Lemma~\ref{lem:thirteen-double} applies if there is at most one.
+Otherwise take two and use the masses $(22,18,7,13)/3$ from
+Section~\ref{sec:twelve}. The same price bounds hold. This supports every center simultaneously and proves
+Theorem~\ref{thm:thirteen}.
+
+\paragraph{Local verification.}
+The offline checker \texttt{verify13.py} regenerates the ordinary
+links with the neighbor cap raised to twelve and verifies the
+\(47\,458\) source inequalities. It replays the \(268\) local
+certificates from Section~\ref{sec:twelve}, including the tests
+reused here. The \(209\) additional local certificates give
+\(11\,640\) inequalities, each checked on every admissible
+subset of the selected support by clearing the common denominator
+in \eqref{eq:eleven-masses}. The added tests comprise nine for
+\(s=1\), two for a full pure tip and \(s=2\), six for nested
+graph edges, two for a lowered anchor with a pure tip, \(189\)
+for an exception with two graph edges, and one for two exceptional
+tips with distinct partners at the same raised anchor.

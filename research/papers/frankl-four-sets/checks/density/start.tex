@@ -1,0 +1,78 @@
+\section{A local criterion on thirteen or more labels}\label{sec:all}
+
+The preceding small cases suggest a test using only the numbers
+of blocks met by small sets of labels. The following version is
+independent of the cardinality of the family and the catalogue inputs.
+
+\begin{theorem}[Computer-assisted]\label{thm:density}
+Let $\G$ be a family of distinct four-sets on $n\ge13$ labels.
+Suppose every set of $i$ labels meets at least $D_i$ blocks, where
+\begin{equation}\label{eq:all-target}
+     (D_1,D_2,D_3,D_4)=(7,n-2,n+3,2n-6).
+\end{equation}
+Then $\G$ is FC.
+\end{theorem}
+
+Suppose for a contradiction that a non-FC family on a label set $V$
+satisfies these four bounds. We use the mixed criterion of
+Section~\ref{sec:twelve}. We call the weight of a label its price.
+For fixed link masses the test is \eqref{eq:eleven-masses}.
+We may use a virtual triple when its leaves pay for it
+by \eqref{eq:twelve-leaves}. Only the fixed tests of Lemma~\ref{lem:pay} are needed in this section. Here is why the ordinary-point argument
+works on arbitrarily many labels.
+
+\subsection*{Ordinary links without a bound on the support}
+
+\begin{lemma}\label{lem:all-ordinary}
+At any non-tip of degree at least seven there is a fixed unit
+allocation on the actual link with every probability at most
+\(1/3\). Consequently the fixed-distribution argument for ordinary
+points in Section~\ref{sec:twelve} applies on arbitrarily many
+labels under the same incidence and weight conditions.
+\end{lemma}
+
+\begin{proof}
+In the proof of Lemma~\ref{lem:eleven-rigid}, the cycle distribution
+and the distribution on the subdivided claw have the stated bound.
+The only remaining positive test in that proof has at least six
+triples on a fixed pair and one outsider missing the pair. At
+least three of the star triples miss the outsider. Give each of
+three such triples mass \(2/9\) and the outsider mass \(1/3\).
+The core pair costs two, since the outsider misses it. Every other
+pair occurs on mass at most \(1/3\). In \eqref{eq:eleven-triple}
+the two sides are \(8/9\) and \(1\) on each selected arm, and
+\(4/3\) and \(2\) on the outsider. This proves the first assertion.
+
+The ordinary-point argument of Section~\ref{sec:twelve} for a
+fixed distribution uses just the unit inequalities, the bound
+\(4/11\) on a single mass, and the stated restrictions on low
+neighbors and lowered anchors. Apply it to the whole link using
+\(1/3<4/11\). The separate source-dependent tests on five triples
+are unnecessary here.
+\end{proof}
+
+
+Use tips and partners as defined in Section~\ref{sec:twelve}.
+The arms of a tip \(x\) have the form \(xabj\), where \(a,b\)
+are its anchors. With \(d=d(x)\) the degree and \(k\) the
+number of arms, \(6\le k\le n-3\) and \(d=k\) or \(k+1\).
+The exception, if present, uses exactly one anchor.
+Three blocks on the same triple through a tip force that
+triple to be its tip triple, since two distinct triples are
+together in at most one block. A tip exists by
+Lemma~\ref{lem:eleven-rigid}, since otherwise the test at
+unit weights would support every center.
+
+For each ordered choice \(x,a,b\) put \(L=V\setminus\{x,a,b\}\).
+On \(L\) form the graph \(J\) of pairs \(ij\) with \(abij\)
+present, and let \(U,R\) be the triples on \(L\) extended by
+\(a,b\), respectively. Write \(h\) for the number of blocks
+in \(L\), \(t=|J|\), and \(s=t+|U|\), the number of blocks
+through \(a\) avoiding \(x\). Thus
+\begin{equation}\label{eq:all-count}
+       d+s\ge D_2,\qquad d+s+|R|\ge D_3 .
+\end{equation}
+We first rule out $s=0,1$ by separate allocations. We then construct
+simultaneous weights for $s\ge2$. Two stars using the same pair
+of anchors require care because their second center may also be
+an anchor elsewhere.

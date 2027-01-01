@@ -1,0 +1,335 @@
+\section{Stabilization of the four-set threshold}\label{sec:stabilization}
+
+Write
+\[
+ B(n)=\frac{n(n-3)}4,\qquad X(n)=F(n)-1-B(n),\qquad
+ (e_0,e_1,e_2,e_3)=(1,3/2,3/2,2).
+\]
+Subscripts on \(e\) will be read modulo four. Recall that \(F(n)\)
+allows unused labels, including at orders below four.
+
+\begin{theorem}[Computer-assisted]\label{thm:stabilization}
+For every \(n\ge48\),
+\[
+ X(n)=X(n-4),\qquad F(n)=F(n-4)+2n-7.
+\]
+In particular \(4F(n)-n(n-3)\) is eventually constant on each
+residue class. The constants are its values at \(44,45,46,47\),
+respectively, in residue order \(0,1,2,3\).
+If \(X(n)\le e_n\) for \(0\le n\le30\), then \(X(n)\le e_n\)
+for every \(n\).
+\end{theorem}
+
+The proof finds a small set of labels whose deletion has controlled
+cost. The saving depends on the shape of one component. A path with
+\(j\) triples has \(2j+1\) points, so even the full set of extensions
+of its triples leaves room for about \(n/2\) other members in the
+deletion budget. A component of type \(D_j\) has only \(2j\) points.
+Here we need a separate count of the sets crossing between components.
+
+\subsection{Interactions between double components}\label{sec:double}
+
+Fix a non-FC family \(\G\) on \(n\ge9\) labels. Call a triple a
+\emph{core} if it has at least seven leaves in \(\G\).
+By Corollary~\ref{cor:forest} the core components are paths \(P_j\)
+and components \(D_j\), which we call \emph{double components} for
+their initial pair of triples sharing two points. Include as a path
+\(P_0\) each individual label outside the cores. Write \(R\) for the
+union of all the paths. We identify a component with its vertex set
+when counting labels or taking intersections.
+
+For these interactions we use Lemma~\ref{lem:closure}. It suffices
+to exhibit nonnegative masses with a positive total satisfying
+\eqref{eq:alloc} on the indicated cores and actual members. Indeed,
+one can assign zero to all further incidences. Any admissible test
+then restricts to an admissible test on the smaller pattern, with the
+same left side. In particular, the leaves of the cores need not occur
+in the small pattern.
+
+\begin{lemma}\label{lem:double}
+Let \(A=D_i\), \(a=2i\), and put
+\((u_4,u_6,u_8)=(1,2,1)\).
+If every member of \(\G\) meeting both \(A\) and \(R\) contains a
+core of some double component, then at most
+\[
+                    a(n-a)/2+u_a
+\]
+members meet \(A\).
+\end{lemma}
+
+\begin{proof}
+For two distinct double components \(A=D_i\) and \(D=D_j\),
+a \emph{directed} set from \(A\) to \(D\) consists of a core of
+\(A\) and one point of \(D\). Let \(z_{AD}\) be \(2ij\) minus the
+number of directed sets present in both directions combined.
+Each direction has \(2ij\) possible sets. We use three finite facts.
+\begin{enumerate}
+\item At most \(u_a\) members lie in \(A\).
+\item If both directions occur, \(z_{AD}\ge2\). In particular
+\(z_{AD}\) is always nonnegative.
+\item Consider the members lying wholly on double components,
+meeting at least two of them and containing no core. No two such
+members meet the same pair of components. On each pair \(A,D\)
+met by one such member we have \(z_{AD}\ge1\), with
+\(z_{AD}\ge2\) if that member meets only \(A,D\).
+\end{enumerate}
+The third fact bounds the number of these last members meeting \(A\)
+by \(\tfrac12\sum_{D\ne A}z_{AD}\). Indeed each uses a deficit of at
+least two, either at one pair or over at least two different pairs
+through \(A\). Under the hypothesis every member meeting \(A\)
+and \(R\) is a core of \(A\) with a leaf in \(R\). There are at most
+\(i\abs R\) of them. Adding the internal and directed bounds proves
+the lemma.
+
+Here are details of the finite verification. The companion files
+\texttt{check\_components.py} and \texttt{components.json} check the
+three facts above using exact arithmetic.
+Within each edge the incidences are read in increasing vertex order.
+At a vertex we need only test subsets of the union of its incident
+edges, omitting the vertex itself. Intersecting with this neighborhood
+preserves admissibility and the left side of \eqref{eq:alloc}.
+
+For the second fact take \(i\le j\) and \(N=2ij\). If both directions
+occur with at least \(N-1\) members, we can choose exactly \(N-1\)
+still using both. The table gives the numbers of certified forbidden
+subfamilies of directed sets, taken together with the cores of the two
+components.
+\[
+\begin{array}{c|rrrrrr}
+(i,j)&(2,2)&(2,3)&(3,3)&(2,4)&(3,4)&(4,4)\\ \hline
+\text{certificates}&110&95&291&256&576&300\\
+\text{choices left after opposite pairs}&1560&24&0&0&0&0
+\end{array}
+\]
+For \(j<4\), choose any nonempty forward subset of size \(s\le N-2\).
+Remove all reverse sets forbidden by a single chosen set and try
+every \(N-1-s\) of the rest. Each surviving choice contains a larger
+certified obstruction. For \(j=4\) every opposite pair is forbidden.
+At \((4,4)\) each component has four choices of outgoing core and
+six choices of incoming point up to exchanging \(1,2\) and \(7,8\).
+Interchange of components gives \(\binom{25}{2}=300\) cases.
+
+For the first fact, inside \(D_3\) exclude any two distinct
+core-containing members other than \(1234\), and inside \(D_4\)
+exclude each such member separately. This takes 39 checks.
+To cover internal members without a core and the third fact, split
+a four-set with no core according to its nonempty traces on double
+components. Truncate each component to the shortest initial \(D_j\)
+containing the trace. Use the two independent swaps of \(1,2\)
+and the terminal pair, and order parts of equal size. The five
+partitions \(4,31,22,211,1111\) give respectively
+\(21,88,91,130,35\) cases. Of these, 355 have certificates.
+The ten remaining possibilities and one further possibility
+marked \(4_c\) are
+\[
+\begin{gathered}
+134/3,\quad 12/3/3,\quad 12/3/5,\quad 13/3/3,\quad
+56/3/3,\quad 56/3/5,\\
+1/3/3/3,\quad 3/3/3/3,\quad 3/3/3/5,\quad
+3/3/5/5,\quad 3/3/3/4_c .
+\end{gathered}
+\]
+Slashes separate components. Each part is in \(D_2\) unless it
+contains \(5\) or is \(4_c\), in which cases it is in \(D_3\).
+To undo the truncation, extend one component through either terminal
+point by a further triple. The only exception to exclusion is the
+extension of \(3/3/3/3\) through an unused terminal point. Relabeling
+gives the marked case. Testing that case too excludes all further
+extensions, with 70 certificates in total.
+
+For two different members from this list, identify any two or more
+of their component positions in pairs of the same type. Leave the
+remaining positions distinct. On each common component fix the first
+trace and try both twin swaps independently on the second. Relabeling
+both traces together, permuting components and exchanging members
+gives 616 cases, all forbidden. Finally, in each listed shape and
+for each ordered pair of its components, choose the first occupied
+point of the target. The two initial cores of the source cannot
+both extend to it. For the two-component shape each such extension
+is individually forbidden. These 94 checks give the asserted
+deficits when only one direction occurs. The second fact covers
+the other case.
+\end{proof}
+
+\input{ORDINARY.tex}
+\input{M15.tex}
+
+\subsection{Deletion and comparison between orders}
+
+\begin{proposition}\label{prop:deletion}
+For every non-FC \(\G\) on \(n\ge9\) labels, some \(a\) labels
+meet at most \(B(n)-B(n-a)-\lambda_a(n)/2\) members, where
+\[
+\begin{array}{c|c}
+ a&\lambda_a(n)\\ \hline
+ 4,6,8&0,\ 5,\ 18\ \text{respectively}\\
+ 1,5,9& n-30\\
+ 3,7& n-31
+\end{array}
+\]
+\end{proposition}
+
+\begin{proof}
+If Lemma~\ref{lem:double} applies, the loss is \(B(a)-u_a\),
+giving the even cases. Otherwise Lemma~\ref{lem:m15} forces
+a path \(C=P_j\) with fewer than the required number \(m\) of
+members meeting \(C\) and containing no core of \(C\).
+Let \(z\) be a lower bound on the number of omitted extensions of
+its cores. With \(a=2j+1\), deleting \(C\) costs at most
+\[
+          j(n-3)-z+m-1
+       = B(n)-B(n-a)-(n-c)/2,\qquad
+ c=\frac{a(a+3)}2-6j-2z+2(m-1).
+\]
+For \(P_3,P_4\) at most two of the twelve extensions of the
+first three cores within their seven labels are present. Indeed
+the last path check in \texttt{ordinary.py} verifies allocations
+with the three cores and each of 45 pairs and ten triples of those
+extensions. Every three of the twelve contain a certified pair or
+triple, so Lemma~\ref{lem:closure} gives the assertion.
+
+Using \(k,r\) as in Lemma~\ref{lem:ordinary} gives
+\[
+\begin{array}{c|ccccc}
+ &P_0 &P_1 & P_2 &P_3 &P_4\\ \hline
+m &13 & 15+\min(k,2)&m(r)&16&7\\
+z &0 & k & 4-r &10&10\\
+\text{upper bound on }c &26&31&30&27&22
+\end{array}
+\]
+This proves the odd cases.
+\end{proof}
+
+The bound has the useful feature that the deletion of a double
+component of size six costs exactly as much as a six-point
+construction can restore, at the level of the two inequalities.
+We record all the comparisons needed below.
+
+\begin{lemma}\label{lem:stablifts}
+For \(t\ge0\) we have
+\[
+\begin{aligned}
+ X(t+4)&\ge X(t),& X(t+6)&\ge X(t)-5/2,\\
+ X(t+1)&\ge X(t)-(t-1)/2,& X(t+3)&\ge X(t)-t/2 .
+\end{aligned}
+\]
+\end{lemma}
+
+\begin{proof}
+The one-point comparison uses an unused label. For the other three
+we give a common proof of the ordered construction, including the
+four-point step of \cite[Lemma~2.2]{faviel}.
+A test on a ground set is a union-closed family stable under adjoining
+any generator. Its balance at a point is the number of rows
+containing that point minus the number omitting it. Non-completeness
+is equivalent to having a multiset of tests with strictly negative
+total balance at each label. Indeed, relabel auxiliary points away
+from the unused labels and slice a witness by the exact trace on
+the auxiliary points. Conversely, give each test a distinct marker.
+At empty marker trace take the family generated under unions,
+including the empty row. At each singleton trace take the indicated
+test and at every larger trace take the full cube. This is
+union-closed by stability. Repeating the multiset sufficiently
+often, always with fresh markers, makes all original balances
+strictly negative.
+
+Take a maximum non-FC family on the old \(t\) labels. For each
+row of the table add \(b\) new points and the indicated internal
+members. Also add the extensions of every listed triple by each
+old label.
+\[
+\begin{array}{c|l|l|l|r}
+ b&\text{triples}&\text{internal members}&
+ \text{multiplicities}&\text{balance}\\ \hline
+ 3&123&\varnothing&(1,1,1)&-1\\
+ 4&123,124&1234&(5,5,2,2)&-2\\
+ 6&123,124,356&1234,3456&(156,156,136,60,63,63)&-12
+\end{array}
+\]
+For each old test use the full old cube above each new trace
+containing a listed triple and the old test elsewhere. This is
+stable under all generators since every new member contains a
+listed triple. Union closure holds since the full-cube traces
+form an up-set. The old balances are multiplied by the positive
+number of other traces.
+
+At each new point \(i\) take the traces omitting \(i\) together
+with those containing some listed triple or internal member
+through \(i\). This is a test on the new points, and taking the
+full old cube above it gives a test of the enlarged family.
+Using these tests with the indicated multiplicities gives the
+last column at every new point, before the factor \(2^t\).
+The column follows by summing \(2\mathbf1_{i\in S}-1\) over
+the indicated traces \(S\), at most 64 per test. The old
+balances of these tests are zero, so sufficiently many copies
+complete the construction. Counting the added members gives the
+three comparisons.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:stabilization}]
+Put \(Y(t)=2X(t)\). Apply Proposition~\ref{prop:deletion} to a
+largest non-FC family at order \(t\ge9\). The family left after
+deletion is non-FC, so for some \(a\) in the table
+\begin{equation}\label{eq:excessstep}
+            Y(t)\le Y(t-a)-\lambda_a(t).
+\end{equation}
+For \(t\ge31\) every alternative satisfies
+\(2e_{t-a}-\lambda_a(t)\le2e_t\).
+It suffices to substitute \(31,32,33,34\) since the losses do not
+decrease along a residue class. Induction gives the last assertion.
+
+For the unconditional recurrence fix \(n\ge48\), let \(m=n-4\),
+and put \((q_0,q_1,q_2,q_3)=(0,17,5,18)\).
+Read the subscripts modulo four. We prove by induction on
+\(0\le t\le n\) that
+\begin{equation}\label{eq:stabbudget}
+       Y(t)\le Y(m)+q_r,\qquad r=m-t\bmod4.
+\end{equation}
+At \(t=n\) this gives the desired upper bound. The four-point
+construction gives the reverse inequality.
+
+Use Lemma~\ref{lem:stablifts} directly whenever possible.
+For \(r=0\) this covers \(t\le m\), and for \(r=2\) it covers
+\(t\le m-6\) by adding six and then fours. For odd \(r\) it covers
+\(t\le18\) by adding one or three and then fours.
+
+In all remaining cases \(t\ge9\). Apply \eqref{eq:excessstep}
+and the induction hypothesis at \(t-a\). It suffices to show
+\(q_{r+a}-\lambda_a(t)\le q_r\).
+This holds for even \(a\), since adding six changes the allowance
+by at most five. For odd \(a\), substitution gives
+\[
+\begin{array}{c|c|c}
+ r&\text{remaining orders}&
+ \max_{a\ \mathrm{odd}}\bigl(q_{r+a}-\lambda_a(t)\bigr)\\ \hline
+0 &t=n&49-t\\
+2 &t\ge n-6&48-t\\
+1 &t\ge19&35-t\\
+3 &t\ge19&36-t
+\end{array}
+\]
+At odd \(r\) the last column is at most \(q_r\).
+At \(r=0,2\) it is at most \(q_r+1\), and
+\(Y(t)-Y(m)\) has the same parity as \(q_r\) since
+\(Y(t)\equiv t(t-3)/2\pmod2\).
+Thus \(Y(t)-Y(m)\le q_r\) in every case, completing the induction.
+
+In fact at \(n\ge50\) the first two rows are strict. Hence a
+maximum family cannot admit the odd deletion at order \(n\),
+or an odd deletion immediately after the six-point deletion.
+In the latter case equality would be required at \(t=n-6\)
+with allowance \(q_2=5\).
+\end{proof}
+
+In particular \(F(n)=n(n-3)/4+O(1)\). The theorem gives a finite
+procedure for finding the four constants and the first index of
+each permanent value. At each order through 47, enumerate the
+four-set families and their tests. For a fixed family, the
+existence of a negative multiset of tests is a rational feasibility
+problem. Give each test a nonnegative variable and require total
+balance at most \(-1\) at every label. Clearing denominators
+recovers integer multiplicities. This decides \(F(n)\) by the
+argument in Lemma~\ref{lem:stablifts}. Along each residue class
+\(X(n)\) is nondecreasing, so the first occurrence of the last
+tabulated value is the first permanent one. This procedure gives
+a stopping rule independent of the small catalogues. Theorem~\ref{thm:exact} below evaluates the four constants using the small-order results and a different local argument.

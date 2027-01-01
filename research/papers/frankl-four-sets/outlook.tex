@@ -1,0 +1,117 @@
+\section{The four residue classes}\label{sec:exact}
+Set
+\[
+  (\Delta_0,\Delta_1,\Delta_2,\Delta_3)=(8,10,10,12),\qquad
+  M(t)=\frac{t(t-3)+\Delta_{t\bmod4}}4 .
+\]
+The normalization makes the four-point lift an equality for the proposed
+threshold, since $M(t+4)-M(t)=2t+1$.
+
+\begin{theorem}[Computer-assisted]\label{thm:exact}
+For every integer $n\ge5$ we have $F(n)=M(n)$.
+The least permanent indices for the four values of $4F(n)-n(n-3)$,
+in residue order $0,1,2,3$, are $8,5,6,7$.
+\end{theorem}
+
+We can now pass from four consecutive small orders to every larger one.
+
+\begin{proof}
+For $n=5,6,7,8,9$ the values $5,7,10,12,16$ are
+known~\cite{morris,mvz,wood,liu}. Lemma~\ref{lem:stablifts} therefore gives
+$F(t)\ge M(t)$ for every $t\ge5$. Orders ten through twelve were
+settled above. We will derive order thirteen again, independently
+of Section~\ref{sec:thirteen}. Suppose the upper bound first fails at $n$ and choose
+\begin{equation}\label{eq:first-failure}
+   n\ge13,\qquad
+   \G\subseteq \binom{[n]}4\ \text{non-FC},\qquad
+   |\G|=M=M(n).
+\end{equation}
+We may take exactly this many members because the property of being
+non-FC passes to subfamilies. Below, deleting labels always removes
+every block containing at least one of them.
+
+
+Any specified $i$ labels meet at least $M(n)-M(n-i)+1$ blocks
+for $1\le i\le4$. Indeed the surviving family on $n-i$ labels
+is non-FC and contains at most $M(n-i)-1$ blocks.
+For $n=13,14,15,16$ these four differences with the added one
+are the rows of
+\[
+\begin{pmatrix}
+ 7&11&16&20\\
+ 7&13&17&22\\
+ 8&14&20&24\\
+ 7&14&20&26
+\end{pmatrix}.
+\]
+Increasing $n$ by four adds $2i$ in column $i$. Thus all four
+hypotheses of Theorem~\ref{thm:density} hold, a contradiction.
+
+At the four preceding orders we have $F(n)=1$ for $n<4$ and
+$F(4)=2$ by Theorem~\ref{thm:joint}. The corresponding values
+of $4F(n)-n(n-3)$ are strictly smaller in each residue class.
+This proves the assertion on permanent indices.
+\end{proof}
+
+\begin{corollary}
+For every $n\ge9$ we have $F(n)=F(n-4)+2n-7$.
+The recurrence fails at $n=8$. For every $t\ge5$,
+\[
+             \sum_{i=0}^3 F(t+i)=t^2+9.
+\]
+\end{corollary}
+\begin{proof}
+The recurrence follows by subtracting the two formulas.
+At eight labels the right side is $2+9=11$, whereas $F(8)=12$.
+For the sum, the four corrections total $40$, and the four
+quadratic numerators total $4t^2-4$.
+\end{proof}
+
+\input{checks/density/FourthFloor.tex}
+
+\begin{corollary}
+For each $n\ge33$, let $h$ be the unique member of
+$\{29,30,31,32\}$ congruent to $n$ modulo four. Up to relabeling,
+the maximum non-FC families on $n$ labels are in bijection with
+those on $h$ labels, by successive four-point constructions.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{thm:exact} supplies the hypothesis of
+Corollary~\ref{cor:orderedexact}.
+\end{proof}
+
+\begin{corollary}[Counting labeled maxima]\label{cor:labeled}
+Let $A(n)$ count maximum non-FC four-set families on the fixed
+label set $[n]$. With $n,h$ as in the preceding corollary,
+\[
+     A(n)=\frac{n!}{4^{(n-h)/4}\,h!}\, A(h).
+\]
+If $\G_h$ is the final restriction of $\G$, then
+\[
+   \operatorname{Aut}(\G)\cong
+      (S_2\times S_2)^{(n-h)/4}\times\operatorname{Aut}(\G_h).
+\]
+\end{corollary}
+\begin{proof}
+At a single step the new four labels support two triples
+extending to every possible fourth point. Those are the only
+such triples. An old triple has no new leaf, a mixed triple
+has at most two leaves and each other new triple has only one.
+Thus their union recovers the four labels and their intersection
+recovers the common pair.
+
+Conversely, on any chosen four labels each choice of the common pair
+determines a distinct lift. Hence
+$A(n)=6\binom n4 A(n-4)$. The two points of the common pair and the two
+other new points can be swapped independently. These permutations
+commute with all automorphisms of the restriction, each of which extends
+by fixing the four new points. Every automorphism preserves both pairs,
+so these are all possibilities. Iteration gives both formulas.
+\end{proof}
+
+\noindent
+This reduces the description of all sufficiently large extremal
+families to four finite classification problems. We have not
+enumerated those four lists. The assertions concern the support
+of the prescribed four-sets. They leave the general union-closed
+sets conjecture open.

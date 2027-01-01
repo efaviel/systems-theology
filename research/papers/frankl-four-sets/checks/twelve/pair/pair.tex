@@ -1,0 +1,133 @@
+\subsection*{Deleting two labels}
+
+\begin{lemma}\label{lem:twelve-pair}
+Let \(\mathcal G\) be a non-FC family of \(29\) distinct four-sets
+on twelve labels.  Every pair of labels meets at least \(12\)
+members of \(\mathcal G\).
+\end{lemma}
+
+\begin{proof}
+Choose labels \(z,y\) maximizing the number \(s\) of members avoiding
+both.  Suppose \(s\ge18\).  Write \(V\) for the remaining ten labels
+and \(\mathcal D\) for the \(s\) members contained in \(V\).  Every
+subfamily is non-FC on its support, since an extension witnessing
+non-FC for \(\mathcal G\) witnesses it for the subfamily as well.
+Consequently \(s\le19\) by \(F(10)=20\).  Lemma~\ref{lem:eleven-bases}
+allows us to choose \(\mathcal D\) from the \(31\) representatives of
+size \(18\) or the four of size \(19\).  Also every degree is at least
+five by Theorem~\ref{thm:unique-eleven}, since deleting a point of
+smaller degree would leave at least \(25\) sets on eleven labels.
+
+Write the remaining members as
+\[
+ \{z\}\cup T\quad(T\in A),\qquad
+ \{y\}\cup T\quad(T\in B),\qquad
+ \{z,y\}\cup P\quad(P\in C),
+\]
+where \(A,B\subseteq\binom V3\) and \(C\subseteq\binom V2\).
+Thus \(|A|+|B|+|C|=29-s\).
+We describe the exhaustive calculation in the accompanying verifier.
+
+\smallskip\noindent
+\emph{Restriction tests.}
+For each partial family a rejection is allowed if a restriction
+fails an upper list from Lemma~\ref{lem:eleven-bases}.
+On seven, eight and nine labels the tests start at five, nine and
+thirteen sets respectively.  Expanding the input rows under all
+label permutations gives respectively \(665\,021\), \(468\,020\)
+and \(2\,618\,280\) distinct labelled families.  In particular we use
+all \(59\) representatives in the nine-label upper list.
+For seven or eight sets on eight labels, compare with the respective
+lists of \(9\,201\) and \(4\,322\) rows using the multiset
+\[
+ \left\{
+   \bigl(|\{F\in\mathcal R:|E\cap F|=j\}|\bigr)_{j=0}^4
+        : E\in\mathcal R
+ \right\},
+\]
+where \(\mathcal R\) denotes the restriction.
+The program stores a numerical function of this multiset.
+Only absence permits rejection, so any collision is harmless.
+A ten-label restriction has size at most \(s\) by maximality.
+At size \(18\) or \(19\) we may again compare the invariant, or
+test membership up to a permutation directly.
+Only restrictions affected by a new member need to be updated.
+
+\smallskip\noindent
+\emph{One restored label.}
+For \(A'\subseteq A\), let
+\(\mathcal D_{A'}=\mathcal D\cup\{\{z\}\cup T:T\in A'\}\).
+Then
+\[
+ |A'|\le24-s,\qquad
+ d_{\mathcal D_{A'}}(v)\ge |A'|\quad(v\in V).
+\]
+The first bound follows from \(F(11)=25\).  For the second,
+the members avoiding \(v\) belong to the restriction of
+\(\mathcal G\) avoiding both \(v\) and \(y\), of size at most \(s\).
+The same bounds hold with \(B,y,z\) in place of \(A,z,y\).
+
+For each \(\mathcal D\) enumerate subsets of the \(120\) triples
+in decreasing mask order subject to these bounds and the
+restriction tests.  A rejected enlargement can be omitted from all
+further enlargements of the same partial choice, by heredity.
+Process the resulting lists in increasing size, starting with the
+empty choice.  Retain a choice only if every immediate deletion was
+retained.  Discard it if the family \(\mathcal D_{A'}\) has a verified
+FC certificate.  Equal representatives after relabelling can share
+a certificate.  Of \(1\,976\) distinct representatives tested in
+this step, \(1\,567\) are certified FC.
+
+\smallskip\noindent
+\emph{Members through both labels.}
+Form a graph with potential vertices the \(45\) pairs from \(V\).
+For \(C'\subseteq\binom V2\) of size one or two, test
+\[
+ \mathcal D\cup\{\{z,y\}\cup P:P\in C'\}.
+\]
+Remove vertices with an FC certificate for the singleton test.
+Join two surviving vertices unless the two-element test has an
+FC certificate.  The search acts on pairs by the automorphisms
+of \(\mathcal D\), verified by comparing the full permuted family.
+For each orbit it tests the least mask and restores every image of
+each retained choice.  The singleton and two-element stages together
+test \(11\,511\) representatives and certify \(7\,845\) as FC.
+By heredity \(C\) must be a clique in the resulting graph.
+
+\smallskip\noindent
+\emph{Completion.}
+Try all unordered pairs of retained choices \(A,B\), with repetition,
+since interchanging \(z,y\) exchanges the choices.
+The required clique size is \(c=29-s-|A|-|B|\).  Require \(c\ge0\)
+and \(c+\min(|A|,|B|)\ge5\), and apply the restriction tests
+through both labels.  This leaves \(61\,467\) of \(74\,680\) pairs.
+
+Extend each partial clique in increasing order, intersecting the
+remaining pool with the neighbors of each new vertex.  If \(k>0\)
+vertices are still needed, each candidate must have at least \(k-1\)
+neighbors in the pool.  Set \(r_v=\max(0,5-d(v))\) for each \(v\in V\)
+at its current degree.  We need \(r_v\le k\) and
+\(\sum_{v\in V}r_v\le2k\), and every pair still to be added must
+contain every label with \(r_v=k\).  Continue applying the restriction
+tests to each addition.  The recursion visits \(904\,948\) states and
+leaves \(28\) complete families.  Each has an FC certificate.
+
+All FC certificates use Lemma~\ref{lem:eleven-static}.  For every
+point the verifier checks the masses, positive point weights and
+all admissible inequalities by integer arithmetic.  The numbers of
+inequalities checked at the one-label, common-pair and final stages
+are respectively \(11\,311\,633\), \(123\,106\,652\) and \(415\,108\).
+Every certificate is matched to its full family.  A missing certificate
+at either preliminary stage permits the choice to continue.
+Since no completion remains at the final stage, \(s\ge18\) is
+impossible.
+\end{proof}
+
+
+The \texttt{pair} directory contains the enumerator, tables and
+integer records. With a C++20 compiler, run the following in
+that directory.
+\begin{verbatim}
+clang++ -std=c++20 -O3 verify.cpp -o verify.exe
+.\verify.exe
+\end{verbatim}

@@ -1,0 +1,82 @@
+\begin{lemma}\label{lem:m15}
+In Lemma~\ref{lem:ordinary} it suffices on each \(P_1=T\) to take
+\(m=15+\min(k,2)\), where \(k\) counts absent extensions of \(T\).
+\end{lemma}
+\begin{proof}
+Use the same proof with the following changes only.
+The upgrade arrays already give \(5/2\) at degree three.
+Indeed when a point is on \(r\) double-component cores, check
+the target at depth \(3-r\) in the same enumeration.
+Thus the initial removal costs at most \(32\) at degree three
+and \(24\) below it, paid at prices \(5/2,2\), respectively.
+Call prices at least three high. The remaining low points of
+price below two and degree below four occur only in double-component cores
+extended by \(v\). If a full hit on such a core has one remaining
+low point, its two companions have price three and support price
+two on it using the core. The removal costs at most 24.
+With two low points give both \(3/2\) on the core and remove both
+at cost at most \(24+16=40\). Three cost at most 44 as before.
+Without a full hit remove low points sharing a core with a high
+point first, at cost at most 16 against price \(3/2\).
+The rest now meet no tested high point. Remove them together,
+since a hit of size \(h\le2\) on them costs at most
+\(4(2^h-1)\le6h\), hence at most twelve per removed point.
+
+At \(m=15,16\) include \(T+x\) at \(s-(m-15)\) exterior points,
+trying every possible omitted point at 16. Modify the bounds
+on \(a,D'\) accordingly, replacing \(m-16\) by \(m-15\).
+At 17 use no extra extension.
+In the uniform offer let \(d\) include this possible extra set.
+At graph degree \(i=1,\ldots,6\) the respective price floors are
+\((3/2,3/2,5/2,3,3,3)\). Indeed an inactive neighbor occurs
+on a double-component core with \(x\), and a mate of \(v\)
+already has price three.
+Replace the cap \(Q\le d/3\) by
+\[
+ (Q/d)(r+\min(d,\tbinom j2,\lfloor r/2\rfloor))
+       \le 3j/4+3r/8
+ \quad(1\le j\le2d,\ j\le r\le\min(6j,d+\tbinom j2,2d)).
+\]
+This checks tests omitting \(v\), with \(j\) nonisolates of
+degree sum \(r\), since each price is at least \(3/4+3i/8\).
+Use the new floors in the graph-edge test. When \(\eta=1\)
+and the graph degree \(g\) of the tested mate is known, edges
+using that mate have its degree \(g\) and price at least \(V\).
+Any edge avoiding it has endpoint degree sum at most \(d-g+3\)
+by deleting the mate. Use this refinement for \(s=1\) and the
+degree tuples at \(s=2\). The mate degree is its mixed pair
+count plus \(f\) plus the possible extra extension.
+
+After the original pair offers, for each unresolved triangle
+distribute the remaining \(D-sf-2b-a\) exterior incidences if
+\(s=2\), or \(D-sf-2b\) if \(s=3\), over the exterior points.
+At each point add its two pair counts and \(f\) to this residual
+to obtain \(d_x\), retaining \(4\le d_x\le m\).
+Start at the resulting uniform offers, including the extra
+extension where available. Use four passes of the pair offers,
+trying the fourteen proportions listed in \texttt{m15.py} when
+both lists occur.
+
+For a point \(x\) with extra extension we can also add \(1/2\)
+on \(T+x\) to the pair offer using the full lists. Decrease \(W\)
+by \(1/2\), and if \(s=2\) take the internal partner first and
+decrease \(A\) by one. Each other mate of \(v\) has a spare
+unit even if used as a last label, budgeted at two.
+These savings pay \(1/2,3/2\) for one or two tested points of
+\(T\). Testing all of \(T\) forces the test to equal \(T\).
+Its price is at least twelve by the projection arrays, so impose
+\[
+ \tfrac72+Q+2
+ \begin{cases}
+  uH+K,&s=2,\\
+  \min(2,u)H+\min(2,r)K,&s=3
+ \end{cases}
+ \le12 .
+\]
+For \(s=2\) the other mate cannot be a last point in the first
+list since no selected set contains \(T\). In each list each
+mate occurs at most once as a last point.
+The rational replay in \texttt{m15.py} checks
+\(40\,442,52\,037,65\,739\) count profiles at \(15,16,17\),
+respectively, including \(526,513,83\) residual degree tuples.
+\end{proof}

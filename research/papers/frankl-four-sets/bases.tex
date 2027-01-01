@@ -1,0 +1,229 @@
+\section{The covering lists on eight to ten labels}\label{sec:eleven-bases}
+
+A list on \(s\) labels \emph{covers} a size if it includes a
+relabeling of every non-FC family of that size on \(s\) labels.
+Isolated labels are allowed. A subfamily of a non-FC family is
+non-FC on its own support, witnessed by the same deficient extension.
+Deleting a point retains exactly the sets avoiding it.
+
+\subsection*{Two allocation tests}
+
+Write \(L_i=\{G\setminus\{i\}:i\in G\in\mathcal G\}\) for the link
+of \(i\) in a family of four-sets. Call \(Z\) admissible if it avoids
+the center and contains no link member as a proper subset. The
+following form of Long's allocation argument~\cite{longallocation} specifies exactly what
+the integer certificates prove.
+
+\begin{lemma}\label{lem:eleven-static}
+Let \(V=\bigcup\mathcal G\) and let \(w_i>0\) for \(i\in V\), with
+\(w(Z)=\sum_{i\in Z}w_i\). Suppose that at each \(i\) there are
+nonnegative masses \(m_{iT}\) on \(T\in L_i\) of sum \(w_i\),
+such that for every admissible \(Z\subseteq V\setminus\{i\}\),
+\begin{equation}\label{eq:eleven-masses}
+ \sum_{T\in L_i}(2^{|T\cap Z|}-1)m_{iT}\ \le\ w(Z).
+\end{equation}
+Then \(\mathcal G\) is FC.
+\end{lemma}
+
+\begin{proof}
+This is Lemma~\ref{lem:pay} for actual generators alone, with $a_{i,T+i}=m_{iT}$. We retain the terminology of its proof. At a receiving row $Y$, a center $i$ forces every point of its difference $D$ in all actual subrows containing $i$. Write $C$ for the centers of one group and $R$ for the union of its differences.
+\end{proof}
+
+\begin{lemma}\label{lem:eleven-weak}
+A non-FC family of minimum degree at least four has a point whose
+link has a pair in all but at most one triple, with any exception
+meeting the pair in exactly one point, or whose link is the cone
+over a four-cycle or a path on five vertices. A cone adds the
+same new point to every graph edge.
+\end{lemma}
+
+\begin{proof}
+At each center choose a nonempty sublink \(J\) with union \(U\).
+A subset \(x\subseteq U\) is eligible if it contains no triple
+of \(J\). For each eligible \(x\) take a probability distribution
+\(p(x,T)\) on \(J\). Require, for
+\(\varnothing\ne S\subseteq y\subseteq U\) and \(B\subseteq S\)
+such that every \(T\in J\) inside \(y\) contains \(S\),
+\begin{equation}\label{eq:eleven-source}
+ (|B|+1)\sum_{T\in J}
+ \sum_{\substack{\varnothing\ne A\subseteq T\cap S,\ B\subseteq A\\
+                   y\setminus A\ \text{eligible}}}
+ p(y\setminus A,T)\ \le\ |S|+\mathbf 1_{\{B\ne\varnothing\}} .
+\end{equation}
+If these distributions exist at every center, send unit mass as in
+Lemma~\ref{lem:eleven-static}, now with probabilities
+\(p(X\cap U,T)\). The trace is eligible since otherwise adjoining
+a generator gives \(X+i\). For one center \(i\in C\) set
+\(y=Y\cap U\), let \(S\) be the union of its own differences
+with \(i\) removed, and take \(B=C\setminus\{i\}\).
+Then \(B\subseteq S\subseteq y\). A generator \(T+i\) inside \(Y\)
+contains every difference at \(i\) by forcing, so \(S\subseteq T\).
+Each payment is counted in \eqref{eq:eleven-source} with
+\(A=D\setminus\{i\}\). The resulting bound is at most
+\(|R|-1\) for a singleton group and \(|R|/|C|\) otherwise.
+The same contradiction follows.
+
+The integer check in \texttt{bases/check.py} verifies
+\(102\,214\) instances of \eqref{eq:eleven-source} for fifteen
+sublinks. Starting with one triple, extend each link still missing
+a certified sublink by a triple using old labels and up to three
+fresh labels. Identify types by sorting incidence columns and
+minimizing over permutations of the triples. This is complete since
+an isomorphism permutes the columns and the triples.
+Of 37 types reached at size four, the six uncovered types have
+the stated forms. Of 84 reached at size five, the four uncovered
+types have the pair property. A link lacking a certificate has
+no certified sublink. Apply the five-triple conclusion to every
+five-subset in a larger such link. Two five-subsets differing
+by one triple share at least two triples containing both proposed
+pairs. Distinct pairs coexist in at most one triple, so the pair
+is constant by single replacements. Two exceptions would appear
+in a common five-subset.
+\end{proof}
+
+\begin{lemma}\label{lem:eleven-bases}
+Using Liu's seven-label classification~\cite{liu,release} and eight-label classification
+from size nine, the following are upper lists for the indicated sizes.
+The second column gives sizes and the third gives the respective
+numbers of representatives.
+\[
+\begin{array}{c|c|r}
+ \text{labels}&\text{sizes}&\text{representatives}\\ \hline
+ 8&7,8&9\,201,\ 4\,322\\
+ 9&12,13,14,15&260,\ 40,\ 5,\ 14\\
+ 10&18,19&31,\ 4
+\end{array}
+\]
+There is no non-FC family of size sixteen on nine labels.
+\end{lemma}
+
+\begin{proof}
+We give the exhaustive reduction for the external integer replay.
+For a minimum degree \(d\) in \(m\) sets on \(n\) labels, delete a
+point attaining \(d\), then add \(d\) distinct sets through the
+point to a representative on the remaining labels. Every choice
+reduces to one here by first identifying the old family with its
+representative. Try the new triples in increasing order. With \(l\)
+choices left, an old degree deficit below \(d\) is at most \(l\)
+and the deficits sum to at most \(3l\). Each degree is at most
+\(4m-(n-1)d\).
+
+Throughout, reject any seven-label restriction outside Liu's list
+and any eight-label restriction of size at least nine outside
+the corresponding list. These tests apply at every partial step.
+A prescribed link is placed in all possible ways, ordering only
+points whose transposition preserves the link. For comparisons up
+to isomorphism, sort the rows of the codegree matrix internally,
+with degrees on the diagonal. Order points by these signatures
+and minimize the sorted set of masks over permutations within ties.
+In particular, two families identified in the count are related by
+an actual permutation. In the cases below, a positive record gives
+integer masses and weights. Normalize each link to its center's
+weight and verify \eqref{eq:eleven-masses} after clearing the
+denominator.
+
+\paragraph{Eight labels.}
+The sizes \(5,6,7,8\) give respectively \(610,4\,085,21\,444,63\,608\)
+initial orbits by minimum-degree deletion from the seven-label
+input. Positive records eliminate all but
+$610$, $3\,843$, $9\,201$ and $4\,322$ orbits, respectively.
+
+\paragraph{Nine labels.}
+First consider deletions of a minimum point leaving at least nine
+sets. The initial counts for sizes \(10\) through \(16\) are
+\[
+ 1\,162,\quad 12\,380,\quad 49\,463,\quad 38\,541,\quad
+ 419,\quad 14,\quad 0 .
+\]
+The last two searches are exhaustive by averaging. For size
+fourteen keep five of the 419 by positive records. If the minimum
+is at least six, take a point as in Lemma~\ref{lem:eleven-weak}.
+Its degree is six or seven, since a pair has at most six leaves
+in its link. At seven, this point and its common neighbor exhaust
+the two degree units above \(9\cdot6\).
+The other point of the pair has degree six and all six occurrences
+are in this star. That point is itself a degree-six pure star and can
+serve as the marked point. For degree six place the permitted links over
+the \(63\,608\) initial eight-set orbits. All \(1\,389\) resulting
+orbits have positive records.
+
+At size thirteen, positive records reduce the \(38\,541\) initial
+orbits to 38. For minimum degree at least five use the point of
+Lemma~\ref{lem:eleven-weak} with degree \(5,6\) or \(7\) over
+\(4\,322,9\,201\) or \(4\,085\) bases, respectively. The point need
+not have minimum degree. The link lists used here may include extra
+shapes. The corresponding orbit counts are \(293\,540,178\,548,77\).
+Require every eight-label restriction of size seven or eight to
+belong to the corresponding retained cover. The union of the three
+lists has \(11\,996\) remaining orbits, of which \(11\,994\)
+have positive records. This gives \(38+2=40\).
+
+At size twelve add to the \(49\,463\) initial orbits the cases of
+minimum degree at least four. Now the marked point has degree
+\(4,5,6\) or \(7\), with \(4\,322,9\,201,3\,843,610\) bases.
+Test every eight-label restriction of size at least six against
+the appropriate retained cover. Require the marked search to have
+a point of degree four through seven with a common neighbor, and,
+above degree four, a second neighbor in all but at most one set,
+as required by Lemma~\ref{lem:eleven-weak}. After merging, positive
+records cover \(392\,537\) of \(392\,797\) orbits.
+
+\paragraph{Ten labels.}
+First use minimum-degree deletion leaving at least thirteen sets.
+In the following table the two rows for degree six at size nineteen
+refer to the 38 and two bases at size thirteen, in the order just
+obtained.
+\[
+\begin{array}{ccrrr}
+ m & d & \text{bases} & \text{orbits} & \text{positive records}\\ \hline
+ 19&4&14&1\,514&1\,514\\
+ 19&5&5&120&116\\
+ 19&6&38&8\,193&8\,193\\
+ 19&6&2&1\,399&1\,399\\
+ 18&3,4,5&59&143\,111&143\,080
+\end{array}
+\]
+
+For \(m=18,19\) and minimum degree at least seven,
+Lemma~\ref{lem:eleven-weak} gives a point \(v\) of degree \(k=7\)
+or \(8\). Write its sets as \(vabx\), with a possible exception
+containing \(a,v\) but not \(b\). If deleting \(v\) leaves minimum
+degree at least \(m-8-k\), then \(a,b\) originally have degrees at
+least \(m-8,m-9\). The degree sum is at least
+\(k+2m-17+7\cdot7>4m\). Thus a further deletion leaves at least
+nine sets on eight labels. The initial lists on nine labels at
+size \(m-k\) therefore suffice. Restore \(v\) using the seven-arm
+star, the six-arm star with one exception (the missing leaf may or
+may not be in that exception), or the seven-arm star with one
+exception. All four searches for the pairs \((m,k)\) are empty.
+
+There remains \(m=18\) with minimum degree six. Mark a point \(v\)
+as in Lemma~\ref{lem:eleven-weak}. If its degree is six, choose it
+as the deleted point. Over each of the 260 twelve-set bases try
+every ordered pair \(a,b\) and choose six arms or five arms and
+one exception. Otherwise \(v\) has degree seven or eight. Choose
+a degree-six point \(u\). It cannot be \(a\). If it is \(b\),
+there are exactly six arms and one exception, so \(b\) itself is
+a degree-six star, already tried. In the other cases \(u\) is a
+leaf. Deleting it removes at most one arm and at most one exception.
+The retained degree at \(v\) lies between five and seven, with
+at least five arms. Try every marking \(v,a,b\) on each base with
+this property. Use the three possible final counts of arms and
+exceptions, \((7,0),(6,1),(7,1)\). Allow every new edge avoiding
+\(v\), and any missing arm or exception through \(v\) of the required
+type. These searches together give \(40\,466\) orbits. None has
+every degree-six deletion in the 260-row list.
+\end{proof}
+
+\paragraph{Reproduction.}
+The replay uses Python 3.10 or later and a C++20 compiler.
+In the \texttt{bases} directory run \verb|python -B check.py|. The driver checks the local data, builds the enumerator,
+and supplies the compressed integer certificates. It checks
+\(670\,910\) positive records and compares all nine input and
+output tables with the corresponding tables in the adjacent
+\texttt{replay} directory. The external classification inputs are
+Liu's 309 nonempty representatives on seven labels and 68
+representatives of sizes nine through eleven on eight labels,
+together with their upper bounds on the sizes. The replay requires
+neither an optimization solver nor a bound on the size of an
+extension.

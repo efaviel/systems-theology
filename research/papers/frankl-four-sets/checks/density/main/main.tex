@@ -1,0 +1,261 @@
+\subsection*{Simultaneous support at the remaining centers}
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:density}]
+Retain the notation of
+\eqref{eq:all-count}. We construct one assignment of weights
+supporting every point by the mixed criterion of
+Section~\ref{sec:twelve}. The argument must check both the local
+costs and the leaf payments at the \emph{final} weights. In
+particular, increasing a neighbor weight may help a link test
+while increasing the amount due on a virtual triple.
+
+Each tip \(x\) has \(6\le k\le n-3\) arms \(xabj\), with degree
+\(d=k\) or \(k+1\). At either anchor \(a\) the residual degree
+\(s=t+|U|\) is at least two by Lemmas~\ref{lem:all-zero}
+and~\ref{lem:all-one}. Hence no tip is an anchor. Otherwise
+at least five of these arms use the tip triple of \(a\),
+which must itself be \(xab\), giving \(s\le1\).
+As before, three blocks on a triple through a tip force that
+triple to be its tip triple.
+
+\paragraph{Two direct exclusions.}
+The first preliminary exclusion of Section~\ref{sec:twelve}
+applies when
+\[
+ k=n-3,\qquad t\ge3,\qquad d+s+|R|\le D_4-3 .
+\]
+Indeed each label $j\in L$ has at least $D_4-d-s-|R|\ge3$
+incidences inside $L$, by applying the bound to $x,a,b,j$. The allocation with
+weights \(42,42,28\) on \(a,b,x\), and \(48\) or \(56\)
+elsewhere, requires only the full star, a matching of size
+two, triangle or three-arm star in \(J\), and those three
+incidences per point. All receipts are still paid.
+
+The second preliminary exclusion applies if every block meeting
+\(ab\) contains both points, and all pair blocks except one use
+one of two pure tips \(x,c\) with anchors \(a,b\). There are at
+most \(2n-6=D_4\) pair blocks. These are precisely the blocks meeting $a,b,x,c$, so there are at least $D_4$ of them.
+Thus equality holds, both stars are full and every other point
+has at least four internal incidences by minimum degree. This
+more than supplies the two internal incidences used there.
+
+\paragraph{Marked pairs and initial weights.}
+Mark the anchor pairs in the two-star situation of
+Lemma~\ref{lem:all-double}. Explicitly, for some associated tip
+\(x\) and ordering \(a,b\), every block through \(a\) uses
+\(xab\) or \(cab\), at most one further block through \(b\)
+occurs and it meets \(x\) or \(c\). All remaining blocks lie
+on \(L\), by the tip property. If \(q\) blocks contain the
+pair then \(q\ge D_3-1\ge n+2\), so each triple has at least
+\(q-(n-4)\ge6\) leaves. Neither anchor has a different partner,
+since at most one block through either omits the other. Thus
+distinct marked pairs are disjoint and share no anchor with
+an unmarked pair of partners.
+
+Give tips their usual weights \(12,15\) for pure and exceptional
+respectively, anchors initially \(18\), and all other points
+\(16\). Leave marked pairs at \(18,18\) for now. For unmarked
+pairs only, block \(a\) if every block through \(a\) contains
+\(b\) and some choice \(x,a,b\) satisfies one of the following.
+\begin{enumerate}
+\item \(t\le4\), or \(t=5\) and \(k\le n-6\).
+\item \(J\) is a star with center \(c\).
+\item \(J\) is such a star plus one edge and \(x,c\) are pure
+tips with anchors \(a,b\).
+\end{enumerate}
+Lower every blocked anchor to \(16\) and raise its partner
+to \(20\). Choose one cause of blocking, giving the first rule
+priority. The blocked anchor has a unique partner since each tip
+has at least six arms. Two partners cannot both be blocked. For
+then every block touching either contains both, so Rule 1 gives
+at most
+\[
+  \max\{(n-3)+4,(n-6)+5\}<D_3
+\]
+blocks meeting $x,a,b$, a contradiction. Rule 2 gives a marked pair and
+Rule 3 the second direct exclusion.
+
+We also raise \(b\) to \(20\), \emph{leaving \(a\) at \(18\)},
+in the following two cases on unmarked pairs.
+\begin{itemize}
+\item \(U=\{P\}\), every graph edge lies in \(P\), and
+either \(t=1\), or \(t=2\) with \(x\) pure.
+\item \(U\) is empty, \(t=2\), and the exception at \(x\)
+uses \(a\).
+\end{itemize}
+In both cases \(s\le3,\ d+s\le n\), so
+\(|R|\ge D_3-d-s\ge3\). Since the codegree of \(a\) with
+each \(y\in L\) is at most \(s+2\le5\), its only associated
+tip is \(x\). It cannot be blocked since a block at \(a\)
+misses \(b\). It cannot be raised from the other side either,
+since \(b\) has outside triples and residual degree
+\(t+|R|>3\) off \(x\). Nor can \(b\) be blocked, as it has
+partner \(a\) and blocks missing \(a\). If several rules call
+for the same increase at \(b\), any one suffices to justify it.
+
+\paragraph{Passing to final weights.}
+The initial assignment just made has every pair of partners
+totaling at least \(36\), every shared anchor of an exception
+at least \(18\), and every lowered anchor accompanied in each
+of its blocks by its raised partner. Apply
+Lemma~\ref{lem:all-double} to the marked pairs, retaining the
+largest offer at each point. It supplies support at the marked
+anchors and at every point whose weight increases in this step.
+All final weights are between their initial values and \(24\).
+
+We now need support only at unchanged points outside the marked
+anchor pairs. All calculations there can use the initial
+neighbor weights as lower bounds. Every tip triple is paid at
+final weights by six leaves of weight at least \(12\) each.
+Thus Section~\ref{sec:twelve} and Lemma~\ref{lem:all-ordinary}
+supply support at all remaining tips and ordinary points.
+The only additional virtual triples we shall request are
+explicitly tested for payment at final weights. We use \(w\)
+for those weights.
+
+\paragraph{Anchors at eighteen.}
+For two partners use two disjoint virtual pairs. For just one
+partner \(b\), take an associated tip \(x\), with virtual
+link \(V=bx\) at \(a\). A link triple avoiding \(b\) has weight
+at least \(45\) since a pure tip needs both anchors within it.
+Moreover, when \(s\le3\), a triple \(P\in U\) weighs at least
+\(48\). No point of \(P\) can have \(a\) as anchor by the
+codegree bound above. Thus a tip in a regular occurrence
+brings both anchors. If only exceptional occurrences of tips
+are present, each brings a shared high anchor within \(P\),
+so the three weights are at least \(15,15,18\). With no tips
+all three weigh at least \(16\).
+
+For two or more members of \(U\), or one with a graph edge not
+contained in it, use the tests in Section~\ref{sec:twelve}.
+For \(U=\{P\}\) containing all \(t\) graph edges, \(1\le t\le3\).
+Three, or two with exceptional \(x\), already pass there.
+Otherwise the first additional raise gives \(w_b\ge20\).
+Use masses \(10,6,2\) on \(V,P\) and one graph triple.
+The local replay checks every initial price vector for \(P\)
+of total at least \(48\).
+
+For \(U\) empty with the \(x\)-exception using \(a\), write
+\(xuv\) for its link. Both \(u,v\) weigh at least \(15\),
+since a pure tip would require another partner of \(a\).
+At \(t\ge3\) use the same five three-edge types as before.
+At \(t=2\) the second additional raise gives \(w_b\ge20\).
+On \(V,xuv\) and the graph triples take masses \(8.5,3.5,3,3\).
+The replay checks the adjacent and disjoint cases with every
+placement of \(u,v\), including up to two new positions.
+
+Otherwise every block at \(a\) contains \(b\), so \(t\ge5\),
+with \(k\ge n-5\) if \(t=5\). The graph is not a star. The
+graph allocations of Section~\ref{sec:twelve} work unchanged
+unless \(J\) is a star plus one edge. Indeed a pure graph
+vertex with anchors \(a,b\) now has graph degree at least six,
+sufficient for the arm selections there.
+
+\paragraph{A star plus one edge at weight eighteen.}
+Let \(c\) be the center. Every pure off-center endpoint must
+have anchors \(b\) and its neighbor on the edge under
+consideration. Indeed its graph degree is at most two, and
+\(a\) has no other partner. In particular the extra edge has
+endpoint weights totaling at least \(28\).
+
+If \(c\) is a tip, its anchors are \(a,b\), so \(abc\) is
+already paid. Use the extra-edge test of
+Section~\ref{sec:twelve}, since \(x,c\) are not both pure
+by Rule 3 and the extra edge has at most one pure endpoint.
+If \(c\) is not a tip, avoid \(abc\) altogether. Select four
+arms at \(c\) in the graph. Mark two of them, including
+any whose leaf lies on the extra edge. Give \(V\) mass six,
+the two marked graph triples one each, the other two three
+each, and the extra graph triple four. For these graph masses
+\(r_{ij}\) the incident mass \(p_i\) is eight at \(c\)
+and at most five elsewhere. Each selected edge satisfies
+\(p_i+p_j+r_{ij}\le14\), and its endpoints weigh at least
+\(28\) in total, since \(w_c\ge16\). These are sufficient
+by the graph calculation at twelve labels.
+
+\paragraph{Small blocked graphs and additional raises.}
+Under Rule 1 use \(V\) and any three graph triples at a lowered
+\(a\) as before. For two graph edges use masses \(8,4,4\).
+Each edge has endpoint weights totaling at least \(28\).
+Indeed a pure endpoint would require \(b\) and the other
+endpoint as anchors by its graph degree and the unique partner
+at \(a\). The other endpoint then weighs at least \(16\).
+Both graph types pass.
+
+We next justify weight \(20\) at \(b\) under Rule 1 or one
+of the additional raises. Suppose \(b\) has another partner
+\(z\) with tip \(y\). At most two graph edges meet \(y\),
+one to \(z\) and a possible exception. If an edge misses \(y\),
+use its triple at \(b\) with the pairs \(ax,yz\) as at twelve.
+Otherwise \(t=1\) or \(2\). With \(t=1\) the edge lies inside
+\(P\) for the first additional raise. Then \(y\) occurs in
+\(aP\) without \(b\), so is exceptional. The pairs \(ax,yz\)
+weigh at least \(30\) each, since \(a\) was left at \(18\).
+Give them mass ten each. With \(t=2\) one edge is \(yz\) and
+the other, \(yu\), gives an exception. At \(b\) take
+\(ax,yz,ayu\) with masses \(9,10,1\), respectively. This
+passes at weights \(16,12,15,16,12\) on \(a,x,y,z,u\).
+
+With only partner \(a\), each triple of \(R\) weighs at least
+\(45\), a repeated pair at least \(32\) and a triple containing
+one at least \(47\), exactly as at twelve. Indeed a pure tip
+can occur only once, and a repeated low needs its shared high
+anchor. For \(|R|\ge3\) use mass \(28/3\) on \(ax\) and
+\(32/9\) on each of three triples. This settles both additional
+raises. Under Rule 1, \(t=2\) or \(t=5,\ k\le n-6\) gives
+\(d+t\le n\), so again \(|R|\ge3\).
+
+For \(3\le t\le4,\ |R|\le2\), \eqref{eq:all-count} gives
+\[
+ d\ge D_3-t-2\ge n+1-t,\qquad
+ D_4-d-t-|R|\ge (2n-6)-(n-2)-4-2=n-10 .
+\]
+Since \(n\ge13\), the first direct exclusion applies to any
+full star. This disposes of \(t=3\). With \(t=4\) a nonfull
+star forces \(d=n-3,\ k=n-4,\ |R|=2\). Use the two-triple
+test of Section~\ref{sec:twelve} for exceptional \(x\).
+Four graph edges guarantee one escaping each outside triple,
+allowing the choices to coincide.
+
+\paragraph{The remaining blocked stars.}
+For Rule 3 the triple \(abc\) is a paid tip triple.
+For Rule 2 there are at least five arms at \(c\) in \(J\).
+Six leaves of \(abc\) suffice even at final weights.
+If there are only five, then \(t=5,\ k\ge n-5\), and
+\(c\) is omitted from the \(xab\) leaves. A pure graph
+leaf must have anchors \(b,c\) by graph degree one and
+the unique partner at \(a\). Thus it too is omitted.
+At most one such leaf is possible, so these five leaves
+pay at least \(12+4\cdot15=72\). This verifies the receipt
+without any further change of weights.
+
+At \(a\) give \(bx,bc\) mass eight each. At \(b\) use
+\(ax,ac\). If \(b\) has another partner \(z\) with tip \(y\),
+add \(yz\) as in Section~\ref{sec:twelve}. This pair either
+misses \(a,x,c\) or has \(z=c\), when \(w_c\ge16\).
+Otherwise each link triple at \(b\) missing \(a\) weighs at
+least \(45\). If one avoids \(x,c\), give it mass six and
+\(ax,ac\) mass seven each.
+
+Suppose then that all such triples meet \(x\) or \(c\).
+Under Rule 3 neither pure tip allows any such block, giving
+the second direct exclusion. Under Rule 2 at least two such
+triples exist since the pair is unmarked. Choose two.
+Use the fixed masses $(22,18,7,13)/3$ in the order of
+Section~\ref{sec:twelve}. The same pair, triple and singleton
+bounds hold at the initial weights. This supports the last raised anchor.
+
+Thus all points have support at the same final weights and
+every virtual triple used is paid. The mixed criterion
+contradicts the choice of the family.
+\end{proof}
+
+\paragraph{Local verification.}
+In addition to the earlier calculations,
+\texttt{check.py} tests \(195\) assignments on \(5\,174\)
+admissible subsets. It tries every indicated initial price
+vector for the nested triple and the two adjacent edges at
+a lowered anchor, and all placements of the exception at two
+graph edges up to permuting fresh points. Two further fixed
+tests concern disjoint edges and a second partner.
+All tests clear denominators in \eqref{eq:eleven-masses}.

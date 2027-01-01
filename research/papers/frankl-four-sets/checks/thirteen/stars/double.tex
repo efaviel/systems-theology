@@ -1,0 +1,156 @@
+\subsection*{Two stars on thirteen labels}
+
+\begin{lemma}\label{lem:thirteen-double}
+Fix distinct \(a,b,x,c\) among thirteen labels and let \(L\)
+consist of the ten labels outside \(a,b,x\). A family of 35
+distinct four-sets of minimum degree at least seven is FC if
+it consists of
+\begin{itemize}
+\item \(q\) of the 19 sets containing \(abx\) or \(abc\),
+\item \(r\in\{0,1\}\) sets through \(b\) avoiding \(a\)
+      and meeting \(\{x,c\}\), and
+\item \(h=35-q-r\) sets forming a family \(H\) on \(L\).
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+Suppose otherwise. The ten-label threshold gives \(h\le19\),
+so \(q\ge15\). Each of the virtual triples \(abx,abc\) has at
+least \(q-9\ge6\) leaves. We use the allocation criterion of
+Section~\ref{sec:twelve}, including \eqref{eq:twelve-leaves}.
+Call a point of \(L-\{c\}\) covered if a chosen star set contains
+it. An uncovered point requires two omissions among the 19
+possible star sets and has \(H\)-degree at least six. A covered
+point has \(H\)-degree at least four. Put \(k=d_H(c)\).
+By the nine-label threshold, \(k\ge h-15\).
+
+For use below, putting mass \(p\) on each of \(j\) distinct link
+triples costs at most \(jp,3jp,(3j+4)p\) on a singleton, a pair
+and a selected triple, respectively. Every other admissible
+set costs at most \(3jp\). Separate allocations add when the
+neighbor weights used by them add to at most the available weights.
+
+\paragraph{The basic allocation.}
+For \(k\ge3\) give \(a,b,x,c\) weights \(1,1,2/3,4/3\),
+respectively, and all other points weight one. Give each of
+\(a,b\) masses \(1/3,2/3\) on \(abx,abc\), respectively.
+At \(x,c\) give the virtual pair \(ab\) mass \(2/3\).
+At \(c\) add three \(H\)-links of mass \(2/9\) each.
+At a covered point use an available arm of mass \(1/3\)
+and three \(H\)-links of mass \(2/9\) each. For the arm
+\(abc\) use only \(1/3\) of the weight of \(c\), leaving
+one for the \(H\)-links. The arm then costs \(7/3\) on
+its three positions, with at most one on any pair.
+These tests handle every point except uncovered ones.
+
+\paragraph{At least 18 sets in \(H\).}
+Here \(k\ge3\). Ignore the possible extra set through \(b\).
+The 31 and four ten-label representatives in
+Lemma~\ref{lem:eleven-bases} have the following useful property.
+Among the points of \(H\)-degree at least six there are exactly
+two, say \(y,t\), whose incident sets in \(H\) have a common
+triple. Their triples are \(yzd,tzd\) for the same pair \(z,d\).
+At every other such point the link in \(H\) admits a unit
+allocation. The replay checks the intersections and verifies
+the 150 and 21 unit allocations directly by
+\eqref{eq:eleven-masses}.
+
+Thus uncovered points other than \(y,t\) already have allocations.
+If one of \(y,t\) is uncovered call it \(y\). Introduce virtual
+\(yzd,tzd\), each with at least six leaves in \(L\).
+Raise the weights of \(z,d\) to sum to three. This pays for
+the virtual pair \(zd\) alone at \(y\), and at \(t\) if it too
+is uncovered. All unchanged points retain their allocations.
+At \(z\) write \(V=yd,\ W=td\), and interchange \(z,d\)
+for the allocation at \(d\).
+\begin{itemize}
+\item If \(c\) is one of \(z,d\), call it \(z\). Give \(z,d\)
+weights \(5/3,4/3\). At \(z\) put \(7/12\) on each of \(V,W\)
+and \(1/2\) on virtual \(ab\). At \(d\) use \(2/3\) on
+each of its two virtual pairs.
+\item Otherwise, if both are covered give each weight \(3/2\).
+Use \(3/5\) on each of \(V,W\) and \(3/10\) on an available arm.
+\item Otherwise one, say \(d\), is uncovered. Together \(y,d\)
+account for all four possible omissions, so both arms occur at
+\(z\). Use the same unequal weights and the same allocation at
+\(d\) as in the first case. At \(z\) use \(7/12\) on each of
+\(V,W\), \(1/5\) on \(xab\) and \(3/10\) on \(cab\).
+\end{itemize}
+Eight direct link checks include both choices of a single arm
+and both possibilities \(c=t,\ c\ne t\) when \(c\notin\{z,d\}\).
+The two outer triples cost at most \(11/3\) each with at least
+six leaves of weight at least \(2/3\). The two inner triples
+cost at most \(13/3\) each, with unit or heavier leaves.
+
+\paragraph{At most 17 sets in \(H\), with \(r=0\).}
+Here \(h=16,17\) and \(q=19,18\), respectively. All points
+outside the four distinguished labels are covered, so the basic
+allocation suffices for \(k\ge3\). Otherwise \(k=1,2\). Give
+\(a,b,x,c\) weights \((9,9,6,12)/D\), with \(D=14\) for
+\(k=1\) and \(D=10\) for \(k=2\). All other weights are one.
+Keep the same one to two ratio at the anchors and use the
+virtual pair \(ab\) of mass \(6/D\) at both \(x,c\).
+At \(c\) supply the other \(6/D\) equally on its \(k\)
+members of \(H\). For \(k=1\) the resulting single triple
+costs three, and for \(k=2\) each selected triple again
+costs at most three.
+
+Each other point in \(L\) has at least five \(H\)-incidences,
+so use three avoiding \(c\), of mass \(2/9\) each.
+For \(k=1\) both stars are full since \(h=16\).
+Use \(1/6\) on each arm. Each arm triple costs \(5/3\)
+and the pair \(ab\) costs one. For \(k=2\) use \(1/3\) on
+one available arm, costing \(7/3\) against weight at least
+\(12/5\). The arm and chosen \(H\)-links have disjoint
+supports. Each virtual triple has at least nine leaves,
+of which at least eight have unit weight.
+
+\paragraph{At most 17 sets in \(H\), with \(r=1\).}
+Denote the extra set by \(R\). If \(k=0\) then \(h=15\)
+and both stars are full. Swap \(x,c\) if necessary so that
+\(R\) contains \(x\). The two assignments on \(abx,abc,R\)
+from the proof of Lemma~\ref{lem:twelve-double} give
+\(w_a,w_b,w_x\ge1,\ w_c\ge13/16\). They are repeated
+in the replay. The virtual triples cost at most four
+each with nine unit leaves each. At all other points use
+the \(xab\) arm and three \(H\)-links as in the basic
+allocation. These links avoid \(c\).
+
+For \(k>0\) take \(U\in H\) through \(c\). Here \(q\ge17\),
+so there is at most one uncovered point. Give it weight two
+if present and all covered points weight three. For
+\(a,b,x,c\) use the following masses in generator order
+\(abx,abc,R,U\), skipping nonincident generators.
+Divide each entry by \(D\), and use the mass sums
+as the weights at the respective centers.
+\[
+\begin{array}{c|r|cccc}
+R\cap\{b,x,c\}&D&a&b&x&c\\\hline
+ bx&4&(8,9)&(6,9,4)&(10,4)&(12,4)\\
+ bc&16&(26,36)&(26,28,16)&(44)&(41,9,14)\\
+ bxc&3&(7,8)&(6,7,3)&(9,4)&(9,3,3)
+\end{array}
+\]
+The replay distinguishes a point of weight two, using
+an arbitrary covered point at this lower weight for these
+four tests if all are covered. Its membership in \(R,U\)
+and the overlap size on their other outside labels determine
+all 26 types. The four weights are at least \(3,3,2,4\)
+respectively. Each virtual triple costs at most 17 with at
+least seven leaves of weight three.
+
+If all points are covered use the basic allocation scaled by
+three at each outside point. Otherwise both omissions are at
+one point. At that point use \(2/3\) on each of three
+\(H\)-links. Each other outside point has both arms. Use
+\(3/4\) on each, using only \(3/2\) of the weight of \(c\)
+for the arm tests. Supply the remaining \(3/2\) equally on
+four \(H\)-links. The two lowest available neighbor weights
+are at least \(2,5/2\), paying the pair cost \(9/2\).
+Selected triples cost at most six. This completes all cases.
+\end{proof}
+
+Run \verb|python -B check.py| in \texttt{stars} with Python
+3.10 or later. The replay uses only the two ten-label lists and
+the standard library. It checks 301 allocations on \(24\,425\)
+admissible subsets by integer arithmetic.

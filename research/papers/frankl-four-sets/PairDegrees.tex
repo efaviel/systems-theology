@@ -1,0 +1,533 @@
+\section{Sharp pair degrees under a simultaneous triple bound}
+\label{pair:section}
+
+Fix a pair $A,B$ in an ambient set of $n=r+2$ points.
+Its link is the graph $H$ on the other $r$ points in which $ij$ is an
+edge precisely when $ABij$ is among the prescribed four-sets.
+We allow isolates. Write $m=|E(H)|$ and $d_i=\deg_H(i)$.
+Thus $m$ is the degree of the pair and $d_i$ is the degree of the
+triple $ABi$. Call the graph non-FC if the four-sets $ABij$ alone are
+non-FC. A witnessing extension for a family also witnesses non-FC for
+every subfamily. Hence every upper bound below holds even in the
+presence of arbitrary further four-sets.
+
+\begin{theorem}\label{pair:bound}
+For $r\ge5$ the maximum $m$ in a non-FC link is $2r-1=2n-5$.
+More generally, impose $d_i\le D$ for every $i$, where
+$7\le D\le r-1$. Put $k=r-D$. The exact maximum is
+\[
+ M(r,D)=2D+\phi(k),\qquad
+ \begin{array}{c|ccccc}
+ k&1&2&3,4,5&6,7&\ge8\\ \hline
+ \phi(k)&1&3&4&5&6 .
+ \end{array}
+\]
+In particular the two bounds $2r-1$ and $2D+6$ taken separately
+overestimate this maximum for $3\le k\le7$.
+\end{theorem}
+
+The equality cases also admit a short description. In a graph
+covered by $X,Y,U$ write $j=\mathbf{1}_{XY\in E(H)}$, let $e$
+count the neighbors of $U$ among $X,Y$, and call the other
+neighbors of $U$ special. Let $a,b,c$ count special vertices of
+degrees $1,2,3$, respectively, and set $s=a+b+c$. Thus
+\[
+ m=d_X+d_Y-j+s,\qquad
+ Q_U=e+\frac{4a}{7}+\frac{11b}{13}+\frac{24c}{25}.
+\]
+By Theorem~\ref{thm:paircover} a link with this cover is non-FC
+exactly when at least one of the three analogous scores is below four.
+
+\begin{theorem}\label{pair:equality}
+At $m=2r-1$ and $r\ge8$, the non-FC links are exactly the following
+three graphs. Join $X,Y$ to one another and to all $r-3$ points
+outside $X,Y,U$. Join $U$ to $s$ of these points and to $4-s$
+of $X,Y$, where $s\in\{2,3,4\}$.
+
+Under the degree bound of Theorem~\ref{pair:bound}, these three
+graphs give equality for $k=1$, and only the graph with $s=4$
+does so for $k=2$. For $k\ge3$, a graph of maximum degree at most
+$D$ is a non-FC equality case exactly when it admits a cover
+$X,Y,U$ with
+\[
+ 4\le s\le6,\qquad Q_U<4,\qquad
+ (D-d_X)+(D-d_Y)+j=s-\phi(k).
+\]
+All edges may be chosen arbitrarily subject to these conditions.
+\end{theorem}
+
+\subsection{A certificate for a pair link}
+
+We give a specialization of the charging argument that allows some
+triples to be used alongside the actual four-sets. Throughout a
+certificate we discard isolated points. Let $P$ be a set of vertices designated for projection. Put $L=H-P$.
+
+\begin{lemma}\label{pair:project}
+Give each point $i$ of the link weight $1\le w_i\le2$.
+For $i\in P$ require $w_i=2$ and
+$\sum_{j\sim i} w_j\ge8$. For $i\notin P$ require
+\begin{equation}\label{pair:tip}
+  (3d_i+4)w_i\le 6d_i+\sum_{j\sim i}w_j .
+\end{equation}
+At each of $A,B$ allocate weight three in the same way, with
+at most one unit to each $ABi$ for $i\in P$, and masses
+$f_{ij}\ge0$ to the sets $ABij$ for $ij\in E(L)$.
+Write $F_i=\sum_{j\sim_L i}f_{ij}$. Suppose
+\begin{equation}\label{pair:mass}
+  F_i\le w_i/2,\qquad
+  F_i+F_j+f_{ij}\le(w_i+w_j)/2\quad(ij\in E(L)).
+\end{equation}
+Then the link is FC.
+\end{lemma}
+
+\begin{proof}
+Use all actual four-sets of the link and the projected triples
+$ABi$ in Lemma~\ref{lem:pay}. All points are internal.
+At $i\in P$ send its whole weight to $ABi$. Either single common
+point covers the singleton cost two and together they cover six.
+At $i\notin P$ distribute $w_i$ among the actual incident sets,
+with respective masses
+\[
+ 0\le t_{ij}\le(6+w_j-3w_i)/4.
+\]
+The caps are nonnegative and their sum suffices by
+\eqref{pair:tip}. Also $t_{ij}\le w_j$ since $w_i,w_j\ge1$.
+In a test set containing neither common point, each included
+neighbor thus pays for itself. With both common points, the cost
+is $3w_i\le6$ plus $4t_{ij}$ for the only neighbor allowed by
+admissibility, if any. This fits the cap above. With one common
+point the needed inequality is
+\[
+ w_i+\sum_{j\sim i}(2t_{ij}-w_j)_+\le3.
+\]
+For $w_i\ge5/3$ all positive parts vanish. Otherwise a lone
+positive part is at most $(5-3w_i)/2$, and two or more sum to
+at most $2w_i-2$. Both estimates suffice.
+
+At $A$, if $B$ is absent, each projected vertex pays at most
+one. The cost at a subset $I$ of the remaining vertices is
+$\sum_{i\in I}F_i+\sum_{ij\in E(L[I])} f_{ij}$,
+at most $(3/2)\sum_{i\in I}F_i$. If $B$ is present, its weight
+covers the base cost three. An included projected vertex must
+be the only further point and costs at most two more.
+Otherwise $I$ is independent in $L$ or consists of the ends of
+one edge, since no incidence with $A$ removed can be a proper
+subset of the test set. The additional cost is twice the sum of masses above, covered by \eqref{pair:mass}.
+The check at $B$ is identical.
+
+Only projected triples can cause a missing row. The cost is at most
+eight, the sum of the three point weights. Every neighbor $j$ of
+$i$ supplies an internal receipt of weight $w_j$ for the cause
+$ABi$, so the assumed sum pays each such row. This proves FC.
+\end{proof}
+
+In using \eqref{pair:mass} we may give masses on a subgraph of
+$L$ and zero on its other edges. The latter tests follow from the
+point bounds. Any excess total mass on $L$ can be scaled down.
+With at most three projections we always give each projected
+triple one unit at both common points.
+
+\subsection{The bound in terms of the order}
+
+To exclude $m\ge2r$ it suffices to exclude $m=2r$ by heredity.
+Use induction starting at $r=5$, where the only candidate is
+$K_5$. For $r\ge6$ the minimum degree must be at least three,
+since deleting a vertex of degree at most two would leave at
+least $2(r-1)$ edges.
+
+We run the argument a second time for equality, now assuming the
+upper bound proved, with $r\ge8$ and $m=2r-1$. The minimum degree
+is at least two, and the degree-two vertices are independent by
+deleting an adjacent pair. A vertex of degree five has at most
+three degree-two neighbors. Indeed, deleting four such neighbors
+would leave $2(r-4)-1$ edges on $r-4$ vertices with a vertex of
+degree at most one. This is impossible on four or five vertices
+by counting, and on more by one further deletion.
+
+In both arguments call a vertex high if its degree is at least five.
+Project up to three high vertices, taking all if fewer than three.
+Elsewhere use weights given by
+\[
+ \begin{array}{c|ccc}
+ d_i&2&3&\ge4\\ \hline
+ w_i&20/13&22/13&9/5 .
+ \end{array}
+\]
+For degree two use neighbors of weight at least $22/13$ in
+\eqref{pair:tip}. For larger degrees $20/13$ suffices. A projected
+vertex of degree five receives at least $3(20/13)+2(22/13)=8$,
+and higher degrees receive more than eight. Three projections
+complete the certificate.
+
+\smallskip\noindent\textbf{Two high vertices.}
+One unit remains on $L$, which has at least two edges since
+at most $2r-3$ meet a high vertex. If there are disjoint edges,
+give each $1/2$. This satisfies \eqref{pair:mass} since $20/13>3/2$.
+Otherwise the edges form a triangle or a star. In the triangle
+case at most one edge touching a high vertex is missing.
+Each vertex of the triangle thus has degree at least three.
+Give each edge $1/3$, with edge cost $5/3\le22/13$.
+In the star case let $s$ be the number of edges. The number of
+missing edges touching a high vertex is $s-3$ for the upper bound
+and $s-2$ for equality. The star center has degree at least
+$s+2-(s-3)=5$ in the first case, a contradiction. For equality
+its degree must be four and all missing edges must meet it.
+This gives exactly the three asserted shapes.
+
+\smallskip\noindent\textbf{One high vertex.}
+Write $d$ for its degree and $p_i=\deg_L(i)$.
+Give each edge of $L$ mass $f=2/(m-d)$.
+Except for $r=6$ the following estimates cover both arguments.
+The edge cost in \eqref{pair:mass} is $(p_i+p_j+1)f$.
+\begin{itemize}
+\item If $d\le r-3$, then $f\le1/5$.
+The cost is at most $9/5$ for two residual degrees four,
+$8/5$ for four and three, and $7/5$ otherwise.
+\item If $d=r-2$, then $f\le2/9$ and at most one $p_i$ equals
+four. For $p_i+p_j=7$ both full degrees are four, covering
+$16/9$. At sum six at least one full degree is four, covering
+$14/9$ together with the opposite endpoint. All lesser sums
+cost at most $4/3$.
+\item If $d=r-1$, then $f\le1/4$ and $p_i\le3$. Two residual
+threes have full degrees four, covering $7/4$. Otherwise the
+cost is at most $3/2$.
+\end{itemize}
+The point bounds $p_i f\le w_i/2$ follow in each case.
+
+For $r=6$ the high vertex is universal and the five degrees in
+$L$ are $2,3,3,3,3$. Give the vertex $x$ of residual degree two
+weight $9/5$, and the others $39/20$.
+Inequality~\eqref{pair:tip} holds with neighbor weights at least
+$9/5$. Give the edges at $x$ mass $1/3$ each and the other five
+$4/15$ each. The incident sums are $2/3$ at $x$, $13/15$ at
+its neighbors, and $4/5$ elsewhere. Its neighbors are nonadjacent
+since its two non-neighbors must see all three other points of
+$L-x$. The edge costs are $28/15\le15/8$ at $x$ and at most
+$29/15\le39/20$ elsewhere.
+
+\smallskip\noindent\textbf{No high vertices.}
+For the upper bound every degree is four. Project all vertices,
+dividing the common mass equally among the $r$ triples. Every
+projected vertex sees weight eight. For equality,
+$3/(2r-1)\le1/5$ on each edge works as in the first item above.
+
+The upper bound and the necessity of the three shapes follow.
+Conversely, in each shape the score at $U$ is
+$4-s+24s/25<4$, proving non-FC by Theorem~\ref{thm:paircover}.
+The choice $s=2$ is possible from $r=5$.
+The two conclusions for $k=1,2$ follow since the hubs have
+degrees $r-2$ or $r-1$.
+
+\subsection{When two vertices force a cover}
+
+From here on $D\ge7$, $k=r-D\ge3$, and we consider
+$m\ge M(r,D)$. We show that any non-FC link in this range
+has a three-vertex cover with a deficient score at the third
+vertex.
+
+For any proposed projections give every other vertex $i$ of
+degree $d$ at least
+\begin{equation}\label{pair:base}
+ x_d=\min\{2,7d/(3d+4)\}.
+\end{equation}
+This choice satisfies \eqref{pair:tip} since each neighbor has
+weight at least one. When $i$ has $b$ projected neighbors we
+can replace $7d$ in the numerator by $7d+b$. In particular
+every neighbor of a projected vertex can receive at least $8/7$,
+a non-leaf neighbor at least $3/2$, and a neighbor common to
+two projections at least $8/5$.
+
+\begin{lemma}\label{pair:four}
+Suppose that $X,Y$ can both be projected with these weights.
+If $H$ is non-FC and $H-\{X,Y\}$ has at least four edges,
+all its edges meet a single vertex $U$.
+\end{lemma}
+
+\begin{proof}
+If there is no such vertex, four edges can be chosen with no
+common endpoint. Indeed, start with a disjoint pair or a triangle
+and extend to four. Give each chosen edge mass $1/4$.
+The degrees $p$ in this four-edge subgraph are at most three,
+and adjacent degrees $p,q$ satisfy $p+q\le5$.
+For $p=1,2,3$ the available weights are at least
+$1,7/5,21/13$ respectively. Thus $p/4\le x_p/2$ and
+\[
+  (p+q+1)/4\le (x_p+x_q)/2 ,
+\]
+with the closest comparison $3/2\le(21/13+7/5)/2$.
+Lemma~\ref{pair:project} would prove FC.
+\end{proof}
+
+Two vertices of degree at least seven always qualify, since
+$7(8/7)=8$. A vertex $X$ of degree $d\ge7$ and a vertex $Y$ of
+degree six qualify whenever $r\le d+5$. Indeed, if adjacent, they
+have at least one common neighbor and $Y$ receives at least
+$2+8/5+4(8/7)>8$. Otherwise they have at least three common
+neighbors and $Y$ receives at least $3(8/5)+3(8/7)>8$.
+In either situation both scores at $X,Y$ in any resulting
+three-vertex cover are at least four. For $Y$ of degree six use
+$1+11/13+4(4/7)>4$ or $3(11/13)+3(4/7)>4$ respectively.
+
+\subsection{Allocating two or three units}
+
+Here are the mass estimates needed to force the two projections.
+The numerical comparisons are included to keep the small caps
+independent of graph enumeration. In these estimates one may
+select a subgraph of the unprojected graph. Its degrees give
+lower bounds for full degrees, so $x_p$ at a selected degree
+$p$ is always available. All terminating decimals are exact.
+
+\begin{lemma}\label{pair:two}
+Two units satisfying \eqref{pair:mass} are available on any of
+the following graphs, using weights \eqref{pair:base}.
+\begin{enumerate}
+\item eleven edges and maximum degree at most five,
+\item twelve edges and maximum degree at most six with at most
+one vertex of degree six,
+\item thirteen edges and maximum degree at most six.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+The weights at degrees one through six are
+$1,7/5,21/13,7/4,35/19,21/11$.
+With constant mass $f$, the point and edge costs for degrees
+$p,q$ are $pf$ and $(p+q+1)f$.
+For eleven edges with maximum degree four, use $2/11$.
+For twelve with maximum degree five use $1/6$.
+For thirteen use $2/13$ unless two vertices of degree six are
+adjacent. These satisfy both tests by substitution.
+
+For the remaining cases the table gives the masses. Let $u$ be a
+vertex of maximum degree. If a second vertex $v$ is specified,
+put the first mass on $uv$ when present, the next two on all
+other edges at $u,v$ respectively, and the last on every
+remaining edge. A dash denotes an unused entry.
+\[
+\begin{array}{c|l|cccc}
+ |E| &\text{condition}&uv&u&v&\text{rest}\\ \hline
+ 11&\text{unique five }u&-&.17&-&23/120\\
+ 11&\text{nonadjacent fives }u,v&-&.18&.18&.20\\
+ 11&\text{adjacent fives }u,v&0&.205&.205&.18\\
+ 12&\text{six }u\text{ with no adjacent five}&-&.15&-&11/60\\
+ 12&\text{six }u\text{ adjacent to five }v&.10&.16&.185&.18\\
+ 13&\text{adjacent sixes }u,v&0&.17&.17&.15
+\end{array}
+\]
+Three fives need at least twelve edges and three sixes at least
+fifteen. A six with two adjacent fives would need at least
+thirteen. Every row totals two.
+
+For clarity, the tests away from $u,v$ use the following bounds.
+In the first row use $23/120$ for degrees at most four.
+In the second row those degrees are at most three and the
+largest mass is $.20$. In the third row a vertex of degree $p$
+has incident mass at most $.18p+.025\min(p,2)$, and edges away
+from $u,v$ have mass $.18$. In the fourth row only six edges
+avoid $u$. Among the remaining vertices, a five is not adjacent
+to $u$, so it cannot meet a vertex of degree at least four
+since this would require at least $5+3-1=7$ edges avoiding $u$.
+Use $11/60$ on all remaining degree pairs. The last two rows use
+$.185$ and $.17$ respectively for degrees at most four.
+These bounds give both tests by substitution.
+
+At a named vertex its incident sum follows from its degree
+and the table. For a neighbor of degree $p$ other than a named
+vertex, its incident sum is at most the mass of the joining
+edge plus $(p-1)$ times the largest mass in the row.
+In row three use the sharper bound just given.
+At the largest possible such $p$ this gives the edge cost bounds
+\[
+ \begin{array}{c|c|c}
+ \text{row}&p&\text{edge cost bound}\\ \hline
+ 1&4&.85+2(.17)+3(23/120)\\
+ 2&3&.90+2(.18)+2(.20)\\
+ 3&4&.82+.205+4(.18)+.05\\
+ 4&4&.90+2(.15)+3(11/60)\\
+ 5&4&\max\{.90+2(.16),.84+2(.185)\}+3(.185)\\
+ 6&4&.85+2(.17)+3(.17)
+ \end{array}
+\]
+Each is at most $(x_p+x_q)/2$ for the relevant named degree $q$.
+For smaller positive $p$ the same expressions with $p-1$
+other edges suffice. In row three use the corresponding
+$.18p+.025\min(p,2)$.
+Finally the nonzero or zero masses on $uv$ itself give costs
+$1.64,1.84,1.70$ in rows three, five, six respectively.
+\end{proof}
+
+\begin{lemma}\label{pair:three}
+If $m\ge M(r,D)$, a non-FC link has a vertex of degree at least
+seven.
+\end{lemma}
+
+\begin{proof}
+Suppose all degrees are at most six.
+For $m\ge20$ give each edge mass $3/m\le.15$. Use the weights
+$x_d$, increasing the weight of a six adjacent to a six to
+$39/20$. This is allowed by \eqref{pair:tip}, since
+$22(39/20)\le36+5+21/11$. All point and edge costs fit,
+the largest edge cost being $13(.15)=39/20$.
+
+We are left with $D=7$, and either $m=18$, $r\le12$ or
+$m=19$, $r\le14$. When $r\le12$ at most two vertices can have
+degree six. To see this, retain just the edges through three
+such vertices and use Theorem~\ref{thm:paircover}. At a deficient
+vertex with $e$ neighbors inside the cover, $e\ge2$ is impossible
+since $2+4(4/7)>4$. For $e=1$ the five remaining neighbors
+must all be private. For $e=0$ there are at most two incidences
+from the other cover vertices to its six neighbors, since
+$3(4/7)+3(11/13)>4$ and $4(4/7)+11/13+24/25>4$.
+In the former case the remaining $r-8$ points outside the
+cover and the five neighbors must supply at least nine
+incidences, and in the latter case the remaining $r-9$
+must supply at least eight. Both are impossible.
+If a six has at least four neighbors of degree at least two,
+project it. It receives at least $4(3/2)+2(8/7)>8$.
+The remaining graph has twelve edges with at most one six,
+or thirteen edges, so Lemma~\ref{pair:two} applies.
+
+Otherwise each six has at least three neighbors of degree one.
+Let $t$ be the number of sixes. For $m=19$ we have $t\le2$
+as well. Indeed $t\le3$ by counting vertices. Three such
+vertices and their pendant neighbors would leave at most two
+other vertices. At least one edge must avoid the three sixes,
+forcing exactly two other vertices, exactly nine pendant
+neighbors and no edges among the sixes. Each six would need
+three neighbors among those two vertices.
+For $t=2,m=18$, deleting the two sixes and their pendant
+neighbors leaves at most four vertices and at least six edges.
+This forces a complete graph on four vertices, with each six
+having three neighbors there and three pendant neighbors.
+Either six can then be projected since $3(7/4)+3(8/7)>8$,
+and Lemma~\ref{pair:two} applies.
+
+If $t=0$, use $3/m\le1/6$ on each edge.
+For $t=1$, or $t=2,m=19$, use no projections.
+Give an edge between two sixes mass zero, and an edge from a
+six to a vertex of degree two through five mass $.10$.
+At each six raise the incident sum to $.95$ by equal masses
+on its pendant edges. Each such mass is at most $.25$, since
+there are at least three pendant edges and at most one other
+six. Give all edges avoiding the sixes equal shares of
+$3-.95t$. This last mass is at most
+$\max\{2.05/12,1.10/7\}<.171$.
+
+Use the weights $x_d$, with one adjustment. A five adjacent to
+a five receives weight $1.882$, for which
+$19(1.882)\le30+4+35/19$. With this choice, the tests away
+from the sixes follow from the uniform upper bound $.171$,
+since $11(.171)\le1.882$. At a six, its incident sum is at
+most $x_6/2$. An edge joining two sixes costs $1.90$ and
+a pendant edge costs at most $1.45$. An edge to degree
+$p\in\{2,3,4,5\}$ costs at most
+$.95+2(.10)+(p-1)(.171)\le(x_6+x_p)/2$.
+This proves FC in all cases.
+\end{proof}
+
+\subsection{Forcing the two projections}
+
+\begin{proposition}\label{pair:cover}
+Every non-FC link with $m\ge M(r,D)$ has a cover $X,Y,U$
+with $4\le s\le6$ and $Q_U<4$.
+\end{proposition}
+
+\begin{proof}
+Choose $X$ of maximum degree $d\ge7$ by Lemma~\ref{pair:three}.
+If a second vertex has degree at least seven, or if one has
+degree six and $r\le d+5$, use the two projections described
+after Lemma~\ref{pair:four}. The graph left over has at least
+$m-2D\ge4$ edges, so it is a star together with possible
+isolates. The two projected vertices have scores at least four.
+Thus the star center $U$ must have $Q_U<4$, giving $s\le6$.
+
+In the remaining cases project only $X$. Put $\ell=m-d$.
+We have $\ell\ge D+4\ge11$. By Lemma~\ref{pair:two}, a
+contradiction follows unless $H-X$ has maximum degree six and
+$\ell\le12$. Thus $r>d+5$. If $D=8$ then $\ell\le12$
+requires $d=8$ and $k\le5$, impossible. Larger $D$ are
+excluded by $\ell\ge D+4$. Hence $D=d=7$, $6\le k\le7$,
+$\ell=12$, and $H-X$ must have at least two sixes $Y,Z$.
+Neither sees $X$, since each has full degree at most six.
+
+If $Y,Z$ are adjacent, retain the edges through $X,Y,Z$ and
+apply Theorem~\ref{thm:paircover}. The deficient vertex must
+be one of $Y,Z$. All five of its other neighbors must avoid
+the other two cover vertices because
+$1+4(4/7)+11/13>4$. This requires at least $3+7+5=15$
+vertices. If $Y,Z$ are nonadjacent they cover the twelve
+residual edges. Again one of them must have deficient score.
+Of its six neighbors there are at most two incidences to
+the other two cover vertices, by the count in
+Lemma~\ref{pair:three}. The remaining $r-9\le5$ vertices
+must therefore supply at least $7+6-2=11$ incidences, which
+is impossible.
+\end{proof}
+
+\subsection{Counting and attaining the maximum}
+
+Apply Proposition~\ref{pair:cover} and put $f=r-3-s$.
+The edge count satisfies
+\begin{equation}\label{pair:double}
+ m\le 2D+s-j,\qquad
+ m\le s+e+j+b+2c+2f=2r-6+j+e-a+c.
+\end{equation}
+For $s=4$ the first bound gives $m\le2D+4$.
+For $s=5$ or $6$ the following is the full list of possible
+$(a,b,c)$ at $U$, abbreviated by fixing $a$ and giving the
+allowed $c$, with $b=s-a-c$.
+\[
+\begin{array}{c|c|c|c}
+s&e&a&c\\ \hline
+5&1&5&0\\
+5&0&1&0\\
+5&0&2,3&0,1,2\\
+5&0&4,5&0,\ldots,5-a\\
+6&0&4&0\\
+6&0&5,6&0,\ldots,6-a
+\end{array}
+\]
+Indeed $Q_U=e+11s/13-(25/91)a+(37/325)c<4$.
+In particular $e-a+c\le0$ for $s=5$ and $e-a+c\le-4$
+for $s=6$.
+If $s=5$ and $k\le5$, then \eqref{pair:double} gives
+$m\le2D+4$ by the first bound when $j=1$ and by the second
+when $j=0$. For $s=6$ and $k\le5$ the second is even smaller.
+For $s=6$, $k\le7$ it gives $m\le2D+5$.
+The first bound handles all remaining cases. This proves the
+upper bound. The equality criterion now follows from
+$m=d_X+d_Y-j+s$ and Theorem~\ref{thm:paircover}.
+
+For sharpness leave $X,Y,U$ pairwise nonadjacent. Give $X,Y$
+the same $D$ neighbors outside these three vertices.
+Join $U$ to $c$ of these and to $a$ further vertices according to the table
+\[
+ \begin{array}{c|ccc}
+ k&3,4,5&6,7&\ge8\\ \hline
+ (a,c)&(0,4)&(3,2)&(5,1).
+ \end{array}
+\]
+There are enough vertices since $r\ge3+D+a$.
+The scores at $U$ are respectively
+$96/25$, $12/7+48/25$, $20/7+24/25$, all below four.
+The degree cap holds and the edge count is $M(r,D)$.
+This completes both theorems.
+
+\begin{corollary}\label{pair:light}
+Fix a pair and retain only the four-sets for which each triple
+has degree less than $K$ in the original non-FC family.
+For $K\ge8$ and $n\ge K+2$ the exact maximum number retained
+at this pair is
+\[
+ 2K-2+\phi(n-K-1).
+\]
+In particular it reaches the unrestricted value $2K+4$
+for the first time at $n=K+9$.
+\end{corollary}
+
+\begin{proof}
+Apply Theorem~\ref{pair:bound} with $D=K-1$ to the retained link.
+Conversely, in the links attaining the theorem, any triple that
+does not contain $A,B$ occurs at most once. Thus every displayed
+four-set is retained.
+\end{proof}

@@ -1,0 +1,61 @@
+# The exact Frankl-complete threshold for four-sets
+
+**Working paper** · Elijah Faviel · Systems Theology Research Division · 31 December 2026
+
+[Read the paper](paper.pdf) · [LaTeX](main.tex) · [Run the computational checks](checks/run.ps1) · [Lean proofs](lean/)
+
+How many distinct four-element sets on $n$ labels guarantee that, in every finite union-closed family containing them, some point from their support occurs in at least half the sets? The extension can use any number of extra labels.
+
+This working paper gives a computer-assisted proof of the following formula for $n\ge 5$.
+
+$$
+F(n)=\frac{n(n-3)+\Delta_{n\bmod4}}4,
+\qquad (\Delta_0,\Delta_1,\Delta_2,\Delta_3)=(8,10,10,12).
+$$
+
+Here $F(n)$ is one more than the maximum size of a non-Frankl-complete family of distinct four-sets on $n$ labels. Unused labels are allowed.
+
+| Labels | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Threshold | 5 | 7 | 10 | 12 | 16 | 20 | 25 | 29 | 35 | 41 | 48 | 54 |
+
+The recurrence $F(n+4)=F(n)+2n+1$ starts at $n=5$. The first permanent indices for residues 0, 1, 2 and 3 are 8, 5, 6 and 7. The general union-closed sets conjecture remains open.
+
+## Reading the argument
+
+1. [The allocation inequality](checks/local/main.tex) accounts for missing unions when a triple has enough four-set extensions. The sharp universal cutoff is seven. When every triple of a Frankl-complete triple system has at least $k$ extensions and at least $c$ are common to all, the exact guarantee is $3k+2c\ge21$ for $1\le k$ and $0\le c\le k$.
+2. [Deleting one block](counts.tex) turns smaller lists into short upper-bound proofs. For example, twenty non-FC blocks on ten labels would require $7$ to divide $40$. The [eleven-label classification](unique.tex) leaves one non-FC family of size 24 up to relabeling.
+3. The [twelve-label calculation](checks/twelve/README.md) gives 29. With the nine-, ten- and eleven-label values this suffices for all larger orders. A [second check at thirteen](checks/thirteen/main/thirteen.tex) gives 35 by a different last step.
+4. The [local theorem](checks/density/start.tex) uses four lower bounds. For $n\ge13$, if each choice of one, two, three or four labels meets at least $7,n-2,n+3,2n-6$ blocks respectively, the family is Frankl-complete. The proof uses fixed local allocations and their finite arithmetic checks. [Examples](checks/density/FourthFloor.tex) show the fourth bound is sharp at every such order. The [induction](outlook.tex) applies this theorem to a smallest failure.
+5. A [separate proof of stabilization](stabilization.tex) and the [ordered construction](ordered_prefix.tex) describe maximum families. From 33 labels onward each maximum has a unique first four-label part. Removing such parts reduces classification to the four orders 29 through 32. The paper gives the resulting count and automorphism group formula. The four lists themselves are still to be classified.
+
+## Computational evidence and dependencies
+
+Run the following command in PowerShell from the directory containing this README. It uses Python 3.10 or later, a C++20 compiler (default `clang++`, configurable with `CXX`), and standard libraries. Leave Python assertions enabled. It checks the shared inputs and rebuilds all five C++ verifiers. Temporary files stay in this checkout.
+
+~~~powershell
+pwsh -NoProfile -File checks/run.ps1
+~~~
+
+The supplement replays the integer certificates and the finite enumerations offline. In particular it checks the [upper lists on eight to ten labels](checks/bases/README.md), the [unique 24-block family](checks/replay/README.md), the [two-star calculation](checks/twelve/stars/README.md), and the [local allocations for propagation](checks/density/). The scripts do not prove the written reductions or validate the completeness of the starting catalogues.
+
+The small cases use the seven-label classification and the eight-label classification from nine blocks onward in [M. Liu's paper](https://hexagonmath.org/pdf/2612.04284v2). The 309 and 68 input rows are taken from [Liu's certificate index](https://github.com/michaeliu4/frankl-complete-four-sets/blob/17002022f9bb033fb6b40e7b5d1484e78ceb0ac2/fc49/certificate_index.json). Liu's license accompanies the data. To check the extraction separately, supply that index to `python -B checks/compare_liu.py path/to/certificate_index.json checks/bases/data --copies checks`. The seven-leaf theorem uses [Long's classification of triples](https://hexagonmath.org/2612.06648v2). The paper identifies the separate inputs for each proof.
+
+## Lean coverage
+
+The Lean component verifies selected local inequalities and constructions, deletion and lift arguments, and the final induction with explicit hypotheses. In [CriticalThreshold.lean](lean/CriticalThreshold.lean), `seeds13` takes the four incidence criterion and the four upper bounds at 9 through 12 as hypotheses. It derives the exact formula and its least starting indices for the DDF definition of the threshold. [UniversalThreshold.lean](lean/UniversalThreshold.lean) gives a separate route from 10 through 13. The paper and the finite verifiers supply the hypotheses externally. There is no end-to-end Lean proof in this release.
+
+Use the pinned toolchain in [the DDF Lean project](../../formal/ddf-lean/). From the paper directory run
+
+~~~powershell
+Push-Location ../../formal/ddf-lean
+lake build DDF.UnifiedReality.CombinatoricsAndGraphs.OpenCombinatoricsCausalDecksAndKemeny DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCAsym.Quadratic DDF.UnifiedReality.CombinatoricsAndGraphs.FranklFourSets.FCDual.Embedding
+Pop-Location
+pwsh -NoProfile -File replay-lean.ps1
+~~~
+
+## Manuscript
+
+Compile `main.tex` with pdfLaTeX three times, with the job name `paper`. Run from this directory to resolve the included files. The [published Paper 7](https://hexagonmath.org/2612.13118v1) and the preliminary [local](../frankl-four-set-local-thresholds/) and [ten-point](../frankl-four-sets-ten-points/) papers remain available separately. This working paper combines and extends those results.
+
+OpenAI Codex contributed mathematical arguments, counterexample searches, computational proofs and drafting under the author's direction.

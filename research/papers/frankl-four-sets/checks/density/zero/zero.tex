@@ -1,0 +1,94 @@
+\subsection*{An anchor confined to its tip}
+
+\begin{lemma}\label{lem:all-zero}
+For a tip $x$ with anchors $a,b$, some block through $a$
+avoids $x$. Thus $s>0$.
+\end{lemma}
+\begin{proof}
+Suppose $s=0$. By the pair bound all $d(x)=n-2$ possible
+incidences are needed. Thus all $k=n-3$ arms $xabj$ are present,
+as well as one exception, either $xauv$ or $xbuv$ with $u,v\in L$.
+
+Call the blocks avoiding $x,a$ old. Write $H$ for those contained
+in $L$, and $\mathcal R$ for the triples in $L$ that occur with $b$.
+Every point of $L\cup\{b\}$ has at least $D_3-d(x)=5$ old
+incidences by the three-label bound. In particular $r=|\mathcal R|\ge5$.
+Use the support criterion of Section~\ref{sec:twelve}.
+Make $xab$ virtual, and in one case also $bcd$. In the first
+assignment the full star has more than enough leaves. In the
+second, both triples used have at least five leaves of weight
+at least 85, covering both $85+107+148$ and $148+126+126$.
+All masses below sum to the weight at the center.
+
+\paragraph{Exception \(xauv\).}
+Give \(b\) weight 64 and every other point weight 48.
+At \(x\) use \(ab,auv\) with masses \(32,16\), and at
+\(a\) interchange \(x,a\). At \(b\) give \(ax\) mass 32
+and each of three distinct members of \(\mathcal R\) mass
+\(32/3\). The two supports are disjoint. The pair costs 96
+and each of its singletons costs 32. On the three triples,
+singletons cost at most 32, pairs at most 96, and a selected
+triple at most \(13\cdot32/3<144\). Any other admissible set
+of size at least three costs at most 96.
+
+\paragraph{Exception \(xbuv\).}
+Set
+\[
+ (w_a,w_x,w_b)=(85,107,148),\qquad w_i=112\quad(i\in L),
+\]
+with two possible increases below. At \(a\) give \(xb\)
+mass 85. At \(x\) use \(ab,buv\) with masses \(63,44\).
+At \(b\) put 64 on \(ax\), costing 192 on the pair.
+We supply the remaining 84 on a disjoint support.
+
+If $\mathcal R$ has no common pair, choose four members with
+no common pair. Start with one triple, add a witness excluding
+each nonuniversal point in it, and fill to four. Give each mass 21.
+A singleton costs at most 84. A pair costs at most
+$21(3\cdot3+1)=210\le224$, since at most three triples contain it.
+A selected triple costs at most $21(7+3\cdot3)=336$.
+All other admissible sets of size at least three cost at most 252.
+
+If every member of $\mathcal R$ contains $cd$, then $r\le n-5$.
+Applying the four-label bound to $x,a,b,c$ shows that $c$ has at least
+$D_4-d(x)-r\ge (2n-6)-(n-2)-(n-5)=1$ incidence in $H$.
+The same applies to $d$.
+Raise both weights to 126. The triple \(bcd\) has at least
+\(r\) leaves, so use it virtually. At \(b\) give \(cd\)
+mass 84. At \(c\) use \(bd,xab,T\) with masses \(72,36,18\),
+where \(T\) is any link triple from \(H\). The only two types
+are determined by whether \(d\in T\). Interchange \(c,d\)
+at the other point.
+
+\paragraph{All remaining points of \(L\).}
+At each such point use its arm link \(xab\) and any three
+old link triples. Their supports can overlap only at \(b\).
+For a test other than \(xab\), the arm trace is a proper subset
+of \(xab\) by admissibility. Reserve the arm mass at \(b\)
+for this part, leaving the balance at \(b\) for the old links.
+
+For exception \(xauv\) take mass 16 on \(xab\) and \(32/3\)
+on each old triple. The arm costs at most 16 on singletons
+and 48 on pairs, fitting the weights \(48,48,16\).
+The other tests use the three-triple calculation above at
+neighbor weights at least 48. At \(xab\) itself the total
+cost is at most \(7\cdot16+32=144\) against 160.
+
+For exception \(xbuv\) take mass 38 on \(xab\) and \(74/3\)
+on each old triple. The arm costs at most 38 on singletons
+and 114 on pairs, fitting \(107,85,38\). On the other support
+the remaining weight at \(b\) is 110 and all other weights
+are at least 112. Singletons cost at most 74, pairs at most
+\(222=110+112\), selected triples at most \(13\cdot74/3<334\),
+and other admissible sets of size at least three at most 222.
+At \(xab\) itself the total cost is at most \(7\cdot38+74=340\),
+exactly its weight.
+
+The six small checks at \(x\) in the first case and at
+\(a,x,b,c\) in the second, including both positions of \(T\),
+are reproduced by \verb|python -B check.py| in the accompanying
+\texttt{zero} directory. It checks \eqref{eq:eleven-masses}
+on all 164 admissible subsets of the indicated supports with
+integer arithmetic. These assignments support every point
+simultaneously, contradicting non-FC.
+\end{proof}

@@ -1,0 +1,291 @@
+\begin{theorem}\label{thm:main}
+Let $\T$ be a nonempty finite triple system on its support $V$. Give each $T\in\T$ a finite set $S_T$ of points outside $T$, and form
+\[
+   \G=\{T+y:T\in\T,\ y\in S_T\}.
+\]
+If $\T$ is FC and $\abs{S_T}\ge7$ for every $T$, then $\G$ is FC. The integer seven is best possible. If all $S_T$ are disjoint from $V$ and have size at least seven, then $\G$ is FC if and only if $\T$ is FC.
+\end{theorem}
+
+For example, the triples $123,124,125$ are FC. Even if the three triples use 21 different new points, the resulting 21 four-sets force an abundant point on their support. With six private points for each triple, the resulting 18 four-sets admit an extension in which every original point is rare.
+
+The question arose from the four-set threshold in \cite{faviel} and the work of Liu \cite{liu} and Long \cite{longuniform,longnote}. Common extensions can be scarce even when each triple has many extensions individually. Our proof uses Long's classification of triple systems \cite{longtriples} and his local allocation inequality \cite{longallocation}. It allows a union with a triple to receive weight even when the union is absent. Each missing set is charged once. Its one-point extensions remain distinct sources of payment.
+
+\section{Charging in an enlarged family}
+
+Consider a nonempty generator family $\G$ with support $W$. A \emph{pattern} $\E$ consists of subsets of $W$ of size at least two. Each $e\in\E$ either belongs to $\G$ or has a specified set of leaves $S_e\subseteq W\setminus e$ such that $e+y\in\G$ for each $y\in S_e$. For every incidence $v\in e$ choose $a_{ve}\ge0$. Put
+\[
+ w_v=\sum_{e\ni v}a_{ve},\qquad w(S)=\sum_{v\in S}w_v,\qquad w(W)>0.
+\]
+A set $S\subseteq W\setminus\{v\}$ is admissible at $v$ if no $e-v$ with $v\in e\in\E$ is a \emph{proper} subset of $S$.
+
+\begin{lemma}[Payment for missing unions]\label{lem:pay}
+Suppose that for every $v$ and every admissible $S$ at $v$,
+\begin{equation}\label{eq:alloc}
+  \sum_{e\ni v}(2^{\abs{S\cap e}}-1)a_{ve}\le w(S),
+\end{equation}
+and for every $e\in\E\setminus\G$,
+\begin{equation}\label{eq:price}
+  w(e)\le \sum_{y\in S_e}w_y.
+\end{equation}
+Then $\G$ is FC.
+\end{lemma}
+
+\begin{proof}
+Suppose $\A$ witnesses failure. Call its members actual rows. For $v\in W$, a lower endpoint is a row $X$ with $v\notin X$ and $X+v\notin\A$. An upper endpoint is a row $Y$ with $v\in Y$ and $Y-v\notin\A$. Denote the two counts by $\ell_v,h_v$. Cancelling paired rows $X,X+v$ shows that $\ell_v>h_v$ at every $v\in W$. Points of the extension outside $W$ remain in the rows throughout.
+
+Enlarge the possible receiving rows to
+\[
+ \U=\A\cup\{X\cup e:X\in\A,\ e\in\E\}.
+\]
+Call rows of $\U\setminus\A$ missing. For each lower endpoint $(X,v)$ send $a_{vt}$ separately for every incident $t$, to an inclusion-minimal $Y\in\U$ with
+\[
+ X+v\subseteq Y\subseteq X\cup t.
+\]
+The upper limit is a candidate, so a choice exists. Ignore payments of zero. We show that the total sent, $\sum_v w_v\ell_v$, is at most $\sum_v w_vh_v$.
+
+\smallskip\noindent\textbf{Grouping arrivals.}
+Fix a receiving row $Y$. An arrival from $(X,v,t)$ has center $v$ and difference $D=Y\setminus X$, with $v\in D\subseteq t$. Every actual subrow $Z\subseteq Y$ containing $v$ contains $D$, since otherwise $X\cup Z$ would be a smaller candidate. Every pattern edge $e\subseteq Y$ containing $v$ also contains $D$, by the same argument using $X\cup e\in\U$.
+
+Group the arrivals by equality of the collections of actual subrows of $Y$ containing their centers. If two differences meet at $j$, the source of each omits $j$ and therefore omits the other center. Thus each difference contains both centers. The preceding implication now shows that the two collections coincide. Consequently the unions of differences of distinct groups are disjoint.
+
+In one group let $L$ be the set of centers, $b=\abs L$, and $R$ the union of differences. Each difference contains $L$, since its source omits its own center and thus all equivalent centers. For $v\in L$, the set $R-v$ is admissible. Indeed, any pattern edge $e\subseteq R$ through $v$ contains the difference of an arrival at $v$, hence all of $L$. Applying the pattern-edge implication to every arrival in the group gives $R\subseteq e$.
+
+\smallskip\noindent\textbf{A bound for one group.}
+For fixed $v,t$, the difference determines the source. It lies between $L$ and $R\cap t$, so at most $2^{\abs{R\cap t}-b}$ choices occur when $t$ contains $L$, and none otherwise. Adding the identity for $w_v$ to \eqref{eq:alloc} at $R-v$ gives
+\[
+ \sum_{t\ni v} 2^{\abs{R\cap t}-1}a_{vt}\le w(R).
+\]
+The group therefore receives at most $b\,2^{1-b}w(R)\le w(R)$.
+
+If $Y$ is actual, every $j\in R\setminus L$ is an upper endpoint there. Otherwise $Y-j$ would be an actual subrow containing a center whose difference includes $j$. The same holds for $j\in L$ when $b\ge2$, using a different center. For $L=\{v\}$ the difference $\{v\}$ cannot occur since $X+v$ is missing. We can subtract one choice at every $t\ni v$, leaving exactly the bound $w(R-v)$ from \eqref{eq:alloc}. Thus actual groups are paid by upper endpoints, with the sole center of a one-center group left unused.
+
+\smallskip\noindent\textbf{Missing rows and their leaves.}
+Let $Y=X'\cup e$ be missing, with $X'$ actual and $e\in\E$. Necessarily $e\notin\G$ by union closure. Every actual subrow of $Y$ omits every arriving center, since its union with the source would otherwise be an actual candidate contained in the missing $Y$. All arrivals thus form at most one group. Its centers lie in $e$ since $X'$ omits them. The pattern-edge implication gives $R\subseteq e$, so $w(e)$ bounds the total received.
+
+Choose one such representation per missing $Y$. For each $y\in S_e$, the row $Y+y=X'\cup(e+y)$ is actual. Thus $y\notin Y$ and $(Y+y,y)$ is an upper endpoint. It has not been spent. If an arrival to $Y+y$ with center $v\ne y$ had a difference containing $y$, its source $X$ would be contained in $Y$. Then $Y\in\U$ would be a strictly smaller candidate containing $X+v$. Hence any group using $y$ in its union of differences has sole center $y$, which the actual-row bound leaves unused.
+
+The endpoint determines $Y$ by deleting $y$. Therefore no two missing rows have claimed the same endpoint. Inequality~\eqref{eq:price} pays the entire cost at each missing row. Summation gives $\sum_v w_v\ell_v\le\sum_v w_vh_v$, contrary to strict rarity and $w(W)>0$.
+\end{proof}
+
+
+\subsection{Simultaneous extension of a local certificate}
+
+In applications the masses may already support many four-sets, while other points have too little weight to pay for missing triples. The next lemma removes this difficulty at seven leaves.
+
+\begin{lemma}[Closing the weights]\label{lem:closure}
+Let $\G$ consist of four-sets. Let $\E$ consist of some members of $\G$ and some triples $T$, each with at least seven distinct $y$ for which $T+y\in\G$. If nonnegative incidence masses of positive total weight satisfy \eqref{eq:alloc} on $\E$, then $\G$ is FC.
+\end{lemma}
+\begin{proof}
+Adjoin all members of $\G$ to $\E$ with zero initial masses. This can only remove admissible tests. The feasible weight vectors for \eqref{eq:alloc} with $0\le w_i\le1$ have a greatest member. Indeed the feasible incidence arrays form a compact set, and weights are closed under coordinatewise maxima. At each point take the incidence row attaining its larger weight. Every right hand side weakly increases. Thus any maximizer of $\sum_i w_i$ is greatest, and its total is positive by rescaling the initial masses.
+
+Take this greatest vector. On each designated triple $T=\{i,j,l\}$ we have $w_i,w_j\ge w_l/2$. Otherwise raise each smaller coordinate among $i,j$ to $w_l/2$, leaving the others unchanged. At a raised point put all its mass on $T$. Either mate has weight at least $w_l/2$, and together they have at least $3w_l/2$. These are all the required tests, contradicting maximality.
+
+Consequently the weights on $T$ are within a factor of two. Its smallest weight is at least $w(T)/5$ and every pair has weight at least $w(T)/2$. If an actual leaf $y$ had weight below $w(T)/7$, we could raise its weight to $w(T)/7\le 3/7$ and put all its mass on $T+y$. The preceding inequalities and $7w_y=w(T)$ then verify \eqref{eq:alloc} for every size of $S\cap T$. Again this contradicts maximality. Now seven leaves pay for $T$, and Lemma~\ref{lem:pay} applies.
+\end{proof}
+
+\section{From triples to four-sets}
+
+Long's classification \cite[Theorem~1 and Tables~1, 2]{longtriples} implies that every FC triple system contains a copy of one of the seventeen systems in Table~\ref{tab:charges}. We use his names for the systems. The table gives integer incidence masses chosen for the additional constraints below. These masses have no prescribed normalization across rows.
+
+\begin{lemma}\label{lem:tables}
+For each pattern $\pp$ in Table~\ref{tab:charges} on its own support $V_0$, the masses have positive vertex sums, satisfy \eqref{eq:alloc} on triples, and obey
+\begin{equation}\label{eq:seven}
+ 7w(J)\ge(2^{\abs J}-1)w(T)\quad(J\subseteq T\in\pp),
+ \qquad
+ 7w_v\ge w(T)\quad(v\in V_0,\ T\in\pp).
+\end{equation}
+\end{lemma}
+
+\begin{table}[tb]
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}l>{\ttfamily}l>{\ttfamily}l@{}}
+\toprule
+ID & \normalfont Triples & \normalfont Masses in displayed point order\\
+\midrule
+M1 & 123 124 134 & 0,1,1 / 1,1,1 / 1,1,1 \\
+M2 & 123 124 125 & 1,1,2 / 1,1,2 / 1,1,2 \\
+M3 & 123 134 145 & 3,5,3 / 3,4,4 / 2,3,5 \\
+M4 & 123 134 156 & 19,32,22 / 17,20,28 / 18,27,27 \\
+M5 & 123 145 167 & 2,3,3 / 2,3,3 / 2,3,3 \\
+T1 & 123 124 345 & 6,9,10 / 9,6,8 / 8,10,12 \\
+T2 & 123 345 156 & 4,6,5 / 4,6,4 / 5,5,6 \\
+X & 127 348 569 789 & 3,3,2 / 3,3,2 / 3,3,2 / 4,4,4 \\
+D & 125 346 578 678 & 3,3,2 / 3,3,2 / 4,3,3 / 4,3,3 \\
+E & 123 124 356 567 & 2,2,2 / 1,1,2 / 2,2,2 / 1,1,2 \\
+4 & 135 237 458 678 & 6,5,5 / 6,4,4 / 6,4,4 / 6,5,5 \\
+E1 & 123 124 356 467 & 9,9,10 / 6,6,8 / 8,12,10 / 10,8,12 \\
+E2 & 123 124 356 456 & 3,3,4 / 3,3,2 / 2,3,3 / 4,3,3 \\
+P & 123 345 567 789 9ab & 6,6,4 / 8,9,7 / 8,9,8 / 7,9,8 / 4,6,6 \\
+Z & 123 124 356 678 79a & 24,24,24 / 12,12,24 / 33,39,32 / 28,32,36 / 16,24,24 \\
+Y & 124 346 578 678 129 & 2,2,2 / 2,2,2 / 2,1,1 / 2,2,2 / 1,1,2 \\
+C & 123 345 567 789 19a & 4,6,5 / 4,6,4 / 5,6,4 / 5,6,4 / 5,5,6 \\
+\bottomrule
+\end{tabular}
+\caption{The patterns of \cite[Table~2]{longtriples} with incidence certificates for seven leaves. The letters \texttt{a} and \texttt{b} stand for 10 and 11. Each group of three integers is read from left to right on the corresponding triple.}
+\label{tab:charges}
+\end{table}
+
+\begin{proof}
+For triples, \eqref{eq:alloc} reduces to two kinds of tests. If $S$ contains the two mates of $v$ on an incident triple, admissibility forces $S$ to equal that pair. In every other case the left side is additive over the points of $S$, so singleton tests suffice. Write $p(v,x)=\sum_{T\supseteq\{v,x\}}a_{vT}$ for $v\ne x$. Perform the following checks on each row.
+\begin{enumerate}
+\setlength{\itemsep}{1pt}
+\item Sum at each point and check $w_v>0$ and $p(v,x)\le w_x$ for every $x\ne v$.
+\item For each $T=\{v,x,z\}$ and each choice of $v$, check
+\[
+ p(v,x)+p(v,z)+a_{vT}\le w_x+w_z .
+\]
+\item Check $7\min_v w_v\ge\max_T w(T)$ and $7(w_x+w_z)\ge3w(T)$ for all pairs in every $T$.
+\end{enumerate}
+All tests pass by substitution. For example, M2 has vertex weights $3,3,2,2,2$. At point $1$ on $123$ the pair test reads $3+1+1\le3+2$, and at point $3$ it reads $2+2+2\le3+3$. The empty and full cases of the first inequality in \eqref{eq:seven} are identities. The accompanying checker also runs the unreduced admissible-set tests.
+\end{proof}
+
+\section{How much does a shared leaf save?}
+
+A common leaf belongs to every $S_T$. It necessarily lies outside $V$. We give one such leaf enough weight to do more work than a private leaf.
+
+\begin{theorem}[Sharp tradeoff]\label{thm:mixed}
+Fix integers $k\ge1$ and $0\le c\le k$. Consider all FC triple systems $\T$ and all extensions as in Theorem~\ref{thm:main} with at least $k$ leaves per triple, at least $c$ of them common to every triple. The extended family is guaranteed to be FC if and only if
+\begin{equation}\label{eq:mixed}
+ 3k+2c\ge21.
+\end{equation}
+\end{theorem}
+
+The minimal sufficient pairs $(k,c)$ are $(7,0),(6,2),(5,3)$. Thus five common leaves suffice, and even five leaves per triple with just three shared by all suffice. A failure of \eqref{eq:mixed} means that some extension fails, with no assertion about every extension.
+
+\begin{proof}[Proof of sufficiency]
+Choose $\pp\subseteq\T$ from Table~\ref{tab:charges}. It suffices to treat the four-sets arising from $\pp$, since FC is inherited by superfamilies. Write $V_0=\bigcup\pp$, $m=\abs\pp$ and $M=\max_{T\in\pp}w(T)$. Take those four-sets together with $\pp$ as the pattern $\E$ in the proof of Lemma~\ref{lem:pay}. Use the table masses on $V_0$, giving zero mass at these points to every four-set. Admissible tests there restrict to admissible tests on $V_0$ with unchanged left side and weakly smaller right side.
+
+Select $c$ common leaves. For each other point $y$ outside $V_0$ in the support choose $T_y$ maximizing $w(T)$ over $T\in\pp$ with $y\in S_T$. Assign mass $w(T_y)/7$ only on $T_y+y$. The first part of \eqref{eq:seven} at $S\cap T_y$ proves \eqref{eq:alloc} there.
+
+At each selected $y$, assign mass $u=5M/(21m)$ on each $T+y$ for $T\in\pp$. Its weight is $5M/21$. Every other leaf of $T$ has weight at least $w(T)/7$, even inside $V_0$ by \eqref{eq:seven}. Thus
+\[
+ \sum_{y\in S_T}w_y\ \ge\
+ \left(\frac{k-c}{7}+\frac{5c}{21}\right)w(T)
+ =\frac{3k+2c}{21}w(T)\ \ge\ w(T).
+\]
+The missing rows are paid. For $c=0$, Lemma~\ref{lem:pay} already proves the assertion. For $c>0$ we replace only the actual-row bound for arrivals centered at a selected $y$. We combine the payments at rows having the same trace outside $V_0\cup\{y\}$.
+
+\smallskip\noindent\textbf{Available endpoints.}
+Use the enlarged family and minimal receiving rows of the lemma. An arrival centered at $y$ cannot go to a missing row, since every cause of a missing row is a triple in $\pp$ and must contain every arriving center. At an actual row $Y$ containing $y$, put $R=Y\setminus(V_0\cup\{y\})$. Let $S(Y,y)$ consist of the $i\in V_0\cap Y$ satisfying both conditions below.
+\begin{enumerate}
+\item Every actual subrow of $Y$ containing $y$ contains $i$.
+\item Some actual $X$ with $R\subseteq X\subseteq Y$ omits $i$.
+\end{enumerate}
+
+Every such $i$ gives an upper endpoint at $Y$. It cannot be reserved for a missing row $Y-i=X'\cup T$, since the actual $X'$ would contain $y$ but omit $i$. An arrival with a different center cannot have $i$ in its difference, since its difference excludes $y$ and its source would then contain $y$ without $i$. Here we used that every positive incidence at any other center is supported on $V_0$ together with at most that center. Nor can two distinct selected leaves $y,z$ claim the same endpoint. The witness $X$ in condition 2 for $y$ contains $z$, contradicting condition 1 for $z$.
+
+Write $S=S(Y,y)$. For an arrival at $Y$ centered at $y$, its difference with $y$ removed is a nonempty subset of $S$, by minimality and the source itself. It lies in the sending triple. Moreover, if a pattern triple $T$ lies in $Y$, then $T+y$ is an actual subrow and $S\subseteq T$. Thus no triple is properly contained in $S$. The available weight less the amount sent from $y$ is at least
+\[
+ L(S)=w(S)-u\sum_{T\in\pp}(2^{\abs{S\cap T}}-1).
+\]
+
+\smallskip\noindent\textbf{The exceptional rows.}
+For each table entry, inspect every nonempty $S\subseteq V_0$ that does not properly contain a pattern triple. Evaluate $21m L(S)$ in integers by multiplying $w(S)$ by $21m$ and subtracting $5M$ times the indicated sum. The 3,754 tests give just the negative cases below. Write $I=\bigcap_{T\in\pp}T$. The last column minimizes $63L(S)$ over the tested $S$ missing at least one point of $I$.
+\begin{center}
+\begin{tabular}{@{}lclrrrr@{}}
+\toprule
+ID & $I$ & $S$ with $L(S)<0$ & $63u$ & $-63L(S)$ & $63L(I)$ & Minimum\\
+\midrule
+M1 & $1$ & $123,124,134$ & 30 & 12 & 36 & 66\\
+M2 & $12$ & $123,124,125$ & 40 & 16 & 18 & 69\\
+M3 & $1$ & $134$ & 110 & 44 & 174 & 205\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Fix $y,R$ and write $Y_A=R\cup A\cup\{y\}$ for $A\subseteq V_0$. Suppose an actual row receives more from $y$ than its available weight. Then $S$ is an exceptional triple $T$ as in the table, and the row is exactly $Y_T$. Indeed, any additional point of $V_0$ would complete another pattern triple, forcing $S$ into the intersection of two distinct triples. The excess is less than $u$. Since every payment is one unit $u$, every possible difference counted in the bound must occur. In particular, for each $i\in I$ there is an actual source $X_i=R\cup(T-i)$ with $X_i+y$ absent. Also $Y_{V_0}$ is actual by adjoining the generators $T'+y$ for all $T'\in\pp$.
+
+If condition 1 fails for some $i\in I$ at $Y_{V_0}$, unite the offending subrow with $X_i$. This gives a choice of $D\subseteq V_0\setminus T$ with $Z=X_i\cup D\cup\{y\}$ actual. Choose $D$ inclusion-minimal. It is nonempty. Each $j\in D$ satisfies condition 1 at $Z$ since otherwise union with $X_i$ contradicts minimality. Condition 2 follows from $X_i$. Hence $S(Z,y)$ is nonempty and misses $i$. The last column provides enough weight for every excess in the group combined, since their scaled sum is at most $36,48,44$ respectively.
+
+Otherwise condition 1 holds on $I$ at $Y_{V_0}$. Condition 2 follows from the $X_i$, and the rows $T'+y$ force $S(Y_{V_0},y)\subseteq I$. Hence $S(Y_{V_0},y)=I$. For M1 and M3 this row alone pays all excesses. For M2 consider also the two rows obtained from $Y_T$ by adjoining either of the other two points of $V_0\setminus T$. Each is actual by union with a generator. Condition 1 passes to these subrows, the $X_i$ still supply condition 2, and the two triples in each have intersection $I$. All three rows therefore give $S=I$, with scaled slack $3\cdot18>48$.
+
+In each case the selected center's charges are covered over fixed $y,R$, without reusing an endpoint. Summing as in Lemma~\ref{lem:pay} proves sufficiency.
+\end{proof}
+
+\begin{proof}[Converse for external leaves]
+Suppose that $\T$ is non-FC. Choose a witnessing extension $\A$, adjoining the empty set if needed. Relabel auxiliary points so that no point of $L=\bigcup_T S_T$ occurs in $\A$. This is possible because $V\cap L=\varnothing$. Use the extension
+\[
+ \{\varnothing\}\ \cup\
+ \{X\cup J:X\in\A,\ X\ne\varnothing,\ J\subseteq L\}.
+\]
+It is union-closed and contains $\G$. Write $\abs\A=m+1$. Every original point occurs in at most $m/2$ nonempty rows of $\A$. In the displayed family it thus occurs in at most $m2^{\abs L}/2$ rows, and each new point occurs in exactly that many. The total is $1+m2^{\abs L}$, so all these points are rare. The construction works for any nonempty leaf sets outside $V$, regardless of their sizes.
+\end{proof}
+
+\begin{corollary}\label{cor:forest}
+Let $\G$ be a non-FC family of four-sets. Connect two triples when they intersect. Among the triples $T$ with at least seven distinct $y$ such that $T+y\in\G$, each connected component is isomorphic to one of the following seven shapes.
+\[
+\begin{aligned}
+ P_j &: \text{the first }j\text{ triples of }123,345,567,789 &&(1\le j\le4),\\
+ D_j &: \text{the first }j\text{ triples of }123,124,356,678 &&(2\le j\le4).
+\end{aligned}
+\]
+In particular on $n$ labels there are at most $\lfloor n/2\rfloor$ such triples.
+\end{corollary}
+\begin{proof}
+If nonempty, this triple system is non-FC by the sufficient part of Theorem~\ref{thm:main}. Apply Long's classification \cite{longtriples}. The two displayed types use $2j+1$ and $2j$ points respectively, and different components have disjoint supports.
+\end{proof}
+
+\section{Why six private leaves and four common leaves can fail}
+
+We give a single calculation covering both bounds. Take the FC system M2 on centers $1,2$ and tips $3,4,5$. Give each triple $c$ common leaves and $d$ further private leaves unique to that triple, all outside the original support. Put $k=c+d\ge1$. This produces $3k$ four-sets, with support $W$ of size $n=5+c+3d$.
+
+\begin{lemma}\label{lem:sharp}
+The resulting four-sets are non-FC whenever
+\begin{equation}\label{eq:negative}
+  d/7+6c/25<1.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For a point $v$ let $I_v$ consist of the three triples when $v$ is a center, and all incident four-sets otherwise. Form
+\[
+ \mathcal B_v=\{S\subseteq W:v\notin S\ \text{or}\ (\exists e\in I_v)\ e\subseteq S\}.
+\]
+Each family contains all the four-sets. It is union-closed because a union containing $v$ inherits a member of $I_v$ from one of its inputs.
+
+The balance at a point is the number of rows containing it minus the number omitting it. Work first on $\bigcup I_v$ of size $s_v$. The local balances are as follows, with unmentioned entries zero.
+\begin{center}
+\small
+\begin{tabular}{@{}lcll@{}}
+\toprule
+Point $v$ & $s_v$ & At $v$ & At each indicated other point \\
+\midrule
+Center & $5$ & $-9$ & Other center $7$, tips $1$ \\
+Tip & $3+k$ & $-(3\cdot 2^k+1)$ & Centers $2^k-1$, incident leaves $1$ \\
+Private leaf & $4$ & $-7$ & Its two centers and tip $1$ \\
+Common leaf & $6$ & $-25$ & Centers $7$, tips $1$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For example, a tip test has $4\cdot 2^k$ local rows missing that tip. The rows containing it must contain both centers and a nonempty set of its leaves, giving $2^k-1$ choices. The center and common-leaf tests similarly use the seven nonempty subsets of the tips. Points outside the local support are free, multiplying the listed balances by $2^{n-s_v}$.
+
+Choose positive rationals $p>1/7$ and $q>3/25$ so close to these endpoints that $dp+2cq<1$. Choose a positive rational $a$ satisfying
+\[
+ 3(2^k-1)+3dp+7cq < 2a < 3\cdot 2^k+1-dp-cq .
+\]
+The interval has length $4(1-dp-2cq)>0$. Give centers, tips, private leaves and common leaves coefficients $a,1,p,q$, respectively. For each point use its coefficient times $2^{s_v}$ copies of $\mathcal B_v$, clearing denominators by a common multiplier. After dividing the total balances by this multiplier and by $2^n$, we obtain
+\[
+\begin{array}{ll}
+ \text{center}&-2a+3(2^k-1)+3dp+7cq,\\
+ \text{tip}&2a-(3\cdot 2^k+1)+dp+cq,\\
+ \text{private leaf}&1-7p,\\
+ \text{common leaf}&3-25q.
+\end{array}
+\]
+All are negative whenever the corresponding points occur.
+
+To realize an ordinary extension, take the union closure of the generators, including the empty set, as the untagged layer. Repeat the whole list of copies enough times that the untagged balances cannot cancel the strict deficits. Assign each copy a distinct tag of the same positive size on a disjoint auxiliary set, enlarging the latter as needed. Include each row of a copy joined with its tag. For every larger tag include the entire cube on $W$ joined with that tag. The untagged layer lies in every test. Distinct tags of the chosen size have a strictly larger union. These facts and closure of each test prove union closure. The larger tags have zero balance on $W$, proving the claim.
+\end{proof}
+
+To finish necessity in Theorem~\ref{thm:mixed}, suppose $3k+2c<21$ and put $d=k-c$. Then $3d+5c\le20$ and $c\le4$. Therefore
+\[
+ 21(d/7+6c/25)=3d+5c+c/25\le20+4/25<21.
+\]
+Lemma~\ref{lem:sharp} supplies a failing extension. In particular $(d,c)=(6,0)$ and $(0,4)$ prove both endpoint claims.
+
+\paragraph{A concrete witness.}
+For six private leaves per triple, use 1,247 copies per center, 208 per tip and one per leaf. The combined balances in units of $2^{18}$ are $-1,-3,-1$ respectively. There are $3,136$ copies, so seven-point tags on fourteen new points suffice. The untagged layer has $2^{18}$ members because each private leaf identifies its generating four-set. Its balance is strictly below $2^{18}$ at every point. The resulting extension has $72{,}708{,}259{,}840$ distinct rows on $37$ points. The largest balance on the original $23$ points is $-2$.

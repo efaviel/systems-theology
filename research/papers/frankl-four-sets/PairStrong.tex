@@ -1,0 +1,207 @@
+\section{The sharp threshold for average overlap}
+
+Take one of the $m$-triple patterns $\pp$ in Table~\ref{tab:charges}.
+If a point extends $r$ of the triples, count it as $1+(r-1)/m$
+choices at each of them. This rule also applies to a point belonging
+to one of the other triples.
+
+\begin{theorem}\label{thm:strongaverage}
+Let $\pp\subseteq\T$ be such a pattern. If
+\begin{equation}\label{eq:strongaverage}
+  \abs{S_T}+\frac{1}{m}\sum_{U\in\pp\setminus\{T\}}
+              \abs{S_T\cap S_U}\ge 7
+            \qquad(T\in\pp),
+\end{equation}
+then $\G$ is FC.
+\end{theorem}
+
+The sum has $m-1$ terms and the divisor is $m$.
+For three triples this recovers the coefficients of
+Theorem~\ref{thm:pairaverage} and allows interior choices in the
+overlaps. For four and five triples it increases the credit per overlap.
+
+\begin{proof}
+Restrict to the four-sets from $\pp$ and write $V_0=\bigcup\pp$.
+Count each four-set already present for every pattern triple it
+extends. This only increases the left sides of \eqref{eq:strongaverage}.
+Put $d=7m$ and $u(r)=m+r-1$. If $r_y$ is the number of pattern
+triples extended by $y$, the assumption gives
+$\sum_{y\in S_T}u(r_y)\ge d$.
+
+\smallskip\noindent\textbf{Exterior prices for the table weights.}
+For a nonempty profile $P\subseteq\pp$ the desired price is
+\[
+                  p(P)=\frac{u(\abs P)}{d}\max_{T\in P}w(T).
+\]
+For 250 of the 263 profiles use the singleton and pair offers
+in Theorem~\ref{thm:pairaverage}, which give at least this price.
+For the seven full profiles with $m=3$, use exactly the common-leaf
+proof of Theorem~\ref{thm:mixed}. In each of the six remaining cases,
+use equal incidence masses $x=p(P)/\abs P$ on $P$.
+Number the triples in their displayed order, writing the indices
+of a profile together.
+\[
+\begin{array}{c|l|c}
+\text{pattern}&P&x\\
+\mathrm X&124,\ 134,\ 234&9/7\\
+\mathrm X&1234&9/8\\
+\mathrm D&1234&9/8\\
+\mathrm Z&12345&1404/175
+\end{array}
+\]
+For these rows one checks
+$x\sum_{T\in P}(2^{\abs{J\cap T}}-1)\le w(J)$ on each nonempty
+$J\subseteq\bigcup P$ containing no $T\in P$ as a proper subset.
+All 1,346 tests pass. This proves the theorem for exterior choices.
+
+\smallskip\noindent\textbf{Interior choices.}
+A branch specifies two disjoint lists $A,B$ of four-sets on $V_0$.
+Sets in $A$ are known generators and sets in $B$ are absent from the
+specified generators. No absence from a witnessing extension is assumed.
+Put
+\[
+ R_v=\abs{\{T\in\pp:v\notin T,\ T+v\notin B\}},\qquad
+ F_T=\{v\in V_0\setminus T:T+v\in A\}.
+\]
+Every interior leaf $v$ has $r_v\le R_v$. Each $F_T$ consists of
+available leaves of $T$.
+For the original weights it suffices to have
+\[
+                 d w_v\ge u(R_v)w(T)
+       \qquad(v\in V_0\setminus T,\ T+v\notin B).
+\]
+Indeed all leaves then contribute at least $w(T)/d$ per unit.
+This handles eleven patterns at once.
+
+For the other branches use nonnegative incidence masses on
+$\E_0=\pp\cup A$ with positive vertex sums satisfying \eqref{eq:alloc}.
+At a missing row caused by $T$, Lemma~\ref{lem:pay} permits the bound
+\[
+ c(T)=\max_{v\in T}
+       \sum_{e\in\E_0:\ v\in e}2^{\abs{e\cap T}-1}a_{ve}.
+\]
+Every difference is contained in $T$ and contains all $b$ arriving
+centers. If $b\ge1$, at most $2^{\abs{e\cap T}-b}$ choices occur for
+an incidence on $e$ containing all centers, and none otherwise.
+Thus the cost is at most $b2^{1-b}c(T)\le c(T)$. Rows without arrivals
+cost zero. No edge of $A$ causes a missing row.
+
+Choose nonnegative numbers $q_T$ per unit. For every nonempty
+profile $P\subseteq\pp$ supply nonnegative incidence masses $x_{PT}$
+for $T\in P$ satisfying
+\[
+\begin{aligned}
+ \sum_{T\in P}x_{PT}&\ge u(\abs P)\max_{T\in P}q_T,\\
+ \sum_{T\in P}(2^{\abs{J\cap T}}-1)x_{PT}&\le w(J)
+ \quad\big(J\subseteq\textstyle\bigcup P,\quad
+                  T\not\subsetneq J\ \text{for all }T\in P\big).
+\end{aligned}
+\]
+Use these masses at every exterior leaf of profile $P$.
+They satisfy \eqref{eq:alloc} there. Assign zero mass at core points
+to every additional four-set, which can only remove admissibility tests.
+For every $T$ require
+\[
+\begin{aligned}
+ w_v&\ge q_T u(R_v)
+ \quad(v\in V_0\setminus T,\ T+v\notin A\cup B),\\
+ w(F_T)+q_T\max\left(0,d-\sum_{v\in F_T}u(R_v)\right)&\ge c(T).
+\end{aligned}
+\]
+The first line prices every further interior leaf.
+The known leaves pay $w(F_T)$ and provide at most
+$\sum_{v\in F_T}u(R_v)$ units. All other leaves pay at least $q_T$
+per unit. Thus the second line pays every missing row from any one
+of its causes, as required.
+
+\smallskip\noindent\textbf{Coverage.}
+The accompanying data give six binary trees. A node tests one interior
+four-set and adds it to $A$ in the first child or to $B$ in the second.
+Each tree has one leaf using the original weights with $A$ empty.
+Every other leaf supplies a certificate of the preceding kind.
+\[
+\begin{array}{c|rrrrrr}
+  \text{pattern}&\mathrm X&\mathrm D&\mathrm E&\mathrm P&\mathrm Z&\mathrm Y\\
+  \text{additional certificates}&36&38&9&204&45&42
+\end{array}
+\]
+Each integer certificate lists the incidence masses in displayed
+triple order followed by the edges of $A$ in branch order, with
+points increasing within each edge. Next come the $q_T$ in triple order,
+then the $x_{PT}$ in increasing profile-mask order and increasing triple
+index, with the first triple in the low bit. At a core point $v$ it
+suffices to test subsets of the union of the incident edges with $v$
+removed. Intersecting with that union preserves admissibility and
+the left side of \eqref{eq:alloc}. The 374 certificates pass
+62,896 core tests, 1,581,454 exterior tests, 9,607 further interior leaf
+tests and 1,787 final revenue comparisons. This proves sufficiency on
+every branch.
+\end{proof}
+
+\begin{corollary}\label{cor:sharpaverage}
+Fix an integer $k\ge1$ and a real number $0\le b\le k$.
+Over all seventeen patterns, require at least $k$ choices per triple
+and, for each triple, average overlap at least $b$ with the other
+triples of that pattern. The exact conditions for a universal FC
+guarantee are
+\[
+\begin{array}{c|c}
+ k&\text{condition}\\
+ 1\text{ through }4 &\text{none suffice}\\
+ 5 & b>5/2\\
+ 6 & b>1\\
+ 7\text{ or more}&\text{all suffice}.
+\end{array}
+\]
+Both answers at $k=5,6$ are strict, even if all choices are exterior.
+For an arbitrary FC triple system it suffices to require at least $c$
+choices shared by each pair, including interior choices, whenever
+$3k+2c\ge21$. This last condition is also necessary for a universal
+guarantee at integral $0\le c\le k$.
+\end{corollary}
+
+\begin{proof}
+At $k=5$ the sum in \eqref{eq:strongaverage} exceeds $5(m-1)/2$.
+For $m=3,4,5$ this gives at least $6,8,11$ respectively, hence
+at least $2m$. At $k=6$ the sum exceeds $m-1$ and so is at least $m$.
+At $k\ge7$ no overlap is needed.
+
+For sharpness use M2. Four common choices show failure for every
+$k\le4$ and $b\le k$. At $k=6$ use one common and five private
+choices per triple, as in Lemma~\ref{lem:sharp}.
+At $k=5$ give the three triples two common choices, one further choice
+shared by the first two, two different choices shared by the last two,
+and $2,0,1$ further private choices respectively. The minimum average
+is $5/2$. At the first tip the sum in Theorem~\ref{thm:paircover} is
+\[
+                 2\frac{24}{25}+\frac{11}{13}+2\frac47
+                  =\frac{8893}{2275}<4,
+\]
+so this example fails.
+For the pairwise statement choose a pattern by Long's classification.
+The integer condition supplies the required averages within that pattern.
+The examples for necessity in Theorem~\ref{thm:mixed} have $c$ choices
+common to all triples, as required.
+\end{proof}
+
+\begin{corollary}\label{cor:averagesupport}
+For exterior choices on the seventeen patterns, simultaneously impose
+at least $k$ choices per triple, $c$ common choices and average overlap
+at least $b$ at every triple, with $0\le b,c\le k$ and $c$ integral.
+If either overlap requirement guarantees FC, no failure is possible.
+Otherwise the exact least support for failure is unchanged from
+Theorem~\ref{thm:exteriorsupport}, namely $5,6,8,9,13,16$ at
+$k=1,\ldots,6$ respectively. The same holds when $c$ is required
+separately at each pair.
+\end{corollary}
+
+\begin{proof}
+The support lower bounds already hold with no overlap requirement.
+For $k\le4$ the matching examples have every choice common.
+The five-choice example just given uses eight exterior points, with
+two common choices and minimum average $5/2$.
+The six-choice example on sixteen points from
+Theorem~\ref{thm:exteriorsupport} has one common choice and
+minimum average one. Thus in each finite case a single example
+attains both maximal insufficient overlap requirements.
+\end{proof}

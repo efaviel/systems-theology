@@ -1,0 +1,135 @@
+1. Local patterns and pooled prices
+Local table: 17 patterns, unique four-point pattern M1
+Connected single-edge extensions checked: 471
+M1 pooled slices: 122 covering antichains of 167, minimum slack in table scale 0/63
+M2 pooled slices: 3699 covering antichains of 7580, minimum slack in table scale 24/63
+M3 pooled slices: 3564 covering antichains of 7580, minimum slack in table scale 569/63
+Vertex inequalities: 20546 Common-leaf tests: 3754
+Three exceptional patterns checked, including pooled slack.
+2. Five leaves on ten labels
+M1: 0 exact profiles, 1 branch checks, 1 coverage nodes
+M2: 0 exact profiles, 8 branch checks, 15 coverage nodes
+M3: 0 exact profiles, 1 branch checks, 1 coverage nodes
+M4: 0 exact profiles, 5 branch checks, 9 coverage nodes
+M5: 0 exact profiles, 1 branch checks, 1 coverage nodes
+T1: 0 exact profiles, 1 branch checks, 1 coverage nodes
+T2: 0 exact profiles, 1 branch checks, 1 coverage nodes
+X: 0 exact profiles, 6 branch checks, 19 coverage nodes
+D: 0 exact profiles, 19 branch checks, 153 coverage nodes
+E: 0 exact profiles, 3 branch checks, 7 coverage nodes
+4: 0 exact profiles, 1 branch checks, 1 coverage nodes
+E1: 0 exact profiles, 1 branch checks, 1 coverage nodes
+E2: 0 exact profiles, 1 branch checks, 1 coverage nodes
+P support too large
+Z: 0 exact profiles, 1 branch checks, 1 coverage nodes
+Y: 0 exact profiles, 1 branch checks, 1 coverage nodes
+C: 0 exact profiles, 1 branch checks, 1 coverage nodes
+10 labels, 5 leaves: 35 supplied rows, 214 coverage nodes
+Support totals {'exterior tests': 40439, 'improved cost': 21, 'internal tests': 34413, 'revenue tests': 475, 'rows': 52}
+3. Six leaves on fourteen labels
+M1: 2 exact profiles, 0 branch checks, 0 coverage nodes
+M2: 8 exact profiles, 0 branch checks, 0 coverage nodes
+M3: 16 exact profiles, 2 branch checks, 0 coverage nodes
+M4: 256 exact profiles, 13 branch checks, 0 coverage nodes
+M5: 4096 exact profiles, 12 branch checks, 0 coverage nodes
+T1: 32 exact profiles, 1 branch checks, 0 coverage nodes
+T2: 512 exact profiles, 6 branch checks, 0 coverage nodes
+X: 0 exact profiles, 36 branch checks, 1241 coverage nodes
+D: 0 exact profiles, 32 branch checks, 63 coverage nodes
+E: 0 exact profiles, 23 branch checks, 45 coverage nodes
+4: 0 exact profiles, 6 branch checks, 11 coverage nodes
+E1: 0 exact profiles, 5 branch checks, 9 coverage nodes
+E2: 0 exact profiles, 1 branch checks, 1 coverage nodes
+P: 0 exact profiles, 6 branch checks, 33 coverage nodes
+Z: 0 exact profiles, 39 branch checks, 365 coverage nodes
+Y: 0 exact profiles, 36 branch checks, 1237 coverage nodes
+C: 0 exact profiles, 1 branch checks, 1 coverage nodes
+14 labels, 6 leaves: 217 supplied rows, 3006 coverage nodes
+Support totals {'allocation tests': 810, 'exterior tests': 415530, 'improved cost': 388, 'internal tests': 329508, 'revenue tests': 4283, 'rows': 219, 'small profiles': 4922, 'strict cap improvement': 0, 'triple tests': 21}
+4. Five leaves with two common on eleven labels
+M1 2 profiles 0 conditional allocations
+M2 8 profiles 0 conditional allocations
+M3 16 profiles 5 conditional allocations
+M4 256 profiles 0 conditional allocations
+M5 two common plus three ordinary prices
+T1 32 profiles 1 conditional allocations
+T2 two common plus three ordinary prices
+X two common plus three ordinary prices
+D two common plus three ordinary prices
+E two common plus three ordinary prices
+4 two common plus three ordinary prices
+E1 two common plus three ordinary prices
+E2 two common plus three ordinary prices
+P fewer than two exterior labels
+Z fewer than two exterior labels
+Y two common plus three ordinary prices
+C fewer than two exterior labels
+Joint totals {'allocation tests': 20546, 'exterior tests': 23005, 'improved cost': 3, 'internal tests': 364, 'profiles': 314, 'revenue tests': 18, 'rows': 6, 'strict cap improvement': 1, 'triple tests': 65}
+5. Small M1 integer flow trees
+M1, two common plus interior: 143 branch nodes
+M1, three common: 1687 branch nodes
+6. Direct tagged witnesses
+k=1 c=0 n=4: 1 generators, 4 tags, 4 assigned, 118 rows
+   bare 2 [0, 0, 0, 0]
+   tests 36 [-4, -4, -4, -4]
+   factor 1 final [-4, -4, -4, -4]
+k=2 c=0 n=5: 3 generators, 5 tags, 7 assigned, 654 rows
+   bare 5 [3, 3, 1, 1, 1]
+   tests 137 [-7, -7, -3, -3, -3]
+   factor 1 final [-4, -4, -2, -2, -2]
+k=3 c=1 n=6: 6 generators, 9 tags, 100 assigned, 20536 rows
+   bare 12 [10, 10, 2, 2, 2, 2]
+   tests 2070 [-10, -10, -20, -20, -20, -20]
+   factor 2 final [-10, -10, -38, -38, -38, -38]
+k=4 c=2 n=7: 9 generators, 13 tags, 1397 assigned, 644029 rows
+   bare 26 [24, 24, 4, 4, 4, 2, 2]
+   tests 119715 [-29, -29, -33, -33, -33, -35, -35]
+   factor 1 final [-5, -5, -29, -29, -29, -33, -33]
+k=5 c=0 n=11: 12 generators, 14 tags, 2767 assigned, 17187542 rows
+   bare 222 [220, 220, 176, 64, 64, -22, -22, -22, -6, -6, -6]
+   tests 3924472 [-520, -520, -584, -120, -120, -440, -440, -440, -832, -832, -832]
+   factor 1 final [-300, -300, -408, -56, -56, -462, -462, -462, -838, -838, -838]
+k=6 c=1 n=15: 17 generators, 21 tags, 278064 assigned, 40734522288 rows
+   bare 3120 [3118, 3118, 2930, 976, 976, -48, -48, -48, -48, -48, 112, 0, 0, 0, 0]
+   tests 6374780800 [-20608, -20608, -6272, -11264, -11264, -21376, -21376, -21376, -21376, -21376, -20352, -13312, -13312, -13312, -13312]
+   factor 1 final [-17490, -17490, -3342, -10288, -10288, -21424, -21424, -21424, -21424, -21424, -20240, -13312, -13312, -13312, -13312]
+k=2 c=1 n=5: 4 generators, 7 tags, 34 assigned, 2744 rows
+   bare 6 [4, 2, 2, 2, 2]
+   tests 690 [-14, -6, -6, -6, -6]
+   factor 1 final [-10, -4, -4, -4, -4]
+k=2 c=2 n=6: 6 generators, 15 tags, 5336 assigned, 1271037 rows
+   bare 13 [11, 5, 5, 5, 3, 3]
+   tests 222448 [-16, -16, -16, -16, -16, -16]
+   factor 1 final [-5, -11, -11, -11, -13, -13]
+k=4 c=3 n=8: 11 generators, 17 tags, 18194 assigned, 20029173 rows
+   bare 53 [51, 51, 7, 7, 9, 3, 3, 3]
+   tests 3251904 [-64, -64, -64, -64, -64, -64, -64, -64]
+   factor 1 final [-13, -13, -57, -57, -55, -61, -61, -61]
+k=4 c=4 n=9: 12 generators, 15 tags, 4563 assigned, 10017534 rows
+   bare 106 [104, 104, 14, 14, 14, 6, 6, 6, 6]
+   tests 1628820 [-108, -108, -36, -36, -36, -36, -36, -36, -36]
+   factor 1 final [-4, -4, -22, -22, -22, -30, -30, -30, -30]
+k=5 c=1 n=11: 13 generators, 21 tags, 202168 assigned, 2437071751 rows
+   bare 239 [237, 237, 63, 161, 65, -35, -35, -11, -11, 1, 9]
+   tests 289587864 [-360, -360, -216, -744, -512, -664, -664, -832, -832, -472, -344]
+   factor 1 final [-123, -123, -153, -583, -447, -699, -699, -843, -843, -471, -335]
+k=5 c=2 n=12: 14 generators, 18 tags, 29962 assigned, 523128020 rows
+   bare 436 [434, 434, 342, 108, 108, -36, -36, -36, 28, 28, -16, -16]
+   tests 85830432 [-1248, -1248, -992, -1280, -1280, -544, -544, -544, -288, -288, -1664, -1664]
+   factor 1 final [-814, -814, -650, -1172, -1172, -580, -580, -580, -260, -260, -1680, -1680]
+7. Additional local-paper examples
+k=6 c=0, 23+14 labels, 72708259840 rows, balances {-2: 2, -532480: 3, -262144: 18}
+k=6 c=1, 21+16 labels, 65087204448 rows, balances {-5026: 2, -91168: 3, -250784: 1, -9280: 15}
+k=5 c=2, 16+14 labels, 575763592 rows, balances {-2938: 2, -2520: 3, -11560: 2, -1776: 9}
+k=4 c=4, 9+15 labels, 10017534 rows, balances {-4: 2, -22: 3, -30: 4}
+8. Minimum support and total-leaf cutoffs
+N(1, c), c=0..1: 4 5
+N(2, c), c=0..2: 5 5 6
+N(3, c), c=0..3: 6 6 7 8
+N(4, c), c=0..4: 7 7 7 8 9
+N(5, c), c=0..5: 11 11 12 inf inf inf
+N(6, c), c=0..6: 15 15 inf inf inf inf inf
+N(7, c), c=0..7: inf inf inf inf inf inf inf inf
+K(n), n=0..15: 1 1 1 1 2 3 4 5 5 5 5 6 6 6 6 7
+K(n)=7 for all n >= 15. All N(k,c) are infinite for k >= 7.
+PASS: all joint support certificates checked.

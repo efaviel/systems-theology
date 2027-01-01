@@ -1,0 +1,65 @@
+\section*{Where the exact formula comes from}
+\noindent A family with as many four-sets as possible while still
+failing to force an abundant point will be called a \emph{maximum} family.
+It has $F(n)-1$ members. The first twelve values of the threshold in
+Theorem~\ref{thm:exact} are
+\[
+\begin{array}{c|rrrr|rrrr|rrrr}
+n&5&6&7&8&9&10&11&12&13&14&15&16\\ \hline
+F(n)&5&7&10&12&16&20&25&29&35&41&48&54
+\end{array}
+\]
+Liu's Table~4~\cite{liu} gives $16$ at order nine and, for example,
+bounds of $25$ to $40$ at eleven and $28$ to $59$ at twelve.
+The decisive step for the large orders is to rule out a smallest
+counterexample using only counts of blocks meeting one to four labels.
+
+\subsection*{A construction that adds four labels}
+Start with $t$ old labels. Choose four new ones $a,b,x,c$ and keep the
+old blocks. Add $abxc$ and, for every old label $j$, add $abxj$ and
+$abcj$. The two triples $abx,abc$ describe these blocks.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\fill[accent!9] (-2.6,0) -- (-1.45,.86) -- (-1.45,-.86) -- cycle;
+\fill[ink!9] (-.3,0) -- (-1.45,.86) -- (-1.45,-.86) -- cycle;
+\draw[accent,thick] (-1.45,.86)--(-2.6,0)--(-1.45,-.86);
+\draw[ink,thick] (-1.45,.86)--(-.3,0)--(-1.45,-.86);
+\draw[accent,line width=1.4pt] (-1.45,.86)--(-1.45,-.86);
+\foreach \i/\j/\pos/\letter in {-1.45/.86/above/a,-1.45/-.86/below/b,-2.6/0/left/x,-.3/0/right/c}{
+   \fill[ink] (\i,\j) circle(2.1pt) node[\pos] {$\letter$};
+}
+\node[anchor=east,text=muted] at (-3.8,0) {shared pair $ab$};
+\draw[->,muted] (-3.66,-.25) -- (-2.8,-.69) -- (-1.52,-.22);
+\draw[->,muted,thick] (.48,0)--(1.43,0);
+\node[text=accent,anchor=west] at (1.75,.5) {$abxj\quad(j=1,\ldots,t)$};
+\node[text=ink,anchor=west] at (1.75,0) {$abcj\quad(j=1,\ldots,t)$};
+\node[text=ink,anchor=west] at (1.75,-.5) {$abxc$};
+\end{tikzpicture}
+\end{center}
+Lemma~\ref{lem:stablifts} proves that the $2t+1$ new blocks preserve
+failure of FC. For instance, starting with eleven blocks on eight
+labels produces 28 on twelve. A twenty-ninth block must therefore be
+needed in the worst case.
+
+\subsection*{How the upper bound catches up}
+For $n\ge13$, suppose we had a non-FC family with exactly the
+claimed threshold number of blocks. Delete a few labels, losing all
+blocks that meet them. The remaining family is still non-FC.
+Minimality of $n$ tells us how many blocks must have disappeared.
+Theorem~\ref{thm:density} proves that meeting all four of those lower
+bounds already forces FC. This gives a contradiction.
+
+\begin{itemize}
+\item For the shortest route through the proof, start with
+Lemma~\ref{lem:pay} and the four-point construction in
+Lemma~\ref{lem:stablifts}. Then read the small cases from
+Section~\ref{sec:counts} through Section~\ref{sec:twelve}, followed
+by Sections~\ref{sec:all} and~\ref{sec:exact}. The calculation
+on thirteen labels is a separate check of the first induction step.
+\item For the structure of the extremal families, the path and
+component estimates in Section~\ref{sec:stabilization} first give
+a recurrence without any small catalogues. Once we know the exact
+values, each maximum at order 33 and above arises from the picture
+in precisely one way. Corollary~\ref{cor:labeled} counts the choices.
+\end{itemize}
+\clearpage

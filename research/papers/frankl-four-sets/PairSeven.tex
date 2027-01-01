@@ -1,0 +1,183 @@
+\subsection{A light pair at cutoff seven}
+
+\begin{theorem}\label{pair:six}
+A non-FC link of maximum degree at most six has at most eighteen
+edges. Equality holds precisely for links covered by three
+pairwise nonadjacent vertices of degree six, one of whose
+scores is below four. Thus at cutoff $K=7$ a light pair first
+reaches $2K+4=18$ sets on sixteen original points.
+\end{theorem}
+
+\begin{proof}
+It suffices to classify eighteen edges. Once this is done,
+a graph with nineteen edges and maximum degree six cannot be
+non-FC. Indeed, deleting any edge would leave the indicated
+equality graph. The deleted edge avoids all three cover vertices,
+whose degrees are already six. Deleting an edge at one of the
+cover vertices instead leaves only two vertices of degree six,
+since each point off the cover had degree at most three before
+the extra edge.
+
+Assume $m=18$. If a six has at least four non-leaf neighbors,
+project it as in Lemma~\ref{pair:three}. There are twelve
+residual edges. By Lemma~\ref{pair:two} only the case of two
+residual sixes remains. Neither sees the projection.
+If nonadjacent they cover the twelve edges and give the stated
+structure, with a deficient score by Theorem~\ref{thm:paircover}.
+If adjacent, put zero mass on their joining edge, $.17$ on each
+of their ten other edges, and $.30$ on the one remaining edge.
+Each six has incident sum $.85$. Elsewhere let $h$ count the
+neighbors among the two sixes and let $b$ indicate membership
+in the remaining edge. The incident sum is $.17h+.30b$.
+Substituting these five nonzero pairs in \eqref{pair:mass} with
+weight $x_{h+b}$ gives both tests. For the remaining edge with
+$b=1$, the slack $x_{h+1}/2-(.17h+.30)$ is at least $.15$
+at either endpoint. This proves FC.
+
+Otherwise every six has at least three pendant neighbors.
+Write $t$ for the number of sixes. The cases $t=0,1$ have
+already been certified in the proof of Lemma~\ref{pair:three},
+with no dependence on $r$. For $t\ge4$ select four sixes and
+give three pendant edges at each mass $1/4$ each. The incident
+sums are at most $.75$ at a six and $.25$ at a leaf, with edge
+cost $1.25\le(x_6+x_1)/2$.
+
+It remains to treat $t=2,3$. Give edges between sixes mass
+zero and edges from a six to a vertex of degree two through
+five mass $.10$. Bring the incident sum at each six to $B$
+by distributing the balance equally among its pendant edges.
+When $t=3$ and no edge avoids the sixes, all three sixes are
+nonadjacent, since their degrees sum to eighteen. This is
+again the stated cover case. Otherwise select $l$ edges
+avoiding the sixes and give them mass $f$ each as follows.
+\[
+\begin{array}{c|ccc|c}
+ t&B&l&f&\text{maximum pendant mass}\\\hline
+ 2&.95&6&11/60&1/4\\
+ 3&.90&1&.30&4/15
+\end{array}
+\]
+These edges exist by counting and $tB+lf=3$.
+The last column follows since each six has at least three pendant
+neighbors and at most $t-1$ neighbors among the sixes. Both
+pendant costs $B$ plus twice the displayed mass are below
+$(x_6+1)/2$.
+
+For detail on the remaining tests, use weights $x_d$,
+raising a five adjacent to a six to $1.88$ since
+$19(1.88)\le30+4+x_6$.
+A vertex off the sixes adjacent to $h$ sixes and on $p$
+selected edges has incident sum $R(h,p)=.10h+fp$. For a vertex
+with only one incident edge to a six and no other edge, use the
+pendant calculation instead. Write $w(h,p)=x_{h+p}$, increased
+as just specified when $h+p=5$ and $h>0$.
+Substitution gives the following minima for
+$0\le h\le t$, $0\le p\le l$, $1\le h+p\le5$.
+\[
+\begin{array}{c|ccc}
+ t&
+ \min S(h,p)&
+ \min_{h>0}\bigl(S(h,p)+x_6/2-B-.10\bigr)&
+ \min\bigl(S(h,p)+S(h',p')-f\bigr)\\\hline
+ 2&1/228&37/3300&17/150\\
+ 3&1/5&101/440&1/10
+\end{array}
+\]
+Here $S=w/2-R$, and the last minimum uses $p,p'\ge1$ and
+$p+p'\le l+1$ since the two ends share the selected edge.
+These are precisely the point and edge tests of
+\eqref{pair:mass}. The certificate again proves FC.
+
+Conversely the deficient score gives non-FC by
+Theorem~\ref{thm:paircover}. Among the six neighbors of the
+deficient vertex at most two incidences lead to the other
+cover vertices, as counted in Lemma~\ref{pair:three}. Hence
+at least five further vertices are needed for the remaining ten
+incidences. This gives $r\ge3+6+5=14$. Equality is attained when
+two cover vertices have the same six neighbors and the third sees
+one of these and five new neighbors. Its score is
+$24/25+20/7<4$. All eighteen sets are light at cutoff seven.
+\end{proof}
+
+\begin{corollary}\label{pair:allcaps}
+The maximum $M(r,D)$ in Theorem~\ref{pair:bound} also holds
+for $D=6$ and $r\ge7$. Consequently the formula in
+Corollary~\ref{pair:light} holds for every $K\ge7$.
+\end{corollary}
+
+\begin{proof}
+For $D=6$, the same constructions attain the formula.
+The order bound suffices at $r=7,8$, and Theorem~\ref{pair:six}
+gives the required upper bounds from $r=12$. It remains to rule
+out seventeen edges on $r\le11$ vertices. We assume a non-FC
+example and use Lemma~\ref{pair:project}.
+
+If there are two sixes, project them. The neighbor counts after
+Lemma~\ref{pair:four} apply in both directions since $r\le6+5$.
+They both have score at least four in any resulting cover.
+The remaining edges form a star by that lemma. For nonadjacent
+sixes it has five edges, so the deficient score at the star center
+forces $m\le2r-6$ by \eqref{pair:double} and the score table.
+For adjacent sixes the star has six edges, giving $m\le2r-9$.
+Both are impossible.
+
+Suppose there is a unique six $X$. If $X$ can be projected,
+Lemma~\ref{pair:two} supplies the two units on the other eleven
+edges. Thus $X$ has at least three pendant neighbors. If exactly
+three, any neighbor of degree at least three gives receipts
+\[
+ 3(8/7)+2(3/2)+22/13>8.
+\]
+Otherwise the three non-pendant neighbors have degree two, so
+after deleting $X$ and its pendant neighbors at most seven points
+remain, three of degree one. They span at most
+$\binom42+3=9$ edges. Thus $X$ has at least four pendant
+neighbors. The eleven remaining edges need at least six points,
+forcing exactly four pendant neighbors and a graph $R$ on six
+points. Its minimum degree is at least two, since deleting a
+vertex of degree at most one would contradict the order bound
+on five points.
+
+Use no projections for the moment. Give $X$ weight $x_6$,
+its pendant neighbors weight one, and vertices of $R$ of full
+degrees $2,3,4,5$ weights $3/2,3/2,15/8,75/38$ respectively.
+Each of the latter sees weights at least $3/2$, which suffices
+for \eqref{pair:tip}. If two vertices of degree five in $R$ are
+adjacent, project both instead. Each receives $2+4(3/2)$ or more.
+The eight remaining edges cannot all meet one vertex, so the
+four-edge argument of Lemma~\ref{pair:four} proves FC.
+Here one uses the available lower bounds $1$ at selected
+degree one and $3/2$ at selected degree two or three.
+The endpoint inequalities still hold. For the edge inequality
+a degree-one endpoint has opposite degree at most three, and
+when both degrees are at least two their sum is at most five.
+Otherwise give the four pendant edges at $X$ mass $.95/4$
+each, the eleven edges of $R$ mass $2.05/11$ each, and the
+other two edges zero. At $X$ the incident sum is $.95$ and
+each pendant edge costs $1.425$. In $R$, for adjacent degrees
+$p,q$ measured in $R$, the costs $2.05p/11$ and
+$2.05(p+q+1)/11$ satisfy \eqref{pair:mass} by substitution
+for $2\le p,q\le5$ excluding $(5,5)$. This again proves FC.
+
+Finally assume the maximum degree is at most five. Put
+$f=3/17$ on each edge and start with weights $x_d$.
+Only edges joining two fives can fail the mass tests.
+If a five has at most one pendant neighbor and is adjacent to
+another five, raise its weight to $11f=33/17$. This is allowed since
+\[
+ 19(33/17)\le30+35/19+1+3(7/5).
+\]
+For each remaining five with at least two pendant neighbors,
+move mass
+\[
+ \epsilon=\tfrac12(11f-35/19)=16/323
+\]
+from each of its edges to another five, dividing the removed
+amount equally among its own pendant edges.
+An edge can lose $2\epsilon<f$. No incident sum at a five
+increases, and an edge between fives now costs at most the
+average of their weights by the choice of $\epsilon$.
+Each pendant edge has mass at most $f+3\epsilon/2=81/323$,
+so its cost is at most $5f+162/323\le(35/19+1)/2$.
+All other tests remain valid, giving the last contradiction.
+\end{proof}
