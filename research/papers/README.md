@@ -15,6 +15,7 @@ Open a topic for its results, sources and examples. Edit the manuscripts here. T
 | 7. [Frankl-complete four-sets](frankl-four-set-threshold/README.md) | How many four-sets force a frequent element? | [PDF](frankl-four-set-threshold/paper.pdf) · [Hexagon 2612.13118](https://hexagonmath.org/2612.13118v1) · [aiXiv 2612.13298](https://aixiv.online/abs/2612.13298) | [Statements](frankl-four-set-threshold/declarations.txt) · [Dependencies](frankl-four-set-threshold/Proof-dependencies.txt) |
 | 8. [Compressing repeated reports](lossless-repeated-reports/README.md) | Can a sensor keep the best decision with one bit per observation? | [PDF](lossless-repeated-reports/paper.pdf) | [Statements](lossless-repeated-reports/declarations.txt) · [Dependencies](lossless-repeated-reports/Proof-dependencies.txt) |
 | 9. [Reconstructing quantum measurements](quantum-panel-reconstruction/README.md) | Which pairs of output bits determine a quantum detector? | [PDF](quantum-panel-reconstruction/paper.pdf) · [IBM data](quantum-panel-reconstruction/ibm-experiment.md) | [Modules](quantum-panel-reconstruction/metadata.json) |
+| [The exact Frankl-complete threshold for four-sets](frankl-four-sets/README.md) | How many four-sets force an abundant point in their original support? | [Working paper](frankl-four-sets/paper.pdf) | [Lean proofs](frankl-four-sets/lean/) · [Computational checks](frankl-four-sets/checks/) |
 
 ## Focused articles
 

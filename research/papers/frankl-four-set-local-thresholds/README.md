@@ -2,6 +2,8 @@
 
 **Working paper · Elijah Faviel · Systems Theology Research Division · 31 December 2026**
 
+[The combined working paper](../frankl-four-sets/README.md) gives the exact threshold at every order and contains a revised treatment of this result.
+
 [Read the paper](paper.pdf) · [LaTeX source](main.tex) · [Integer checker](check.py) · [Lean certificates](lean/)
 
 Replace each triple of a Frankl-complete system by four-sets made by adjoining one of at least *k* distinct points. At least *c* choices must be common to all the triples. For integers 0 ≤ *c* ≤ *k* and *k* ≥ 1, the universal guarantee of Frankl-completeness holds exactly when **3k + 2c ≥ 21**.

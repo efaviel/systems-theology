@@ -2,6 +2,8 @@
 
 **Working paper · Elijah Faviel · Systems Theology Research Division · 31 December 2026**
 
+[The combined working paper](../frankl-four-sets/README.md) gives the exact threshold at every order and contains a revised treatment of this result.
+
 [Read the paper](paper.pdf) · [LaTeX source](main.tex) · [Lower bound](lower.py) · [Upper bound and replay instructions](replay/README.md)
 
 Twenty distinct four-element subsets of a ten-point set suffice to force an original point into at least half the members of every finite union-closed family containing them. Nineteen can fail. In the notation of the paper, **F(10) = 20**. Extra points are allowed in the containing family.
